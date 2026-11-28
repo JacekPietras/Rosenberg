@@ -167,6 +167,7 @@ Elichin
 Elisabeth, Eilse, Elisabet, Elizabet, Elizabeth, Els, Elsa, Elsbet, Elsbeth, Else, Elspet, Elspeth, Elyzabeth
 Eva
 Felicitas
+Felizitas, Felicitas
 Gertrud, Gerdrud, Gertraud
 Guda
 Guota
@@ -197,7 +198,6 @@ Sophia
 Ursula, Urssel
 Uta, Utha
 Veronika
-Felizitas, Felicitas
 Walpurga, Walburga
 Willertraud
 Wiltraut
