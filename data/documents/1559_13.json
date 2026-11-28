@@ -1,26 +1,22 @@
 {
-  "date": "1559-1568",
-  "label": "to review",
+  "date": "1559-1566",
+  "label": "important",
   "entries": [
     {
-      "source": "StAWü, Miscellanea 2009",
-      "url": [
-        "https://www.gda.bayern.de/gvl/document/3b52d95c-5e08-4fde-832f-ff05f22a0932",
-        "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++CC60277E-92C2-4683-A3BB-3056FC9C1C63&parent_id="
-      ],
-      "german": "Akten der Würzburger Geheimen Kanzlei, Rückzahlung von Kapitalien, welche Bernhard von Liebenstein, Hans Philipp von Knöringen, Hans von Fulbach, Albrecht von Crailsheim, Helena von Rosenberg, Ludwig von Mansbach, Friedrich und Martin Zoller vom Brandt, Lukas von Trubenbach und andere dem Hochstift Würzburg geliehen haben",
-      "english": "Records of the Würzburg Secret Chancery concerning repayment of capital sums lent to the Bishopric of Würzburg by Bernhard von Liebenstein, Hans Philipp von Knöringen, Hans von Fulbach, Albrecht von Crailsheim, Helena von Rosenberg, Ludwig von Mansbach, Friedrich and Martin Zoller vom Brandt, Lukas von Trubenbach, and others.\n\nTerm: 1559–1568."
+      "source": "Froben Christoph von Zimmern, Zimmerische Chronik, ed. Karl August Barack, 2nd ed., vol. 2, Freiburg and Tübingen 1881, p. 74; chronicle composed approximately 1559–1566",
+      "url": "https://de.wikisource.org/wiki/Zimmerische_Chronik/Band_2/Kapitel_9",
+      "german": "Item herr Jörg von Rosenberg, ein fürnemer ritter, der schrib ein reimen, wie hernach volgt. Wer waist, was im angelegen gewesen:\n\nRatzen und meus,\nFlöch und leus,\nAngst und sorgen\nWecken mich all morgen.",
+      "english": "Also, Sir Georg von Rosenberg, a distinguished knight, wrote a rhyme as follows. Who knows what was troubling him:\n\nRats and mice,\nFleas and lice,\nFear and sorrow\nWake me every morning."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Bernhard von Liebenstein"
-    },
-    {
-      "person": "Helena von Rosenberg"
-    },
-    {
-      "place": "wurzburg"
+      "person": "Georg von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "generic",
+      "content": "is named as the author of a rhyme about rats, mice, fleas, lice, fear and worries waking him every morning."
     }
   ]
 }

@@ -1,32 +1,20 @@
 {
   "date": "1559",
-  "label": "Franken",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "entries": [
     {
-      "source": "Hohenlohe-Zentralarchiv Neuenstein Ni 10 Bd 182",
-      "url": "https://www.landesarchiv-bw.de/plink/?f=3-98077",
-      "german": "Differenzen zwischen Rosenberg und Castell in Angelegenheiten der Familie Vestenberg.\n\nLaufzeit: 1559,1603-1605\n\nEnthält: Enthält: 1. Fol. 1-104 Verhaftung des Konrad Christoph von Vestenberg durch Graf Georg von Castell nach Jagdstreitigkeiten; Überfall des Zaisolf von Rosenberg auf Graf Konrad von Castell bei Kitzingen und dessen Verhaftung; Vermittlungen des Herzog Christoph von Württemberg und des Markgrafen Georg Friedrich von Brandenburg-Ansbach, 1559;\n\nUmfang: 1 Bd., Fol. 1-289",
-      "english": "Disputes between Rosenberg and Castell concerning the Vestenberg family.\n\nTerm: 1559, 1603–1605.\n\nContains: 1. fols. 1–104, arrest of Konrad Christoph von Vestenberg by Count Georg von Castell following hunting disputes; Zaisolph von Rosenberg’s attack on Count Konrad von Castell near Kitzingen and his arrest; mediation by Duke Christoph von Württemberg and Margrave Georg Friedrich von Brandenburg-Ansbach, 1559;\n\nExtent: 1 volume, fols. 1–289."
+      "source": "Hohenlohe-Zentralarchiv Neuenstein Ni 10 Bd 7",
+      "url": "https://www.landesarchiv-bw.de/plink/?f=3-97883",
+      "german": "Vermischte Privilegien und Lehensangelegenheiten der Herren von Rosenberg ( vorwiegend begl. Abschr.).\n\nLaufzeit: 1559,1577,1593,1604,1625 (1661)\n\nEnthält: Enthält: 1. Fol.1-3 Rotwachsprivileg Kaiser Ferdinands I. für die Herren von Rosenberg, 1559, (1661);\n\nUmfang: 1 Bd., Fol. 1-60",
+      "english": "Miscellaneous privileges and feudal matters of the Lords von Rosenberg (mostly certified copies).\n\nTerm: 1559, 1577, 1593, 1604, 1625 (1661).\n\nContains: 1. fols. 1–3, Emperor Ferdinand I’s privilege of red wax for the Lords von Rosenberg, 1559 (1661);\n\nExtent: 1 volume, fols. 1–60."
     }
   ],
   "mention": [
     {
-      "person": "Georg Friedrich",
-      "personTitle": [
-        "Marggraf von Brandenburg"
-      ]
-    },
-    {
-      "person": "Konrad Christoph von Vestenberg"
-    },
-    {
       "place": "rosenberg-town"
-    },
-    {
-      "place": "vestenberg"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }
