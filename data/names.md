@@ -197,6 +197,7 @@ Sophia
 Ursula, Urssel
 Uta, Utha
 Veronika
+Felizitas, Felicitas
 Walpurga, Walburga
 Willertraud
 Wiltraut
