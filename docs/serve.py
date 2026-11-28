@@ -22,7 +22,14 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 from document_paths import json_paths
 
-HEARTBEAT_TIMEOUT = 20
+# Background tabs throttle timers, so heartbeats are only a backstop for a tab that vanished
+# without sending /api/bye (crash, discard).
+HEARTBEAT_TIMEOUT = 30 * 60
+# After the last open page says bye, wait so a reload (new page) can register first.
+TAB_CLOSED_GRACE = 10
+last_bye = [None]
+pages = {}  # page id -> monotonic time of its last heartbeat
+closed = set()  # page ids that sent bye; their late heartbeats are ignored
 last_heartbeat = [0.0]
 heartbeat_count = [0]
 last_received_heartbeat = [None, 0.0]
@@ -191,6 +198,7 @@ class ViewerHandler(SimpleHTTPRequestHandler):
             last_request[:] = [f'{self.command} {path}', now]
             if path in ('/docs/', '/docs/index.html') and self.command == 'GET':
                 last_heartbeat[0] = now
+                last_bye[0] = None
                 page_seen.set()
             elif path == '/api/heartbeat' and self.command == 'POST':
                 host = self.headers.get('Host', '<missing>')
@@ -578,11 +586,25 @@ class ViewerHandler(SimpleHTTPRequestHandler):
             except (KeyError, TypeError, ValueError, OSError, RuntimeError) as error:
                 self.send_json(400, {"error": str(error)})
             return
+        if self.path.split("?", 1)[0] == "/api/bye":
+            page = self.rfile.read(min(int(self.headers.get('Content-Length', '0')), 64)).decode(errors='replace')
+            with activity_lock:
+                closed.add(page)
+                pages.pop(page, None)
+                last_bye[0] = time.monotonic()
+            self.send_response(204)
+            self.end_headers()
+            return
         if self.path.split("?", 1)[0] == "/api/heartbeat":
             try:
                 length = int(self.headers.get('Content-Length', '0'))
                 if 0 < length <= 1024:
                     payload = json.loads(self.rfile.read(length))
+                    page = payload.get('page') if isinstance(payload, dict) else None
+                    if isinstance(page, str) and len(page) <= 64:
+                        with activity_lock:
+                            if page not in closed:
+                                pages[page] = time.monotonic()
                     sent_at = payload.get('sentAt') if isinstance(payload, dict) else None
                     if isinstance(sent_at, str) and len(sent_at) <= 64:
                         with activity_lock:
@@ -715,7 +737,9 @@ if __name__ == "__main__":
         while not stop_watcher.wait(0.25):
             with activity_lock:
                 now = time.monotonic()
-                timed_out = page_seen.is_set() and now - last_heartbeat[0] >= HEARTBEAT_TIMEOUT
+                open_pages = any(now - t <= HEARTBEAT_TIMEOUT for t in pages.values())
+                tab_closed = last_bye[0] is not None and now - last_bye[0] > TAB_CLOSED_GRACE and not open_pages
+                timed_out = tab_closed or (page_seen.is_set() and now - last_heartbeat[0] >= HEARTBEAT_TIMEOUT)
                 if timed_out:
                     request, request_time = last_request
                     heartbeat_time, heartbeat_monotonic = last_received_heartbeat
@@ -726,7 +750,8 @@ if __name__ == "__main__":
                               f'last request: {request or "none"}'
                               + (f' ({now - request_time:.1f}s ago)' if request else ''))
             if timed_out:
-                shutdown_reason[0] = f'no viewer heartbeat for {HEARTBEAT_TIMEOUT}s; {detail}'
+                shutdown_reason[0] = ('viewer tab closed' if tab_closed
+                                      else f'no viewer heartbeat for {HEARTBEAT_TIMEOUT}s; {detail}')
                 server.shutdown()
                 return
 

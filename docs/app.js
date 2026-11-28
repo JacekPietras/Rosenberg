@@ -8,6 +8,7 @@ if (localRefresh) {
   const heartbeatUrl = new URL('/api/heartbeat', window.location.href);
   if (heartbeatUrl.hostname === 'localhost') heartbeatUrl.hostname = '127.0.0.1';
   else if (heartbeatUrl.hostname === '127.0.0.1') heartbeatUrl.hostname = 'localhost';
+  const pageId = Math.random().toString(36).slice(2);
   const saveDiagnostic = (message) => {
     console.error(message);
     try { localStorage.setItem(diagnosticKey, `${new Date().toISOString()} ${message}`); } catch {}
@@ -57,7 +58,7 @@ if (localRefresh) {
         } catch {}
         return fetch(heartbeatUrl.href, {
           method: 'POST', keepalive: true, headers: { 'Content-Type': 'text/plain' },
-          body: JSON.stringify({ sentAt }),
+          body: JSON.stringify({ sentAt, page: pageId }),
         }).then((result) => {
         if (!result.ok) throw new Error(`HTTP ${result.status}`);
         const responseGap = performance.now() - lastHeartbeatResponse;
@@ -77,6 +78,12 @@ if (localRefresh) {
       };
       heartbeat();
       window.setInterval(heartbeat, 1000);
+      document.addEventListener('visibilitychange', () => { if (!document.hidden) heartbeat(); });
+      window.addEventListener('pageshow', (event) => { if (event.persisted) heartbeat(); });
+      // A page entering the back/forward cache (persisted) may come back, so only a real unload says bye.
+      window.addEventListener('pagehide', (event) => {
+        if (!event.persisted) navigator.sendBeacon('/api/bye', pageId);
+      });
     } else {
       saveDiagnostic(`Local server heartbeat was not started: server probe returned HTTP ${response.status}.`);
     }
