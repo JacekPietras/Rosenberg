@@ -22,7 +22,7 @@ Boppe, Bopp, Boppo, Poppo
 Burkhard, Burchard, Burkard
 Busso
 Casimir, Kasimir, Kazmirus
-Caspar, Caſpar, Kaspar
+Caspar, Caſpar, Casper, Kaspar
 Christoph, Chriftoph, Christof, Christoff, Christpoh
 Cornelius, Cornelis
 Derick, Darck
