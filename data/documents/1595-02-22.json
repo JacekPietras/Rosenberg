@@ -17,7 +17,11 @@
   ],
   "mention": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
+      "person": "Albrecht Christoph von Rosenberg",
+      "personTitle": [
+        "zu Rosenberg",
+        "zu Waldmannshofen"
+      ]
     },
     {
       "person": "Georg Siegmund von Rosenberg",
@@ -29,7 +33,11 @@
       "person": "Gotfried von Seckendorf"
     },
     {
-      "person": "Konrad von Rosenberg"
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "zu Gnötzheim",
+        "zu Schüpf"
+      ]
     }
   ]
 }
