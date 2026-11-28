@@ -24,7 +24,7 @@
     {
       "person": "Peter von Rosenberg",
       "type": "sibling",
-      "of": "Jodok von Rosenberg"
+      "of": "Jost von Rosenberg"
     },
     {
       "person": "Peter von Rosenberg",
@@ -37,12 +37,12 @@
       "of": "Hans von Rosenberg"
     },
     {
-      "person": "Jodok von Rosenberg",
+      "person": "Jost von Rosenberg",
       "type": "sibling",
       "of": "Ulrich von Rosenberg"
     },
     {
-      "person": "Jodok von Rosenberg",
+      "person": "Jost von Rosenberg",
       "type": "sibling",
       "of": "Hans von Rosenberg"
     },
@@ -59,7 +59,7 @@
     {
       "person": "Katharina von Rosenberg",
       "type": "parent",
-      "of": "Jodok von Rosenberg"
+      "of": "Jost von Rosenberg"
     },
     {
       "person": "Katharina von Rosenberg",
@@ -81,7 +81,7 @@
       "person": "Peter von Rosenberg",
       "personDeceased": true,
       "type": "parent",
-      "of": "Jodok von Rosenberg"
+      "of": "Jost von Rosenberg"
     },
     {
       "person": "Peter von Rosenberg",
@@ -106,7 +106,7 @@
       "content": "promised for himself, his heirs and successors to uphold the tax exemption granted to the monastery of Hohenfurt by King Karl IV."
     },
     {
-      "person": "Jodok von Rosenberg",
+      "person": "Jost von Rosenberg",
       "type": "generic",
       "content": "promised for himself, his heirs and successors to uphold the tax exemption granted to the monastery of Hohenfurt by King Karl IV."
     },
@@ -126,7 +126,7 @@
       "content": "appended his seal to the charter issued at Krumau."
     },
     {
-      "person": "Jodok von Rosenberg",
+      "person": "Jost von Rosenberg",
       "type": "generic",
       "content": "appended his seal to the charter issued at Krumau."
     },
@@ -196,10 +196,16 @@
       "person": "Hans de Rosenberg"
     },
     {
+      "person": "Jost de Rosenberg"
+    },
+    {
       "person": "König Karl",
       "personTitle": [
         "König"
       ]
+    },
+    {
+      "person": "Peter de Rosenberg"
     },
     {
       "place": "rosenberg-town"

@@ -1,7 +1,10 @@
 {
   "date": "1358",
   "place": "Wratislaviam",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
   "entries": [
     {
       "source": "RI VIII n. 2869",
@@ -12,7 +15,10 @@
   ],
   "mention": [
     {
-      "place": "rosenberg-town"
+      "person": "Hans von Rosenberg"
+    },
+    {
+      "person": "Jost von Rosenberg"
     }
   ]
 }

@@ -1,7 +1,10 @@
 {
   "date": "1361-04-06",
   "place": "Nürnberg",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
   "entries": [
     {
       "source": "[RIplus] Regg. Karl IV. n. 5286",
@@ -27,6 +30,9 @@
       "place": "hohenlohe"
     },
     {
+      "person": "Jost von Rosenberg"
+    },
+    {
       "place": "landstein"
     },
     {
@@ -37,6 +43,9 @@
     },
     {
       "place": "nuremberg"
+    },
+    {
+      "person": "Peter von Rosenberg"
     },
     {
       "place": "schwarzburg"

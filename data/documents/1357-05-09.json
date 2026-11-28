@@ -1,7 +1,10 @@
 {
   "date": "1357-05-09",
   "place": "Sulzbach",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
   "entries": [
     {
       "source": "RI VIII n. 2647",
@@ -13,6 +16,9 @@
   "mention": [
     {
       "person": "Hans von Rosenberg"
+    },
+    {
+      "person": "Jost von Rosenberg"
     },
     {
       "person": "Ulrich von Rosenberg"

@@ -1,6 +1,9 @@
 {
   "date": "1363-02-19",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
   "transcribed": true,
   "entries": [
     {
@@ -24,6 +27,12 @@
   "mention": [
     {
       "person": "Hans von Rosenberg"
+    },
+    {
+      "person": "Jost von Rosenberg"
+    },
+    {
+      "person": "Peter von Rosenberg"
     },
     {
       "place": "rosenberg-town"

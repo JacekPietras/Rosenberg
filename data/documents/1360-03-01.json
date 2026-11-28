@@ -1,7 +1,10 @@
 {
   "date": "1360-03-01",
   "place": "Prag",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
   "entries": [
     {
       "source": "[RIplus] Regg. Karl IV. n. 4727",
@@ -13,6 +16,9 @@
   "mention": [
     {
       "person": "Hans von Rosenberg"
+    },
+    {
+      "person": "Jost von Rosenberg"
     },
     {
       "person": "Ulrich von Rosenberg"

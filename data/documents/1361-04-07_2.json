@@ -1,7 +1,10 @@
 {
   "date": "1361-04-07",
   "place": "Nuremberg",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
   "entries": [
     {
       "source": "RI VIII n. 3619",
@@ -45,6 +48,9 @@
       "person": "Gotfried von Hohenlohe"
     },
     {
+      "person": "Jost von Rosenberg"
+    },
+    {
       "person": "Kraft von Hohenlohe"
     },
     {
@@ -52,6 +58,9 @@
     },
     {
       "place": "nuremberg"
+    },
+    {
+      "person": "Peter von Rosenberg"
     },
     {
       "place": "schwarzburg"

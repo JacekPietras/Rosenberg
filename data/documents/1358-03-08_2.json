@@ -1,7 +1,10 @@
 {
   "date": "1358-03-08",
   "place": "Prag",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
   "entries": [
     {
       "source": "RI VIII n. 2757",
@@ -13,6 +16,12 @@
   "mention": [
     {
       "person": "Hans von Rosenberg"
+    },
+    {
+      "person": "Jost von Rosenberg"
+    },
+    {
+      "person": "Peter von Rosenberg"
     },
     {
       "person": "Ulrich von Rosenberg"

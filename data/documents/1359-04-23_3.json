@@ -1,6 +1,9 @@
 {
   "date": "1359-04-23",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
   "entries": [
     {
       "source": "RI VIII n. 2944",
@@ -12,6 +15,12 @@
   "mention": [
     {
       "person": "Hans von Rosenberg"
+    },
+    {
+      "person": "Jost von Rosenberg"
+    },
+    {
+      "person": "Peter von Rosenberg"
     },
     {
       "person": "Ulrich von Rosenberg"

@@ -72,7 +72,7 @@ Hoyer
 Jakob, Jacob, Jacobus, James, Jeckel
 Joachim
 Josef
-Jost
+Jost, Jobst, Jodocus, Jodok, Jošt
 Julius
 Karl, Carl
 Kasimir

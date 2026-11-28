@@ -24,7 +24,7 @@
     {
       "person": "Peter von Rosenberg",
       "type": "sibling",
-      "of": "Jodok von Rosenberg"
+      "of": "Jost von Rosenberg"
     },
     {
       "person": "Peter von Rosenberg",
@@ -37,12 +37,12 @@
       "of": "Hans von Rosenberg"
     },
     {
-      "person": "Jodok von Rosenberg",
+      "person": "Jost von Rosenberg",
       "type": "sibling",
       "of": "Ulrich von Rosenberg"
     },
     {
-      "person": "Jodok von Rosenberg",
+      "person": "Jost von Rosenberg",
       "type": "sibling",
       "of": "Hans von Rosenberg"
     },
@@ -59,7 +59,7 @@
     {
       "person": "Katharina von Rosenberg",
       "type": "parent",
-      "of": "Jodok von Rosenberg"
+      "of": "Jost von Rosenberg"
     },
     {
       "person": "Katharina von Rosenberg",
@@ -87,7 +87,7 @@
       "content": "acquired, together with his mother and brothers, a crystal rose-shaped relic panel containing relics."
     },
     {
-      "person": "Jodok von Rosenberg",
+      "person": "Jost von Rosenberg",
       "type": "generic",
       "content": "acquired, together with his mother and brothers, a crystal rose-shaped relic panel containing relics."
     },
@@ -115,7 +115,7 @@
       "content": "attested and sealed that the relics were donated by the named rulers and prelates."
     },
     {
-      "person": "Jodok von Rosenberg",
+      "person": "Jost von Rosenberg",
       "type": "generic",
       "content": "attested and sealed that the relics were donated by the named rulers and prelates."
     },
@@ -174,6 +174,12 @@
   "mention": [
     {
       "person": "Hans de Rosenberg"
+    },
+    {
+      "person": "Jost de Rosenberg"
+    },
+    {
+      "person": "Peter de Rosenberg"
     },
     {
       "place": "rosenberg-town"
