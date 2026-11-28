@@ -488,6 +488,16 @@
     "showOnMap": false
   },
   {
+    "id": "aschaffenburg",
+    "variations": [
+      "Aschaffenburg",
+      "Aschaffenburk",
+      "Aschaffenborg",
+      "Azschaffinburg"
+    ],
+    "showOnMap": false
+  },
+  {
     "id": "erlenbach",
     "variations": [
       "Erlenbach",
@@ -1548,6 +1558,7 @@
       "Rosenberger",
       "Rosenburg",
       "Rosenerg",
+      "Rossenbach",
       "Rosennberg",
       "Rosenbach"
     ],
