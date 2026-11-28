@@ -1,20 +1,53 @@
 {
-  "date": "1573",
+  "date": "1573-1661",
   "label": "to review",
   "entries": [
     {
-      "source": "StABa, Hochstift Bamberg, Archiv",
+      "source": "StAN, Adelsarchiv Seckendorff, Obernzenn, Blaues Schloss, Akten 34",
       "url": [
-        "https://www.gda.bayern.de/gvl/document/0f44ea1c-8b1d-498c-8639-8a291277d2a3",
-        "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++FA2496DF-9234-4E9A-ACDD-FEFF541A07A9&parent_id="
+        "https://www.gda.bayern.de/gvl/document/dde752bc-b88b-4ec3-bc7d-5f07b3fcd0fb",
+        "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++775B3BCA-E359-4D30-A8B6-62970676AC95&parent_id="
       ],
-      "german": "Wiedereinlösung des an die von Rosenberg verpfändeten Schlosses und Amts Fürth am Berg (Lk Coburg).\n\nEnthält-/Darin-Vermerke: Enthält u.a.: Verzeichnis über die Zugehörungen zum Schloß und Amt Fürth am Berg.",
-      "english": "Redemption of Fürth am Berg Castle and office (Coburg district), which had been pledged to the Rosenbergs. Includes, among other things, a list of the appurtenances of the castle and office."
+      "german": "Seckendorffische und verwandter Familien Testaments-, Erbschafts- und Heirats- und Mitgiftangelegenheiten (Erbanspruch des Hans Ludwig v. S-A an Thüngen 1586, Agatha v. Thüngen geb. v. S-A [mit Inventar], 1586-1598, Hans Georg v. S-A und Brigitta v. Rosenberg [mit Verzeichnis der Kosten für die Hochzeit], 1589-1590; andere Familien: Wilhermsdorf, Roschitz, Giech, Blickhart, Rosenberg, Neustetter gen. Stürmer, Adelsheim, Liebenstein, Lichtenstein, Rosenberg, Thüngen, Seinsheim, Abenberg, Groß gen. Pfersfelder, Hutten, Nothaft zu Wernberg, Wirsberg, Laufenholz, Gemmingen, Enheim, Neuhausen, Eltershofen, Wehr)",
+      "english": "Testamentary, inheritance, marriage, and dowry matters of the Seckendorff family and related families (Hans Ludwig von S-A’s inheritance claim against Thüngen, 1586; Agatha von Thüngen, née von S-A, with inventory, 1586–1598; Hans Georg von S-A and Brigitta von Rosenberg, with a list of wedding expenses, 1589–1590; other families: Wilhermsdorf, Roschitz, Giech, Blickhart, Rosenberg, Neustetter called Stürmer, Adelsheim, Liebenstein, Lichtenstein, Rosenberg, Thüngen, Seinsheim, Abenberg, Groß called Pfersfelder, Hutten, Nothaft zu Wernberg, Wirsberg, Laufenholz, Gemmingen, Enheim, Neuhausen, Eltershofen, Wehr)."
     }
   ],
   "mention": [
     {
+      "place": "adelsheim"
+    },
+    {
+      "person": "Agatha von Thüngen"
+    },
+    {
+      "person": "Brigitta von Rosenberg"
+    },
+    {
+      "place": "gemmingen"
+    },
+    {
+      "place": "hutten"
+    },
+    {
+      "place": "lichtenstein"
+    },
+    {
+      "place": "liebenstein-castle"
+    },
+    {
       "place": "rosenberg-town"
+    },
+    {
+      "place": "seckendorff"
+    },
+    {
+      "place": "seinsheim"
+    },
+    {
+      "place": "thuengen"
+    },
+    {
+      "place": "wirsberg"
     }
   ]
 }

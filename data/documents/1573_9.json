@@ -1,17 +1,29 @@
 {
-  "date": "1573",
+  "date": "1573-1590",
   "label": "to review",
   "entries": [
     {
-      "source": "HStAM, 106 a, 8/189",
-      "url": "https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=7691364",
-      "german": "Widerspruch der Vettern Wilhelm und Hans Hermann v. Buseck gen. Mönch gegen die Auslösung verschiedener dem Deutschen Orden verpfändeter Güter zu Stammheim durch Dietz v. Rosenbach\n\nEnthält: Berufung auf die Verpfändung der Güter durch ihre Vorfahren Niese Schenck sowie Philipp und Johann Mönch zur Zeit des Landkomturs Dietrich v. Gleen\n\nLaufzeit: 1573-1574\n\n(Vor-) Provenienzen: Landkomtur Alhard v. Hörde\n\nZusatzinformationen: Vgl. 8/257",
-      "english": "The cousins Wilhelm and Hans Hermann von Buseck, called Mönch, object to Dietz von Rosenbach’s redemption of various goods at Stammheim pledged to the Teutonic Order. They invoke pledges made by their ancestors Niese Schenck and Philipp and Hans Hermann von Buseck and assert their rights in the property. Term: 1573–1579."
+      "source": "StAWü, Gericht Aub 593",
+      "url": [
+        "https://www.gda.bayern.de/gvl/document/aa06b87f-ad66-463c-a677-c9fe65fc43df",
+        "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++EFA1581A-3523-4557-A53E-9E47EF3706F6&parent_id="
+      ],
+      "german": "Akt der Kanzlei zu Würzburg, betrifft Klage des Konrad von Rosenberg zu Waldmannshofen in Württemberg gegen das Hochstift Würzburg und die Stadt Aub wegen strittig gemachten Schafhutrechtes auf der Markung von Aub",
+      "english": "Act of the Würzburg chancery concerning the complaint of Konrad von Rosenberg of Waldmannshofen in Württemberg against the bishopric of Würzburg and the town of Aub over the disputed right to pasture sheep in the district of Aub."
     }
   ],
   "mention": [
     {
-      "place": "rosenberg-town"
+      "place": "aub"
+    },
+    {
+      "person": "Konrad von Rosenberg"
+    },
+    {
+      "place": "waldmannshofen"
+    },
+    {
+      "place": "wurzburg"
     }
   ]
 }
