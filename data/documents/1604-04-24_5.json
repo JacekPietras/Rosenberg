@@ -1,9 +1,6 @@
 {
   "date": "1604-04-24",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
+  "label": "Franken",
   "entries": [
     {
       "source": "StAN, Herrschaft Sugenheim, Urkunden 375",
@@ -17,7 +14,10 @@
   ],
   "mention": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
+      "person": "Albrecht Christoph von Rosenberg",
+      "personTitle": [
+        "zu Waldmannshofen"
+      ]
     },
     {
       "person": "Hans Georg von Seckendorf"
