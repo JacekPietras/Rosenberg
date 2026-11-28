@@ -98,7 +98,7 @@ export function createDocumentRenderer({
     if (doc?.deleted) return ['deleted'];
     const values = Array.isArray(doc?.label) ? doc.label : [doc?.label];
     const labels = [...new Set(values.map((label) => String(label || '').trim())
-      .filter((label) => label && !['to review', 'important'].includes(label.toLocaleLowerCase())))];
+      .filter((label) => label && !/^proposed:/i.test(label) && !['to review', 'important'].includes(label.toLocaleLowerCase())))];
     return labels.length ? labels : values.some((label) => String(label || '').trim()) ? [] : ['Franken'];
   }
 
