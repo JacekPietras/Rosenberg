@@ -181,7 +181,7 @@ test('shared settlement names link to settlements and each building has the corr
 test('Haltenbergstetten historical spellings belong to the settlement and Oberlauda retains its confirmed full label', () => {
   const byId = new Map(places.map((place) => [place.id, place]));
   const parent = byId.get('niederstetten');
-  const castle = byId.get('schloss-haltenbergstetten');
+  const castle = byId.get('niederstetten-schloss');
   for (const name of ['Haldemarstetten', 'Zaltenbergstetten', 'Haltermannstetten', 'Haltenbergsketten']) {
     assert.ok(parent.variations.includes(name));
     assert.ok(!castle.variations.some((variation) => variation.includes(name)));

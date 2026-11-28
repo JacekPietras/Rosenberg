@@ -1396,6 +1396,21 @@
     "parent": "niederstetten"
   },
   {
+    "id": "niederstetten-schloss",
+    "variations": [
+      "Haltenbergstetten",
+      "Haldermannstetten",
+      "Haltmarstetten",
+      "Halmerstetten",
+      "Haldenbergstetten",
+      "Schloss Haltenbergstetten"
+    ],
+    "category": "castle",
+    "lat": 49.401,
+    "lon": 9.92,
+    "parent": "niederstetten"
+  },
+  {
     "id": "nuremberg",
     "variations": [
       "Nürnberg",
@@ -1692,21 +1707,6 @@
     "lat": 49.3558352,
     "lon": 9.8778418,
     "description": "Conrad and Kunz von Rosenberg held the fortress as a fief from Hohenlohe in the 1420s and 1430s; the family held shares until about 1440."
-  },
-  {
-    "variations": [
-      "Haltenbergstetten",
-      "Haldermannstetten",
-      "Haltmarstetten",
-      "Halmerstetten",
-      "Haldenbergstetten",
-      "Schloss Haltenbergstetten"
-    ],
-    "category": "castle",
-    "lat": 49.401,
-    "lon": 9.92,
-    "id": "schloss-haltenbergstetten",
-    "parent": "niederstetten"
   },
   {
     "id": "schoental-monastery",
