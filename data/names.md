@@ -161,6 +161,7 @@ Clara, Clare, Klara
 Dorothea
 Ela
 Elchana
+Lambert, Lamprecht, Lampert, Lambertus, Landebert, Lambrecht
 Elche
 Elchine, Elchina
 Elichin
