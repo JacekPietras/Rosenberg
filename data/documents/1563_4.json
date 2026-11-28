@@ -43,7 +43,10 @@
   ],
   "mention": [
     {
-      "person": "Albrecht of Brandenburg"
+      "person": "Albrecht",
+      "personTitle": [
+        "Marggraf zu Brandenburg"
+      ]
     },
     {
       "person": "Albrecht von Rosenberg"
@@ -52,7 +55,16 @@
       "place": "brandenburg"
     },
     {
-      "person": "Hans of Brandenburg"
+      "person": "Hans",
+      "personTitle": [
+        "Marggraf zu Brandenburg"
+      ]
+    },
+    {
+      "person": "König Maximilian",
+      "personTitle": [
+        "König"
+      ]
     },
     {
       "person": "Wilhelm von Grumbach"

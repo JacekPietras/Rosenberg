@@ -1,10 +1,7 @@
 {
   "date": "1497-09-20",
   "place": "Innsbruck",
-  "label": [
-    "to review",
-    "Proposed: Czechia"
-  ],
+  "label": "Czechia",
   "entries": [
     {
       "source": "RI XIV,2 n. 5297",
@@ -14,6 +11,12 @@
     }
   ],
   "mention": [
+    {
+      "person": "König Maximilian",
+      "personTitle": [
+        "König"
+      ]
+    },
     {
       "person": "Peter von Rosenberg"
     }

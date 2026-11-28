@@ -43,16 +43,28 @@
   ],
   "mention": [
     {
-      "person": "Albrecht of Brandenburg"
+      "person": "Albrecht",
+      "personTitle": [
+        "Marggraf zu Brandenburg"
+      ]
     },
     {
       "person": "Albrecht von Rosenberg"
     },
     {
-      "person": "Georg Friedrich of Brandenburg"
+      "person": "Georg Friedrich",
+      "personTitle": [
+        "Marggraf zu Brandenburg"
+      ]
     },
     {
       "place": "grumbach"
+    },
+    {
+      "person": "König Maximilian",
+      "personTitle": [
+        "König"
+      ]
     },
     {
       "place": "nuremberg"

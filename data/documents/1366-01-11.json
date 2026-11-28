@@ -42,7 +42,10 @@
       "person": "Kraft of Hohenlohe"
     },
     {
-      "person": "Otto of Brandenburg"
+      "person": "Otto",
+      "personTitle": [
+        "Marggraf zu Brandenburg"
+      ]
     },
     {
       "place": "prag"

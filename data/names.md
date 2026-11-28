@@ -46,7 +46,7 @@ Friedmann
 Friedrich, Frederick, Fridereich, Friderich, Friderici, Friderico, Fridericus, Fridrich, Fritz, Fritze, Friz, Frize
 Frizo
 Fürderer, Forderer, Furderer, Förderer
-Georg, Georgs, Goerg, Gorg, Jorg, Jorge, Jorgen, Jurgun, Jörg, Jörgen, Jürgen
+Georg, Georgs, Goerg, Gorg, Jiří, Jorg, Jorge, Jorgen, Jurgun, Jörg, Jörgen, Jürgen
 Gerhard, Gerhardus
 Gerlach
 Gero
@@ -56,7 +56,7 @@ Gozwin, Goczwin, Godezwin
 Götz, Gocze, Goczen, Goetz, Gotze, Gotzen, Gotzze, Götzze
 Günther, Guentherus, Guntherus
 Hank
-Hans, Hanemann, Hanns, Hanse, Iohannes, Jan, Joannes, Johan, Johann, Johannes, Johanns, Johans, Jon
+Hans, Hanemann, Hanns, Hanse, Iohannes, Jan, Jann, Joannes, Johan, Johann, Johannes, Johanns, Johans, Jon
 Hartlieb, Hartlibus
 Hartmann
 Hartmut
@@ -94,6 +94,7 @@ Marquard
 Martin
 Marx
 Mathern
+Maximilian
 Melchior
 Michael, Michel, Micheln
 Nicolaus, Claes, Clais, Claus, Nicholas, Nicolaum, Niklaus, Nikolaus
@@ -136,7 +137,7 @@ Wernlein, Wirdlin
 Wilhelm, Vilém, Wilhem
 Wiprecht, Weiprecht, Welprecht, Wibrecht, Wipert, Wipprecht, Wynprecht, Wyprecht
 Wirich, Weirich, Weyreich, Weyrich
-Wok, Bocho, Vok, Witiko, Wocco, Wocho, Woko, Wokh
+Wok, Bocho, Vok, Witiko, Wocco, Wocho, Wockh, Wokh, Woko
 Wolf, Wolff
 Wolfgang
 Wolfram, Wolframus

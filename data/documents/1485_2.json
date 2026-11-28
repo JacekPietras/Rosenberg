@@ -27,10 +27,11 @@
   ],
   "mention": [
     {
-      "person": "Albrecht of Brandenburg"
-    },
-    {
-      "place": "brandenburg"
+      "person": "Albrecht",
+      "personTitle": [
+        "Kurfürst",
+        "Marggraf zu Brandenburg"
+      ]
     },
     {
       "place": "nuremberg"

@@ -11,7 +11,10 @@
   ],
   "mention": [
     {
-      "person": "Albrecht of Brandenburg"
+      "person": "Albrecht",
+      "personTitle": [
+        "Marggraf zu Brandenburg"
+      ]
     },
     {
       "person": "Albrecht von Brandenburg"
@@ -35,9 +38,6 @@
       ]
     },
     {
-      "place": "brandenburg"
-    },
-    {
       "person": "Christoph von Limpurg"
     },
     {
@@ -47,6 +47,12 @@
       "person": "Elisabeth von Leuchtenberg",
       "personTitle": [
         "Graf von Hohenlohe"
+      ]
+    },
+    {
+      "person": "Friedrich",
+      "personTitle": [
+        "Marggraf zu Brandenburg"
       ]
     },
     {

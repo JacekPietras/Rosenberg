@@ -20,7 +20,10 @@
       "person": "Hans Joachim von Seckendorf"
     },
     {
-      "person": "Joachim Ernst zu Brandenburg"
+      "person": "Joachim Ernst",
+      "personTitle": [
+        "Marggraf zu Brandenburg"
+      ]
     }
   ]
 }

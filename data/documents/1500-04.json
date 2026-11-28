@@ -1,10 +1,7 @@
 {
   "date": "1500-04",
   "place": "Augsburg",
-  "label": [
-    "to review",
-    "Proposed: Czechia"
-  ],
+  "label": "Czechia",
   "entries": [
     {
       "source": "RI XIV,3,1 n. 10168",
@@ -15,10 +12,22 @@
   ],
   "mention": [
     {
+      "person": "König Maximilian",
+      "personTitle": [
+        "König"
+      ]
+    },
+    {
       "person": "Peter von Rosenberg"
     },
     {
+      "place": "polheim"
+    },
+    {
       "place": "rosenberg-town"
+    },
+    {
+      "person": "Wolfgang von Polheim"
     }
   ]
 }

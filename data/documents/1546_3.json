@@ -46,7 +46,10 @@
       "person": "Albrecht von Rosenberg"
     },
     {
-      "person": "Hans of Brandenburg"
+      "person": "Hans",
+      "personTitle": [
+        "Marggraf zu Brandenburg"
+      ]
     }
   ]
 }

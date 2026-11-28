@@ -34,13 +34,22 @@
       "person": "Erkinger von Seinsheim"
     },
     {
-      "person": "Friedrich of Brandenburg"
+      "person": "Friedrich",
+      "personTitle": [
+        "Marggraf zu Brandenburg"
+      ]
     },
     {
       "person": "Hans von Schwarzenberg"
     },
     {
       "person": "Heinrich von Wenkheim"
+    },
+    {
+      "person": "König Maximilian",
+      "personTitle": [
+        "König"
+      ]
     }
   ]
 }

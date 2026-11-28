@@ -43,13 +43,22 @@
   ],
   "mention": [
     {
-      "person": "Albrecht of Brandenburg"
+      "person": "Albrecht",
+      "personTitle": [
+        "Marggraf zu Brandenburg"
+      ]
     },
     {
       "person": "Albrecht von Rosenberg"
     },
     {
       "place": "brandenburg"
+    },
+    {
+      "person": "König Maximilian",
+      "personTitle": [
+        "König"
+      ]
     },
     {
       "place": "mainz"
