@@ -22,10 +22,10 @@
       "place": "bobstadt"
     },
     {
-      "place": "boxberg"
-    },
-    {
-      "person": "Friedrich von Rosenberg"
+      "person": "Friedrich von Rosenberg",
+      "personTitle": [
+        "zu Boxberg"
+      ]
     }
   ]
 }

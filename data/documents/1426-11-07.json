@@ -11,13 +11,13 @@
   ],
   "mention": [
     {
-      "place": "bartenstein"
-    },
-    {
       "place": "hürnheim"
     },
     {
-      "person": "Konrad von Rosenberg"
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "zu Bartenstein"
+      ]
     }
   ]
 }

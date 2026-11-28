@@ -17,7 +17,11 @@
   ],
   "mention": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
+      "person": "Albrecht Christoph von Rosenberg",
+      "personTitle": [
+        "zu Rosenberg",
+        "zu Waldmannshofen"
+      ]
     },
     {
       "person": "Anna Margaretha von Seckendorf"
@@ -32,7 +36,10 @@
       "person": "Georg Friedrich von Seckendorf"
     },
     {
-      "person": "Georg Siegmund von Rosenberg"
+      "person": "Georg Siegmund von Rosenberg",
+      "personTitle": [
+        "zu Haltenbergstetten"
+      ]
     },
     {
       "person": "Gotfried von Seckendorf"
@@ -53,16 +60,7 @@
       "person": "Philipp Ludwig von Seckendorf"
     },
     {
-      "place": "rosenberg-town"
-    },
-    {
-      "place": "schloss-haltenbergstetten"
-    },
-    {
       "place": "sugenheim-st-erhard"
-    },
-    {
-      "place": "waldmannshofen"
     }
   ]
 }

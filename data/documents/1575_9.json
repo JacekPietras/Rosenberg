@@ -17,13 +17,13 @@
       "place": "rinderfeld"
     },
     {
-      "place": "schloss-haltenbergstetten"
-    },
-    {
       "place": "wurzburg"
     },
     {
-      "person": "Zaisolph von Rosenberg"
+      "person": "Zaisolph von Rosenberg",
+      "personTitle": [
+        "zu Haltenbergstetten"
+      ]
     }
   ]
 }

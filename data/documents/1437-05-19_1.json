@@ -43,7 +43,10 @@
       "place": "hohenlohe"
     },
     {
-      "person": "Konrad von Rosenberg"
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "zu Partenstein"
+      ]
     },
     {
       "place": "liebenstein-castle"
@@ -53,6 +56,9 @@
     },
     {
       "place": "nuremberg"
+    },
+    {
+      "place": "uffenheim"
     },
     {
       "place": "weinsberg"

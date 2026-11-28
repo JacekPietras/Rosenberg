@@ -16,7 +16,7 @@
     {
       "person": "Leonhard von Rosenberg",
       "personTitle": [
-        "zu Uttenhoven"
+        "zu Uttenhofen"
       ],
       "type": "generic",
       "content": "issued a fief counterletter to Herzog Albrecht for farms and smallholdings at Oberried near Uttenhoven."
@@ -32,7 +32,13 @@
   ],
   "mention": [
     {
-      "person": "Lionhart von Rosenberg"
+      "person": "Lionhart von Rosenberg",
+      "personTitle": [
+        "zu Uttenhofen"
+      ]
+    },
+    {
+      "place": "uttenhofen"
     }
   ]
 }
