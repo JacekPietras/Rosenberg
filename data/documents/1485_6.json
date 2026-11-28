@@ -1,20 +1,29 @@
 {
-  "date": "1485-1771",
+  "date": "1485",
   "label": "to review",
   "entries": [
     {
-      "source": "StAWü, G-Akten 6348",
-      "url": [
-        "https://www.gda.bayern.de/gvl/document/d9f7d71e-b257-4166-8fcb-c508e51d6530",
-        "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++293E78CF-B276-4E33-B724-3E3585CA39AC&parent_id="
-      ],
-      "german": "Verleihung des Zehnten zu Theinfeld, u.a. an die bürgerliche Familie Krebs und an die Freiherren v. Rosenbach zu Thundorf (Sammelakt)\n\nEnthält-/Darin-Vermerke: Enthält u.a.: Lehenreverse, umfangreiches Rechtsgutachten der juristischen Fakultät der Universität Jena im Streit mit den Burggrafen v. Thundorf (1610), Stammbaum der Familie Krebs",
-      "english": "Grant of the tithe at Theinfeld, among others to the burgher family Krebs and the barons von Rosenbach zu Thundorf (composite file).\n\nContents include: fief reversals; an extensive legal opinion by the law faculty of the University of Jena in the dispute with the burgraves von Thundorf (1610); and a family tree of the Krebs family."
+      "source": "Staatsarchiv Wertheim S-V 10 Sg 471",
+      "url": "https://www.landesarchiv-bw.de/plink/?f=7-374485",
+      "german": "\"Graf Asmus von Wertheim und Ritter Kunz von Rosenberg oder der Zweikampf im Kürasgarten. Eine geschichtliche Begebenheit durch welche das Drei-Uhr-Läuten in Wertheim seine Entstehung hat und zwar um das Jahr 1485\"\n\nLaufzeit: 1920/25\n\nEnthält: Enthält: 2 Denkschriften\n\nUmfang: 2 Hefte (1 cm)",
+      "english": "“Graf Asmus von Wertheim and Ritter Kunz von Rosenberg, or the duel in the Kürasgarten. A historical event through which the three o’clock bell-ringing in Wertheim originated, around the year 1485”\n\nDate range: 1920/25\n\nContains: 2 memoranda\n\nExtent: 2 booklets (1 cm)"
     }
   ],
   "mention": [
     {
-      "place": "rosenberg-town"
+      "person": "Asmus von Wertheim",
+      "personTitle": [
+        "Graf von Wertheim"
+      ]
+    },
+    {
+      "person": "Kunz von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ]
+    },
+    {
+      "place": "wertheim-stiftskirche"
     }
   ]
 }
