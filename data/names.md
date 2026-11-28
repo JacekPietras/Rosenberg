@@ -17,6 +17,7 @@ Batt
 Bernger, Berngern
 Bernhard
 Berthold, Bertholt, Bertold, Bertolt, Betzmann
+Bolko
 Boppe, Bopp, Boppo, Poppo
 Burkhard, Burchard, Burkard
 Busso
@@ -38,7 +39,7 @@ Engelhard, Engelhardus, Engelhart, Engelhert, Engilhard
 Erasmus
 Erhard
 Erkinger
-Ernst, Arnest, Ehrenfried, Erinze, Erwin
+Ernst, Arnest, Arnestus, Ehrenfried, Erinze, Erwin
 Eucharius, Cargus, Carius
 Franz, Franziskus
 Friedmann
@@ -53,6 +54,7 @@ Gerung, Gerunch
 Gotfried, Godefrid, Gottfried
 Gozwin, Goczwin, Godezwin
 Götz, Gocze, Goczen, Goetz, Gotze, Gotzen, Gotzze, Götzze
+Günther, Guentherus, Guntherus
 Hank
 Hans, Hanemann, Hanns, Hanse, Iohannes, Jan, Joannes, Johan, Johann, Johannes, Johanns, Johans, Jon
 Hartlieb, Hartlibus
@@ -127,8 +129,6 @@ Valentin
 Veit
 Viktor
 Walter, Wolter
-Günther, Guentherus, Guntherus
-Bolko
 Weigrecht
 Wenceslaus, Wenzel
 Werenher

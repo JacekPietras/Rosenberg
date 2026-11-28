@@ -18,6 +18,12 @@
   ],
   "mention": [
     {
+      "person": "Erzbischof Ernst",
+      "personTitle": [
+        "Erzbischof zu Prag"
+      ]
+    },
+    {
       "person": "Hans von Rosenberg"
     },
     {
@@ -28,6 +34,9 @@
       "personTitle": [
         "König"
       ]
+    },
+    {
+      "place": "prag"
     }
   ]
 }
