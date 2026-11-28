@@ -18,13 +18,11 @@
   "facts": [
     {
       "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "zu Waldmannshofen"
+      ],
       "type": "generic",
       "content": "was permitted to let his wife, daughters and granddaughter use one third of the tithe at Adelhofen."
-    }
-  ],
-  "mention": [
-    {
-      "place": "waldmannshofen"
     }
   ]
 }
