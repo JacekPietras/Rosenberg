@@ -20,13 +20,13 @@ Berthold, Bertholt, Bertold, Bertolt, Betzmann
 Boppe, Bopp, Boppo, Poppo
 Burkhard, Burchard, Burkard
 Busso
-Casimir
+Casimir, Kazmirus
 Caspar, Caſpar, Kaspar
 Christoph, Chriftoph, Christof, Christoff, Christpoh
 Cornelius, Cornelis
 Derick, Darck
 Diether, Dieter, Dytheri
-Dietrich, Theoderici
+Dietrich, Theoderici, Theodricus
 Dietzel
 Eberhard, Eberh, Eberhardi, Eberhards, Eberhardt, Eberhardts, Eberhardum, Eberhardus, Eberhart, Eberharten, Ebert, Ebhart, Ebhrhard, Ebirbard, Ebirh, Ebirhard, Ebirhardo, Ebirhardus, Ebirhardz, Ebirhart, Ebirharten, Ebyrhard, eebhrt, erberhart, Erhart, Everard, Everhard, Everhart, Ewerhard, rebhart
 Eckhard, Eckehardus, Eckhart, Ege, Eghart, Ekhart, Ekkard, Ekkehard, Ekkehart
@@ -127,6 +127,8 @@ Valentin
 Veit
 Viktor
 Walter, Wolter
+Günther, Guentherus, Guntherus
+Bolko
 Weigrecht
 Wenceslaus, Wenzel
 Werenher
