@@ -55,7 +55,7 @@ Gozwin, Goczwin, Godezwin
 Götz, Gocze, Goczen, Goetz, Gotze, Gotzen, Gotzze, Götzze
 Hank
 Hans, Hanemann, Hanns, Hanse, Iohannes, Jan, Joannes, Johan, Johann, Johannes, Johanns, Johans, Jon
-Hartlieb
+Hartlieb, Hartlibus
 Hartmann
 Hartmut
 Hartnid, Hartel, Hertel, Hertneid, Härtel
