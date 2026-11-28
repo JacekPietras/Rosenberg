@@ -121,7 +121,7 @@ Steyn, Stein
 Thame
 Thomas, Thoma, Thoman
 Tönies
-Ulrich, Ulricus, Vlreich, Vlricus
+Ulrich, Ulricus, Vlreich, Vlricus, Virich
 Urban
 Valentin
 Veit
