@@ -78,7 +78,6 @@ Josef
 Jost, Jobst, Jodocus, Jodok, Jošt
 Julius
 Karl, Carl
-Kasimir
 Kilian
 Konrad, Chonradus, Chunrad, Chunrado, Chunradus, Chunrat, Chuonrad, Chuonradus, Chuonrat, Chvnradus, Connrad, Connrat, Conrad, Conrade, Conradi, Conrado, Conrads, Conradt, Conradts, Conradus, Conrat, Conrath, Conratten, Cunrad, Cunraden, Cunradt, Cunradus, Cunrat, Cunrath, Cunreth, Cuonradus, Cvnrad
 Kraft, Craffto, Krafto
