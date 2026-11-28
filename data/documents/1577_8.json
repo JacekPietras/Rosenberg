@@ -1,23 +1,26 @@
 {
-  "date": "1577-1578",
+  "date": "1577-1629",
   "label": "to review",
   "entries": [
     {
-      "source": "StAWü, Mainzer Regierungsarchiv Militär 218/54",
+      "source": "StAWü, Lehensachen 7243",
       "url": [
-        "https://www.gda.bayern.de/gvl/document/7237e410-4d25-42e5-9d0a-34bd97044be7",
-        "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++550DC571-2499-4528-BC88-4D5A32DE2858&parent_id="
+        "https://www.gda.bayern.de/gvl/document/5aaa4856-0b96-449e-b9ae-451b7479b662",
+        "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++908FAAAC-F577-4787-8DFF-5846E037F0A8&parent_id="
       ],
-      "german": "Gesuche der Ganerben von Stetten und von Rosenberg im Schüpfer Grund um Nachlaß von Türkensteuer für ihre Untertanen bzw. um Erstreckung des Termins.",
-      "english": "Gesuche the Ganerben von Stetten and von Rosenberg in the Schüpfer Grund um remission von Turkish tax for ihre subjects respectively um Erstreckung of the Termins."
+      "german": "Sammelakten des Lehenhofs Würzburg, betrifft Vertrag nach dem Tod des Albrecht von Rosenberg zwischen seinen Lehens- und Eigentumserben über Absonderung seiner Güter; Wehrbesetzungsregister der Herrschaft Schlüpfergrunds; Installationsnotul ? für den Pfarrer zu Unterschüpf; den kurmainzischen Überfall des Würzburger Schlosses Unterschüpf, Auszüge und Bemerkungen aus verschiedenen Akten und Urkunden zur Geschichte des Schüpfer-Grunds",
+      "english": "Sammelakten of the Lehenhofs Würzburg, betrifft Agreement nach dem death of the Albrecht von Rosenberg between seinen feudal  and Eigentumserben concerning Absonderung seiner property; Wehrbesetzungsregister the lordship Schlüpfergrunds; Installationsnotul ? for the pastor to Unterschüpf; the kurmainzischen Überfall of the Würzburger Schlosses Unterschüpf, excerpts and notes from verschiedenen records and documents zur Geschichte of the Schüpfer-Grunds"
     }
   ],
   "mention": [
     {
-      "place": "rosenberg-town"
+      "person": "Albrecht von Rosenberg"
     },
     {
-      "place": "Stetten"
+      "place": "unterschuepf"
+    },
+    {
+      "place": "wurzburg"
     }
   ]
 }

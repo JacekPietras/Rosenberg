@@ -1,15 +1,21 @@
 {
   "date": "1582",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "entries": [
     {
-      "source": "Hohenlohe-Zentralarchiv Neuenstein Ni 15 Bü 11",
-      "url": "https://www.landesarchiv-bw.de/plink/?f=3-98238",
-      "german": "Stumpf-Teilrechnung über Einnahmen und Ausgaben des Georg Sigmund von Rosenberg. Rechnungszeitraum: Petri Cathedra bis Michaelis. Rechner: Albrecht Waltmann, Vogt.\n\nLaufzeit: 1582\n\nUmfang: 1 Heft",
-      "english": "Partial account of the income and expenditure of Georg Siegmund von Rosenberg. Accounting period: the Feast of the Chair of St. Peter to Michaelmas. Accountant: Albrecht Waltmann, bailiff.\n\nDates: 1582\n\nExtent: 1 booklet."
+      "source": "Hohenlohe-Zentralarchiv Neuenstein Ni 5 Bü 3",
+      "url": "https://www.landesarchiv-bw.de/plink/?f=3-74757",
+      "german": "Notifikationen von Familienangelegenheiten und Einladungen zu Taufen, Hochzeiten und Begräbnissen an Albrecht Christoph und Georg Sigmund von Rosenberg und an ihre Ehefrauen.\n\nLaufzeit: 1582-1636\n\nUmfang: 1 Fasz.",
+      "english": "Notifications of family affairs and invitations to baptisms, weddings, and funerals sent to Albrecht Christoph and Georg Siegmund von Rosenberg and their wives.\n\nDates: 1582–1636\n\nExtent: 1 file."
     }
   ],
   "mention": [
+    {
+      "person": "Albrecht Christoph von Rosenberg"
+    },
     {
       "person": "Georg Siegmund von Rosenberg"
     }

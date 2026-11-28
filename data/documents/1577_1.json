@@ -1,88 +1,24 @@
 {
   "date": "1577",
-  "label": "Franken",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "research": "The catalogue dates this enfeoffment (1558) 1577; the role of the parenthesized earlier year is unspecified.",
   "entries": [
     {
-      "source": [
-        "LVR Archivberatungs- und Fortbildungszentrum, Nr. 1662",
-        "Vereinigte Adelsarchive im Rheinland e.V., Schönstein Urkunden, Nr. 1662"
-      ],
-      "url": [
-        "https://www.archive.nrw.de/archivsuche?link=VERZEICHUNGSEINHEIT-400456000000620001780",
-        "https://www.archive.nrw.de/archivsuche?link=VERZEICHUNGSEINHEIT-A92x87840914726257320210713150716289"
-      ],
-      "german": "Ludwig Pfalzgraf bei Rhein etc.; Kurfürst, belehnt nach dem Tod seines Vaters Friedrich Pfalzgrafen bei Rhein etc., Kurfürst, den Konrad den Jüngeren von Rosenberg, ältesten Sohn des gestorbenen Zaißolf von Rosenberg, zugleich für seine Brüder Albrecht Christoph und Georg Sigmund, sowie für seine Vettern Philipp Jakob und Konrad den Älteren Gebrüder von Rosenberg, mit einem Viertel der Stadt Aub, das von der Pfalzgrafschaft bei Rhein zu Lehen geht, zu erblichem Mannlehen. Die Brüder und Vettern von Rosenberg haben die üblicherweise damit verbundenen Pflichten gemäß Lehnsrecht zu erfüllen. Er bestätigt den durch Konrad den jüngeren, zugleich für seine Brüder und Vettern, geleisteten Lehnseid. -\n\nSiegler: der Aussteller.\n\nAusf., Perg., Sg. in Holzkapsel stark besch. - Nr. 1662.\n\nReg. Nr. 1756",
-      "english": "Ludwig, Count Palatine of the Rhine etc.; Elector, after the death of his father Friedrich, Count Palatine of the Rhine etc., Elector, enfeoffs Konrad the Younger von Rosenberg, eldest son of the deceased Zaisolph von Rosenberg, together with his brothers Albrecht Christoph and Georg Sigmund, and also his cousins Philipp Jakob and Konrad the Elder, brothers von Rosenberg, with one quarter of the town of Aub, which is held as a fief from the County Palatine of the Rhine, as inheritable manorial fief. The brothers and cousins von Rosenberg are to fulfill the duties ordinarily associated therewith in accordance with feudal law. He confirms the oath of fealty rendered by Konrad the Younger, together with his brothers and cousins on their behalf.\n\nSeal: the issuer.\n\nOriginal, parchment, seal in wooden capsule heavily damaged. - No. 1662.\n\nReg. No. 1756"
-    }
-  ],
-  "facts": [
-    {
-      "subject": "the von Rosenberg brothers and cousins",
-      "type": "generic",
-      "content": "received an inherited Mannlehen share of one quarter of Aub from Count Palatine Ludwig."
-    },
-    {
-      "person": "Zaisolph von Rosenberg",
-      "personDeceased": true,
-      "type": "parent",
-      "of": "Konrad von Rosenberg",
-      "ofTitle": [
-        "der Jüngere"
-      ]
-    },
-    {
-      "person": "Zaisolph von Rosenberg",
-      "personDeceased": true,
-      "type": "parent",
-      "of": "Albrecht Christoph von Rosenberg"
-    },
-    {
-      "person": "Zaisolph von Rosenberg",
-      "personDeceased": true,
-      "type": "parent",
-      "of": "Georg Siegmund von Rosenberg"
-    },
-    {
-      "person": "Konrad von Rosenberg",
-      "personTitle": [
-        "der Jüngere"
-      ],
-      "type": "sibling",
-      "of": "Albrecht Christoph von Rosenberg"
-    },
-    {
-      "person": "Konrad von Rosenberg",
-      "personTitle": [
-        "der Jüngere"
-      ],
-      "type": "sibling",
-      "of": "Georg Siegmund von Rosenberg"
-    },
-    {
-      "person": "Konrad von Rosenberg",
-      "personTitle": [
-        "der Jüngere"
-      ],
-      "type": "kin",
-      "of": "Philipp Jakob von Rosenberg",
-      "term": "Vetter"
-    },
-    {
-      "person": "Konrad von Rosenberg",
-      "personTitle": [
-        "der Jüngere"
-      ],
-      "type": "kin",
-      "of": "Konrad von Rosenberg",
-      "ofTitle": [
-        "der Ältere"
-      ],
-      "term": "Vetter"
+      "source": "Hohenlohe-Zentralarchiv Neuenstein Ni 10 Bd 23",
+      "url": "https://www.landesarchiv-bw.de/plink/?f=3-97901",
+      "german": "Vermischte Angelegenheiten der Stadt Aub (vorwiegend Abschr. von Privilegien und Verträgen).\n\n27. Belehnung der Herren von Rosenberg mit dem vierten Teil an Aub und mit einem Hof zu Handschuhsheim durch Kurfürst Ludwig von der Pfalz, (1558) 1577;",
+      "english": "Miscellaneous affairs of the town of Aub (predominantly copies of privileges and agreements).\n\n27. Enfeoffment of the Lords of Rosenberg with a quarter of Aub and an estate at Handschuhsheim by Elector Ludwig of the Palatinate, (1558) 1577."
     }
   ],
   "mention": [
     {
       "place": "aub"
+    },
+    {
+      "place": "handschuhsheim"
     },
     {
       "place": "rosenberg-town"

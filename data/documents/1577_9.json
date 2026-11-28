@@ -3,36 +3,21 @@
   "label": "to review",
   "entries": [
     {
-      "source": "BayHStA, GL Obere und Junge Pfalz Sulzbach 61",
+      "source": "StAWü, Mainzer Regierungsarchiv Militär 218/54",
       "url": [
-        "https://www.gda.bayern.de/gvl/document/79865b6f-4b63-4b62-9ca8-34aca3397fcb",
-        "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++be41ddff-dfe2-4e36-b073-7efbf3fc0718&parent_id="
+        "https://www.gda.bayern.de/gvl/document/7237e410-4d25-42e5-9d0a-34bd97044be7",
+        "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++550DC571-2499-4528-BC88-4D5A32DE2858&parent_id="
       ],
-      "german": "Abschrift eines Urteilsbriefs des Würzburger Lehengerichts in der Streitsache zwischen Philipp, Jacob, Conrad, Hans und Christoph von Rosenberg einerseits und Wolf, Hans, Jacob und Joachim Wolfskehl andererseits wegen der Lehenschaft von Gütern der Familie Rosenberg daselbst",
-      "english": "Copy eines Judgmentsbriefs of the Würzburger Lehengerichts in the Streitsache between Philipp, Jacob, Conrad, Hans and Christoph von Rosenberg on one side and Wolf, Hans, Jacob and Joachim Wolfskehl on the other side concerning the Lehenschaft von propertyn the family Rosenberg daselbst"
+      "german": "Gesuche der Ganerben von Stetten und von Rosenberg im Schüpfer Grund um Nachlaß von Türkensteuer für ihre Untertanen bzw. um Erstreckung des Termins.",
+      "english": "Gesuche the Ganerben von Stetten and von Rosenberg in the Schüpfer Grund um remission von Turkish tax for ihre subjects respectively um Erstreckung of the Termins."
     }
   ],
   "mention": [
     {
-      "person": "Christoph von Rosenberg"
-    },
-    {
-      "person": "Hans von Rosenberg"
-    },
-    {
-      "person": "Jakob von Rosenberg"
-    },
-    {
-      "person": "Joachim Wolffskeel"
-    },
-    {
-      "person": "Konrad von Rosenberg"
-    },
-    {
-      "person": "Philipp von Rosenberg"
-    },
-    {
       "place": "rosenberg-town"
+    },
+    {
+      "place": "Stetten"
     }
   ]
 }

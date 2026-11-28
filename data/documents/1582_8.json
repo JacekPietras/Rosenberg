@@ -1,26 +1,17 @@
 {
-  "date": "1582-1711",
+  "date": "1582",
   "label": "to review",
   "entries": [
     {
-      "source": "StAN, Reichsstadt Rothenburg, Akten (Ludwigsburger Abgabe, ehem. B 202) 12",
-      "url": [
-        "https://www.gda.bayern.de/gvl/document/6bf6cfbd-dc25-45e1-8966-4ae39fc08516",
-        "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++7bc50016-f2c0-482f-aae0-7e1f73735367&parent_id="
-      ],
-      "german": "Akten betreffend den Zehnten zu Wolkersfelden (Kreis Mergentheim)\n\nEnthält-/Darin-Vermerke: Enthält u.a. Ansprüche der Herren von Rosenberg, Stritigkeiten mit Hohenlohe und Würzburg",
-      "english": "Records concerning the tithe at Wolkersfelden (Mergentheim district).\n\nContents/inserted notes: Includes, among other things, claims of the Lords von Rosenberg and disputes with Hohenlohe and Würzburg."
+      "source": "Abteilung Westfalen, U 142u, Nr. 861",
+      "url": "https://www.archive.nrw.de/archivsuche?link=VERZEICHUNGSEINHEIT-Vz_96c6292e-179c-4ae5-8fda-72d4e7298f92",
+      "german": "Philippus von Rosenbach, Komtur zu Arnhem, Nymwegen und Borken, Receptor in Niederdeutschland, bekennt, von der Gräfin Elisabeth von Schaumburg geb. von Culenborg die Restsumme einer Schuld ihres Sohnes, Grafen Heinrich, bei seinem Vorgänger, dem Komtur Conradus Kremer, erhalten zu haben. Siegelank. und Unterschrift des Komturs.\n\nVermerke: Papier, Or.\nSiegel aufgedrückt, unter Papierdecke.\nR: N. 60",
+      "english": "Philippus von Rosenbach, Commander at Arnhem, Nijmegen, and Borken, Receptor in Lower Germany, acknowledges having received from Countess Elisabeth von Schaumburg, née von Culenborg, the remaining amount of a debt owed by her son, Count Heinrich, to his predecessor, Commander Conradus Kremer. Seal attached and commander's signature.\n\nNotes: Original on paper.\nSeal impressed under a paper cover.\nR: N. 60"
     }
   ],
   "mention": [
     {
-      "place": "hohenlohe"
-    },
-    {
       "place": "rosenberg-town"
-    },
-    {
-      "place": "wurzburg"
     }
   ]
 }

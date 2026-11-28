@@ -3,52 +3,24 @@
   "label": "Franken",
   "entries": [
     {
-      "source": [
-        "LVR Archivberatungs- und Fortbildungszentrum, Nr. 663",
-        "Vereinigte Adelsarchive im Rheinland e.V., Schönstein Urkunden, Nr. 663"
-      ],
-      "url": [
-        "https://www.archive.nrw.de/archivsuche?link=VERZEICHUNGSEINHEIT-400456000000620000707",
-        "https://www.archive.nrw.de/archivsuche?link=VERZEICHUNGSEINHEIT-A92x74830168485641420210713150716163"
-      ],
-      "german": "Lorenz Bischof zu Würzburg (Wirtzpurch) und Herzog zu Franken belehnt den Ritter Asmus von Rosenberg mit folgenden Lehen des Stifts Würzburg zu Mannlehen: der Hälfte des Lehens der Kaplanei im Schloß zu Waldmannshofen; zwei Höfen zu Gülchsheim (Gullichßheym), auf denen Mathes Hertlein bzw. Lorenz Ecke ansässig sind; zu Steinach unterhalb von Brauneck (unter Brawneck) eine Jahrgülte von 1 fl. und einem Fastnachtshuhn, die von einem Gut fällig ist, auf dem Contz Koler ansässig ist; je 4 MI. Korn und Hafer sowie 4 Sommerhühner auf dem Hof einschließlich Zubehör zu Geiselheim, auf dem Contz Herpel sitzt; den ganzen Zehnt zu Gülchsheim samt Zubehör; je der Hälfte des großen und kleinen Zehnten zu Sindolsheim (Sindoltzheym); dem ganzen Zehnt zu Bofsheim; den Dörfern Neubrunn (Newnbrun) und Oberndorf. Die Lehnsrechte und -gewohnheiten des Stifts Würzburg daran bleiben hierdurch ebenso unberührt wie die durch Ritter Asmus sowie Contz von Rosenberg dem Stift Würzburg erteilte Verschreibung. -\n\nSiegler: der Aussteller. - Uf montag s. Marx des hl. ewangelisten tag.\n\nAusf., Perg., Sg. besch. - Nr. 663.\n\nReg. Nr. 704",
-      "english": "Lorenz, Bishop zu Würzburg (Wirtzpurch) and Duke of Franconia, enfeoffs the knight Asmus von Rosenberg with the following fiefs of the Würzburg foundation as Mannlehen: one half of the fief of the chaplaincy at the castle in Waldmannshofen; two farms in Gülchsheim (Gullichßheym), occupied by Mathes Hertlein and Lorenz Ecke respectively; at Steinach below Brauneck (unter Brawneck) an annual rent of 1 florin and one Shrove Tuesday chicken, due from a property occupied by Contz Koler; 4 measures each of grain and oats as well as 4 summer chickens on the farm including appurtenances in Geiselheim, occupied by Contz Herpel; the entire tithe in Gülchsheim with appurtenances; one half each of the great and small tithes in Sindolsheim (Sindoltzheym); the entire tithe in Bofsheim; the villages of Neubrunn (Newnbrun) and Oberndorf. The fief rights and customs of the Würzburg foundation thereto remain hereby equally undisturbed, as does the conveyance granted to the Würzburg foundation by knight Asmus von Rosenberg and Kunz von Rosenberg.\n\nSeal: the issuer. - On Monday after St. Mark the Evangelist.\n\nOriginal, parchment, seal impressed. - No. 663.\n\nReg. No. 704"
-    }
-  ],
-  "facts": [
-    {
-      "person": "Asmus von Rosenberg",
-      "personTitle": [
-        "Ritter"
-      ],
-      "type": "generic",
-      "content": "received Würzburg Mannlehen from Bishop Lorenz including the chapel fief at Waldmannshofen, farms and tithes at Gülchsheim, income at Steinach and Geiselheim, tithes at Sindolsheim and Bofsheim, and the villages Neubrunn and Oberndorf."
+      "source": "Hohenlohe-Zentralarchiv Neuenstein Ni 10 Bd 23",
+      "url": "https://www.landesarchiv-bw.de/plink/?f=3-97901",
+      "german": "Vermischte Angelegenheiten der Stadt Aub (vorwiegend Abschr. von Privilegien und Verträgen).\n\n16. Jörg, Reinhard und Erasmus Truchseß von Baldersheim erklären den Familienvertrag von 1420 über die Unverkäuflichkeit von Aub für ungültig, 1496;",
+      "english": "Miscellaneous affairs of the town of Aub (predominantly copies of privileges and agreements).\n\n16. Jörg, Reinhard, and Erasmus Truchseß von Baldersheim declare invalid the 1420 family agreement prohibiting the sale of Aub, 1496."
     }
   ],
   "mention": [
     {
-      "person": "Bischof Lorenz",
-      "personTitle": [
-        "Bischof zu Würzburg"
-      ]
+      "place": "aub"
     },
     {
-      "place": "boffsheim"
+      "person": "Erasmus Truchsess von Baldersheim"
     },
     {
-      "person": "Kunz von Rosenberg"
+      "person": "Georg Truchsess von Baldersheim"
     },
     {
-      "place": "sindolsheim-church"
-    },
-    {
-      "place": "steinach"
-    },
-    {
-      "place": "waldmannshofen"
-    },
-    {
-      "place": "wurzburg"
+      "person": "Reinhard Truchsess von Baldersheim"
     }
   ]
 }

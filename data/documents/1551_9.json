@@ -1,20 +1,32 @@
 {
-  "date": "1551-1699",
-  "label": "to review",
+  "date": "1551",
+  "label": "Franken",
   "entries": [
     {
-      "source": "StAWü, Gericht Münnerstadt 574",
-      "url": [
-        "https://www.gda.bayern.de/gvl/document/aab5ce6b-89b7-438e-96a6-cf9e9324844b",
-        "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++2864D935-6BBD-4E32-8F6F-CC747AB339ED&parent_id="
-      ],
-      "german": "Korrespondenzen einzelner Mitglieder der Familie v. Rosenbach (Sammelakt)\n\nEnthält-/Darin-Vermerke: Enthält u.a.: Ämter und Würden derselben, Besitzungen in der Ganerbschaft Staden, dann zu Lindheim und Berstadt in Oberhessen",
-      "english": "Correspondence of individual members of the von Rosenbach family (collected file).\n\nContents/related notes: Includes, among other things, their offices and dignities, and properties in the co-inheritance of Staden and at Lindheim and Berstadt in Upper Hesse."
+      "source": "Hohenlohe-Zentralarchiv Neuenstein Ni 10 Bd 4",
+      "url": "https://www.landesarchiv-bw.de/plink/?f=3-97879",
+      "german": "Angelegenheiten der würzburgischen Lehen der Herren von Rosenberg.\n\nLaufzeit: 1485,1496-1507,1552-1574,1600-1631\n\nEnthält: Enthält: 2. Fol.247-248 Anweisung des Bischofs Melchior von Würzburg an seiner Amtmann zu Röttingen über die Einziehung der würzburgischen Lehen des Zaisolf von Rosenberg wegen Dienstnahme bei Konrad von Hanstein, 1551;\n\nUmfang: 1 Bd., Fol.1-263",
+      "english": "Matters concerning the Würzburg fiefs of the lords of Rosenberg.\n\nDate range: 1485; 1496–1507; 1552–1574; 1600–1631.\n\nContents: (2) Folios 247–248: Instruction from Bishop Melchior of Würzburg to his Amtmann zu Röttingen concerning seizure of the Würzburg fiefs of Zaisolph von Rosenberg because he entered the service of Konrad von Hanstein, 1551.\n\nExtent: one volume, folios 1–263."
     }
   ],
   "mention": [
     {
+      "person": "Bischof Melchior",
+      "personTitle": [
+        "Bischof zu Würzburg"
+      ]
+    },
+    {
+      "place": "roettingen"
+    },
+    {
       "place": "rosenberg-town"
+    },
+    {
+      "place": "wurzburg"
+    },
+    {
+      "person": "Zaisolph von Rosenberg"
     }
   ]
 }
