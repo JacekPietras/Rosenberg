@@ -12,6 +12,12 @@
   ],
   "mention": [
     {
+      "person": "Bolko",
+      "personTitle": [
+        "Herzog zu Świdnica"
+      ]
+    },
+    {
       "person": "Erzbischof Ernst",
       "personTitle": [
         "Erzbischof zu Prag"
@@ -25,6 +31,9 @@
     },
     {
       "person": "Jost von Rosenberg"
+    },
+    {
+      "place": "swidnica"
     }
   ]
 }
