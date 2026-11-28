@@ -1,9 +1,6 @@
 {
   "date": "1576-06-14",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
+  "label": "Franken",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 2a Rosenberg C 22",
@@ -12,10 +9,22 @@
       "english": "A feudal acknowledgment issued by Kunz von Rosenberg zu Waldmannshofen, as the authorized agent of Philipp Jakob von und zu Rosenberg, to the Countesses of Eberstein, Manderscheid, and Löwenstein as the joint rulers of Wertheim, concerning the male fiefs listed in No. 2.\n\nTerm: 14 June 1576 (at Wertheim, 14 June 1576).",
       "img": [
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=637&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000000637%2Ftitlaufn_0000198260%2F07_0000198260_0001_7-198260-1.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=637&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000000637%2Ftitlaufn_0000198260%2F07_0000198260_0001_7-198260-1.jpg",
+          "deleted": true
         },
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=637&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000000637%2Ftitlaufn_0000198260%2F07_0000198260_0002_7-198260-2.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=637&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000000637%2Ftitlaufn_0000198260%2F07_0000198260_0002_7-198260-2.jpg",
+          "seals": [
+            {
+              "person": "Kunz von Rosenberg",
+              "position": "0.4677,0.8441",
+              "size": 0.06449999999999999,
+              "width": 0,
+              "wideningRotation": 0,
+              "rotation": -26.6,
+              "type": "full"
+            }
+          ]
         }
       ]
     }

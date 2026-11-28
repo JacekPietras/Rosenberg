@@ -212,6 +212,8 @@
       "Boxberg",
       "Boxsberg",
       "Boßberg",
+      "Boxsperg",
+      "Pochsperg",
       "Bocksberg",
       "Bockesberg",
       "Bosberg",
@@ -764,7 +766,10 @@
   {
     "id": "gnoetzheim",
     "variations": [
-      "Gnötzheim"
+      "Gnötzheim",
+      "Gintzheim",
+      "Gnetzhaim",
+      "Gnotzheim"
     ],
     "category": "village",
     "lat": 49.6169427,
@@ -1095,6 +1100,17 @@
     "showOnMap": false
   },
   {
+    "id": "uffenheim",
+    "variations": [
+      "Uffenheim",
+      "Uffenhenn",
+      "Uffenhan",
+      "Ufenheym",
+      "Ufenheym"
+    ],
+    "showOnMap": false
+  },
+  {
     "id": "leutzenbronn",
     "variations": [
       "Leutzenbronn"
@@ -1325,6 +1341,17 @@
     "id": "neuhaus",
     "variations": [
       "Neuhaus"
+    ],
+    "showOnMap": false
+  },
+  {
+    "id": "Hohenstadt",
+    "variations": [
+      "hohenstadt",
+      "Hohenſtadt",
+      "Hohenstatt",
+      "hoenstatt",
+      "Hoenstatt"
     ],
     "showOnMap": false
   },
@@ -1660,6 +1687,7 @@
       "Haltenbergstetten",
       "Haldermannstetten",
       "Haltmarstetten",
+      "Halmerstetten",
       "Haldenbergstetten",
       "Schloss Haltenbergstetten"
     ],
@@ -1721,6 +1749,31 @@
     "showOnMap": false
   },
   {
+    "id": "partenstein",
+    "variations": [
+      "Partenstein"
+    ],
+    "showOnMap": false
+  },
+  {
+    "id": "klingenberg",
+    "variations": [
+      "Klingenberg",
+      "Clingenburg",
+      "Zwikow",
+      "Zwyekow"
+    ],
+    "showOnMap": false
+  },
+  {
+    "id": "berneck",
+    "variations": [
+      "Berneck",
+      "Bernang"
+    ],
+    "showOnMap": false
+  },
+  {
     "id": "schwarzenberg",
     "variations": [
       "Schwarzenberg"
@@ -1728,20 +1781,11 @@
     "showOnMap": false
   },
   {
-    "id": "schwaigern",
-    "variations": [
-      "Schwaigern"
-    ],
-    "category": "village",
-    "lat": 49.14333,
-    "lon": 9.05778,
-    "description": "LEO-BW describes Schwaigern’s development into a town as a long process continuing into the early modern period; it had no formal town charter. The village classification is used for 1387."
-  },
-  {
     "id": "schweigern",
     "variations": [
       "Schweigern",
-      "Sweygern"
+      "Sweygern",
+      "Schwaigern"
     ],
     "category": "village",
     "lat": 49.4903925,
@@ -1882,6 +1926,7 @@
       "Vssinkeim",
       "Ussinkein",
       "Ussinheim",
+      "Ussingen",
       "Ussenheim",
       "Uossenkeim",
       "Ussinkem",
@@ -2298,6 +2343,14 @@
     "id": "leyen",
     "variations": [
       "Leyen"
+    ],
+    "showOnMap": false
+  },
+  {
+    "id": "uttenhofen",
+    "variations": [
+      "Uttenhofen",
+      "Uttenhoven"
     ],
     "showOnMap": false
   },
