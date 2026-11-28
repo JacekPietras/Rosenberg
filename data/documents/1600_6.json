@@ -3,21 +3,21 @@
   "label": "to review",
   "entries": [
     {
-      "source": "Staatsarchiv Ludwigsburg B 375 L Bü 373",
-      "url": "https://www.landesarchiv-bw.de/plink/?f=2-1874603",
-      "german": "Schreiben des Bischofs Johann Philipp von Würzburg wegen der Residenz des Johann Christoph von Rosenbach\n\nLaufzeit: 1600-1600\n\nUmfang: 1 Bü",
-      "english": "Letter from Bishop Johann Philipp of Würzburg concerning the residence of Hans Christoph von Rosenberg.\n\nDate range: 1600–1600\n\nExtent: 1 file"
+      "source": "StAN, Adelsarchiv Crailsheim, Urkunden (Staatlicher Teil) 46",
+      "url": [
+        "https://www.gda.bayern.de/gvl/document/56e82050-d325-4720-923c-3f65219d16b3",
+        "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++9AFCBD71-5CDE-45F3-9799-495F2AC2AF30&parent_id="
+      ],
+      "german": "Johann Philipp von Crailsheim zu Hornberg (Stadt Kirchberg an der Jagst, LK Schwäbisch Hall) leiht von der Witwe Ursula von Lentersheim, geb. von Rosenberg, 2500 fl rh (Schuldbrief).\n\nVermerke: Registraturvermerk: 4, Lit. P, No. 66, 34, 40.",
+      "english": "Johann Philipp von Crailsheim zu Hornberg (town of Kirchberg an der Jagst, Schwäbisch Hall district) borrows 2,500 Rhenish florins from the widow Ursula von Lentersheim, née von Rosenberg (bond).\n\nNotes: Registry note: 4, Lit. P, No. 66, 34, 40."
     }
   ],
   "mention": [
     {
-      "person": "Bischof Hans Philipp",
-      "personTitle": [
-        "Bischof zu Würzburg"
-      ]
+      "place": "hornberg"
     },
     {
-      "person": "Hans Christoph von Rosenberg"
+      "place": "rosenberg-town"
     }
   ]
 }

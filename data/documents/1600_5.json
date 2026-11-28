@@ -3,18 +3,21 @@
   "label": "to review",
   "entries": [
     {
-      "source": "HStAD, S 1, NACHWEIS1",
-      "url": "https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=2882048",
-      "german": "Laufzeit: [um 1600-1910]\n\nPersonenname: Mönch v. Rosenberg, (Familie)\n\nZusatzinformationen: Quelle: 'Zwischen Neckar und Main', in: 'Schriftenreihe des Vereins Bezirksmuseum Buchen e. V.', Heft 26, 1991, S. 16ff (Bibl. G 177/20-26-)",
-      "english": "Date range: [circa 1600–1910]\n\nPerson: Mönch von Rosenberg (family)\n\nAdditional information: Source: ‘Between Neckar and Main,’ in ‘Schriftenreihe des Vereins Bezirksmuseum Buchen e. V.,’ issue 26, 1991, pp. 16 ff. (Bibl. G 177/20-26-)"
+      "source": "Staatsarchiv Ludwigsburg B 375 L Bü 373",
+      "url": "https://www.landesarchiv-bw.de/plink/?f=2-1874603",
+      "german": "Schreiben des Bischofs Johann Philipp von Würzburg wegen der Residenz des Johann Christoph von Rosenbach\n\nLaufzeit: 1600-1600\n\nUmfang: 1 Bü",
+      "english": "Letter from Bishop Johann Philipp of Würzburg concerning the residence of Hans Christoph von Rosenberg.\n\nDate range: 1600–1600\n\nExtent: 1 file"
     }
   ],
   "mention": [
     {
-      "place": "buchen"
+      "person": "Bischof Hans Philipp",
+      "personTitle": [
+        "Bischof zu Würzburg"
+      ]
     },
     {
-      "place": "rosenberg-town"
+      "person": "Hans Christoph von Rosenberg"
     }
   ]
 }

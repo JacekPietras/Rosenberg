@@ -1,26 +1,29 @@
 {
-  "date": "1600-1601",
-  "label": "to review",
+  "date": "1600-1631",
+  "label": "Franken",
   "entries": [
     {
-      "source": "StAWü, Würzburger Archivalien 4022",
+      "source": "StAWü, Geistliche Sachen 2689",
       "url": [
-        "https://www.gda.bayern.de/gvl/document/e8bd05d0-afed-43f9-a05e-f6dc35449807",
-        "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++5C171AFC-CC84-4491-B4F3-3661D07A257C&parent_id="
+        "https://www.gda.bayern.de/gvl/document/96273661-157e-425d-b787-2e1ccb799c1a",
+        "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++4333A184-C882-44FF-A1C3-E70DDFAA9A68&parent_id="
       ],
-      "german": "Streitigkeiten zwischen Georg Sigmund von Rosenberg und Graf Georg Friedrich von Hohenlohe bezüglich des Zehnts zu Vorbachzimmern",
-      "english": "Disputes between Georg Siegmund von Rosenberg and Count Georg Friedrich von Hohenlohe concerning the tithe at Vorbachzimmern."
+      "german": "Akten in Sachen des Hochstifts Würzburg contra Albrecht Christoph v. Rosenberg betr. die Verwirkung seiner Würzburger Lehen wegen nicht erbetener Investitur und wegen Undankbarkeit gegen den Lehensherrn, dann die Pfarrgerechtigkeit zu Kupprichhausen (Rosenberg widersetzte sich der von Würzburg versuchten Gegenreformation)",
+      "english": "Proceedings of the Prince-Bishopric of Würzburg against Albrecht Christoph von Rosenberg concerning forfeiture of his Würzburg fiefs because he had not requested investiture and because of ingratitude toward his feudal lord, and concerning parochial rights at Kupprichhausen (Rosenberg resisted the Counter-Reformation attempted by Würzburg)."
     }
   ],
   "mention": [
     {
-      "person": "Georg Friedrich von Hohenlohe",
-      "personTitle": [
-        "Graf von Hohenlohe"
-      ]
+      "person": "Albrecht Christoph von Rosenberg"
     },
     {
-      "person": "Georg Siegmund von Rosenberg"
+      "place": "kupprichhausen"
+    },
+    {
+      "place": "rosenberg-town"
+    },
+    {
+      "place": "wurzburg"
     }
   ]
 }

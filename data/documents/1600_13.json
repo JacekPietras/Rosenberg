@@ -1,12 +1,12 @@
 {
-  "date": "1600-1631",
+  "date": "1600-1614",
   "label": "Franken",
   "entries": [
     {
-      "source": "Hohenlohe-Zentralarchiv Neuenstein Ni 10 Bd 4",
-      "url": "https://www.landesarchiv-bw.de/plink/?f=3-97879",
-      "german": "Angelegenheiten der würzburgischen Lehen der Herren von Rosenberg.\n\nLaufzeit: 1485,1496-1507,1552-1574,1600-1631\n\nEnthält: Enthält: 1. Fol.1-246 Klage des Bischofs Julius von Würzburg vor dem Ritterlehengericht des Hochstifts Würzburg gegen Albrecht Christoph von Rosenberg auf Heimfall seiner würzburgischen Lehen wegen Unterlassung der Lehenmutung und wegen Vertreibung katholischer Priester aus der Pfarrei Kupprichshausen; Gegenklage Rosenbergs vor dem Reichskammergericht, 1600-1631;\n\nUmfang: 1 Bd., Fol.1-263",
-      "english": "Matters concerning the Würzburg fiefs of the lords of Rosenberg.\n\nDate range: 1485; 1496–1507; 1552–1574; 1600–1631.\n\nContents: (1) Folios 1–246: Suit brought by Bishop Julius of Würzburg before the knightly fief court of the Bishopric of Würzburg against Albrecht Christoph von Rosenberg to reclaim his Würzburg fiefs on account of his failure to perform the feudal summons and his expulsion of Catholic priests from the parish of Kupprichshausen; Rosenberg’s counter-suit before the Imperial Chamber Court, 1600–1631.\n\nExtent: one volume, folios 1–263."
+      "source": "Hohenlohe-Zentralarchiv Neuenstein Ni 10 Bd 193",
+      "url": "https://www.landesarchiv-bw.de/plink/?f=3-98084",
+      "german": "Mitvormundschaft des Albrecht Christoph von Rosenberg über die Söhne Ludwig, Philipp und Albert des verstorbenen Albrecht von Liebenstein.\n\nLaufzeit: 1600-1630\n\nEnthält: 11.Fol. 475-485 Vermischte Korrespondenz, vorwiegend im Streit zwischen Rosenberg und Haugwitz, 1600-1614;",
+      "english": "Co-guardianship of Albrecht Christoph von Rosenberg over the sons Ludwig, Philipp, and Albert of the late Albrecht von Liebenstein.\n\nDate range: 1600–1630\n\nContains: 11. Folios 475–485, miscellaneous correspondence, mainly concerning the dispute between Rosenberg and Haugwitz, 1600–1614."
     }
   ],
   "mention": [
@@ -14,16 +14,10 @@
       "person": "Albrecht Christoph von Rosenberg"
     },
     {
-      "person": "Bischof Julius",
-      "personTitle": [
-        "Bischof zu Würzburg"
-      ]
+      "person": "Albrecht von Liebenstein"
     },
     {
       "place": "rosenberg-town"
-    },
-    {
-      "place": "wurzburg"
     }
   ]
 }

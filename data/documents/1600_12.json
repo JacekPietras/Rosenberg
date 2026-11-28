@@ -1,29 +1,29 @@
 {
-  "date": "1600",
-  "label": "to review",
+  "date": "1600-1631",
+  "label": "Franken",
   "entries": [
     {
-      "source": "StAN, Fotosammlung - Planfilm (B) 679",
-      "url": [
-        "https://www.gda.bayern.de/gvl/document/aa9e09e8-b801-4d2e-ae89-521cb613af62",
-        "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++665749A4-5608-42A4-86D9-17088B420ABE&parent_id="
-      ],
-      "german": "Rep. 126, Fürstentum Ansbach, Karten und Pläne  Nr. 586\n\nEnthält-/Darin-Vermerke: \"Irrungen mit denen von Rosenberg\" (um 1600), (Unbekannt)",
-      "english": "Rep. 126, Principality of Ansbach, maps and plans no. 586.\n\nContains/includes: “Disputes with those of Rosenberg” (c. 1600), (unknown)."
-    },
-    {
-      "source": "StAN, Fotosammlung - Kleinbild-Dia (G), Digitalisate 448",
-      "url": [
-        "https://www.gda.bayern.de/gvl/document/390a4618-0900-415d-92db-b6df7a9c244c",
-        "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++368794EA-E02C-4D4D-B0B6-D32AED84DB30&parent_id="
-      ],
-      "german": "Rep. 126, Fürstentum Ansbach, Karten und Pläne Nr. 586\n\nEnthält-/Darin-Vermerke: \"Irrungen mit denen von Rosenberg\" (Unbekannt), (um 1600)",
-      "english": "Rep. 126, Principality of Ansbach, maps and plans no. 586.\n\nContains/includes: “Disputes with those of Rosenberg” (unknown), (c. 1600)."
+      "source": "Hohenlohe-Zentralarchiv Neuenstein Ni 10 Bd 4",
+      "url": "https://www.landesarchiv-bw.de/plink/?f=3-97879",
+      "german": "Angelegenheiten der würzburgischen Lehen der Herren von Rosenberg.\n\nLaufzeit: 1485,1496-1507,1552-1574,1600-1631\n\nEnthält: Enthält: 1. Fol.1-246 Klage des Bischofs Julius von Würzburg vor dem Ritterlehengericht des Hochstifts Würzburg gegen Albrecht Christoph von Rosenberg auf Heimfall seiner würzburgischen Lehen wegen Unterlassung der Lehenmutung und wegen Vertreibung katholischer Priester aus der Pfarrei Kupprichshausen; Gegenklage Rosenbergs vor dem Reichskammergericht, 1600-1631;\n\nUmfang: 1 Bd., Fol.1-263",
+      "english": "Matters concerning the Würzburg fiefs of the lords of Rosenberg.\n\nDate range: 1485; 1496–1507; 1552–1574; 1600–1631.\n\nContents: (1) Folios 1–246: Suit brought by Bishop Julius of Würzburg before the knightly fief court of the Bishopric of Würzburg against Albrecht Christoph von Rosenberg to reclaim his Würzburg fiefs on account of his failure to perform the feudal summons and his expulsion of Catholic priests from the parish of Kupprichshausen; Rosenberg’s counter-suit before the Imperial Chamber Court, 1600–1631.\n\nExtent: one volume, folios 1–263."
     }
   ],
   "mention": [
     {
+      "person": "Albrecht Christoph von Rosenberg"
+    },
+    {
+      "person": "Bischof Julius",
+      "personTitle": [
+        "Bischof zu Würzburg"
+      ]
+    },
+    {
       "place": "rosenberg-town"
+    },
+    {
+      "place": "wurzburg"
     }
   ]
 }
