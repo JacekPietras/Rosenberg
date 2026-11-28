@@ -29,14 +29,14 @@
     {
       "person": "Casimir von Brandenburg",
       "personTitle": [
-        "Markgraf"
+        "Marggraf"
       ],
       "type": "title"
     },
     {
       "person": "Georg von Brandenburg",
       "personTitle": [
-        "Markgraf"
+        "Marggraf"
       ],
       "type": "title"
     },
@@ -54,6 +54,12 @@
   "mention": [
     {
       "place": "boxberg"
+    },
+    {
+      "person": "Casimir of Brandenburg"
+    },
+    {
+      "person": "Georg of Brandenburg"
     },
     {
       "place": "schweigern"

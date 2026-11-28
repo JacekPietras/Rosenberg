@@ -23,6 +23,9 @@
   ],
   "mention": [
     {
+      "place": "aschaffenburg"
+    },
+    {
       "person": "Bischof Otto",
       "personTitle": [
         "Bischof zu Würzburg"
@@ -35,7 +38,10 @@
       ]
     },
     {
-      "person": "Friedrich zu Meißen"
+      "person": "Friedrich",
+      "personTitle": [
+        "Marggraf zu Meißen"
+      ]
     },
     {
       "person": "Hans",

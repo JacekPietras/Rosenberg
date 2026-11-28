@@ -12,6 +12,9 @@
   ],
   "mention": [
     {
+      "place": "brandenburg"
+    },
+    {
       "person": "Erzbischof Hans",
       "personTitle": [
         "Erzbischof zu Prag"
@@ -22,6 +25,13 @@
     },
     {
       "place": "mainz"
+    },
+    {
+      "person": "Siegmund",
+      "personTitle": [
+        "Kurfürst",
+        "Marggraf von Brandenburg"
+      ]
     }
   ]
 }

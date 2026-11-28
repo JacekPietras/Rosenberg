@@ -921,6 +921,8 @@ test('after a leading title von is the office place only for a listed seat or re
   assert.deepEqual(only('Abbess Ottilia von Rosenberg'), [{ route: 'Ottilia von Rosenberg', titles: ['Äbtissin'] }]);
   assert.deepEqual(only('Count Palatine Wolfgang von Rosenberg'), [{ route: 'Wolfgang von Rosenberg', titles: ['Pfalzgraf'] }]);
   assert.deepEqual(only('Landgrave Hans von Rieneck'), [{ route: 'Hans von Rieneck', titles: ['Landgraf'] }]);
+  assert.deepEqual(only('Markgraf Hans von Rieneck'), [{ route: 'Hans von Rieneck', titles: ['Marggraf'] }]);
+  assert.deepEqual(only('Hans, Markgraf zu Leuchtenberg'), [{ route: 'Hans', titles: ['Marggraf zu Leuchtenberg'] }]);
   assert.deepEqual(only('Count Palatine Otto von Pfalz'), [{ route: 'Otto', titles: ['Pfalzgraf von Pfalz'] }]);
   assert.deepEqual(only('King Philipp von Spanien'), [{ route: 'König Philipp', titles: ['König von Spanien'] }]);
   assert.deepEqual(only('King Philipp of Spain'), [{ route: 'König Philipp', titles: ['König von Spanien'] }]);

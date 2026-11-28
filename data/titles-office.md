@@ -32,7 +32,7 @@ Erzbischof, Erzbischove, Erzbischofe, Erzbischofs, Erzbischofes, Erzbischoff, Er
 Pfalzgraf, Pfalzgrafen, Pfalzgrave, Pfalzgraven, Count Palatine
 Burggraf, Burgrafen, Burgrave, Burgraven, Burgraf, Schlossburggraf
 Landgraf, Landgrafen, Landgrave, Landgraven, Lantgraf
-Marggraf, Marggrafen, Marggrave, Marggraven
+Marggraf, Marggrafen, Marggrave, Marggraven, Markgraf, Markgrafen
 Abt, Abbot
 Propst, Probst, Praepositus, Provost
 Dompropst

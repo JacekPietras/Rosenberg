@@ -488,6 +488,26 @@
     "showOnMap": false
   },
   {
+    "id": "brandenburg",
+    "variations": [
+      "Brandenburg"
+    ],
+    "showOnMap": false
+  },
+  {
+    "id": "prosselsheim",
+    "variations": [
+      "Prosselsheim",
+      "Brassoldshaim",
+      "Prossoltzhaim",
+      "Prassoltzheim",
+      "Brozzilshein",
+      "Brasoldshaim",
+      "Prassoltsheim"
+    ],
+    "showOnMap": false
+  },
+  {
     "id": "aschaffenburg",
     "variations": [
       "Aschaffenburg",
