@@ -3,15 +3,21 @@
   "label": "to review",
   "entries": [
     {
-      "source": "HStAD, F 23 A, 421/3",
-      "url": "https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=194747",
-      "german": "Die v. Rosenbach'schen Besitzungen in der Burg Friedberg\n\nLaufzeit: 1640-1682",
-      "english": "The properties of the von Rosenbach family at Friedberg Castle.\n\nDate span: 1640–1682."
+      "source": "HStAD, F 1, 231/6",
+      "url": "https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=4502064",
+      "german": "Streitigkeiten zwischen Johann Hermann Schenk zu Schweinsberg und dem Oberamtmann zu Königstein Johann Dietrich v. Rosenbach um die Holzapfel- und Buches'schen Güter zu Staden, Stammheim, Kaichen und Geiß-Nidda\n\nLaufzeit: 1640-1642\n\n(Vor-) Provenienzen: Hessen-Darmstadt",
+      "english": "Disputes between Johann Hermann Schenk zu Schweinsberg and Hans Dietrich von Rosenberg, Oberamtmann zu Königstein, concerning the Holzapfel and Buches properties at Staden, Stammheim, Kaichen and Geiß-Nidda.\n\nDate span: 1640–1642.\n\n(Previous) provenance: Hesse-Darmstadt."
     }
   ],
   "mention": [
     {
-      "place": "rosenberg-town"
+      "person": "Hans Dietrich von Rosenberg"
+    },
+    {
+      "person": "Hans Herman Schenk",
+      "personTitle": [
+        "zu Schweinsberg"
+      ]
     }
   ]
 }

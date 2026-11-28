@@ -3,50 +3,21 @@
   "label": "to review",
   "entries": [
     {
-      "source": "HHStAW, 128/2, 1717",
-      "url": "https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=5490978",
-      "german": "Prozess zwischen Margaretha Bicken, Witwe des Goldarbeiters Adam Bicken zu Frankfurt, und Maria Margaretha von Rosenbach, Witwe des Philipp Wolf von Rosenbach wegen Kapitalforderungen\n\nLaufzeit: 1640-1653",
-      "english": "Lawsuit between Margaretha Bicken, widow of the goldsmith Adam Bicken of Frankfurt, and Maria Margaretha von Rosenberg, widow of Philipp Wolf von Rosenberg, concerning claims for principal sums.\n\nDate span: 1640–1653.",
-      "img": [
-        {
-          "src": "https://digitalisate-he.arcinsys.de/hhstaw/128--2/1717/hhstaw_128--2_nr_1717_0001.jpg"
-        },
-        {
-          "src": "https://digitalisate-he.arcinsys.de/hhstaw/128--2/1717/hhstaw_128--2_nr_1717_0002.jpg"
-        },
-        {
-          "src": "https://digitalisate-he.arcinsys.de/hhstaw/128--2/1717/hhstaw_128--2_nr_1717_0003.jpg"
-        },
-        {
-          "src": "https://digitalisate-he.arcinsys.de/hhstaw/128--2/1717/hhstaw_128--2_nr_1717_0004.jpg"
-        },
-        {
-          "src": "https://digitalisate-he.arcinsys.de/hhstaw/128--2/1717/hhstaw_128--2_nr_1717_0005.jpg"
-        },
-        {
-          "src": "https://digitalisate-he.arcinsys.de/hhstaw/128--2/1717/hhstaw_128--2_nr_1717_0006.jpg"
-        },
-        {
-          "src": "https://digitalisate-he.arcinsys.de/hhstaw/128--2/1717/hhstaw_128--2_nr_1717_0007.jpg"
-        },
-        {
-          "src": "https://digitalisate-he.arcinsys.de/hhstaw/128--2/1717/hhstaw_128--2_nr_1717_0008.jpg"
-        },
-        {
-          "src": "https://digitalisate-he.arcinsys.de/hhstaw/128--2/1717/hhstaw_128--2_nr_1717_0009.jpg"
-        },
-        {
-          "src": "https://digitalisate-he.arcinsys.de/hhstaw/128--2/1717/hhstaw_128--2_nr_1717_0010.jpg"
-        }
-      ]
+      "source": "Staatsarchiv Ludwigsburg B 375 L Bü 396",
+      "url": "https://www.landesarchiv-bw.de/plink/?f=2-1874626",
+      "german": "Anweisung für die weltlichen und geistlichen Bedienten des Stifts Comburg; Verordnung des Bischofs von Würzburg wegen der Übertragung der zwischenzeitlichen Verwaltung des Stifts Comburg an die Kapitularen von Elter und von Ostein; comburgische Versäumnisgelder der Kapitulare; Wahl eines neues Dekans zu Comburg; Schreiben an den Bischof von Würzburg wegen des Erlasses der würzburgischen Universitäts- und Julierspitalzinsen; Bittschrift des Stiftsherrn von Schellenberg wegen der Residenz; Beschwerde des Johann Konrad von Rosenbach wegen der Rechnung seiner Präbende; Gesuch der Franziskaner zu Schillingsfürst um Aufnahme in das Spital St. Ägidius zu Comburg\n\nLaufzeit: 1640-1681\n\nUmfang: 1 Bü",
+      "english": "Instructions for the lay and ecclesiastical officials of Comburg Abbey; ordinance of the Bishop of Würzburg concerning the transfer of the abbey's interim administration to the canons von Elter and von Ostein; fines for nonattendance by the canons of Comburg; election of a new dean of Comburg; letter to the Bishop of Würzburg concerning remission of the Würzburg university and Julierspital interest payments; petition by the canon von Schellenberg concerning his residence; complaint by Hans Konrad von Rosenberg concerning the account for his prebend; request by the Franciscans at Schillingsfürst for admission to St. Aegidius Hospital at Comburg.\n\nDate span: 1640–1681.\n\nExtent: 1 file."
     }
   ],
   "mention": [
     {
-      "person": "Maria Margaretha von Rosenberg"
+      "place": "comburg-stiftskirche"
     },
     {
-      "person": "Philipp Wolf von Rosenberg"
+      "person": "Hans Konrad von Rosenberg"
+    },
+    {
+      "place": "wurzburg"
     }
   ]
 }

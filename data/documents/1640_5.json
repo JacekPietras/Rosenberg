@@ -1,32 +1,52 @@
 {
   "date": "1640",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
+  "label": "to review",
   "entries": [
     {
-      "source": "Hohenlohe-Zentralarchiv Neuenstein Ni 10 Bd 203",
-      "url": "https://www.landesarchiv-bw.de/plink/?f=3-98097",
-      "german": "Erwerb der Eigentumsgüter des verstorbenen Albrecht Christoph von Rosenberg durch Hatzfeldt.\n\nLaufzeit: 1640, 1653-1656\n\nEnthält: Enthält: 1. Kauf der Eigentumgüter des verstorbenen Albrecht Christoph von Rosenberg in der Vogteien Rosenberg, Haltenbergstetten, Unterschüpf und Waldmannshofen durch Bischof Franz von Hatzfeldt namens seiner Brüder Melchior und Hermann für 55 000 Reichstaler (begl. Abschr.), 1640 (1661);\n2. Quittung der Rosenberg'schen Eigentumserben über 55 000 Reichstaler (Abschr.), 1653;\n3. Freistellung der Grafen Hatzfeldt von Forderungen an die gekauften Rosenberg'schen Eigentumsgüter durch die Verkäufer (Eviktion) (Ausf.), 1656.\n\nUmfang: 1 Bd.",
-      "english": "Acquisition by Hatzfeldt of the privately owned properties of the late Albrecht Christoph von Rosenberg.\n\nDate span: 1640, 1653–1656.\n\nContents: 1. Purchase by Bishop Franz von Hatzfeld, on behalf of his brothers Melchior and Hermann, of the privately owned properties of the late Albrecht Christoph von Rosenberg in the bailiwicks of Rosenberg, Haltenbergstetten, Unterschüpf and Waldmannshofen for 55,000 Reichstaler (authenticated copy), 1640 (1661).\n2. Receipt by the Rosenberg property heirs for 55,000 Reichstaler (copy), 1653.\n3. Release of the Counts von Hatzfeldt by the sellers from claims concerning the purchased Rosenberg properties (warranty against eviction) (original), 1656.\n\nExtent: 1 volume."
+      "source": "HHStAW, 128/2, 1717",
+      "url": "https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=5490978",
+      "german": "Prozess zwischen Margaretha Bicken, Witwe des Goldarbeiters Adam Bicken zu Frankfurt, und Maria Margaretha von Rosenbach, Witwe des Philipp Wolf von Rosenbach wegen Kapitalforderungen\n\nLaufzeit: 1640-1653",
+      "english": "Lawsuit between Margaretha Bicken, widow of the goldsmith Adam Bicken of Frankfurt, and Maria Margaretha von Rosenberg, widow of Philipp Wolf von Rosenberg, concerning claims for principal sums.\n\nDate span: 1640–1653.",
+      "img": [
+        {
+          "src": "https://digitalisate-he.arcinsys.de/hhstaw/128--2/1717/hhstaw_128--2_nr_1717_0001.jpg"
+        },
+        {
+          "src": "https://digitalisate-he.arcinsys.de/hhstaw/128--2/1717/hhstaw_128--2_nr_1717_0002.jpg"
+        },
+        {
+          "src": "https://digitalisate-he.arcinsys.de/hhstaw/128--2/1717/hhstaw_128--2_nr_1717_0003.jpg"
+        },
+        {
+          "src": "https://digitalisate-he.arcinsys.de/hhstaw/128--2/1717/hhstaw_128--2_nr_1717_0004.jpg"
+        },
+        {
+          "src": "https://digitalisate-he.arcinsys.de/hhstaw/128--2/1717/hhstaw_128--2_nr_1717_0005.jpg"
+        },
+        {
+          "src": "https://digitalisate-he.arcinsys.de/hhstaw/128--2/1717/hhstaw_128--2_nr_1717_0006.jpg"
+        },
+        {
+          "src": "https://digitalisate-he.arcinsys.de/hhstaw/128--2/1717/hhstaw_128--2_nr_1717_0007.jpg"
+        },
+        {
+          "src": "https://digitalisate-he.arcinsys.de/hhstaw/128--2/1717/hhstaw_128--2_nr_1717_0008.jpg"
+        },
+        {
+          "src": "https://digitalisate-he.arcinsys.de/hhstaw/128--2/1717/hhstaw_128--2_nr_1717_0009.jpg"
+        },
+        {
+          "src": "https://digitalisate-he.arcinsys.de/hhstaw/128--2/1717/hhstaw_128--2_nr_1717_0010.jpg"
+        }
+      ]
     }
   ],
   "mention": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
+      "person": "Maria Margaretha von Rosenberg"
     },
     {
-      "place": "rosenberg-town"
-    },
-    {
-      "place": "schloss-haltenbergstetten"
-    },
-    {
-      "place": "unterschuepf"
-    },
-    {
-      "place": "waldmannshofen"
+      "person": "Philipp Wolf von Rosenberg"
     }
   ]
 }
