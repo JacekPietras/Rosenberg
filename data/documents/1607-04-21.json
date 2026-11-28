@@ -46,6 +46,15 @@
   ],
   "mention": [
     {
+      "person": "Albrecht Christoph von Rosenberg",
+      "personTitle": [
+        "zu Gnötzheim",
+        "zu Haltenbergstetten",
+        "zu Schüpf",
+        "zu Waldmannshofen"
+      ]
+    },
+    {
       "person": "Albrecht von Liebenstein",
       "personTitle": [
         "zu Liebenstein"
@@ -58,7 +67,13 @@
       "place": "boennigheim"
     },
     {
-      "place": "gnoetzheim"
+      "person": "Georg Siegmund von Rosenberg",
+      "personTitle": [
+        "zu Gnötzheim",
+        "zu Haltenbergstetten",
+        "zu Schüpf",
+        "zu Waldmannshofen"
+      ]
     },
     {
       "person": "Hans Wiprecht von Helmstatt"
@@ -77,12 +92,6 @@
     },
     {
       "place": "niedeck"
-    },
-    {
-      "place": "niederstetten-schloss"
-    },
-    {
-      "place": "oberschuepf"
     },
     {
       "person": "Valentin von Helmstatt"

@@ -2,6 +2,15 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { recognizeMentions, regenerate, resolveMentionPerson } from '../scripts/linters/generate_mentions.mjs';
 
+test('shared place designations are attached to both brothers, not separate place mentions', () => {
+  const mentions = recognizeMentions('the brothers Albrecht Christoph and Georg Siegmund von Rosenberg zu Waldmannshofen zu Haltenbergstetten zu Gnötzheim zu Schüpf;');
+  const titles = ['zu Gnötzheim', 'zu Haltenbergstetten', 'zu Schüpf', 'zu Waldmannshofen'];
+  for (const person of ['Albrecht Christoph von Rosenberg', 'Georg Siegmund von Rosenberg']) {
+    assert.deepEqual(mentions.find((item) => item.person === person)?.personTitle, titles);
+  }
+  assert.equal(mentions.some((item) => item.place), false);
+});
+
 test('document mentions combine entry text and exclude people stated anywhere in its facts', () => {
   const document = { place: 'Boxberg', entries: [
     { english: 'Arnold von Rosenberg and Kunz von Rosenberg witnessed this.', mention: [{ place: 'stale' }] },

@@ -253,7 +253,7 @@ function composeCoordinatedSource(d) {
   const nextGiven = `(?!\\s+${given}${N})`;
   const sharedTitle = [
     alt.title && `(?:${alt.title})${N}(?:\\s+(?:zu|zum|an|of|von|vom)\\s+${placeAny})?${nextGiven}`,
-    `(?:zu|zum)\\s+${placeAny}`,
+    `(?:zu|zum)\\s+${placeAny}(?:\\s+(?:zu|zum)\\s+${place})*`,
   ].filter(Boolean).join('|');
   const surname = `(?<byName>${alt.byName})(?:\\s+(?<byNameParticle>${alt.particle})\\s+(?<byNamePlace>${alt.place}))?|(?<particle>${alt.particle})\\s+(?<place>${alt.place})`;
   return `${LETTER_BEFORE}(?<givenList>${givenItem}(?:\\s*,\\s*${givenItem})*(?:\\s*,?\\s+(?:and|und)\\s+${givenItem}))(?:,?\\s+brothers)?\\s+(?<surname>${surname})(?:[,\\s]+(?<sharedTitle>${sharedTitle}))?${N}`;

@@ -915,6 +915,18 @@ test('recognizes Georg Siegmund and all four place designations', async () => {
   }]);
 });
 
+test('coordinated brothers retain all consecutive shared designations', async () => {
+  const projectPlaces = JSON.parse(await readFile(new URL('../data/places.json', import.meta.url), 'utf8'));
+  const projectParticles = await readFile(new URL('../data/nobiliary_particles.md', import.meta.url), 'utf8');
+  const scenarioPattern = buildSourcePersonPattern(projectNames, projectParticles, projectPlaces, ruleTitles, ruleConnectors, byNames);
+  const text = 'the brothers Albrecht Christoph and Georg Siegmund von Rosenberg zu Waldmannshofen zu Haltenbergstetten zu Gnötzheim zu Schüpf;';
+  const result = findPersonNameMentions(text, ruleTitles, ruleConnectors, projectParticles, projectNames, byNames, projectPlaces, scenarioPattern);
+  assert.deepEqual(result.coordinated[0].members, [
+    { route: 'Albrecht Christoph von Rosenberg', titles: ['zu Waldmannshofen', 'zu Haltenbergstetten', 'zu Gnötzheim', 'zu Schüpf'] },
+    { route: 'Georg Siegmund von Rosenberg', titles: ['zu Waldmannshofen', 'zu Haltenbergstetten', 'zu Gnötzheim', 'zu Schüpf'] },
+  ]);
+});
+
 test('a realm title takes only a listed realm after of or von', () => {
   const only = (text) => mentionsIn(text).slice(0, 1);
   assert.deepEqual(only('King Wenzel of Bohemia'), [{ route: 'König Wenzel', titles: ['König von Böhmen'] }]);
