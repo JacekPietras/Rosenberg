@@ -900,6 +900,21 @@ test('recognizes two trailing zu-place titles', () => {
   ]);
 });
 
+test('recognizes Georg Siegmund and all four place designations', async () => {
+  const { parsePlaces } = await import(await moduleUrl(new URL('../docs/app/data/entities.js', import.meta.url)));
+  const projectPlaces = parsePlaces(await readFile(new URL('../data/places.json', import.meta.url), 'utf8'));
+  const projectParticles = await readFile(new URL('../data/nobiliary_particles.md', import.meta.url), 'utf8');
+  const projectAgeTitles = await readFile(new URL('../data/titles-age.md', import.meta.url), 'utf8');
+  const projectAllTitles = `${projectAgeTitles}\n${projectTitles}`;
+  const scenarioPattern = buildSourcePersonPattern(projectNames, projectParticles, projectPlaces, projectAllTitles, ruleConnectors, byNames);
+  const result = findPersonNameMentions('Georg Siegmund von Rosenberg zu Waldmannshofen zu Haltenbergstetten zu Gnötzheim zu Schüpf; ',
+    projectAllTitles, ruleConnectors, projectParticles, projectNames, byNames, projectPlaces, scenarioPattern);
+  assert.deepEqual(result.singles.map(({ route, titles: found }) => ({ route, titles: found })), [{
+    route: 'Georg Siegmund von Rosenberg',
+    titles: ['zu Waldmannshofen', 'zu Haltenbergstetten Niederstetten', 'zu Gnötzheim', 'zu Schüpf'],
+  }]);
+});
+
 test('a realm title takes only a listed realm after of or von', () => {
   const only = (text) => mentionsIn(text).slice(0, 1);
   assert.deepEqual(only('King Wenzel of Bohemia'), [{ route: 'König Wenzel', titles: ['König von Böhmen'] }]);
