@@ -161,7 +161,6 @@ Clara, Clare, Klara
 Dorothea
 Ela
 Elchana
-Lambert, Lamprecht, Lampert, Lambertus, Landebert, Lambrecht
 Elche
 Elchine, Elchina
 Elichin
@@ -180,6 +179,7 @@ Jutta, Guta, Gute, Gutta, Juta
 Katharina, Catharina, Catherine, Katerina, Katherina, Katherine, Kathrein
 Kunigunde, Conegundis, Cunegunda, Cunigunda, Konigunt, Kunegunde, Kunegunt, Kunegunth, Kunigunda, Kunigundis, Kunnegunt, Kunnigund
 Kunne
+Lambert, Lambertus, Lambrecht, Lampert, Lamprecht, Landebert
 Magdalena
 Margaretha, Margareta, Margarete, Margarethe, Margarethå, Margeth, Margett, Margret, Margreth, Margretha
 Maria
