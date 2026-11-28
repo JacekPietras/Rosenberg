@@ -8,7 +8,7 @@ Kemnater, Kempnater
 Schaffner
 Rödel, Rodel
 Zobel, Zobelin
-Geyer
+Geyer, Geyern, Geyerin
 Pirchan
 Grabner
 Wirt
