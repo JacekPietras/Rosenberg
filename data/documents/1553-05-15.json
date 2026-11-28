@@ -1,9 +1,6 @@
 {
   "date": "1553-05-15",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
+  "label": "Franken",
   "entries": [
     {
       "source": "StAN, Fürstentum Ansbach, Geheimes Archiv: Oberamt Creglingen, Urkunden 356",
@@ -20,7 +17,10 @@
       "place": "brandenburg"
     },
     {
-      "person": "Kunz von Rosenberg"
+      "person": "Kunz von Rosenberg",
+      "personTitle": [
+        "zu Waldmannshofen"
+      ]
     },
     {
       "place": "waldmannshofen"
