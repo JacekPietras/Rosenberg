@@ -26,6 +26,12 @@
           "src": "https://www.gda.bayern.de/digitalisat/iiif/ee6958ea-bf9f-4245-aa27-9213067a9f73/2/full/max/0/default.jpg"
         }
       ]
+    },
+    {
+      "source": "Amberg, Staatsarchiv, 177",
+      "url": "https://www.monasterium.net/mom/DE-StAAm/EnsdorfOSB/177/charter",
+      "german": "Gerichtsbrief mit der Bestätigung, daß dem Kloster die Zinsen aus dem Rosenhof zu Theuern zustehen sollen. Aussteller: A: Konrad von Rosenberg, Viztum zu Amberg Empfänger: Herr Ulrich der Perkhauser, Siechenmeister zuEnsdorf\n\nSiegler: S: LandgerichtAmberg (l. beschädigt)\n\nSiegel: S: LandgerichtAmberg (l. beschädigt)",
+      "english": "Court letter confirming that the monastery shall be entitled to the rents from the Rosenhof at Theuern. Issuer: A: Konrad von Rosenberg, Vizedom zu Amberg Recipient: Master Ulrich der Perkhauser, master of the leper house at Ensdorf\n\nSealer: S: District Court Amberg (l. damaged)\n\nSeal: S: District Court Amberg (l. damaged)"
     }
   ],
   "facts": [
@@ -36,9 +42,20 @@
       ],
       "type": "generic",
       "content": "issued a court letter confirming Ensdorf Abbey’s entitlement to rents from the Rosenhof at Theuern."
+    },
+    {
+      "person": "vitztum_zu_Heidelberg",
+      "personTitle": [
+        "Vizedom zu Amberg"
+      ],
+      "type": "generic",
+      "content": "issued a court record confirming Ensdorf Abbey’s right to rents from the Rosenhof at Theuern."
     }
   ],
   "mention": [
+    {
+      "place": "amberg"
+    },
     {
       "place": "ensdorf-oberpfalz"
     },

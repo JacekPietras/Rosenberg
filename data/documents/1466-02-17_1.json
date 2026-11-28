@@ -1,12 +1,29 @@
 {
   "date": "1466-02-17",
-  "label": "Franken",
+  "label": [
+    "Franken",
+    "to review"
+  ],
   "entries": [
     {
       "source": "Heilbronn I, Frankenbach",
       "url": "https://archive.org/details/UrkundenbuchDerStadtHeilbronn1/page/467/mode/1up",
       "german": "Lienhart Rosenberg, Schultheiss, und die Richter zu Frankenbach entscheiden zwischen Eitel Engelfried von Rothenburg, Bürger zu Heilbronn. und seinem Hofmann Hans Bart. der von ihm den Wickmarshof zu Frankenbach innehat. Engelfried fordert, Bart solle die Güter benennen, die zum Hof gehören, und die jährliche Gülte angeben, und verlangt noch einen Frondienst und ein Malter Frucht dazu. Bart giebt an, der letzte Besitzer des Hofs, Peter Wickmar, habe nie mehr erhalten als 39 Malter und 2 Fasnachthühner, und wird von der letzten Forderung freigesprochen, muss aber die Güter benennen (folgt Güterbeschreibung: 17³/₄, 35¹/₄ und 32 Morgen Äcker in drei Fluren: hinter der Kirche, gegen den Wald hinaus und der Stadt zu, in der letzten Flur noch ein Acker, dessen Grösse nicht angegeben ist; 6³/₄ Morgen Wiesen, ein Baumgarten, ein Garten, Haus, Scheuer, Hofstatt, Garten und Hofraite im Dorf neben den Höfen Baumanns und der Sondersiechen von Heilbronn). —\n\nSiegler Junker Hans von Rosenberg, Vogt zu Frankenbach, und Konrad Markart, Ratsherr und Richter zu Heilbronn. — 1466 (montag vor Mathias tag) Febr. 17.",
       "english": "Leonhard von Rosenberg, mayor, and the judges of Frankenbach decide between Eitel Engelfried von Rothenburg, citizen of Heilbronn, and his courtier Hans Bart, who holds the Wickmarshof in Frankenbach from him. Engelfried demands that Bart name the properties belonging to the estate and state the annual rent, and also demands a corvée and a malter of fruit. Bart states that the last owner of the farm, Peter Wickmar, never received more than 39 malters and 2 carnival chickens, and is acquitted of the last claim, but must name the properties (a description of the property follows: 17 ³/₄, 35 ¹/₄ and 32 acres of fields in three areas: behind the church, towards the forest and towards the town, in the last area another field, the size of which is not specified; 6 ³/₄ acres of meadows, an orchard, a garden, house, barn, farmstead, garden and farmyard in the village next to the Baumann farms and the special inmates of Heilbronn). —\n\nSiegler Junker Hans von Rosenberg, Vogt zu Frankenbach, and Konrad Markart, councilor and judge of Heilbronn. — 1466 (Monday before Matthias day) February 17th."
+    },
+    {
+      "source": "Staatsarchiv Ludwigsburg B 189 I U 283",
+      "url": "https://www.landesarchiv-bw.de/plink/?f=2-2366704",
+      "german": "Lienhard Rosenberg, Schultheiß zu Frankenbach, und die Richter daselbst sprechen in einem Streit zwischen Eitel (Itel) Engelfried von Rottenburg, Bürger zu Heilbronn (Heilpronn), einerseits, und Hans Reit, dessen Hofmann und Bauern auf dem näher beschriebenen Wickartshof zu Frankenbach (Franckenbach), andererseits, letzteren von einer Servitut und einem weiteren Malter Frucht, was ersterer beansprucht hat, los, halten aber Hans Bart an, die zum Wickmarshof gehörigen Güter zu nennen.\n\nLaufzeit: 1466 Februar 17 (montag vor St. Mathias)\n\nSiegelbeschreibung: 3 Sg. anh., 1 am Rand besch.\n\nSiegler: Lienhart Rosenberg, Schultheiß zu Frankenbach; Junker Hans von Rosenbach, Vogt zu Frankenbach; Konrad Markart, des Rats und Gerichts zu Heilbronn",
+      "english": "Lienhard Rosenberg, Schultheiß zu Frankenbach, and the judges there adjudicate a dispute between Eitel Engelfried of Rottenburg, citizen of Heilbronn, on one side, and Hans Reit, his tenant farmer, and the peasants at the more fully described Wickartshof at Frankenbach, on the other. They release the latter from an easement and an additional malter of grain claimed by the former, but require Hans Bart to identify the properties belonging to Wickmarshof.\n\nDate: 1466 February 17 (Monday before St. Matthias’s Day)\n\nDescription of seals: 3 attached seals, one damaged at the edge\n\nSealers: Lienhart Rosenberg, Schultheiß zu Frankenbach; Hans von Rosenberg, Junker, Vogt zu Frankenbach; Konrad Markart, of the council and court of Heilbronn",
+      "img": [
+        {
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=1207&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_2%2Folf%2Fbestand_0000001207%2Ftitlaufn_0002366704%2F02_0002366704_0001_2-2366704-1.jpg"
+        },
+        {
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=1207&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_2%2Folf%2Fbestand_0000001207%2Ftitlaufn_0002366704%2F02_0002366704_0002_2-2366704-2.jpg"
+        }
+      ]
     }
   ],
   "facts": [
@@ -29,6 +46,15 @@
     }
   ],
   "mention": [
+    {
+      "person": "Leonhard Rosenberg",
+      "personTitle": [
+        "Schultheiß zu Frankenbach"
+      ]
+    },
+    {
+      "place": "rosenberg-town"
+    },
     {
       "place": "rothenburg"
     }

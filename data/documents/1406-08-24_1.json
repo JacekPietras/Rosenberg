@@ -1,6 +1,11 @@
 {
   "date": "1406-08-24",
-  "label": "Helmstatt",
+  "place": "Heidelberg",
+  "label": [
+    "Helmstatt",
+    "to review"
+  ],
+  "research": "Source place descriptions:  | Heidelberg",
   "entries": [
     {
       "source": "Generallandesarchiv Karlsruhe 69 von Helmstatt U 269",
@@ -18,6 +23,18 @@
       "url": "https://www.digitale-sammlungen.de/de/view/bsb00009261",
       "german": "1406 aug. 24 Heidelberg. Entscheidet in dem streite Weiprechts d. ä. von Helmstat mit seiner Schwiegertochter Anna, witwe Reichards d. j. von H., geborenen von Rosenberg, und deren zweiten gatten Jacob Wolfsteiner, wegen Annas wittum, zugelt und morgengabe und anderer ihr von erbes wegen anerstorbener guter. Anna v. Rosenberg erhält von ihrem Schwiegervater Wiprecht v. H. d. ä. 3500 fl. bar, welche nach ihrem tode ihren erben 2. ehe verbleiben. Dafür sollen Schwarzach und Schadeck und alle errungenschaften aus Annas 1. Ehe an ihre tochter Anna (Ennel) v. H. und die Hsche. familie fallen. Anna v. R. liefert sämtliche briefe über diese güter an Wiprecht v. H. d. ä. aus. Es siegeln: Kg. Ruprecht, Weiprecht d. ä. v. H., Weiprecht d.j. v. H., Hans v. H., Anna v. Rosenberg, Jacob Wolfsteiner, Swicker von Gundelfingen und Altmaim Kemnater.",
       "english": "1406 August 24, Heidelberg. King Ruprecht decides the dispute between Wiprecht von Helmstatt der Ältere, on one side, and his daughter-in-law Anna, widow of Reinhard von Helmstatt der Jüngere and born von Rosenberg, and her second husband Jacob Wolfsteiner, on the other, concerning Anna’s widow’s portion, marriage portion, morning gift, and other property inherited by her. Anna von Rosenberg receives 3,500 florins in cash from her father-in-law Wiprecht von Helmstatt der Ältere; after her death, the money is to remain with the heirs of her second marriage. In return, Schwarzach, Schadeck, and all acquisitions from Anna’s first marriage are to pass to her daughter Anna von Helmstatt and the Helmstatt family. Anna von Rosenberg delivers all deeds concerning these properties to Wiprecht von Helmstatt der Ältere. Seals: King Ruprecht, Wiprecht von Helmstatt der Ältere, Wiprecht von Helmstatt der Jüngere, Hans von Helmstatt, Anna von Rosenberg, Jacob Wolfsteiner, Swicker von Gundelfingen, and Altmaim Kemnater."
+    },
+    {
+      "source": "RIplus URH 16 n. 462",
+      "url": "https://www.regesta-imperii.de/id/e3404e8f-fce2-405d-9408-10d72b11613e",
+      "german": "Kg. Ruprecht bekundet: Als Bernhard von Helmstatt d.J., der Sohn des Ritters Wiprecht von Helmstatt, verstarb, hinterließ er seine Frau Anne von Rosenberg und ein Kind gen. Ennel. Als Anna zum zweiten Mal, und zwar Jakob Wolfsteiner, heiratete, gab es Streit mit Wiprecht um Morgengabe, Zugeld und andere anerstorbene Güter aus erster Ehe.\n\nBeide Parteien haben auf den Kg. kompromittiert, der wie folgt entscheidet. [Anna erhält Bargeld, ihre Tochter und die Familie Helmstatt erhalten Schwarzach und Schadeck zurück. Beide Seiten geloben, den Spruch unverbrüchlich einzuhalten und auszuführen.]",
+      "english": "King Ruprecht records that when Bernhard von Helmstatt the Younger, son of the knight Wiprecht von Helmstatt, died, he left his wife Anna von Rosenberg and a child named Ennel. When Anne married a second time, namely Jakob Wolfsteiner, a dispute arose with Wiprecht over her morning gift, marriage portion, and other inherited property from her first marriage. Both parties submitted the matter to the king, who decided as follows: Anne is to receive cash, while her daughter and the Helmstatt family are to receive Schwarzach and Schadeck back. Both sides promise inviolably to observe and execute the award."
+    },
+    {
+      "source": "[Regg. Pfalzgrafen 2] n. 4499",
+      "url": "https://www.regesta-imperii.de/id/1406-08-24_4_0_10_0_0_4504_4499",
+      "german": "Entscheidet in dem streite Weiprechts d. ä. von Helmstat mit seiner schwiegertochter Anna, witwe Reichards d. j. von H., geborenen von Rosenberg, und deren zweiten gatten Jacob Wolfsteiner, wegen Annas wittum, zugelt und morgengabe und anderer ihr von erbes wegen anerstorbener güter. Anna v. Rosenberg erhält von ihrem schwiegervater Wiprecht v. H. A. ä. 3500 fl. bar, welche nach ihrem tode ihren erben 2. ehe verbleiben. Dafür sollen Schwarzach und Schadeck und alle errungenschaften aus Annas 1. Ehe an ihre tochter Anna (Ennel) v. H. und die Hsche. familie fallen. Anna v. R. liefert sämtliche briefe über diese güter an Wiprecht v. H. d. ä. aus. Es siegeln: Kg. Ruprecht, Weiprecht d. ä. v. H., Weiprecht d. j. v. H., Hans v. H., Anna v. Rosenberg, Jacob Wolfsteiner, Swicker von Gundelfingen und Altmann Kemnater.",
+      "english": "He decides the dispute between Wiprecht the Elder von Helmstatt and his daughter-in-law Anna, widow of Reinhard the Younger von Helmstatt and born von Rosenberg, and her second husband Jacob Wolfsteiner, concerning Anna’s widow’s portion, marriage portion, morning gift, and other property inherited from her first marriage. Anna von Rosenberg receives 3,500 florins in cash from her father-in-law Wiprecht the Elder; after her death this is to pass to the heirs of her second marriage. In return, Schwarzach, Schadeck, and all acquisitions from Anna’s first marriage are to pass to her daughter Anna von Helmstatt and the Helmstatt family. Anna delivers all charters concerning these properties to Wiprecht the Elder. Seals are affixed by King Ruprecht, Wiprecht the Elder, Wiprecht the Younger, Hans von Helmstatt, Anna von Rosenberg, Jacob Wolfsteiner, Swicker von Gundelfingen, and Altmann Kemnater."
     }
   ],
   "mention": [
@@ -26,6 +43,12 @@
     },
     {
       "person": "Anna von Rosenberg"
+    },
+    {
+      "person": "Bernhard von Helmstatt",
+      "personTitle": [
+        "der Jüngere"
+      ]
     },
     {
       "person": "Hans von Helmstatt"
@@ -62,6 +85,12 @@
       "personTitle": [
         "Ritter",
         "der Ältere"
+      ]
+    },
+    {
+      "person": "Wiprecht von Helmstatt",
+      "personTitle": [
+        "Ritter"
       ]
     }
   ]

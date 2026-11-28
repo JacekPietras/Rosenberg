@@ -1,23 +1,32 @@
 {
-  "date": "1674-1680",
+  "date": "1674",
   "label": "to review",
   "entries": [
     {
-      "source": "StAAm, Fürstentum Obere Pfalz, Regierung Testamente und Verlassenschaften 14",
+      "source": "StABa, Gutsarchiv Pretzfeld (G 69) 16",
       "url": [
-        "https://www.gda.bayern.de/gvl/document/7c3040c8-63ca-4d0c-9b65-dff58ad18858",
-        "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++4A944F47-1EF1-4ED8-B5AF-83F881B29566&parent_id="
+        "https://www.gda.bayern.de/gvl/document/2defd66e-159d-40d8-b012-808182f3d1dc",
+        "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++2fd27109-3220-41d5-ac93-029e96dc86d5&parent_id="
       ],
-      "german": "Testament des Claudius Schorr von Rheimbs auf dem Holzhammer (Stadt Schnaittenbach, Lkr. Amberg-Sulzbach)\n\nEnthält-/Darin-Vermerke: Darin:  Abschrift des Freiheitsbriefs von Pfalzgraf Rupprecht II. für Friedrich Castner von Rosenberg über den Holzhammer (aigen und Ehmühl, die Holzmühl genannt)",
-      "english": "Will of Claudius Schorr von Rheimbs at Holzhammer (city of Schnaittenbach, Amberg-Sulzbach district).\n\nContents/related documents notes: Includes a copy of the charter of liberties granted by Count Palatine Rupprecht II to Friedrich Castner von Rosenberg concerning Holzhammer (the estate and Ehmühl, called the Holzmühl)."
+      "german": "Lehensbrief. Johann Hartmann [von Rosenberg], Bischof von Würzburg und Herzog\nvon Franken, gewährt Georg Pangratz Stiebar von Buttenheim (Sohn des\nverstorbenen Hans Christoph Stiebar von Buttenheim zu Pretzfeld) zu rechtem\nMannlehen den Zehnten zu Buckenreuth (zu Dorff und zu Feldt). Vgl. Nr. 9 u. 10.\nSiegel des Johann Hartmann, Bischof von Würzburg und Herzog von Franken.\nDatum den fünfften Monatstag Martii Nach Christi unseres lieben herrn und\nSeeligmachers gnadenerweisers Geburth im sechzehen hundert vier und siebenzigsten\nJahre.",
+      "english": "Feudal letter. Johann Hartmann [von Rosenberg], Bishop of Würzburg and Duke of Franconia, grants Georg Pangratz Stiebar von Buttenheim (son of the late Hans Christoph Stiebar von Buttenheim zu Pretzfeld) the tithe at Buckenreuth (in the village and fields) as a proper male fief. See nos. 9 and 10. Seal of Johann Hartmann, Bishop of Würzburg and Duke of Franconia. Dated on the fifth day of March in the year 1674 after the birth of Christ our dear Lord and Savior."
     }
   ],
   "mention": [
     {
-      "place": "amberg"
+      "person": "Bischof Hans Hartmann",
+      "personTitle": [
+        "Bischof zu Würzburg"
+      ]
     },
     {
-      "place": "rosenberg-town"
+      "person": "Hans Christoph Stieber"
+    },
+    {
+      "person": "Hans Hartmann von Rosenberg",
+      "personTitle": [
+        "Bischof zu Würzburg"
+      ]
     }
   ]
 }

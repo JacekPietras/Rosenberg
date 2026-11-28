@@ -1,18 +1,31 @@
 {
   "date": "1357-08-16",
   "place": "Prag",
-  "label": "Czechia",
+  "label": [
+    "Czechia",
+    "to review"
+  ],
+  "research": "Source place descriptions: Prag | Prage",
   "entries": [
     {
       "source": "[RIplus] Regg. Karl IV. n. 3979",
       "url": "https://www.regesta-imperii.de/id/f7ace949-3481-4bdf-8bd2-57b5a34de387",
       "german": "Karl IV. erneuert auf die Bitte genannter Boten der Stadt Siena in einer feierlichen Urkunde das dort schon früher bestandene aber nun in neues Leben gerufene Studium.\n\nZeugen: Ernst, Erzbischof von Prag; Dietrich, Bischof von Minden; Johann, Bischof von Bisignano; Peter, Herzog von Bourbon; Konrad, Herzog von Oels; Heinrich, Herzog von Mecklenburg; Przemislaus, Herzog von Teschen; Burkhard, Burggraf zu Magdeburg, Kammermeister; Albrecht, Graf von Anhalt; Otto, Graf von Fürstenberg; Johann, Graf von Retz; Fencius, Graf von Prato; Wilhelm von Strakonitz; Jodok von Rosenberg; Ulrich von Rosenberg; Rudolf von Wart; Sbinco Hase von Hasenburg; Hasco von Sweretitz, Kammermeister; Heinrich Beyer von Boppard;",
       "english": "At the request of named envoys of the city of Siena, Charles IV renews in a solemn charter the studium that had previously existed there but had now been revived.\n\nWitnesses: Ernst, Erzbischof von Prag; Dietrich, Bischof von Minden; Johann, Bischof von Bisignano; Peter, Herzog von Bourbon; Konrad, Herzog von Oels; Heinrich, Herzog von Mecklenburg; Przemislaus, Herzog von Teschen; Burkhard, Burggraf zu Magdeburg, Kammermeister; Albrecht, Graf von Anhalt; Otto, Graf von Fürstenberg; Johann, Graf von Retz; Fencius, Graf von Prato; Wilhelm von Strakonitz; Jodok von Rosenberg; Ulrich von Rosenberg; Rudolf von Wart; Sbinco Hase von Hasenburg; Hasco von Sweretitz, Kammermeister; Heinrich Beyer von Boppard."
+    },
+    {
+      "source": "RI VIII n. 2685",
+      "url": "https://www.regesta-imperii.de/id/1357-08-16_1_0_8_0_0_3017_2685",
+      "german": "erneuert auf die bitte genannter machtboten der stadt Siena in einer feierlichen urkunde das dort schon früher bestandene aber nun in neues leben gerufene studium. Z.: Arnest erzb. v. Prag, die bischöfe Dietrich v. Minden, Johann v. Olmütz (Blisincensis); die herzoge Peter v. Bourbon, Konrad v. Oels, Heinrich v. Mecklenburg, Przemko v. Teschen; Burchard burggraf v. Magdeburg hofmeister, die grafen Albert v. Anhalt, Otho v. Fürstenberg (?) Johann v. Retz und Fentius v. Prato; die edeln Wilhelm v. Strakonitz, Johann, Dacus (Jodok?) und Ulrich brüder v. Rosenberg, Rudolf v. Wart, Sbinco Hase v. Hasenburg und Hasco v. Sweretitz kaiserliche kammermeister und Heinrich Baier v. Boppard. Mit goldbulle. Lünig Cod. It 1,2465. Ughelli It. sacra 3,563. Pecci Storia del vescovado di Siena 276.\n\nZeugen: Arnest erzb. v. Prag, die bischöfe Dietrich v. Minden, Johann v. Olmütz (Blisincensis); die herzoge Peter v. Bourbon, Konrad v. Oels, Heinrich v. Mecklenburg, Przemko v. Teschen; Burchard burggraf v. Magdeburg hofmeister, die grafen Albert v. Anhalt, Otho v. Fürstenberg (?) Johann v. Retz und Fentius v. Prato; die edeln Wilhelm v. Strakonitz, Johann, Dacus (Jodok?) und Ulrich brüder v. Rosenberg, Rudolf v. Wart, Sbinco Hase v. Hasenburg und Hasco v. Sweretitz kaiserliche kammermeister und Heinrich Baier v. Boppard",
+      "english": "At the request of the named envoys of the city of Siena, [Charles IV] renews in a solemn charter the university (studium) formerly established there, now restored.\n\nWitnesses: Arnest, Archbishop of Prague; Bishops Dietrich of Minden and John of Olomouc; Dukes Peter of Bourbon, Konrad of Oels, Heinrich of Mecklenburg, and Przemko of Teschen; Burchard, Burggraf of Magdeburg and steward; Counts Albert of Anhalt, Otho of Fürstenberg (?), Johann of Retz, and Fentius of Prato; the nobles Wilhelm of Strakonitz; Johann, Dacus (Jodok?), and Ulrich, brothers von Rosenberg; Rudolf of Wart; Sbinco Hase of Hasenburg and Hasco of Sweretitz, imperial chamberlains; and Heinrich Baier of Boppard. With a gold bull."
     }
   ],
   "mention": [
     {
       "place": "rosenberg-town"
+    },
+    {
+      "person": "Rudolf of Wart"
     },
     {
       "person": "Rudolf von Wart"

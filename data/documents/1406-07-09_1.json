@@ -1,6 +1,9 @@
 {
   "date": "1406-07-09",
-  "label": "Mönch",
+  "label": [
+    "Mönch",
+    "to review"
+  ],
   "entries": [
     {
       "source": "Generallandesarchiv Karlsruhe 43 Nr. 3512",
@@ -18,9 +21,27 @@
           "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=3198&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_4%2Folf%2Fbestand_0000003198%2Ftitlaufn_0001748494%2F04_0001748494_0003_4-1748494-3.jpg"
         }
       ]
+    },
+    {
+      "source": [
+        "Regesten der Pfalzgrafen am Rhein, Band II, Nr. 4454",
+        "Or. 1 s. Karlsr. G.L.A. 43/112"
+      ],
+      "url": "https://www.digitale-sammlungen.de/de/view/bsb00009261",
+      "german": "1406 juli 9. Diether Mündie von Rosenberg unn seine gattin Else von Uwerbach bekennen, dass sie die in dem verkaufsbriefe kg. Ruprechts (inseriert) über das dorf Kirchhardt enthaltenen bestimmungen halten wollen und gestatten ihm im falle einer grossen landesschätzung, diese auch von ihren leuten zu Kirchhardt zu nehmen. Diether Münch siegelt.",
+      "english": "1406 July 9. Diether Mönch von Rosenberg and his wife Else von Urbach declare that they will observe the provisions contained in King Ruprecht’s (inserted) deed of sale concerning the village of Kirchardt. They permit him, in the event of a substantial territorial tax assessment, to collect it from their people at Kirchardt as well. Diether Mönch seals the document."
+    },
+    {
+      "source": "[Regg. Pfalzgrafen 2] n. 4454",
+      "url": "https://www.regesta-imperii.de/id/1406-07-09_1_0_10_0_0_4458_4454",
+      "german": "Diether Münche von Rosenberg unn seine gattin Else von Uwerbach bekennen, dass sie die in dem verkaufsbriefe kg. Ruprechts (inseriert) über das dorf Kirchhardt enthaltenen bestimmungen halten wollen und gestatten ihm im falle einer grossen landesschätzung, diese auch von ihren leuten zu Kirchhardt zu nehmen. Diether Münch siegelt.",
+      "english": "Diether Münche von Rosenberg and his wife Else von Uwerbach acknowledge that they will observe the provisions contained in King Ruprecht’s sale instrument for the village of Kirchhardt and permit him, in the event of a major territorial assessment, to collect it from their people at Kirchhardt as well. Diether Münch seals."
     }
   ],
   "mention": [
+    {
+      "person": "Diether Mönch"
+    },
     {
       "person": "Diether Mönch von Rosenberg"
     },
@@ -29,6 +50,9 @@
       "personTitle": [
         "König"
       ]
+    },
+    {
+      "place": "rosenberg-town"
     }
   ]
 }

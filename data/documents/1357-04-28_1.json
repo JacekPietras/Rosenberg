@@ -1,21 +1,37 @@
 {
   "date": "1357-04-28",
   "place": "Donaustauf / bei",
-  "label": "Czechia",
+  "label": [
+    "Czechia",
+    "to review"
+  ],
+  "research": "Source place descriptions: Donaustauf / bei | bi Stouffen uber Tuonouw",
   "entries": [
     {
       "source": "[RIplus] Regg. Karl IV. n. 3901",
       "url": "https://www.regesta-imperii.de/id/a6cd0ca1-a050-4a5d-918d-2237aac69c51",
       "german": "Karl IV. tut den Vierundzwanzig, dem Rat und der Gemeinde von Freiburg im Breisgau die Gnade, daß sie Freiheit und Recht wie Köln haben sollen, befreit sie von fremden Gerichten, erlaubt ihnen Ungeld zu setzen u.s.w. wie 1347 XII 18.\n\nZeugen: Dietrich, Bischof von Minden; Johann, Herzog von Troppau; Przemislaus, Herzog von Teschen; Johann, Graf von Magdeburg (Retz); Albrecht, Graf von Anhalt; Jesco von Wartenberg, Herr zu Wessel, Burggraf zu Nürnberg; Sbinco von Hasenburg; Busco von Wilhartitz, Kammermeister; Heinrich von Neuhaus; Hoyer von Landstein; Lupold von Landstein; Ulrich von Rosenberg; Jesco von Kossow; Boczko von Podiebrad; Jesco von Kosteletz",
       "english": "Charles IV grants the Twenty-Four, the council and the community of Freiburg im Breisgau the favor that they shall have the liberties and rights of Cologne, exempts them from foreign courts, permits them to impose an excise, etc., as on 18 December 1347.\n\nWitnesses: Dietrich, Bishop of Minden; Johann, Duke of Troppau; Przemislaus, Duke of Teschen; Johann, Count of Magdeburg (Retz); Albrecht, Count of Anhalt; Jesco von Wartenberg, Lord of Wessel and Burgrave of Nuremberg; Sbinco von Hasenburg; Busco von Wilhartitz, chamberlain; Heinrich von Neuhaus; Hoyer von Landstein; Leopold von Landstein; Ulrich von Rosenberg; Jesco von Kossow; Boczko von Podiebrad; Jesco von Kosteletz."
+    },
+    {
+      "source": "RI VIII n. 2644",
+      "url": "https://www.regesta-imperii.de/id/1357-04-28_1_0_8_0_0_2971_2644",
+      "german": "(‒) thut den vier und zwanzig, dem rath und der gemeinde von Freiburg in Breisgau die gnade, dass sie freiheit und recht wie Cöln haben sollen, befreit sie von fremden gerichten, erlaubt ihnen ungeld zu setzen u. s. w. wie 1347 dec. 18. Z.: Theodorich bischof v. Minden; die herzoge Johann v. Troppau und Przemko v. Teschen; die grafen Johann v. Magdeburg und Albrecht v. Anhalt; die edeln Jesco v. Wartenberg herr in Wessel burggraf von Prag, Sbinco v. Hasenburg und Busco v. Wilhartitz kaiserliche kammermeister, Heinrich v. Neuhaus, Oger und Lupold brüder v. Landstein, Ulrich v. Rosenberg, Jesco v. Kossow, Boczko v. Podiebrad, Jesco v. Kosteletz. Mit goldbulle. Schreiber 1,454.\n\nZeugen: Theodorich bischof v. Minden; die herzoge Johann v. Troppau und Przemko v. Teschen; die grafen Johann v. Magdeburg und Albrecht v. Anhalt; die edeln Jesco v. Wartenberg herr in Wessel burggraf von Prag, Sbinco v. Hasenburg und Busco v. Wilhartitz kaiserliche kammermeister, Heinrich v. Neuhaus, Oger und Lupold brüder v. Landstein, Ulrich v. Rosenberg, Jesco v. Kossow, Boczko v. Podiebrad, Jesco v. Kosteletz",
+      "english": "[Charles IV] grants the council and community of the twenty-four in Freiburg im Breisgau the privilege that they shall have the liberties and rights of Cologne, exempts them from foreign courts, permits them to levy an indirect tax, and so forth, as on 18 December 1347.\n\nWitnesses: Theodorich, Bishop of Minden; Dukes John of Troppau and Przemko of Teschen; Counts John of Magdeburg and Albrecht of Anhalt; the nobles Jesco of Wartenberg, lord in Wessel and Burggraf of Prague; Sbinco of Hasenburg and Busco of Wilhartitz, imperial chamberlains; Heinrich of Neuhaus; the brothers Oger and Lupold of Landstein; Ulrich von Rosenberg; Jesco of Kossow; Boczko of Podiebrad; and Jesco of Kosteletz. With a gold bull."
     }
   ],
   "mention": [
+    {
+      "person": "Heinrich of Neuhaus"
+    },
     {
       "person": "Heinrich von Neuhaus"
     },
     {
       "person": "Hoyer von Landstein"
+    },
+    {
+      "person": "Leopold of Landstein"
     },
     {
       "person": "Leopold von Landstein"

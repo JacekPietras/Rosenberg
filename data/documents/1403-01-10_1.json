@@ -1,7 +1,11 @@
 {
   "date": "1403-01-10",
   "place": "nrnberg",
-  "label": "Franken",
+  "label": [
+    "Franken",
+    "to review"
+  ],
+  "research": "Merged-record metadata retained: 1403-01-10_2.json has place=\"Nürnberg\"; survivor retains place=\"nrnberg\".",
   "entries": [
     {
       "source": [
@@ -15,6 +19,12 @@
       ],
       "german": "König Rupertus erlaubt dem Cuncze von Rosenberg, Sohn des sel. Ritters Conrad von Rosenberg, weiland Vizthums von Amberg, und dem Conrad von Rosenberg, in ihrem Dorfe Hoenstat bei Rosenberg gelegen, Schultheiss, Schöffen und Gericht zu haben, C.",
       "english": "King Ruprecht permits Kunz von Rosenberg (son of the late Konrad von Rosenberg, Ritter, formerly Vitztum zu Amberg) and Konrad von Rosenberg, to have a reeve, aldermen, and a court in their village of Hohenstatt, situated near Rosenberg, C."
+    },
+    {
+      "source": "[Regg. Pfalzgrafen 2] n. 2722",
+      "url": "https://www.regesta-imperii.de/id/1403-01-10_4_0_10_0_0_2727_2722",
+      "german": "Gestattet, dass Kunz von Rosenberg, sohn Konrads selig von Rosenberg, vitztums zu Amberg, und Conrad von R. sohn Conrads von R. in ihrem dorfe Hohenstadt bei Rosenberg gelegen, ein gericht, schulteiss und schöffen halten dürfen.",
+      "english": "He permits Kunz von Rosenberg, son of the late Konrad von Rosenberg, Vitztum zu Amberg, and Konrad von Rosenberg, son of Konrad von Rosenberg, to hold a court, with a Schultheiß and lay judges, in their village of Hohenstadt near Rosenberg."
     }
   ],
   "facts": [

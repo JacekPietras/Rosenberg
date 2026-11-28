@@ -1,12 +1,22 @@
 {
   "date": "1382-05-20",
-  "label": "Franken",
+  "place": "Heidelberg",
+  "label": [
+    "Franken",
+    "to review"
+  ],
   "entries": [
     {
       "source": "Regesten der Pfalzgrafen am Rhein 1214 - 1508: Karlsr. Coph. 532b,7; 465,40 (woselbst inseriert). Stuttg. Pf. Coph. 40v. Acta Pal. 1,365.",
       "url": "https://archive.org/details/bub_gb_dnQ-AAAAYAAJ/page/n290/mode/1up",
       "german": "Johann graf von Wertheim, vormund der grafen Albrecht, Gorg, Heinrich und Hans von Lewenstein verkauft dem pfalzgrafen die hälfte von der herrschaft Lewenstein um 5000 gulden auf wiederlosung.\n\nMitsiegler: Heinrich graf v. Spanheim, Conrad v. Rosenberg und Eberhard v. Hartheim.",
       "english": "Hans, Graf von Wertheim, guardian of the Counts Albrecht, Georg, Heinrich, and Hans von Lewenstein, sells to the Count Palatine half of the lordship of Lewenstein for 5000 guilders with the right of redemption.\n\nCo-sealers: Heinrich, Count of Sponheim; Konrad von Rosenberg; and Eberhard von Hartheim."
+    },
+    {
+      "source": "RIplus Regg. Pfalzgrafen 1 n. 4450",
+      "url": "https://www.regesta-imperii.de/id/cd697f8a-99f6-4a83-8976-a1515a460460",
+      "german": "Johann graf von Wertheim, vormund der grafen Albrecht, Gorg, Heinrich und Hans von Lewenstein verkauft dem pfalzgrafen die hälfte von der herrschaft Lewenstein um 5000 gulden auf wiederlosung. Mitsiegler: Heinrich graf v. Spanheim, Conrad v. Rosenberg und Eberhard v. Hartheim. Karlsr. Copb. 532b,77. 465,40 (woselbst inseriert). Stuttg. Pf. Copb. 40v. Acta Pal. 1,365.",
+      "english": "Johann, Count of Wertheim and guardian of the counts Albrecht, Gorg, Heinrich, and Hans von Lewenstein, sells the Count Palatine half of the Lordship of Lewenstein for 5,000 florins, redeemable. Co-sealers: Heinrich, Count of Spanheim; Konrad von Rosenberg; and Eberhard von Hartheim. Karlsr. Copb. 532b, 77; 465, 40 (where it is inserted). Stuttg. Pf. Copb. 40v. Acta Pal. 1, 365."
     }
   ],
   "facts": [
@@ -25,6 +35,9 @@
       "personTitle": [
         "Graf von Wertheim"
       ]
+    },
+    {
+      "place": "heidelberg"
     }
   ]
 }

@@ -1,12 +1,24 @@
 {
   "date": "1343-11-12",
-  "label": "Sulzbach",
+  "label": [
+    "Sulzbach",
+    "to review"
+  ],
   "entries": [
     {
       "source": "Regesta Boica 7",
       "url": "https://www.digitale-sammlungen.de/en/view/bsb11443026",
       "german": "Heinrich der Truehsezze von Holnstein verkauft dem Kloster zu Kastl den Hof zu Fran-\nkenhof für lediges Eigen um on zwai fünfzig Pfd. Haller. Bürgen: H. Johann von Mistel-\nbach, H. Dietrich der Spies, Ulrich der Freudenberger zu dem Ruprehtstain, Hermann der\nPraitenstainer, Eberhard der Mistelbeck, Dietrich der Zudenreuter, Friedrich der alt' Vogt von\nRosenberg etc. G. an dem nächsten Tag nach S. Marteins Tag. (c. 7 S.) M. B. XXIV, 388.",
       "english": "Heinrich der Truehsezze von Holnstein sells the farm at Frankenhof to Kastl Abbey as free property for 48 pounds Heller. Sureties include Lord Hans von Mistelbach; Lord Dietrich der Spies; Ulrich der Freudenberger zu dem Ruprehtstain; Herman der Praitenstainer; Eberhard der Mistelbeck; Dietrich der Zudenreuter; and Friedrich von Rosenberg der Alte, Vogt. Given on the day after St. Martin’s Day. With seven seals. Monumenta Boica, volume 24, page 388."
+    },
+    {
+      "source": "StAAm, Fürstentum Obere Pfalz, Kloster Kastl Urkunden 111",
+      "url": [
+        "https://www.gda.bayern.de/gvl/document/b93b25a7-d825-49bf-ae00-c1e85687b7ff",
+        "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++523A5677-BE47-4691-8A7E-C03D86F0ADDB&parent_id="
+      ],
+      "german": "Heinrich Truchsezze von Holnstain verkauft an Abt Herman zu Chastel um 248 Pfund h den Fraenkenhof(1).  Bürgen mit Leistungspflicht zu Amberg: H. Johans von Mistelbach; H. Dietreich der Spies; Ulreich der Freudenberger zu dem Ruprehtstain (Ruprechtsstein B. Sulzbach); Herman der Praitenstainer; Eberhard der Mistelbech; Dietreich der Zudenreuter; Fridereich der alte Vogt von Rosemberch; der ältere Ulreich der Vogt daselbst; Otl der Kürbenreuter; (Kürmreuth BA Abg.) Erhard der Löhel.  Ms: die Bürgen.\n\nEnthält-/Darin-Vermerke: Hinweis:\n(1) Frankenhof B. Sulzbach.",
+      "english": "Heinrich Truchsezze von Holnstain sells the Fraenkenhof to Abbot Herman zu Chastel for 248 pounds of Heller. Sureties bound to perform at Amberg: H. Johans von Mistelbach; H. Dietreich der Spies; Ulreich der Freudenberger zu dem Ruprehtstain (Ruprechtsstein, district of Sulzbach); Herman der Praitenstainer; Eberhard der Mistelbech; Dietreich der Zudenreuter; Fridereich der alte Vogt von Rosemberch; der ältere Ulreich der Vogt there; Otl der Kürbenreuter (Kürmreuth, district of Amberg); and Erhard der Löhel. Manuscript: the sureties.\nContents note: (1) Frankenhof, district of Sulzbach."
     }
   ],
   "facts": [
@@ -56,6 +68,15 @@
     }
   ],
   "mention": [
+    {
+      "place": "amberg"
+    },
+    {
+      "person": "Herman",
+      "personTitle": [
+        "Abt zu Kastl"
+      ]
+    },
     {
       "place": "kastl-oberpfalz"
     }

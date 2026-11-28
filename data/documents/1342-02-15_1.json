@@ -1,5 +1,6 @@
 {
   "date": "1342-02-15",
+  "place": "Aschaffenburg",
   "label": "Franken",
   "entries": [
     {
@@ -7,6 +8,12 @@
       "url": "https://www.digitale-sammlungen.de/en/view/bsb10033769?page=274,275",
       "german": "HEINRICUS III. Archiep. Mogunt. rationes PETRI Plebani in Bischofsheim sui Cellerarii ibidem ratas habet. Nos HEINRICUS Dei gratia sancte Moguntine sedis Archiepiscopus, sacri Imperii per Germaniam Archicancellarius, recognoscimus publice in his scriptis, quod a die sabbati proximo post diem bti Andree Apostoli anni Dni Mill. trecent. quadragesimi usque ad diem date presentium, PETRUS Plebanus in Bischofsheim noster ibidem Cellerarius de omnibus & singulis per eum nostro nomine receptis & distributis, tam in pecunia quam in vino necnon blado, pullis & sepo, ac aliis quibuscunque, sibi circa dictum suum officium incumbentibus, cum EBIRHARDO de ROSINBERG in Durmen & CUNRADO RUDEN in Bischofsheim Advocatis, nec non CUNRADO Spigel Vicario Ecclesie Aschaffinburg. Clerico, HENRICO Beyer & LUDOWICO de Ameneburg Notariis nostris, in Castro nostro Aschaffinburg; videlicet in stuba Notarie, de nostro iussu & mandato speciali, iustam & legitimam fecit computationem, & quod facta computatione & defalcatione distributorum omnium ad recepta, secundum computationem & scripturas suas, ultimo etiam suo recessu incluso, Idem Cellerarius remanet nobis, primo, in pecunia viginti unum solidos hal. Item in tritico, quadraginta octo cum dimidio maldra. Item in siligine, centum quadraginta duo cum dimidio maldra. Item in avena, triginta duo maldra. Item in spelta sex maldra. Item in Pisis dimidium maldrum. Item in vino, viginti sex carratas, unam amam. Item decem & octo pullos. Item in sepe triginta duo talenta, obligatus. Actum & Datum Aschaffenburg in stuba Notarie, presentibus personis antedictis, feria sexta proxima ante diem Kathedre bti Petri Apostoli, M. CCC. XLII.",
       "english": "HEINRICH III, Archbishop of Mainz, ratifies the accounts of PETRUS, parish priest in Bischofsheim, his cellarer in the same place. We, HEINRICH, by the grace of God Archbishop of the holy see of Mainz, Archchancellor of the Holy Empire through Germany, publicly acknowledge in these writings that from the Saturday next after the day of the blessed Apostle Andrew in the year of the Lord 1340 until the day of the date of these presents, PETRUS, parish priest in Bischofsheim, our cellarer in the same place, has made a just and legitimate accounting of all and sundry things received and distributed by him in our name—as much in money as in wine and also grain, chickens and tallow, and in any other things incumbent upon him regarding his said office. This accounting was made with Eberhard von Rosenberg in Dürn and Konrad RUDE in Bischofsheim, Advocates, and also Konrad Spigel, Vicar of the Church of Aschaffenburg, Cleric, [and] HENRICUS Beyer & LUDOWICO de Ameneburg, our Notaries, in our Castle of Aschaffenburg, namely in the Notary's chamber, by our special order and mandate. And that, this accounting having been made and with the deduction of all distributions from the receipts, according to his accounting and his writings, with his final receipt also included, the same Cellarer remains obligated to us for the following:     firstly, in money: twenty-one Hallensian shillings.     Item in wheat: forty-eight and a half maldra.     Item in rye: one hundred forty-two and a half maldra.     Item in oats: thirty-two maldra.     Item in spelt: six maldra.     Item in peas: half a maldrum.     Item in wine: twenty-six carratas, one ama.     Item: ten and eight chickens.     Item in tallow: thirty-two talenta. Done and Dated at Aschaffenburg in the Notary's chamber, in the presence of the aforementioned persons, on the Friday next before the day of the Chair of the blessed Apostle Peter, 1342."
+    },
+    {
+      "source": "RIplus Regg. EB Mainz 1,2 n. 4776",
+      "url": "https://www.regesta-imperii.de/id/d7188e8d-e58a-4ad6-b018-94ca577d8dfe",
+      "german": "Erzbischof Heinrich bekundet, daß der Pleban und Kellerer Peter in Bischofsheim über alle Einnahmen und Ausgaben seines Amtes in der Zeit vom 2. Dez. 1340 (sabbato post Andree) bis zum 17. Febr. 1342 (dominicam Invocavit) mit den Vögten Ebirhart von Rosenberg (-sin-) in Dürn (Durnen) und Cunrad Rüdt (Ruden) in Bischofsheim (-fis-), dem Kleriker Cunrad Spigel, Vikar der Aschaffenburger Kirche, und den erzb. Notaren Heinrich Beyer und Ludwig von Amöneburg abgerechnet hat, und daß Peter nach Berücksichtigung des letzten Abschlusses dem Erzbischof schuldig bleibt: an Geld 21 Schilling Heller, an Weizen 48 1/2 Mltr. an Korn 142 1/2 Mltr. an Hafer 32 Mltr. an Spelt 6 Mltr. an Erbsen 1/2} Mltr. an Wein 26 Fuder 1 Ohm (ama), an Hühnern 18 Stück, an Talg (sepo) 32 Talente.",
+      "english": "Archbishop Heinrich declares that the priest and cellarer Peter at Bischofsheim has accounted for all income and expenses of his office during the period from December 2, 1340 (Saturday after Andrew) to February 17, 1342 (Dominican Invocavit) with the vogts Eberhard von Rosenberg (-sin-) in Dürn and Cunrad Rüdt (Ruden) in Bischofsheim (-fis-), the cleric Conrad Spigel, vicar of the Aschaffenburg church, and the archiepiscopal notaries Heinrich Beyer and Ludwig of Amöneburg, and that Peter, after considering the final settlement, still owes the archbishop: in money 21 shillings Heller, in wheat 48½ malter, in grain 142½ malter, in barley 32 malter, in spelt 6 malter, in peas ½ malter, in wine 26 fuder 1 ohm (ama), in chickens 18 pieces, in tallow (sepo) 32 talents."
     }
   ],
   "facts": [
@@ -17,6 +24,14 @@
       ],
       "type": "generic",
       "content": "was present during the accounting of the archiepiscopal cellarer at Aschaffenburg."
+    },
+    {
+      "person": "vogt_zu_Durn",
+      "personTitle": [
+        "Vogt zu Dürn"
+      ],
+      "type": "generic",
+      "content": "received the accounts of Peter, cellarer at Bischofsheim, with Konrad Rüdt and other officials."
     }
   ],
   "mention": [
@@ -28,6 +43,9 @@
       "personTitle": [
         "Erzbischof zu Mainz"
       ]
+    },
+    {
+      "person": "Konrad Rüd"
     },
     {
       "person": "Konrad Rüd in Bischofsheim"

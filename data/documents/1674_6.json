@@ -1,20 +1,23 @@
 {
-  "date": "1674",
+  "date": "1674-1680",
   "label": "to review",
   "entries": [
     {
-      "source": "HStAD, B 8, 6/214",
-      "url": "https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=3644396",
-      "german": "Bischof Johann Hartmann v. (Rosenbach) zu Würzburg: Verkauf von Gütern zu. Stammheim, Lindheim, Altenstadt, Enzheim, Düdelsheim, Ober-Mörlen, Friedberg und Berstadt von Todes wegen an Wilhelm Ludwig v. Stauff zu Kaystadt\n\nFormalbeschreibung: Abschr.\n\n(Vor-) Provenienzen: v. Rosenbach",
-      "english": "Bishop Johann Hartmann v. (Rosenbach) of Würzburg: sale, by reason of death, of properties at Stammheim, Lindheim, Altenstadt, Enzheim, Düdelsheim, Ober-Mörlen, Friedberg, and Berstadt to Wilhelm Ludwig v. Stauff of Kaystadt.\n\nFormal description: Copy.\n\n(Previous) provenance: v. Rosenbach."
+      "source": "StAAm, Fürstentum Obere Pfalz, Regierung Testamente und Verlassenschaften 14",
+      "url": [
+        "https://www.gda.bayern.de/gvl/document/7c3040c8-63ca-4d0c-9b65-dff58ad18858",
+        "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++4A944F47-1EF1-4ED8-B5AF-83F881B29566&parent_id="
+      ],
+      "german": "Testament des Claudius Schorr von Rheimbs auf dem Holzhammer (Stadt Schnaittenbach, Lkr. Amberg-Sulzbach)\n\nEnthält-/Darin-Vermerke: Darin:  Abschrift des Freiheitsbriefs von Pfalzgraf Rupprecht II. für Friedrich Castner von Rosenberg über den Holzhammer (aigen und Ehmühl, die Holzmühl genannt)",
+      "english": "Will of Claudius Schorr von Rheimbs at Holzhammer (city of Schnaittenbach, Amberg-Sulzbach district).\n\nContents/related documents notes: Includes a copy of the charter of liberties granted by Count Palatine Rupprecht II to Friedrich Castner von Rosenberg concerning Holzhammer (the estate and Ehmühl, called the Holzmühl)."
     }
   ],
   "mention": [
     {
-      "place": "rosenberg-town"
+      "place": "amberg"
     },
     {
-      "place": "wurzburg"
+      "place": "rosenberg-town"
     }
   ]
 }

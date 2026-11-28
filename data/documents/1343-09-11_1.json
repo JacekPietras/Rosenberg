@@ -1,5 +1,6 @@
 {
   "date": "1343-09-11",
+  "place": "Heidelberg",
   "label": "Franken",
   "entries": [
     {
@@ -13,6 +14,12 @@
       ],
       "german": "Hermann, Eberhard von Rosenbergs sohn, verschreibt sich Ruprecht d. ä. und Ruprecht d. j. mit seinem hause Mauer.",
       "english": "Hermann, son of Eberhard von Rosenberg, pledges himself, with his house [at] Mauer, to Ruprecht der Ältere and Ruprecht der Jüngere."
+    },
+    {
+      "source": "RIplus Regg. Pfalzgrafen 1 n. 2495",
+      "url": "https://www.regesta-imperii.de/id/b43abfc9-f175-4184-8b30-4e1592f03d09",
+      "german": "(Heidelberg) Hermann, Eberhard von Rosenbergs sohn, verschreibt sich Ruprecht d. ä. und Ruprecht d. j. mit seinem hause Mauer. Karlsr. Copb. 525a,4.",
+      "english": "(Heidelberg) Hermann, son of Eberhard von Rosenberg, obligates himself to Rupert the Elder and Rupert the Younger with his house in Mauer. Karlsruhe Copy Book 525a,4."
     }
   ],
   "facts": [
@@ -25,6 +32,21 @@
       "person": "Herman von Rosenberg",
       "type": "generic",
       "content": "pledged himself and his house at Mauer to Ruprecht der Ältere and Ruprecht der Jüngere."
+    },
+    {
+      "person": "Eberhard von Rosenberg",
+      "type": "parent",
+      "of": "Herman von Rosenberg"
+    },
+    {
+      "person": "Herman von Rosenberg",
+      "type": "generic",
+      "content": "bound himself to Ruprecht der Ältere and Ruprecht der Jüngere with his house Mauer."
+    }
+  ],
+  "mention": [
+    {
+      "place": "heidelberg"
     }
   ]
 }

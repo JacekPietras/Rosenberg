@@ -1,7 +1,10 @@
 {
   "date": "1406-09-30",
   "place": "Heidelberg",
-  "label": "Mönch",
+  "label": [
+    "Mönch",
+    "to review"
+  ],
   "entries": [
     {
       "source": [
@@ -12,6 +15,12 @@
       "url": "https://www.digitale-sammlungen.de/de/view/bsb00009261",
       "german": "1406 sept. 30 Heidelberg. Kg. Ruprecht und seine söhne, pfgr. Ludwig, Hans, Stephan und Otto, bekennen au hzg;. Friedrich von Österreich, ihren sohn bezw. Schwager 40 000 fl. zugelt zu seiner gattin pfgr. Eiisabet zu schulden. 20 000 fl. sollen am 23. äpril 1407 und ebensoviel am 23. april 1408 zu Wiltperg oder Wyle gezahlt werden. Als bürgen stellen sie: Johann, erzbi. von Riga, bggr. Friedrich von Nürnberg, bi. Raban zu Speyer, cantzier, gr. -Friedrich von -Öfctingen, hofmeister, gr. Wilhelm von Eberstein, Engelhart herr zu Wynsperg, hofrichter, Schenk Hans herrwon Erpach, Schenk Eberhart d. a. herr zu Erpach, Conrad herr zu Winsperg, Hans vom Hirtzhorn, Johan Remerer, den man nennet von Talburg, Dyether von Gemyngen, Hermann von Rodenstein, Sifrid vom Stein, Eberhard vom Hirßhorn, Swartz Reinhard von Sickingen, landvogt im Eisass, Wyprecht von Helmstat d. j., vogt zu Bretheim, Ulrich Landschade, bggr. zu Alzey, Tham Knebel, Schultheiß zu Oppenheim, Hans von Heimstatt, Hans von Erlikheim, Anthis von Monfurd, Eberhard von Mentzingen, Rafan von Mentzingen, Hamnan von Sickingen, Guntz Münich von Rosenberg, Contz Landschade von Steinach, Rafan von Helmstat, zu Bonfeit gesessen, Eberhard Gabel, Rüprecht Moniche, Reinhard von Remchingen, Henne Werberg, vogt zu Germersheim, Gerliart von Talheim d. j., Eberhart von Nyperg, Bertholt yom Nuwen huse, Sifrit von Venyngen, Symon von Talheim, hushofmeister, Ha..s von Riechen, den man nennet Marschalk, Hanman, Schultheiß von Winheim, und Heinrich von der Huben.",
       "english": "1406 September 30, Heidelberg. King Ruprecht and his sons, Count Palatine Ludwig, Hans, Stephan, and Otto, acknowledge that they owe Duke Friedrich of Austria, their son-in-law or brother-in-law, 40,000 florins as a marriage portion for his wife, Countess Palatine Elisabeth. Half is to be paid on 23 April 1407 and the other half on 23 April 1408 at Wiltperg or Wyle. They provide as guarantors: Johann, Archbishop of Riga; Friedrich von Nürnberg, Burggraf; Raban zu Speyer, Bischof, Chancellor; Count Friedrich of Oettingen, Hofmeister; Count Wilhelm of Eberstein; Engelhard von Weinsberg, Hofrichter; Hans Schenk von Erbach; Eberhart Schenk von Erbach der Ältere; Konrad von Weinsberg; Hans vom Hirschhorn; Johan Remerer, called von Talburg; Dyether von Gemmingen; Herman von Rodenstein; Sifrid vom Stein; Eberhard vom Hirschhorn; Swartz Reinhard von Sickingen, Landvogt in Alsace; Wiprecht von Helmstatt der Jüngere, Vogt zu Bretten; Ulrich Landschad, Burggraf zu Alzey; Tham Knebel, Schultheiß zu Oppenheim; Hans von Helmstatt; Hans von Erligheim; Anthis von Monfurd; Eberhard and Rafan von Mentzingen; Hamnan von Sickingen; Guntz Münich von Rosenberg; Contz Landschad von Steinach; Raban von Helmstatt, resident at Bonfeld; Eberhard Gabel; Rüprecht Moniche; Reinhard von Remchingen; Henne Werberg, Vogt zu Germersheim; Gerliart von Talheim der Jüngere; Eberhard von Neipperg; Bertholt vom Nuwen huse; Sifrit von Venningen; Seman von Talheim, court master; Hans von Riechen, called Marschalk; Hanman, Schultheiß von Weinheim; and Heinrich von der Huben."
+    },
+    {
+      "source": "[Regg. Pfalzgrafen 2] n. 4533",
+      "url": "https://www.regesta-imperii.de/id/1406-09-30_1_0_10_0_0_4538_4533",
+      "german": "Kg. Ruprecht und seine söhne, pfgr. Ludwig, Hans, Stephan und Otto, bekennen an hzg. Friedrich von Österreich, ihren sohn bezw. schwager 40000 fl. zugelt zu seiner gattin pfgr. Elisabet zuschulden. 20000 fl. sollen am 23. april 1407 und ebensoviel am 23. april 1408 zu Wiltperg oder Wyle gezahlt werden. Als bürgen stellen sie: Johann, erzbi. von Riga, bggr. Friedrich von Nürnberg, bi. Raban von Speyer, cantzler, gr. Friedrich von Öttingen, hofmeister, gr. Wilhelm von Eberstein, Engelharb herr zu Wynsperg, hofrichter, Schenk Hans herr von Erpach, Schenk Eberhart d. a. herr zu Erpach, Conrad herr zu Winsperg, Hans vom Hirtzhorn, Johan Kemerer, den man nennet von Talburg, Dyether von Gemyngen, Hermann von Rodenstein, Sifrid vom Stein, Eberhard vom Hirßhorn, Swartz Reinhard von Sickingen, landvogt im Elsass, Wyprecht von Helmstat d. j., vogt zu Bretheim, Ulrich Landschade, bggr. zu Alzey, Tham Knebel, schultheiß zu Oppenheim; Hans von Helmstatt, Hans von Erlikheim, Anthis von Monfurd, Eberhard von Mentzingen, Rafan von Mentzingen, Hanman von Sickingen, Cuntz Münich von Rosenberg, Contz Landschade von Steinach, Rafan von Helmstat, zu Bonfelt gesessen, Eberhard Gabel, Ruprecht Moniche, Reinhard von Remchingen, Henne Werberg, vogt zu Germersheim, Gerhart von Talheim d. j., Eberhart von Nyperg, Bertholt vom Nuwen huse, Sifrit von Venyngen, Symon von Talheim, hushofmeister, Hans von Riechen, den man nennet Marschalk, Hanman, schultheiss von Winheim, und Heinrich von der Huben.",
+      "english": "König Ruprecht and his sons, Pfalzgraf Ludwig, Hans, Stephan, and Otto, acknowledge that they owe Friedrich, Herzog zu Österreich, their son or brother-in-law, 40,000 florins as the marriage portion of his wife, Pfalzgräfin Elisabeth. They are to pay 20,000 florins on 23 April 1407 and the same amount on 23 April 1408 at Wiltperg or Wyle. Their guarantors are Johann, Erzbischof zu Riga; Friedrich, Burggraf zu Nürnberg; Raban, Bischof zu Speyer, Kanzler; Friedrich von Öttingen, Graf, Hofmeister; Wilhelm von Eberstein, Graf; Engelhard, Herr zu Weinsberg, Hofrichter; Schenk Hans von Erbach, Herr; Schenk Eberhard von Erbach der Ältere, Herr; Conrad, Herr zu Weinsberg; Hans vom Hirtzhorn; Johan Kemerer called von Talburg; Dyether von Gemyngen; Herman von Rodenstein; Sifrid vom Stein; Eberhard vom Hirßhorn; Swartz Reinhard von Sickingen, Landvogt im Elsass; Wiprecht von Helmstatt der Jüngere, Vogt zu Bretheim; Ulrich Landschade, Burggraf zu Alzey; Tham Knebel, Schultheiß zu Oppenheim; Hans von Helmstatt; Hans von Erligheim; Anthis von Monfurd; Eberhard and Rafan von Mentzingen; Hanman von Sickingen; Cuntz Münich von Rosenberg; Contz Landschade von Steinach; Raban von Helmstatt, zu Bonfeld gesessen; Eberhard Gabel; Ruprecht Moniche; Reinhard von Remchingen; Henne Werberg, Vogt zu Germersheim; Gerhart von Talheim der Jüngere; Eberhard von Neipperg; Bertholt vom Nuwen Huse; Sifrit von Venyngen; Seman von Talheim, Hofmeister; Hans von Riechen called Marschalk; Hanman, Schultheiß zu Winheim; and Heinrich von der Huben."
     }
   ],
   "mention": [
@@ -31,10 +40,22 @@
       "person": "Eberhard vom Hirschhorn"
     },
     {
+      "person": "Eberhard von Erbach",
+      "personTitle": [
+        "der Ältere"
+      ]
+    },
+    {
       "person": "Eberhard von Neipperg"
     },
     {
       "person": "Engelhard von Weinsberg"
+    },
+    {
+      "person": "Friedrich",
+      "personTitle": [
+        "Burggraf zu Nürnberg"
+      ]
     },
     {
       "person": "Friedrich von Nürnberg",
@@ -50,6 +71,9 @@
     },
     {
       "person": "Hans vom Hirschhorn"
+    },
+    {
+      "person": "Hans von Erbach"
     },
     {
       "person": "Hans von Erligheim"
@@ -100,6 +124,16 @@
       "person": "Ulrich Landschad",
       "personTitle": [
         "Burggraf zu Alzey"
+      ]
+    },
+    {
+      "place": "weinsberg"
+    },
+    {
+      "person": "Wiprecht von Helmstatt",
+      "personTitle": [
+        "Vogt zu Bretheim",
+        "der Jüngere"
       ]
     },
     {

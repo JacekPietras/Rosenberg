@@ -1,6 +1,9 @@
 {
   "date": "1535-05-24",
-  "label": "Franken",
+  "label": [
+    "Franken",
+    "to review"
+  ],
   "entries": [
     {
       "source": [
@@ -12,6 +15,20 @@
       ],
       "german": "Hans Kressen und Bonifacius von Heidelberg, Zimmermann, beide aus Riedenheim und Besitzer des dortigen dem Deutschen Orden lehenbaren „Waldenberger Hof“ schließen einen Vertrag bezüglich des Baus einer weiteren Hofstatt auf dem Gelände und des in bestimmten Fällen dem Orden zu entrichtenden Handlohns. - SBZ1: Heinrich Marschall von Pappenheim, Komtur zu Mergentheim; SBZ2: Konrad von Rosenberg",
       "english": "Hans Kressen and Bonifacius von Heidelberg, a carpenter, both from Riedenheim and owners of the Waldenberger Hof there, a fief of the Teutonic Order, made an agreement concerning the construction of an additional farmstead on the property and the hand payment owed to the Order in certain cases. Witness/sealers: Heinrich Marschall von Pappenheim, Commander at Mergentheim, and Konrad von Rosenberg."
+    },
+    {
+      "source": [
+        "StAN, Ritterorden, Urkunden 10151/2",
+        "StAN, Ritterorden, Urkunden 10151/1"
+      ],
+      "url": [
+        "https://www.gda.bayern.de/gvl/document/9ed82d48-c445-4196-adb0-b9129d98aae9",
+        "https://www.gda.bayern.de/gvl/document/8a25e98d-9866-462e-b564-b321bed7078a",
+        "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++DD48DB62-2547-43EE-BD66-BA97A77281F0&parent_id=",
+        "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++D941F5B5-D393-4864-AA0A-172B719108CB&parent_id="
+      ],
+      "german": "Hans Kressen und Bonifacius von Heidelberg, Zimmermann, beide aus Riedenheim und Besitzer des dortigen dem Deutschen Orden lehenbaren \"Waldenberger Hof\" schließen einen Vertrag bezüglich des Baus einer weiteren Hofstatt auf dem Gelände und des in bestimmten Fällen dem Orden zu entrichtenden Handlohns. - SBZ1: Heinrich Marschall von Pappenheim, Komtur zu Mergentheim; SBZ2: Konrad von Rosenberg\n\nBesiegelung/Beglaubigung: Siegel, anhängend",
+      "english": "Hans Kressen and Bonifacius von Heidelberg, carpenter, both from Riedenheim and owners of the Teutonic Order’s fief ‘Waldenberger Hof’ there, conclude an agreement concerning the construction of an additional farmstead on the site and the hand-payment owed to the Order in certain cases. — First witness: Heinrich Marschall von Pappenheim, Komtur zu Mergentheim; second witness: Konrad von Rosenberg.\n\nAuthentication: attached seal."
     }
   ],
   "facts": [

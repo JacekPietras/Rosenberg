@@ -1,23 +1,15 @@
 {
-  "date": "1687",
+  "date": "1687-1749",
   "label": "to review",
   "entries": [
     {
-      "source": "Staatsarchiv Ludwigsburg B 375 L Bü 382",
-      "url": "https://www.landesarchiv-bw.de/plink/?f=2-1874612",
-      "german": "Ableben des Domdekans von Rosenbach, comburgischer Kapitular, zu Würzburg\n\nLaufzeit: 1687\n\nUmfang: 1 Bü",
-      "english": "Death of the cathedral dean von Rosenbach, a canon of Comburg, in Würzburg\n\nDate range: 1687\n\nExtent: 1 file"
-    }
-  ],
-  "mention": [
-    {
-      "place": "comburg-stiftskirche"
-    },
-    {
-      "place": "rosenberg-town"
-    },
-    {
-      "place": "wurzburg"
+      "source": "StAWü, Geistliche Sachen 1019",
+      "url": [
+        "https://www.gda.bayern.de/gvl/document/37ee5457-d38f-41e3-9fc8-068304b79030",
+        "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++6FFBC523-BEBE-49F9-9922-F91E52E95387&parent_id="
+      ],
+      "german": "Besoldung des katholischen Pfarrers zu Thundof, insbesondere dessen Bezug an Wein und Korn aus dem Kloster Wechterswinkel\n\nEnthält-/Darin-Vermerke: Darin: Extrakt aus der Thundorfer Pfarrgründungsurkunde (1687)",
+      "english": "Remuneration of the Catholic parish priest at Thundorf, especially his allotment of wine and grain from Wechterswinkel Abbey.\n\nIncluded: extract from the Thundorf parish foundation charter (1687)."
     }
   ]
 }

@@ -1,35 +1,41 @@
 {
   "date": "1413-10-16",
-  "label": "Franken",
+  "label": "to review",
   "entries": [
     {
-      "source": "76",
-      "url": "https://www.monasterium.net/mom/DE-StAN/hlgeistspital/76/charter",
-      "german": "Ritter Hans von Rosenberg, Schultheiß und die Schöffen der Stadt Nürnberg beurkunden auf Zeugnis des Eckhart Neydung und Cristan Coler, daß Eberhart Eck, Bürger zu Nürnberg dem Neuen Spital daselbst (Pfleger: Herdegen Valczner) seinen der Herrschaft zu Prawneck lehenbaren selben Zehnten zu Heroldsberg (dem genannten Spital) zur Abhaltung von Seelmessen vermacht.",
-      "english": "Knight Hans von Rosenberg, Schultheiß (magistrate), and the aldermen of the city of Nürnberg certify on the testimony of Eckhart Neydung and Cristan Coler that Eberhart Eck, citizen of Nürnberg, has bequeathed to the New Hospital there (Steward: Herdegen Valczner) his tithe at Heroldsberg, which is a fief of the lordship of Prawneck, for the holding of memorial masses.",
+      "source": [
+        "StAN, Reichsstadt Nürnberg, Heilig-Geist-Spital, Urkunden 77"
+      ],
+      "url": [
+        "https://www.monasterium.net/mom/DE-StAN/hlgeistspital/77/charter",
+        "https://www.gda.bayern.de/gvl/document/c7eb4796-de63-4e8e-ae76-3b42faa3c904",
+        "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++19614B0D-E9BD-4A20-8D54-B7C51094B3D9&parent_id="
+      ],
+      "german": "Ritter Hans von Rosemberg, Schultheiß und die Schöffen der Stadt Nürnberg beurkunden auf Zeugnis des Eckhart Neydung und Cristan Coler, daß Eberhart Eck, Bürger zu Nürnberg den Siechen des Neuen Spitals zu Nürnberg (Pfleger: Herdegen Valczner) den halben Zehnten, den er aus Heroldsberg bezieht, als Seelgeräte vermacht hat. Der zehent ist der Herrschaft Prawneck lehenbar.",
+      "english": "Hans von Rosenberg, Ritter, the mayor, and the aldermen of the city of Nürnberg certify, on the testimony of Eckhart Neydung and Cristan Coler, that Eberhart Eck, citizen of Nürnberg, bequeathed to the sick of the New Hospital in Nürnberg (administrator: Herdegen Valczner) half of the tithe he receives from Heroldsberg as a memorial gift for his soul. The tithe is held as a fief from the lordship of Prawneck.",
       "img": [
         {
-          "src": "https://images.monasterium.net/pics/DE-StANuernberg/hl-geist-spital/de_sta-nuernberg_hl-geist-spital-uk_0076-1413-oktober-16__9688fac3-2a95-4082-9213-8025899b518b_r.JPG"
+          "src": "https://images.monasterium.net/pics/DE-StANuernberg/hl-geist-spital/de_sta-nuernberg_hl-geist-spital-uk_0077-1413-oktober-16__c7eb4796-de63-4e8e-ae76-3b42faa3c904_r.JPG"
         },
         {
-          "src": "https://images.monasterium.net/pics/DE-StANuernberg/hl-geist-spital/de_sta-nuernberg_hl-geist-spital-uk_0076-1413-oktober-16__9688fac3-2a95-4082-9213-8025899b518b_v.JPG",
-          "deleted": true
+          "src": "https://images.monasterium.net/pics/DE-StANuernberg/hl-geist-spital/de_sta-nuernberg_hl-geist-spital-uk_0077-1413-oktober-16__c7eb4796-de63-4e8e-ae76-3b42faa3c904_v.JPG"
+        },
+        {
+          "src": "https://www.gda.bayern.de/digitalisat/iiif/c7eb4796-de63-4e8e-ae76-3b42faa3c904/1/full/max/0/default.jpg"
+        },
+        {
+          "src": "https://www.gda.bayern.de/digitalisat/iiif/c7eb4796-de63-4e8e-ae76-3b42faa3c904/2/full/max/0/default.jpg"
         }
       ]
     }
   ],
-  "facts": [
+  "mention": [
     {
       "person": "Hans von Rosenberg",
       "personTitle": [
-        "Ritter",
-        "Schultheiß zu Nürnberg"
-      ],
-      "type": "generic",
-      "content": "recorded with the Nürnberg aldermen Eberhard Eck’s bequest of his tithe at Heroldsberg to the New Hospital."
-    }
-  ],
-  "mention": [
+        "Ritter"
+      ]
+    },
     {
       "place": "nuremberg"
     }

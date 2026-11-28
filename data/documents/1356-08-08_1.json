@@ -1,13 +1,23 @@
 {
   "date": "1356-08-08",
   "place": "Prag",
-  "label": "Czechia",
+  "label": [
+    "Czechia",
+    "to review"
+  ],
+  "research": "Source place descriptions: Prag | Prage",
   "entries": [
     {
       "source": "[RIplus] Regg. Karl IV. n. 3621",
       "url": "https://www.regesta-imperii.de/id/ef7860e6-6ce9-45f8-94c3-29995534c9dc",
       "german": "Karl IV. bestätigt als König von Böhmen die inserierte Urkunde des Prager Bürgers Henslin Meinhard von 1356 VIII 1, wodurch derselbe dem Bischof Mathias von Trebigne seine Güter in Swol usw. verkauft, unter Hinweis auf einen mit dem Kloster Königssaal vorgenommenen Gütertausch in Landsberg.\n\nZeugen: Johann, Bischof von Olmütz; Dietrich, Bischof von Minden; Czenko von Leipa, oberster Kämmerer des Königreichs Böhmen; Peter von Rosenberg; Jodok von Rosenberg; Ulrich von Rosenberg; Andreas von Duba; Heinrich von Neuhaus",
       "english": "As King of Bohemia, Charles IV confirms the inserted charter of the Prague burgher Henslin Meinhard dated 1 August 1356, by which Meinhard sells his estates in Swol and elsewhere to Bishop Mathias of Trebigne, referring to an exchange of estates made with the monastery of Königssaal at Landsberg.\n\nWitnesses: Johann, Bishop of Olomouc; Dietrich, Bishop of Minden; Czenko von Leipa, chief chamberlain of the Kingdom of Bohemia; Peter von Rosenberg; Jodok von Rosenberg; Ulrich von Rosenberg; Andreas von Duba; Heinrich von Neuhaus."
+    },
+    {
+      "source": "RI VIII n. 2491",
+      "url": "https://www.regesta-imperii.de/id/1356-08-08_1_0_8_0_0_2798_2491",
+      "german": "bestätigt die inserirte urk. des Prager bürgers Henslin Meinhard d. d. 1356 aug. 1, wodurch derselbe dem bischof Mathias von Trebigne seine güter in Swol u. s. w. verkauft. Z.: die bischöfe Johann v. Olmütz, Theodorich von Minden; die edeln Czenko v. Lipa oberstkämmerer von Böhmen, Peter, Jodok und Ulrich v. Rosenberg u. s. w. Or. im k. k. g. archiv.\n\nZeugen: die bischöfe Johann v. Olmütz, Theodorich von Minden; die edeln Czenko v. Lipa oberstkämmerer von Böhmen, Peter, Jodok und Ulrich v. Rosenberg u. s. w.",
+      "english": "[Charles IV] confirms the inserted charter of the Prague burgher Henslin Meinhard, dated 1 August 1356, by which he sold his properties in Swol and elsewhere to Bishop Mathias of Trebigne.\n\nWitnesses: Bishops John of Olomouc and Theodorich of Minden; the nobles Czenko of Lipa, chief chamberlain of Bohemia, and Peter, Jodok, and Ulrich von Rosenberg, and others. Original in the Imperial and Royal General Archives."
     }
   ],
   "mention": [
