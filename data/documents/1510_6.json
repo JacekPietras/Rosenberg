@@ -3,18 +3,25 @@
   "label": "to review",
   "entries": [
     {
-      "source": "Staatsarchiv Ludwigsburg JL 425 Bd 5 Qu. 93",
-      "url": "https://www.landesarchiv-bw.de/plink/?f=2-754107",
-      "german": "Bitte Ludwigs [V.] Pfalzgraf bei Rhein, Kurfürst, an DM Dietrich von Cleen, den Unterschleif derer von Rosenberg zu Boxberg (zw Bocksberg vertriben) in seinem Gebiet, besonders auf dem Odenwald, zu Mgh und Gundelsheim zu verbieten, 1523 Juli 17.\n\nLaufzeit: 1510-1526",
-      "english": "Request by Ludwig V, Elector Palatine by the Rhine, to Grand Master Dietrich von Cleen to prohibit the von Rosenbergs of Boxberg (driven out of Boxberg) from taking refuge in his territory, especially in the Odenwald, at Mergentheim, and at Gundelsheim, 17 July 1523.\n\nDate range: 1510–1526"
+      "source": "Staatsarchiv Ludwigsburg JL 425 Bd 5 Qu. 94",
+      "url": "https://www.landesarchiv-bw.de/plink/?f=2-754108",
+      "german": "Verkauf von Gülten und Zinsen zu Rengershausen, Dörzbach und Laibach an DM Dietrich von Cleen und das Amt Neuhaus durch Hans [X.] von Rosenberg, Ritter, Amtmann zu Röttingen, und seine Ehefrau Richenza (Reytza) von Adelsheim, 1523 Juni 8 [Regest].\n\nLaufzeit: 1510-1526",
+      "english": "Sale of rents and dues at Rengershausen, Dörzbach, and Laibach to Dietrich von Cleen, Deutschmeister and the Neuhaus office by Hans [X.] von Rosenberg, Ritter, Amtmann zu Röttingen, and his wife Richenza von Adelsheim, 8 June 1523 [abstract].\n\nPeriod: 1510–1526"
     }
   ],
   "mention": [
     {
-      "place": "boxberg"
+      "place": "adelsheim"
     },
     {
-      "place": "rosenberg-town"
+      "person": "Hans von Rosenberg",
+      "personTitle": [
+        "Amtmann zu Röttingen",
+        "Ritter"
+      ]
+    },
+    {
+      "place": "neuhaus"
     }
   ]
 }

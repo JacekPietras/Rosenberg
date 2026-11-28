@@ -1,27 +1,65 @@
 {
   "date": "1437",
-  "place": "Prag (Prage)",
   "label": "to review",
   "entries": [
     {
-      "source": "RI XI Neubearb., 3 n. 248",
-      "url": "https://www.regesta-imperii.de/id/e959b318-55ef-4244-ad80-0a8c4ca837d1",
-      "german": "K. S. schenkt (damus et conferimus) mit wohlbedachtem Mut und rechtem Wissen aus kgl.-böhmischer Macht (auctoritate regia Bohemie) Ulrich von Rosenberg (Ulricum de Rozenberg) und dessen Nachfolgern (successoribus) angesichts von dessen treuen Diensten seine Festung Lomnitz (ffortalicium nostrum Lomnicz), welche Ulrich gemäß kgl.em Befehl (ex mandato nostro) mit erheblicher Mühe und großen Kosten erworben hat, mit allem Zubehör, mit bebauten und unbebauten Feldern (campis cultis et incultis), Fischteichen, Wäldern, Gebüschen (rubetis), Gehölzen, Wiesen, Weiden, Mühlen und Gewässern, Ehren, Freiheiten, Patronatsrechten, Vasallen, Lehnsleuten (hominibus feodalibus), Erbpächtern (emphiteotis), Nutzen und Einkünften zu ewigem erblichen Besitz. Ulrich und dessen Nachfolger sollen die genannte Festung mit allem Zubehör ungehindert für immer wie deren andere Besitztümer innehaben und genießen.",
-      "english": "King Sigismund, by royal Bohemian authority, grants Ulrich von Rosenberg and his successors, in view of his faithful services, his fortress of Lomnitz, which Ulrich acquired with considerable effort and expense on the king's order, with all its appurtenances: cultivated and uncultivated fields, fishponds, forests, thickets, woods, meadows, pastures, mills and waters, honors, liberties, rights of patronage, vassals, feudal tenants, hereditary leaseholders, profits, and revenues, in perpetual hereditary possession. Ulrich and his successors shall hold and enjoy the fortress and all its appurtenances forever and without hindrance, like their other possessions."
+      "source": "StAN, Fürstentum Ansbach, Geheimes Archiv: Verträge zwischen denen von Adel bezüglich ihrer Streitigkeiten (fehlende Archivalien) Verweis 10",
+      "url": [
+        "https://www.gda.bayern.de/gvl/document/08f3b447-d0b4-4117-ba9c-fba344881d68",
+        "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++DCBF1098-1273-4988-BAEA-CDF5E22674F3&parent_id="
+      ],
+      "german": "Schiedsbrief Fürstbischofs Johann [II.] von Würzburg und des Markgrafen Friedrich von Brandenburg zwischen Eberhard von Seinsheim, Deutschordensmeister, Erkinger von Seinsheim zu Kottenheim, Engelhard von Seinsheim zu Wässerndorf, Ludwig von Seinsheim und Eberhard von Ussigheim einerseits sowie Johann von Grumbach, Domherrn zu Würzburg, Georg, Erhard, Stefan, Wilhelm und Fritz von Grumbach wegen verschiedener Differenzen\n\nEnthält-/Darin-Vermerke: Hinweis: Keine Orig.urk., s. Gemeinb. III fol. 63",
+      "english": "Arbitration charter of Fürstbischof Johann [II] von Würzburg and Markgraf Friedrich von Brandenburg between Eberhard von Seinsheim, Deutschordensmeister, Erkinger von Seinsheim zu Kottenheim, Engelhard von Seinsheim zu Wässerndorf, Ludwig von Seinsheim, and Eberhard von Uissigheim on one side, and Hans von Grumbach, canon of Würzburg, and Georg, Erhard, Stefan, Wilhelm, and Friedrich von Grumbach on the other, concerning various disputes. Contents/notes: Note: no original charter; see Gemeinbuch III, fol. 63."
     }
   ],
   "mention": [
     {
-      "person": "König Siegmund",
+      "person": "Eberhard von Seinsheim"
+    },
+    {
+      "person": "Eberhard von Uissigheim"
+    },
+    {
+      "person": "Engelhard von Seinsheim"
+    },
+    {
+      "person": "Erhard von Grumbach"
+    },
+    {
+      "person": "Erkinger von Seinsheim"
+    },
+    {
+      "person": "Friedrich",
       "personTitle": [
-        "König"
+        "Marggraf von Brandenburg"
       ]
     },
     {
-      "place": "prag"
+      "person": "Friedrich von Grumbach"
     },
     {
-      "person": "Ulrich von Rosenberg"
+      "person": "Fürstbischof Hans",
+      "personTitle": [
+        "Fürstbischof von Würzburg"
+      ]
+    },
+    {
+      "person": "Georg von Grumbach"
+    },
+    {
+      "person": "Hans von Grumbach"
+    },
+    {
+      "person": "Ludwig von Seinsheim"
+    },
+    {
+      "person": "Stephan von Grumbach"
+    },
+    {
+      "person": "Wilhelm von Grumbach"
+    },
+    {
+      "place": "wurzburg"
     }
   ]
 }

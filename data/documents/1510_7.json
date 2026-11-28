@@ -3,25 +3,30 @@
   "label": "to review",
   "entries": [
     {
-      "source": "Staatsarchiv Ludwigsburg JL 425 Bd 5 Qu. 94",
-      "url": "https://www.landesarchiv-bw.de/plink/?f=2-754108",
-      "german": "Verkauf von Gülten und Zinsen zu Rengershausen, Dörzbach und Laibach an DM Dietrich von Cleen und das Amt Neuhaus durch Hans [X.] von Rosenberg, Ritter, Amtmann zu Röttingen, und seine Ehefrau Richenza (Reytza) von Adelsheim, 1523 Juni 8 [Regest].\n\nLaufzeit: 1510-1526",
-      "english": "Sale of rents and dues at Rengershausen, Dörzbach, and Laibach to Dietrich von Cleen, Deutschmeister and the Neuhaus office by Hans [X.] von Rosenberg, Ritter, Amtmann zu Röttingen, and his wife Richenza von Adelsheim, 8 June 1523 [abstract].\n\nPeriod: 1510–1526"
+      "source": "Staatsarchiv Wertheim G-Rep. 52 Nr. 142",
+      "url": "https://www.landesarchiv-bw.de/plink/?f=7-5218",
+      "german": "Korrespondenz von Graf Michael II. von Wertheim bzw. Gräfin Barbara von Wertheim mit den Herren von Rosenberg wegen des Dorfs Buchen\n\nLaufzeit: 1510, 1515, 1525, 1541",
+      "english": "Correspondence of Michael II von Wertheim, Graf, and/or Barbara von Wertheim, Gräfin with the lords von Rosenberg concerning the village of Buchen.\n\nPeriod: 1510, 1515, 1525, 1541"
     }
   ],
   "mention": [
     {
-      "place": "adelsheim"
-    },
-    {
-      "person": "Hans von Rosenberg",
+      "person": "Barbara von Wertheim",
       "personTitle": [
-        "Amtmann zu Röttingen",
-        "Ritter"
+        "Graf"
       ]
     },
     {
-      "place": "neuhaus"
+      "place": "buchen"
+    },
+    {
+      "person": "Michael von Wertheim",
+      "personTitle": [
+        "Graf"
+      ]
+    },
+    {
+      "place": "rosenberg-town"
     }
   ]
 }

@@ -1,12 +1,15 @@
 {
-  "date": "1510",
+  "date": "1510-1559",
   "label": "to review",
   "entries": [
     {
-      "source": "Staatsarchiv Wertheim G-Rep. 41 Nr. 95",
-      "url": "https://www.landesarchiv-bw.de/plink/?f=7-9283",
-      "german": "Die Trieb-und Weidgangsgerechtigkeit der Gemeinde Hundheim in den Hilpertsfeldern und auf der Külsheimer Markung\n\nLaufzeit: o.D., 1510, 1567-1568,\n\nEnthält: Enthält: Schreiben Philipps von Uissigheim an den Keller von Külsheim (1510); Korrespondenz zwischen dem mainzischen Amtmann von Protzelten, Peter Echter von Mespelbrunn und Friedrich von Ratzenberg wegen eines Termins für eine Landschiedung und Grenzsetzung (1567); Schreiben Graf Ludwigs von Stolberg-Königstein an Dr. Johann Koch mit der Bitte an der Handlung in Neunkirchen teilzunehmen (1568); Schreiben an den Keller von Külsheim (Konzept, o.D.); Schreiben des Bürgermeisters von Külsheim (Konzept, o.D.)",
-      "english": "The community of Hundheim’s rights of driving livestock and pasturage in the Hilpertsfelder fields and on the Külsheim territory.\n\nDate range: undated, 1510, 1567–1568\n\nContains: Letter from Philipp von Uissigheim to the cellarer of Külsheim (1510); correspondence between the Mainz official at Protzelten, Peter Echter von Mespelbrunn, and Friedrich von Ratzenberg concerning a date for a land arbitration and boundary demarcation (1567); letter from Count Ludwig von Stolberg-Königstein to Dr. Johann Koch asking him to take part in the proceedings at Neunkirchen (1568); draft letter to the cellarer of Külsheim, undated; draft letter from the mayor of Külsheim, undated"
+      "source": "StAWü, Mainzer Regierungsarchiv H 2709/1/2",
+      "url": [
+        "https://www.gda.bayern.de/gvl/document/57c7153f-2158-4835-9a07-698b3a7e02a2",
+        "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++E76E7CC5-243B-4A76-B9E3-4C8ED06EE2B5&parent_id="
+      ],
+      "german": "Ein Sammelakt der gräflichen Regierung zu Königstein betreffend den Altar S. Peter u. Paul zu Rockenberg (Ablieferung der Gefälle, weil die Pfründe unbesetzt an die Herrschaft), auch ein Gesuch des Pfarrers zu Ober-Eschbach um Aufbesserung aus den Gefällen des Kugelhauses zu Butzbach, Forderung rückständiger Besoldung des Bernh. Wolf von Rosenbach an den Grafen Ludwig zu Stolberg-Königstein. Aus: Mainzer Urkunden, Geistlicher Schrank K. 10/41",
+      "english": "A compilation file of the comital government at Königstein concerning the altar of Saints Peter and Paul at Rockenberg (delivery of revenues, since the benefice, being vacant, reverts to the lordship), also a petition by the pastor of Ober-Eschbach for an increase from the revenues of the Kugel House at Butzbach, and a claim for arrears of salary by Bernh. Wolf von Rosenberg against Count Ludwig zu Stolberg-Königstein. From: Mainz documents, Ecclesiastical Cabinet K. 10/41."
     }
   ],
   "mention": [
@@ -14,7 +17,7 @@
       "place": "mainz"
     },
     {
-      "person": "Philipp von Uissigheim"
+      "person": "Wolf von Rosenberg"
     }
   ]
 }
