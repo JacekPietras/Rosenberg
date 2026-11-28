@@ -136,7 +136,7 @@ Wernlein, Wirdlin
 Wilhelm, Vilém, Wilhem
 Wiprecht, Weiprecht, Welprecht, Wibrecht, Wipert, Wipprecht, Wynprecht, Wyprecht
 Wirich, Weirich, Weyreich, Weyrich
-Wok, Bocho, Vok, Witiko, Wocco, Wocho, Woko
+Wok, Bocho, Vok, Witiko, Wocco, Wocho, Woko, Wokh
 Wolf, Wolff
 Wolfgang
 Wolfram, Wolframus
