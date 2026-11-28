@@ -1,0 +1,78 @@
+{
+  "date": "1532-09-20",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "research": "Letter of the guardians of Graf Michael von Wertheim to Hans von Rosenberg (addressed Rosenberg) about a Schatzung demanded from the people of Büringhausen [?], who belong to the Kloster Bronnbach.",
+  "entries": [
+    {
+      "source": "Staatsarchiv Wertheim G-Rep. 102 Nr. 84",
+      "url": "https://www.landesarchiv-bw.de/plink/?f=7-227356",
+      "summary": "Korrespondenz der Vormünder Graf Michaels III. von Wertheim mit Lorenz, Hans und Peter von Rosenberg\n\nLaufzeit: 1532-1544\n\nUmfang: 5 Schr.",
+      "german": "Dem Erbarn unnd vesten Hannsen von Rosenberg\nunserm lieben besundern\nUnnser gunstigen grus zuvor vester lieber besunder\nder Erwirdig Marcus Abbte zu Brunbach unnser\nlieber getrewer hat unns als verordneten vormundt\ndes wolgebornnen Michels grauen zu Wertheim\nunnsers pfleg unnd sohner zur erkennen gegeben wie\ndu fünff gulden schatzung an die von Büringhausen [?]\nbegert haben sollest dieweil dann das dorff Büring-\nhausen [?] ime unnd dem closter Brunbach zustendig\nwelches closter unnd desselben gütter in unserm\nunnd der grauschafft Wertheim schutz unnd ver-\nsprechung unnd wir des abbts zu recht unnd aller\npillichait mechtig sind So langt an dich unnser\ngesinnen gütlich bittundt du wollest die von\nBüringhausen [?] solcher schatzung erlassen wa du\naber solchs nit zuthun vermeintest so\nwollen wir uns für obermelten unnsern schirms\nverwandten gegen dir zu recht hiemit erpotten haben\nder zuversicht du werdest dich der pillichait nach\nsettigenn unnd sie darüber ferer unangefochten\nsunder darbey bleyben lassen der dein antwort\nerwartend Dat den 20 Septembris Anno xxxij [?]\nVormundt [?]",
+      "english": "To the honourable and steadfast Hans von Rosenberg, our dear special friend.\nOur gracious greeting first, steadfast dear special friend. The venerable Marcus, Abbot zu Bronnbach, our dear faithful one, has informed us, as appointed guardians of the well-born Michael, Count of Wertheim, our ward and son [?], that you are said to have demanded a Schatzung from the people of Büringhausen [?]. Since the village of Büringhausen [?] belongs to him and to the Kloster Bronnbach, and this Kloster and its goods are under the protection and patronage of us and of the County of Wertheim, and we are entitled to act for the abbot in law and in all fairness, our request to you is that you kindly waive such Schatzung for the people of Büringhausen [?]. But if you do not intend to do so, we offer ourselves herewith in law against you on behalf of the aforementioned people under our protection, in the confidence that you will act according to fairness and let them remain undisturbed thereafter. Awaiting your answer. Dated 20 September in the year [15]32 [?].\nGuardians [?]",
+      "img": [
+        {
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=226721&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000226721%2Ftitlaufn_0000227356%2F07_0000227356_0003_7-227356-3.jpg",
+          "regions": [
+            {
+              "x": 0.1258,
+              "y": 0.1048,
+              "width": 0.7437,
+              "height": 0.5899,
+              "name": "text"
+            }
+          ]
+        },
+        {
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=226721&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000226721%2Ftitlaufn_0000227356%2F07_0000227356_0004_7-227356-4.jpg"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "person": "Marcus",
+      "personTitle": [
+        "Abt zu Bronnbach"
+      ],
+      "type": "title"
+    },
+    {
+      "person": "Hans von Rosenberg",
+      "type": "generic",
+      "content": "was reported by Abbot Marcus of Bronnbach to have demanded a Schatzung from the people of Büringhausen."
+    },
+    {
+      "person": "Hans von Rosenberg",
+      "type": "generic",
+      "content": "was asked by the guardians of Michael von Wertheim to waive the Schatzung of the people of Büringhausen."
+    },
+    {
+      "subject": "Büringhausen",
+      "type": "generic",
+      "content": "was a village belonging to the Kloster Bronnbach."
+    },
+    {
+      "subject": "Kloster Bronnbach",
+      "type": "generic",
+      "content": "stood with its goods under the protection of the guardians of Michael von Wertheim and of the County of Wertheim."
+    },
+    {
+      "person": "Michael von Wertheim",
+      "personTitle": [
+        "Graf zu Wertheim"
+      ],
+      "type": "title"
+    }
+  ],
+  "mention": [
+    {
+      "place": "bronnbach"
+    },
+    {
+      "place": "wertheim-stiftskirche"
+    }
+  ]
+}

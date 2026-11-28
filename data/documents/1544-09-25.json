@@ -1,0 +1,67 @@
+{
+  "date": "1544-09-25",
+  "place": "Krumau",
+  "label": "Czechia",
+  "research": "Letter of Peter, Herr von Rosenberg and at Krumau, to a Graf zu Wertheim [?] for Hans Plazer, butcher in Wittingau. Krumau and Wittingau point to the Czech Rosenbergs (Rožmberks).",
+  "entries": [
+    {
+      "source": "Staatsarchiv Wertheim G-Rep. 102 Nr. 84",
+      "url": "https://www.landesarchiv-bw.de/plink/?f=7-227356",
+      "summary": "Korrespondenz der Vormünder Graf Michaels III. von Wertheim mit Lorenz, Hans und Peter von Rosenberg\n\nLaufzeit: 1532-1544\n\nUmfang: 5 Schr.",
+      "german": "Dem wolgebornen herren [?] Graven zu Wertheim [?]\nmeinem besunder lieben herren unnd freundt [?]\n\nWolgeborner herr unnd besunder lieber herr unnd\nfreund. Euch seyen mein dienst allzeit in guetem\nfreuntlichen willen zuvor. Gegenwertiger\nHanns Plazer fleischhacker welcher sich dann\nnun etlich jar her in meiner Stat Wittingaw\nmit seinem handtwerch unnd ganntz erlich\nenthallten. ist willens sich zuverehelichen unnd\nunnder mich daselbs zw Wittingaw heuslich\nnider zuthuen. Dieweil er dann seinen vat-\nern mit namen auch Hanns Plazer zw Ober-\nalbert [?] gehabt unnd das Ime zu disem seinem\nehelichen furnemben seiner eelichen geburt\nkhundtschafft zehaben unvermeydenlicher notdurfft\nvon notten. So langet dennach mein\nfreuntlich gesynnen unnd bitten an euch\nir wellet inn solch seiner eelichen geburt\nkhundtschafft zu furdrung der warhait nit zu-\nstallen [?] vergönnstigen. unnd inn furderlichsten\nabschrifftlichen bevelch unnd ordnung thuen.\nDes ich dann wo es gepurt [?] dahin raichet in\ngleichem fall unnd ainem mererm [?] umb euch\nverdienen [?] unnd beschulden wolte. Sambt disem\nerpieten. Was euch meinem besunder lieben\nherren unnd freundt von mir allzeit zu angenamen\nfreuntlichem gevallen raichen unnd gedeyen mag.\nDat Crumbnaw den 25 tag Septemb anno\nxliiij [?]\nPeter herr von Rosenberg\nunnd auff Crumbnaw",
+      "english": "To the well-born lord [?], Count of Wertheim [?], my special dear lord and friend [?].\n\nWell-born lord and special dear lord and friend, my service is always to you first in good, friendly will. The bearer, Hanns Plazer, butcher [Fleischhacker], who for some years has lived in my town of Wittingau with his trade and quite honourably, intends to marry and settle there under me as a householder. Since he had a father of the same name, Hanns Plazer, at Oberalbert [?], and needs for this his intended marriage proof [Kundschaft] of his legitimate birth as an unavoidable necessity, my friendly request to you is that you be pleased to allow [?] testimony of his legitimate birth to further the truth, and give the most prompt written order. This I would gladly deserve from you [?] in a like case and in greater matters [?]. With this offer, whatever may be done for you, my special dear lord and friend, to your pleasure, I offer always. Dated at Krumau, 25 September in the year [15]44 [?].\nPeter, Herr von Rosenberg and at Krumau",
+      "img": [
+        {
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=226721&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000226721%2Ftitlaufn_0000227356%2F07_0000227356_0011_7-227356-11.jpg"
+        },
+        {
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=226721&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000226721%2Ftitlaufn_0000227356%2F07_0000227356_0010_7-227356-10.jpg",
+          "regions": [
+            {
+              "x": 0.2042,
+              "y": 0.1003,
+              "width": 0.6788,
+              "height": 0.7988,
+              "name": "text"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "person": "Peter von Rosenberg",
+      "personTitle": [
+        "Herr von Rosenberg",
+        "auf Krumau"
+      ],
+      "type": "title"
+    },
+    {
+      "person": "Hans Plazer",
+      "personTitle": [
+        "Fleischhacker"
+      ],
+      "type": "title"
+    },
+    {
+      "person": "Hans Plazer",
+      "type": "generic",
+      "content": "lived for some years in Wittingau, a town of Peter von Rosenberg, and intended to marry and settle there."
+    },
+    {
+      "person": "Peter von Rosenberg",
+      "type": "generic",
+      "content": "asked the addressee to allow testimony of the legitimate birth of Hans Plazer, butcher in Wittingau."
+    }
+  ],
+  "mention": [
+    {
+      "place": "rosenberg-town"
+    },
+    {
+      "place": "wertheim-stiftskirche"
+    }
+  ]
+}

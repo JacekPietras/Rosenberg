@@ -1,0 +1,104 @@
+{
+  "date": "1533",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "research": "Letter of Lorenz von Rosenberg to Barbara, Gräfin zu Wertheim, about the Wertheim fiefs handed to his son Hans. The year is read as xxxiij [?], supported by the 1533 note on the verso; day and month are not clear.",
+  "entries": [
+    {
+      "source": "Staatsarchiv Wertheim G-Rep. 102 Nr. 84",
+      "url": "https://www.landesarchiv-bw.de/plink/?f=7-227356",
+      "summary": "Korrespondenz der Vormünder Graf Michaels III. von Wertheim mit Lorenz, Hans und Peter von Rosenberg\n\nLaufzeit: 1532-1544\n\nUmfang: 5 Schr.",
+      "german": "Der wolgebornen frawen\nBarbara Greffin zu Wertheim\nmeiner gnedigen frawen [?]\n\nWolgeborne gnedige frew E G haben mir bedeut [?]\nmein gnedigen hern graff Wilhelm von\nEberstein und Schenk Wilhelm von\nLimberg mit sampt ewern gnaden\ngeschriben meine lehen zu empfohen\nuff sulch begern setzt [?] ich zu mein sun\nHansen dem hab ich die wertheimischen\nlehen uber geben und zu gestelt\ndie zu entpfangen der gestalt und\nich sie entpfangen hab umb den\nwolgeborne graff michel von\nWertheim meinen gnedigen hern und zu\nlezen [?] brif zu vernemen ist das hab\nich ewern gnaden on an gehegt [?] mit\nwolle lesen Dat uff Suntag [?] […]\nxxxiij [?] jar\nLorenz von Rosenbergk\nzu Rosenbergk",
+      "english": "To the well-born lady Barbara, Countess of Wertheim, my gracious lady [?].\n\nWell-born gracious lady, Your Grace has told [?] me that my gracious lords Graf Wilhelm von Eberstein and Schenk Wilhelm von Limberg [Limpurg], together with Your Grace, have written to me to receive my fiefs. Upon such request I handed over the Wertheim fiefs to my son Hans and arranged for him to receive them in the manner in which I received them from the well-born Graf Michael von Wertheim, my gracious lord, and […] [?]. I have sent this to Your Grace, enclosed [?]; may it please you to read it. Dated on Sunday [?] […] in the year [15]33 [?].\nLorenz von Rosenberg zu Rosenberg",
+      "img": [
+        {
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=226721&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000226721%2Ftitlaufn_0000227356%2F07_0000227356_0009_7-227356-9.jpg"
+        },
+        {
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=226721&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000226721%2Ftitlaufn_0000227356%2F07_0000227356_0008_7-227356-8.jpg",
+          "regions": [
+            {
+              "x": 0.0935,
+              "y": 0.1378,
+              "width": 0.7805,
+              "height": 0.7503,
+              "name": "text"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "person": "Lorenz von Rosenberg",
+      "personTitle": [
+        "zu Rosenberg"
+      ],
+      "type": "generic",
+      "content": "was asked in writing by Wilhelm von Eberstein, Wilhelm von Limpurg and Barbara von Wertheim to receive his fiefs."
+    },
+    {
+      "person": "Lorenz von Rosenberg",
+      "personTitle": [
+        "zu Rosenberg"
+      ],
+      "type": "generic",
+      "content": "handed over the Wertheim fiefs to his son Hans."
+    },
+    {
+      "person": "Lorenz von Rosenberg",
+      "personTitle": [
+        "zu Rosenberg"
+      ],
+      "type": "generic",
+      "content": "had received the Wertheim fiefs from Michael von Wertheim."
+    },
+    {
+      "person": "Lorenz von Rosenberg",
+      "personTitle": [
+        "zu Rosenberg"
+      ],
+      "type": "parent",
+      "of": "Hans von Rosenberg"
+    },
+    {
+      "person": "Wilhelm von Eberstein",
+      "personTitle": [
+        "Graf von Eberstein"
+      ],
+      "type": "title"
+    },
+    {
+      "person": "Wilhelm von Limpurg",
+      "personTitle": [
+        "Schenk"
+      ],
+      "type": "title"
+    },
+    {
+      "person": "Michael von Wertheim",
+      "personTitle": [
+        "Graf zu Wertheim"
+      ],
+      "type": "title"
+    },
+    {
+      "person": "Barbara von Wertheim",
+      "personTitle": [
+        "Graf zu Wertheim"
+      ],
+      "type": "title"
+    }
+  ],
+  "mention": [
+    {
+      "place": "limpurg"
+    },
+    {
+      "place": "wertheim-stiftskirche"
+    }
+  ]
+}

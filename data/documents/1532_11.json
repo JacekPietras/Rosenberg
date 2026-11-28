@@ -1,6 +1,9 @@
 {
   "date": "1532",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "research": "Letter of Lorenz von Rosenberg to Barbara, Gräfin zu Wertheim, about his surety (Bürgschaft) for Graf Michael von Wertheim. The year is read as xxxij [?]; day and month are not given.",
   "entries": [
     {
@@ -45,22 +48,22 @@
     },
     {
       "person": "Lorenz von Rosenberg",
+      "personTitle": [
+        "zu Rosenberg"
+      ],
       "type": "generic",
       "content": "was surety for Michael von Wertheim and, to his knowledge, had not yet been released from the surety."
     },
     {
       "person": "Lorenz von Rosenberg",
+      "personTitle": [
+        "zu Rosenberg"
+      ],
       "type": "generic",
       "content": "asked Barbara von Wertheim to release him from the surety."
     }
   ],
   "mention": [
-    {
-      "person": "Lorenz von Rosenberg",
-      "personTitle": [
-        "zu Rosenberg"
-      ]
-    },
     {
       "place": "wertheim-stiftskirche"
     }
