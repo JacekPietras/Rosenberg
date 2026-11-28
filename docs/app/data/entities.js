@@ -1,3 +1,5 @@
+import { placeMatchKey, placePatternSource } from './person-name-recognition.js?v=29';
+
 export const GENERIC_BUILDING_NAMES = new Set(['abbey', 'monastery', 'burg', 'old burg', 'schloss', 'wasserschloss', 'kirche', 'evangelische kirche', 'johanniskirche', 'friedhofskapelle']);
 
 export function parsePlaces(json) {
@@ -34,7 +36,7 @@ export function parsePlaces(json) {
 }
 
 export function findPlaceByName(places, query) {
-  const normalizeName = (value) => String(value || '').trim().replace(/\s*,\s*/g, ', ').replace(/\s+/g, ' ').toLocaleLowerCase();
+  const normalizeName = (value) => placeMatchKey(String(value || '').trim().replace(/\s*,\s*/g, ', ').replace(/\s+/g, ' '));
   const normalized = normalizeName(query);
   const matches = places.filter((place) => [place.name, ...(place.variations || [])]
     .some((name) => normalizeName(name) === normalized));
@@ -48,7 +50,7 @@ export function findPlaceByName(places, query) {
 export function buildPlacePattern(places) {
   const names = [...new Set(places.flatMap((place) => Array.isArray(place.variations) ? place.variations : [place.name]).filter((name) => typeof name === 'string' && name.trim()))]
     .sort((left, right) => right.length - left.length)
-    .map((name) => name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/\s*,\s*/g, '\\s*,\\s*').replace(/ /g, '\\s+'));
+    .map((name) => placePatternSource(name).replace(/\s*,\s*/g, '\\s*,\\s*'));
   return names.length ? new RegExp(`(?<![\\p{L}\\p{N}])(?:${names.join('|')})(?![\\p{L}\\p{N}])`, 'giu') : null;
 }
 

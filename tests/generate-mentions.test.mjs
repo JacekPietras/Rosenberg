@@ -2,6 +2,13 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { recognizeMentions, regenerate, resolveMentionPerson } from '../scripts/linters/generate_mentions.mjs';
 
+test('recognizes historical s forms in people and places', () => {
+  for (const spelling of ['Roßenberg', 'Roſenberg']) {
+    const mentions = recognizeMentions(`of a meeting of the guardians Georg Sigmund von ${spelling}, Martin Conrad von Eyb,`);
+    assert.ok(mentions.some((item) => item.person === 'Georg Siegmund von Rosenberg'), JSON.stringify(mentions));
+  }
+});
+
 test('shared place designations are attached to both brothers, not separate place mentions', () => {
   const mentions = recognizeMentions('the brothers Albrecht Christoph and Georg Siegmund von Rosenberg zu Waldmannshofen zu Haltenbergstetten zu Gnötzheim zu Schüpf;');
   const titles = ['zu Gnötzheim', 'zu Haltenbergstetten', 'zu Schüpf', 'zu Waldmannshofen'];

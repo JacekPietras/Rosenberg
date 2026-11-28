@@ -3,9 +3,17 @@ import { readFile } from 'node:fs/promises';
 import test from 'node:test';
 import { moduleUrl } from './browser-module.mjs';
 
-const { parsePlaces, buildPlacePattern, buildPersonPattern, buildSourcePersonPattern } = await import(await moduleUrl(new URL('../docs/app/data/entities.js', import.meta.url)));
+const { parsePlaces, findPlaceByName, buildPlacePattern, buildPersonPattern, buildSourcePersonPattern } = await import(await moduleUrl(new URL('../docs/app/data/entities.js', import.meta.url)));
 const { personMentionClass } = await import(await moduleUrl(new URL('../docs/app/data/person-name-recognition.js', import.meta.url)));
 const { createMarkupRenderer } = await import(await moduleUrl(new URL('../docs/app/rendering/markup.js', import.meta.url)));
+
+test('place matching accepts historical s forms and resolves the stored name', () => {
+  const places = [{ id: 'test', name: 'Rosenberg', variations: ['Rosenberg', 'Wasserburg'] }];
+  for (const spelling of ['Roßenberg', 'Roſenberg', 'Waßerburg', 'Waſſerburg']) {
+    assert.equal(spelling.match(buildPlacePattern(places))?.[0], spelling);
+    assert.equal(findPlaceByName(places, spelling)?.id, 'test');
+  }
+});
 
 test('source names take precedence over places and explicit IDs remain specific', async () => {
   const [names, particles, placesJson, byNames] = await Promise.all(['names.md', 'nobiliary_particles.md', 'places.json', 'by-names.md']

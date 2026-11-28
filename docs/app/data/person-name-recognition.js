@@ -28,6 +28,14 @@ const alternatives = (values) => [...new Set(values.filter(Boolean))]
   .sort((left, right) => right.length - left.length).map(escapePattern).join('|');
 const never = '(?!)';
 
+// Historical text may use ß for a stored s or ss, and ſ for s.
+export const placeMatchKey = (value) => lower(value).replace(/[ßſs]+/gu, 's');
+export const placePatternSource = (value) => value.split(/\s*,\s*/u).map((segment) => segment.split(/([sſß]+)/giu).map((part, index) => {
+  if (index % 2 === 0) return escapePattern(part);
+  const plain = part.replace(/ß/giu, 'ss').replace(/ſ/gu, 's');
+  return `(?:${plain}|ß)`;
+}).join('')).join('\\s*,\\s*');
+
 function dataGroups(text) {
   return String(text ?? '').split(/\r?\n/).map((line) => line.trim())
     .filter((line) => line && !line.startsWith('#') && !line.startsWith('//'))
@@ -142,7 +150,7 @@ function buildDictionary(titleText, connectorText, particleText, namesText, byNa
     byName: variantMap(byNameGroups),
     titles: new Map(titleGroups.flatMap((group) => group.forms.map((form) => [lower(form), group]))),
     connector: variantMap(connectorGroups),
-    place: new Map(placeRecords.map(([form, name]) => [lower(form), name])),
+    place: new Map(placeRecords.map(([form, name]) => [placeMatchKey(form), name])),
     seatForm,
     seatSet,
     particle: new Map([...particleForms, 'of', 'zum'].map((form) => [lower(form), form])),
@@ -155,7 +163,7 @@ function buildDictionary(titleText, connectorText, particleText, namesText, byNa
       wideTitle: alternatives(titleForms(['territorial', 'family', 'route'])),
       routeTitle: alternatives(titleForms(['territorial', 'route'])),
       realmTitle: alternatives(titleForms(['route'])),
-      place: alternatives(placeRecords.map(([form]) => form)),
+      place: [...new Set(placeRecords.map(([form]) => form))].sort((a, b) => b.length - a.length).map(placePatternSource).join('|'),
       connector: alternatives(connectorGroups.flat()),
       birth: alternatives(birthGroups.flat()),
     },
@@ -309,7 +317,7 @@ function scan(text, d) {
       position += 1;
     }
   };
-  const canonicalPlace = (place) => d.place.get(lower(place)) ?? d.seatForm.get(lower(place)) ?? place;
+  const canonicalPlace = (place) => d.place.get(placeMatchKey(place)) ?? d.seatForm.get(lower(place)) ?? place;
   const isCapitalized = (word) => /^\p{Lu}/u.test(word);
   const eatCapitalized = (regex) => {
     const mark = position;

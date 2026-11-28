@@ -3,18 +3,21 @@
   "label": "to review",
   "entries": [
     {
-      "source": "StAWü, Libri diversarum formarum 46",
+      "source": "StAWü, Manuskriptensammlung HV (Literalien) f. 11",
       "url": [
-        "https://www.gda.bayern.de/gvl/document/2dfd71b1-4c27-4ea2-baee-15f40473446c",
-        "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++07D2EBED-03F0-41B7-A533-67CE3F57633C&parent_id="
+        "https://www.gda.bayern.de/gvl/document/c5ccf19a-252a-445f-a041-31e9fabd1f68",
+        "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++67ad3bd5-f26a-428d-9398-e6c6bb83df67&parent_id="
       ],
-      "german": "Lib. div. form. et contr. Johann Hartmann von Rosenbach 1673 - 1675, Peter Philipp von Dernbach 1675 - 1683, Konrad Wilhelm von Wernau 1683 - 1684",
-      "english": "Book of forms and contracts of Hans Hartmann von Rosenberg (1673–1675), Peter Philipp von Dernbach (1675–1683), and Konrad Wilhelm von Wernau (1683–1684)."
+      "german": "Würzburger Chronik. Von den Anfängen bis auf Johann Hartmann von Rosenbach. Von verschiedener Hand. Titelblatt enthält die Initialen:JLO",
+      "english": "Chronicle of Würzburg, from its beginnings up to Hans Hartmann von Rosenberg, written by various hands. The title page bears the initials JLO."
     }
   ],
   "mention": [
     {
       "person": "Hans Hartmann von Rosenberg"
+    },
+    {
+      "place": "wurzburg"
     }
   ]
 }

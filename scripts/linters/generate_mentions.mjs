@@ -8,7 +8,7 @@ import { relative, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { availableParallelism } from 'node:os';
 import { Worker, isMainThread, parentPort, workerData } from 'node:worker_threads';
-import { buildSourcePersonPattern, findPersonNameMentions } from '../../docs/app/data/person-name-recognition.js';
+import { buildSourcePersonPattern, findPersonNameMentions, placePatternSource } from '../../docs/app/data/person-name-recognition.js';
 import { parsePlaces } from '../../docs/app/data/entities.js';
 import { titleForms } from './title_forms.mjs';
 
@@ -32,7 +32,7 @@ for (const [index, place] of places.entries()) {
 }
 const placePatterns = [...placeForms].map(([form, keys]) => ({
   keys,
-  pattern: new RegExp(`(?<![\\p{L}\\p{N}])${form.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/\s*,\s*/g, '\\s*,\\s*').replace(/\s+/g, '\\s+')}(?![\\p{L}\\p{N}])`, 'giu'),
+  pattern: new RegExp(`(?<![\\p{L}\\p{N}])${placePatternSource(form).replace(/\s*,\s*/g, '\\s*,\\s*')}(?![\\p{L}\\p{N}])`, 'giu'),
 }));
 
 
