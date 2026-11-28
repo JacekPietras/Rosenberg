@@ -46,7 +46,7 @@ export function setupRecordLabelSelector({ state, repository, rerender, escapeHt
       const proposal = confirmButton.dataset.proposedLabel;
       const name = proposal?.match(/^Proposed:\s*(\S.*)$/i)?.[1]?.trim();
       if (!doc || !state.canEditDocuments || state.active !== 'documents' || !path.startsWith('data/documents/') || !name || !labels.includes(proposal)) return;
-      const updatedLabels = labels.filter((label) => label !== proposal && label.toLocaleLowerCase() !== 'to review');
+      const updatedLabels = labels.filter((label) => !/^proposed:/i.test(label) && label.toLocaleLowerCase() !== 'to review');
       if (!updatedLabels.some((label) => label.toLocaleLowerCase() === name.toLocaleLowerCase())) updatedLabels.push(name);
       const updated = { ...doc, label: updatedLabels.length === 1 ? updatedLabels[0] : updatedLabels };
       const status = confirmButton.closest('.document-heading-aside')?.querySelector('.record-delete-status');
