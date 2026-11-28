@@ -31,8 +31,8 @@ Dietzel
 Eberhard, Eberh, Eberhardi, Eberhards, Eberhardt, Eberhardts, Eberhardum, Eberhardus, Eberhart, Eberharten, Ebert, Ebhart, Ebhrhard, Ebirbard, Ebirh, Ebirhard, Ebirhardo, Ebirhardus, Ebirhardz, Ebirhart, Ebirharten, Ebyrhard, eebhrt, erberhart, Erhart, Everard, Everhard, Everhart, Ewerhard, rebhart
 Eckhard, Eckehardus, Eckhart, Ege, Eghart, Ekhart, Ekkard, Ekkehard, Ekkehart
 Eduard
-Egilolf, Egli, Eglolf, Eglolff
 Egelolf
+Egilolf, Egli, Eglolf, Eglolff
 Engel
 Engelhard, Engelhardus, Engelhart, Engelhert, Engilhard
 Erasmus
@@ -121,7 +121,7 @@ Steyn, Stein
 Thame
 Thomas, Thoma, Thoman
 Tönies
-Ulrich, Ulricus, Vlreich, Vlricus, Virich
+Ulrich, Ulricus, Virich, Vlreich, Vlricus
 Urban
 Valentin
 Veit

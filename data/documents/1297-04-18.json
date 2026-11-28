@@ -32,10 +32,13 @@
   ],
   "mention": [
     {
-      "person": "Jakob von Falkenstein"
+      "person": "Egelolf von Rosenberg",
+      "personTitle": [
+        "der Ältere"
+      ]
     },
     {
-      "place": "rosenberg-town"
+      "person": "Jakob von Falkenstein"
     }
   ]
 }
