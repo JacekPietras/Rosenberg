@@ -1,20 +1,26 @@
 {
-  "date": "1563",
+  "date": "1563-1566",
   "label": "to review",
   "entries": [
     {
-      "source": "HStAM, 86, 26905",
-      "url": "https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=4400947",
-      "german": "Johann Löw zu Steinfurt und seine Frau Anna, geb. von Bellersheim verkaufen Diez von Rosenbach und dessen Frau Walpurga, geb. von Karsbach für 800 Gulden eine Rente von jährlich 80 Gulden\n\nLaufzeit: 1563",
-      "english": "Johann Löw zu Steinfurt and his wife Anna, née von Bellersheim, sell Diez von Rosenbach and his wife Walpurga, née von Karsbach, an annuity of 80 gulden per year for 800 gulden."
+      "source": "StAWü, Adel 1367",
+      "url": [
+        "https://www.gda.bayern.de/gvl/document/705cac86-15b6-4e11-bc01-02b74b5b895a",
+        "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++0eaf63fe-9e44-4103-990b-412f282bd6a8&parent_id="
+      ],
+      "german": "Allerlei mit den sogenannten Grumbachischen Händeln zusammenhängende Korrespondenzen (Vermittlung Grumbachs bei einer Geldaufnahme Silvesters von Rosenau - ein Schreiben Konrads von Grumbach betreffend die Verwaltung des Amtes Böckelheim - Bürgschaft für den gefangenen Dompropst Reichart v. d. Kere - Zeitungen Peter Wedlers zu Bleicheroda - das Verhalten Albrechts von Rosenberg in diesen Händeln - Briefe Ernst's von Mandelsloe, Mathes von Wallenrodt, Konrad v. Bemelberg etc.)",
+      "english": "Various correspondence connected with the so-called Grumbach disputes (Grumbach's mediation in a loan taken out by Silvester von Rosenau; a letter from Konrad von Grumbach concerning the administration of the Amt Böckelheim; a suretyship for the imprisoned cathedral provost Reichart von der Kere; reports from Peter Wedler zu Bleicheroda; Albrecht von Rosenberg's conduct in these disputes; letters from Ernst von Mandelsloe, Mathes von Wallenrodt, Konrad von Bemelberg, etc.)."
     }
   ],
   "mention": [
     {
-      "person": "Anna von Bellersheim"
+      "person": "Albrecht von Rosenberg"
     },
     {
-      "place": "rosenberg-town"
+      "place": "grumbach"
+    },
+    {
+      "person": "Konrad von Grumbach"
     }
   ]
 }

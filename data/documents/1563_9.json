@@ -3,38 +3,18 @@
   "label": "to review",
   "entries": [
     {
-      "source": "Hohenlohe-Zentralarchiv Neuenstein Wa 25 Bü 1033",
-      "url": "https://www.landesarchiv-bw.de/plink/?f=3-38759",
-      "german": "Schreiben des Dr. Georg Berlin, Prokurator am Reichskammergericht zu Speyer, wegen verschiedener Prozesse.\n\nLaufzeit: 1563\n\nEnthält: Enthält: Brandenburg; Maienfels; Zeisolf von Rosenberg.\n\nUmfang: 1 Schr.",
-      "english": "Letter from Dr. Georg Berlin, procurator at the Imperial Chamber Court in Speyer, concerning various lawsuits.\n\nDuration: 1563\n\nContains: Brandenburg; Maienfels; Zaisolph von Rosenberg.\n\nExtent: 1 letter",
-      "img": [
-        {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=580&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000580%2Ftitlaufn_0000038759%2F03_0000038759_0001_3-38759-1.jpg"
-        },
-        {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=580&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000580%2Ftitlaufn_0000038759%2F03_0000038759_0002_3-38759-2.jpg"
-        },
-        {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=580&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000580%2Ftitlaufn_0000038759%2F03_0000038759_0003_3-38759-3.jpg"
-        },
-        {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=580&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000580%2Ftitlaufn_0000038759%2F03_0000038759_0004_3-38759-4.jpg"
-        }
-      ]
+      "source": "Hohenlohe-Zentralarchiv Neuenstein We 10 Bü 2854",
+      "url": "https://www.landesarchiv-bw.de/plink/?f=3-261435",
+      "german": "Albrecht von Rosenberg wegen Ausschreibung der fränkischen Ritterschaft über die Grumbachschen Händel.\n\nLaufzeit: 1563-1564\n\nUmfang: Qu. 1-10",
+      "english": "Albrecht von Rosenberg concerning the summons of the Franconian knighthood over the Grumbach disputes."
     }
   ],
   "mention": [
     {
-      "place": "brandenburg"
+      "person": "Albrecht von Rosenberg"
     },
     {
-      "place": "maienfels-castle"
-    },
-    {
-      "place": "speyer"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
+      "place": "grumbach"
     }
   ]
 }

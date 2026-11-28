@@ -1,9 +1,6 @@
 {
   "date": "1573-1590",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
+  "label": "Franken",
   "entries": [
     {
       "source": "StAWü, Gericht Aub 593",
@@ -20,10 +17,10 @@
       "place": "aub"
     },
     {
-      "person": "Konrad von Rosenberg"
-    },
-    {
-      "place": "waldmannshofen"
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "zu Waldmannshofen"
+      ]
     },
     {
       "place": "wurzburg"
