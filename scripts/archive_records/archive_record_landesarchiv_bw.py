@@ -116,6 +116,9 @@ def read_viewer(opener, zoom_url: str, record_id: str, aid: str) -> tuple[str, d
     image_select = IMAGE_SELECT_RE.search(viewer_html)
     options = OPTION_RE.findall(image_select.group(1)) if image_select else []
     page_names = list(dict.fromkeys(html.unescape(value) for value in options))
+    image_count = fields.get("anzahlbilder", "")
+    if image_count.isdigit() and int(image_count) > len(page_names) and int(image_count) > 1:
+        raise ValueError(f"The viewer for {aid} declares {image_count} images but only {len(page_names)} filenames were found")
     if not page_names and fields.get("bilddatei"):
         page_names = [fields["bilddatei"]]
     if not page_names:
