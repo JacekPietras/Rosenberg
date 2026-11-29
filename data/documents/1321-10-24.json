@@ -14,6 +14,13 @@
       "url": "https://www.digitale-sammlungen.de/en/view/bsb12076106?page=169",
       "german": "1321 September 20. Bischof Gottfried von Würzburg bestätigt einen Tausch von Einkünften bei der Veste Rosemberg im Dorfe Syndoltsheim durch das Kloster Selgental an den Ritter Arnold von Rosemberg und dessen Bruderssöhne Eberhard und Wipert von Rosemberg, die dafür zwei Drittel des Weinzehnten zu Ruchsheim geben, den sie von dem Grafen Ruprecht von Dürne, der damit vom Hochstift Würzburg belehnt ist, als Afterlehen innehaben; der Bischof eignet dem Kloster diesen Zehnten, wogegen die von Rosenburg jene Einkünfte dem Grafen Ruprecht und dieser dieselben weiter dem Hochstift zu Lehen auftragen. Mit dem bischöflichen Siegel gegeben zu Würzburg 1321, IXº. kalendas Novembris.",
       "english": "Bishop Gottfried of Würzburg confirms an exchange by Seligenthal Monastery of revenues at Rosenberg Castle in Syndoltsheim to the Ritter Arnold von Rosenberg and his brother’s sons Eberhard and Wiprecht von Rosenberg, who give in return two thirds of the wine tithe at Ruchsheim, which they hold as a subfief from Count Ruprecht von Dürn, who in turn holds it as a fief from the Bishopric of Würzburg. The bishop grants this tithe to the monastery, while the Rosenbergs grant those revenues as a fief to Count Ruprecht, who in turn grants them as a fief to the bishopric. Given with the bishop’s seal at Würzburg in 1321, on the ninth day before the Kalends of November."
+    },
+    {
+      "source": "Monasteria virginum stemmate nobilium, Codex diplomaticus anecdotorum, Diplomatarium Seligenthalense, Contractus permutationis assensu Diocesani roboratus",
+      "url": "https://doi.org/10.3931/e-rara-40388",
+      "subheading": "Contractus permutationis assensu Diocesani roboratus",
+      "latin": "Gotfridus Dei gratia Episcopus Herbipolensis.\nInspectoribus presencium recognoscimus publice universis, presentibus & futuris, quod cum Religiose & in Christo dilecte, . . Abbatissa & Conventus - - - in Selgental - - - XI librarum hallensium redditus, Herrengulte vulgariter nuncupatos, sitos prope castrum Rosenberg in villa Syndoltsheim, iamdictoque cenobio proprietatis tytulo attinentes; & Strenuus vir Arnoldus de Rosenberg Miles, & Eberhardus & Wipertus de Rosenberg fratrueles sui, Armigeri, duas partes decime in villa Ruchsheim & in tota Marchia ipsius ville, quas Arnoldus Eberhardus & Wipertus prefati a Nobili viro Comite Ruperto de Durne, idemque Comes a nobis nostraque Ecclesia tenent in feodo; pro evidenti utilitate & profectu Cenobii & . . de Rosenberg predictorum nobis expositis affectent adinvicem permutare; nobisque cum instantia supplicarint, ut contractum permutacionis huiusmodi reddituum & decime predictorum adhibitione nostri consensus expressi confirmare favorabiliter dignaremur;\nNos itaque ipsorum supplicacionibus inclinati, permutacionem predictam prout est rite & racionabiliter celebrata, ratam & gratam habemus, ipsamque adhibicione nostri consensus expressi confirmamus ac prenotatam Decimam incorporamus & appropriamus cenobio memorato. Arnoldus vero, Eberhardus & Wipertus prefati, redditus de quibus premittitur, in manus prenotati Comitis Ruperti resignatos, ab ipso Comite, & ipse ulterius a nobis nostraque Ecclesia in feodo tenere debebunt loco decime supradicte.\nIn cuius quidem confirmationis & appropriacionis facte testimonium presentes Litteras nostri Sigilli patrocinio fecimus communiri. Datum Herbipoli Anno Domini MCCCXXI. IX Kal. Novembris.",
+      "english": "Gottfried, by the grace of God bishop of Würzburg. We publicly acknowledge to all who inspect these presents, present and future, that the religious and beloved in Christ, the abbess and convent [...] in Seligenthal, had revenues of 11 pounds of Heller, commonly called Herrengulte, situated near Rosenberg Castle in the village of Sindolsheim and belonging to the said monastery by title of ownership; and the valiant man Arnold von Rosenberg, Ritter, and Eberhard and Wiprecht von Rosenberg, his brother's sons, armigers, hold two parts of the tithe in the village of Ruchsheim and in the whole march of that village, which Arnold, Eberhard and Wiprecht aforesaid hold as a fief from the noble man Count Ruprecht von Dürn, and the same count from us and our Church. For the evident benefit and advantage of the monastery and of the aforesaid von Rosenberg, as set out to us, they wish to exchange these with one another, and they have earnestly petitioned us to favorably deign to confirm the contract for the exchange of these revenues and tithe by adding our express consent.\nInclined by their petitions, we therefore hold the aforesaid exchange, as duly and reasonably concluded, valid and agreeable, and confirm it by adding our express consent, and we incorporate and appropriate the aforesaid tithe to the said monastery. Arnold, Eberhard and Wiprecht aforesaid, however, shall hold the revenues mentioned above, surrendered into the hands of the aforesaid Count Ruprecht, as a fief from the count himself, and he in turn from us and our Church, in place of the aforesaid tithe.\nIn testimony of this confirmation and appropriation we have had the present letter secured with the protection of our seal. Given at Würzburg in the year of the Lord 1321, on the ninth day before the Kalends of November."
     }
   ],
   "facts": [
@@ -90,6 +97,28 @@
       ],
       "type": "generic",
       "content": "received the revenues at Rosenberg Castle in Syndoltsheim as a fief from the Rosenbergs and granted them onward as a fief to the Bishopric of Würzburg."
+    },
+    {
+      "person": "Eberhard von Rosenberg",
+      "personTitle": [
+        "Edelknecht"
+      ],
+      "type": "title"
+    },
+    {
+      "person": "Wiprecht von Rosenberg",
+      "personTitle": [
+        "Edelknecht"
+      ],
+      "type": "title"
+    },
+    {
+      "person": "Gotfried",
+      "personTitle": [
+        "Bischof zu Würzburg"
+      ],
+      "type": "generic",
+      "content": "confirmed the exchange between Seligenthal and the Rosenbergs and appropriated the Ruchsheim tithe to Seligenthal Monastery."
     }
   ],
   "mention": [
@@ -103,8 +132,10 @@
       "place": "rosenberg-town"
     },
     {
+      "place": "sindolsheim-church"
+    },
+    {
       "place": "wurzburg"
     }
-  ],
-  "research": "Hohenlohisches Urkundenbuch Nr. 100 is headed 20 September 1321, although its date clause IX kalendas Novembris means 24 October, as in Nr. 102. The printed Latin text in Gudenus, Codex diplomaticus anecdotorum, p. 738–739, describes Eberhard and Wipert as fratres of Arnold, whereas the Hohenlohe regests call them his brother’s sons; the relationship in the original should be checked. https://www.e-rara.ch/download/pdf/11846832.pdf"
+  ]
 }
