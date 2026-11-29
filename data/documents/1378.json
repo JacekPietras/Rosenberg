@@ -53,9 +53,6 @@
       "person": "Albrecht in Bischofsheim"
     },
     {
-      "place": "bischofsheim"
-    },
-    {
       "place": "bürgstadt"
     },
     {
@@ -65,7 +62,10 @@
       ]
     },
     {
-      "person": "Eberhard von Grumbach"
+      "person": "Eberhard von Grumbach",
+      "personTitle": [
+        "Amtmann zu Bischofsheim"
+      ]
     },
     {
       "person": "Eberhard von Hartheim"
