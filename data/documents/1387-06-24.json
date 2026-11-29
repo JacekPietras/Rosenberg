@@ -1,12 +1,23 @@
 {
   "date": "1387-06-24",
-  "label": "Franken",
+  "label": [
+    "Franken",
+    "important"
+  ],
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 100 U 1387 Juni 24",
       "url": "https://www.landesarchiv-bw.de/plink/?f=7-199338",
       "german": "Ruprecht der Jüngste, Pfalzgraf bei Rhein, Herzog in Bayern urkundet, dass er mit Graf Johann von Wertheim überein gekommen ist, dass ihre Leute im Amt Lauda keine Todesfallabgabe entrichten sollen, bis auf Widerruf.",
-      "english": "Ruprecht der Jüngere, Count Palatine of the Rhine and Duke in Bavaria, records that he has reached an agreement with Hans von Wertheim, Graf that their people in the Lauda district are not to pay a death duty until further notice."
+      "english": "Ruprecht der Jüngere, Count Palatine of the Rhine and Duke in Bavaria, records that he has reached an agreement with Hans von Wertheim, Graf that their people in the Lauda district are not to pay a death duty until further notice.",
+      "img": [
+        {
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=729&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000000729%2Ftitlaufn_0000199338%2F07_0000199338_0001_7-199338-1.jpg"
+        },
+        {
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=729&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000000729%2Ftitlaufn_0000199338%2F07_0000199338_0002_7-199338-2.jpg"
+        }
+      ]
     }
   ],
   "facts": [
