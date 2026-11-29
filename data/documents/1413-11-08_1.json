@@ -8,8 +8,7 @@
     {
       "source": "Reichsstadt Nürnberg, Kirchen, Urkunden (St. Sebald, St. Lorenz, Moritzkapelle, Ottmarskapelle, Marienkapelle) 8",
       "url": [
-        "https://www.deutsche-digitale-bibliothek.de/item/VEIJLUM3IDTFJLKOCC6DL6H6G44E5EDP",
-        "https://www.gda.bayern.de/show/797b5df2-c25d-4eba-9e31-87891bb670b9/1"
+        "https://www.deutsche-digitale-bibliothek.de/item/VEIJLUM3IDTFJLKOCC6DL6H6G44E5EDP"
       ],
       "german": "Der Nürnberger Schultheiß, Ritter Hans von Rosemberg, vidimiert für Cunrad Haller das Testament der Katrein, Tochter Ulrichs und Katrein Hallers und Witwe des Ritters Erckinger Zollner. Das Testament war am 27. September 1411 errichtet worden. Zeugen der Vidimierung: Weygell Graser und Cunrad Paumgartner. Siegler: das Gerichtssiegel von Nürnberg. Datiert auf den Mittwoch vor Martinstag 1413 (8. November 1413).",
       "english": "Hans von Rosenberg, Ritter, Schultheiß zu Nuremberg, authenticates for Konrad Haller a copy of the testament of Katrein, daughter of Ulrich and Katrein Haller and widow of Erckinger Zollner, Ritter. The testament had been made on 27 September 1411. Witnesses to the authentication: Weygell Graser and Konrad Paumgartner. Sealer: the court seal of Nuremberg. Dated Wednesday before Martinmas 1413 (8 November 1413).",
@@ -59,100 +58,7 @@
         "Schultheiß zu Nürnberg"
       ],
       "type": "generic",
-      "content": "authenticated for Konrad Haller a copy of Katrein Haller’s testament, made on 27 September 1411."
-    },
-    {
-      "person": "Hans von Rosenberg",
-      "personTitle": [
-        "Ritter",
-        "Schultheiß zu Nürnberg"
-      ],
-      "type": "generic",
-      "content": "issued with the Schöpfen of Nürnberg a sealed copy of Katrey’s will to Konrad Haller for himself and in connection with his guardianship of the Haller benefice."
-    },
-    {
-      "person": "Weygell Graser",
-      "type": "generic",
-      "content": "witnessed the issue of a sealed copy of Katrey’s will by Hans von Rosenberg and the Schöpfen of Nürnberg."
-    },
-    {
-      "person": "Konrad Paumgartner",
-      "personTitle": [
-        "der Elter"
-      ],
-      "type": "generic",
-      "content": "witnessed the issue of a sealed copy of Katrey’s will by Hans von Rosenberg and the Schöpfen of Nürnberg."
-    },
-    {
-      "person": "Katrey",
-      "type": "spouse",
-      "of": "Erkinger Zollner",
-      "ofTitle": [
-        "Ritter"
-      ],
-      "ofDeceased": true,
-      "date": "1411-09-27"
-    },
-    {
-      "person": "Erkinger Zollner",
-      "personTitle": [
-        "Ritter"
-      ],
-      "type": "death",
-      "diedBefore": "1411-09-28",
-      "date": "1411-09-27"
-    },
-    {
-      "person": "Katreyn",
-      "personDeceased": true,
-      "type": "parent",
-      "of": "Katrey",
-      "date": "1411-09-27"
-    },
-    {
-      "person": "Katreyn",
-      "type": "death",
-      "diedBefore": "1411-09-28",
-      "date": "1411-09-27"
-    },
-    {
-      "person": "Katrey",
-      "type": "sibling",
-      "of": "Ulrich",
-      "date": "1411-09-27"
-    },
-    {
-      "person": "Katrey",
-      "type": "parent",
-      "of": "Beatrix",
-      "date": "1411-09-27"
-    },
-    {
-      "person": "Beatrix",
-      "type": "spouse",
-      "of": "Wirich von Trewtlingen",
-      "date": "1411-09-27"
-    },
-    {
-      "person": "Mertein Haller",
-      "type": "kin",
-      "of": "Katrey",
-      "term": "Vettern",
-      "date": "1411-09-27"
-    },
-    {
-      "person": "Peter Haller",
-      "type": "kin",
-      "of": "Katrey",
-      "term": "Vettern",
-      "date": "1411-09-27"
-    },
-    {
-      "person": "Kunz Haller",
-      "type": "kin",
-      "of": "Katrey",
-      "term": "Vettern",
-      "date": "1411-09-27"
+      "content": "issued with the Schöpfen of Nürnberg a sealed copy of Katrein’s testament, made on 27 September 1411, to Konrad Haller for himself and in connection with his guardianship of the Haller benefice."
     }
   ],
   "mention": [
