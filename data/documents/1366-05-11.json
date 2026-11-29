@@ -1,9 +1,6 @@
 {
   "date": "1366-05-11",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
+  "label": "Franken",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim F-US 9 Nr. 46",
@@ -12,7 +9,18 @@
       "english": "Acknowledgment by Konrad von Uissigheim and his wife Ottilie concerning an agreement concluded with the Carthusian monastery of Grünau regarding the irrigation of meadows at Dietenhan.\n\nDate: 11 May 1366.",
       "img": [
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=3627&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000003627%2Ftitlaufn_0000129161%2F07_0000129161_0001_7-129161-1.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=3627&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000003627%2Ftitlaufn_0000129161%2F07_0000129161_0001_7-129161-1.jpg",
+          "seals": [
+            {
+              "person": "Konrad von Uissigheim",
+              "position": "0.5230,0.7555",
+              "size": 0.05899999999999998,
+              "width": 0,
+              "wideningRotation": 0,
+              "rotation": 0,
+              "type": "helm"
+            }
+          ]
         },
         {
           "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=3627&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000003627%2Ftitlaufn_0000129161%2F07_0000129161_0002_7-129161-2.jpg"

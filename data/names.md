@@ -188,7 +188,7 @@ Osanna, Joanna
 Ottilia, Otilia, Ottilie
 Petrisa, Petrissa
 Regina
-Richtze, Reytza, Richeza, Richza
+Richtze, Reytza, Richeza, Richza, Rychtze, Rychtze, Richza, Richeza, Richenza, Rixa, Richisa, Richesa
 Rosina
 Rufina, Rofina, Ruffina
 Selind, Selant, Selende, Sieglinde, Siglind
