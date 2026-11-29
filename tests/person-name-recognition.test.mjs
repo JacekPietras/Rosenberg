@@ -39,6 +39,21 @@ test('recognizes a parenthesized von in a debt acknowledgment', () => {
     projectNames, byNames, places), 'Reinhard von Uissigheim');
 });
 
+test('recognizes an editorially bracketed particle and surname with a trailing title', () => {
+  const scenarioPlaces = [...places, { name: 'Rosenbach', variations: ['Rosenbach'] },
+    { name: 'Würzburg', variations: ['Würzburg'] }];
+  const scenarioTitles = `${titles}\n${projectTitles}`;
+  const scenarioPattern = buildSourcePersonPattern(projectNames, particles, scenarioPlaces, scenarioTitles, connectors, byNames);
+  const source = 'Johann Hartmann [von Rosenbach], Bishop of Würzburg, etc.';
+  const result = findPersonNameMentions(source, scenarioTitles, connectors, particles,
+    projectNames, byNames, scenarioPlaces, scenarioPattern);
+  assert.deepEqual(result.singles.map(({ text, route, titles: found }) => ({ text, route, titles: found })), [{
+    text: 'Johann Hartmann [von Rosenbach], Bishop of Würzburg',
+    route: 'Hans Hartmann von Rosenbach',
+    titles: ['Bischof zu Würzburg'],
+  }]);
+});
+
 test('recognizes the parties in a pledge debt description, including King Sigmund', () => {
   const scenarioNames = projectNames;
   const scenarioTitles = `${titles}\n${projectTitles}`;

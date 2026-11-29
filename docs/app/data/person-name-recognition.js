@@ -235,7 +235,8 @@ function composeSourceSource(d) {
   const byNameSurname = alt.byName
     ? `,?\\s+(?:${alt.byName})${N}(?:\\s+${particle}\\s+${place})?(?:\\s+(?:zu|zum)\\s+${placeAny})?${placeNote}${trailingTitles}`
     : never;
-  const familySurname = `[\\s,]+(?:(?:${particle}|\\(\\s*${particle}\\s*\\))|von\\s+(?:und|u\\.|and)\\s+zu)\\s+${placeClause}${placeNote}${trailingTitles}${designation}(?:${birth})?`;
+  const familyPart = `(?:(?:${particle}|\\(\\s*${particle}\\s*\\))|von\\s+(?:und|u\\.|and)\\s+zu)\\s+${placeClause}`;
+  const familySurname = `[\\s,]+(?:\\[\\s*(?=[^\\]\\n]*\\])|)${familyPart}(?:\\s*\\])?${placeNote}${trailingTitles}${designation}(?:${birth})?`;
   const barePlace = `(?<!\\.)(?:,\\s|\\s)${place}${trailingTitles}(?:${birth})?`;
   const surname = `(?:${byNameSurname}|${familySurname}|${birth}|${barePlace})`;
 
@@ -279,6 +280,7 @@ export function buildSourcePersonPattern(namesText, particlesText, places, title
 function cleanSpan(raw, d) {
   let text = String(raw ?? '')
     .replace(/\s+/gu, ' ')
+    .replace(new RegExp(`\\[\\s*((?:${d.alt.particle || never})\\s+[^\\[\\]]+)\\s*\\]`, 'giu'), '$1')
     .replace(/\(\s*(von\.?|v\.|de|an|van|zu)\s*\)/giu, '$1')
     .replace(/(\p{L})\((\p{L}+)\)/gu, '$1$2')
     .replace(/(\p{L})\[(\p{L}+)\]/gu, '$1$2')
@@ -793,8 +795,9 @@ export function findPersonNameMentions(text, titleText = '', connectorText = '',
   const d = dictionaryFor(titleText, connectorText, particleText, namesText, byNamesText, places);
   const coordinated = coordinatedByNameMatches(value, titleText, connectorText, particleText, namesText, byNamesText, places);
   const singles = [];
+  const bracketedFamily = new RegExp(`^\\[\\s*(?:${d.alt.particle || never})\\s+(?:${d.alt.place || never})\\s*\\]$`, 'iu');
   const explicitIds = [...value.matchAll(/\[[^\]]+\]/gu)]
-    .filter((match) => !/^\[\s*[IVXLCDM]+\.?\s*\]$/u.test(match[0]))
+    .filter((match) => !/^\[\s*[IVXLCDM]+\.?\s*\]$/u.test(match[0]) && !bracketedFamily.test(match[0]))
     .map((match) => [match.index, match.index + match[0].length]);
   const patterns = [
     ...(sourcePattern ? [{ kind: 'source', pattern: sourcePattern }] : []),

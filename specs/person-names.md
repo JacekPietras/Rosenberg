@@ -52,6 +52,10 @@ or between the given names and the particle:
 | Simple titles | Single title words and epithets from `data/titles-age.md` (`der Jüngere`, `der Ältere`) and `data/titles-office.md` (`Ritter`, `Vogt`, `der Rote`); the first form of a group is canonical |
 | Full titles | A simple title with an optional `zu`/`zum <place>` or `an <place>`: `Vogt zu Lauda`, `Vizedom zu Amberg` (source `Vitzthum zu Amberg`); listed places use the canonical form from the Place row, `of <place>` becomes `zu <place>`. The recognizer may retain a one-word unlisted place in a recognized title, but it is not normalized; report it for the place list. An unlisted place must be a capitalized word that is not an article, pronoun, or similar function word (`the`, `der`, `his` …) and never includes trailing punctuation (`Amtmann zu Hanau.` → `Amtmann zu Hanau`). |
 
+An editorial bracket around a particle and listed place is retained in the
+matched text and omitted from the route: `Johann Hartmann [von Rosenbach]`
+is recognized as `Hans Hartmann von Rosenbach`.
+
 For a listed by-name followed by the Rosenberg place, `von Rosenberg` and
 `zu Rosenberg` forms identify the same family name: `Schenk von Rosenberg`
 and `Schenk zu Rosenberg` are equal family-name forms. This equivalence is
