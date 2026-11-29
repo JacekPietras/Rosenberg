@@ -16,7 +16,6 @@ Bartholomäus, Barthel, Barthelme, Barthelmä, Bartholomaeus, Bartholomä, Barth
 Batt
 Bernger, Berngern
 Bernhard
-Marquart
 Berthold, Bertholt, Bertold, Bertolt, Betzmann
 Bolko
 Boppe, Bopp, Boppo, Poppo
@@ -85,7 +84,7 @@ Kraft, Craffto, Craft, Krafto
 Kuno, Cone, Cono, Cune, Cuno, Cuone, Kono, Kuon, Kuone
 Kunz, Chunt, Chuntz, Chuntze, Chunz, Concz, Concze, Conntz, Conntzen, Contz, Contze, Conz, Conze, Cuncz, Cuncze, Cunntz, Cuntcz, Cuntz, Cuntze, Cuntzen, Cunz, Guntz, Koncze, Kontz, Konz, Konze, Kuncz, Kuncze, Kunczen, Kuntz, Kuntze, Kunze // are shortened versions of Konrad, but not used as it\! [1401 March 5]
 Kurt
-Leonhard, Lenhart, Leonardus, Leonhardus, Leonhart, Lienhart, Linhard, Linhart, Lienhard
+Leonhard, Lenhart, Leonardus, Leonhardus, Leonhart, Lienhard, Lienhart, Linhard, Linhart
 Leopold, Lupold, Luppold
 Lionhart
 Lorenz
@@ -94,6 +93,7 @@ Manegold
 Mangold
 Marcus, Marx
 Marquard
+Marquart
 Martin
 Mathern
 Maximilian
@@ -125,7 +125,7 @@ Steyn, Stein
 Thame
 Thomas, Thoma, Thoman
 Tönies
-Ulrich, Ulricus, Virich, Vlreich, Vlricus, Ullrich
+Ulrich, Ullrich, Ulricus, Virich, Vlreich, Vlricus
 Urban
 Valentin
 Veit
@@ -145,7 +145,7 @@ Wolfgang
 Wolfram, Wolframus
 Wulfing
 Yttel
-Zaisolph, Hansolf, Seisolph, Zaisolf, Zaisolff, Zeisolf, Zeisolff, Zeisolph, Zeysolph, Zeißolff
+Zaisolph, Hansolf, Seisolph, Zaisolf, Zaisolff, Zeisolf, Zeisolff, Zeisolph, Zeißolff, Zeysolph
 Zeisel
 
 # Women
@@ -163,7 +163,6 @@ Clara, Clare, Klara
 Dorothea
 Ela
 Elchana
-Gisela, Getzel
 Elche
 Elchine, Elchina
 Elichin
@@ -171,6 +170,7 @@ Elisabeth, Eilse, Elisabet, Elizabet, Elizabeth, Els, Elsa, Elsbet, Elsbeth, Els
 Eva
 Felizitas, Felicitas
 Gertrud, Gerdrud, Gertraud
+Gisela, Getzel
 Guda
 Guota
 Helena
@@ -188,7 +188,7 @@ Margaretha, Margareta, Margarete, Margarethe, Margarethå, Margeth, Margett, Mar
 Maria
 Osanna, Joanna
 Ottilia, Otilia, Ottilie
-Petrisa, Petrissa, Petersch
+Petrisa, Petersch, Petrissa
 Regina
 Richtze, Reytza, Richenza, Richesa, Richeza, Richisa, Richza, Rixa, Rychtze
 Rosina

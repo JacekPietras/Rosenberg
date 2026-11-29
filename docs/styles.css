@@ -572,3 +572,9 @@ main:has(#map-container) { display: flex; height: calc(100dvh - 5.2rem); min-hei
 .statistics-page .people-tree { overflow: auto; }
 .statistics-page .people-tree-node .people-tree-name { font-size: 13px; }
 .statistics-page .people-tree-node .people-tree-detail { font-size: 18px; font-weight: 700; }
+.statistics-chart { margin-top: 2rem; }
+.statistics-chart-scroll { overflow-x: auto; margin-top: 1rem; }
+.statistics-chart svg { display: block; color: var(--ink); font-size: 12px; }
+.statistics-chart svg text { fill: currentColor; }
+.statistics-chart-grid line { stroke: var(--line); }
+.statistics-chart-bars rect { fill: #548bc2; }
