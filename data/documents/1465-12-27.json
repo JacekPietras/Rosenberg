@@ -1,9 +1,6 @@
 {
   "date": "1465-12-27",
-  "label": [
-    "to review",
-    "Proposed: Mönch"
-  ],
+  "label": "Mönch",
   "entries": [
     {
       "source": "Hauptstaatsarchiv Stuttgart A 602 Nr 3023 = WR 3023",
@@ -15,7 +12,8 @@
           "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=1238&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_1%2Folf%2Fbestand_0000001238%2Ftitlaufn_0000028158%2F01_0000028158_0001_1-28158-1.jpg"
         },
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=1238&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_1%2Folf%2Fbestand_0000001238%2Ftitlaufn_0000028158%2F01_0000028158_0002_1-28158-2.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=1238&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_1%2Folf%2Fbestand_0000001238%2Ftitlaufn_0000028158%2F01_0000028158_0002_1-28158-2.jpg",
+          "deleted": true
         }
       ]
     }

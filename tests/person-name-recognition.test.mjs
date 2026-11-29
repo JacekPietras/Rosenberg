@@ -54,6 +54,19 @@ test('recognizes an editorially bracketed particle and surname with a trailing t
   }]);
 });
 
+test('recognizes a by-name followed by an editorially bracketed particle and place', () => {
+  const scenarioPlaces = [...places, { name: 'Bödigheim', variations: ['Bödigheim'] }];
+  const scenarioPattern = buildSourcePersonPattern(projectNames, particles, scenarioPlaces, projectTitles, connectors, byNames);
+  const source = 'as feoffee for Diether Rüdt [von Bödigheim], the underage son';
+  const result = findPersonNameMentions(source, projectTitles, connectors, particles,
+    projectNames, byNames, scenarioPlaces, scenarioPattern);
+  assert.deepEqual(result.singles.map(({ text, route, titles: found }) => ({ text, route, titles: found })), [{
+    text: 'Diether Rüdt [von Bödigheim]',
+    route: 'Diether Rüd von Bödigheim',
+    titles: [],
+  }]);
+});
+
 test('recognizes the parties in a pledge debt description, including King Sigmund', () => {
   const scenarioNames = projectNames;
   const scenarioTitles = `${titles}\n${projectTitles}`;
