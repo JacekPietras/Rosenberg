@@ -48,6 +48,9 @@
       "place": "bickenbach"
     },
     {
+      "person": "Eberhard Rüd"
+    },
+    {
       "person": "Eberhard Schenk"
     },
     {
@@ -57,13 +60,16 @@
       "place": "erbach"
     },
     {
+      "person": "Konrad Rüd",
+      "personTitle": [
+        "Burggraf zu Wildenberg"
+      ]
+    },
+    {
       "person": "Konrad von Bickenbach"
     },
     {
       "person": "Ulrich von Bickenbach"
-    },
-    {
-      "place": "wildenberg-castle"
     }
   ]
 }
