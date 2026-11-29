@@ -2,8 +2,7 @@
   "date": "1372-01-03",
   "label": [
     "Franken",
-    "to review",
-    "Proposed: Schenk"
+    "Schenk"
   ],
   "entries": [
     {
@@ -28,7 +27,8 @@
           "src": "https://www.gda.bayern.de/digitalisat/iiif/c45e6120-166b-4061-b2c0-cc7c4b77c5c2/1/full/max/0/default.jpg"
         },
         {
-          "src": "https://www.gda.bayern.de/digitalisat/iiif/c45e6120-166b-4061-b2c0-cc7c4b77c5c2/2/full/max/0/default.jpg"
+          "src": "https://www.gda.bayern.de/digitalisat/iiif/c45e6120-166b-4061-b2c0-cc7c4b77c5c2/2/full/max/0/default.jpg",
+          "deleted": true
         }
       ]
     }
