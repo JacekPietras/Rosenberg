@@ -339,7 +339,7 @@ function scan(text, d) {
   };
   const normalizeParticle = (word) => {
     const form = lower(word);
-    if (form === 'v.' || form === 'von.') return 'von';
+    if (form === 'v.' || form === 'von.' || form === 'vom') return 'von';
     return form === 'zum' ? 'zu' : d.particle.get(form) ?? form;
   };
 

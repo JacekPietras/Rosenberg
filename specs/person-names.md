@@ -45,7 +45,7 @@ or between the given names and the particle:
 | Given names | One or more canonical forms from `data/names.md` under `# Men` or `# Women` (`Conradus` → `Konrad`) |
 | By-names | Forms in `data/by-names.md` are never given names. When a listed form directly precedes a Rosenberg particle-place name, it joins that name into the family name: `Hans Schenk von Rosenberg` has given name `Hans` and family name `Schenk von Rosenberg`. A following `zu <place>` is ordinarily a title/place designation, not part of that family name. A by-name that is also a title word (`Voit`, `Voyt`) is a by-name there, never the title `Vogt`: `Friedrich Voit von Rosenberg` is not `Friedrich von Rosenberg, Vogt`. |
 | Ordinal | A Roman numeral after a given name may appear in source text and is consumed during recognition, but omitted from the recognized route name. |
-| Particle | `von`, `de`, `v.`, `van` … from `data/nobiliary_particles.md`, as the source has it; `v.` and `von.` become `von` |
+| Particle | `von`, `de`, `v.`, `van` … from `data/nobiliary_particles.md`, as the source has it; `v.`, `von.` and `vom` become `von` |
 | Place | A place variation from `list_place_variations.py`, written in its canonical form: the first variation of its record (`Ussinkeim` → `Uissigheim`, `Nuremberg` → `Nürnberg`). The same form is used in routes, title places, and designations. |
 | `zu <place>` | Optional second place, part of the name when the source attaches it to the person; contracted `zum <place>` has the same meaning and normalizes to `zu <place>` |
 | Name connector | `genannt`, `called`, `known as` and listed forms introduce a designation. In constructions such as `Eberhard genannt von Rosenberg`, the following `von Rosenberg` is the designation, not a surname component. |
@@ -171,7 +171,7 @@ recognizer treats the place after them differently from other offices.
   `an`), keep it as in the source and report it for the list.
 - Latin or variant forms (`miles`, `armiger`, `v.`) in a name are likewise
   corrected to the German form: titles to the first form of their group in
-  `data/titles-office.md` or `data/titles-age.md`; `v.` and `von.` to `von`; other particles stay as in the
+  `data/titles-office.md` or `data/titles-age.md`; `v.`, `von.` and `vom` to `von`; other particles stay as in the
   source.
 
 ## Titles and position

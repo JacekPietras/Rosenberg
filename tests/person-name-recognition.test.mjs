@@ -5,7 +5,7 @@ import { moduleUrl } from './browser-module.mjs';
 
 const { buildSourcePersonPattern, coordinatedByNameMatches, coordinatedByNameRouteNames, findPersonNameMentions, personMentionClass, personRouteName, splitPersonNameTitles } = await import(await moduleUrl(new URL('../docs/app/data/person-name-recognition.js', import.meta.url)));
 const names = '# Men\nArnold, Arnolt\nAnna\nKonrad, Conradus\nEberhard\nEbirhart\nGeorg\nHans\nHeinrich\nHartmut\nJohann\nMargaretha\nMichael\nPeter\nWilhelm\nWiprecht\n# Women\nElisabeth, Elsbeth\nJuliane';
-const particles = 'von\nv.\nvon.\nde\nan\nvan\nzu';
+const particles = 'von\nvom\nv.\nvon.\nde\nan\nvan\nzu';
 const places = [{ name: 'Rosenberg', variations: ['Rosenberg'] }, { name: 'Uissigheim', variations: ['Uissigheim', 'Ussinkeim'] }, { name: 'Lauda', variations: ['Lauda'] }, { name: 'Amberg', variations: ['Amberg'] }, { name: 'Durn', variations: ['Durn', 'Dürn'] }, { name: 'Thüngen', variations: ['Thüngen'] }, { name: 'Michelsberg', variations: ['Michelsberg'] }, { name: 'Landstein', variations: ['Landstein'] }, { name: 'Helmstadt', variations: ['Helmstadt'] }, { name: 'Pappenheim', variations: ['Pappenheim'] }, { name: 'Bartenstein', variations: ['Bartenstein'] }, { name: 'Marschalk', variations: ['Marschalk'] }];
 const titles = '# Younger\nder Jüngere, the Younger\nder Junge\n# Older\nder Ältere, the Elder, the Older\nder Alte\n# Offices and ranks\nAmtmann, Amtman, Ambtman, Ambtmann, Amptman, Amptmann, Ambetman\nRitter, Ritters, miles, Knight\nVogt, advocatus\nVizedom, Vitzthum, Vizthum, Vitztum, Vizdom\nder Rote, Rufus';
 const connectors = await readFile(new URL('../data/name-connectors.md', import.meta.url), 'utf8');
@@ -27,6 +27,16 @@ test('recognizes the documented canonical and reordered name forms', () => {
     pattern.lastIndex = 0;
     assert.equal(pattern.test(form), true, form);
   }
+});
+
+test('recognizes vom as von while preserving the source mention', () => {
+  const result = findPersonNameMentions('Hans vom Rosenberg witnessed.', titles, connectors, particles,
+    names, byNames, places, pattern);
+  assert.deepEqual(result.singles.map(({ text, route }) => ({ text, route })), [
+    { text: 'Hans vom Rosenberg', route: 'Hans von Rosenberg' },
+  ]);
+  assert.equal(personRouteName('Hans vom Rosenberg', titles, connectors, particles, names, byNames, places),
+    personRouteName('Hans von Rosenberg', titles, connectors, particles, names, byNames, places));
 });
 
 test('recognizes a parenthesized von in a debt acknowledgment', () => {
