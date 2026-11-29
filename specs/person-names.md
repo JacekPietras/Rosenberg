@@ -195,6 +195,9 @@ recognizer treats the place after them differently from other offices.
   Hiltpold`). In `Elector Ludwig and Philipp zu Speyer, Bischof` the title
   and place after the list belong to the last person (`Bischof zu Speyer`) and
   the leading title to the first (`Kurfürst`).
+- A possessive `his` immediately before a trailing title is ignored when
+  interpreting the title: `Konrad Rüdt, his Burggraf zu Wildenberg` has the
+  title `Burggraf zu Wildenberg`.
 - A single word that matches a title directly after one given name is a
   surname, not a title (`Georg Keller`); after a comma it is a title.
 

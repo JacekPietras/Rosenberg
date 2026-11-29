@@ -223,7 +223,7 @@ function composeSourceSource(d) {
   const ordinal = `\\s+(?:\\(\\s*${ROMAN}\\.?\\s*\\)|\\[\\s*${ROMAN}\\.?\\s*\\]|${ROMAN}${N}\\.?)`;
   const byNameGuard = alt.byName ? `(?!(?:${alt.byName})\\s+(?:${particle})\\s)` : '';
   const innerTitles = hasTitles ? `(?:[\\s,;]+${byNameGuard}${titleTail})*` : '';
-  const trailingTitles = hasTitles ? `(?:[\\s,;]+${titleTail})*` : '';
+  const trailingTitles = hasTitles ? `(?:[\\s,;]+(?:his\\s+)?${titleTail})*` : '';
   const namingConnector = alt.connector ? `(?:\\s+(?:${alt.connector}))?` : '';
   const placeNote = '(?:\\s*\\(-?[\\p{L}\\p{N}]+-?\\))?';
   const placeClause = `${place}(?:\\s+(?:zu|zum|an)\\s+${place})*`;
@@ -434,6 +434,11 @@ function scan(text, d) {
     const mark = position;
 
     if (eat(re.possessive)) continue;
+    const possessiveTitle = /^his\s+/iu.exec(text.slice(position));
+    if (possessiveTitle) {
+      position += possessiveTitle[0].length;
+      if (peek(re.title) === null) position = mark;
+    }
     const ordinal = /^[IVXLCDM]+\.?$/u.test(peek(re.ordinal) ?? '') ? eat(re.ordinal) : null;
     if (ordinal) {
       if (!state.ordinal) state.ordinal = ordinal.replace(/\.$/u, '');

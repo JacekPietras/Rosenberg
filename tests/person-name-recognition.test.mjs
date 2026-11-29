@@ -217,6 +217,21 @@ test('assigns an intervening office title to Konrad without attaching it to Eber
   }
 });
 
+test('recognizes an office title preceded by a possessive after a name variant', () => {
+  const scenarioPlaces = [...places, { name: 'Wildenberg', variations: ['Wildenberg'] }];
+  const scenarioTitles = `${titles}\n${projectTitles}`;
+  const scenarioPattern = buildSourcePersonPattern(projectNames, particles, scenarioPlaces,
+    scenarioTitles, connectors, byNames);
+  const sentence = 'that Ritter Konrad Rüdt (Rude), his Burggraf zu Wildenberg, paid Hencze';
+  const result = findPersonNameMentions(sentence, scenarioTitles, connectors, particles,
+    projectNames, byNames, scenarioPlaces, scenarioPattern);
+  assert.deepEqual(result.singles.map(({ text, route, titles: found }) => ({ text, route, titles: found })), [{
+    text: 'Ritter Konrad Rüdt (Rude), his Burggraf zu Wildenberg',
+    route: 'Konrad Rüd',
+    titles: ['Ritter', 'Burggraf zu Wildenberg'],
+  }]);
+});
+
 test('recognizes Mönch von Rosenberg zu Hainstadt as one person mention', () => {
   const scenarioPattern = buildSourcePersonPattern(projectNames, particles, places,
     `${titles}\n${projectTitles}`, connectors, byNames);
