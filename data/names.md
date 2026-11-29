@@ -53,6 +53,7 @@ Gero
 Gerung, Gerunch
 Gotfried, Godefrid, Gotfridus, Gotfrit, Gottfried
 Gozwin, Goczwin, Godezwin
+Gutend, Gudent, Gütenden
 Götz, Gocze, Goczen, Goetz, Gotze, Gotzen, Gotzze, Götzze
 Günther, Guentherus, Guntherus
 Hank
@@ -79,11 +80,10 @@ Jost, Jobst, Jodocus, Jodok, Jošt
 Julius
 Karl, Carl
 Kilian
-Gutend, Gütenden, Gudent
 Konrad, Chonradus, Chunrad, Chunrado, Chunradus, Chunrat, Chuonrad, Chuonradus, Chuonrat, Chvnradus, Connrad, Connrat, Conrad, Conrade, Conradi, Conrado, Conrads, Conradt, Conradts, Conradus, Conrat, Conrath, Conratten, Cunrad, Cunraden, Cunradi, Cunradt, Cunradus, Cunrat, Cunrath, Cunreth, Cuonradus, Cvnrad
 Kraft, Craffto, Craft, Krafto, Krapfto
 Kuno, Cone, Cono, Cune, Cuno, Cuone, Kono, Kuon, Kuone
-Kunz, Chunt, Chuntz, Chuntze, Chunz, Concz, Concze, Conntz, Conntzen, Contz, Contze, Conz, Conze, Cuncz, Cuncze, Cunntz, Cuntcz, Cuntz, Cuntze, Cuntzen, Cunz, Guntz, Koncze, Kontz, Konz, Konze, Kuncz, Kuncze, Kunczen, Kuntz, Kuntze, Kunze, Cuoncz // are shortened versions of Konrad, but not used as it\! [1401 March 5]
+Kunz, Chunt, Chuntz, Chuntze, Chunz, Concz, Concze, Conntz, Conntzen, Contz, Contze, Conz, Conze, Cuncz, Cuncze, Cunntz, Cuntcz, Cuntz, Cuntze, Cuntzen, Cunz, Cuoncz, Guntz, Koncze, Kontz, Konz, Konze, Kuncz, Kuncze, Kunczen, Kuntz, Kuntze, Kunze // are shortened versions of Konrad, but not used as it\! [1401 March 5]
 Kurt
 Leonhard, Lenhart, Leonardus, Leonhardus, Leonhart, Lienhard, Lienhart, Linhard, Linhart
 Leopold, Lupold, Luppold
@@ -158,6 +158,7 @@ Amalie, Amalia
 Anastasia
 Anna, Anne, Ennel, Ennelin
 Barbara
+Berta, Berchta, Berchte, Bertha, Perch, Perchta
 Brigitta
 Christiana, Christina, Christine
 Clara, Clare, Klara
@@ -187,6 +188,7 @@ Lambert, Lambertus, Lambrecht, Lampert, Lamprecht, Landebert
 Magdalena
 Margaretha, Margareta, Margarete, Margarethe, Margarethå, Margeth, Margett, Margret, Margreth, Margretha
 Maria
+Mathilde, Mathildis, Matilda, Mechthild, Mechtild, Mechtilde
 Osanna, Joanna
 Ottilia, Otilia, Ottilie
 Petrisa, Petersch, Petrissa
@@ -197,10 +199,8 @@ Rufina, Rofina, Ruffina
 Selind, Selant, Selende, Sieglinde, Siglind
 Septia
 Sibylla, Sibyl
-Berta, Bertha, Perch, Perchta, Berchta, Berchte
 Sophia
 Ursula, Urssel
-Mathilde, Mechthild, Matilda, Mathildis, Mechthild, Mechtild, Mechtilde
 Uta, Utha
 Veronika
 Walpurga, Walburga

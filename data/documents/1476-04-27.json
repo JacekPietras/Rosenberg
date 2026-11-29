@@ -19,13 +19,13 @@
   ],
   "facts": [
     {
-      "person": "Bertha von Rosenberg",
+      "person": "Hans von Liechtenstein von Nicolspurg",
+      "personDeceased": true,
       "type": "spouse",
-      "of": "Hans von Liechtenstein von Nicolspurg",
-      "ofDeceased": true
+      "of": "Berta von Rosenberg"
     },
     {
-      "person": "Bertha von Rosenberg",
+      "person": "Berta von Rosenberg",
       "type": "generic",
       "content": "deposited her will and related documents with the authorities of Vienna."
     }
