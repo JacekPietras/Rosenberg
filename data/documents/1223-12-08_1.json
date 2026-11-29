@@ -1,7 +1,10 @@
 {
   "date": "1223-12-08",
   "place": "Frankfurt",
-  "label": "Franken",
+  "label": [
+    "Franken",
+    "to review"
+  ],
   "transcribed": true,
   "entries": [
     {
@@ -10,6 +13,12 @@
       "summary": "Erzbischof Siegfried (II.) von Mainz genehmigt, daß der Edle Albert von Ingelstatt die Güter zu Ussenkeim, die er von dem Erzstift Mainz zu Lehen trägt, dem Kloster Brunnebach als Eigen übergibt und dafür dem Erzstift Eigengüter in Hochusen zu Lehen aufträgt.",
       "latin": "Laienzeugen: Konrat von Hohenloch, Friderich von Boppenhusen, Gotfrit von Elpersheim, Hermann Lesche u. a. Datum Frankvort VI. idus Decembris pontificatus anno 23.",
       "english": "Archbishop Siegfried II of Mainz consents to the noble Albert von Ingelstatt transferring to Bronnbach Abbey as free property the holdings at Uissigheim that he holds in fief from the archbishopric of Mainz, and in return enfeoffing the archbishopric with freehold properties at Hochhausen. Lay witnesses included Konrad von Hohenlohe, Friedrich von Boppenhausen, Gotfried von Elpersheim, Hermann Lesche, and others. Given at Frankfurt on the sixth day before the Ides of December, in the 23rd year of the archbishop's pontificate."
+    },
+    {
+      "source": "RIplus Regg. EB Mainz 2 [n. 1086]",
+      "url": "https://www.regesta-imperii.de/id/ee13aeb0-1979-497b-8767-908709216316",
+      "german": "genehmigt, dass der edle Albert von Ingelstatt seine lehengüter zu Uessigheim der kirche zu Bronnbach als eigenthum gab, nachdem er dem Stift Mainz seine eigengüter zu Hochusen zu lehen aufgetragen hatte.\n\nZeugen: Dompropst Gerboto, Sifrit Propst zu Aschaffenburg, Luteger Propst zu Rastorf, Albert v. Kuglenberc domherr zu Mainz; von Aschaffenburg: Godebolt Dechant, Heinrich v. Ravenspurc und Simon Stiftsherren. Laien: Konrad v. Ente, Konrat v. Hohenloch, Friderich v. Boppenhusen, Gotfrid v. Elpersheim, Hermann Lesche, Konrat vicedom von Aschaffenburg, Wernher marschalc, Embricho Vogt, Bertholt von Maspach, Embrico v. Goltpach.",
+      "english": "Approves the donation by the noble Albert von Ingelstatt of his fiefs at Uissigheim to the church of Bronnbach as allodial property, after he had enfeoffed the Mainz chapter with his allodial properties at Hochusen. Witnesses: Gerboto, cathedral provost; Sifrit, provost at Aschaffenburg; Luteger, provost at Rastorf; Albert von Kuglenberc, Mainz canon; from Aschaffenburg: Godebolt, dean; Heinrich von Ravenspurc and Simon, canons. Laymen: Konrad von Ente, Konrat von Hohenloch, Friderich von Boppenhusen, Gotfrid von Elpersheim, Hermann Lesche, Konrat, vicedom zu Aschaffenburg, Wernher, marshal; Embricho, Vogt; Bertholt von Maspach; Embrico von Goltpach."
     }
   ],
   "facts": [
