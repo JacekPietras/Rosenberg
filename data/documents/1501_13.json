@@ -1,23 +1,32 @@
 {
-  "date": "1501-1700",
-  "label": "to review",
+  "date": "1501",
+  "label": "Franken",
   "entries": [
     {
-      "source": "StAWü, Geistliche Sachen 2332/1/2",
+      "source": "BayHStA, Reichskammergericht 799/I-II",
       "url": [
-        "https://www.gda.bayern.de/gvl/document/dedd91fb-76bd-4096-a4f6-cf4f23c89865",
-        "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++18254A80-07A8-4E26-A24F-614646C6F89B&parent_id="
+        "https://www.gda.bayern.de/gvl/document/9735bdaf-b3c1-4696-9cb5-8b673e8f1c01",
+        "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++E2F58792-7DBF-4E20-9314-8FC1171B7752&parent_id="
       ],
-      "german": "Instumenta provisionis p. Daniel v. Wonsheim, Johann v. Bibra, Wolfgang Conrad Kagler, Hartmann v. Rosenbach, Balthasar von der Kere, Christ. Voit v. Salzburg",
-      "english": "Instruments of provision for Father Daniel von Wonsheim, Hans von Bibra, Wolfgang Conrad Kagler, Hartmann von Rosenberg, Balthasar von der Kere, and Christ. Voit von Salzburg."
+      "german": "Schreiben der Grafen Kraft und Johann von Hohenlohe an Erasmus, Friedrich und Zaisolf von Rosenberg wegen der beabsichtigten Auslösung der fünf Dörfer 1501 (Q 30);",
+      "english": "Letter the Counts Kraft and Hans von Hohenlohe to Erasmus, Friedrich and Zaisolph von Rosenberg concerning the beabsichtigten Auslösung the fünf villages 1501 (Q 30);"
     }
   ],
   "mention": [
     {
-      "person": "Hans von Bibra"
+      "person": "Erasmus von Rosenberg"
     },
     {
-      "person": "Hartmann von Rosenberg"
+      "person": "Friedrich von Rosenberg"
+    },
+    {
+      "person": "Hans von Hohenlohe"
+    },
+    {
+      "person": "Kraft von Hohenlohe"
+    },
+    {
+      "person": "Zaisolph von Rosenberg"
     }
   ]
 }
