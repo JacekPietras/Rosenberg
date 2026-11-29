@@ -124,7 +124,9 @@ def main(argv=None):
         failed = failed or result.returncode != 0
     def generate_mentions():
         result = subprocess.run(
-            ["node", str(LINTERS / "generate_mentions.mjs")],
+            # Native compilation of the large recognition patterns can exhaust
+            # V8's heap. Interpret them in this process instead.
+            ["node", "--regexp-interpret-all", str(LINTERS / "generate_mentions.mjs")],
             cwd=ROOT,
             capture_output=True,
             text=True,
