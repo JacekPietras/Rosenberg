@@ -15,7 +15,90 @@
       "english": "Arnold von Uissigheim der Ältere, Ritter, Arnold von Uissigheim der Jüngere, Ritter, and Heinrich von Uissigheim and Eberhard von Uissigheim, brothers of Arnold von Uissigheim der Jüngere, have made an agreement with Rudolf IV, Graf von Wertheim, with whom Arnold von Uissigheim der Jüngere had been in dispute. Arnold von Uissigheim der Jüngere swears that he will leave the territory by the coming Candlemas for ten years, stay at least forty miles from Wertheim, and not return before the ten years have elapsed without the count’s permission. The four men von Uissigheim swear that they will never obstruct the safe conduct of Count Rudolf and his heirs. If they do, they must enter Wertheim when summoned and remain there until the matter is settled amicably or by law. They and the six men named below swear a ten-year Urfehde. The six are Wilhelme and Konrad der Ältere auf der Niderbusch from Aschhausen, Chunz Rude, son of Sir Wiprecht Rude, Eberhard Rude, son of Sir Eberhard Rude, Konrad von Uissigheim, Ernn Erkinger von Uissigheim, his brother, and Wiprecht von Rosenberg, Knecht. Anyone who breaks the Urfehde must enter Wertheim within eight days when summoned and remain there until the matter is settled. Anyone among the four or six who has a claim against the counts or their people must bring it in Wertheim within one month, where the castle retainers will decide it. The count must carry out the judgment within the following month; otherwise the claimant may seize his property. Witnesses are Hans von Riedern, Eberhard von Rosenberg, Vogt zu Dürn, and Arnold von Rosenberg, Ritter. The four, the six, and the witnesses seal the agreement.",
       "img": [
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=703&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000000703%2Ftitlaufn_0000154260%2F07_0000154260_0001_7-154260-1.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=703&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000000703%2Ftitlaufn_0000154260%2F07_0000154260_0001_7-154260-1.jpg",
+          "seals": [
+            {
+              "person": "Arnold von Uissigheim",
+              "position": "0.0728,0.8633",
+              "size": 0.18000000000000008,
+              "width": 0,
+              "wideningRotation": 0,
+              "rotation": -19.3,
+              "type": "helm"
+            },
+            {
+              "person": "Arnold von Uissigheim",
+              "position": "0.1811,0.8809",
+              "size": 0.09050000000000001,
+              "width": 0.062,
+              "wideningRotation": -9.5,
+              "rotation": 27.6,
+              "type": "swans"
+            },
+            {
+              "person": "Heinrich von Uissigheim",
+              "position": "0.2503,0.8646",
+              "size": 0.11000000000000003,
+              "width": 0,
+              "wideningRotation": 0,
+              "rotation": 4.6,
+              "type": "swans"
+            },
+            {
+              "person": "Eberhard von Uissigheim",
+              "position": "0.3169,0.8303",
+              "size": 0.11450000000000003,
+              "width": 0,
+              "wideningRotation": 0,
+              "rotation": -2.3,
+              "type": "swans"
+            },
+            {
+              "person": "Arnold von Rosenberg",
+              "position": "0.9221,0.8912",
+              "size": 0.13600000000000004,
+              "width": 0,
+              "wideningRotation": 0,
+              "rotation": 20.1,
+              "type": "contrepalle"
+            },
+            {
+              "person": "vogt_zu_Durn",
+              "position": "0.8165,0.8994",
+              "size": 0.11850000000000002,
+              "width": 0,
+              "wideningRotation": 0,
+              "rotation": -6.5,
+              "type": "swans"
+            },
+            {
+              "person": "Wiprecht von Rosenberg",
+              "position": "0.7738,0.8842",
+              "size": 0.13000000000000003,
+              "width": 0.103,
+              "wideningRotation": -9.8,
+              "rotation": -5.3,
+              "type": "helm"
+            },
+            {
+              "person": "Erkinger von Uissigheim",
+              "position": "0.7064,0.9239",
+              "size": 0.11300000000000003,
+              "width": 0.136,
+              "wideningRotation": -35.7,
+              "rotation": -29.2,
+              "type": "contrepalle"
+            },
+            {
+              "person": "Konrad von Uissigheim",
+              "position": "0.6394,0.8544",
+              "size": 0.10700000000000003,
+              "width": 0.09,
+              "wideningRotation": 0.2,
+              "rotation": 4.1,
+              "type": "swans"
+            }
+          ]
         },
         {
           "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=703&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000000703%2Ftitlaufn_0000154260%2F07_0000154260_0002_7-154260-2.jpg"
