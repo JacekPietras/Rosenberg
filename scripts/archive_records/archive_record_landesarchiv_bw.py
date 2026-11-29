@@ -35,8 +35,7 @@ IMAGE_SELECT_RE = re.compile(
     re.I | re.S,
 )
 OPTION_RE = re.compile(
-    r'<option\s+[^>]*value=["\']([^"\']+)["\'][^>]*>\s*'
-    r'(recto|verso|Bild\s*\d+)\s*</option>',
+    r'<option\s+[^>]*value=["\']([^"\']+)["\'][^>]*>',
     re.I,
 )
 SCOPE_RE = re.compile(r"scopeid_besta=(\d+)", re.I)
@@ -116,9 +115,7 @@ def read_viewer(opener, zoom_url: str, record_id: str, aid: str) -> tuple[str, d
     fields.setdefault("aid", aid)
     image_select = IMAGE_SELECT_RE.search(viewer_html)
     options = OPTION_RE.findall(image_select.group(1)) if image_select else []
-    recto_verso = [value for value, label in options if label.casefold() in {"recto", "verso"}]
-    selected_options = recto_verso or [value for value, _ in options]
-    page_names = list(dict.fromkeys(selected_options))
+    page_names = list(dict.fromkeys(html.unescape(value) for value in options))
     if not page_names and fields.get("bilddatei"):
         page_names = [fields["bilddatei"]]
     if not page_names:
