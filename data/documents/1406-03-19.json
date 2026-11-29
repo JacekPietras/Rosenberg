@@ -1,9 +1,6 @@
 {
   "date": "1406-03-19",
-  "label": [
-    "to review",
-    "Proposed: Schenk"
-  ],
+  "label": "Schenk",
   "entries": [
     {
       "source": "StAWü, Kloster St. Stephan Würzburg Urkunden 287",
@@ -18,7 +15,8 @@
           "src": "https://www.gda.bayern.de/digitalisat/iiif/f8a36c05-202d-4a58-8e0d-652fd2b2842e/1/full/max/0/default.jpg"
         },
         {
-          "src": "https://www.gda.bayern.de/digitalisat/iiif/f8a36c05-202d-4a58-8e0d-652fd2b2842e/2/full/max/0/default.jpg"
+          "src": "https://www.gda.bayern.de/digitalisat/iiif/f8a36c05-202d-4a58-8e0d-652fd2b2842e/2/full/max/0/default.jpg",
+          "deleted": true
         }
       ]
     }
