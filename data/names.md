@@ -15,7 +15,6 @@ Balthasar
 Bartholomäus, Barthel, Barthelme, Barthelmä, Bartholomaeus, Bartholomä, Bartholomê
 Batt
 Bernger, Berngern
-Manegold
 Bernhard
 Berthold, Bertholt, Bertold, Bertolt, Betzmann
 Bolko
@@ -52,7 +51,7 @@ Gerhard, Gerhardus
 Gerlach
 Gero
 Gerung, Gerunch
-Gotfried, Godefrid, Gotfridus, Gottfried, Gotfrit
+Gotfried, Godefrid, Gotfridus, Gotfrit, Gottfried
 Gozwin, Goczwin, Godezwin
 Götz, Gocze, Goczen, Goetz, Gotze, Gotzen, Gotzze, Götzze
 Günther, Guentherus, Guntherus
@@ -81,7 +80,7 @@ Julius
 Karl, Carl
 Kilian
 Konrad, Chonradus, Chunrad, Chunrado, Chunradus, Chunrat, Chuonrad, Chuonradus, Chuonrat, Chvnradus, Connrad, Connrat, Conrad, Conrade, Conradi, Conrado, Conrads, Conradt, Conradts, Conradus, Conrat, Conrath, Conratten, Cunrad, Cunraden, Cunradt, Cunradus, Cunrat, Cunrath, Cunreth, Cuonradus, Cvnrad
-Kraft, Craffto, Krafto, Craft
+Kraft, Craffto, Craft, Krafto
 Kuno, Cone, Cono, Cune, Cuno, Cuone, Kono, Kuon, Kuone
 Kunz, Chuntz, Chuntze, Chunz, Concz, Concze, Conntz, Conntzen, Contz, Contze, Conz, Conze, Cuncz, Cuncze, Cunntz, Cuntcz, Cuntz, Cuntze, Cuntzen, Cunz, Guntz, Koncze, Kontz, Konz, Konze, Kuncz, Kuncze, Kunczen, Kuntz, Kuntze, Kunze // are shortened versions of Konrad, but not used as it\! [1401 March 5]
 Kurt
@@ -90,6 +89,7 @@ Leopold, Lupold, Luppold
 Lionhart
 Lorenz
 Ludwig, Ludewig, Ludovicus, Lutz, Lutzo, Lutzonis
+Manegold
 Mangold
 Marcus, Marx
 Marquard
