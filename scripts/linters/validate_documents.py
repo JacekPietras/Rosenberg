@@ -72,6 +72,12 @@ def remove_bracketed_variants(text, variants):
     for match in BRACKETED_VARIANT.finditer(text):
         right = (match.group(1) or match.group(2)).strip()
         right_groups = variants.get(right.casefold(), set())
+        if "-" in right and re.fullmatch(r"[\w-]+", right) and len(right.replace("-", "")) >= 2:
+            wildcard = re.compile("^" + ".*".join(map(re.escape, right.casefold().split("-"))) + "$", re.DOTALL)
+            right_groups = right_groups | {
+                group for form, groups in variants.items() if wildcard.fullmatch(form)
+                for group in groups if group[0] == "place"
+            }
         if not right_groups:
             continue
         prefix = text[:match.start()].rstrip()
