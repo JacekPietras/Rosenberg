@@ -34,5 +34,25 @@
       "german": "Verkauf der Hälfte des großen und kleinen Zehnten zu Bobstadt an Endres von Grumbach, Kt Mgh, durch Michel [I.] von Rosenberg, Ritter, 1478 [Feb. 22; Regest];",
       "english": "Sale by Michel [I] von Rosenberg, knight, of half the greater and lesser tithes at Bobstadt to Endres von Grumbach, Commander of the Teutonic Order at Mergentheim, 1478 [22 February; abstract]."
     }
+  ],
+  "mention": [
+    {
+      "person": "Arnold von Rosenberg"
+    },
+    {
+      "place": "bobstadt"
+    },
+    {
+      "person": "Georg von Rosenberg"
+    },
+    {
+      "place": "grumbach"
+    },
+    {
+      "person": "Michael von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ]
+    }
   ]
 }

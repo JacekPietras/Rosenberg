@@ -1,6 +1,9 @@
 {
   "date": "1460-02-08",
-  "label": "Franken",
+  "label": [
+    "Franken",
+    "to review"
+  ],
   "entries": [
     {
       "source": "Staatsarchiv Ludwigsburg, B 250 U 53",
@@ -9,7 +12,15 @@
         "https://www.deutsche-digitale-bibliothek.de/item/7J3DQRDMZZ3A72ESR45RYHNB6KIRECRT"
       ],
       "german": "Ulrich von Rosenberg, Rüdiger von Mergentheim genannt Sützel, Wilhelm von Tottenheim (Dottenheim), der Junge zu Messelhausen, Martin von Uissigheim (Ussickeim) beurkunden, daß sie dem Landkomtur und der Deutschordensballei zu Franken 1150 rheinische Gulden schulden und ihnen dafür jährlich am Sankt Martinstag 56 Gulden Zins bezahlen müssen. Bürgen sind: 1) Herr Heinrich Zobel, 2) Eberhart von Berlichingen, 3) Jörg Hund, 4) Dieter von Berlichingen, 5) Eberhart Truchseß, 6) Hans Truchseß, 7) Raben Truchseß, 8) Hans von Absberg (Abßberg).",
-      "english": "Ulrich von Rosenberg, Rüdiger von Mergentheim called Sützel, Wilhelm von Dottenheim der Junge zu Messelhausen, and Martin von Uissigheim acknowledge that they owe 1,150 Rhenish guilders to the Landkomtur and the Teutonic Order bailiwick of Franconia, and must pay them 56 guilders in interest each year on St Martin’s Day. The guarantors are Sir Heinrich Zobel, Eberhard von Berlichingen, Jörg Hund, Diether von Berlichingen, Eberhard Truchseß, Hans Truchseß, Raben Truchseß, and Hans von Absberg."
+      "english": "Ulrich von Rosenberg, Rüdiger von Mergentheim called Sützel, Wilhelm von Dottenheim der Junge zu Messelhausen, and Martin von Uissigheim acknowledge that they owe 1,150 Rhenish guilders to the Landkomtur and the Teutonic Order bailiwick of Franconia, and must pay them 56 guilders in interest each year on St Martin’s Day. The guarantors are Sir Heinrich Zobel, Eberhard von Berlichingen, Jörg Hund, Diether von Berlichingen, Eberhard Truchseß, Hans Truchseß, Raben Truchseß, and Hans von Absberg.",
+      "img": [
+        {
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=5255&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_2%2Folf%2Fbestand_0000005255%2Ftitlaufn_0001232051%2F02_0001232051_0003_2-1232051-3.jpg"
+        },
+        {
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=5255&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_2%2Folf%2Fbestand_0000005255%2Ftitlaufn_0001232051%2F02_0001232051_0004_2-1232051-4.jpg"
+        }
+      ]
     }
   ],
   "facts": [

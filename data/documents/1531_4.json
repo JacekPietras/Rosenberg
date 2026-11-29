@@ -6,9 +6,7 @@
       "source": [
         "Generallandesarchiv Karlsruhe 72 Nr. 9882"
       ],
-      "url": [
-        "https://www.landesarchiv-bw.de/plink/?f=4-1641645"
-      ],
+      "url": "https://www.landesarchiv-bw.de/plink/?f=4-1641645",
       "german": "Würzburgische Lehen der von Rosenberg.\n\nLaufzeit: 1531-1578\n\nEnthält: Enthält u. a.: Lehen in Zimmern, Neckarelz, Diedesheim, Neubronn, Oberndorf, Streichental und Bofsheim (Mutungssachen, Versicherung von Krediten und Witwengütern etc.).",
       "english": "Würzburg fiefs of the von Rosenberg family.\n\nDate range: 1531-1578\n\nContains: Among other things: fiefs in Zimmern, Neckarelz, Diedesheim, Neubronn, Oberndorf, Streichental, and Bofsheim (presentation matters, securing of credits and widow's property, etc.)."
     }
@@ -18,6 +16,20 @@
       "subject": "the von Rosenberg family",
       "type": "generic",
       "content": "held fiefs from the Bishop zu Würzburg in places including Zimmern, Neckarelz, Diedesheim, Neubronn, Oberndorf, Streichental, and Bofsheim."
+    }
+  ],
+  "mention": [
+    {
+      "place": "boffsheim"
+    },
+    {
+      "place": "rosenberg-town"
+    },
+    {
+      "place": "wurzburg"
+    },
+    {
+      "place": "zimmern"
     }
   ]
 }
