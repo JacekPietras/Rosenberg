@@ -1,0 +1,44 @@
+{
+  "date": "1499-04-25",
+  "label": "to review",
+  "transcribed": true,
+  "entries": [
+    {
+      "source": "Codex diplomaticus anecdotorum, Tomus III, Epitaphia, S. 984, Nr. 70",
+      "url": "https://doi.org/10.3931/e-rara-40388",
+      "latin": "Anno . . MCCCCIC. VII Kal. Maii Honesta Matrona ANNA Rosenberg, Iohannis zum Iungen quondam Relicta, & Christi pauperum specialis Amica.",
+      "english": "In the year 1499, on the seventh day before the Kalends of May [25 April], the honorable matron Anna Rosenberg, formerly the widow of Johann zum Jungen and a special friend of Christ's poor."
+    }
+  ],
+  "facts": [
+    {
+      "person": "Anna Rosenberg",
+      "personTitle": [
+        "Honesta Matrona"
+      ],
+      "type": "generic",
+      "content": "was the widow of Johann zum Jungen."
+    },
+    {
+      "person": "Anna Rosenberg",
+      "personTitle": [
+        "Honesta Matrona"
+      ],
+      "type": "death",
+      "diedOn": "1499-04-25"
+    },
+    {
+      "person": "Anna Rosenberg",
+      "personTitle": [
+        "Honesta Matrona"
+      ],
+      "type": "generic",
+      "content": "was a special friend of Christ's poor."
+    }
+  ],
+  "mention": [
+    {
+      "person": "Hans zum Jungen"
+    }
+  ]
+}
