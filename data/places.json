@@ -389,6 +389,17 @@
     "lon": 9.74974
   },
   {
+    "id": "deubach",
+    "variations": [
+      "Deubach",
+      "Dewbach"
+    ],
+    "lat": 49.54797,
+    "lon": 9.770656,
+    "category": "village",
+    "description": "A settlement recorded as a hamlet in 1255. Source: https://www.leo-bw.de/en-GB/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/3991/Lauda-K%C3%B6nigshofen-Deubach"
+  },
+  {
     "id": "dertingen",
     "variations": [
       "Dertingen"
@@ -1422,6 +1433,17 @@
       "Nüremberg"
     ],
     "showOnMap": false
+  },
+  {
+    "id": "oberbalbach",
+    "variations": [
+      "Oberbalbach",
+      "Obernbalbach"
+    ],
+    "lat": 49.5394,
+    "lon": 9.7928,
+    "category": "village",
+    "description": "A village recorded as Balbach superior in 1260. Source: https://www.leo-bw.de/en-US/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/4004/Oberbalbach"
   },
   {
     "id": "oberschuepf",
