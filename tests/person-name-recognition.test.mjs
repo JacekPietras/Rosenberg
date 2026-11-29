@@ -446,6 +446,22 @@ test('recognizes a called designation after a person name without absorbing it i
   assert.equal(personMentionClass('Peter von Rosenberg', connectors, particles), 'person-mention-blue');
 });
 
+test('keeps a called designation with the first of two related namesakes', () => {
+  const scenarioPlaces = [
+    { name: 'Uissigheim', variations: ['Uissigheim', 'Üssigheim'] },
+    { name: 'Rannenberg', variations: ['Rannenberg'] },
+  ];
+  const scenarioTitles = `${titles}\n${projectTitles}`;
+  const scenarioPattern = buildSourcePersonPattern(names, particles, scenarioPlaces, scenarioTitles, connectors, byNames);
+  const sentence = "Konrad von Uissigheim, called von Rannenberg, and his brother's son, Konrad von Üssigheim, Edelknecht, ";
+  const result = findPersonNameMentions(sentence, scenarioTitles, connectors, particles,
+    names, byNames, scenarioPlaces, scenarioPattern);
+  assert.deepEqual(result.singles.map(({ route, titles: found }) => ({ route, titles: found })), [
+    { route: 'Konrad von Uissigheim', titles: ['genannt von Rannenberg'] },
+    { route: 'Konrad von Uissigheim', titles: ['Edelknecht'] },
+  ]);
+});
+
 test('recognizes gen. von Rosenberg as the canonical designation of Diether von Helmstadt', () => {
   const scenarioTitles = `${titles}\n${projectTitles}`;
   const scenarioPattern = buildSourcePersonPattern(projectNames, particles, places,

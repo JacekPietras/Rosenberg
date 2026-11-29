@@ -1549,6 +1549,14 @@
     "showOnMap": false
   },
   {
+    "id": "rannenberg",
+    "variations": [
+      "Rannenberg",
+      "Ranneberg"
+    ],
+    "showOnMap": false
+  },
+  {
     "id": "reichelsburg-aub",
     "variations": [
       "Reichelsburg",
@@ -1953,6 +1961,7 @@
       "Ußinkeim",
       "Uzzinchein",
       "Ussekein",
+      "Üssigheim",
       "Vssenkeym",
       "Vssenkeim",
       "Vssinkein",
