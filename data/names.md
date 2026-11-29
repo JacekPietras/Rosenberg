@@ -145,7 +145,7 @@ Wolfgang
 Wolfram, Wolframus
 Wulfing
 Yttel
-Zaisolph, Hansolf, Seisolph, Zaisolf, Zaisolff, Zeisolf, Zeisolff, Zeisolph, Zeysolph
+Zaisolph, Hansolf, Seisolph, Zaisolf, Zaisolff, Zeisolf, Zeisolff, Zeisolph, Zeysolph, Zeißolff
 Zeisel
 
 # Women
