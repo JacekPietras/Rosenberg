@@ -255,6 +255,8 @@
     "id": "bronnbach",
     "variations": [
       "Bronnbach",
+      "Brunnebach",
+      "Brunnbach",
       "Bronnbach Abbey",
       "Bronnbach Monastery",
       "Kloster Bronnbach",
@@ -291,6 +293,13 @@
       "Buchen",
       "Bucheim",
       "Bucheym"
+    ],
+    "showOnMap": false
+  },
+  {
+    "id": "dachsbach",
+    "variations": [
+      "Dachsbach"
     ],
     "showOnMap": false
   },

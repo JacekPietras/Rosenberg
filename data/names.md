@@ -80,7 +80,7 @@ Jost, Jobst, Jodocus, Jodok, Jošt
 Julius
 Karl, Carl
 Kilian
-Konrad, Chonradus, Chunrad, Chunrado, Chunradus, Chunrat, Chuonrad, Chuonradus, Chuonrat, Chvnradus, Connrad, Connrat, Conrad, Conrade, Conradi, Conrado, Conrads, Conradt, Conradts, Conradus, Conrat, Conrath, Conratten, Cunrad, Cunraden, Cunradt, Cunradus, Cunrat, Cunrath, Cunreth, Cuonradus, Cvnrad
+Konrad, Chonradus, Chunrad, Chunrado, Chunradus, Chunrat, Chuonrad, Chuonradus, Chuonrat, Chvnradus, Connrad, Connrat, Conrad, Conrade, Conradi, Conrado, Conrads, Conradt, Conradts, Conradus, Conrat, Conrath, Conratten, Cunrad, Cunraden, Cunradi, Cunradt, Cunradus, Cunrat, Cunrath, Cunreth, Cuonradus, Cvnrad
 Kraft, Craffto, Craft, Krafto
 Kuno, Cone, Cono, Cune, Cuno, Cuone, Kono, Kuon, Kuone
 Kunz, Chunt, Chuntz, Chuntze, Chunz, Concz, Concze, Conntz, Conntzen, Contz, Contze, Conz, Conze, Cuncz, Cuncze, Cunntz, Cuntcz, Cuntz, Cuntze, Cuntzen, Cunz, Guntz, Koncze, Kontz, Konz, Konze, Kuncz, Kuncze, Kunczen, Kuntz, Kuntze, Kunze // are shortened versions of Konrad, but not used as it\! [1401 March 5]
@@ -163,6 +163,7 @@ Clara, Clare, Klara
 Dorothea
 Ela
 Elchana
+Gisela, Getzel
 Elche
 Elchine, Elchina
 Elichin
@@ -187,7 +188,7 @@ Margaretha, Margareta, Margarete, Margarethe, Margarethå, Margeth, Margett, Mar
 Maria
 Osanna, Joanna
 Ottilia, Otilia, Ottilie
-Petrisa, Petrissa
+Petrisa, Petrissa, Petersch
 Regina
 Richtze, Reytza, Richenza, Richesa, Richeza, Richisa, Richza, Rixa, Rychtze
 Rosina
