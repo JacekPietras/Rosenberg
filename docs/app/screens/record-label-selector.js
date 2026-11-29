@@ -38,6 +38,31 @@ export function setupRecordLabelSelector({ state, repository, rerender, escapeHt
   };
 
   document.addEventListener('click', async (event) => {
+    const removeReviewButton = event.target.closest('[data-remove-review-label]');
+    if (removeReviewButton) {
+      const path = removeReviewButton.dataset.removeReviewLabel;
+      const doc = state.documents.get(path);
+      const labels = labelsFor(doc);
+      if (!doc || !state.canEditDocuments || state.active !== 'documents' || !path.startsWith('data/documents/') ||
+          !labels.some((label) => label.toLocaleLowerCase() === 'to review') ||
+          !labels.some((label) => label.toLocaleLowerCase() !== 'to review' && !/^proposed:/i.test(label))) return;
+      const remaining = (Array.isArray(doc.label) ? doc.label : [doc.label]).filter((label) => String(label || '').trim().toLocaleLowerCase() !== 'to review');
+      const updated = { ...doc, label: remaining.length === 1 ? remaining[0] : remaining };
+      const status = removeReviewButton.closest('.document-heading-aside')?.querySelector('.record-delete-status');
+      removeReviewButton.disabled = true;
+      if (status) status.textContent = 'Saving…';
+      try {
+        const result = await repository.saveDocument(path, updated);
+        state.documents.set(path, updated);
+        markSaved(path, result.version);
+        await rerender();
+      } catch (error) {
+        if (status) status.textContent = `Could not save labels: ${error.message}`;
+        removeReviewButton.disabled = false;
+      }
+      return;
+    }
+
     const confirmButton = event.target.closest('[data-confirm-proposed-label]');
     if (confirmButton) {
       const path = confirmButton.dataset.confirmProposedLabel;

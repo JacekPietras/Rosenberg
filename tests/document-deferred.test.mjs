@@ -52,6 +52,9 @@ test('Split appears for three distinct four-digit years in English entries', () 
   assert.match(labeled, /data-delete-document/);
   const proposed = renderer.renderDocument({ label: ['to review', 'Proposed: Franken'], entries: [] }, 'data/documents/example.json', 0);
   assert.match(proposed, /data-confirm-proposed-label="data\/documents\/example.json" data-proposed-label="Proposed: Franken"/);
+  assert.doesNotMatch(proposed, /data-remove-review-label/);
+  assert.match(renderer.renderDocument({ label: ['to review', 'Franken'], entries: [] }, 'data/documents/example.json', 0), /data-remove-review-label/);
+  assert.doesNotMatch(renderer.renderDocument({ label: 'to review', entries: [] }, 'data/documents/example.json', 0), /data-remove-review-label/);
   assert.doesNotMatch(renderer.renderDocument({ label: 'Proposed: ', entries: [] }, 'data/documents/example.json', 0), /data-confirm-proposed-label/);
   assert.match(render([]), /aria-label="Add record labels"/);
   state.canEditDocuments = false;

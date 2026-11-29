@@ -220,6 +220,7 @@ export function createDocumentRenderer({
     const date = doc.date && formatDate(doc.date) !== title ? `<small>${escapeHtml(formatDate(doc.date))}</small>` : '';
     const labels = (Array.isArray(doc.label) ? doc.label : [doc.label]).map((label) => String(label || '').trim()).filter(Boolean);
     const labelKeys = labels.map((label) => label.toLocaleLowerCase());
+    const canRemoveReview = labelKeys.some((label) => label !== 'to review' && !label.startsWith('proposed:'));
     const canEditLabels = state.canEditDocuments && path.startsWith('data/documents/');
     const labelEditor = canEditLabels && !labels.length
       ? `<button class="record-label-edit" type="button" data-edit-record-labels="${escapeHtml(path)}" aria-label="Add record labels" title="Add labels"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>`
@@ -243,6 +244,7 @@ export function createDocumentRenderer({
     const headingAside = labels.length || date || labelEditor || mentionLabels ? `<div class="document-heading-aside"><div class="record-labels">${labels.map((label) => {
       const proposed = label.match(/^Proposed:\s*(\S.*)$/i)?.[1]?.trim();
       const edit = canEditLabels ? `<button class="record-label record-label-button" type="button" data-edit-record-labels="${escapeHtml(path)}" aria-label="Edit record labels: ${escapeHtml(label)}">${escapeHtml(label)}</button>` : `<span class="record-label">${escapeHtml(label)}</span>`;
+      if (canEditLabels && canRemoveReview && label.toLocaleLowerCase() === 'to review') return `<span class="proposed-label"><button class="record-label-confirm" type="button" data-remove-review-label="${escapeHtml(path)}" aria-label="Remove to review label" title="Remove to review label"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>${edit}</span>`;
       return canEditLabels && proposed ? `<span class="proposed-label"><button class="record-label-confirm" type="button" data-confirm-proposed-label="${escapeHtml(path)}" data-proposed-label="${escapeHtml(label)}" aria-label="Accept proposed label: ${escapeHtml(proposed)}" title="Accept proposed label"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L19 7"/></svg></button>${edit}</span>` : edit;
     }).join('')}${labelEditor}${reviewLabelButton}${splitButton}${deleteButton}</div>${mentionLabels}<span class="record-delete-status" role="status" aria-live="polite"></span>${date}</div>` : '';
     const url = doc.url ? urlMarkup(doc.url) : '';
