@@ -197,8 +197,10 @@ Rufina, Rofina, Ruffina
 Selind, Selant, Selende, Sieglinde, Siglind
 Septia
 Sibylla, Sibyl
+Berta, Bertha, Perch, Perchta, Berchta, Berchte
 Sophia
 Ursula, Urssel
+Mathilde, Mechthild, Matilda, Mathildis, Mechthild, Mechtild, Mechtilde
 Uta, Utha
 Veronika
 Walpurga, Walburga
