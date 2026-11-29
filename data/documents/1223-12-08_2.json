@@ -15,5 +15,28 @@
       "german": "Erzbischof Siegfried (II.) von Mainz beurkundet, daß Graf Ludwig von Rienecke, der mainzische Lehengüter zu Uskein an das Kloster Bronnbach geschenkt hat, dem Erzstift dafür seine Eigengüter in Helkinberg zu Lehen aufgetragen habe. Mit fast den nämlichen Zeugen wie die vorhergehende Urkunde. Datum Frankinvort VI. idus Decembris, pontificatus anno 23.",
       "english": "Archbishop Siegfried II of Mainz certifies that Count Ludwig von Rieneck, who donated Mainz fiefs at Uissigheim to Bronnbach Abbey, has enfeoffed the archbishopric with his own freehold properties at Helkinberg in return. The witnesses were almost the same as those of the preceding charter. Given at Frankfurt on the sixth day before the Ides of December, in the 23rd year of the archbishop's pontificate."
     }
+  ],
+  "mention": [
+    {
+      "place": "bronnbach"
+    },
+    {
+      "person": "Erzbischof Siegfried",
+      "personTitle": [
+        "Erzbischof zu Mainz"
+      ]
+    },
+    {
+      "person": "Ludwig von Rieneck",
+      "personTitle": [
+        "Graf von Rieneck"
+      ]
+    },
+    {
+      "place": "mainz"
+    },
+    {
+      "place": "uissigheim"
+    }
   ]
 }

@@ -27,5 +27,25 @@
       "type": "generic",
       "content": "witnessed Archbishop Siegfried II of Mainz's consent to Albert von Ingelstatt's exchange of properties with Bronnbach Abbey."
     }
+  ],
+  "mention": [
+    {
+      "place": "aschaffenburg"
+    },
+    {
+      "place": "bronnbach"
+    },
+    {
+      "person": "Erzbischof Siegfried",
+      "personTitle": [
+        "Erzbischof zu Mainz"
+      ]
+    },
+    {
+      "place": "mainz"
+    },
+    {
+      "place": "uissigheim"
+    }
   ]
 }
