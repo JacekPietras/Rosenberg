@@ -1,9 +1,6 @@
 {
   "date": "1460-02-08",
-  "label": [
-    "Franken",
-    "to review"
-  ],
+  "label": "Franken",
   "entries": [
     {
       "source": "Staatsarchiv Ludwigsburg, B 250 U 53",
@@ -15,7 +12,27 @@
       "english": "Ulrich von Rosenberg, Rüdiger von Mergentheim called Sützel, Wilhelm von Dottenheim der Junge zu Messelhausen, and Martin von Uissigheim acknowledge that they owe 1,150 Rhenish guilders to the Landkomtur and the Teutonic Order bailiwick of Franconia, and must pay them 56 guilders in interest each year on St Martin’s Day. The guarantors are Sir Heinrich Zobel, Eberhard von Berlichingen, Jörg Hund, Diether von Berlichingen, Eberhard Truchseß, Hans Truchseß, Raben Truchseß, and Hans von Absberg.",
       "img": [
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=5255&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_2%2Folf%2Fbestand_0000005255%2Ftitlaufn_0001232051%2F02_0001232051_0003_2-1232051-3.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=5255&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_2%2Folf%2Fbestand_0000005255%2Ftitlaufn_0001232051%2F02_0001232051_0003_2-1232051-3.jpg",
+          "seals": [
+            {
+              "person": "Ulrich von Rosenberg",
+              "position": "0.1443,0.8338",
+              "size": 0.049499999999999975,
+              "width": 0.144,
+              "wideningRotation": 208.7,
+              "rotation": 21.8,
+              "type": "full"
+            },
+            {
+              "person": "Martin von Uissigheim",
+              "position": "0.2963,0.8163",
+              "size": 0.05849999999999998,
+              "width": 0,
+              "wideningRotation": 0,
+              "rotation": 0,
+              "type": "full"
+            }
+          ]
         },
         {
           "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=5255&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_2%2Folf%2Fbestand_0000005255%2Ftitlaufn_0001232051%2F02_0001232051_0004_2-1232051-4.jpg"
