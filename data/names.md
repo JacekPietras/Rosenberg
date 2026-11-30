@@ -18,7 +18,7 @@ Bernhard
 Berthold, Bertholt, Bertold, Bertolt, Betzmann
 Bolko
 Boppe, Bopp, Boppo, Poppo
-Burkhard, Burchard, Burkard, Burchart
+Burkhard, Burchard, Burchart, Burkard
 Busso
 Casimir, Kasimir, Kazmirus
 Caspar, Caſpar, Casper, Kaspar
@@ -56,7 +56,7 @@ Gutend, Gudent, Gütenden
 Götz, Gocze, Goczen, Goetz, Gotze, Gotzen, Gotzze, Götzze
 Günther, Guentherus, Guntherus
 Hank
-Hans, Hanemann, Hanns, Hanse, Iohannes, Jan, Jann, Joannes, Johan, Johann, Johannes, Johanns, Johans, Jon, Hanss
+Hans, Hanemann, Hanns, Hanse, Hanss, Hanß, Iohannes, Jan, Jann, Joannes, Johan, Johann, Johannes, Johanns, Johans, Jon
 Hartlieb, Hartlibus
 Hartmann
 Hartmut
@@ -74,8 +74,8 @@ Horneck, Hernecke
 Hoyer
 Jakob, Jacob, Jacobus, James, Jeckel
 Joachim
-Josef
-Jost, Jobst, Jodocus, Jodok, Jošt
+Joseph, Ioseph, Josef, Joseff, Josephus
+Jost, Jobst, Jodocus, Jodok, Jos, Jošt
 Julius
 Karl, Carl
 Kilian
@@ -88,7 +88,7 @@ Leonhard, Lenhart, Leonardus, Leonhardus, Leonhart, Lienhard, Lienhart, Linhard,
 Leopold, Lupold, Luppold
 Lionhart
 Lorenz
-Ludwig, Ludewig, Ludovicus, Lutz, Lutzo, Lutzonis
+Ludwig, Lucz, Ludewig, Ludovicus, Luitz, Lutz, Lutze, Lutzo, Lutzonis, Luz
 Manegold
 Mangold
 Marcus, Marx
@@ -96,6 +96,7 @@ Marquard
 Marquart
 Martin, Martein, Martinus, Mertein, Merten, Merteyn, Mertin
 Mathern
+Matthias, Mathias, Mathis, Mathys, Matis, Matthis
 Maximilian
 Melchior
 Michael, Michel, Micheln
@@ -170,7 +171,9 @@ Felizitas, Felicitas
 Gertrud, Gerdrud, Gertraud
 Gisela, Getzel
 Helena
-Irmtraut, Irmendrut, Irmentrurt, Jrmtrudis
+Irmtrud, Irmtraut, Irmendrut, Irmentrurt, Jrmtrudis
+Irmgard, Irmengard, Irmingard, Ermengard
+Irmel, Yrmel, Ermel, Yrmell, Irmela
 Johanna
 Juliana, Juliane, Julianen
 Jutta, Guda, Gude, Guota, Guote, Gut, Guta, Gute, Gutta, Jeute, Juta
