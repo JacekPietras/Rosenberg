@@ -1,4 +1,4 @@
-import { startApplication } from './app/bootstrap.js?v=240';
+import { startApplication } from './app/bootstrap.js?v=241';
 
 const localRefresh = document.querySelector('#local-refresh');
 if (localRefresh) {

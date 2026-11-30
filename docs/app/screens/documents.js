@@ -2,6 +2,7 @@ import { personHasFamilyName, personRouteName } from '../data/person-name-recogn
 import { factDate } from '../rendering/facts.js?v=9';
 import { dateSortValue } from '../rendering/dates.js';
 import { renderFactsView } from '../components/facts_view.js?v=10';
+import { confidencePercentage } from './document-confidence.js';
 
 export function createDocumentRenderer({
   state,
@@ -249,12 +250,14 @@ export function createDocumentRenderer({
     const needsMentionLabels = path.startsWith('data/documents/') && hasReviewLabels;
     const mentionLabels = needsMentionLabels ? `<div class="review-name-mentions" data-review-name-labels="${escapeHtml(path)}" aria-label="Labels in other documents where names are mentioned"></div>` : '';
     const mentionLabelTargets = needsMentionLabels ? ` data-review-label-path="${escapeHtml(path)}"` : '';
-    const headingAside = labels.length || date || labelEditor || mentionLabels ? `<div class="document-heading-aside"><div class="record-labels">${labels.map((label) => {
+    const confidence = path.startsWith('data/documents/') ? confidencePercentage(doc) : null;
+    const confidenceMarkup = confidence === null ? '' : `<small class="document-confidence">Confidence: ${confidence}%</small>`;
+    const headingAside = labels.length || date || labelEditor || mentionLabels || confidenceMarkup ? `<div class="document-heading-aside"><div class="record-labels">${labels.map((label) => {
       const proposed = label.match(/^Proposed:\s*(\S.*)$/i)?.[1]?.trim();
       const edit = canEditLabels ? `<button class="record-label record-label-button" type="button" data-edit-record-labels="${escapeHtml(path)}" aria-label="Edit record labels: ${escapeHtml(label)}">${escapeHtml(label)}</button>` : `<span class="record-label">${escapeHtml(label)}</span>`;
       if (canEditLabels && canRemoveReview && label.toLocaleLowerCase() === 'to review') return `<span class="proposed-label"><button class="record-label-confirm" type="button" data-remove-review-label="${escapeHtml(path)}" aria-label="Remove to review label" title="Remove to review label"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>${edit}</span>`;
       return canEditLabels && proposed ? `<span class="proposed-label"><button class="record-label-confirm" type="button" data-confirm-proposed-label="${escapeHtml(path)}" data-proposed-label="${escapeHtml(label)}" aria-label="Accept proposed label: ${escapeHtml(proposed)}" title="Accept proposed label"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L19 7"/></svg></button>${edit}</span>` : edit;
-    }).join('')}${labelEditor}${reviewLabelButton}${splitButton}${deleteButton}</div>${mentionLabels}<span class="record-delete-status" role="status" aria-live="polite"></span>${date}</div>` : '';
+    }).join('')}${labelEditor}${reviewLabelButton}${splitButton}${deleteButton}</div>${confidenceMarkup}${mentionLabels}<span class="record-delete-status" role="status" aria-live="polite"></span>${date}</div>` : '';
     const url = doc.url ? urlMarkup(doc.url) : '';
     const year = documentYear(doc);
     const anchor = year ? ` id="year-${year}-${index}"` : '';

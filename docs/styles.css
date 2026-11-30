@@ -164,6 +164,9 @@ main { max-width: 1180px; margin: 0 auto; padding: 1.5rem max(1.25rem, 0px) 4rem
 .label-sidebar .record-filter-include { color: var(--accent); background: var(--accent-soft); }
 .label-sidebar .record-filter-exclude { color: #68727d; background: var(--surface-raised); }
 .label-sidebar .record-filter-neutral { color: var(--faint); background: transparent; }
+.confidence-filter { display: grid; justify-items: center; gap: .3rem; padding: .6rem .25rem; color: var(--muted); text-align: center; font-size: .75rem; }
+.confidence-filter input { writing-mode: vertical-lr; direction: rtl; width: 1.5rem; height: 8rem; margin: 0; accent-color: var(--accent); cursor: pointer; }
+.document-confidence { font-variant-numeric: tabular-nums; }
 .record-label-dialog { width: min(28rem, calc(100vw - 2rem)); max-height: min(80vh, 42rem); padding: 1.35rem; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 1rem 3rem #0008; }
 .record-label-dialog::backdrop { background: #0009; backdrop-filter: blur(3px); }
 .record-label-dialog-form h2 { margin: 0 0 1rem; font-size: 1.2rem; }

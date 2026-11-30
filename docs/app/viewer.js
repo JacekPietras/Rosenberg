@@ -5,7 +5,8 @@ import { formatDate, dateSortValue } from './rendering/dates.js';
 import { renderPeopleTree, setupPeopleTreeZoom } from './screens/tree.js?v=125';
 import { renderActiveScreen } from './screens/router-view.js?v=28';
 import { documentAtMarker } from './components/document-navigation.js';
-import { createDocumentRenderer } from './screens/documents.js?v=48';
+import { createDocumentRenderer } from './screens/documents.js?v=49';
+import { hasProposedLabelFilter, meetsConfidenceThreshold } from './screens/document-confidence.js';
 import { setupDocumentTextEditor } from './components/document-text-editor.js?v=2';
 import { setupRecordLabelSelector } from './screens/record-label-selector.js?v=20';
 import { setupImageLabelSelector } from './screens/image-label-selector.js?v=3';
@@ -53,6 +54,7 @@ function savePreferences() {
   });
 }
 const state = { manifest: null, active: preferences.active, place: preferences.place, person: preferences.person, record: preferences.record, recordSource: null, navigationRecord: null, navigationRecordSource: null, recordLabels: preferences.recordLabels, toTranscribe: preferences.toTranscribe, hiddenRecordLabels: preferences.hiddenRecordLabels, sealNames: preferences.sealNames, sealType: preferences.sealType, imageRegions: preferences.imageRegions || [], language: preferences.language, showFacts: preferences.showFacts, darkMode: preferences.darkMode, canEditDocuments: false, documents: new Map(), people: [], personRecords: [], places: [], calibrationCities: [], personPattern: null, placePattern: null, snapshot: '', yearHighlightCleanup: null, sealHighlightCleanup: null, sealMarkerCleanup: null, lastRenderedDocumentsYear: null };
+state.confidenceThreshold = 0;
 state.familyView = preferences.familyView || 'facts';
 state.familyFocus = preferences.familyFocus || null;
 state.changeFamilyFocus = async (focus) => {
@@ -1188,6 +1190,7 @@ function visibleRecordPaths(paths) {
   const selectedBefore = state.recordLabels.length;
   const hiddenBefore = (state.hiddenRecordLabels || []).length;
   state.recordLabels = state.recordLabels.filter((label) => availableLabels.has(label));
+  if (!hasProposedLabelFilter(state.recordLabels)) state.confidenceThreshold = 0;
   state.hiddenRecordLabels = (state.hiddenRecordLabels || []).filter((label) => availableLabels.has(label));
   if (state.recordLabels.length !== selectedBefore || state.hiddenRecordLabels.length !== hiddenBefore) savePreferences();
   const selected = new Set(state.recordLabels);
@@ -1201,6 +1204,7 @@ function visibleRecordPaths(paths) {
   return paths.filter((path) => {
     if (state.recordSource && !citationIndex.recordHasSource(path, state.recordSource)) return false;
     if (state.toTranscribe && !isToTranscribe(path)) return false;
+    if (!meetsConfidenceThreshold(state.documents.get(path), state.recordLabels, state.confidenceThreshold)) return false;
     if (path === state.navigationRecord) return true;
     const labels = recordLabelForPath(path);
     const hasDistinctFamily = labels.some((label) => DISTINCT_FAMILIES.has(label));
@@ -1308,12 +1312,25 @@ function renderYearSidebar(paths, labelPaths = paths) {
       return `<a href="#" class="record-filter record-filter-${mode}" aria-label="${escapeHtml(label)}: ${modeLabel}" title="${escapeHtml(modeLabel)} — click to change" data-sidebar-type="label" data-label="${escapeHtml(key)}" data-path="${escapeHtml(path)}">${escapeHtml(text)}</a>`;
     })
     .join('');
-  return `${yearLinks ? `<aside class="year-sidebar" aria-label="Documents by year"><nav>${yearLinks}</nav></aside>` : ''}<aside class="label-sidebar" aria-label="Document filters"><nav><a href="#statistics" data-document-statistics>Statistics</a>${transcriptionLink}${labelLinks}</nav></aside>`;
+  const confidenceFilter = hasProposedLabelFilter(state.recordLabels)
+    ? `<div class="confidence-filter"><label for="confidence-threshold">Minimum confidence</label><output for="confidence-threshold">${state.confidenceThreshold}%</output><input id="confidence-threshold" type="range" min="0" max="100" step="1" value="${state.confidenceThreshold}" aria-label="Minimum confidence percentage"></div>` : '';
+  return `${yearLinks ? `<aside class="year-sidebar" aria-label="Documents by year"><nav>${yearLinks}</nav></aside>` : ''}<aside class="label-sidebar" aria-label="Document filters"><nav><a href="#statistics" data-document-statistics>Statistics</a>${transcriptionLink}${labelLinks}${confidenceFilter}</nav></aside>`;
 }
 
 function setupYearHighlight(paths) {
   state.yearHighlightCleanup?.();
   state.yearHighlightCleanup = null;
+  const confidenceSlider = document.querySelector('#confidence-threshold');
+  if (confidenceSlider) {
+    confidenceSlider.addEventListener('input', () => {
+      confidenceSlider.parentElement.querySelector('output').textContent = `${confidenceSlider.value}%`;
+    });
+    confidenceSlider.addEventListener('change', async () => {
+      state.confidenceThreshold = Number(confidenceSlider.value);
+      await renderActive();
+      document.querySelector('#confidence-threshold')?.focus({ preventScroll: true });
+    });
+  }
   const links = [...document.querySelectorAll('.year-sidebar a, .label-sidebar a')];
   const targets = paths
     .map((path, index) => ({ path, element: document.getElementById(`year-${documentYear(state.documents.get(path))}-${index}`) }))
