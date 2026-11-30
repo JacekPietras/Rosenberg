@@ -8,6 +8,7 @@
 - [Ingrossaturbücher](https://www.ingrossaturbuecher.de) (Currently site is down)
 - [Szukaj w Archiwach](https://www.szukajwarchiwach.gov.pl/de/wyszukiwarka) (Polish sources)
 - [Prussian Secret State Archives](https://archive.spk-berlin.de/actaproweb/search.xhtml)
+- [Archives in Thuringia](https://www.archive-in-thueringen.de/de/findbuch/view/bestand/19325?searchphrase=%22von+Rosenberg%22)
 
 # Libraries
 
