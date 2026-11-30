@@ -719,6 +719,12 @@ export function personRouteName(name, titleText = '', connectorText = '', partic
   return analyze(name, dictionaryFor(titleText, connectorText, particleText, namesText, byNamesText, places)).route;
 }
 
+export function personHasFamilyName(name, titleText = '', connectorText = '', particleText = '', namesText = '', byNamesText = '', places = []) {
+  const dictionary = dictionaryFor(titleText, connectorText, particleText, namesText, byNamesText, places);
+  const parsed = scan(cleanSpan(name, dictionary), dictionary);
+  return !!(parsed.family || parsed.birth);
+}
+
 function titlesBefore(text, end, d) {
   if (!d.alt.title) return '';
   d.leadingTitlesPattern ??= new RegExp(`${LETTER_BEFORE}(?:(?:${d.alt.title})${LETTER_AFTER}(?:\\s+(?:zu|zum|an|of|von|vom)\\s+(?:${d.alt.place})${LETTER_AFTER})?\\s+)+$`, 'iu');

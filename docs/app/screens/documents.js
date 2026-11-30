@@ -1,4 +1,4 @@
-import { personRouteName } from '../data/person-name-recognition.js?v=29';
+import { personHasFamilyName, personRouteName } from '../data/person-name-recognition.js?v=30';
 import { factDate } from '../rendering/facts.js?v=9';
 import { dateSortValue } from '../rendering/dates.js';
 import { renderFactsView } from '../components/facts_view.js?v=10';
@@ -35,6 +35,7 @@ export function createDocumentRenderer({
       }
     }
     const add = (routeName, titles = []) => {
+      if (!personHasFamilyName(routeName, state.personNameTitlesText, state.nameConnectorsText, state.nobiliaryParticlesText, state.personNamesText, state.byNamesText, state.places)) return;
       const key = routeName.toLocaleLowerCase();
       if (!key) return;
       if (!found.has(key)) found.set(key, { name: routeName, places: new Set() });
@@ -54,7 +55,7 @@ export function createDocumentRenderer({
         addReference(item?.of, item?.ofTitle);
       }
       for (const item of entry.mention || []) {
-        if (typeof item?.person === 'string') add(item.person, item.personTitle);
+        addReference(item?.person, item?.personTitle);
       }
     }
     return found;

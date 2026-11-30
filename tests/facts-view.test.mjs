@@ -362,7 +362,7 @@ test('review label propositions omit periods over 50 years away and retain the e
 
 test('review label propositions highlight only overlapping matching place-title ranges', async () => {
   const path = 'data/documents/target.json';
-  const fact = (personTitle) => ({ person: 'Alice', personTitle });
+  const fact = (personTitle) => ({ person: 'Alice Smith', personTitle });
   const documents = new Map([
     [path, { date: '1300', entries: [{ facts: [fact(['Herr zu Boxberg'])] }] }],
     ['data/documents/a.json', { date: '1295', label: 'Match', entries: [{ facts: [fact(['zu Boxberg'])] }] }],
@@ -382,6 +382,32 @@ test('review label propositions highlight only overlapping matching place-title 
   documents.get(path).entries[0].facts[0].personTitle = [];
   const withoutTitles = createDocumentRenderer({ state: { documents, people: [] }, escapeHtml });
   assert.doesNotMatch(await withoutTitles.reviewNameLabels(documents.get(path), path), /is-title-match/);
+});
+
+test('label propositions exclude people known only by given name, including titled people', async () => {
+  const [names, particles, titles, connectors, byNames] = await Promise.all([
+    readFile(new URL('../data/names.md', import.meta.url), 'utf8'),
+    readFile(new URL('../data/nobiliary_particles.md', import.meta.url), 'utf8'),
+    readFile(new URL('../data/titles-office.md', import.meta.url), 'utf8'),
+    readFile(new URL('../data/name-connectors.md', import.meta.url), 'utf8'),
+    readFile(new URL('../data/by-names.md', import.meta.url), 'utf8'),
+  ]);
+  const path = 'data/documents/target.json';
+  const mentions = ['König Rudolf', 'Bischof Heinrich', 'Rudolf', 'Heinrich von Rosenberg']
+    .map((person) => ({ person }));
+  const documents = new Map([
+    [path, { date: '1300', mention: mentions }],
+    ['data/documents/other.json', { date: '1300', label: 'Franken', mention: mentions }],
+  ]);
+  window.setTimeout = setTimeout;
+  const renderer = createDocumentRenderer({ state: {
+    documents, personNamesText: names, nobiliaryParticlesText: particles,
+    personNameTitlesText: titles, nameConnectorsText: connectors, byNamesText: byNames,
+    places: [{ name: 'Rosenberg' }],
+  }, escapeHtml });
+  const html = await renderer.reviewNameLabels(documents.get(path), path);
+  assert.match(html, /Heinrich von Rosenberg/);
+  assert.doesNotMatch(html, /König Rudolf|Bischof Heinrich|>Rudolf</);
 });
 
 test('classified non-review documents also show mention label propositions', () => {
