@@ -123,7 +123,7 @@
   ],
   "mention": [
     {
-      "place": "boxberg"
+      "place": "boxberg-town"
     },
     {
       "place": "buch"
@@ -132,10 +132,25 @@
       "place": "hohenstadt"
     },
     {
+      "place": "oberschuepf"
+    },
+    {
       "place": "rosenberg-town"
     },
     {
+      "place": "sachsenflur"
+    },
+    {
+      "place": "schillingstadt"
+    },
+    {
+      "place": "schweigern"
+    },
+    {
       "place": "uiffingen"
+    },
+    {
+      "place": "unterschuepf"
     }
   ]
 }
