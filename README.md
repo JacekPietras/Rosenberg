@@ -52,6 +52,19 @@ The document classification (`?`) action starts the local Kev server on demand
 when it is not already available. A Kev process started by the viewer server is
 stopped when that server exits, including after the heartbeat timeout.
 
+To print the label date ranges shown by the document's `?` button, run:
+
+```sh
+node scripts/document_label_ranges.mjs 1280-04-04.json
+node scripts/document_label_ranges.mjs 'Eberhard von Rosenberg'
+```
+
+The output groups labels and date ranges by mentioned person, with matching
+document paths under each range. A person name or ID searches all dates and
+also lists matching book entries; a document filename uses the viewer's date
+filter and excludes people identified only by a given name. The output also
+identifies ranges highlighted in the viewer.
+
 ## Family Graph
 
 ### Reconstruct the family graph

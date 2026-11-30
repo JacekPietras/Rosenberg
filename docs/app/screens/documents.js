@@ -35,8 +35,8 @@ export function createDocumentRenderer({
       }
     }
     const add = (routeName, titles = []) => {
-      if (!personHasFamilyName(routeName, state.personNameTitlesText, state.nameConnectorsText, state.nobiliaryParticlesText, state.personNamesText, state.byNamesText, state.places)) return;
-      const key = routeName.toLocaleLowerCase();
+      if (!state.searchIncludeGivenNames && !personHasFamilyName(routeName, state.personNameTitlesText, state.nameConnectorsText, state.nobiliaryParticlesText, state.personNamesText, state.byNamesText, state.places)) return;
+      const key = state.searchNameKey ? state.searchNameKey(routeName) : routeName.toLocaleLowerCase();
       if (!key) return;
       if (!found.has(key)) found.set(key, { name: routeName, places: new Set() });
       for (const title of Array.isArray(titles) ? titles : []) {
@@ -74,7 +74,7 @@ export function createDocumentRenderer({
     const paths = [...(state.documents || [])].filter(([path]) => path.startsWith('data/documents/'));
     let cursor = 0;
     indexPromise = new Promise((resolve) => {
-      const schedule = window.requestIdleCallback || ((callback) => window.setTimeout(() => callback({ timeRemaining: () => 8 }), 0));
+      const schedule = globalThis.requestIdleCallback || ((callback) => globalThis.setTimeout(() => callback({ timeRemaining: () => 8 }), 0));
       const process = (deadline) => {
         let processed = 0;
         while (cursor < paths.length && (processed < 12 || deadline.timeRemaining() > 2)) {
@@ -100,7 +100,7 @@ export function createDocumentRenderer({
     const values = Array.isArray(doc?.label) ? doc.label : [doc?.label];
     const labels = [...new Set(values.map((label) => String(label || '').trim())
       .filter((label) => label && !/^proposed:/i.test(label) && !['to review', 'important'].includes(label.toLocaleLowerCase())))];
-    return labels.length ? labels : values.some((label) => String(label || '').trim()) ? [] : ['Franken'];
+    return labels.length ? labels : values.some((label) => String(label || '').trim()) ? (state.searchIncludeUnclassified ? ['Unclassified'] : []) : ['Franken'];
   }
 
   function documentYearBounds(date) {
@@ -117,18 +117,19 @@ export function createDocumentRenderer({
     return year ? [Number(year), Number(year)] : null;
   }
 
-  async function reviewNameLabels(doc, path) {
+  async function reviewNameLabelData(doc, path) {
     const index = await documentMentionIndex();
     const people = index.get(path) || personMentions(doc);
     const documentYears = documentYearBounds(doc.date);
-    if (!people.size) return '';
+    if (!people.size) return [];
     const labelsByName = new Map([...people.keys()].map((key) => [key, new Map()]));
     for (const key of people.keys()) {
       for (const { path: otherPath, doc: otherDoc, mention } of documentsByMention.get(key) || []) {
         if (otherPath === path) continue;
         const years = documentYearBounds(otherDoc.date);
         for (const label of labelsForMentionedDocument(otherDoc)) {
-          const range = labelsByName.get(key).get(label) || { intervals: [], titleIntervals: new Map(), hasUnknownDate: false };
+          const range = labelsByName.get(key).get(label) || { intervals: [], titleIntervals: new Map(), documents: [] };
+          range.documents.push({ path: otherPath, years });
           if (years) {
             range.intervals.push(years);
             for (const place of people.get(key).places) {
@@ -137,7 +138,6 @@ export function createDocumentRenderer({
               range.titleIntervals.get(place).push(years);
             }
           }
-          else range.hasUnknownDate = true;
           labelsByName.get(key).set(label, range);
         }
       }
@@ -167,17 +167,24 @@ export function createDocumentRenderer({
               : start > documentYears[1] ? start - documentYears[1] : 0;
             const titleMatch = !!documentYears && distance === 0 && titleIntervals.some(([titleStart, titleEnd]) =>
               titleStart <= end && titleEnd >= start && titleStart <= documentYears[1] && titleEnd >= documentYears[0]);
-            return { label, years: start === end ? `${start}` : `${start}-${end}`, outsideDate: distance > 10, titleMatch };
+            const paths = range.documents.filter((document) => document.years && document.years[0] <= end && document.years[1] >= start).map((document) => document.path);
+            return { label, years: start === end ? `${start}` : `${start}-${end}`, outsideDate: distance > 10, titleMatch, paths };
           });
-          if (range.hasUnknownDate) chips.push({ label, years: '', outsideDate: false });
+          const undatedPaths = range.documents.filter((document) => !document.years).map((document) => document.path);
+          if (undatedPaths.length) chips.push({ label, years: '', outsideDate: false, paths: undatedPaths });
           return chips;
         })
         .sort((left, right) => left.label.localeCompare(right.label, undefined, { sensitivity: 'base' })
           || left.years.localeCompare(right.years, undefined, { numeric: true }));
-      return labels.length ? `<div class="review-name-label-row"><span class="review-name">${escapeHtml(name)}</span><span class="review-name-labels">${labels.map(({ label, years, outsideDate, titleMatch }) => {
-        return `<span class="record-label${outsideDate ? ' is-outside-document-date' : ''}${titleMatch ? ' is-title-match' : ''}">${escapeHtml(label)}${years ? ` [${years}]` : ''}</span>`;
-      }).join('')}</span></div>` : '';
+      return labels.length ? { name, labels } : null;
     }).filter(Boolean);
+    return rows;
+  }
+
+  async function reviewNameLabels(doc, path) {
+    const rows = (await reviewNameLabelData(doc, path)).map(({ name, labels }) => `<div class="review-name-label-row"><span class="review-name">${escapeHtml(name)}</span><span class="review-name-labels">${labels.map(({ label, years, outsideDate, titleMatch }) => {
+        return `<span class="record-label${outsideDate ? ' is-outside-document-date' : ''}${titleMatch ? ' is-title-match' : ''}">${escapeHtml(label)}${years ? ` [${years}]` : ''}</span>`;
+      }).join('')}</span></div>`);
     return rows.length ? `<div class="review-name-mentions" tabindex="-1" aria-label="Labels in other documents where names are mentioned">${rows.join('')}</div>` : '';
   }
 
@@ -287,5 +294,5 @@ export function createDocumentRenderer({
     }
   }
 
-  return { renderEntry, renderDocument, renderDocumentWithPersonLinks, reviewNameLabels };
+  return { renderEntry, renderDocument, renderDocumentWithPersonLinks, reviewNameLabels, reviewNameLabelData };
 }

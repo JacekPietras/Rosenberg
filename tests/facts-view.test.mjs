@@ -410,6 +410,26 @@ test('label propositions exclude people known only by given name, including titl
   assert.doesNotMatch(html, /König Rudolf|Bischof Heinrich|>Rudolf</);
 });
 
+test('label ranges retain the source paths for each merged or undated interval', async () => {
+  const target = 'data/documents/target.json';
+  const mention = [{ person: 'Alice Smith' }];
+  const documents = new Map([
+    [target, { date: '1300', mention }],
+    ['data/documents/a.json', { date: '1290', label: 'Franken', mention }],
+    ['data/documents/b.json', { date: '1300', label: 'Franken', mention }],
+    ['data/documents/c.json', { date: '1320', label: 'Franken', mention }],
+    ['data/documents/d.json', { label: 'Franken', mention }],
+    ['data/documents/far.json', { date: '1400', label: 'Franken', mention }],
+  ]);
+  const renderer = createDocumentRenderer({ state: { documents } });
+  const rows = await renderer.reviewNameLabelData(documents.get(target), target);
+  const pathsByYears = Object.fromEntries(rows[0].labels.map(({ years, paths }) => [years, paths]));
+  assert.deepEqual(pathsByYears['1290-1300'], ['data/documents/a.json', 'data/documents/b.json']);
+  assert.deepEqual(pathsByYears['1320'], ['data/documents/c.json']);
+  assert.deepEqual(pathsByYears[''], ['data/documents/d.json']);
+  assert.equal(pathsByYears['1400'], undefined);
+});
+
 test('classified non-review documents also show mention label propositions', () => {
   const path = 'data/documents/target.json';
   let personScanCount = 0;
