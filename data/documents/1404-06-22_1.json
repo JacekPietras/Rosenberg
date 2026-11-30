@@ -25,7 +25,10 @@
       "person": "Diether Mönch von Rosenberg"
     },
     {
-      "person": "Eberhard von Sickingen"
+      "person": "Eberhard von Sickingen",
+      "personTitle": [
+        "zu Waltdorf"
+      ]
     },
     {
       "place": "eberstein"
@@ -49,7 +52,10 @@
       "person": "Raban von Helmstatt"
     },
     {
-      "person": "Reinhard von Sickingen"
+      "person": "Reinhard von Sickingen",
+      "personTitle": [
+        "zu Waltdorf"
+      ]
     }
   ]
 }
