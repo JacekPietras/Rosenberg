@@ -18,7 +18,7 @@ Bernhard
 Berthold, Bertholt, Bertold, Bertolt, Betzmann
 Bolko
 Boppe, Bopp, Boppo, Poppo
-Brysing, Brising, Brisingk, Brysingk, Preising, Brissig
+Brysing, Brising, Brisingk, Brissig, Brysingk, Preising
 Burkhard, Burchard, Burchart, Burkard
 Busso
 Casimir, Kasimir, Kazmirus
@@ -147,7 +147,7 @@ Wolfgang
 Wolfram, Wolframus
 Wulfing
 Yttel
-Zaisolph, Hansolf, Seisolph, Zaisolf, Zaisolff, Zeisolf, Zeisolff, Zeisolph, Zeißolff, Zeysolph, Jeysel, Zeisel
+Zaisolph, Hansolf, Jeysel, Seisolph, Zaisolf, Zaisolff, Zeisel, Zeisolf, Zeisolff, Zeisolph, Zeißolff, Zeysolph
 
 # Women
 
