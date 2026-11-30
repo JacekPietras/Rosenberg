@@ -163,10 +163,7 @@ Christiana, Christina, Christine
 Clara, Clare, Klara
 Dorothea
 Ela
-Elchana
-Elche
-Elchine, Elchina
-Elichin
+Elichin, Elchana, Elche, Elchina, Elchine, Elke // might be Adelheid or Elisabeth
 Elisabeth, Eilse, Elisabet, Elizabet, Elizabeth, Els, Elsa, Elsbet, Elsbeth, Else, Elspet, Elspeth, Elyzabeth
 Eva
 Felizitas, Felicitas
@@ -201,6 +198,5 @@ Ursula, Urssel
 Uta, Utha
 Veronika
 Walpurga, Walburga
-Willertraud
-Wiltraut
+Wiltraut, Willertraud, Willtrud, Wiltraud, Wiltrud
 Wyclo, Wiclo, Wiela, Wiele, Wyela, Wyklo, Wyle
