@@ -1,6 +1,9 @@
 {
   "date": "1399-06-17",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
   "transcribed": true,
   "entries": [
     {
@@ -25,5 +28,7 @@
     {
       "place": "prag"
     }
-  ]
+  ],
+  "confidence": 0.98,
+  "research": "The Latin charter names the noble Heinrich de Rosemberch as sealer of the sale at Swietlik, with the burgrave of Krumau, under Bohemian law. The office and local associates fit the South Bohemian lord of Krumau; compare 1398-06-24.json and the scholarly account of his Krumau lordship and Prague office: https://cms.flu.cas.cz/wp-content/uploads/2014/02/Novotny_Rosenberger_2012-407.pdf. This is stronger than the place alone; the archive's seal description also identifies Heinrich's familiar seal."
 }

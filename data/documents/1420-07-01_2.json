@@ -1,6 +1,6 @@
 {
   "date": "1420-07-01",
-  "label": "to review",
+  "label": ["to review", "Proposed: Czechia"],
   "entries": [
     {
       "source": "RI XI Neubearb., 3 n. 25",
@@ -8,5 +8,7 @@
       "german": "Kg. S. schreibt an Herzog Ernst von Österreich (wie Nr. 24).",
       "english": "King S. writes to Duke Ernst of Austria (as in no. 24)."
     }
-  ]
+  ],
+  "confidence": 0.96,
+  "research": "This abbreviated regest does not itself name a Rosenberg, but explicitly says the letter to Duke Ernst is as no. 24, reproduced in 1420-07-01_1.json, concerning aid to Ulrich at Tabor. The published correspondence discusses the 1 July letters seeking Austrian help for Oldřich of Rožmberk: https://www.rbmonline.cz/portal/book/350?lpage=17. Classification follows the referenced text and campaign, not the Austrian address alone."
 }

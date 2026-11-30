@@ -1,7 +1,7 @@
 {
   "date": "1398",
   "place": "Frankfurt",
-  "label": "to review",
+  "label": ["to review", "Proposed: Franken"],
   "entries": [
     {
       "source": "[RIplus] Regg. Wenzel [n. 3212]",
@@ -20,5 +20,7 @@
     {
       "place": "rosenberg-town"
     }
-  ]
+  ],
+  "research": "The regest concerns redemption of royal people pledged to the Rosenbergs. 1398-01-08_1.json records the same royal permission; 1398-04-11_1.json (https://www.landesarchiv-bw.de/plink/?f=4-1771320) identifies Engelhard the elder and Kunz as holders of royal people redeemed under Wenzel’s authorization, with Engelhard’s seal annotated as swans. The shared transaction, named holders and seal evidence support Franken; the Mosbach–Lauda region alone would not.",
+  "confidence": 0.94
 }

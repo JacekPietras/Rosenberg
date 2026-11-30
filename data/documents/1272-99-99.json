@@ -1,6 +1,9 @@
 {
   "date": "1272-99-99",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
   "entries": [
     {
       "source": "Staatsarchiv Würzburg Jesuitenkolleg Aschaffenburg, Urkunden 1272 / II Kloster Himmelthal, Urkunden 44, Urkunden 1272 / II",
@@ -16,5 +19,7 @@
     {
       "place": "rosenberg-town"
     }
-  ]
+  ],
+  "research": "The archival abstract names witness Markward von Rosenbach among the Breuberg and Frankenstein circle. 1272_2.json repeats this transaction; 1273-02-10.json names Markward in a nearby transaction sealed by the same two lords. The shared name, chronology and associates support the Breuberg Rosenbach family, though identification across records remains an inference. See https://www.hgv-luetzelbach.de/wp/luetzelbach/.",
+  "confidence": 0.85
 }

@@ -1,6 +1,9 @@
 {
   "date": "1346-08-03",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 14 Lade XIX Nr. 35",
@@ -30,5 +33,7 @@
     {
       "place": "wurzburg"
     }
-  ]
+  ],
+  "confidence": 0.89,
+  "research": "The archival abstract identifies Johann von Rosenberg as Eichel parish priest in the same tithe dispute as 1346-04-30.json, which also names him Würzburg canon. 1328-03-26.json identifies a canon Johannes as son of Eberhard, Vogt zu Dürn; 1341-05-12.json shows a same-named canon acting for Rosenbergs. The office and chronology support identifying this priest with that Franconian canon, but the relationship is inferred."
 }

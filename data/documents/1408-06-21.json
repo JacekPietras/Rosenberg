@@ -1,6 +1,8 @@
 {
   "date": "1408-06-21",
-  "label": "to review",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.94,
+  "research": "The Wertheim archival regest explicitly identifies Hans the Elder’s fief share in Hirschlanden. Compare the earlier Rosenberg holdings there in 1317 and later records in ai_2026.json: the named holder and specific continuing fief support the Bauland family. Mönch also held nearby lands, so the name and region alone would be insufficient; the Hirschlanden share is the stronger link.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 2a Rosenberg C 2",

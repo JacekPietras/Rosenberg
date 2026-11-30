@@ -1,7 +1,7 @@
 {
   "date": "1369-06-19",
   "place": "Heidelberg",
-  "label": "to review",
+  "label": ["to review", "Proposed: Franken"],
   "entries": [
     {
       "source": "RIplus Regg. Pfalzgrafen 1 n. 3832",
@@ -29,5 +29,7 @@
         "Vizedom zu Amberg"
       ]
     }
-  ]
+  ],
+  "research": "The regest names Konrad von Rosenberg, Vizedom at Amberg, among recipients of the Wersau redemption payment. 1368-05-12.json names the same office and his wife Else von Seckendorf; 1350-02-11.json links Elisabeth von Seckendorf to Konrad son of Erhart von Rosenberg. The office and spouse support the Franconian identification.",
+  "confidence": 0.96
 }

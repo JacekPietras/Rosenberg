@@ -1,6 +1,9 @@
 {
   "date": "1316-05-30",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: delete"
+  ],
   "transcribed": true,
   "entries": [
     {
@@ -23,5 +26,7 @@
         }
       ]
     }
-  ]
+  ],
+  "research": "The transcribed charter is a complete donation of Šatov vineyards by Hermann, abbot of Žabrdovice, to Louka, confirmed by its abbot John. It names no Rosenberg person, estate, or family affair; the shared volume citation includes neighboring unrelated charters. The monastic transaction provides no identified Rosenberg connection.",
+  "confidence": 0.94
 }

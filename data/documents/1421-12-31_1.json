@@ -1,7 +1,10 @@
 {
   "date": "1421-12-31",
   "place": "im Feldlager bei Kuttenberg (in campis Montibus Cutnis)",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
   "entries": [
     {
       "source": "RI XI Neubearb., 3 n. 234",
@@ -14,5 +17,7 @@
     {
       "person": "Ulrich von Rosenberg"
     }
-  ]
+  ],
+  "research": "The copied regest names Ulrich von Rosenberg and royal reimbursement for obligations undertaken for Sigismund. Its older parallel is 1421-12-31_4.json; compare the specific pledge for Ulrich’s royal service in 1421-12-21_1.json. The edition of Rosenberg correspondence places the South Bohemian Ulrich in Sigismund’s service during the Hussite campaigns (https://nlp.fi.muni.cz/projekty/ahisto/portal/fulltext.php?docid=1197&search=Ulrich). The regest alone is brief; its transaction and contemporaneous royal series support Czechia.",
+  "confidence": 0.96
 }

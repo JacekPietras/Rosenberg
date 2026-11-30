@@ -1,7 +1,10 @@
 {
   "date": "1409-04-14",
   "place": "Heidelberg",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "entries": [
     {
       "source": "[Regg. Pfalzgrafen 2] n. 5781",
@@ -20,5 +23,7 @@
     {
       "place": "heidelberg"
     }
-  ]
+  ],
+  "confidence": 0.86,
+  "research": "The regest orders Schweinfurt’s tax paid to Arnold the younger; 1409-04-14_1.json repeats the same transaction. Fouquet associates the exact 1409 assignment (RP II 5781) with Arnold the elder, Amtmann at Lauda, and Conrad of the same family, but the regest explicitly says younger, so his conflation of the two assignments is uncertain: https://www.historischekommission-muenchen.de/fileadmin/user_upload/dateien/abteilungen/Schriftenreihe/fouquet-2022-die-geliehene-zeit-eines-koenigs.pdf#page=154. 1401-07-27.json identifies Arnold the elder as kinsman of brothers Eberhard and Arnold; the younger Arnold is a plausible member of that family, though the regest alone does not establish identity."
 }

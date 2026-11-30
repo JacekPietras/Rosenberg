@@ -1,7 +1,12 @@
 {
   "date": "1404-06-14",
   "place": "Heidelberg",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.98,
+  "research": "The regest identifies Arnold’s wife Cristin von Handschuhsheim and his share of Boxberg Castle, the distinctive property of the Franconian family. The 1381 Boxberg purchase records and 1401-07-27.json provide the family context; this assignment concerns his own castle share, not merely a nearby place.",
   "entries": [
     {
       "source": "[Regg. Pfalzgrafen 2] n. 3559",

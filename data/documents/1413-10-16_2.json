@@ -1,6 +1,9 @@
 {
   "date": "1413-10-16",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "entries": [
     {
       "source": [
@@ -39,5 +42,7 @@
     {
       "place": "nuremberg"
     }
-  ]
+  ],
+  "research": "The archival abstract identifies Hans von Rosenberg as Nürnberg Schultheiß, as in 1413-10-16_1.json and 1413-12-13.json; 1413-07-13.json records his personal seal. Bidermann [1751], table CCCCIII (data/books/bidermann_1751.json), places Hans von und zu Rosenberg, Reichsschultheiß at Nürnberg, in the Franconian family. The unusual office and period support identifying him with this official, though the later genealogy is not contemporary proof. 1412-08-17.json names the official’s wife Elisabeth, while Bidermann names Helena Langmantel; this discrepancy could reflect different marriages or error and limits confidence. Sulzbach and other houses share the surname, but no contrary family evidence is supplied by this abstract. The Bavarian archive lists his 1413–1414 court records: https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++AEE95D6D-5FB5-4BA5-BA61-E70B64215C03.",
+  "confidence": 0.93
 }

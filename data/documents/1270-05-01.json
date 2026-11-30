@@ -1,7 +1,10 @@
 {
   "date": "1270-05-01",
   "place": "Rosenberg",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Mönch"
+  ],
   "transcribed": true,
   "entries": [
     {
@@ -55,5 +58,7 @@
     {
       "place": "rosenberg-town"
     }
-  ]
+  ],
+  "research": "Elisabeth explicitly identifies her late husband as Cunradus de Rosenberc dictus Monachi and gives the Seckach court to Seligenthal; the distinctive byname supports the Mönch family. A historical study also identifies this same widow and 1270 donation with Konrad Mönch von Rosenberg: https://www.mgh-bibliothek.de/etc/zeitschriftenmagazin/WVLG_06_1883.pdf#page=151. Confidence is high because the document itself supplies the distinguishing byname.",
+  "confidence": 0.98
 }

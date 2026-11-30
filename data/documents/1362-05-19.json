@@ -1,7 +1,9 @@
 {
   "date": "1362-05-19",
   "place": "Heidelberg",
-  "label": "to review",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.94,
+  "research": "The regest names Konrad von Rosenberg as the count palatine’s Vizedom at Amberg. The same distinctive office appears in 1361-05-24.json and 1363-10-12_1.json; the latter records his service to Ruprecht. This identifies the Franconian official despite other Rosenberg families in the Upper Palatinate.",
   "entries": [
     {
       "source": "RIplus Regg. Pfalzgrafen 1 n. 3390",

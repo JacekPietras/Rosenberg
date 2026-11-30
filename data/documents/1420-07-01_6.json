@@ -1,7 +1,9 @@
 {
   "date": "1420-07-01",
   "place": "Im Feldlager b. Prag",
-  "label": "to review",
+  "label": ["to review", "Proposed: Czechia"],
+  "confidence": 0.99,
+  "research": "The abbreviated regest reports the same Neuhaus mission as 1420-07-01_4.json; compare also 1420-07-01_1.json, which explicitly locates Ulrich at the siege of Tábor. The scholarly reconstruction identifies the commander and the Austrian embassy with Oldřich II of Rožmberk: https://cms.flu.cas.cz/wp-content/uploads/2020/11/SMB_10_199-240-74d.pdf. The Franconian Ulrich is a distinct namesake.",
   "entries": [
     {
       "source": "RI XI,1 n. 4151",

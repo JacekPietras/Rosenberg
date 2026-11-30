@@ -1,6 +1,9 @@
 {
   "date": "1366",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "entries": [
     {
       "source": "StAAm, Fürstentum Obere Pfalz, Kloster Seligenporten Urkunden 387",
@@ -16,5 +19,7 @@
         "Vizedom zu Amberg"
       ]
     }
-  ]
+  ],
+  "research": "The Bavarian archival abstract names Konrad von Rosenberg as Viztum zu Amberg. The same distinctive office and name occur in 1361-05-24.json; the project family account identifies this officeholder with the Franconian family. The Upper Palatinate setting alone would not distinguish the Sulzbach families.",
+  "confidence": 0.96
 }

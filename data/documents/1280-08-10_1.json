@@ -1,7 +1,11 @@
 {
   "date": "1280-08-10",
-  "label": "to review",
-  "research": "This regest was listed with other abstracts in the same archive inventory.",
+  "label": [
+    "to review",
+    "Proposed: delete"
+  ],
+  "confidence": 0.9,
+  "research": "This regest was listed with other abstracts in the same archive inventory. The two archive abstracts describe the same settlement at Ober-Ofleiden and Maulbach involving the Marburg Teutonic Order house and Schwendebecher. Neither names a Rosenberg person or rights; the abbreviated copies do not establish whether a relevant connection appears in the underlying text, so classification remains unresolved. The full Latin text published from Wyss no. 383 at https://www.lagis-hessen.de/de/subjects/idrec/sn/lgr/id/248 names Reinbodo and his wife, the Order, the landgrave and the witnesses, without naming a Rosenberg person or rights. Its transaction and named participants give no identified Rosenberg family or kin connection. LAGIS identifies the places as Nieder-Ofleiden and Mehlbach, differing from the archival expansion; this does not change the classification. The general reference to further unnamed witnesses limits certainty.",
   "entries": [
     {
       "source": "Staatsarchiv Ludwigsburg JL 425 Bd 31 Qu. 31",

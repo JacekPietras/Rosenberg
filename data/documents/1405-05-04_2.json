@@ -1,7 +1,7 @@
 {
   "date": "1405-05-04",
   "place": "Heidelberg",
-  "label": "to review",
+  "label": ["to review", "Proposed: Franken"],
   "entries": [
     {
       "source": "[Regg. Pfalzgrafen 2] n. 3977",
@@ -29,5 +29,7 @@
         "der Jüngere"
       ]
     }
-  ]
+  ],
+  "research": "The Palatine regest identifies Kunz the Younger’s wife as Ketterlin, daughter of Kunz Landschad. The matching couple in 1405-12-30_1.json are explicitly assigned a widow’s portion on his share of Boxberg, establishing the Franken house. 1405-05-04_1.json reproduces this same regest; its note records a correction of the date in the printed regesta, not independent evidence.",
+  "confidence": 0.99
 }

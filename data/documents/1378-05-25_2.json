@@ -1,7 +1,10 @@
 {
   "date": "1378-05-25",
   "place": "Prage",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
   "entries": [
     {
       "source": "RI VIII n. 7472",
@@ -17,5 +20,7 @@
     {
       "place": "rosenberg-town"
     }
-  ]
+  ],
+  "research": "The imperial regest identifies the Rosenbergs as lords of Wittingau and Schweinitz, not merely residents of Prague. These South Bohemian market towns are distinctive Rožmberk possessions; the salt privilege concerns their subjects. The regional overlap with Austrian families is outweighed by the explicitly identified lordship.",
+  "confidence": 0.98
 }

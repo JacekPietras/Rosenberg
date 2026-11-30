@@ -1,7 +1,10 @@
 {
   "date": "1421-12-31",
   "place": "Kuttenberg",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
   "entries": [
     {
       "source": "RI XI,1 n. 4687",
@@ -14,5 +17,7 @@
     {
       "person": "Ulrich von Rosenberg"
     }
-  ]
+  ],
+  "research": "This short older regest is the parallel of RI Neubearbeitung 235 in 1421-12-31_2.json, identifying Wesseli as Veselí on the Lužnice and granting royal rights and tax to Ulrich and his heirs. Together with the same royal series and the Prachatice and Wallern pledge in 1421-12-21_1.json this supports Oldřich II of Rožmberk, rather than a Franconian namesake. See the scholarly study of the Rožmberk estate system (https://obchod.hiu.cas.cz/user_uploads/Knihy%20ke%20sta%C5%BEen%C3%AD/spravni_system_slechtickeho_dominia_simunek.pdf).",
+  "confidence": 0.96
 }

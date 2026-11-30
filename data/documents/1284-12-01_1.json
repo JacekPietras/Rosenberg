@@ -1,6 +1,9 @@
 {
   "date": "1284-12-01",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
   "transcribed": true,
   "entries": [
     {
@@ -30,5 +33,7 @@
     {
       "person": "Heinrich von Rosenberg"
     }
-  ]
+  ],
+  "research": "The Latin charter names Heinrich de Rosenberch and Woko de Witigenow as the grantor Smil von Gratzen’s paternal uncles, and grants toll freedom to Hohenfurt. In 1281-11-12_1.json Heinrich son of Woko of Rosenberg grants property to that monastery with Woko von Witigenau among his witnesses. The kinship and shared associates support the South Bohemian attribution; the identification with the 1281 Heinrich remains an inference.",
+  "confidence": 0.93
 }

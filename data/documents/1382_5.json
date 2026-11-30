@@ -1,7 +1,10 @@
 {
   "date": "1382",
   "place": "ü",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
   "entries": [
     {
       "source": "[RIplus] Regg. Wenzel [n. 788]",
@@ -14,5 +17,7 @@
     {
       "place": "rosenberg-town"
     }
-  ]
+  ],
+  "research": "The brief regest identifies the Austrian dispute with Schaunberg and Rosenberg. 1382-01-24_1.json gives Wenzel’s settlement with Peter, Ulrich and Johann von Rosenberg and Heinrich von Neuhaus, including terms concerning Schaunberg and Eferding; the museum history independently identifies Oldřich of the Bohemian house in the 1381–82 conflict: https://www.museum-freistadt.at/wp-content/uploads/2012/03/Rosenberger-%C3%9Cbersetzungen.pdf. The regest calls them counts, but the specific conflict identifies the South Bohemian family.",
+  "confidence": 0.96
 }

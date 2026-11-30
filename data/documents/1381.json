@@ -1,7 +1,10 @@
 {
   "date": "1381",
   "place": "Prag",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
   "entries": [
     {
       "source": "[RIplus] Regg. Wenzel [n. 726]",
@@ -14,5 +17,7 @@
     {
       "place": "prag"
     }
-  ]
+  ],
+  "research": "The short regest does not name individual Rosenbergs; its dispute between Duke Albrecht and the Rosenbergs matches the contemporaneous Austrian conflict documented with named South Bohemian Rožmberks in 1381-03-28_3.json and 1381-06-09_1.json. This is an inference from the distinctive dispute rather than Prague alone.",
+  "confidence": 0.93
 }

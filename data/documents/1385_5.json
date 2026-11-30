@@ -1,7 +1,10 @@
 {
   "date": "1385",
   "place": "Prag",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
   "entries": [
     {
       "source": "[RIplus] Regg. Wenzel [n. 1360]",
@@ -17,5 +20,7 @@
     {
       "place": "rosenberg-town"
     }
-  ]
+  ],
+  "confidence": 0.98,
+  "research": "The regest states that Wenzel confirms the Rosenbergs’ gifts to Wittingau monastery. The Wittingau cartulary independently lists the 1382 gift of Branna, Spole and Milčín by Peter, Johann and Heinrich and the 1385 confirmation of Rosenberg endowments: https://www.rbmonline.cz/portal/book/1174?lpage=9. This identifies the South Bohemian family, not a family inferred merely from place."
 }

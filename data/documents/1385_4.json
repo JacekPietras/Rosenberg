@@ -1,6 +1,9 @@
 {
   "date": "1385",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
   "transcribed": true,
   "entries": [
     {
@@ -29,5 +32,7 @@
     {
       "person": "Ulrich von Rosenberg"
     }
-  ]
+  ],
+  "confidence": 0.99,
+  "research": "Johann de Rosembergh grants lands to Hohenfurt monastery, founded and endowed by his ancestors, for his soul and that of his deceased brother Peter. This specific family foundation and relationship identify the South Bohemian house."
 }

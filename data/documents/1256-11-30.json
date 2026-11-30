@@ -1,6 +1,9 @@
 {
   "date": "1256-11-30",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
   "transcribed": true,
   "entries": [
     {
@@ -22,5 +25,7 @@
     {
       "place": "rosenberg-town"
     }
-  ]
+  ],
+  "confidence": 0.95,
+  "research": "The Latin charter names Wocko de Rosenberch among King Ottokar II’s witnesses at Vienna. The distinctive name, date and royal Bohemian-Austrian setting strongly identify him with Vok I of Rožmberk, a Witigonian Rosenberg; the Austrian setting alone would not distinguish that house from other Austrian Rosenberg families. Deutsche Biographie identifies Wok I as a Witigonian and Bohemian marshal from 1255: https://www.deutsche-biographie.de/sfz108120.html. The identification is an inference from the witness and context."
 }

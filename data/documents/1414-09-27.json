@@ -1,7 +1,10 @@
 {
   "date": "1414-09-27",
   "place": "Nürnberg",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "entries": [
     {
       "source": "RI XI,1 n. 1223",
@@ -39,5 +42,7 @@
     {
       "place": "rothenburg"
     }
-  ]
+  ],
+  "research": "The regests record King Sigismund granting knight Hans von Rosenberg the Lohr tithe. The 1896 published history of the Franken family (data/books/freiburger_dioecesan_archiv_1896_25.json) identifies Hans as the Nürnberg Reichsschultheiß and says he received the Lohr tithe in 1401 and disputed it with his brother Konrad in 1409. The 1415 judgment in 1415-08-12.json concerns knight Johannes and the same small and great tithes at Lohr between Rothenburg and Insingen; the same study cites its 1420 confirmation to Kunz. Together the unusual right, name, chronology and place support attribution to Franken, though the later family history is secondary and identity with the Nürnberg official rests on its account. See https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/22740/file/BLB_Freiburger_Dioecesan_Archiv_1896_25.pdf#page=191 and https://www.regesta-imperii.de/id/1414-09-27_3_0_11_1_0_1321_1223.",
+  "confidence": 0.93
 }

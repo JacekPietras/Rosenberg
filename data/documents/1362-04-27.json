@@ -1,7 +1,12 @@
 {
   "date": "1362-04-27",
   "place": "Neumarkt",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.85,
+  "research": "The regest explicitly identifies Konrad von Rosenberg as Vizedom at Amberg. The same distinctive office occurs in 1361-05-24.json and 1362-05-14_2.json; the project family account identifies this official with the Franconian house. The office is stronger evidence than the Upper Palatinate location alone, although the regest itself does not state his ancestry.",
   "entries": [
     {
       "source": "RIplus Regg. Pfalzgrafen 1 n. 3380",

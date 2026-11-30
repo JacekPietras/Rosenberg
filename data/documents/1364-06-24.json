@@ -1,7 +1,9 @@
 {
   "date": "1364-06-24",
   "place": "Budweis",
-  "label": "to review",
+  "label": ["to review", "Proposed: Czechia"],
+  "confidence": 0.98,
+  "research": "The regest explicitly names the noble brothers Peter, Jodocus, Ulrich and Johann von Rosenberg. This distinctive group matches the brothers of the South Bohemian Rožmberk house; 1357-07-05.json independently names Ulrich and Jodocus together at the imperial court. The identification rests on their combined names and relationship, not on Budweis alone.",
   "entries": [
     {
       "source": "RIplus URH 8 n. 428",

@@ -1,6 +1,8 @@
 {
   "date": "1235-1801",
-  "label": "to review",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.96,
+  "research": "The archival abstract explicitly includes the 1565 settlement of Archbishop Daniel of Mainz and Albrecht von Rosenberg over the Schüpfer Grund. This corresponds to the Franconian Albrecht’s documented affairs in that district, including the same settlement in 1565_17.json. The file also contains much later and earlier unrelated material; the label describes the family connection in the collection.",
   "entries": [
     {
       "source": "StAWü, Hochstift Würzburg Weltliche Regierung Gebrechenamt VII S 164",

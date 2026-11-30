@@ -1,6 +1,9 @@
 {
   "date": "1372-10-22",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "entries": [
     {
       "source": "RIplus Regg. Pfalzgrafen 1 n. 4003",
@@ -16,5 +19,7 @@
         "Vizedom zu Arnberg"
       ]
     }
-  ]
+  ],
+  "research": "The regest names Conrad von Rosenberg, vicedom zu Arnberg, acting for the count palatine. Arnberg plausibly represents Amberg; the contemporary Konrad holding that distinctive office appears in 1370_1.json and 1371-02-07.json and is listed as Franconian in data/books/ai_2026.json. The reading of Arnberg as Amberg and identity are inferences, so confidence is slightly reduced.",
+  "confidence": 0.89
 }

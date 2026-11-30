@@ -1,6 +1,9 @@
 {
   "date": "1257",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: delete"
+  ],
   "entries": [
     {
       "source": "Staatsarchiv Ludwigsburg JL 425 Bd 40 Qu. 5",
@@ -16,5 +19,7 @@
     {
       "place": "mainz"
     }
-  ]
+  ],
+  "research": "The archival abstract describes the Teutonic Order’s arrangement with Heinrich Tanzfus and his wife Jutta, also the subject of 1258-03-17.json. It identifies no Rosenberg person or family interest. Mainz and the shared inventory do not establish a connection, while the abstract cannot exclude relevant detail in the copy. Classification was initially unresolved. Follow-up: Gudenus vol. IV, no. XXV (https://www.e-rara.ch/download/pdf/11947887.pdf#page=34) prints the Tantzfus couple’s grant and usufruct arrangement, naming no additional parties or Rosenberg; no witness list appears. A history of the Mainz commandery places the arrangement in the Order’s transfer from Kastel to Mainz (https://damian-hungs.de/kommende-mainz/). The names Tantzfus and Dantzfuss and the related 1258 instrument reveal no established Rosenberg relationship; the family background remains unknown. Reassessment: the printed charter and its transaction context support a delete proposal: the named parties, property, and surviving named witnesses or seals do not show a Rosenberg family interest. Confidence is limited by the possibility of unrecognized kinship.",
+  "confidence": 0.86
 }

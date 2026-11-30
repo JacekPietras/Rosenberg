@@ -1,7 +1,7 @@
 {
   "date": "1420-06-12",
   "place": "Wyschehrad (na Wissehradie)",
-  "label": "to review",
+  "label": ["to review", "Proposed: Czechia"],
   "entries": [
     {
       "source": "RI XI Neubearb., 3 n. 20",
@@ -14,5 +14,7 @@
     {
       "person": "Ulrich von Rosenberg"
     }
-  ]
+  ],
+  "confidence": 0.99,
+  "research": "The regest names Ulrich and his messengers Peter of Mohelno and Leopold, and his intended adherence to Sigismund. The scholarly study identifies the 12 June mission with Oldřich II of Rožmberk, discussing Leopold’s possible identity as Lipolt Krajíř; this is stronger than the shared name alone. See https://cms.flu.cas.cz/wp-content/uploads/2020/11/SMB_10_199-240-74d.pdf and the subsequent 20 June letter in 1420-06-20_1.json."
 }

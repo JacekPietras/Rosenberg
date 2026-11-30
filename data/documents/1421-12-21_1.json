@@ -1,8 +1,11 @@
 {
   "date": "1421-12-21",
   "place": "im Feldlager bei Kuttenberg (in campis Montibus Cutnis)",
-  "label": "to review",
-  "research": "Source place descriptions: im Feldlager bei Kuttenberg (in campis Montibus Cutnis) | Kuttenberg",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "research": "The detailed regest names Ulrich and his heirs and the pledge of Prachatice and Wallern, formerly Vyšehrad chapter property, for his Hussite-war service. The published Rosenberg correspondence records the same Ulrich’s engagement with Prachatice and King Sigismund in 1420–1421 (https://nlp.fi.muni.cz/projekty/ahisto/portal/fulltext.php?docid=1197&search=Ulrich). Together these identify Oldřich II of the South Bohemian Rožmberks rather than a Franconian namesake.",
   "entries": [
     {
       "source": "RI XI Neubearb., 3 n. 233",
@@ -21,5 +24,6 @@
     {
       "person": "Ulrich von Rosenberg"
     }
-  ]
+  ],
+  "confidence": 0.96
 }

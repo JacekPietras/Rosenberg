@@ -1,6 +1,6 @@
 {
   "date": "1405-07-06",
-  "label": "to review",
+  "label": ["to review", "Proposed: Rorschach"],
   "transcribed": true,
   "entries": [
     {
@@ -17,5 +17,7 @@
     {
       "person": "Rudolf von Rosenberg"
     }
-  ]
+  ],
+  "research": "The transcription names Rudolf von Rosenberg von Bernang, recently killed before he could seal the principal debt charter. 1405-07-06_1.json and 1405-07-06_2.json confirm the same transaction, not independent evidence. Bernang/Berneck is the documented Rorschach-Rosenberg branch seat, and the named bearer and local surety network support the attribution.",
+  "confidence": 0.98
 }

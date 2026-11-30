@@ -1,6 +1,9 @@
 {
   "date": "1413-02-18",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "entries": [
     {
       "source": "StAN, Reichsstadt Nürnberg, Landpflegamt, Kirchen und Orte auf dem Land, Urkunden 93",
@@ -19,5 +22,7 @@
     {
       "place": "nuremberg"
     }
-  ]
+  ],
+  "research": "The archival abstract names knight Hans von Rosemberg as Nürnberg Schultheiß. Bidermann [1751], table CCCCII (data/books/bidermann_1751.json), explicitly identifies Hans von und zu Rosenberg, Reichsschultheiß at Nürnberg, with the Franconian family; the matching unusual office and period support the attribution. The related court and Haller inheritance record 1412-12-10.json and 1413-05-24.json corroborate the office, rather than independently proving ancestry. Competing Sulzbach and other Rosenberg families share the name, but no contrary family evidence appears in this abstract. The Haller and Valtzner transaction continues that in 1413-01-18.json.",
+  "confidence": 0.94
 }

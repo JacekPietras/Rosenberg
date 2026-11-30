@@ -1,6 +1,11 @@
 {
   "date": "1358-08-14",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.91,
+  "research": "The regest directly identifies the knight Engelhard von Rosenberg, Archbishop Gerlach’s faithful servant, and his Mainz fief at Walldürn. The same named knight appears among Gerlach’s sureties in 1358-05-19.json; 1356-04-09_1.json names knight Engelhard as Konrad’s brother and records his swan seal. Their identification is a chronological and regional inference, not explicit in this regest.",
   "entries": [
     {
       "source": "RIplus Regg. EB Mainz 2,1 n. 1056",

@@ -1,7 +1,9 @@
 {
   "date": "1408-02-29",
   "place": "Heidelberg",
-  "label": "to review",
+  "label": ["to review", "Proposed: Helmstatt"],
+  "confidence": 0.94,
+  "research": "The regest records the Schwarzach fief settlement for Anna, widow of Reinhard the Younger von Helmstatt, their daughter Ennel, and Wiprecht von Helmstatt. 1408-02-28.json records the same settlement and 1408-08-18.json the same mother and daughter transferring Schwarzach and Schadeck (https://www.landesarchiv-bw.de/plink/?f=4-2110958). The transaction concerns the Helmstatt family estate; Anna’s own birth family is not independently established by her surname.",
   "entries": [
     {
       "source": "RIplus URH 17 n. 203",

@@ -1,6 +1,11 @@
 {
   "date": "1329-06-04",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.96,
+  "research": "The archival abstract identifies the purchaser as Simon, chaplain of the lord of Rosenberg, and specifies the vineyard at Döbling an der Hohen Warte. The later regest at https://www.rbmonline.cz/portal/book/436?lpage=13 identifies the same vineyard and Simon as chaplain of Peter von Rosenberg, connecting the purchase to the South Bohemian house; the identification rests on the distinctive property and buyer.",
   "entries": [
     {
       "source": "Stiftsarchiv Klosterneuburg (http://www.stift-klosterneuburg.at), 1329 VI 04",

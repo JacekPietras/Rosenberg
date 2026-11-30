@@ -1,6 +1,6 @@
 {
   "date": "1387-03-11",
-  "label": "to review",
+  "label": ["to review", "Proposed: Czechia"],
   "transcribed": true,
   "entries": [
     {
@@ -41,5 +41,7 @@
     {
       "place": "prag"
     }
-  ]
+  ],
+  "confidence": 0.96,
+  "research": "The Latin account expressly cites letters of the noble Johann de Rosenberg in the Goldenkron abbacy dispute. Compare 1387-05-30.json and the Bohemian house’s documented relationship with Goldenkron; this is a specific institutional link, not merely Prague geography. The namesake Franconian Hans has no demonstrated part in this proceeding. Pangerl’s edition is the basis; https://nlp.fi.muni.cz/projekty/ahisto/portal/fulltext.php?docid=944&search=Heinrich documents later Rosenberg involvement with the same monastery."
 }

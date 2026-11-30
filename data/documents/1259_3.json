@@ -1,7 +1,12 @@
 {
   "date": "1259",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
   "transcribed": true,
+  "research": "This is another transcription of the grant in 1259-06-01_2.json: Witigo of Krumau names Woko, marshal of Bohemia, as paternal cousin and founder of Hohenfurt on their common property. 1257-01-10_2.json identifies Woko von Rosenberg as marshal, and 1279_3.json identifies the founder as father of Heinrich von Rosenberg. The shared foundation and grant concern the South Bohemian family; the burgrave witness alone would not prove family membership.",
+  "confidence": 0.96,
   "entries": [
     {
       "source": "Urkundenbuch des Cistercienserstiftes B. Mariae V. zu Hohenfurt in Böhmen, Nr. V. , S. 20, V.",

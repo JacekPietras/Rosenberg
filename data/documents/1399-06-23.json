@@ -1,6 +1,9 @@
 {
   "date": "1399-06-23",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Helmstatt"
+  ],
   "entries": [
     {
       "source": "Staatsarchiv Ludwigsburg B 342 U 38",
@@ -37,5 +40,7 @@
     {
       "place": "neipperg"
     }
-  ]
+  ],
+  "confidence": 0.99,
+  "research": "The archival abstract explicitly calls the surety Hans von Helmstadt genannt von Rosenberg. The 1380 Helmstadt castle peace (1380-05-21_1.json) names brothers Hans and Peter von Helmstatt called von Rosenberg among the Helmstatt participants. The distinctive compound name and chronology identify the Helmstatt branch, rather than a merely similarly named Franken person."
 }

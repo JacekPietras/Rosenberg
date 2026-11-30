@@ -1,6 +1,6 @@
 {
   "date": "1405-01-05",
-  "label": "to review",
+  "label": ["to review", "Proposed: Czechia"],
   "entries": [
     {
       "source": "Národní archiv Praha, 1369",
@@ -27,5 +27,7 @@
         "König"
       ]
     }
-  ]
+  ],
+  "research": "The Czech and Latin archival abstract names Jindřich z Rožmberka / Henricus de Rosenberg as Wenceslaus’s Bechyně district popravce. Rauscher explicitly identifies the 1405 appointee as a member of the Rožmberk family: https://digi.law.muni.cz/bitstream/handle/digilaw/4201/Rauscher_01-0000-10.pdf?isAllowed=y&sequence=1. The office and date distinguish him from other Heinrichs.",
+  "confidence": 0.99
 }

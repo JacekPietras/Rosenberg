@@ -1,7 +1,10 @@
 {
   "date": "1395",
   "place": "Prag",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
   "entries": [
     {
       "source": [
@@ -26,5 +29,7 @@
     {
       "place": "prag"
     }
-  ]
+  ],
+  "research": "The two Regesta Imperii entries name Heinrich von Rosenberg with Jost of Moravia, Heinrich von Neuhaus and Brenek von Skala in the safe-conduct. The related grouping is documented in 1395_2.json and the 1394 narrative https://nlp.fi.muni.cz/projekty/ahisto/portal/fulltext.php?docid=82&search=Heinrich. The constellation of Bohemian magnates identifies the South Bohemian house; Prague alone would not. Independent identity check: the 5 May 1394 league charter explicitly calls its Heinrich “Jindřich z Rožmberka a pán na Krumlově” and names Jost, Heinrich von Neuhaus and Brenek of Skala together (https://hunghist.org/issue-current/83-articles/918-2024-2-adde). A scholarly account connects that same league with the 7 August 1395 safe-conduct and the subsequent Budweis campaign (https://rukovet.cms.flu.cas.cz/static/Odkazy_upload/TA_10_2000-2001.pdf#page=6). Searches in Czech and German for Jindřich/Heinrich, Jost, Brenek and Schwanberg therefore link these records to the Krumau lord, beyond regional coincidence; the charter and account are related evidence, not independent repetitions of the two regests.",
+  "confidence": 0.97
 }

@@ -1,6 +1,9 @@
 {
   "date": "1396-06-29",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
   "entries": [
     {
       "source": "StA Freistadt, 1396 VI 29",
@@ -13,5 +16,7 @@
     {
       "person": "Heinrich von Rosenberg"
     }
-  ]
+  ],
+  "research": "The Freistadt archival text names Heinrich von Rosenberg as feudal lord of the Liebental property in Reichental parish. 1396-10-28.json records his grant of the same fief to the same buyer, Hans Zinespan, after Ulreich Snekkenrewter sold it. The identifiable Austrian Riedmark fief and contemporary Heinrich’s South Bohemian lordship, including nearby Krumau in 1396-12-02.json, favor the Rožmberks over separate Austrian houses; the transaction itself supplies the lordship evidence.",
+  "confidence": 0.96
 }

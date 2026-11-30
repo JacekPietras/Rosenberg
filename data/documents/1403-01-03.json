@@ -1,7 +1,12 @@
 {
   "date": "1403-01-03",
   "place": "Nürnberg",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.97,
+  "research": "The regest expressly identifies Arnold the elder as Ruprecht’s Amtmann at Lauda. 1401-07-27.json names Arnold the elder as Vetter and guarantor for Eberhard, brother of Arnold of the Boxberg family. The office and distinctive elder designation support the Franconian attribution. 1402-01-03.json repeats the same regest with a conflicting year, so it is not independent evidence.",
   "entries": [
     {
       "source": "[Regg. Pfalzgrafen 2] n. 2703",

@@ -1,7 +1,10 @@
 {
   "date": "1391-05-25",
   "place": "Heidelberg",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "entries": [
     {
       "source": "RIplus Regg. Pfalzgrafen 1 n. 5330",
@@ -23,5 +26,7 @@
         "Vizedom zu Heidelberg"
       ]
     }
-  ]
+  ],
+  "confidence": 0.99,
+  "research": "The regest expressly identifies Konrad as Vizedom at Heidelberg and holder of one quarter of Boxberg. The 1381 purchase of Boxberg by the Franconian Rosenbergs is recorded in 1381-05-25_1.json; the Steinsberg Vogt Kunz Mönch is a separate namesake."
 }

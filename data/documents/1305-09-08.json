@@ -1,6 +1,9 @@
 {
   "date": "1305-09-08",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
   "transcribed": true,
   "entries": [
     {
@@ -23,5 +26,7 @@
     {
       "place": "rosenberg-town"
     }
-  ]
+  ],
+  "research": "The charter expressly calls for the seal of the lord von Rosenberg on Friedberg priest Ulrich Wosner’s bequest to Schlägl. A scholarly study identifies Heinrich von Rosenberg in connection with pastoral provision at Friedberg and Wosner’s appointment before this charter: https://www.zobodat.at/pdf/JOM_149a_0327-0394.pdf. This supports the South Bohemian family, although the charter itself leaves the lord unnamed and only the priest’s seal is described as surviving.",
+  "confidence": 0.9
 }

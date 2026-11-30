@@ -1,6 +1,11 @@
 {
   "date": "1361",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.95,
+  "research": "The archival collection abstract includes Hans von Rosenberg’s 19 March 1361 castle fief and renunciation of a farm. 1361-03-19.json records the same dated transaction, amount and farm, and its seal is annotated with the Franconian swans. The identification is based on that specific act, not merely the Mergentheim setting.",
   "entries": [
     {
       "source": "Staatsarchiv Ludwigsburg JL 425 Bd 2 Qu. 125",

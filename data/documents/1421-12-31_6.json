@@ -1,7 +1,10 @@
 {
   "date": "1421-12-31",
   "place": "Kuttenberg",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
   "entries": [
     {
       "source": "RI XI,1 n. 4688",
@@ -17,5 +20,7 @@
     {
       "person": "Ulrich von Rosenberg"
     }
-  ]
+  ],
+  "research": "This short older regest parallels the fuller RI Neubearbeitung 236 in 1421-12-31_3.json, purporting to pledge Hluboká to Ulrich for the Žiželice sale. Scholarly research identifies the 31 December 1421 charter as a forgery supporting Oldřich II of Rožmberk’s Hluboká claims, and discusses the actual Lobkovic pledge (https://obchod.hiu.cas.cz/user_uploads/Knihy%20ke%20sta%C5%BEen%C3%AD/spravni_system_slechtickeho_dominia_simunek.pdf, pp. 52–53, 63). The Czechia classification concerns the house named, not the authenticity of the alleged transaction.",
+  "confidence": 0.98
 }

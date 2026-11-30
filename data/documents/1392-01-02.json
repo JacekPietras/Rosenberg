@@ -1,6 +1,9 @@
 {
   "date": "1392-01-02",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Mönch"
+  ],
   "entries": [
     {
       "source": "Regesta Boica 11",
@@ -37,5 +40,7 @@
     {
       "place": "nuremberg"
     }
-  ]
+  ],
+  "confidence": 0.99,
+  "research": "The printed abstract explicitly names the surety and co-sealer Hans Münich von Rosenberg genannt von Ileinstat. Hans Mönch von Rosenberg also served as a Mainz surety alongside Konrad von Bickenbach in 1384-01-11.json. The Mönch byname distinguishes him from other Hans von Rosenberg bearers; the additional Ileinstat name does not displace it."
 }

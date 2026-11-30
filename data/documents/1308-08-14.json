@@ -1,6 +1,9 @@
 {
   "date": "1308-08-14",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
   "transcribed": true,
   "entries": [
     {
@@ -51,5 +54,7 @@
     {
       "place": "prag"
     }
-  ]
+  ],
+  "confidence": 0.98,
+  "research": "The charter explicitly names Heinrich von Rosenberg as chief chamberlain of Bohemia and a guarantor of the settlement. The office and date identify Heinrich I of the South Bohemian Rožmberk family: https://www.deutsche-biographie.de/downloadPDF?url=sfz108120.pdf#page=3. His office also appears on the seal described in 1306-05-13.json."
 }

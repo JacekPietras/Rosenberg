@@ -1,6 +1,9 @@
 {
   "date": "1414-10-24",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "entries": [
     {
       "source": "StAN, Reichsstadt Nürnberg, D-Laden, Urkunden 142",
@@ -22,5 +25,7 @@
     {
       "place": "nuremberg"
     }
-  ]
+  ],
+  "research": "The archival abstract names Hans von Rosenberg as Nürnberg Schultheiß. The same office and period match 1413-05-24.json and 1414-07-12.json; Bidermann [1751], table CCCCIII (data/books/bidermann_1751.json), places the Nürnberg Reichsschultheiß Hans von und zu Rosenberg in the Franken family. This later genealogy is not contemporary proof: 1412-08-17.json calls his wife Elisabeth while Bidermann names Helena Langmantel, leaving a discrepancy. Sulzbach and other same-named houses were considered; the unusual office supports this identification. Bavarian archive: https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++AEE95D6D-5FB5-4BA5-BA61-E70B64215C03. This is the same dispute as 1414-10-24_1.json; 1414-07-12.json names the widow and property in a related transaction.",
+  "confidence": 0.93
 }

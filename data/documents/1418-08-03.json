@@ -1,6 +1,11 @@
 {
   "date": "1418-08-03",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Mönch"
+  ],
+  "confidence": 0.98,
+  "research": "The Wertheim archival regest explicitly names Hans Münich von Rosenberg as the count’s vassal, identifying the Mönch family rather than the separate Boxberg Rosenbergs. Compare 1408-05-26.json and 1419-04-18.json for contemporaneous Hans Münch von Rosenberg; namesakes remain possible but the explicit distinguishing surname supports the family attribution. The archive reference to its earlier no. 1 leaves the exact fief unspecified in this abstract.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 2a Rosenberg B 3",

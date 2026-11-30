@@ -1,6 +1,7 @@
 {
   "date": "1275-02-18",
-  "label": "to review",
+  "label": ["to review", "Proposed: delete"],
+  "confidence": 0.93,
   "entries": [
     {
       "source": "Staatsarchiv Ludwigsburg JL 425 Bd 40 Qu. 5",
@@ -16,5 +17,6 @@
     {
       "place": "klingenberg"
     }
-  ]
+  ],
+  "research": "The archival abstract describes Schenken Konrad and Walther named for Klingenberg consenting to a vineyard transfer. The office name Schenk alone does not identify the Roßberg family, and no Rosenberg connection is stated. The earlier uncertainty is resolved by the fuller text. Follow-up: The Württembergisches Urkundenbuch VII no. 2486 prints the original’s text: Konrad von Ehrenfels seals for the Klingenberg Schenken as their father-in-law; witnesses are brothers Markward von Engeltal and Albert, their paternal uncle, and unnamed others. https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-3311.pdf Neither named parties nor the vineyard transaction establish a Rosenberg relationship. The complete text and context support deletion, while unnamed witnesses are not identifiable."
 }

@@ -1,7 +1,7 @@
 {
   "date": "1405-10-26",
   "place": "Heidelberg",
-  "label": "to review",
+  "label": ["to review", "Proposed: Franken"],
   "transcribed": true,
   "entries": [
     {
@@ -139,5 +139,7 @@
         "Ritter"
       ]
     }
-  ]
+  ],
+  "research": "The full text summons knight Hans von Rosenberg and all von Rosenberg among Franconian knights for enforcement against Rothenburg. The contemporary Franken Hans is a plausible recipient, including the knight and Nürnberg Schultheiß in 1412–14, but the summons gives no seat or relationship and regional association alone is not conclusive; other Rosenberg families also operated in Franconia. Confidence reflects this identity uncertainty.",
+  "confidence": 0.78
 }

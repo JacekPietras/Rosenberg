@@ -1,6 +1,6 @@
 {
   "date": "1387-08-15",
-  "label": "to review",
+  "label": ["to review", "Proposed: Czechia"],
   "transcribed": true,
   "entries": [
     {
@@ -26,5 +26,7 @@
     {
       "place": "prag"
     }
-  ]
+  ],
+  "confidence": 0.99,
+  "research": "Johannes de Rozmberg personally arbitrates the Priethal tithe dispute with the Krumau parish priest and Hohenfurt convent, and his seal is described. 1387-08-15_1.json is the archival abstract of the same instrument; 1388-03-08_2.json records Johann’s subsequent sale of Priethal rents in the same dispute. These linked activities establish the South Bohemian family rather than a Franconian namesake."
 }

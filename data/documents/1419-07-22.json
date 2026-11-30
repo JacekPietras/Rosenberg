@@ -1,6 +1,6 @@
 {
   "date": "1419-07-22",
-  "label": "to review",
+  "label": ["to review", "Proposed: Franken"],
   "entries": [
     {
       "source": "Staatsarchiv Ludwigsburg B 503 I U 440",
@@ -27,5 +27,7 @@
     {
       "place": "gommersdorf"
     }
-  ]
+  ],
+  "research": "The archival abstract identifies Arnold’s quarter of Boxberg castle and town and links the permission to the purchase charter 1419-07-30.json. The 1415-08-01.json transcription shows Arnold and Christiana von Handschuhsheim acquiring a quarter of Boxberg, firmly identifying the Franconian house. This is the archival abstract, supplemented by the related transcription.",
+  "confidence": 0.99
 }

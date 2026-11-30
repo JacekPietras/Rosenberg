@@ -1,6 +1,9 @@
 {
   "date": "1385-10-13",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Mönch"
+  ],
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 10a Lade III-IV A Nr. 117",
@@ -42,5 +45,7 @@
     {
       "place": "wurzburg"
     }
-  ]
+  ],
+  "research": "The archive lists Hans Monehe von Heinstat as sealer and explicitly reads de Rosenberg on his seal. LEO-BW identifies the Mönch von Rosenberg as holders of Hainstadt near Buchen who were also called von Hainstadt: https://www.leo-bw.de/fr/detail-gis/-/Detail/details/ORT/labw_ortslexikon/6003/Hainstadt%2B%2BBuchen%2BOdenwald%2BMOS. The combined byname and seal link him to that family, distinct from the Breuberg Rosenbach house near another Hainstadt.",
+  "confidence": 0.96
 }

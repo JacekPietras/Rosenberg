@@ -1,6 +1,6 @@
 {
   "date": "1398-12-04",
-  "label": "to review",
+  "label": ["to review", "Proposed: Czechia"],
   "transcribed": true,
   "entries": [
     {
@@ -28,5 +28,7 @@
     {
       "place": "rosenberg-town"
     }
-  ]
+  ],
+  "research": "The Czech archival abstract explicitly calls the petitioner Jindřich z Rožmberka; the Latin text names Henricus Ulrici, baron of Rosenberg, and Elizabeth daughter of Peter of Kravaře (Plumlov), in the Prague and Olomouc dioceses. These specific identities and relationships identify the South Bohemian Rožmberk house. The papal document is a conditional dispensation, not proof by itself that the marriage occurred.",
+  "confidence": 0.99
 }

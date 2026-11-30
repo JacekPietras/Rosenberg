@@ -1,7 +1,12 @@
 {
   "date": "1418-02-23",
   "place": "Konstanz",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.78,
+  "research": "The imperial regest names Thomas von Rosenberg and Wilhelm von Tottenheim as joint subjects of Duke Heinrich’s complaint, without seats. The Boxberg sale of 1415-04-28.json names Thomas among sureties alongside several Dottenheim men, and 1408-05-13.json names Wilhelm in the family of Hans von Dottenheim and his Rosenberg wife. This repeated distinctive association and chronology suggest the Boxberg circle, although Wilhelm’s identity and the two Thomases are not conclusively established. A regional history also associates a Thomas von Rosenberg with Eberhard von Dottenheim in a later feud (https://de.wikisource.org/wiki/Seite:OAHeilbronn_214.png); that later Thomas may be a namesake.",
   "entries": [
     {
       "source": "RI XI,1 n. 2980",

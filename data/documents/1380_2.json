@@ -1,6 +1,9 @@
 {
   "date": "1380",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
   "entries": [
     {
       "source": "[RIplus] Regg. Wenzel, Reichssachen n. 552",
@@ -22,5 +25,7 @@
     {
       "person": "Ulrich von Rosenberg"
     }
-  ]
+  ],
+  "research": "The regest names Ulrich, Johann and Heinrich von Rosenberg jointly with Heinrich von Neuhaus in a truce with Duke Albrecht. 1380-10-25.json records the same four principals, duke and New Year deadline, identifying the same agreement and the South Bohemian Rožmberk circle. This combination distinguishes the Bohemian lords from Franconian namesakes.",
+  "confidence": 0.99
 }

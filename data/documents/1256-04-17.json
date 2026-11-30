@@ -1,6 +1,9 @@
 {
   "date": "1256-04-17",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: delete"
+  ],
   "entries": [
     {
       "source": "Staatsarchiv Ludwigsburg JL 425 Bd 40 Qu. 5",
@@ -13,5 +16,7 @@
     {
       "place": "mainz"
     }
-  ]
+  ],
+  "research": "The archival abstract concerns the Teutonic Order’s admission to Mainz citizenship by city officials and citizens. It identifies no Rosenberg person or family interest; Mainz and the shared inventory alone do not establish a connection, and the abstract cannot exclude one in the copy. Classification remains unresolved. Gudenus prints the instrument at pp. 888–889 (https://www.e-rara.ch/download/pdf/11947887.pdf#page=30): Arnold the chamberlain, Friedrich the mayor, judges, council and citizens receive the order into their peace and protection. No Rosenberg is named or identified as having an interest; Mainz alone does not establish a connection. The text supports delete, although the collective citizenry is unnamed.",
+  "confidence": 0.93
 }

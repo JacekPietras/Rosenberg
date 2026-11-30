@@ -1,7 +1,12 @@
 {
   "date": "1357-11-30",
   "place": "zu der Eyche",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.96,
+  "research": "The regest directly names Metze von Rosenberg as Johann von Leuchtenberg’s wife and identifies the Bohemian crown fief Bleistein. The same act appears in 1357-11-30_1.json. The Foundation for Medieval Genealogy identifies Mecella, Johann’s wife, as Peter von Rosenberg’s daughter: https://fmg.ac/Projects/MedLands/BAVARIAN%20NOBILITY.htm. Together these support the South Bohemian family.",
   "entries": [
     {
       "source": "RI VIII n. 2724",

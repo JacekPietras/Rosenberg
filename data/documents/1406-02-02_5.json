@@ -1,6 +1,6 @@
 {
   "date": "1406-02-02",
-  "label": "to review",
+  "label": ["to review", "Proposed: Czechia"],
   "transcribed": true,
   "entries": [
     {
@@ -34,5 +34,7 @@
     {
       "place": "prag"
     }
-  ]
+  ],
+  "research": "The Latin transcription names Henricus de Rosenberg as a consenting sealer of Johann Borowetz’s gift to Goldenkron, with his rose seal described. 1406-02-02_4.json contains the same charter and seal description from the monastery archive, not an independent transaction. The parties and Goldenkron context identify the South Bohemian Rožmberk; compare Heinrich and his son Peter’s transaction at Krumlov in 1406-12-04.json.",
+  "confidence": 0.99
 }

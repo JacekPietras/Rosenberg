@@ -1,7 +1,7 @@
 {
   "date": "1396",
-  "label": "to review",
-  "research": "Consolidated with the archival record formerly in 1207_2.json; both source entries are retained.",
+  "label": ["to review", "Proposed: Franken"],
+  "research": "Consolidated with the archival record formerly in 1207_2.json; both source entries are retained. The two Ludwigsburg archival abstracts explicitly identify Konz as recipient of Boxberg Castle in 1401, notwithstanding the collection dates. The 1381 purchase charter, 1381-05-25_1.json (https://www.landesarchiv-bw.de/plink/?f=4-1723538), names Rosenberg purchasers of that same castle and town. This estate and its documented tenure identify the Franken house; the abstracts do not establish which individual Konz is meant.",
   "entries": [
     {
       "source": "Staatsarchiv Ludwigsburg JL 425 Bd 3 Qu. 15",
@@ -35,5 +35,6 @@
     {
       "place": "wurzburg"
     }
-  ]
+  ],
+  "confidence": 0.98
 }

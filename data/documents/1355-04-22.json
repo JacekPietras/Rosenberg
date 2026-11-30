@@ -1,6 +1,9 @@
 {
   "date": "1355-04-22",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 14 Lade XIX Nr. 77",
@@ -30,5 +33,7 @@
     {
       "place": "wurzburg"
     }
-  ]
+  ],
+  "research": "The archival abstract names Johannes de Rosenberg, parish priest of Eichel. 1346-04-30.json identifies the Eichel priest as a Würzburg canon; 1328-03-26.json names a canon Johannes as son of Eberhard, Vogt zu Dürn, in the Uissigheim and Sindolsheim transaction. The matching office and chronology strongly support the Franken attribution, although this record does not state his parentage; other same-named Rosenbergs are possible.",
+  "confidence": 0.9
 }

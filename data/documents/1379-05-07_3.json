@@ -1,6 +1,9 @@
 {
   "date": "1379-05-07",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
   "transcribed": true,
   "entries": [
     {
@@ -29,5 +32,7 @@
     {
       "place": "prag"
     }
-  ]
+  ],
+  "research": "The Latin names Peter, provost of All Saints in Prague Castle, and his brother Johann de Rosemberg, barons of Bohemia, as petitioners for Hohenfurt monastery and its dependent church and hospital. The companion 1379-05-07_1.json names the same brothers and monastery; this specific combination identifies the South Bohemian Rožmberks. The English rendering repeats Johann, but the Latin states Peter and Johann.",
+  "confidence": 0.99
 }

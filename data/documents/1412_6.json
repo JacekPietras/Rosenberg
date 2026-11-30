@@ -1,7 +1,10 @@
 {
   "date": "1412",
   "place": "Krummenau",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
   "entries": [
     {
       "source": "[RIplus] Regg. Wenzel, Reichssachen n. 2191",
@@ -14,5 +17,7 @@
     {
       "person": "Heinrich von Rosenberg"
     }
-  ]
+  ],
+  "research": "The regest places Johann von Kenkaus writing from Krummenau about protection of the orphaned children of Heinrich von Rosenberg. The chronology and Krumau correspondence fit the South Bohemian Heinrich, who died in 1412, and the same family’s association with Goldenkron in 1412_5.json; the request concerns his heirs rather than a mere place reference. The RI page could not be opened for fuller identification. The contemporary South Bohemian context is corroborated by https://sbc.org.pl/Content/650890/PDF/ii1976171-1875_1876-01-0001.pdf.",
+  "confidence": 0.93
 }

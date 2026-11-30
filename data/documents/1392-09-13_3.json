@@ -1,7 +1,9 @@
 {
   "date": "1392-09-13",
   "place": "Heidelberg",
-  "label": "to review",
+  "label": ["to review", "Proposed: Franken"],
+  "research": "The regest explicitly names Konrad, Vizedom of Heidelberg, his wife Margaretha von Hirschhorn, and their Minneburg pledge. Its counterpart is 1392-09-17.json; the same office and the family’s Boxberg transactions support Franken. Contze Monich, the previous pledgeholder, belongs to the distinct Mönch family; the present debt and pledge principally concern Konrad and his wife.",
+  "confidence": 0.99,
   "entries": [
     {
       "source": "RIplus Regg. Pfalzgrafen 1 n. 5448",

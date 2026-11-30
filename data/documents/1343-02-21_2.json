@@ -1,6 +1,6 @@
 {
   "date": "1343-02-21",
-  "label": "to review",
+  "label": ["to review", "Proposed: Schenk"],
   "entries": [
     {
       "source": "StAWü, Stift Haug Würzburg Urkunden 185",
@@ -29,4 +29,7 @@
       "place": "wurzburg"
     }
   ]
+,
+  "research": "The archival abstract identifies the seller, Haug canon Lambert Schenk, as [von Rossberg]; the bracketed surname is an archival attribution rather than an explicit unbracketed reading. Haug and Würzburg fit the Schenk von Rossberg context, but the common office surname Schenk alone is not decisive. The proposal depends on the archive’s identification.",
+  "confidence": 0.8
 }

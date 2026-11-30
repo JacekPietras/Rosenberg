@@ -1,6 +1,9 @@
 {
   "date": "1376-04-28",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
   "entries": [
     {
       "source": "BayHStA, Grafschaft Ortenburg Urkunden 239",
@@ -25,5 +28,7 @@
     {
       "place": "leuchtenberg"
     }
-  ]
+  ],
+  "confidence": 0.99,
+  "research": "The Bavarian archive abstract explicitly identifies Elisabeth as sister of the late Count Leopold of Hals and wife of Johann von Rosenberg. A historical study identifies the Bohemian Johann’s 1370 marriage to Elisabeth of Hals: https://www.heimatforschung-regensburg.de/2740/1/88_1938.pdf#page=142. The same transaction is abstracted in 1376-04-28_1.json, whose existing Franken label conflicts with this identification; its seal descriptions also show roses. Her Hals inheritance concerns the Bohemian Johann’s wife."
 }

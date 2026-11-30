@@ -1,6 +1,9 @@
 {
   "date": "1400-08-15",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "entries": [
     {
       "source": "Staatsarchiv Wertheim R-US 1400 August 15",
@@ -34,5 +37,7 @@
     {
       "place": "woelchingen"
     }
-  ]
+  ],
+  "confidence": 0.94,
+  "research": "The archival abstract names Arnold von Rosenberg the Younger as arbitrator at Wölchingen. In 1403-02-10.json Arnold the Younger is explicitly a cousin of Reinhard von Uissigheim and purchases Uissigheim property; the 1395-01-27.json Boxberg document identifies Arnold son of Eberhard. The distinctive name, date, and nearby ties support the Franconian family, although the abstract alone does not specify the relationship."
 }

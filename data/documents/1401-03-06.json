@@ -1,7 +1,10 @@
 {
   "date": "1401-03-06",
   "place": "Nürnberg",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "entries": [
     {
       "source": "[Regg. Pfalzgrafen 2] n. 629",
@@ -26,5 +29,7 @@
         "Vizedom zu Amberg"
       ]
     }
-  ]
+  ],
+  "research": "The regest explicitly names Kunz son of the Amberg Vizedom Konrad and another Konrad as joint holders of Schweigern and grants their village jurisdiction. The distinctive office, kinship and Schweigern estate identify the Franconian family; see the family account in ai_2026.json and the related 1400-11-10 transaction referenced in the regest.",
+  "confidence": 0.98
 }

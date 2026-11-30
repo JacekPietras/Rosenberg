@@ -1,6 +1,9 @@
 {
   "date": "1409-05-01",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "entries": [
     {
       "source": "Staatsarchiv Ludwigsburg B 503 I U 354",
@@ -28,5 +31,7 @@
     {
       "place": "schoental-monastery"
     }
-  ]
+  ],
+  "research": "The Landesarchiv abstract names Arnold the elder of Schüpf and his wife Elsbeth selling properties to Schöntal. His specific Schüpf seat and dealings with that monastery fit the Bauland family; compare the related Boxberg and Schöntal transaction in 1408-11-11_1.json. Arnold the elder and Arnold the younger of Boxberg need not be the same person. Source: https://www.landesarchiv-bw.de/plink/?f=2-556594.",
+  "confidence": 0.94
 }

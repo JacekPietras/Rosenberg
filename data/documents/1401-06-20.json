@@ -1,6 +1,9 @@
 {
   "date": "1401-06-20",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Schenk"
+  ],
   "entries": [
     {
       "source": "Urkundenbuch der Marienkapelle am Markt zu Würzburg 1317-1530, hrsg. v. Alfred Wendehorst (Quellen und Forschungen zur Geschichte des Bistums und Hochstifts Würzburg XXVII), Würzburg 1974, Nr. 21., 1945",
@@ -27,5 +30,7 @@
         "Bischof"
       ]
     }
-  ]
+  ],
+  "research": "The Würzburg archival abstract explicitly names Eberhart Schenck von Rossberg, his mother Agnes and wife Walpurg; the office-name Schenk and Rossberg form identify the Würzburg Schenk house. The familial details agree with that family’s Eberhard and Walpurga in ai_2026.json. The original charter is linked in the entry.",
+  "confidence": 0.98
 }

@@ -1,6 +1,9 @@
 {
   "date": "1414",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein GA 5 U 2186",
@@ -30,5 +33,7 @@
     {
       "place": "stetten"
     }
-  ]
+  ],
+  "research": "The archival abstract names Arnolt von Rosenberg in a redemption agreement with Albrecht von Hohenlohe over the lakes at Aldersheim and Beringsheim. Arnold the Younger of the Franken house is independently documented at Boxberg with his brother Eberhard and cousin Konrad in 1408-11-11_1.json and in 1415-07-07.json. The contemporary name, transaction and Hohenlohe associates make that house plausible, but the abstract gives neither a seat nor kin and does not prove identity with Arnold of Boxberg; other Rosenberg houses remain possible. The archive offers recto and verso images: https://www.landesarchiv-bw.de/plink/?f=3-192862.",
+  "confidence": 0.76
 }

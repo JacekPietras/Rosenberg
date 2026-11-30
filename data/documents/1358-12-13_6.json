@@ -1,7 +1,12 @@
 {
   "date": "1358-12-13",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.96,
   "transcribed": true,
+  "research": "The surviving witness-list transcription names Jodocus and Johannes as brothers de Rosemberg at Charles IV’s court. The same pair occurs in the complete witness list of 1358-12-13_1.json; a 1354 Krumau charter identifies Jodok and Johann among the South Bohemian Rosenberg brothers: https://upload.wikimedia.org/wikipedia/commons/8/82/Urkundenbuch_des_Cistercienserstiftes_B._Mariae_V._Zu_Hohenfurt_in_B%C3%B6hmen_%28IA_urkundenbuchdes00panggoog%29.pdf. The present transcription is incomplete.",
   "entries": [
     {
       "source": "Urkunden zur Geschichte des Bistums Breslau im Mittelalter, Nr. 65, S. 425, 65",

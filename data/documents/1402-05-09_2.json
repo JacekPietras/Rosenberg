@@ -1,7 +1,12 @@
 {
   "date": "1402-05-09",
   "place": "Amberg",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.85,
+  "research": "The regest gives only Arnold and the Schweinfurt imperial tax. 1402-05-09_1.json is the same order, not independent corroboration. In 1403-01-03.json Ruprecht names Arnold the elder, Amtmann zu Lauda, surety for a debt payable from Schweinfurt taxes. The unusual same royal tax connection makes a Franconian Arnold likely, although this abbreviated order does not distinguish the elder from the younger Arnold.",
   "entries": [
     {
       "source": "[Regg. Pfalzgrafen 2] n. 2215",

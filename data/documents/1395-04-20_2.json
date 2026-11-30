@@ -1,6 +1,9 @@
 {
   "date": "1395-04-20",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rorschach"
+  ],
   "transcribed": true,
   "entries": [
     {
@@ -23,5 +26,7 @@
     {
       "place": "zwingenstein"
     }
-  ]
+  ],
+  "research": "The charter itself names the surety Rudolf von Rosenberg, knight resident at Bernang, alongside Egolf von Rorschach. The Chartularium Sangallense identifies Rudolf of Bernang with the Berneck branch of the Rorschach house: https://stadtarchiv.ch/inhalt/CS_Bd_12.pdf#page=159. This distinctive seat and contemporary personal name distinguish him from the Franconian and other houses.",
+  "confidence": 0.97
 }

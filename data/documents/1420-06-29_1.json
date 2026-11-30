@@ -1,8 +1,8 @@
 {
   "date": "1420-06-29",
   "place": "im Feld vor Prag (im feld vor Prag)",
-  "label": "to review",
-  "research": "Source place descriptions: im Feld vor Prag (im feld vor Prag) | Im Felde bei Prag",
+  "label": ["to review", "Proposed: Czechia"],
+  "research": "Source place descriptions: im Feld vor Prag (im feld vor Prag) | Im Felde bei Prag The regest names Ulrich and Heinrich von Puchberg in the operation against Tabor. A scholarly study specifically discusses the 29 June order to Puchberg and identifies the recipient of the aid as Oldřich II of Rožmberk: https://cms.flu.cas.cz/wp-content/uploads/2020/11/SMB_10_199-240-74d.pdf. The two RI entries describe the same order, not independent evidence.",
   "entries": [
     {
       "source": "RI XI Neubearb., 3 n. 22",
@@ -24,5 +24,6 @@
     {
       "person": "Ulrich von Rosenberg"
     }
-  ]
+  ],
+  "confidence": 0.99
 }

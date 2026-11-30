@@ -1,7 +1,9 @@
 {
   "date": "1421-02-08",
   "place": "im Feld vor Kladrau (in descensu nostro campestri prope claustrum Cladrubiense)",
-  "label": "to review",
+  "label": ["to review", "Proposed: Czechia"],
+  "confidence": 0.98,
+  "research": "The regest names Ulrich von Rosenberg as the recipient, whose estates Žižka threatens, and orders him to support the captain of Budweis. The same letter is summarized in 1421-02-08_2.json; compare Oldřich z Rožmberka’s named anti-Wycliffite military service in 1420-10-01_1.json. The distinctive campaign and Budweis command identify the South Bohemian lord, not the contemporary Franconian namesake.",
   "entries": [
     {
       "source": "RI XI Neubearb., 3 n. 40",

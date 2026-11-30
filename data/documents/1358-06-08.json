@@ -1,7 +1,12 @@
 {
   "date": "1358-06-08",
   "place": "Miltenberg",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.93,
+  "research": "This regest refers explicitly to the sureties named in no. 1007, reproduced in 1358-05-19.json: the knight Engelhard and edelknecht Eberhard von Rosenberg. The same Alfeld debt and parties connect the acts. The knight Engelhard plausibly corresponds to the brother of Konrad in 1356-04-09_1.json, whose seal is recorded as swans; the identification is inferential.",
   "entries": [
     {
       "source": "RIplus Regg. EB Mainz 2,1 n. 1021",

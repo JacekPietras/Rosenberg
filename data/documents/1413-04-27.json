@@ -1,6 +1,9 @@
 {
   "date": "1413-04-27",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "entries": [
     {
       "source": "StAN, Reichsstadt Nürnberg, Losungamt, 35 neue Laden, Urkunden 2121",
@@ -27,5 +30,7 @@
     {
       "place": "nuremberg"
     }
-  ]
+  ],
+  "research": "The archival abstract names Hans von Rosemberg as a co-sealer, without office or kinship; Schenck von Leutershausen is another co-sealer. The contemporary Nürnberg knight and Schultheiß Hans, identified with the Franconian family by Bidermann [1751] table CCCCII (data/books/bidermann_1751.json), is a plausible identification given the date and city, but the abstract does not establish that the sealer held that office. Same-name nobles of other families remain a possibility; the surviving seal images may resolve the attribution.",
+  "confidence": 0.72
 }

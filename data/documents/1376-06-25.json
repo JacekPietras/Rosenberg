@@ -1,6 +1,9 @@
 {
   "date": "1376-06-25",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rorschach"
+  ],
   "entries": [
     {
       "source": "Bürgerarchiv Steckborn, 2., 1376 VI 25",
@@ -13,5 +16,7 @@
     {
       "place": "rosenberg-town"
     }
-  ]
+  ],
+  "confidence": 0.98,
+  "research": "The abstract names Rudolf von Rosenberg as creditor of Reichenau concerning imprisonment of its Steckborn officer. The scholarly Chartularium Sangallense, no. 5515, explicitly identifies him with Rosenberg at Herisau: https://stadtarchiv.ch/inhalt/CS_Bd_09.pdf#page=205. Its no. 5493 identifies a contemporary Rudolf of Rosenberg at Berneck; compare 1378 evidence for Rudolf of Zuckenriet at https://www.e-rara.ch/download/pdf/29750455.pdf#page=10. The identification with the eastern Swiss Rorschach house is strong; exact branch is not necessary."
 }

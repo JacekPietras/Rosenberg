@@ -1,6 +1,9 @@
 {
   "date": "1300-12-25",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
   "transcribed": true,
   "entries": [
     {
@@ -20,5 +23,7 @@
     {
       "person": "Heinrich von Rosenberg"
     }
-  ]
+  ],
+  "research": "Smil von Gratzen names Heinrich von Rosenberg as his kinsman and seals the Hohenfurt sale with him. The same two men arbitrate a Hohenfurt dispute in 1293-07-12.json, with their seals and Bohemian associates; these specific ties identify the South Bohemian family rather than an Austrian namesake.",
+  "confidence": 0.98
 }

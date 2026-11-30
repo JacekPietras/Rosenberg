@@ -1,6 +1,10 @@
 {
   "date": "1285",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.97,
   "transcribed": true,
   "entries": [
     {
@@ -23,5 +27,6 @@
     {
       "place": "rosenberg-town"
     }
-  ]
+  ],
+  "research": "The charter names Heinrich von Rosenberg and his wife Elisabeth and describes their gift with Albert von Borischoue of Strobnitz church to Hohenfurt; its seal bears the five-petalled rose. The matching gift in 1286-06-29_2.json and the South Bohemian family context support Czechia rather than the separate Austrian or Franconian houses. The edition leaves this charter undated."
 }

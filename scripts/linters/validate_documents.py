@@ -195,7 +195,7 @@ def order_document(document):
                 if isinstance(image, dict) and image.get("deleted") == "true":
                     image["deleted"] = True
                     changed = True
-    if reordered.get("place") in ("....", "o. O."):
+    if reordered.get("place") in ("....", "o. O.", "‒", ""):
         del reordered["place"]
         changed = True
     elif isinstance(reordered.get("place"), str):

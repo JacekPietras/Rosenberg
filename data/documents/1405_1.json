@@ -1,7 +1,7 @@
 {
   "date": "1405",
   "place": "Prag",
-  "label": "to review",
+  "label": ["to review", "Proposed: Czechia"],
   "entries": [
     {
       "source": "[RIplus] Regg. Wenzel [n. 3991]",
@@ -17,5 +17,7 @@
     {
       "place": "prag"
     }
-  ]
+  ],
+  "research": "The regest names Heinrich in a dispute with King Wenzel and enfeoffs him with Kuklweyt. The distinctive combination of the castle and arbitration by Patriarch Wenzel identifies the same Bohemian political context as 1405_2.json; Králik von Buřenic was the titular patriarch of Antioch (https://upload.wikimedia.org/wikipedia/commons/9/94/Geschichte_von_B%C3%B6hmen-_Gr%C3%B6sstentheils_nach_Urkunden_und_Handschriften_%28IA_geschichtevonbh19palagoog%29.pdf). The abbreviated regest does not itself spell out his family.",
+  "confidence": 0.96
 }
