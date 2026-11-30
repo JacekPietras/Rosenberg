@@ -10,7 +10,6 @@ Anselm, Anshelm, Anßhelm
 Anton
 Aplo
 Arnold, Arnolt
-Erasmus, Asmus, Asinus
 Balthasar
 Bartholomäus, Barthel, Barthelme, Barthelmä, Bartholomaeus, Bartholomä, Bartholomê
 Batt
@@ -36,12 +35,13 @@ Egelolf
 Egilolf, Egli, Eglof, Eglolf, Eglolff
 Engel
 Engelhard, Engelhardus, Engelhart, Engelhert, Engilhard
+Erasmus, Asinus, Asmus
 Erhard
 Erkinger
 Ernst, Arnest, Arnestus, Ehrenfried, Erinze, Erwin
 Eucharius, Cargus, Carius
 Franz, Franziskus
-Friedmann, Frideman, Frideman, Fredeman, Fridman, Friedemann, Friedmann
+Friedmann, Fredeman, Frideman, Fridman, Friedemann
 Friedrich, Frederick, Fridereich, Friderich, Friderici, Friderico, Fridericus, Fridrich, Fritz, Fritze, Friz, Frize
 Frizo
 Fürderer, Forderer, Furderer, Förderer
@@ -82,7 +82,7 @@ Kilian
 Konrad, Chonradus, Chunrad, Chunrado, Chunradus, Chunrat, Chuonrad, Chuonradus, Chuonrat, Chvnradus, Connrad, Connrat, Conrad, Conrade, Conradi, Conrado, Conrads, Conradt, Conradts, Conradus, Conrat, Conrath, Conratten, Cunrad, Cunraden, Cunradi, Cunradt, Cunradus, Cunrat, Cunrath, Cunreth, Cuonradus, Cvnrad
 Kraft, Craffto, Craft, Krafto, Krapfto
 Kuno, Cone, Cono, Cune, Cuno, Cuone, Kono, Kuon, Kuone
-Kunz, Chunt, Chuntz, Chuntze, Chunz, Concz, Concze, Conntz, Conntzen, Contz, Contze, Conz, Conze, Cunt, Cuncz, Cuncze, Cunntz, Cuntcz, Cuntz, Cuntze, Cuntzen, Cunz, Cuoncz, Guntz, Koncze, Kontz, Konz, Konze, Kuncz, Kuncze, Kunczen, Kuntz, Kuntze, Kunze // are shortened versions of Konrad, but not used as it\! [1401 March 5]
+Kunz, Chunt, Chuntz, Chuntze, Chunz, Concz, Concze, Conntz, Conntzen, Contz, Contze, Conz, Conze, Cuncz, Cuncze, Cunntz, Cunt, Cuntcz, Cuntz, Cuntze, Cuntzen, Cunz, Cuoncz, Guntz, Koncze, Kontz, Konz, Konze, Kuncz, Kuncze, Kunczen, Kuntz, Kuntze, Kunze // are shortened versions of Konrad, but not used as it\! [1401 March 5]
 Kurt
 Leonhard, Lenhart, Leonardus, Leonhardus, Leonhart, Lienhard, Lienhart, Linhard, Linhart
 Leopold, Lupold, Luppold
@@ -179,13 +179,13 @@ Irmtraut, Irmendrut, Irmentrurt, Jrmtrudis
 Jeute
 Johanna
 Juliana, Juliane, Julianen
-Jutta, Guta, Gute, Gutta, Juta, Gut, Gute, Guote, Gude, Guta, Gutta, Guda
+Jutta, Guda, Gude, Guote, Gut, Guta, Gute, Gutta, Juta
 Katharina, Catharina, Catherine, Katerina, Katherina, Katherine, Kathrein
 Kunigunde, Conegundis, Cunegunda, Cunigunda, Konigunt, Kunegunde, Kunegunt, Kunegunth, Kunigunda, Kunigundis, Kunnegunt, Kunnigund
 Kunne
 Lambert, Lambertus, Lambrecht, Lampert, Lamprecht, Landebert
 Magdalena
-Margaretha, Margareta, Margarete, Margarethe, Margarethå, Margeth, Margett, Margret, Margreth, Margretha, Grete, Grethe, Greta, Margareta, Margarita
+Margaretha, Greta, Grete, Grethe, Margareta, Margarete, Margarethe, Margarethå, Margarita, Margeth, Margett, Margret, Margreth, Margretha
 Maria
 Mathilde, Mathildis, Matilda, Mechthild, Mechtild, Mechtilde
 Osanna, Joanna
@@ -199,11 +199,11 @@ Selind, Selant, Selende, Sieglinde, Siglind
 Septia
 Sibylla, Sibyl
 Sophia
+Susanna, Susanne
 Ursula, Urssel
 Uta, Utha
 Veronika
 Walpurga, Walburga
-Susanna, Susanne
 Willertraud
 Wiltraut
 Wyclo, Wiclo, Wiela, Wiele, Wyela, Wyklo, Wyle
