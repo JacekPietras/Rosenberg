@@ -1,6 +1,9 @@
 {
   "date": "1429-07-14",
-  "label": ["to review", "Proposed: Franken"],
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 2a Rosenberg C 25",
@@ -12,7 +15,18 @@
           "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=637&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000000637%2Ftitlaufn_0000198242%2F07_0000198242_0001_7-198242-1.jpg"
         },
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=637&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000000637%2Ftitlaufn_0000198242%2F07_0000198242_0002_7-198242-2.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=637&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000000637%2Ftitlaufn_0000198242%2F07_0000198242_0002_7-198242-2.jpg",
+          "seals": [
+            {
+              "person": "Anselm von Rosenberg",
+              "position": "0.3704,0.4865",
+              "size": 0.061499999999999985,
+              "width": 0.089,
+              "wideningRotation": -45.3,
+              "rotation": -52.8,
+              "type": "contrepalle"
+            }
+          ]
         }
       ]
     }

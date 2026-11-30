@@ -37,7 +37,10 @@
       "person": "Hans von Frankenstein"
     },
     {
-      "person": "Reinhard von Uissigheim"
+      "person": "Reinhard von Uissigheim",
+      "personTitle": [
+        "Vogt zu Geilsheim"
+      ]
     }
   ]
 }

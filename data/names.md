@@ -33,7 +33,7 @@ Eberhard, Eberh, Eberhardi, Eberhards, Eberhardt, Eberhardts, Eberhardum, Eberha
 Eckhard, Eckehardus, Eckhart, Ege, Eghart, Ekhart, Ekkard, Ekkehard, Ekkehart
 Eduard
 Egelolf
-Egilolf, Egli, Eglolf, Eglolff, Eglof
+Egilolf, Egli, Eglof, Eglolf, Eglolff
 Engel
 Engelhard, Engelhardus, Engelhart, Engelhert, Engilhard
 Erasmus
