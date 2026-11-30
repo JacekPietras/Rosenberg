@@ -1,11 +1,11 @@
 ---
 name: family-document-classification
-description: Classify a Rosenberg document by family using its filename or source citation, and record the research and any proposed label.
+description: Classify a Rosenberg document by family or relevance using its filename or source citation, and record the research and any proposed label.
 ---
 
 # Family document classification
 
-Identify the family a document concerns, record the analysis in its root-level `research`, and propose a label when the evidence supports one.
+Assess which Rosenberg family a document concerns or whether it is unrelated, record the analysis in its root-level `research`, and propose a label when the evidence supports one.
 
 ## Locate and assess the document
 
@@ -15,7 +15,7 @@ Identify the family a document concerns, record the analysis in its root-level `
 4. Search for related people, places, titles, offices, and transactions. Use `node scripts/document_label_ranges.mjs <document-filename.json>` or supply a person's full name or ID to find candidate records. Also search source text and name variants: the script can miss relevant records. Read the candidates and compare chronology and relationships to distinguish namesakes. Existing labels and matching names are leads, not proof of a family or identity.
 5. Search the web when historical context could distinguish candidates. Prefer archival, scholarly, or official sources and cite them. Explain any conflict with the document's explicit evidence.
 
-## Choose a family
+## Choose a classification
 
 Compare people, chronology, places, roles, and relationships. A shared surname or place alone is insufficient; keep evidence from separate same-named families distinct. Classify the family whose affairs the record most directly documents, including its estates or rights even when its members are not the principal parties.
 
@@ -29,8 +29,10 @@ Choose one label:
 
 - `Franken` for the Bauland/Odenwald von Rosenberg family.
 - For another family, use the corresponding label from `data/distinctFamilies.md`, with readable capitalization. Some labels cover multiple families: `Sulzbach` covers the Lengenfelder, Raydenbach, Voit, and Wirt groups. Identify the specific group when possible but use the shared label.
+- `Unrelated` when the document mentions a person with the Rosenberg surname who is clearly outside `Franken` and the families in `data/distinctFamilies.md`, such as a villager named for a place called Rosenberg or someone born there. A place association alone does not establish that the person is unrelated.
+- `delete` when the document has no relation to a historical Rosenberg family or its kin and does not qualify for `Unrelated`. Propose `Proposed: delete`; do not delete or move the document.
 
-If equally central families cannot be distinguished, or no permitted family is supported, leave the label unchanged and record the uncertainty in `research`.
+If the evidence does not establish a classification, including whether a person is unrelated or the document has no relevant connection, leave the label unchanged and record the uncertainty in `research`.
 
 ## Apply and report
 
