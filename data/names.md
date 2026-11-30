@@ -18,7 +18,7 @@ Bernhard
 Berthold, Bertholt, Bertold, Bertolt, Betzmann
 Bolko
 Boppe, Bopp, Boppo, Poppo
-Brysing, Brising, Brisingk, Brysingk, Preising
+Brysing, Brising, Brisingk, Brysingk, Preising, Brissig
 Burkhard, Burchard, Burchart, Burkard
 Busso
 Casimir, Kasimir, Kazmirus
