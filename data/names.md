@@ -172,14 +172,11 @@ Eva
 Felizitas, Felicitas
 Gertrud, Gerdrud, Gertraud
 Gisela, Getzel
-Guda
-Guota
 Helena
 Irmtraut, Irmendrut, Irmentrurt, Jrmtrudis
-Jeute
 Johanna
 Juliana, Juliane, Julianen
-Jutta, Guda, Gude, Guote, Gut, Guta, Gute, Gutta, Juta
+Jutta, Guda, Gude, Guota, Guote, Gut, Guta, Gute, Gutta, Jeute, Juta
 Katharina, Catharina, Catherine, Katerina, Katherina, Katherine, Kathrein
 Kunigunde, Conegundis, Cunegunda, Cunigunda, Konigunt, Kunegunde, Kunegunt, Kunegunth, Kunigunda, Kunigundis, Kunnegunt, Kunnigund
 Kunne
