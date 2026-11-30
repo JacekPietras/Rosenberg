@@ -47,3 +47,7 @@ Relevant traces include, but are not limited to: the same spouse in a record rel
 - Update the root-level `research` string with the strongest evidence, competing attribution, and reasoning for the confidence or unresolved uncertainty. Distinguish the document's statements from inference; refer to useful project records by filename and include material external source URLs. Preserve useful prior research and avoid duplication.
 - Change no other fields. Preserve JSON structure and formatting, validate the JSON, and review the diff.
 - Report the file, citation, proposal and confidence or uncertainty, evidence, and edit. Distinguish direct evidence from inference and cite external sources when used.
+
+# Usage of internet is allowed
+
+If you are unsure, but it might be in internet - check it
