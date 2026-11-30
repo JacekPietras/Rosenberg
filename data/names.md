@@ -75,7 +75,7 @@ Hoyer
 Jakob, Jacob, Jacobus, James, Jeckel
 Joachim
 Joseph, Ioseph, Josef, Joseff, Josephus
-Jost, Jobst, Jodocus, Jodok, Jos, Jošt
+Jost, Jaus, Jauss, Jauß, Jobst, Jodocus, Jodok, Jodokus, Joos, Jooß, Jos, Joß, Jošt, Judocus
 Julius
 Karl, Carl
 Kilian
@@ -171,9 +171,9 @@ Felizitas, Felicitas
 Gertrud, Gerdrud, Gertraud
 Gisela, Getzel
 Helena
-Irmtrud, Irmtraut, Irmendrut, Irmentrurt, Jrmtrudis
-Irmgard, Irmengard, Irmingard, Ermengard
-Irmel, Yrmel, Ermel, Yrmell, Irmela
+Irmel, Ermel, Irmela, Yrmel, Yrmell
+Irmgard, Ermengard, Irmengard, Irmingard
+Irmtrud, Irmendrut, Irmentrurt, Irmtraut, Jrmtrudis
 Johanna
 Juliana, Juliane, Julianen
 Jutta, Guda, Gude, Guota, Guote, Gut, Guta, Gute, Gutta, Jeute, Juta
