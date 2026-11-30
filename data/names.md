@@ -75,7 +75,7 @@ Hoyer
 Jakob, Jacob, Jacobus, James, Jeckel
 Joachim
 Joseph, Ioseph, Josef, Joseff, Josephus
-Jost, Jaus, Jauss, Jauß, Jobst, Jodocus, Jodok, Jodokus, Joos, Jooß, Jos, Joß, Jošt, Judocus, Jous
+Jost, Jaus, Jauss, Jauß, Jobst, Jodocus, Jodok, Jodokus, Joos, Jooß, Jos, Joß, Jous, Jošt, Judocus
 Julius
 Karl, Carl
 Kilian
