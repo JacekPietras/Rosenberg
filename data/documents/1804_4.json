@@ -1,6 +1,9 @@
 {
   "date": "1804",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
   "entries": [
     {
       "source": "HStAD, O 8, 517",
@@ -10,6 +13,12 @@
     }
   ],
   "mention": [
+    {
+      "person": "Karl Joseph von Rosenberg",
+      "personTitle": [
+        "Baron"
+      ]
+    },
     {
       "place": "rosenberg-town"
     }

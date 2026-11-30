@@ -1,6 +1,9 @@
 {
   "date": "1466-03-20",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Mönch"
+  ],
   "entries": [
     {
       "source": "Hauptstaatsarchiv Stuttgart A 157 U 5276",
@@ -11,7 +14,7 @@
   ],
   "mention": [
     {
-      "place": "rosenberg-town"
+      "person": "Joseph Mönch von Rosenberg"
     }
   ]
 }

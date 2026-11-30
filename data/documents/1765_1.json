@@ -1,6 +1,9 @@
 {
   "date": "1765-1806",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
   "entries": [
     {
       "source": "BayHStA, MA 70135/a",
@@ -9,12 +12,12 @@
         "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++52A3221C-1729-4E21-AC0A-77E054E7BF89&parent_id="
       ],
       "german": "Das von dem Hochstift Würzburg auf Ableben Carl Josephs von Rosenbach, k.k. Kämmerer, eingezogene Burggraftum Tundorf cum Appertinentiis",
-      "english": "The Burggraftum of Thundorf with its appurtenances, seized by the Prince-Bishopric of Würzburg upon the death of Carl Joseph von Rosenbach, k.k. Kämmerer."
+      "english": "The Burggraftum of Thundorf with its appurtenances, seized by the Prince-Bishopric of Würzburg upon the death of Karl Joseph von Rosenberg, k.k. Kämmerer."
     }
   ],
   "mention": [
     {
-      "place": "rosenberg-town"
+      "person": "Karl Joseph von Rosenberg"
     },
     {
       "place": "wurzburg"

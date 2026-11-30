@@ -1,6 +1,9 @@
 {
   "date": "1774-1795",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
   "entries": [
     {
       "source": "StAWü, Geistliche Sachen 1031",
@@ -9,12 +12,12 @@
         "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++0B14DCED-8B38-4DB4-AB60-33873E8E9FC8&parent_id="
       ],
       "german": "Reichshofratsprozess des Karl Josef  v. Rosenbach gegen das Hochstift Würzburg betr. die von letzterem beanspruchte geistliche Gerichtsbarkeit, speziell in Ehesachen, über die protestantischen Untertanen des Klägers zu Poppenlauer und Rothhausen",
-      "english": "Proceedings before the Imperial Aulic Council brought by Karl Josef von Rosenberg against the Prince-Bishopric of Würzburg concerning the latter’s claimed ecclesiastical jurisdiction, especially in matrimonial cases, over the plaintiff’s Protestant subjects in Poppenlauer and Rothhausen"
+      "english": "Proceedings before the Imperial Aulic Council brought by Karl Joseph von Rosenberg against the Prince-Bishopric of Würzburg concerning the latter’s claimed ecclesiastical jurisdiction, especially in matrimonial cases, over the plaintiff’s Protestant subjects in Poppenlauer and Rothhausen"
     }
   ],
   "mention": [
     {
-      "person": "Karl Josef von Rosenberg"
+      "person": "Karl Joseph von Rosenberg"
     },
     {
       "place": "wurzburg"
