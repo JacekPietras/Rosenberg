@@ -1,9 +1,6 @@
 {
   "date": "1551-12-22",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
+  "label": "Franken",
   "entries": [
     {
       "source": "HStAM, Urk. 77, 445",
@@ -12,10 +9,22 @@
       "english": "Letter of reversal by Christoph von Uissigheim concerning his enfeoffment with a fortified house and further properties in Fulda by Simon Beutler, sacristan of Fulda Collegiate Church.\n\nChristoph von Uissigheim confirms that Simon Beutler, sacristan of Fulda Collegiate Church, enfeoffed him with the large free fortified house below the Tuesday market in Fulda, together with a small house and garden beside it.\n\nPhysical description: original, parchment, German, seal.",
       "img": [
         {
-          "src": "https://digitalisate-he.arcinsys.de/hstam/urk._77/445/00001.jpg"
+          "src": "https://digitalisate-he.arcinsys.de/hstam/urk._77/445/00001.jpg",
+          "seals": [
+            {
+              "person": "Christoph von Uissigheim",
+              "position": "0.5193,0.8954",
+              "size": 0.048499999999999974,
+              "width": 0,
+              "wideningRotation": 0,
+              "rotation": 0,
+              "type": "full"
+            }
+          ]
         },
         {
-          "src": "https://digitalisate-he.arcinsys.de/hstam/urk._77/445/00002.jpg"
+          "src": "https://digitalisate-he.arcinsys.de/hstam/urk._77/445/00002.jpg",
+          "deleted": true
         }
       ]
     },
@@ -29,7 +38,8 @@
           "src": "https://images.monasterium.net/img/DE-HStAMa/Urk77/Urk.%2077%20Nr.%20445%20Vorderseite%20%281551%20Dezember%2022%29.jpg"
         },
         {
-          "src": "https://images.monasterium.net/img/DE-HStAMa/Urk77/Urk.%2077%20Nr.%20445%20Rueckseite%20%281551%20Dezember%2022%29.jpg"
+          "src": "https://images.monasterium.net/img/DE-HStAMa/Urk77/Urk.%2077%20Nr.%20445%20Rueckseite%20%281551%20Dezember%2022%29.jpg",
+          "deleted": true
         }
       ]
     }
