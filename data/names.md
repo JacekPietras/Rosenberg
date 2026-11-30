@@ -88,7 +88,7 @@ Kurt
 Leonhard, Lenhart, Leonardus, Leonhardus, Leonhart, Lienhard, Lienhart, Linhard, Linhart
 Leopold, Lupold, Luppold
 Lionhart
-Lorenz
+Lorenz, Lorentz
 Ludwig, Lucz, Ludewig, Ludovicus, Luitz, Lutz, Lutze, Lutzo, Lutzonis, Luz
 Manegold
 Mangold
@@ -147,8 +147,7 @@ Wolfgang
 Wolfram, Wolframus
 Wulfing
 Yttel
-Zaisolph, Hansolf, Seisolph, Zaisolf, Zaisolff, Zeisolf, Zeisolff, Zeisolph, Zeißolff, Zeysolph
-Zeisel
+Zaisolph, Hansolf, Seisolph, Zaisolf, Zaisolff, Zeisolf, Zeisolff, Zeisolph, Zeißolff, Zeysolph, Jeysel, Zeisel
 
 # Women
 
