@@ -68,7 +68,7 @@ export function renderDocumentLabelChart(labels) {
     return `<g class="statistics-series" data-statistics-series="${index}" style="--series-color:${color(entry)}">${blocks}</g>`;
   }).join('');
   const legend = entries.map((entry, index) => `<button type="button" class="statistics-legend-item" data-statistics-series="${index}" style="--series-color:${color(entry)}"><span aria-hidden="true"></span>${escapeHtml(entry.label)}</button>`).join('');
-  return `<div class="statistics-chart-interactive"><div class="statistics-chart-scroll"><svg width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-label="Document counts by label and decade"><g class="statistics-chart-grid">${ticks}${yearTicks}</g>${series}<text x="${width / 2}" y="${height - 5}" text-anchor="middle">Year (10-year blocks)</text><text transform="translate(14 ${(top + bottom) / 2}) rotate(-90)" text-anchor="middle">Label counts</text></svg></div><div class="statistics-chart-legend" aria-label="Document labels">${legend}</div></div>`;
+  return `<div class="statistics-chart-interactive"><div class="statistics-chart-scroll"><svg width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-label="Document counts by label and decade"><g class="statistics-chart-grid">${ticks}${yearTicks}</g>${series}<text transform="translate(14 ${(top + bottom) / 2}) rotate(-90)" text-anchor="middle">Label counts</text></svg></div><div class="statistics-chart-legend" aria-label="Document labels">${legend}</div></div>`;
 }
 
 export function setupDocumentLabelChart(container) {

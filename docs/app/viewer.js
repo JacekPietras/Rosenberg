@@ -23,7 +23,7 @@ import { createMarkupRenderer } from './rendering/markup.js?v=103';
 import { personMentionClass } from './data/person-name-recognition.js?v=29';
 import { createImageRenderer, imageCardMarkup } from './rendering/images.js?v=22';
 import { sortByDate } from './image-date-sort.js?v=2';
-import { documentLabelCounts, renderDocumentLabelChart, setupDocumentLabelChart } from './screens/document-statistics-chart.js?v=10';
+import { documentLabelCounts, renderDocumentLabelChart, setupDocumentLabelChart } from './screens/document-statistics-chart.js?v=11';
 import { documentTitle, documentYear, bookSortYear } from './rendering/document-meta.js';
 import { createLanguageRenderer } from './rendering/languages.js';
 import { createCitationIndex } from './data/citations.js';
