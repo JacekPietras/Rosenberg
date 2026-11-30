@@ -22,6 +22,17 @@ def normalize(path):
 
     places = json.loads(original, object_pairs_hook=reject_duplicates)
     canonical = json.dumps(places, ensure_ascii=False, indent=2) + "\n"
+    if not isinstance(places, list) or any(not isinstance(place, dict) or not isinstance(place.get("id"), str) for place in places):
+        raise ValueError(f"{path}: expected an array of places with string IDs")
+    ids = [place["id"].lower() for place in places]
+    if len(ids) != len(set(ids)):
+        raise ValueError(f"{path}: place IDs collide after lowercasing")
+    for place in places:
+        place["id"] = place["id"].lower()
+        if isinstance(place.get("parent"), str):
+            place["parent"] = place["parent"].lower()
+    places = [dict([("id", place["id"])] + [(key, value) for key, value in place.items() if key != "id"]) for place in places]
+    places.sort(key=lambda place: place["id"])
     normalized_variations = 0
     normalized_hidden = 0
     for place in places:
@@ -47,10 +58,11 @@ def normalize(path):
                     del place[field]
                     removed = True
             normalized_hidden += removed
-    if normalized_variations or normalized_hidden:
+    formatted = json.dumps(places, ensure_ascii=False, indent=2) + "\n"
+    if original != formatted:
         if original != canonical:
             raise ValueError(f"{path}: nonstandard JSON formatting; refusing to reformat")
-        path.write_text(json.dumps(places, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        path.write_text(formatted, encoding="utf-8")
     return normalized_variations, normalized_hidden
 
 

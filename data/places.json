@@ -29,33 +29,79 @@
     "description": "Von Rosenberg family members held enfeoffments in Adelsheim, including patronage rights and shares of the tithe."
   },
   {
+    "id": "alzey",
+    "variations": [
+      "Alzey",
+      "Alceia"
+    ],
+    "showOnMap": false
+  },
+  {
+    "id": "amberg",
+    "variations": [
+      "Amberg"
+    ],
+    "lat": 49.4414,
+    "lon": 11.8622,
+    "category": "city",
+    "description": "The earliest surviving codification of Amberg city law dates to 1294."
+  },
+  {
+    "id": "amlishagen",
     "variations": [
       "Amlishagen"
     ],
     "category": "village",
     "lat": 49.2636,
-    "lon": 9.9625,
-    "id": "amlishagen"
+    "lon": 9.9625
   },
   {
+    "id": "arnstein-maria-sondheim",
     "variations": [
       "Arnstein",
       "Arnstein Maria Sondheim"
     ],
     "category": "church",
     "lat": 49.9734,
-    "lon": 9.9627,
-    "id": "arnstein-maria-sondheim"
+    "lon": 9.9627
   },
   {
+    "id": "aschaffenburg",
     "variations": [
-      "Aub"
+      "Aschaffenburg",
+      "Aschaffenburk",
+      "Aschaffenborg",
+      "Azschaffinburg"
+    ],
+    "showOnMap": false
+  },
+  {
+    "id": "assamstadt",
+    "variations": [
+      "Assamstadt",
+      "Afftmundestat",
+      "Azmistad",
+      "Asamstat",
+      "Asmurstadt",
+      "Asmanstadt"
+    ],
+    "category": "village",
+    "lat": 49.4271724,
+    "lon": 9.6872392,
+    "description": "Village of the medieval Krautheim lordship, documented in 1228. The 1381 sale of Boxberg transferred its church patronage to the von Rosenbergs."
+  },
+  {
+    "id": "aub",
+    "variations": [
+      "Aub",
+      "Ouwe",
+      "Awe",
+      "Augia"
     ],
     "category": "village",
     "lat": 49.5525,
     "lon": 10.0656,
-    "id": "aub",
-    "description": "In 1387 Aub was a market settlement, represented as village in the city/village schema. Town rights were granted on 6 January 1404."
+    "description": "Aub was a market settlement in 1387 and received town rights on 6 January 1404."
   },
   {
     "id": "aub-mariae-himmelfahrt",
@@ -73,12 +119,14 @@
     "variations": [
       "Baldersheim",
       "Baldarsheim",
-      "Baldershaim"
+      "Baldershaim",
+      "Baldolsheim",
+      "Baldoltsheim",
+      "Baltersheim"
     ],
     "category": "village",
     "lat": 49.55205,
-    "lon": 10.04247,
-    "parent": "aub"
+    "lon": 10.04247
   },
   {
     "id": "ballenberg",
@@ -98,14 +146,9 @@
   {
     "id": "bartenstein",
     "variations": [
-      "Bartenstein",
-      "Barthenstein",
-      "Barttenstein",
-      "Barthensteyn",
-      "Baltenstein",
-      "Baltenstain"
+      "Bartenstein (later settlement)"
     ],
-    "description": "The von Rosenbergs held Bartenstein as a fief and family seat; their shares there are documented from 1419 into the 1440s. No separate city or village is established here for 1387: LEO-BW describes Bartenstein as the castle and associated buildings before 1688, with settlement development only in the early 18th century and first mention as a town in 1806. Its medieval settlement category is therefore unset and this settlement marker is hidden.",
+    "description": "The von Rosenbergs held shares in Bartenstein as a fief and family seat from 1419 into the 1440s. The site consisted of the castle and its associated buildings before 1688. The settlement began to develop in the early 18th century and was first described as a town in 1806.",
     "showOnMap": false
   },
   {
@@ -119,9 +162,29 @@
     "description": "In 1395 Arnold and Eberhard von Rosenberg exchanged meadows at Beckstein for a meadow at Kupprichhausen."
   },
   {
+    "id": "bellersheim",
+    "variations": [
+      "Bellersheim",
+      "Beldersheim",
+      "Belderszheym",
+      "Beldirsheym",
+      "Bellerszhaim",
+      "Beldirsheim"
+    ],
+    "showOnMap": false
+  },
+  {
     "id": "berlichingen",
     "variations": [
       "Berlichingen"
+    ],
+    "showOnMap": false
+  },
+  {
+    "id": "berneck",
+    "variations": [
+      "Berneck",
+      "Bernang"
     ],
     "showOnMap": false
   },
@@ -168,7 +231,12 @@
       "Bostat",
       "Bostadt",
       "Babstatt",
-      "Ballstatt"
+      "Ballstatt",
+      "Bagestat",
+      "Bobstat",
+      "Bobstatt",
+      "Bogestat",
+      "Babstat"
     ],
     "category": "village",
     "lat": 49.4665786,
@@ -201,7 +269,8 @@
     "variations": [
       "Bofsheim",
       "Bofftzen",
-      "Boffsheim"
+      "Boffsheim",
+      "Boffesheim"
     ],
     "category": "village",
     "lat": 49.471811,
@@ -209,6 +278,17 @@
     "description": "The von Rosenbergs held substantial property and tithe rights in Bofsheim, as well as patronage rights over the village church. LEO-BW describes the village and the Rosenbergs' share of its lordship in the 14th century."
   },
   {
+    "id": "boxberg",
+    "variations": [
+      "Burg"
+    ],
+    "category": "castle",
+    "lat": 49.4792833,
+    "lon": 9.6415872,
+    "parent": "boxberg-town"
+  },
+  {
+    "id": "boxberg-town",
     "variations": [
       "Boxberg",
       "Boxsberg",
@@ -225,12 +305,21 @@
       "Bonberg",
       "Bocsberg",
       "Poxberg",
-      "Poxburg"
+      "Poxburg",
+      "Bockesberc",
+      "Bockisberg"
     ],
-    "category": "castle",
-    "lat": 49.4792833,
-    "lon": 9.6415872,
-    "id": "boxberg"
+    "category": "city",
+    "lat": 49.4811419,
+    "lon": 9.6412157,
+    "description": "Boxberg was first recorded as a city in 1322. The Hospitallers sold the town and castle to the von Rosenbergs in 1381."
+  },
+  {
+    "id": "brandenburg",
+    "variations": [
+      "Brandenburg"
+    ],
+    "showOnMap": false
   },
   {
     "id": "braniewo",
@@ -240,6 +329,16 @@
       "Braniewo",
       "Braunsberg"
     ]
+  },
+  {
+    "id": "brehmen",
+    "variations": [
+      "Brehmen"
+    ],
+    "category": "village",
+    "lat": 49.5681832,
+    "lon": 9.5546772,
+    "description": "Medieval village in present-day Königheim, documented in 1239. In 1406 the bishop of Würzburg granted Kunz von Rosenberg a farm and rights over the village court and bailiwick."
   },
   {
     "id": "bretzingen",
@@ -280,7 +379,11 @@
   {
     "id": "buch",
     "variations": [
-      "Buch"
+      "Buch",
+      "Buch am Ahorn",
+      "Buch a. Ahorn",
+      "Buoch",
+      "Stainbuch"
     ],
     "category": "village",
     "lat": 49.5387097,
@@ -293,13 +396,6 @@
       "Buchen",
       "Bucheim",
       "Bucheym"
-    ],
-    "showOnMap": false
-  },
-  {
-    "id": "dachsbach",
-    "variations": [
-      "Dachsbach"
     ],
     "showOnMap": false
   },
@@ -337,6 +433,29 @@
     "parent": "lauda"
   },
   {
+    "id": "burg-liebeneck-greding",
+    "variations": [
+      "Liebeneck",
+      "Burg Liebeneck"
+    ],
+    "lat": 49.023949,
+    "lon": 11.365978,
+    "category": "castle",
+    "description": "A castle of the Absberg family near Mettendorf, transferred as a fief to Ruprecht I in 1377."
+  },
+  {
+    "id": "burg-neufels",
+    "variations": [
+      "Neufels",
+      "Nuwenfels",
+      "Burg Neufels"
+    ],
+    "lat": 49.25,
+    "lon": 9.6208,
+    "category": "castle",
+    "description": "The 1369 agreement concerned the castle of Neufels."
+  },
+  {
     "id": "burg-oberlauda",
     "variations": [
       "Burg Oberlauda"
@@ -369,6 +488,19 @@
     "description": "The KMZ says the von Rosenbergs destroyed this castle in 1509."
   },
   {
+    "id": "burg-winzingen",
+    "variations": [
+      "Burg Winzingen",
+      "Schloss Winzingen",
+      "Haardter Burg"
+    ],
+    "lat": 49.36172,
+    "lon": 8.13614,
+    "category": "castle",
+    "parent": "haardt",
+    "description": "Medieval Palatine castle above Haardt. The later Haardter Schloss occupies the same site."
+  },
+  {
     "id": "burgruine-rosenberg-rugland",
     "variations": [
       "Rügland",
@@ -398,15 +530,29 @@
     "lon": 9.74974
   },
   {
-    "id": "deubach",
+    "id": "cronberg",
     "variations": [
-      "Deubach",
-      "Dewbach"
+      "Cronberg",
+      "Cronnberg"
     ],
-    "lat": 49.54797,
-    "lon": 9.770656,
+    "showOnMap": false
+  },
+  {
+    "id": "dachsbach",
+    "variations": [
+      "Dachsbach"
+    ],
+    "showOnMap": false
+  },
+  {
+    "id": "deidesheim",
+    "variations": [
+      "Deidesheim"
+    ],
+    "lat": 49.40804,
+    "lon": 8.18751,
     "category": "village",
-    "description": "A settlement recorded as a hamlet in 1255. Source: https://www.leo-bw.de/en-GB/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/3991/Lauda-K%C3%B6nigshofen-Deubach"
+    "description": "The settlement belonged to the bishops of Speyer and received a town charter in 1395."
   },
   {
     "id": "dertingen",
@@ -419,14 +565,25 @@
     "description": "Around 1357 Dertingen was included in a pledge arrangement involving Eberhart von Rosenberg and [margaretha_von_thungen]."
   },
   {
+    "id": "deubach",
+    "variations": [
+      "Deubach",
+      "Dewbach"
+    ],
+    "lat": 49.54797,
+    "lon": 9.770656,
+    "category": "village",
+    "description": "A settlement recorded as a hamlet in 1255. Source: https://www.leo-bw.de/en-GB/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/3991/Lauda-K%C3%B6nigshofen-Deubach"
+  },
+  {
+    "id": "dienheim",
     "category": "village",
     "variations": [
       "Dienheim",
       "Dinem"
     ],
     "lat": 49.8372,
-    "lon": 8.34972,
-    "id": "dienheim"
+    "lon": 8.34972
   },
   {
     "id": "dienstadt",
@@ -440,14 +597,14 @@
     "lon": 9.61083
   },
   {
+    "id": "donzdorf-st-martin",
     "variations": [
       "Donzdorf",
       "St Martin Donzdorf"
     ],
     "category": "church",
     "lat": 48.686,
-    "lon": 9.8108,
-    "id": "donzdorf-st-martin"
+    "lon": 9.8108
   },
   {
     "id": "dottenheim",
@@ -459,6 +616,26 @@
     ],
     "lat": 49.54885,
     "lon": 10.51564
+  },
+  {
+    "id": "duttweiler",
+    "variations": [
+      "Duttweiler",
+      "Dudwyler",
+      "Dudenwilre"
+    ],
+    "lat": 49.29944,
+    "lon": 8.21361,
+    "category": "village",
+    "description": "Duttweiler is recorded in a Wissembourg Abbey source by about 965 and appears as a village with local nobility by the fourteenth century."
+  },
+  {
+    "id": "eberstein",
+    "variations": [
+      "Eberstein",
+      "Ebirstein"
+    ],
+    "showOnMap": false
   },
   {
     "id": "ebrach",
@@ -501,6 +678,15 @@
     "lon": 10.657967
   },
   {
+    "id": "ensdorf-oberpfalz",
+    "variations": [
+      "Ensdorf",
+      "Enstorf"
+    ],
+    "showOnMap": false,
+    "description": "The monastery is at Ensdorf in the Upper Palatinate."
+  },
+  {
     "id": "erbach",
     "variations": [
       "Erbach",
@@ -508,54 +694,6 @@
       "Erpach",
       "Erdbach",
       "Ertbach"
-    ],
-    "showOnMap": false
-  },
-  {
-    "id": "brandenburg",
-    "variations": [
-      "Brandenburg"
-    ],
-    "showOnMap": false
-  },
-  {
-    "id": "schwanberg",
-    "variations": [
-      "Schwanberg",
-      "Schwannberg",
-      "Švamberk"
-    ],
-    "showOnMap": false
-  },
-  {
-    "id": "polheim",
-    "variations": [
-      "Polheim",
-      "Pollheim",
-      "Pohlheim"
-    ],
-    "showOnMap": false
-  },
-  {
-    "id": "prosselsheim",
-    "variations": [
-      "Prosselsheim",
-      "Brassoldshaim",
-      "Prossoltzhaim",
-      "Prassoltzheim",
-      "Brozzilshein",
-      "Brasoldshaim",
-      "Prassoltsheim"
-    ],
-    "showOnMap": false
-  },
-  {
-    "id": "aschaffenburg",
-    "variations": [
-      "Aschaffenburg",
-      "Aschaffenburk",
-      "Aschaffenborg",
-      "Azschaffinburg"
     ],
     "showOnMap": false
   },
@@ -572,6 +710,7 @@
     "description": "In 1408 Arnold von Rosenberg the Younger exchanged his property in Erlenbach with Schöntal Monastery."
   },
   {
+    "id": "erligheim",
     "category": "village",
     "variations": [
       "Erligheim",
@@ -580,17 +719,16 @@
       "Erlickheim"
     ],
     "lat": 49.0224,
-    "lon": 9.0988,
-    "id": "erligheim"
+    "lon": 9.0988
   },
   {
+    "id": "erthalschloss",
     "variations": [
       "Erthalschloss"
     ],
     "category": "castle",
     "lat": 50.1475,
-    "lon": 9.963,
-    "id": "erthalschloss"
+    "lon": 9.963
   },
   {
     "id": "esselbach",
@@ -612,7 +750,8 @@
     ],
     "category": "village",
     "lat": 49.2355147,
-    "lon": 8.1689512
+    "lon": 8.1689512,
+    "description": "The von Rosenbergs held property in Essingen near Landau in the Palatinate."
   },
   {
     "id": "essingen-st-quirinus",
@@ -645,6 +784,7 @@
     "lon": 9.5404604
   },
   {
+    "id": "euerbach-sts-cosmas-damian",
     "variations": [
       "Euerbach",
       "Eurbach",
@@ -653,8 +793,7 @@
     ],
     "category": "church",
     "lat": 50.063,
-    "lon": 10.131,
-    "id": "euerbach-sts-cosmas-damian"
+    "lon": 10.131
   },
   {
     "id": "euerhausen",
@@ -667,65 +806,24 @@
     "lon": 9.94889
   },
   {
+    "id": "falkenstein",
+    "variations": [
+      "Falkenstein",
+      "Falkinstein",
+      "Falkinsten",
+      "Falkensten",
+      "valkenstein",
+      "Valkinsteyn",
+      "Valkinstein",
+      "valkensten"
+    ],
+    "showOnMap": false
+  },
+  {
     "id": "fleckenstein",
     "variations": [
       "Fleckenstein",
       "Fleckstein"
-    ],
-    "showOnMap": false
-  },
-  {
-    "id": "alzey",
-    "variations": [
-      "Alzey",
-      "Alceia"
-    ],
-    "showOnMap": false
-  },
-  {
-    "id": "opole",
-    "variations": [
-      "Opole",
-      "Oppeln"
-    ],
-    "showOnMap": false
-  },
-  {
-    "id": "swidnica",
-    "variations": [
-      "Świdnica",
-      "Swidniczie",
-      "Schweidnitz"
-    ],
-    "showOnMap": false
-  },
-  {
-    "id": "prag",
-    "variations": [
-      "Prag",
-      "Prague"
-    ],
-    "showOnMap": false
-  },
-  {
-    "id": "urbach",
-    "variations": [
-      "Urbach",
-      "Uwerbach"
-    ],
-    "showOnMap": false
-  },
-  {
-    "id": "grunsfeld",
-    "variations": [
-      "Grünsfeld"
-    ],
-    "showOnMap": false
-  },
-  {
-    "id": "jungen",
-    "variations": [
-      "zum Jungen"
     ],
     "showOnMap": false
   },
@@ -745,14 +843,36 @@
     "showOnMap": false
   },
   {
+    "id": "fraunberg",
+    "variations": [
+      "Fraunberg"
+    ],
+    "lat": 48.3688,
+    "lon": 11.99257,
+    "category": "village",
+    "description": "Village in the Erdinger Land associated with the Lords of Fraunberg and their medieval seat."
+  },
+  {
+    "id": "freising",
+    "variations": [
+      "Freising",
+      "Freysing",
+      "Frysingen"
+    ],
+    "lat": 48.40167,
+    "lon": 11.745,
+    "category": "city",
+    "description": "The city seal is attested in 1330 and the town council in 1334."
+  },
+  {
+    "id": "fulda-cathedral",
     "variations": [
       "Fulda",
       "Fulda Cathedral"
     ],
     "category": "church",
     "lat": 50.5548,
-    "lon": 9.6773,
-    "id": "fulda-cathedral"
+    "lon": 9.6773
   },
   {
     "id": "gauangelloch",
@@ -766,6 +886,16 @@
     "lon": 8.75587
   },
   {
+    "id": "gelnhausen",
+    "variations": [
+      "Gelnhausen"
+    ],
+    "lat": 50.20164,
+    "lon": 9.18742,
+    "category": "city",
+    "description": "Founded as an imperial city in 1170 by Emperor Friedrich I."
+  },
+  {
     "id": "gemmingen",
     "variations": [
       "Gemmingen"
@@ -773,6 +903,7 @@
     "showOnMap": false
   },
   {
+    "id": "giebelstadt",
     "variations": [
       "Giebelstadt",
       "Giebelstatt",
@@ -783,8 +914,17 @@
     "category": "village",
     "lat": 49.653,
     "lon": 9.946,
-    "id": "giebelstadt",
     "description": "Giebelstadt was a village in 1387 under the Geyer and Zobel families. It received market rights in 1851."
+  },
+  {
+    "id": "gimmeldingen",
+    "variations": [
+      "Gimmeldingen"
+    ],
+    "lat": 49.37606,
+    "lon": 8.15399,
+    "category": "village",
+    "description": "Wine village with a medieval castle site and a documentary tradition beginning in 1109."
   },
   {
     "id": "gnoetzheim",
@@ -799,7 +939,8 @@
       "Gnecsheim",
       "Burhaim",
       "Gnetzhaim",
-      "Gnotzheim"
+      "Gnotzheim",
+      "Gnuetzhaim"
     ],
     "category": "village",
     "lat": 49.6169427,
@@ -856,12 +997,40 @@
     "showOnMap": false
   },
   {
+    "id": "grunsfeld",
+    "variations": [
+      "Grünsfeld"
+    ],
+    "showOnMap": false
+  },
+  {
+    "id": "haardt",
+    "variations": [
+      "Haardt",
+      "Haardt an der Weinstraße"
+    ],
+    "lat": 49.36611,
+    "lon": 8.13833,
+    "category": "village",
+    "description": "Medieval wine village below Burg Winzingen."
+  },
+  {
     "id": "hainstadt",
     "variations": [
       "Hainstadt",
       "Heinstadt"
     ],
     "showOnMap": false
+  },
+  {
+    "id": "hals-passau",
+    "variations": [
+      "Hals"
+    ],
+    "lat": 48.588889,
+    "lon": 13.463889,
+    "category": "city",
+    "description": "Hals received town rights in 1376."
   },
   {
     "id": "handschuhsheim",
@@ -897,14 +1066,14 @@
     "showOnMap": false
   },
   {
+    "id": "heidelberg",
     "variations": [
       "Heidelberg",
       "Heydelberg"
     ],
     "category": "city",
     "lat": 49.3988,
-    "lon": 8.6724,
-    "id": "heidelberg"
+    "lon": 8.6724
   },
   {
     "id": "helmstatt",
@@ -927,16 +1096,17 @@
     "showOnMap": false
   },
   {
+    "id": "hessenthal-wallfahrtskirche",
     "variations": [
       "Hessenthal",
       "Wallfahrtskirche Hessenthal"
     ],
     "category": "church",
     "lat": 49.929,
-    "lon": 9.284,
-    "id": "hessenthal-wallfahrtskirche"
+    "lon": 9.284
   },
   {
+    "id": "hirschhorn",
     "category": "village",
     "variations": [
       "Hirschhorn",
@@ -944,14 +1114,37 @@
       "Hyrzhorne"
     ],
     "lat": 49.4474,
-    "lon": 8.8967,
-    "id": "hirschhorn"
+    "lon": 8.8967
+  },
+  {
+    "id": "hirschlanden",
+    "variations": [
+      "Hirschlanden",
+      "Hirsslanden",
+      "Hirseland",
+      "Hirszlande",
+      "Herdland",
+      "Hirsland"
+    ],
+    "category": "village",
+    "lat": 49.474191,
+    "lon": 9.501076,
+    "description": "Village in present-day Rosenberg. Nine farmsteads are recorded around 1100, and the von Rosenbergs received fiefs there in the early 14th century."
   },
   {
     "id": "hohenlohe",
     "variations": [
       "Hohenlohe",
       "Hohenloe"
+    ],
+    "showOnMap": false
+  },
+  {
+    "id": "hohenstadt",
+    "variations": [
+      "Hohenstadt",
+      "Hohenstatt",
+      "hoenstatt"
     ],
     "showOnMap": false
   },
@@ -1001,15 +1194,49 @@
     "showOnMap": false
   },
   {
+    "id": "hürnheim",
+    "variations": [
+      "Hürnheim",
+      "Hunhem"
+    ],
+    "showOnMap": false
+  },
+  {
     "id": "jagstberg",
     "variations": [
       "Jagstberg",
-      "Jagstburgk"
+      "Jagstburgk",
+      "Jagesperch",
+      "Jaghesperch",
+      "Jagesberg",
+      "Jagesperg",
+      "Jackßberg",
+      "Jasberg",
+      "Jagsberg"
     ],
     "category": "castle",
     "lat": 49.3366134,
     "lon": 9.7947915,
     "description": "The von Rosenbergs held Jagstberg as a pledge from Würzburg. Eberhard von Rosenberg resided at the castle and acquired court and market rights in 1409."
+  },
+  {
+    "id": "jungen",
+    "variations": [
+      "zum Jungen"
+    ],
+    "showOnMap": false
+  },
+  {
+    "id": "kastl-oberpfalz",
+    "variations": [
+      "Kastl",
+      "Kastell",
+      "Chastel"
+    ],
+    "lat": 49.3667,
+    "lon": 11.6833,
+    "category": "village",
+    "description": "Kastl received market rights in 1323."
   },
   {
     "id": "katzenelnbogen",
@@ -1039,6 +1266,16 @@
     "description": "Before 1450, Eberhard von Rosenberg and his wife Wyclo sold property in Kirchheim; Anna von Rosenberg had a dowry assigned there around 1368."
   },
   {
+    "id": "klingenberg",
+    "variations": [
+      "Klingenberg",
+      "Clingenburg",
+      "Zwikow",
+      "Zwyekow"
+    ],
+    "showOnMap": false
+  },
+  {
     "id": "kocherstetten-marienkirche",
     "variations": [
       "Kocherstetten",
@@ -1060,6 +1297,16 @@
     "lat": 49.618009,
     "lon": 9.595606,
     "description": "Anna von Rosenberg sold her tithes and interests in Königheim in 1429."
+  },
+  {
+    "id": "koenigsbach-an-der-weinstrasse",
+    "variations": [
+      "Königsbach an der Weinstraße"
+    ],
+    "lat": 49.38799,
+    "lon": 8.15752,
+    "category": "village",
+    "description": "Medieval village north of Gimmeldingen with a surviving Gothic tower at its parish church."
   },
   {
     "id": "kollenberg",
@@ -1101,6 +1348,16 @@
     "description": "In 1395 the brothers Arnold and Eberhard von Rosenberg acquired a meadow at Kupprichhausen through an exchange."
   },
   {
+    "id": "lambsheim",
+    "variations": [
+      "Lambsheim"
+    ],
+    "lat": 49.5097,
+    "lon": 8.28551,
+    "category": "city",
+    "description": "Received town rights in 1323 and began building a town wall thereafter."
+  },
+  {
     "id": "landstein",
     "variations": [
       "Landstein"
@@ -1108,6 +1365,7 @@
     "showOnMap": false
   },
   {
+    "id": "lauda",
     "variations": [
       "Lauda",
       "ludin",
@@ -1119,23 +1377,12 @@
     "category": "city",
     "lat": 49.5704139,
     "lon": 9.7028414,
-    "id": "lauda",
     "history": "- c. 1100: Lauda’s earliest recorded mention dates from around this time and survives in a sixteenth-century copy. Early records do not distinguish the settlement from Oberlauda.\n- 13th century: Under the Counts of Rieneck, wine growing and wine sales helped Lauda acquire economic importance. Its description as an oppidum in 1289 shows that urban development preceded the formal town charter.\n- 1344: On 22 November, Emperor Ludwig IV granted Lauda the rights and customs of Rothenburg ob der Tauber, high criminal jurisdiction, and permission to build walls and ditches. A second charter remitted his taxes for ten years to finance the walls and assigned newcomers’ payments to municipal building works.\n- 1346–1347: Ludwig IV pledged Lauda to Ludwig of Hohenlohe-Uffenheim in successive transactions, beginning a prolonged period of competing territorial interests.\n- 1349: Lauda’s Jewish community suffered persecution. Jewish residents are documented again later in the century.\n- 1351: A Brandenburg instruction described Lauda’s castle and town as a fief held by Ludwig of Hohenlohe, alongside the competing claims to the town.\n- 1354-10-28: Charles IV deferred hearing the Hanau–Hohenlohe dispute over Lauda.\n- 1354-12-31: A Brandenburg debt agreement earmarked money for construction at Lauda and Jagstberg.\n- 1357: The royal court awarded Lauda’s castle and town to Ulrich of Hanau; Hohenlohe nevertheless retained actual possession.\n- 1359: Hohenlohe pledged Lauda to Brandenburg.\n- 1362: The Palatinate obtained judicial recognition as Lauda’s feudal lord.\n- 1363: Charles IV overturned a competing judgment favoring Hohenlohe and awarded Lauda to Ulrich of Hanau as a Palatine fief.\n- 1364: Charles IV ordered Brandenburg to support Hanau against Hohenlohe over Lauda, showing that the earlier judgments had not ended the conflict.\n- 1365: Gerlachsheim monastery sold vineyards on the Buberberg near Lauda.\n- 1365: Pope Urban V authorized a proposed Augustinian monastery in Lauda.\n- 1367: Countess Palatine Margarete, Duchess of Bavaria, conveyed interests including Lauda and its appurtenances to Duke Friedrich, alongside the other competing claims to the town.\n- 1371: The Marian chapel outside the town is documented; the present Marienkirche is a later replacement.\n- 1374: Count Palatine Ruprecht the Elder acknowledged that he held Lauda’s castle and town in pledge from Gerlach of Hohenlohe and promised to return them on repayment. The agreement included an allowance for building works.\n- 1378: A Jewish resident named Endegut is recorded, evidence of renewed Jewish settlement after the mid-century persecution.\n- 1387–1388: The Bavarian Wittelsbachs transferred rights in Lauda to Bishop Gerhard of Würzburg in a debt settlement. Gerhard subsequently assigned interests in Lauda to the bishopric. These transactions concerned competing rights and did not establish uncontested Würzburg control of the whole town.\n- 1388: King Wenceslas allowed newcomers to Konrad von Rosenberg’s town of Boxberg to live under Lauda’s law, demonstrating the influence of Lauda’s municipal privileges beyond the town itself.\n- 1398: Elisabeth of Sponheim released the claim to Lauda securing her marriage portion in exchange for payments charged elsewhere, removing one encumbrance on the Palatine holding.\n- 1400: On 9 August, Count Palatine Ruprecht III transferred the patronage of Lauda’s parish to Heidelberg University as part of an endowment intended to strengthen the university’s finances.\n- 1401: The name Unterluden or Niederluden is recorded, distinguishing the town from Oberlauda.\n- 1406: Hohenlohe transferred its remaining rights in Lauda to Würzburg, adding another layer to the bishopric’s claims.\n- 1410: The partition of the Palatine territories assigned Lauda to the Palatinate-Mosbach line.\n- 1429: Johannes Fuyger was burned at Lauda on 4 July following proceedings against heresy involving a Heidelberg inquisitor.\n- 1449: Jewish residents Johel, Josslin and Löw are recorded in Lauda.\n- 1450: Lauda passed from Palatinate-Mosbach to the Counts of Rieneck.\n- 1489: Lauda passed to the Counts of Wertheim as marriage property.\n- 1496: The Upper Gate was built as part of an extension of the town’s fortifications.\n- 1506: Würzburg acquired Lauda, which became an administrative center of the prince-bishopric.\n- 1585: Lauda acquired its own Zent, or district of high justice, after Mainz relinquished the jurisdiction previously associated with Königshofen.\n- 1608: St. Jakobus was rebuilt while retaining its older choir.\n- 1613: The Marienkirche was erected on older foundations, replacing the medieval chapel.\n- 1694: A fire severely damaged St. Jakobus, requiring extensive rebuilding.\n- 1709: The rebuilt St. Jakobus was reconsecrated.\n- Mid-19th century: Most of the town fortifications were dismantled.\n- Present: Lauda is part of Lauda-Königshofen. Its historic center preserves the outline of the old fortified town, with wall fragments, the Pulverturm and the Upper Gate, the sole surviving town gate. St. Jakobus retains medieval fabric amid substantial later rebuilding, while the Marienkirche is an early modern replacement. The former Jewish quarter lay around today’s Kapellengasse, but the medieval synagogue’s exact site remains uncertain."
   },
   {
     "id": "leuchtenberg",
     "variations": [
       "Leuchtenberg"
-    ],
-    "showOnMap": false
-  },
-  {
-    "id": "uffenheim",
-    "variations": [
-      "Uffenheim",
-      "Uffenhenn",
-      "Uffenhan",
-      "Ufenheym"
     ],
     "showOnMap": false
   },
@@ -1147,6 +1394,13 @@
     "showOnMap": false
   },
   {
+    "id": "leyen",
+    "variations": [
+      "Leyen"
+    ],
+    "showOnMap": false
+  },
+  {
     "id": "lichtenstein",
     "variations": [
       "Lichtenstein"
@@ -1154,14 +1408,14 @@
     "showOnMap": false
   },
   {
+    "id": "liebenstein-castle",
     "variations": [
       "Liebenstein",
       "Schloss Liebenstein"
     ],
     "category": "castle",
     "lat": 49.079,
-    "lon": 9.179,
-    "id": "liebenstein-castle"
+    "lon": 9.179
   },
   {
     "id": "limpurg",
@@ -1202,6 +1456,17 @@
     "lat": 49.1199676,
     "lon": 9.5126096,
     "description": "The KMZ notes a possible von Rosenberg co-possession of Maienfels, but says this connection is uncertain."
+  },
+  {
+    "id": "mainz",
+    "variations": [
+      "Mainz",
+      "Mentze",
+      "Meinz",
+      "Meincze",
+      "Mencze"
+    ],
+    "showOnMap": false
   },
   {
     "id": "marktbreit",
@@ -1270,17 +1535,31 @@
       "Minneberg",
       "Minnenberg"
     ],
-    "showOnMap": false
+    "category": "castle",
+    "lat": 49.396848,
+    "lon": 9.064662,
+    "description": "Castle above the Neckar near Guttenbach. The Palatinate pledged it to the von Rosenbergs in 1392."
   },
   {
+    "id": "mommenheim",
+    "variations": [
+      "Mommenheim",
+      "Monenheim"
+    ],
+    "lat": 49.8836,
+    "lon": 8.26919,
+    "category": "village",
+    "description": "Rheinhessen village recorded in the Lorsch Codex in 766. The local history records the grant of a free court in 1276."
+  },
+  {
+    "id": "mosbach-st-juliana",
     "variations": [
       "Mosbach",
       "St. Juliana, Mosbach"
     ],
     "category": "church",
     "lat": 49.3523891,
-    "lon": 9.1463321,
-    "id": "mosbach-st-juliana"
+    "lon": 9.1463321
   },
   {
     "id": "muenchusen",
@@ -1312,15 +1591,16 @@
     "description": "Eberhard I von Rosenberg held an interest and a fief in Nagelsberg Castle in the 1330s and 1340s; he permitted its redemption by Mainz in 1349."
   },
   {
+    "id": "neckarsteinach",
     "variations": [
       "Neckarsteinach"
     ],
     "category": "city",
     "lat": 49.407,
-    "lon": 8.843,
-    "id": "neckarsteinach"
+    "lon": 8.843
   },
   {
+    "id": "neipperg",
     "category": "village",
     "variations": [
       "Neipperg",
@@ -1328,8 +1608,7 @@
       "Nyperg"
     ],
     "lat": 49.1055,
-    "lon": 9.0486,
-    "id": "neipperg"
+    "lon": 9.0486
   },
   {
     "id": "neuburg",
@@ -1340,22 +1619,6 @@
       "Neuenbürg"
     ],
     "showOnMap": false
-  },
-  {
-    "id": "niedeck",
-    "variations": [
-      "Niedeck",
-      "Neudeck",
-      "Neydeck",
-      "Neideck",
-      "Nidecke",
-      "Nydecke",
-      "Nydeck"
-    ],
-    "category": "castle",
-    "lat": 49.206605,
-    "lon": 9.420342,
-    "description": "Adelheid von Neudeck was married to Konrad von Rosenberg around 1327; their son was known as Hans von Neudeck."
   },
   {
     "id": "neuenstadt-lindenanlage",
@@ -1374,21 +1637,31 @@
     "showOnMap": false
   },
   {
-    "id": "eberstein",
+    "id": "neustadt-an-der-weinstrasse",
     "variations": [
-      "Eberstein",
-      "Ebirstein"
+      "Neustadt an der Weinstraße",
+      "Neustadt an der Haardt"
     ],
-    "showOnMap": false
+    "lat": 49.35374,
+    "lon": 8.13676,
+    "category": "city",
+    "description": "Received a royal town privilege in 1275."
   },
   {
-    "id": "hohenstadt",
+    "id": "niedeck",
     "variations": [
-      "Hohenstadt",
-      "Hohenstatt",
-      "hoenstatt"
+      "Niedeck",
+      "Neudeck",
+      "Neydeck",
+      "Neideck",
+      "Nidecke",
+      "Nydecke",
+      "Nydeck"
     ],
-    "showOnMap": false
+    "category": "castle",
+    "lat": 49.206605,
+    "lon": 9.420342,
+    "description": "Adelheid von Neudeck was married to Konrad von Rosenberg around 1327; their son was known as Hans von Neudeck."
   },
   {
     "id": "niederstetten",
@@ -1416,17 +1689,6 @@
     "parent": "niederstetten"
   },
   {
-    "id": "niederstetten-st-jakobus",
-    "variations": [
-      "St. Jakobus der Ältere"
-    ],
-    "category": "church",
-    "lat": 49.4009573,
-    "lon": 9.9195736,
-    "description": "The KMZ notes the church’s Romanesque history but gives no specific von Rosenberg connection; the family acquired the lordship of Niederstetten in 1415.",
-    "parent": "niederstetten"
-  },
-  {
     "id": "niederstetten-schloss",
     "variations": [
       "Haltenbergstetten",
@@ -1435,11 +1697,24 @@
       "Halmerstetten",
       "Haldennbergstetten",
       "Haldenbergstetten",
-      "Schloss Haltenbergstetten"
+      "Schloss Haltenbergstetten",
+      "Haldenberch",
+      "Haldenbergsteten"
     ],
     "category": "castle",
     "lat": 49.401,
     "lon": 9.92,
+    "parent": "niederstetten"
+  },
+  {
+    "id": "niederstetten-st-jakobus",
+    "variations": [
+      "St. Jakobus der Ältere"
+    ],
+    "category": "church",
+    "lat": 49.4009573,
+    "lon": 9.9195736,
+    "description": "The KMZ notes the church’s Romanesque history but gives no specific von Rosenberg connection; the family acquired the lordship of Niederstetten in 1415.",
     "parent": "niederstetten"
   },
   {
@@ -1475,7 +1750,9 @@
       "Oberschüpff",
       "Oberschupff",
       "Schipff",
-      "Schipf"
+      "Schipf",
+      "Schippa",
+      "Obernschupff"
     ],
     "category": "village",
     "lat": 49.52295,
@@ -1494,13 +1771,43 @@
     "parent": "oberschuepf"
   },
   {
+    "id": "oggersheim",
+    "variations": [
+      "Oggersheim",
+      "Agersheim"
+    ],
+    "lat": 49.49083,
+    "lon": 8.37472,
+    "category": "city",
+    "description": "The city court and city council are both attested in November 1316."
+  },
+  {
+    "id": "opole",
+    "variations": [
+      "Opole",
+      "Oppeln"
+    ],
+    "showOnMap": false
+  },
+  {
+    "id": "oppenheim",
     "variations": [
       "Oppenheim"
     ],
     "category": "city",
     "lat": 49.854,
-    "lon": 8.36,
-    "id": "oppenheim"
+    "lon": 8.36
+  },
+  {
+    "id": "oppenweiler",
+    "variations": [
+      "Oppenweiler",
+      "Oppenwiler"
+    ],
+    "lat": 48.9827,
+    "lon": 9.4585,
+    "category": "village",
+    "description": "The seat of the Sturmfeder family since the Middle Ages. A charter of 1391 describes Oppenweiler as a village."
   },
   {
     "id": "pappenheim",
@@ -1510,6 +1817,13 @@
       "Pappenhaim",
       "Bappenhein",
       "Bappenheim"
+    ],
+    "showOnMap": false
+  },
+  {
+    "id": "partenstein",
+    "variations": [
+      "Partenstein"
     ],
     "showOnMap": false
   },
@@ -1527,41 +1841,57 @@
     "category": "village"
   },
   {
-    "id": "mainz",
+    "id": "polheim",
     "variations": [
-      "Mainz",
-      "Mentze",
-      "Meinz",
-      "Meincze",
-      "Mencze"
+      "Polheim",
+      "Pollheim",
+      "Pohlheim"
     ],
     "showOnMap": false
   },
   {
-    "id": "steinach",
+    "id": "prag",
     "variations": [
-      "Steinach",
-      "Steynach",
-      "Stainach",
-      "Steinache",
-      "Steinahe",
-      "Steinaha"
+      "Prag",
+      "Prague"
     ],
     "showOnMap": false
   },
   {
-    "id": "Stetten",
+    "id": "prosselsheim",
     "variations": [
-      "Stetten",
-      "Steten",
-      "Stetn"
+      "Prosselsheim",
+      "Brassoldshaim",
+      "Prossoltzhaim",
+      "Prassoltzheim",
+      "Brozzilshein",
+      "Brasoldshaim",
+      "Prassoltsheim",
+      "Bresoltzhaim",
+      "Brasseldshaim",
+      "Prosoltzheim"
     ],
-    "showOnMap": false
+    "category": "village",
+    "lat": 49.863056,
+    "lon": 10.1275,
+    "description": "Medieval Würzburg village and administrative seat. The bishopric pledged the district to Jutta and Anselm von Rosenberg in the 15th century."
   },
   {
     "id": "ramschwag",
     "variations": [
       "Ramschwag"
+    ],
+    "showOnMap": false
+  },
+  {
+    "id": "randeck",
+    "variations": [
+      "Randeck",
+      "Randek",
+      "Randecke",
+      "Randecken",
+      "Randeckin",
+      "Randeken"
     ],
     "showOnMap": false
   },
@@ -1579,12 +1909,23 @@
     "variations": [
       "Reichelsburg",
       "Reigelsberg Castle",
-      "Reigelsberg"
+      "Reigelsberg",
+      "Reigelberg",
+      "Reygelberg",
+      "Reichelsberg",
+      "Burg Reichelsberg"
     ],
     "category": "castle",
     "lat": 49.546472,
     "lon": 10.051056,
-    "parent": "aub"
+    "parent": "baldersheim"
+  },
+  {
+    "id": "reifenberg",
+    "variations": [
+      "Reifenberg"
+    ],
+    "showOnMap": false
   },
   {
     "id": "riedern",
@@ -1630,7 +1971,8 @@
     "variations": [
       "Röttingen",
       "Rottingen",
-      "Rotingen"
+      "Rotingen",
+      "Rötingen"
     ],
     "category": "city",
     "lat": 49.5097555,
@@ -1656,13 +1998,13 @@
     "showOnMap": false
   },
   {
+    "id": "rosenberg",
     "variations": [
       "Burg Rosenberg"
     ],
     "category": "castle",
     "lat": 49.4562999,
     "lon": 9.4731434,
-    "id": "rosenberg",
     "parent": "rosenberg-town"
   },
   {
@@ -1705,7 +2047,8 @@
       "Rosenerg",
       "Rossenbach",
       "Rosennberg",
-      "Rosenbach"
+      "Rosenbach",
+      "Rosenberc"
     ],
     "category": "city",
     "lat": 49.4571,
@@ -1735,6 +2078,20 @@
     "description": "In 1359 Engelhard von Rosenberg received half of the tithe in Rügheim as a fief from the Bishop zu Würzburg."
   },
   {
+    "id": "sachsenflur",
+    "variations": [
+      "Sachsenflur",
+      "Sahsenflur",
+      "Sassenflur",
+      "Sawnsenflur",
+      "Sahssenfluere"
+    ],
+    "category": "village",
+    "lat": 49.5236015,
+    "lon": 9.7088637,
+    "description": "Village in present-day Lauda-Königshofen, documented in 1230."
+  },
+  {
     "id": "sailach",
     "category": "village",
     "variations": [
@@ -1753,14 +2110,76 @@
     "showOnMap": false
   },
   {
+    "id": "schillingstadt",
+    "variations": [
+      "Schillingstadt",
+      "Scillingestat",
+      "Schillingestat",
+      "Schillingstat",
+      "Schillingstatt"
+    ],
+    "category": "village",
+    "lat": 49.4584905,
+    "lon": 9.5727054,
+    "description": "Medieval village in present-day Ahorn, documented in 769–773. The von Rosenbergs acquired it from the Hospitallers in 1381 and held church patronage there."
+  },
+  {
     "id": "schloss-bartenstein",
     "variations": [
-      "Schloss Bartenstein"
+      "Bartenstein",
+      "Schloss Bartenstein",
+      "Barthenstein",
+      "Barttenstein",
+      "Barthensteyn",
+      "Baltenstein",
+      "Baltenstain",
+      "Bartenstain",
+      "Barttinstein"
     ],
     "category": "castle",
     "lat": 49.3558352,
     "lon": 9.8778418,
     "description": "Conrad and Kunz von Rosenberg held the fortress as a fief from Hohenlohe in the 1420s and 1430s; the family held shares until about 1440."
+  },
+  {
+    "id": "schloss-hubenstein",
+    "variations": [
+      "Schloss Hubenstein",
+      "Hubenstein",
+      "Huebenstein",
+      "Huebenstain"
+    ],
+    "lat": 48.35192,
+    "lon": 12.18311,
+    "category": "castle",
+    "description": "Medieval seat near Taufkirchen an der Vils held by Warmund von Fraunberg. The castle site is Bavarian monument D-1-7639-1062."
+  },
+  {
+    "id": "schloss-klingenberg-wipfeld",
+    "variations": [
+      "Klingenberg bei Wipfeld",
+      "Schloss Klingenberg",
+      "Clingenberg",
+      "Amt Klingenberg"
+    ],
+    "category": "castle",
+    "lat": 49.90762,
+    "lon": 10.18177,
+    "description": "Würzburg episcopal castle and administrative seat near Wipfeld. Konrad and Anselm von Rosenberg received the district in pledge in 1437."
+  },
+  {
+    "id": "schloss-welsperg",
+    "variations": [
+      "Schloss Welsperg",
+      "Welsberg Castle",
+      "Burg Welsberg",
+      "Schloss Welsberg"
+    ],
+    "lat": 46.75975,
+    "lon": 12.11383,
+    "category": "castle",
+    "parent": "welsberg",
+    "description": "Medieval ancestral castle of the Welsperg family above Welsberg."
   },
   {
     "id": "schoental-monastery",
@@ -1797,44 +2216,28 @@
     "parent": "oberschuepf"
   },
   {
+    "id": "schuepf-old-castle",
     "variations": [
       "Old Burg"
     ],
     "category": "castle",
     "lat": 49.522781,
     "lon": 9.6725399,
-    "id": "schuepf-old-castle",
     "parent": "oberschuepf"
+  },
+  {
+    "id": "schwanberg",
+    "variations": [
+      "Schwanberg",
+      "Schwannberg",
+      "Švamberk"
+    ],
+    "showOnMap": false
   },
   {
     "id": "schwarzburg",
     "variations": [
       "Schwarzburg"
-    ],
-    "showOnMap": false
-  },
-  {
-    "id": "partenstein",
-    "variations": [
-      "Partenstein"
-    ],
-    "showOnMap": false
-  },
-  {
-    "id": "klingenberg",
-    "variations": [
-      "Klingenberg",
-      "Clingenburg",
-      "Zwikow",
-      "Zwyekow"
-    ],
-    "showOnMap": false
-  },
-  {
-    "id": "berneck",
-    "variations": [
-      "Berneck",
-      "Bernang"
     ],
     "showOnMap": false
   },
@@ -1850,7 +2253,12 @@
     "variations": [
       "Schweigern",
       "Sweygern",
-      "Schwaigern"
+      "Schwaigern",
+      "Sweigern",
+      "Sweyern",
+      "Swaygern",
+      "Sweigra",
+      "Soagra"
     ],
     "category": "village",
     "lat": 49.4903925,
@@ -1896,37 +2304,90 @@
     "showOnMap": false
   },
   {
+    "id": "sindolsheim",
     "variations": [
       "Sindolsheim",
-      "Kirche, Sindolsheim",
-      "Sindolsheim Evangelical Church",
       "Sindelsheim",
       "Syndoltsheim",
-      "Sündelsheim"
+      "Sündelsheim",
+      "Sindoltsheim",
+      "Sindoltshein",
+      "Sindoltzhusen",
+      "Sindoltzheym",
+      "Sindeltzhein",
+      "Sindolzheim"
+    ],
+    "category": "village",
+    "lat": 49.4882132,
+    "lon": 9.4555783,
+    "description": "Sindolsheim is recorded as a village in the charter of 18 October 1321, which documents a transaction between the von Rosenbergs and Seligental Abbey."
+  },
+  {
+    "id": "sindolsheim-church",
+    "variations": [
+      "Kirche"
     ],
     "category": "church",
     "lat": 49.4871226,
     "lon": 9.4519322,
-    "id": "sindolsheim-church"
+    "parent": "sindolsheim"
   },
   {
+    "id": "speyer",
     "variations": [
       "Speyer"
     ],
     "category": "city",
     "lat": 49.317,
-    "lon": 8.431,
-    "id": "speyer"
+    "lon": 8.431
   },
   {
+    "id": "speyerdorf",
+    "variations": [
+      "Speyerdorf"
+    ],
+    "lat": 49.33575,
+    "lon": 8.20624,
+    "category": "village",
+    "description": "Village recorded in 774 alongside neighboring Lachen."
+  },
+  {
+    "id": "steinach",
+    "variations": [
+      "Steinach",
+      "Steynach",
+      "Stainach",
+      "Steinache",
+      "Steinahe",
+      "Steinaha"
+    ],
+    "showOnMap": false
+  },
+  {
+    "id": "stetten",
+    "variations": [
+      "Stetten",
+      "Steten",
+      "Stetn"
+    ],
+    "showOnMap": false
+  },
+  {
+    "id": "stockheim",
+    "variations": [
+      "Stockheim"
+    ],
+    "showOnMap": false
+  },
+  {
+    "id": "stoeckenburg-martinskirche",
     "variations": [
       "Stöckenburg",
       "Martinskirche Stöckenburg"
     ],
     "category": "church",
     "lat": 49.0895,
-    "lon": 9.8815,
-    "id": "stoeckenburg-martinskirche"
+    "lon": 9.8815
   },
   {
     "id": "sugenheim-st-erhard",
@@ -1939,6 +2400,15 @@
     "lon": 10.434766
   },
   {
+    "id": "swidnica",
+    "variations": [
+      "Świdnica",
+      "Swidniczie",
+      "Schweidnitz"
+    ],
+    "showOnMap": false
+  },
+  {
     "id": "talheim",
     "variations": [
       "Talheim",
@@ -1949,6 +2419,17 @@
     "showOnMap": false
   },
   {
+    "id": "theuern-oberpfalz",
+    "variations": [
+      "Theuern",
+      "Tewrn",
+      "Tewern"
+    ],
+    "showOnMap": false,
+    "description": "The historical place-name index identifies 1370 Tewrn as Theuern near Amberg."
+  },
+  {
+    "id": "thuengen",
     "category": "village",
     "variations": [
       "Thüngen",
@@ -1960,8 +2441,39 @@
       "Tungen"
     ],
     "lat": 49.94293,
-    "lon": 9.8568,
-    "id": "thuengen"
+    "lon": 9.8568
+  },
+  {
+    "id": "toblach",
+    "variations": [
+      "Toblach",
+      "Dobbiaco",
+      "Duplagum"
+    ],
+    "lat": 46.72878,
+    "lon": 12.22225,
+    "category": "village",
+    "description": "Puster Valley village documented as Duplagum in 827 and as Toblach by 1150."
+  },
+  {
+    "id": "treuchtlingen",
+    "variations": [
+      "Treuchtlingen",
+      "Trawtlingen",
+      "Truchtlingen",
+      "Treuchtling"
+    ],
+    "showOnMap": false
+  },
+  {
+    "id": "uffenheim",
+    "variations": [
+      "Uffenheim",
+      "Uffenhenn",
+      "Uffenhan",
+      "Ufenheym"
+    ],
+    "showOnMap": false
   },
   {
     "id": "uiffingen",
@@ -1974,6 +2486,7 @@
     "description": "Eberhart von Rosenberg sold the village in 1357; Engelhard von Rosenberg later sold serfs from Uiffingen in 1411."
   },
   {
+    "id": "uissigheim",
     "variations": [
       "Uissigheim",
       "Ussigheim",
@@ -2012,8 +2525,7 @@
     ],
     "category": "village",
     "lat": 49.6793443,
-    "lon": 9.5735718,
-    "id": "uissigheim"
+    "lon": 9.5735718
   },
   {
     "id": "uissigheim-st-laurentius",
@@ -2037,9 +2549,23 @@
     "lon": 9.7472
   },
   {
+    "id": "unterbuchfeld",
+    "variations": [
+      "Unterbuchfeld",
+      "Niederbuchfeld",
+      "Niederpuchfeld",
+      "Niedernpuchfeld"
+    ],
+    "showOnMap": false,
+    "description": "The municipality identifies Niederbuchfeld with Unterbuchfeld."
+  },
+  {
     "id": "unterschuepf",
     "variations": [
-      "Unterschüpf"
+      "Unterschüpf",
+      "Niederschüpf",
+      "Niedernschüpf",
+      "Unterschupff"
     ],
     "category": "village",
     "lat": 49.5145,
@@ -2047,13 +2573,13 @@
     "description": "Unterschüpf is separately recorded as Nidernschippfe in 1324. It was a village in 1387; market rights were granted only in 1562."
   },
   {
+    "id": "unterschuepf-evangelical-church",
     "variations": [
       "Kirche in Unterschüpf"
     ],
     "category": "church",
     "lat": 49.5138873,
     "lon": 9.6887933,
-    "id": "unterschuepf-evangelical-church",
     "parent": "unterschuepf"
   },
   {
@@ -2067,6 +2593,14 @@
     "parent": "unterschuepf"
   },
   {
+    "id": "urbach",
+    "variations": [
+      "Urbach",
+      "Uwerbach"
+    ],
+    "showOnMap": false
+  },
+  {
     "id": "urhausen-castle",
     "variations": [
       "Urhausen",
@@ -2077,6 +2611,59 @@
     "lat": 49.358853,
     "lon": 9.5407804,
     "description": "Hans and Götz von Rosenberg sold this inherited fortress in 1385; Eberhard von Rosenberg, Vogt of Lauda, guaranteed the sale."
+  },
+  {
+    "id": "uttenhofen",
+    "variations": [
+      "Uttenhofen",
+      "Uttenhoven",
+      "Uettenhofen",
+      "Jettenhofen",
+      "Schloss Jettenhofen"
+    ],
+    "category": "castle",
+    "lat": 49.125708,
+    "lon": 11.349858,
+    "description": "Schloss Jettenhofen near Freystadt became an Eichstätt fief in 1492. Konrad and Philipp von Rosenberg sold the castle in 1530."
+  },
+  {
+    "id": "vestenberg",
+    "variations": [
+      "Vestenberg"
+    ],
+    "showOnMap": false
+  },
+  {
+    "id": "virnsberg",
+    "variations": [
+      "Virnsberg",
+      "Wirnsberg",
+      "Virnsperch",
+      "Wirnsperg"
+    ],
+    "showOnMap": false
+  },
+  {
+    "id": "vlctejn-castle",
+    "variations": [
+      "Vlčtejn",
+      "Burg Vlčtejn",
+      "Hrad Vlčtejn"
+    ],
+    "lat": 49.613269,
+    "lon": 13.497181,
+    "category": "castle",
+    "description": "The Wildenstein held by the Bohemian Rosenbergs, distinct from the Bavarian Burg Wildenstein."
+  },
+  {
+    "id": "wachenheim-an-der-weinstrasse",
+    "variations": [
+      "Wachenheim an der Weinstraße"
+    ],
+    "lat": 49.43804,
+    "lon": 8.18337,
+    "category": "city",
+    "description": "The village and castle became Palatine holdings in the Middle Ages. Wachenheim was granted town rights in 1341."
   },
   {
     "id": "waldbuettelbrunn",
@@ -2097,27 +2684,6 @@
     "showOnMap": false
   },
   {
-    "id": "stockheim",
-    "variations": [
-      "Stockheim"
-    ],
-    "showOnMap": false
-  },
-  {
-    "id": "reifenberg",
-    "variations": [
-      "Reifenberg"
-    ],
-    "showOnMap": false
-  },
-  {
-    "id": "vestenberg",
-    "variations": [
-      "Vestenberg"
-    ],
-    "showOnMap": false
-  },
-  {
     "id": "waldmannshofen",
     "variations": [
       "Waldmannshofen",
@@ -2132,7 +2698,12 @@
       "Waltmanshoven",
       "Waltmanshofen",
       "Walckmeßhofen",
-      "Waltmannshofen"
+      "Waltmannshofen",
+      "Waltmanneshoven",
+      "Waltmanßhofen",
+      "Walckmanßhoven",
+      "Waldmanshofen",
+      "Waltmannshoven"
     ],
     "category": "village",
     "lat": 49.53266,
@@ -2150,13 +2721,13 @@
     "parent": "waldmannshofen"
   },
   {
+    "id": "waldmannshofen-evangelical-church",
     "variations": [
       "Johanniskirche Waldmannshofen"
     ],
     "category": "church",
     "lat": 49.5322268,
     "lon": 10.0674143,
-    "id": "waldmannshofen-evangelical-church",
     "parent": "waldmannshofen"
   },
   {
@@ -2193,14 +2764,6 @@
     "id": "wart",
     "variations": [
       "Wart"
-    ],
-    "showOnMap": false
-  },
-  {
-    "id": "cronberg",
-    "variations": [
-      "Cronberg",
-      "Cronnberg"
     ],
     "showOnMap": false
   },
@@ -2242,6 +2805,18 @@
     "showOnMap": false
   },
   {
+    "id": "welsberg",
+    "variations": [
+      "Welsberg",
+      "Monguelfo",
+      "Zell unter Welsberg"
+    ],
+    "lat": 46.75774,
+    "lon": 12.10556,
+    "category": "village",
+    "description": "Puster Valley village below the Welsperg seat. Settlement expanded after the reservoir was drained in 1359. The village was historically called Zell unter Welsberg."
+  },
+  {
     "id": "wenkheim",
     "variations": [
       "Wenkheim",
@@ -2260,44 +2835,6 @@
     "showOnMap": false
   },
   {
-    "id": "falkenstein",
-    "variations": [
-      "Falkenstein",
-      "Falkinstein",
-      "Falkinsten",
-      "Falkensten",
-      "valkenstein",
-      "Valkinsteyn",
-      "Valkinstein",
-      "valkensten"
-    ],
-    "showOnMap": false
-  },
-  {
-    "id": "randeck",
-    "variations": [
-      "Randeck",
-      "Randek",
-      "Randecke",
-      "Randecken",
-      "Randeckin",
-      "Randeken"
-    ],
-    "showOnMap": false
-  },
-  {
-    "id": "bellersheim",
-    "variations": [
-      "Bellersheim",
-      "Beldersheim",
-      "Belderszheym",
-      "Beldirsheym",
-      "Bellerszhaim",
-      "Beldirsheim"
-    ],
-    "showOnMap": false
-  },
-  {
     "id": "wertheim-stiftskirche",
     "variations": [
       "Wertheim",
@@ -2309,6 +2846,7 @@
     "description": "The KMZ flags the church for tombs but does not identify a specific von Rosenberg connection."
   },
   {
+    "id": "wildenberg-castle",
     "variations": [
       "Wildenberg",
       "Wildenburg",
@@ -2316,8 +2854,7 @@
     ],
     "category": "castle",
     "lat": 49.5963,
-    "lon": 9.1954,
-    "id": "wildenberg-castle"
+    "lon": 9.1954
   },
   {
     "id": "wirsberg",
@@ -2331,32 +2868,35 @@
     "description": "In 1387 Wirsberg was a market settlement, represented as village in the city/village schema. The municipal history documents it as a Markt by the end of the 13th century."
   },
   {
-    "id": "virnsberg",
-    "variations": [
-      "Virnsberg",
-      "Wirnsberg",
-      "Virnsperch",
-      "Wirnsperg"
-    ],
-    "showOnMap": false
-  },
-  {
+    "id": "woelchingen",
     "variations": [
       "Wölchingen",
       "Wolchingen",
       "Wolching",
-      "Frankendom, Wölchingen",
       "Wolechingen",
       "Wollechingen",
       "Wollichingen",
       "Wulchingen",
-      "Welchingen"
+      "Welchingen",
+      "Wuelchingen",
+      "Wölching"
+    ],
+    "category": "village",
+    "lat": 49.485295,
+    "lon": 9.630452,
+    "description": "Medieval village and seat of a Hospitaller commandery, documented in 1239. The 1381 sale of Boxberg transferred church patronage to the von Rosenbergs."
+  },
+  {
+    "id": "wolchingen",
+    "variations": [
+      "Frankendom",
+      "St. Petrus"
     ],
     "category": "church",
     "lat": 49.4848212,
     "lon": 9.6315974,
-    "id": "wolchingen",
-    "description": "The Knights of St. John held the church and property at Wölchingen before it came to the von Rosenbergs in 1381."
+    "description": "The Knights of St. John held the church and property at Wölchingen before it came to the von Rosenbergs in 1381.",
+    "parent": "woelchingen"
   },
   {
     "id": "wolffskeel",
@@ -2366,6 +2906,19 @@
       "Wolfskehl"
     ],
     "showOnMap": false
+  },
+  {
+    "id": "wolfsburg-neustadt",
+    "variations": [
+      "Wolfsburg",
+      "Burg Wolfsberg",
+      "Wolfsberger Schloss"
+    ],
+    "lat": 49.35988,
+    "lon": 8.10804,
+    "category": "castle",
+    "parent": "neustadt-an-der-weinstrasse",
+    "description": "Medieval castle west of Neustadt on the road toward Kaiserslautern."
   },
   {
     "id": "wurzburg",
@@ -2409,376 +2962,10 @@
     "showOnMap": false
   },
   {
-    "id": "hürnheim",
-    "variations": [
-      "Hürnheim",
-      "Hunhem"
-    ],
-    "showOnMap": false
-  },
-  {
-    "id": "leyen",
-    "variations": [
-      "Leyen"
-    ],
-    "showOnMap": false
-  },
-  {
-    "id": "uttenhofen",
-    "variations": [
-      "Uttenhofen",
-      "Uttenhoven"
-    ],
-    "showOnMap": false
-  },
-  {
-    "id": "treuchtlingen",
-    "variations": [
-      "Treuchtlingen",
-      "Trawtlingen",
-      "Truchtlingen",
-      "Treuchtling"
-    ],
-    "showOnMap": false
-  },
-  {
     "id": "zwingenstein",
     "variations": [
       "Zwingenstein"
     ],
     "showOnMap": false
-  },
-  {
-    "id": "duttweiler",
-    "variations": [
-      "Duttweiler",
-      "Dudwyler",
-      "Dudenwilre"
-    ],
-    "lat": 49.29944,
-    "lon": 8.21361,
-    "category": "village",
-    "description": "Duttweiler is recorded in a Wissembourg Abbey source by about 965 and appears as a village with local nobility by the fourteenth century."
-  },
-  {
-    "id": "fraunberg",
-    "variations": [
-      "Fraunberg"
-    ],
-    "lat": 48.3688,
-    "lon": 11.99257,
-    "category": "village",
-    "description": "Village in the Erdinger Land associated with the Lords of Fraunberg and their medieval seat."
-  },
-  {
-    "id": "freising",
-    "variations": [
-      "Freising",
-      "Freysing",
-      "Frysingen"
-    ],
-    "lat": 48.40167,
-    "lon": 11.745,
-    "category": "city",
-    "description": "The city seal is attested in 1330 and the town council in 1334."
-  },
-  {
-    "id": "gelnhausen",
-    "variations": [
-      "Gelnhausen"
-    ],
-    "lat": 50.20164,
-    "lon": 9.18742,
-    "category": "city",
-    "description": "Founded as an imperial city in 1170 by Emperor Friedrich I."
-  },
-  {
-    "id": "schloss-hubenstein",
-    "variations": [
-      "Schloss Hubenstein",
-      "Hubenstein",
-      "Huebenstein",
-      "Huebenstain"
-    ],
-    "lat": 48.35192,
-    "lon": 12.18311,
-    "category": "castle",
-    "description": "Medieval seat near Taufkirchen an der Vils held by Warmund von Fraunberg. The castle site is Bavarian monument D-1-7639-1062."
-  },
-  {
-    "id": "mommenheim",
-    "variations": [
-      "Mommenheim",
-      "Monenheim"
-    ],
-    "lat": 49.8836,
-    "lon": 8.26919,
-    "category": "village",
-    "description": "Rheinhessen village recorded in the Lorsch Codex in 766. The local history records the grant of a free court in 1276."
-  },
-  {
-    "id": "oggersheim",
-    "variations": [
-      "Oggersheim",
-      "Agersheim"
-    ],
-    "lat": 49.49083,
-    "lon": 8.37472,
-    "category": "city",
-    "description": "The city court and city council are both attested in November 1316."
-  },
-  {
-    "id": "oppenweiler",
-    "variations": [
-      "Oppenweiler",
-      "Oppenwiler"
-    ],
-    "lat": 48.9827,
-    "lon": 9.4585,
-    "category": "village",
-    "description": "The seat of the Sturmfeder family since the Middle Ages. A charter of 1391 describes Oppenweiler as a village."
-  },
-  {
-    "id": "toblach",
-    "variations": [
-      "Toblach",
-      "Dobbiaco",
-      "Duplagum"
-    ],
-    "lat": 46.72878,
-    "lon": 12.22225,
-    "category": "village",
-    "description": "Puster Valley village documented as Duplagum in 827 and as Toblach by 1150."
-  },
-  {
-    "id": "welsberg",
-    "variations": [
-      "Welsberg",
-      "Monguelfo",
-      "Zell unter Welsberg"
-    ],
-    "lat": 46.75774,
-    "lon": 12.10556,
-    "category": "village",
-    "description": "Puster Valley village below the Welsperg seat. Settlement expanded after the reservoir was drained in 1359. The village was historically called Zell unter Welsberg."
-  },
-  {
-    "id": "schloss-welsperg",
-    "variations": [
-      "Schloss Welsperg",
-      "Welsberg Castle",
-      "Burg Welsberg",
-      "Schloss Welsberg"
-    ],
-    "lat": 46.75975,
-    "lon": 12.11383,
-    "category": "castle",
-    "parent": "welsberg",
-    "description": "Medieval ancestral castle of the Welsperg family above Welsberg."
-  },
-  {
-    "id": "neustadt-an-der-weinstrasse",
-    "variations": [
-      "Neustadt an der Weinstraße",
-      "Neustadt an der Haardt"
-    ],
-    "lat": 49.35374,
-    "lon": 8.13676,
-    "category": "city",
-    "description": "Received a royal town privilege in 1275."
-  },
-  {
-    "id": "haardt",
-    "variations": [
-      "Haardt",
-      "Haardt an der Weinstraße"
-    ],
-    "lat": 49.36611,
-    "lon": 8.13833,
-    "category": "village",
-    "description": "Medieval wine village below Burg Winzingen."
-  },
-  {
-    "id": "burg-winzingen",
-    "variations": [
-      "Burg Winzingen",
-      "Schloss Winzingen",
-      "Haardter Burg"
-    ],
-    "lat": 49.36172,
-    "lon": 8.13614,
-    "category": "castle",
-    "parent": "haardt",
-    "description": "Medieval Palatine castle above Haardt. The later Haardter Schloss occupies the same site."
-  },
-  {
-    "id": "wolfsburg-neustadt",
-    "variations": [
-      "Wolfsburg",
-      "Burg Wolfsberg",
-      "Wolfsberger Schloss"
-    ],
-    "lat": 49.35988,
-    "lon": 8.10804,
-    "category": "castle",
-    "parent": "neustadt-an-der-weinstrasse",
-    "description": "Medieval castle west of Neustadt on the road toward Kaiserslautern."
-  },
-  {
-    "id": "gimmeldingen",
-    "variations": [
-      "Gimmeldingen"
-    ],
-    "lat": 49.37606,
-    "lon": 8.15399,
-    "category": "village",
-    "description": "Wine village with a medieval castle site and a documentary tradition beginning in 1109."
-  },
-  {
-    "id": "koenigsbach-an-der-weinstrasse",
-    "variations": [
-      "Königsbach an der Weinstraße"
-    ],
-    "lat": 49.38799,
-    "lon": 8.15752,
-    "category": "village",
-    "description": "Medieval village north of Gimmeldingen with a surviving Gothic tower at its parish church."
-  },
-  {
-    "id": "deidesheim",
-    "variations": [
-      "Deidesheim"
-    ],
-    "lat": 49.40804,
-    "lon": 8.18751,
-    "category": "village",
-    "description": "The settlement belonged to the bishops of Speyer and received a town charter in 1395."
-  },
-  {
-    "id": "speyerdorf",
-    "variations": [
-      "Speyerdorf"
-    ],
-    "lat": 49.33575,
-    "lon": 8.20624,
-    "category": "village",
-    "description": "Village recorded in 774 alongside neighboring Lachen."
-  },
-  {
-    "id": "wachenheim-an-der-weinstrasse",
-    "variations": [
-      "Wachenheim an der Weinstraße"
-    ],
-    "lat": 49.43804,
-    "lon": 8.18337,
-    "category": "city",
-    "description": "The village and castle became Palatine holdings in the Middle Ages. Wachenheim was granted town rights in 1341."
-  },
-  {
-    "id": "lambsheim",
-    "variations": [
-      "Lambsheim"
-    ],
-    "lat": 49.5097,
-    "lon": 8.28551,
-    "category": "city",
-    "description": "Received town rights in 1323 and began building a town wall thereafter."
-  },
-  {
-    "id": "burg-neufels",
-    "variations": [
-      "Neufels",
-      "Nuwenfels",
-      "Burg Neufels"
-    ],
-    "lat": 49.25,
-    "lon": 9.6208,
-    "category": "castle",
-    "description": "The 1369 agreement concerned the castle of Neufels."
-  },
-  {
-    "id": "kastl-oberpfalz",
-    "variations": [
-      "Kastl",
-      "Kastell",
-      "Chastel"
-    ],
-    "lat": 49.3667,
-    "lon": 11.6833,
-    "category": "village",
-    "description": "Kastl received market rights in 1323."
-  },
-  {
-    "id": "unterbuchfeld",
-    "variations": [
-      "Unterbuchfeld",
-      "Niederbuchfeld",
-      "Niederpuchfeld",
-      "Niedernpuchfeld"
-    ],
-    "showOnMap": false,
-    "description": "The municipality identifies Niederbuchfeld with Unterbuchfeld."
-  },
-  {
-    "id": "vlctejn-castle",
-    "variations": [
-      "Vlčtejn",
-      "Burg Vlčtejn",
-      "Hrad Vlčtejn"
-    ],
-    "lat": 49.613269,
-    "lon": 13.497181,
-    "category": "castle",
-    "description": "The Wildenstein held by the Bohemian Rosenbergs, distinct from the Bavarian Burg Wildenstein."
-  },
-  {
-    "id": "hals-passau",
-    "variations": [
-      "Hals"
-    ],
-    "lat": 48.588889,
-    "lon": 13.463889,
-    "category": "city",
-    "description": "Hals received town rights in 1376."
-  },
-  {
-    "id": "theuern-oberpfalz",
-    "variations": [
-      "Theuern",
-      "Tewrn",
-      "Tewern"
-    ],
-    "showOnMap": false,
-    "description": "The historical place-name index identifies 1370 Tewrn as Theuern near Amberg."
-  },
-  {
-    "id": "ensdorf-oberpfalz",
-    "variations": [
-      "Ensdorf",
-      "Enstorf"
-    ],
-    "showOnMap": false,
-    "description": "The monastery is at Ensdorf in the Upper Palatinate."
-  },
-  {
-    "id": "amberg",
-    "variations": [
-      "Amberg"
-    ],
-    "lat": 49.4414,
-    "lon": 11.8622,
-    "category": "city",
-    "description": "The earliest surviving codification of Amberg city law dates to 1294."
-  },
-  {
-    "id": "burg-liebeneck-greding",
-    "variations": [
-      "Liebeneck",
-      "Burg Liebeneck"
-    ],
-    "lat": 49.023949,
-    "lon": 11.365978,
-    "category": "castle",
-    "description": "A castle of the Absberg family near Mettendorf, transferred as a fief to Ruprecht I in 1377."
   }
 ]

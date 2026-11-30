@@ -375,7 +375,7 @@ and 1.
 
 ## Places JSON
 
-`data/places.json` is an array of places.
+`data/places.json` is an array of places sorted by lowercase ID. Each entry starts with `id`. The places linter normalizes this ordering and lowercases IDs and parent IDs, rejecting collisions.
 
 ```json
 [{"id": "uissigheim", "variations": ["Uissigheim", "Ussigheim", "Ußinkeim"], "lat": 49.679167, "lon": 9.5725, "category": "village"}]
