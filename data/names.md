@@ -10,7 +10,7 @@ Anselm, Anshelm, Anßhelm
 Anton
 Aplo
 Arnold, Arnolt
-Asmus, Asinus
+Erasmus, Asmus, Asinus
 Balthasar
 Bartholomäus, Barthel, Barthelme, Barthelmä, Bartholomaeus, Bartholomä, Bartholomê
 Batt
@@ -36,13 +36,12 @@ Egelolf
 Egilolf, Egli, Eglof, Eglolf, Eglolff
 Engel
 Engelhard, Engelhardus, Engelhart, Engelhert, Engilhard
-Erasmus
 Erhard
 Erkinger
 Ernst, Arnest, Arnestus, Ehrenfried, Erinze, Erwin
 Eucharius, Cargus, Carius
 Franz, Franziskus
-Friedmann
+Friedmann, Frideman, Frideman, Fredeman, Fridman, Friedemann, Friedmann
 Friedrich, Frederick, Fridereich, Friderich, Friderici, Friderico, Fridericus, Fridrich, Fritz, Fritze, Friz, Frize
 Frizo
 Fürderer, Forderer, Furderer, Förderer
@@ -180,13 +179,13 @@ Irmtraut, Irmendrut, Irmentrurt, Jrmtrudis
 Jeute
 Johanna
 Juliana, Juliane, Julianen
-Jutta, Guta, Gute, Gutta, Juta
+Jutta, Guta, Gute, Gutta, Juta, Gut, Gute, Guote, Gude, Guta, Gutta, Guda
 Katharina, Catharina, Catherine, Katerina, Katherina, Katherine, Kathrein
 Kunigunde, Conegundis, Cunegunda, Cunigunda, Konigunt, Kunegunde, Kunegunt, Kunegunth, Kunigunda, Kunigundis, Kunnegunt, Kunnigund
 Kunne
 Lambert, Lambertus, Lambrecht, Lampert, Lamprecht, Landebert
 Magdalena
-Margaretha, Margareta, Margarete, Margarethe, Margarethå, Margeth, Margett, Margret, Margreth, Margretha
+Margaretha, Margareta, Margarete, Margarethe, Margarethå, Margeth, Margett, Margret, Margreth, Margretha, Grete, Grethe, Greta, Margareta, Margarita
 Maria
 Mathilde, Mathildis, Matilda, Mechthild, Mechtild, Mechtilde
 Osanna, Joanna
@@ -204,6 +203,7 @@ Ursula, Urssel
 Uta, Utha
 Veronika
 Walpurga, Walburga
+Susanna, Susanne
 Willertraud
 Wiltraut
 Wyclo, Wiclo, Wiela, Wiele, Wyela, Wyklo, Wyle
