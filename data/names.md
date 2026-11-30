@@ -18,7 +18,7 @@ Bernhard
 Berthold, Bertholt, Bertold, Bertolt, Betzmann
 Bolko
 Boppe, Bopp, Boppo, Poppo
-Burkhard, Burchard, Burkard
+Burkhard, Burchard, Burkard, Burchart
 Busso
 Casimir, Kasimir, Kazmirus
 Caspar, Caſpar, Casper, Kaspar
@@ -56,7 +56,7 @@ Gutend, Gudent, Gütenden
 Götz, Gocze, Goczen, Goetz, Gotze, Gotzen, Gotzze, Götzze
 Günther, Guentherus, Guntherus
 Hank
-Hans, Hanemann, Hanns, Hanse, Iohannes, Jan, Jann, Joannes, Johan, Johann, Johannes, Johanns, Johans, Jon
+Hans, Hanemann, Hanns, Hanse, Iohannes, Jan, Jann, Joannes, Johan, Johann, Johannes, Johanns, Johans, Jon, Hanss
 Hartlieb, Hartlibus
 Hartmann
 Hartmut

@@ -1,6 +1,6 @@
 {
   "date": "1536-07-14",
-  "label": ["to review", "Proposed: Schenk"],
+  "label": "Schenk",
   "entries": [
     {
       "source": "StAWü, Kloster St. Stephan Würzburg Urkunden 753",
@@ -15,10 +15,12 @@
           "src": "https://www.gda.bayern.de/digitalisat/iiif/48e496bd-0fd0-4ff3-885a-20fa3870c985/1/full/max/0/default.jpg"
         },
         {
-          "src": "https://www.gda.bayern.de/digitalisat/iiif/48e496bd-0fd0-4ff3-885a-20fa3870c985/2/full/max/0/default.jpg"
+          "src": "https://www.gda.bayern.de/digitalisat/iiif/48e496bd-0fd0-4ff3-885a-20fa3870c985/2/full/max/0/default.jpg",
+          "deleted": true
         },
         {
-          "src": "https://www.gda.bayern.de/digitalisat/iiif/48e496bd-0fd0-4ff3-885a-20fa3870c985/3/full/max/0/default.jpg"
+          "src": "https://www.gda.bayern.de/digitalisat/iiif/48e496bd-0fd0-4ff3-885a-20fa3870c985/3/full/max/0/default.jpg",
+          "deleted": true
         }
       ]
     }

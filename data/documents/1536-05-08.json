@@ -1,6 +1,6 @@
 {
   "date": "1536-05-08",
-  "label": ["to review", "Proposed: Schenk"],
+  "label": "Schenk",
   "entries": [
     {
       "source": "StAWü, Stift Neumünster Würzburg Urkunden 1536 Mai 8 / II",
@@ -16,10 +16,12 @@
           "src": "https://www.gda.bayern.de/digitalisat/iiif/be5e75c6-451f-4bd4-a0d7-9d9977c00279/1/full/max/0/default.jpg"
         },
         {
-          "src": "https://www.gda.bayern.de/digitalisat/iiif/be5e75c6-451f-4bd4-a0d7-9d9977c00279/2/full/max/0/default.jpg"
+          "src": "https://www.gda.bayern.de/digitalisat/iiif/be5e75c6-451f-4bd4-a0d7-9d9977c00279/2/full/max/0/default.jpg",
+          "deleted": true
         },
         {
-          "src": "https://www.gda.bayern.de/digitalisat/iiif/be5e75c6-451f-4bd4-a0d7-9d9977c00279/3/full/max/0/default.jpg"
+          "src": "https://www.gda.bayern.de/digitalisat/iiif/be5e75c6-451f-4bd4-a0d7-9d9977c00279/3/full/max/0/default.jpg",
+          "deleted": true
         }
       ]
     }

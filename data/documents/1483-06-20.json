@@ -1,6 +1,6 @@
 {
   "date": "1483-06-20",
-  "label": ["to review", "Proposed: Schenk"],
+  "label": "Schenk",
   "entries": [
     {
       "source": "StAWü, Kloster St. Stephan Würzburg Urkunden 551",
@@ -15,10 +15,12 @@
           "src": "https://www.gda.bayern.de/digitalisat/iiif/3890dde2-4ead-4180-92ed-c5da2a4fae09/1/full/max/0/default.jpg"
         },
         {
-          "src": "https://www.gda.bayern.de/digitalisat/iiif/3890dde2-4ead-4180-92ed-c5da2a4fae09/2/full/max/0/default.jpg"
+          "src": "https://www.gda.bayern.de/digitalisat/iiif/3890dde2-4ead-4180-92ed-c5da2a4fae09/2/full/max/0/default.jpg",
+          "deleted": true
         },
         {
-          "src": "https://www.gda.bayern.de/digitalisat/iiif/3890dde2-4ead-4180-92ed-c5da2a4fae09/3/full/max/0/default.jpg"
+          "src": "https://www.gda.bayern.de/digitalisat/iiif/3890dde2-4ead-4180-92ed-c5da2a4fae09/3/full/max/0/default.jpg",
+          "deleted": true
         }
       ]
     }
