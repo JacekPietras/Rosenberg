@@ -58,7 +58,7 @@ export function createDataLoader({
     const files = await repository.getRepositoryFiles();
     mark('filesEnd');
     const paths = files.map((file) => typeof file === 'string' ? file : file.path)
-      .filter((path) => /^data\/(books|documents|notes|images)\/.*\.json$/.test(path));
+      .filter((path) => /^data\/(books|documents|notes|images)\/.*\.json$/.test(path) && !path.startsWith('data/documents/deleted/'));
     const snapshot = JSON.stringify(files);
     // Books can be displayed independently of the document collection. Load them
     // first so hundreds of unrelated requests do not delay the first page.

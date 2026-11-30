@@ -577,4 +577,11 @@ main:has(#map-container) { display: flex; height: calc(100dvh - 5.2rem); min-hei
 .statistics-chart svg { display: block; color: var(--ink); font-size: 12px; }
 .statistics-chart svg text { fill: currentColor; }
 .statistics-chart-grid line { stroke: var(--line); }
-.statistics-chart-bars rect { fill: #548bc2; }
+.statistics-series { color: var(--series-color); transition: opacity .15s; }
+.statistics-series rect { fill: currentColor; }
+.statistics-chart-legend { display: flex; flex-wrap: wrap; gap: .4rem .8rem; margin-top: 1rem; }
+.statistics-legend-item { display: inline-flex; align-items: center; gap: .4rem; padding: .25rem .4rem; color: var(--ink); background: transparent; border: 1px solid transparent; border-radius: 4px; cursor: pointer; }
+.statistics-legend-item span { width: 1rem; height: .3rem; background: var(--series-color); }
+.statistics-chart-interactive.has-highlight [data-statistics-series]:not(.is-highlighted) { opacity: .15; }
+.statistics-series.is-highlighted rect { filter: brightness(1.2); }
+.statistics-legend-item.is-highlighted { border-color: var(--series-color); font-weight: bold; }

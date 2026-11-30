@@ -12,7 +12,7 @@ import { setupImageLabelSelector } from './screens/image-label-selector.js?v=3';
 import { parsePlaces, buildPlacePattern, parsePeople, buildPersonPattern } from './data/entities.js?v=90';
 import { createSealScreen } from './screens/seals.js?v=4';
 import { createImageScreen } from './screens/images.js?v=38';
-import { createDataLoader } from './data/loader.js?v=38';
+import { createDataLoader } from './data/loader.js?v=39';
 import { createEntityScreens } from './screens/entities.js?v=118';
 import { createTabs } from './components/tabs.js?v=2';
 import { setupControls } from './components/controls.js?v=61';
@@ -23,7 +23,7 @@ import { createMarkupRenderer } from './rendering/markup.js?v=103';
 import { personMentionClass } from './data/person-name-recognition.js?v=29';
 import { createImageRenderer, imageCardMarkup } from './rendering/images.js?v=22';
 import { sortByDate } from './image-date-sort.js?v=2';
-import { documentLabelCounts, renderDocumentLabelChart } from './screens/document-statistics-chart.js';
+import { documentLabelCounts, renderDocumentLabelChart, setupDocumentLabelChart } from './screens/document-statistics-chart.js?v=10';
 import { documentTitle, documentYear, bookSortYear } from './rendering/document-meta.js';
 import { createLanguageRenderer } from './rendering/languages.js';
 import { createCitationIndex } from './data/citations.js';
@@ -1244,16 +1244,8 @@ function documentStatistics(unrelated) {
   const number = (value) => value.toLocaleString();
   const node = (x, y, label, value) => `<g class="people-tree-node" transform="translate(${x} ${y})"><rect width="200" height="70" rx="6"/><text class="people-tree-name" x="100" y="25" text-anchor="middle">${label}</text><text class="people-tree-detail" x="100" y="52" text-anchor="middle">${number(value)}</text></g>`;
   const chartLabels = documentLabelCounts(state.manifest.documents.map((path) => state.documents.get(path)));
-  const options = [...chartLabels.entries()].sort((a, b) => a[1].label.localeCompare(b[1].label)).map(([key, entry]) => `<option value="${escapeHtml(key)}">${escapeHtml(entry.label)}</option>`).join('');
-  const firstLabel = [...chartLabels.entries()].sort((a, b) => a[1].label.localeCompare(b[1].label))[0]?.[0];
-  return `<section class="statistics-page people-tree-wrap"><div class="people-tree"><svg viewBox="0 0 1700 820" width="1700" height="820" role="img" aria-label="Data statistics tree"><path class="people-tree-parent" d="M750 90 V120 H525 V150 M750 120 H1050 V150 M750 120 H1300 V150 M525 220 V250 H250 V290 M525 250 H650 V290 M650 360 V390 H350 V430 M650 390 H650 V430 M650 390 H950 V430 M650 500 V530 H200 V570 M650 530 H450 V570 M650 530 H700 V570 M200 640 V670 H325 V710 M450 640 V670 H325 M1300 220 V250 H1050 V290 M1300 250 H1300 V290 M1300 250 H1550 V290"/>${node(650, 20, 'Data', counts.total + books + images.length)}${node(425, 150, 'Documents', counts.total)}${node(950, 150, 'Books', books)}${node(1200, 150, 'Images', images.length)}${node(950, 290, 'Armorial', armorial)}${node(1200, 290, 'Effigy', effigy)}${node(1450, 290, 'Other', images.length - armorial - effigy)}${node(150, 290, 'Unrelated', counts.unrelated)}${node(550, 290, 'von Rosenberg', counts.total - counts.unrelated)}${node(250, 430, 'Non-Franconian', counts.other)}${node(550, 430, 'Franconian', counts.franconian)}${node(850, 430, 'New, to review', counts.review)}${node(100, 570, 'Transcribed', counts.transcribed)}${node(350, 570, 'to transcribe', counts.withImage)}${node(600, 570, 'no image', counts.withoutImage)}${node(225, 710, 'Seals', seals)}</svg></div><div class="statistics-chart"><h2>Documents by label and decade</h2><p>Each dated document is counted for every label it has. Deleted documents are excluded.</p><label>Label <select data-statistics-label>${options}</select></label><div class="statistics-chart-scroll" data-statistics-chart>${renderDocumentLabelChart(chartLabels, firstLabel)}</div></div></section>`;
+  return `<section class="statistics-page people-tree-wrap"><div class="people-tree"><svg viewBox="0 0 1700 820" width="1700" height="820" role="img" aria-label="Data statistics tree"><path class="people-tree-parent" d="M750 90 V120 H525 V150 M750 120 H1050 V150 M750 120 H1300 V150 M525 220 V250 H250 V290 M525 250 H650 V290 M650 360 V390 H350 V430 M650 390 H650 V430 M650 390 H950 V430 M650 500 V530 H200 V570 M650 530 H450 V570 M650 530 H700 V570 M200 640 V670 H325 V710 M450 640 V670 H325 M1300 220 V250 H1050 V290 M1300 250 H1300 V290 M1300 250 H1550 V290"/>${node(650, 20, 'Data', counts.total + books + images.length)}${node(425, 150, 'Documents', counts.total)}${node(950, 150, 'Books', books)}${node(1200, 150, 'Images', images.length)}${node(950, 290, 'Armorial', armorial)}${node(1200, 290, 'Effigy', effigy)}${node(1450, 290, 'Other', images.length - armorial - effigy)}${node(150, 290, 'Unrelated', counts.unrelated)}${node(550, 290, 'von Rosenberg', counts.total - counts.unrelated)}${node(250, 430, 'Non-Franconian', counts.other)}${node(550, 430, 'Franconian', counts.franconian)}${node(850, 430, 'New, to review', counts.review)}${node(100, 570, 'Transcribed', counts.transcribed)}${node(350, 570, 'to transcribe', counts.withImage)}${node(600, 570, 'no image', counts.withoutImage)}${node(225, 710, 'Seals', seals)}</svg></div><div class="statistics-chart">${renderDocumentLabelChart(chartLabels)}</div></section>`;
 }
-
-document.addEventListener('change', (event) => {
-  if (!event.target.matches('[data-statistics-label]')) return;
-  const labels = documentLabelCounts(state.manifest.documents.map((path) => state.documents.get(path)));
-  document.querySelector('[data-statistics-chart]').innerHTML = renderDocumentLabelChart(labels, event.target.value);
-});
 
 document.addEventListener('click', async (event) => {
   if (event.target.closest('[data-document-statistics]')) {
@@ -1261,7 +1253,7 @@ document.addEventListener('click', async (event) => {
     state.yearHighlightCleanup?.();
     const content = document.querySelector('#content');
     content.textContent = 'Loading statistics…';
-    try { content.innerHTML = documentStatistics(await repository.getDeletedDocumentCount()); setupPeopleTreeZoom(content); }
+    try { content.innerHTML = documentStatistics(await repository.getDeletedDocumentCount()); setupPeopleTreeZoom(content); setupDocumentLabelChart(content); }
     catch (error) { content.textContent = `Could not load statistics: ${error.message}`; }
     window.scrollTo(0, 0);
   }
