@@ -782,6 +782,20 @@ const mentionsIn = (text) => {
 };
 const routeOf = (name) => personRouteName(name, ruleTitles, ruleConnectors, particles, ruleNames, ruleByNames, rulePlaces);
 
+test('zum and zu produce the same recognition across name and title forms', () => {
+  for (const phrase of [
+    'Hans zu Rosenberg',
+    'Hans Schenk zu Rosenberg',
+    'Hanns Truchseß zu Aue',
+    'Konrad von Rosenberg zu Bartenstein',
+    'Konrad zu Würzburg, Bischof',
+    'Konrad von Rosenberg, Vogt zu Lauda',
+    'Johann, Graf zu Hardegg',
+  ]) {
+    assert.deepEqual(mentionsIn(phrase.replace(/\bzu\b/g, 'zum')), mentionsIn(phrase), phrase);
+  }
+});
+
 test('territorial titles take the place after them, never the family name', () => {
   for (const [text, route, found] of [
     ['Bishop Konrad of Würzburg', 'Bischof Konrad', ['Bischof zu Würzburg']],

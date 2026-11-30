@@ -160,7 +160,7 @@ function buildDictionary(titleText, connectorText, particleText, namesText, byNa
     alt: {
       given: alternatives(givenNameForms(nameGroups)),
       byName: alternatives(byNameGroups.flat()),
-      particle: alternatives([...particleForms, 'of']),
+      particle: alternatives([...particleForms, 'of', 'zum']),
       title: alternatives(titleGroups.flatMap((group) => group.forms)),
       plainTitle: alternatives(titleForms(['office', 'rank', 'age'])),
       wideTitle: alternatives(titleForms(['territorial', 'family', 'route'])),

@@ -50,7 +50,7 @@ Gerhard, Gerhardus
 Gerlach
 Gero
 Gerung, Gerunch
-Gotfried, Godefrid, Gotfridus, Gotfrit, Gottfried
+Gotfried, Godefrid, Gotfridus, Gotfrit, Gottfried, Gottfrid
 Gozwin, Goczwin, Godezwin
 Gutend, Gudent, Gütenden
 Götz, Gocze, Goczen, Goetz, Gotze, Gotzen, Gotzze, Götzze
@@ -94,7 +94,7 @@ Mangold
 Marcus, Marx
 Marquard
 Marquart
-Martin
+Martin, Mertein, Merteyn, Mertin, Merten, Martein, Mertein, Martinus
 Mathern
 Maximilian
 Melchior
@@ -164,7 +164,7 @@ Clara, Clare, Klara
 Dorothea
 Ela
 Elichin, Elchana, Elche, Elchina, Elchine, Elke // might be Adelheid or Elisabeth
-Elisabeth, Eilse, Elisabet, Elizabet, Elizabeth, Els, Elsa, Elsbet, Elsbeth, Else, Elspet, Elspeth, Elyzabeth
+Elisabeth, Eilse, Elisabet, Elizabet, Elizabeth, Els, Elsse, Elsa, Elsbet, Elsbeth, Else, Elspet, Elspeth, Elyzabeth
 Eva
 Felizitas, Felicitas
 Gertrud, Gerdrud, Gertraud
