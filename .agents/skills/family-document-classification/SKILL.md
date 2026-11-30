@@ -34,9 +34,16 @@ Choose one label:
 
 If the evidence does not establish a classification, including whether a person is unrelated or the document has no relevant connection, leave the label unchanged and record the uncertainty in `research`.
 
+## Confidence
+
+For a proposal, set root-level `confidence` to a number from 0 to 1 expressing confidence in that assignment: `0` means no confidence and `1` means certainty. Rough guides: `0.5` indicates substantial competing possibilities, `0.7` a plausible assignment with meaningful uncertainty, and `0.9` strong evidence with few credible alternatives. Reserve values near 1 for unambiguous, well-supported cases. These are judgments, not calibrated probabilities. If the evidence cannot support a proposal, record the uncertainty without assigning confidence.
+
+Relevant traces include, but are not limited to: the same spouse in a record reliably linked to a family; a distinctive office and seat such as Vogt zu Lauda; uncommon estates or places; shared people; and the same identifiable transaction. Check dates, relationships, and context for namesakes and competing families. Common names or places such as Prague and Würzburg alone are weak evidence. Independent corroboration strengthens confidence; contradictions, ambiguous identities, and incomplete sources weaken it. Do not count repeated accounts of the same evidence independently, or treat an existing label alone as proof. For `Unrelated` and `delete`, a missing known connection alone does not prove absence of one.
+
 ## Apply and report
 
 - If supported, append `Proposed: XXX` with the chosen label, preserving existing labels and avoiding duplicates. Ignore existing labels when deciding.
-- Update the root-level `research` string with the strongest evidence, competing attribution, and reasoning or unresolved uncertainty. Distinguish the document's statements from inference; refer to useful project records by filename and include material external source URLs. Preserve useful prior research and avoid duplication.
+- For a proposal, set `confidence` for that assignment. If a different proposal already exists, preserve the labels and confidence, report the conflict, and do not add a second proposal: a single confidence value cannot identify which proposal it describes. If no proposal is made, do not add or change `confidence`.
+- Update the root-level `research` string with the strongest evidence, competing attribution, and reasoning for the confidence or unresolved uncertainty. Distinguish the document's statements from inference; refer to useful project records by filename and include material external source URLs. Preserve useful prior research and avoid duplication.
 - Change no other fields. Preserve JSON structure and formatting, validate the JSON, and review the diff.
-- Report the file, citation, proposed family or uncertainty, evidence, and edit. Distinguish direct evidence from inference and cite external sources when used.
+- Report the file, citation, proposal and confidence or uncertainty, evidence, and edit. Distinguish direct evidence from inference and cite external sources when used.

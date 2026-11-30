@@ -20,7 +20,7 @@ from given_names import name_groups
 from place_names import resolve_place_names
 
 ROOT = Path(__file__).resolve().parents[2]
-DOCUMENT_FIELDS = ("date", "place", "label", "research", "transcribed", "deleted", "entries", "facts", "guesses", "mention")
+DOCUMENT_FIELDS = ("date", "place", "label", "confidence", "research", "transcribed", "deleted", "entries", "facts", "guesses", "mention")
 RESEARCH_LABELS = {"to review", "IDK", "Suspicious", "Unrelated"}
 ENTRY_FIELDS = ("source", "url", "subheading", "summary", "german", "latin", "english", "img", "research")
 SOURCE_SUFFIX = " (http://www.klaster.vyssibrod.cz)"
@@ -411,6 +411,11 @@ def main(argv=None):
                     warnings += 1
             if "research" in document and not isinstance(document["research"], str):
                 print(f"{display_path(path)}#/research: error: expected a string")
+                errors += 1
+            if "confidence" in document and (isinstance(document["confidence"], bool)
+                    or not isinstance(document["confidence"], (int, float))
+                    or not 0 <= document["confidence"] <= 1):
+                print(f"{display_path(path)}#/confidence: error: expected a number from 0 to 1")
                 errors += 1
 
         def warn_abstract(value, location):
