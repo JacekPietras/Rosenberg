@@ -9,6 +9,16 @@ test('recognizes historical s forms in people and places', () => {
   }
 });
 
+test('unqualified Clingenberg and compound Burg surnames do not create false identities', () => {
+  const mentions = recognizeMentions('Heintz von Clingenberg, Berthold von Burg-Grumbach and Albrecht von Burg-Lon.');
+  assert.ok(!mentions.some(({ person, place }) =>
+    person === 'Heinrich von Klingenberg bei Wipfeld' || place === 'schloss-klingenberg-wipfeld'
+    || person === 'Berthold von Burg' || person === 'Albrecht von Burg'));
+  assert.deepEqual(recognizeMentions('Hans Jakob von Berlichingen, Amtmann zu Burg-Ebrach'), [
+    { person: 'Hans Jakob von Berlichingen', personTitle: ['Amtmann zu Burg-Ebrach'] },
+  ]);
+});
+
 test('shared place designations are attached to both brothers, not separate place mentions', () => {
   const mentions = recognizeMentions('the brothers Albrecht Christoph and Georg Siegmund von Rosenberg zu Waldmannshofen zu Haltenbergstetten zu Gnötzheim zu Schüpf;');
   const titles = ['zu Gnötzheim', 'zu Haltenbergstetten', 'zu Schüpf', 'zu Waldmannshofen'];
@@ -27,7 +37,7 @@ test('document mentions combine entry text and exclude people stated anywhere in
   assert.equal(document.entries.some((entry) => 'mention' in entry), false);
   assert.equal(document.mention.filter((item) => item.person === 'Arnold von Rosenberg').length, 1);
   assert.equal(document.mention.some((item) => item.person === 'Kunz von Rosenberg'), false);
-  assert.equal(document.mention.some((item) => item.place === 'boxberg'), true);
+  assert.equal(document.mention.some((item) => item.place === 'boxberg-town'), true);
 });
 
 test('resolves a shared title only when it identifies one registry person', () => {

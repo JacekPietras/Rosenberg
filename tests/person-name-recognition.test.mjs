@@ -980,7 +980,7 @@ test('recognizes Georg Siegmund and all four place designations', async () => {
     projectAllTitles, ruleConnectors, projectParticles, projectNames, byNames, projectPlaces, scenarioPattern);
   assert.deepEqual(result.singles.map(({ route, titles: found }) => ({ route, titles: found })), [{
     route: 'Georg Siegmund von Rosenberg',
-    titles: ['zu Waldmannshofen', 'zu Haltenbergstetten Niederstetten', 'zu Gnötzheim', 'zu Schüpf'],
+    titles: ['zu Waldmannshofen', 'zu Haltenbergstetten', 'zu Gnötzheim', 'zu Schüpf'],
   }]);
 });
 

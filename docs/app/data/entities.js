@@ -1,6 +1,4 @@
-import { placeMatchKey, placePatternSource } from './person-name-recognition.js?v=29';
-
-export const GENERIC_BUILDING_NAMES = new Set(['abbey', 'monastery', 'burg', 'old burg', 'schloss', 'wasserschloss', 'kirche', 'evangelische kirche', 'johanniskirche', 'friedhofskapelle']);
+import { GENERIC_BUILDING_NAMES, placeMatchKey, placePatternSource } from './person-name-recognition.js?v=31';
 
 export function parsePlaces(json) {
   const places = JSON.parse(json);
@@ -31,7 +29,9 @@ export function parsePlaces(json) {
       });
     }
     variations = [...new Set(variations)];
-    return { ...place, name: variations[0], variations };
+    const name = variations[0];
+    const canonicalName = names[0] && !GENERIC_BUILDING_NAMES.has(names[0].toLocaleLowerCase()) ? names[0] : name;
+    return { ...place, name, canonicalName, variations };
   });
 }
 
@@ -74,4 +74,4 @@ export function buildPersonPattern(people) {
     : [];
 }
 
-export { buildSourcePersonPattern } from './person-name-recognition.js?v=29';
+export { buildSourcePersonPattern } from './person-name-recognition.js?v=31';

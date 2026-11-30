@@ -21,7 +21,7 @@ sys.path.insert(0, str(SCRIPTS_ROOT))
 
 from given_names import name_groups
 from document_paths import json_paths
-from place_names import resolve_place_names
+from place_names import GENERIC_BUILDING_NAMES, resolve_place_names
 
 ROOT = SCRIPTS_ROOT.parent
 
@@ -34,15 +34,18 @@ def load_variants():
 
     places = json.loads((ROOT / 'data/places.json').read_text(encoding='utf-8'))
     place_forms = defaultdict(set)
-    canonical_places = set()
-    for place in resolve_place_names(places):
+    canonical_places = {}
+    for raw, place in zip(places, resolve_place_names(places), strict=True):
         if place.get('category') == 'church':
             continue
         forms = place.get('variations', [])
         if forms:
-            canonical_places.add(forms[0].casefold())
+            canonical = raw['variations'][0]
+            if canonical.casefold() in GENERIC_BUILDING_NAMES:
+                canonical = forms[0]
+            canonical_places[canonical.casefold()] = canonical
             for form in forms:
-                place_forms[form.casefold()].add(forms[0])
+                place_forms[form.casefold()].add(canonical)
     # Preserve each record's first variation as canonical even if another
     # record happens to list that spelling as an alias. Ambiguous aliases are
     # omitted so they do not produce an arbitrary normalization suggestion.
@@ -51,12 +54,7 @@ def load_variants():
         for form, canonicals in place_forms.items()
         if len(canonicals) == 1 and form not in canonical_places
     }
-    for place in resolve_place_names(places):
-        if place.get('category') == 'church':
-            continue
-        forms = place.get('variations', [])
-        if forms:
-            surnames[forms[0].casefold()] = forms[0]
+    surnames.update(canonical_places)
     return given_names, surnames
 
 
@@ -81,6 +79,8 @@ def suggested_name(match, given_names, surnames):
     middle = match.group('middle')
     middle = ''.join(' ' + given_names[word.casefold()] for word in middle.split())
     surname = surnames[match.group('surname').casefold()]
+    if len(surname.split()) > len(match.group('surname').split()):
+        return match.group(0)
     return f'{given}{middle} von {surname}'
 
 

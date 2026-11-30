@@ -59,7 +59,7 @@
           "place": "bronnbach"
         },
         {
-          "place": "sindolsheim-church"
+          "place": "sindolsheim"
         },
         {
           "place": "wallduern"
@@ -385,7 +385,7 @@
           "place": "rosenberg-town"
         },
         {
-          "place": "sindolsheim-church"
+          "place": "sindolsheim"
         }
       ],
       "facts": [
@@ -471,6 +471,9 @@
           "place": "boffsheim"
         },
         {
+          "place": "brehmen"
+        },
+        {
           "place": "buch"
         },
         {
@@ -483,7 +486,7 @@
           "place": "rosenberg-town"
         },
         {
-          "place": "sindolsheim-church"
+          "place": "sindolsheim"
         },
         {
           "place": "wurzburg"
@@ -646,6 +649,9 @@
           "place": "boffsheim"
         },
         {
+          "place": "brehmen"
+        },
+        {
           "place": "buch"
         },
         {
@@ -661,7 +667,7 @@
           "place": "rosenberg-town"
         },
         {
-          "place": "sindolsheim-church"
+          "place": "sindolsheim"
         },
         {
           "place": "wurzburg"
@@ -955,7 +961,7 @@
           "place": "rosenberg-town"
         },
         {
-          "place": "sindolsheim-church"
+          "place": "sindolsheim"
         }
       ],
       "facts": [
@@ -1416,13 +1422,16 @@
           "place": "boffsheim"
         },
         {
+          "place": "brehmen"
+        },
+        {
           "place": "burg-schweinberg"
         },
         {
           "place": "rosenberg-town"
         },
         {
-          "place": "sindolsheim-church"
+          "place": "sindolsheim"
         },
         {
           "place": "wurzburg"
@@ -1453,13 +1462,16 @@
           "place": "boffsheim"
         },
         {
+          "place": "brehmen"
+        },
+        {
           "place": "buch"
         },
         {
           "place": "rosenberg-town"
         },
         {
-          "place": "sindolsheim-church"
+          "place": "sindolsheim"
         }
       ],
       "facts": [
@@ -1589,7 +1601,7 @@
           "place": "boffsheim"
         },
         {
-          "place": "boxberg"
+          "place": "boxberg-town"
         },
         {
           "place": "buch"
@@ -1714,7 +1726,7 @@
       "english": "Georg von Rosenberg appears, for example, in 1447 during an alliance on the Jagst against the Horneck; in 1453, he was enfeoffed with ¼ of the castle and town of Bofsberg, especially with the large Kempnate and the house above the chapel. According to the Jahrbuch 1861, p. 397, he died on April 28, 1458.",
       "mention": [
         {
-          "place": "boxberg"
+          "place": "boxberg-town"
         }
       ],
       "facts": [
@@ -1744,6 +1756,9 @@
       "german": "1317. Arnoldus de Rosenberg miles hat als würzb. Lehen ½ villam Büffelskeim c. pert. Er empfängt c. cons. Lutzonis Münch — Hirslande villam c. pert. et omnia alia feuda Lutzonis. Mone IX, 1. S. 58. Wibel 4, 41.",
       "english": "1317: Arnoldus de Rosenberg, Ritter, holds as a Würzburg fief ½ of the village of Büffelskeim with its appurtenances. He receives with the consent of Lutzonis Mönch—Hirslande village with its appurtenances and all other fiefs of Lutzonis. Mone IX, 1, p. 58. Wibel 4, 41.",
       "mention": [
+        {
+          "place": "hirschlanden"
+        },
         {
           "person": "Ludwig Mönch"
         },
@@ -1786,7 +1801,7 @@
           ]
         },
         {
-          "place": "sindolsheim-church"
+          "place": "sindolsheim"
         }
       ],
       "facts": [
@@ -1845,13 +1860,16 @@
           "place": "boffsheim"
         },
         {
+          "place": "brehmen"
+        },
+        {
           "place": "burg-schweinberg"
         },
         {
           "place": "rosenberg-town"
         },
         {
-          "place": "sindolsheim-church"
+          "place": "sindolsheim"
         }
       ],
       "facts": [
@@ -1933,7 +1951,7 @@
           "place": "rosenberg-town"
         },
         {
-          "place": "sindolsheim-church"
+          "place": "sindolsheim"
         },
         {
           "place": "wurzburg"
@@ -2270,7 +2288,7 @@
       "english": "1381, May 25: The Electors Palatine of the Rhine, Ruprecht der Ältere und der Jüngere, acknowledge that their loyal subjects, Eberhard, Ritter, and Arnold, brothers of the von Rosenberg family, have surrendered to them their share, i.e., half of the Boxberg Castle, fortress, and town with its appurtenances, as rightful property, and have received it back as a proper fief. They have also made it an open house for the three Ruprechts. In return, the Electors promise to defend the aforementioned Rosenbergs as they would any of their other vassals, and if anyone were to attack Boxberg Castle, they would faithfully assist, as they would for any other of their own or open castles and houses. Dt. Heidelberg.",
       "mention": [
         {
-          "place": "boxberg"
+          "place": "boxberg-town"
         },
         {
           "place": "rosenberg-town"
@@ -2323,7 +2341,7 @@
       "english": "Arnold, however, sold his share in Boxberg in 1387 to his brother, as he had acquired a share in Schüpf; both brothers had their rights to the court at Boxberg confirmed by Emperor Wenceslaus in 1388 (Stocker, p. 19). The court at Schweigern was granted by King Wenceslaus in 1397, l. c. p. 55.",
       "mention": [
         {
-          "place": "boxberg"
+          "place": "boxberg-town"
         },
         {
           "person": "König Wenceslaus",
@@ -2609,7 +2627,7 @@
       "english": "In July 1415, Count Hans von Wertheim approved the sale by his vassal Arnold von Rosenberg (no longer referred to as \"junior\") of properties in Niccolzhausen to the monastery in Grünau. Mone, D. Rhein XVIII, 323. In 1419, Arnold von Rosenberg, with his wife Christine von Hantschuchsheim, sold properties in Gommersdorf, which had previously belonged to the castle at Boxberg, to Schöntal Abbey for 750 Rhenish florins. In 1436, Arnold sold his quarter share in Boxberg to his cousins Ulrich von Rosenberg and Georg von Rosenberg.",
       "mention": [
         {
-          "place": "boxberg"
+          "place": "boxberg-town"
         },
         {
           "person": "Christiana von Handschuhsheim"
@@ -3031,7 +3049,7 @@
           "place": "rosenberg-town"
         },
         {
-          "place": "sindolsheim-church"
+          "place": "sindolsheim"
         },
         {
           "place": "wurzburg"
@@ -3075,7 +3093,7 @@
           "place": "rosenberg-town"
         },
         {
-          "place": "sindolsheim-church"
+          "place": "sindolsheim"
         }
       ],
       "facts": [
@@ -3302,7 +3320,7 @@
       "english": "Mysteriously, an Eberhard von Rosenberg also reappears in 1452, who, alongside Ulrich, was enfeoffed with ¼ of Boxberg, but sold his ¼ share to Ulrich in the same year with the consent of Sir Thomas von Rosenberg, Ritter, and Georg von Rosenberg (who is Ulrich's brother and co-owner of Boxberg). This Eberhard, who sold his share in Borberg with Thomas's approval, can only be thought of as a member of the Hansian line, perhaps as a brother of Hans V. This line likely came into possession of a share in Boxberg as an inheritance after the death of their cousins Arnold III and Eberhard VI. We have not yet encountered this Eberhard VIII elsewhere, unless he is Eberhard von Rosenberg, Ritter who allegedly, in 1488 with his wife Ursula von Adelsheim, established a Mass in Crailsheim, with the wife also donating an income in Wolmershausen to the St. John's Church in Crailsheim.",
       "mention": [
         {
-          "place": "boxberg"
+          "place": "boxberg-town"
         },
         {
           "person": "Georg von Rosenberg"
@@ -3374,6 +3392,9 @@
       "mention": [
         {
           "place": "adelsheim"
+        },
+        {
+          "place": "hirschlanden"
         }
       ],
       "facts": [
@@ -3467,9 +3488,6 @@
       "english": "Since we have successfully placed all the other Konrad, the brother of Ritter Hans must be the Konrad von Rosenberg who was enfeoffed with the fortress of Bartenstein by the Lords of Hohenlohe in 1421 and 1432, as he had purchased it from Hans von Seldenet der Ältere.",
       "mention": [
         {
-          "place": "bartenstein"
-        },
-        {
           "person": "Hans von Seldeneck",
           "personTitle": [
             "der Ältere"
@@ -3477,6 +3495,9 @@
         },
         {
           "place": "hohenlohe"
+        },
+        {
+          "place": "schloss-bartenstein"
         }
       ],
       "facts": [
@@ -3875,6 +3896,9 @@
         },
         {
           "place": "oberschuepf"
+        },
+        {
+          "place": "sachsenflur"
         }
       ],
       "facts": [
@@ -3975,7 +3999,7 @@
       "english": "Archbishop Adolf of Mainz, Elector Friedrich of the Palatinate, and Bishop Rudolf of Würzburg concluded an agreement on the Monday before St. Anthony's Day in 1470 to use their combined forces (each contributing 200 cavalry and 300 infantry) to first capture the fortified churchyards in Schweigern and Schüpf and then, if no agreement was reached in the meantime, to conquer the castles of Boxberg and Schüpf. This plan was carried out. After a heavy bombardment lasting twelve days, Georg fled from Boxberg with 70 cavalry, and the three allies then took possession and established a castle peace among themselves. The castle in Oberschüpf was destroyed and was not rebuilt.",
       "mention": [
         {
-          "place": "boxberg"
+          "place": "boxberg-town"
         },
         {
           "place": "mainz"
@@ -4037,7 +4061,7 @@
           "person": "Anselm von Rosenberg"
         },
         {
-          "place": "boxberg"
+          "place": "boxberg-town"
         },
         {
           "place": "wurzburg"
@@ -4165,7 +4189,7 @@
           "place": "boffsheim"
         },
         {
-          "place": "boxberg"
+          "place": "boxberg-town"
         },
         {
           "person": "Hans von Rosenberg"
@@ -4281,7 +4305,7 @@
       "english": "Georg I's son, Michael, who was not yet of age in 1459, appears several times in Baldersheim documents, such as in 1479 and 1496; he was also a member of the Society of the Unicorn. In 1481, Michel mortgaged his village of Schweigern, along with the Seehof, for 2000 florins to the Palatinate; 1856, p. 39. In 1484, the three brothers issued a promissory note for 1000 florins at 5%, and Michael exchanged the chapel garden at Boxberg with his brothers for a homestead; Stocker p. 19. On June 8, 1489, Hans Landgraf zu Leuchtenberg enfeoffed Michael von Rosenberg zu Boxberg with the estate of Mepstetten (Impfingen a. T.) and the wine tithe in Marbach, as both had come to him by grace from our dear ancestor, Count Philip of Rhineg; however, it was to remain harmless to us and the Lordship of Grünsfeld. Mone IX, p. 316 f.",
       "mention": [
         {
-          "place": "boxberg"
+          "place": "boxberg-town"
         },
         {
           "person": "Hans",
@@ -4434,7 +4458,7 @@
       "english": "Now we proceed to Michael's sons. As early as 1513, Georg von Rosenberg and Hans von Rosenberg, brothers, and Heinz Rüd von Bödigheim, as curator of their brother Eberhard, had pledged their village of Hohenstat to the Bishop zu Würzburg as a fief, from which in 1513, Georg received one half, and in 1520, Hans received the other half. In 1518, Elector Palatine Friedrich and Margrave Kasimir mediated an agreement for Hans Thomas von Rosenberg and his brothers in the disputes between them and Georg von Rosenberg, along with his brothers and cousins. The former were to reside in Boxberg again as before the expulsion with the town, rents, and appurtenances, as they had been before, and to share a castle peace with the latter. *) This likely refers to the destruction in 1470. Since Arnold did not assist in the reconstruction, it seems the cousins did not want his descendants to rejoin as co-owners.",
       "mention": [
         {
-          "place": "boxberg"
+          "place": "boxberg-town"
         },
         {
           "person": "Hans Rüd von Bödigheim"
@@ -4842,7 +4866,7 @@
       "english": "Albrecht von Rosenberg then declared to the cities of the League on December 21, 1536, that since the Elector Palatine had continually postponed and offered excuses, he was now turning to them again, requesting their assistance in compensating him for his damages, failing which he would take action against them and their allies with fire and plunder. Endless negotiations followed; individual cities, such as Heilbronn, which was closest to and therefore most threatened by Rosenberg, were inclined to make peace with him, at least for their part. However, Albrecht's patience ran out, and as a bold warrior, he took justice into his own hands in the old feudal manner. He ambushed and captured a respected councilor, Hieronymus Baumgärtner, who was returning home from the Reichstag in Speyer in 1544, unconcerned and under the protection of an imperial safe-conduct letter, between Sinsheim and Wimpfen (in a forest near Treschklingen). The captive was moved between various castles and fortresses, as Albrecht intended to force the Nurembergers to assist him in regaining possession of Boxberg and to compensate him for all the lost revenues and so forth.",
       "mention": [
         {
-          "place": "boxberg"
+          "place": "boxberg-town"
         },
         {
           "place": "nuremberg"
@@ -4895,7 +4919,7 @@
       "english": "However, Albrecht had become a very capable officer and had earned the Emperor's favor, particularly during the Schmalkaldic War, while the Elector of the Palatinate had fallen out of favor. As a result, an imperial military force took possession of Boxberg and handed over the town and castle to the plaintiff, Albrecht, in 1547. Albrecht immediately began to rebuild the castle, which had been in ruins since 1523, as attested by a stone inscription in the wall for many years.",
       "mention": [
         {
-          "place": "boxberg"
+          "place": "boxberg-town"
         }
       ],
       "facts": [
@@ -4949,7 +4973,13 @@
       "english": "Emperor Ferdinand himself also took an interest in the entire dispute and in 1553 brought about a settlement with the cities of the former Swabian League in Augsburg, in which these cities paid a little over 41,000 florins for all the damages Albrecht had suffered. However, the lawsuit with the Palatinate continued, and Albrecht was deprived of Boxberg, leading him to build a modern castle—still standing today—in Unterschüpf, and in 1561 he sold his share in Boxberg to the Elector for 2,400 florins and the transfer of the cent to Schillingstadt, Sachsenflur, Epplingen, and Dainbach, which belonged to the Lordship of Schüpf. Albrecht was also enfeoffed with half of Bobstadt.",
       "mention": [
         {
-          "place": "boxberg"
+          "place": "boxberg-town"
+        },
+        {
+          "place": "sachsenflur"
+        },
+        {
+          "place": "schillingstadt"
         }
       ],
       "facts": [
@@ -4993,6 +5023,9 @@
         },
         {
           "place": "oberschuepf"
+        },
+        {
+          "place": "sachsenflur"
         },
         {
           "place": "wurzburg"
@@ -5150,6 +5183,9 @@
         },
         {
           "person": "Eberhard Rüd"
+        },
+        {
+          "place": "sachsenflur"
         }
       ],
       "facts": [
@@ -5157,7 +5193,7 @@
           "person": "Albrecht von Rosenberg",
           "personTitle": [
             "Ritter",
-            "zu Niederschüpf"
+            "zu Unterschüpf"
           ],
           "type": "generic",
           "content": "received a fief letter from Schent Christof von Limburg for the Sachsenflur fief he had bought from Eberhard Rüd.",
@@ -5247,7 +5283,7 @@
       "english": "In 1558, Albrecht requested the evangelical Lutheran preacher and pastor Konrad Hochmuth from the Imperial City of Rothenburg to serve at Boxberg. When he moved to Schüpf, he took this cherished clergyman with him and gradually staffed all his parishes with Lutherans. In contrast, the Palatinate had turned to the Reformed Confession and now appointed Reformed clergy in Boxberg and Schweigern, against which Albrecht directed his subjects to attend his churches; for example, he directed the congregation of Epplingen, previously a filial of Schweigern, to Ußingen. In Schüpf, he established a chaplaincy (diaconate) in 1564 (Wibel I, 413 f.) from the income of the dissolved morning masses and assigned it to Epplingen and Dainbach, under protest from the Palatinate (which in 1681 established its own parish in Dainbach). See Stocker p. 78. In 1562, Albrecht organized a colloquium and examination for his clergy, to which Gallus Hartmann of Dehlingen was invited; Wibel I, 386. III, 183. The entire church administration was to be put in proper order.",
       "mention": [
         {
-          "place": "boxberg"
+          "place": "boxberg-town"
         },
         {
           "place": "oberschuepf"

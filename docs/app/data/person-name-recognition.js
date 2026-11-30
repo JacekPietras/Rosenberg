@@ -92,7 +92,8 @@ function parseTitleGroups(text) {
 // ---------------------------------------------------------------- dictionary
 
 // The canonical form of a place is the first variation of its places.json record.
-const canonicalPlaceName = (place) => place.variations?.[0] ?? place.name;
+const canonicalPlaceName = (place) => place.canonicalName ?? place.variations?.[0] ?? place.name;
+export const GENERIC_BUILDING_NAMES = new Set(['abbey', 'monastery', 'burg', 'old burg', 'schloss', 'wasserschloss', 'kirche', 'evangelische kirche', 'johanniskirche', 'friedhofskapelle']);
 
 const dictionaries = new Map();
 const NO_PLACES = [];
@@ -131,7 +132,9 @@ function buildDictionary(titleText, connectorText, particleText, namesText, byNa
   const birthGroups = parseNameConnectorGroups(connectorText, 'birth-name markers');
   const placeRecords = places.flatMap((place) => {
     const canonical = canonicalPlaceName(place);
-    return (place.variations || [place.name]).filter(Boolean).map((form) => [form, canonical]);
+    return (place.variations || [place.name])
+      .filter((form) => form && !(place.parent && GENERIC_BUILDING_NAMES.has(lower(form))))
+      .map((form) => [form, canonical]);
   });
 
   // Seats (sees, territories, realms) arrive as extra sections of the connector text.
