@@ -23,7 +23,7 @@ Burkhard, Burchard, Burchart, Burkard
 Busso
 Casimir, Kasimir, Kazmirus
 Caspar, Caſpar, Casper, Kaspar
-Christoph, Chriftoph, Christof, Christoff, Christpoh
+Christoph, Chriftoph, Christof, Christoff, Christpoh, Gristoph
 Cornelius, Cornelis
 Derick, Darck
 Diether, Dieter, Dytheri
