@@ -1,9 +1,6 @@
 {
   "date": "1272",
-  "label": [
-    "to review",
-    "Proposed: Czechia"
-  ],
+  "label": "Czechia",
   "confidence": 0.99,
   "research": "The charter identifies brothers Heinrich and Witko, sons of Wok, founder of Hohenfurt, and their mother Hedwig; their inherited Raabs patronage is donated to the abbey. These distinctive relationships and foundation identify the Bohemian Rožmberks; see https://www.deutsche-biographie.de/gnd124910181.html?language=en. Compare 1274.json, which transcribes a closely similar charter with a different year.",
   "transcribed": true,
@@ -15,10 +12,12 @@
       "english": "In the name of the holy and undivided Trinity, amen. Since oblivion is accustomed to erase the memory of things done in time, they must be preserved by the protection of both writing and witnesses. Therefore, let all who see this charter know that we, Heinrich and Witko, brothers von Rosenberg, confess and wish to make known that, with the consent and express will of our beloved mother Lady Hedwig, we have graciously and fully donated and relinquished to the venerable father the abbot of Hohenfurt and the convent of that Cistercian house the right of patronage over the church at Raabs in the diocese of Passau, which belonged to us by true inheritance. Our father, Lord Woko of blessed memory, began and founded the convent in honor of the blessed and glorious Virgin Mary for the salvation of his own soul and those of his ancestors and heirs. Feeling compassion for their need and with pure minds seeking in every way their advancement, we have forever ceded our right, waiving every exception, so that they may have full and free power to appoint to the aforesaid church as we ourselves had. To make this grant firm, we ordered this charter written as clear testimony and strengthened by the protection of our seal, with the witnesses listed below. Witnesses: Werenhard and Heinrich, brothers von Schowenberg; Ulrich von Nouadomo; Hoyer von Klocot; Zewis, Witigo, and Woko, sons of Lord Budewoy von Krummenow; Heinrich and Woko, sons of Lord Witigo von Krummenow; Albert von Porsow and his brother Benysius; Heinrich von Hvritz; Benysius von Horach and his brothers Johannes, Johan, and Bohuzlaus; Zwatemyrus, Ritter, and his brother Predota; Benata, Burggraf, and his brother Ulrich von Wisle; Ozle and his brother Bezpri; Kunas von Strizendorf; and many others. Given and enacted at Rosenberg on 19 March 1272. The seal, damaged and hanging from yellow-and-white silk, is of white wax, as in no. XXII. References: Kurz Ölt. und Alb. II, p. 178, no. 4; Millauer, p. 62, no. 9.",
       "img": [
         {
-          "src": "https://images.monasterium.net/img/collections/UrkCistercienserHoh/00000039.png"
+          "src": "https://images.monasterium.net/img/collections/UrkCistercienserHoh/00000039.png",
+          "deleted": true
         },
         {
-          "src": "https://images.monasterium.net/img/collections/UrkCistercienserHoh/00000040.png"
+          "src": "https://images.monasterium.net/img/collections/UrkCistercienserHoh/00000040.png",
+          "deleted": true
         }
       ]
     }

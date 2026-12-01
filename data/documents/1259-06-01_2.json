@@ -1,9 +1,6 @@
 {
   "date": "1259-06-01",
-  "label": [
-    "to review",
-    "Proposed: Czechia"
-  ],
+  "label": "Czechia",
   "confidence": 0.96,
   "research": "Witigo of Krumau states that Woko, marshal of Bohemia and his paternal cousin, began founding Hohenfurt on their common property; the grant adds Witigo’s inherited forest share. The independently identified Woko von Rosenberg, marshal, appears in 1257-01-10_2.json, and 1279_3.json identifies Woko as founder and father of Heinrich von Rosenberg. This is the South Bohemian family’s foundation and affairs, supporting Czechia; the burgrave of Rosenberg in the witness list alone would not establish family membership.",
   "transcribed": true,
@@ -34,10 +31,13 @@
   ],
   "mention": [
     {
-      "place": "prag"
+      "person": "Budislav de Rosenberg",
+      "personTitle": [
+        "Burggraf"
+      ]
     },
     {
-      "place": "rosenberg-town"
+      "place": "prag"
     }
   ]
 }

@@ -12,16 +12,16 @@
   ],
   "mention": [
     {
-      "place": "berneck"
-    },
-    {
       "person": "Egilolf von Rorschach"
     },
     {
       "person": "Egilolf von Rosenberg"
     },
     {
-      "person": "Rudolf von Rosenberg"
+      "person": "Rudolf von Rosenberg",
+      "personTitle": [
+        "zu Berneck"
+      ]
     }
   ]
 }

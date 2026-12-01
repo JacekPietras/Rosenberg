@@ -19,6 +19,7 @@ Berthold, Bertholt, Bertold, Bertolt, Betzmann
 Bolko
 Boppe, Bopp, Boppo, Poppo
 Brysing, Brising, Brisingk, Brissig, Brysinge, Brysingk, Preising
+Budislav, Budelaus, Budilaus, Budislaus, Budislaw, Budizlaus, Budylaus, Bvdylaus
 Burkhard, Burchard, Burchart, Burkard
 Busso
 Casimir, Kasimir, Kazmirus
@@ -107,7 +108,7 @@ Pankraz
 Pauls, Paul, Paulus
 Peter, Petr, Petrus
 Philipp, Philips
-Raban, Rabanus, Raben, Rafan, Ras, Rasen, Raven, Rhaban, Rhabanus
+Raban, Rabanus, Raben, Rafan, Rafen, Ras, Rasen, Raven, Rhaban, Rhabanus
 Reichard, Reichart, Richard
 Reinbot
 Reinhard, Reinhart
@@ -123,6 +124,7 @@ Siegfried, Seifried, Seivfridt, Seyfried, Sifrid, Sifridt, Sifrit, Syfrit
 Siegmund, Siegemund, Sigismund, Sigmund
 Stephan, Stefan
 Steyn, Stein
+Swicker, Schweiker, Schwicker, Suiger, Swiger, Swigerus, Swigger, Swiggerus
 Thame
 Thomas, Thoma, Thoman
 Tönies
@@ -140,7 +142,7 @@ Wernlein, Wirdlin
 Wilhelm, Vilém, Wilhem
 Wiprecht, Weiprecht, Welprecht, Wibrecht, Wipert, Wipprecht, Wynprecht, Wyprecht
 Wirich, Weirich, Weyreich, Weyrich
-Wok, Bocho, Vok, Witiko, Wocco, Wocho, Wockh, Wokh, Woko
+Wok, Bocho, Vok, Witiko, Wocco, Wocho, Wockh, Wocko, Wokh, Woko
 Wolf, Wolff
 Wolfgang
 Wolfram, Wolframus
@@ -159,7 +161,7 @@ Anna, Anne, Ennel, Ennelin
 Barbara
 Berta, Berchta, Berchte, Bertha, Perch, Perchta
 Brigitta
-Christiana, Christina, Christine
+Christiana, Christina, Christine, Cristin
 Clara, Clare, Klara
 Dorothea
 Ela
