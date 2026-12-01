@@ -1,6 +1,11 @@
 {
   "date": "1566",
-  "label": ["to review", "Proposed: Franken"],
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.98,
+  "research": "The Hohenlohe archival report explicitly describes Albrecht von Rosenberg’s arrest at Augsburg in 1566. LEO-BW identifies the Franconian Albrecht, lord of Schüpf, as arrested at the Augsburg Reichstag in that same year and detained in Vienna (https://www.leo-bw.de/detail/-/Detail/details/PERSON/wlbblb_personen/132268914/Rosenberg%2BAlbrecht%3B%2Bvon). This distinctive incident identifies the family; the report also concerns separate matters.",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein Wa 25 Bü 296",
@@ -24,7 +29,5 @@
     {
       "person": "Albrecht von Rosenberg"
     }
-  ],
-  "research": "The Hohenlohe archival report explicitly describes Albrecht von Rosenberg’s arrest at Augsburg in 1566. LEO-BW identifies the Franconian Albrecht, lord of Schüpf, as arrested at the Augsburg Reichstag in that same year and detained in Vienna (https://www.leo-bw.de/detail/-/Detail/details/PERSON/wlbblb_personen/132268914/Rosenberg%2BAlbrecht%3B%2Bvon). This distinctive incident identifies the family; the report also concerns separate matters.",
-  "confidence": 0.98
+  ]
 }

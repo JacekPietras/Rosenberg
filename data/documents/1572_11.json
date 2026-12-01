@@ -4,6 +4,8 @@
     "to review",
     "Proposed: Franken"
   ],
+  "confidence": 0.91,
+  "research": "The Nuremberg archive describes Zeisolf seeking a copy of Ritter Albrecht von Rosenberg’s settlement with the city council. 1555-09-25_2.json explicitly identifies Albrecht zu Boxberg receiving the council’s share of the settlement payment, and 1555-06-14_2.json documents the Boxberg settlement. The specific parties and settlement support the Franconian house, although the brief 1572 title does not explicitly identify which agreement Zeisolf requested or establish his family.",
   "entries": [
     {
       "source": "StAN, Reichsstadt Nürnberg, E-Laden, Akten 253",
@@ -28,7 +30,5 @@
     {
       "person": "Zaisolph von Rosenberg"
     }
-  ],
-  "confidence": 0.91,
-  "research": "The Nuremberg archive describes Zeisolf seeking a copy of Ritter Albrecht von Rosenberg’s settlement with the city council. 1555-09-25_2.json explicitly identifies Albrecht zu Boxberg receiving the council’s share of the settlement payment, and 1555-06-14_2.json documents the Boxberg settlement. The specific parties and settlement support the Franconian house, although the brief 1572 title does not explicitly identify which agreement Zeisolf requested or establish his family."
+  ]
 }

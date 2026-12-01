@@ -2,7 +2,6 @@
   "date": "1432",
   "label": "Mönch",
   "confidence": 0.99,
-  "research": "The archival abstract names Junker Hans Monch von Rosenberg and Hans Schelm as sealers of sworn testimony on the Breuberg common forest. His explicit Mönch byname identifies that family rather than Franken; 1432_6.json and 1432_7.json name the same two sealers in related testimony. The abstract notes one seal is lost.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 6 Lade VII-VIIIa Nr. 47",
@@ -24,7 +23,10 @@
       "place": "erbach"
     },
     {
-      "place": "rosenberg-town"
+      "person": "Hans Mönch von Rosenberg",
+      "personTitle": [
+        "Edelknecht"
+      ]
     },
     {
       "place": "wertheim-stiftskirche"

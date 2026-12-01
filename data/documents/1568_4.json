@@ -4,6 +4,8 @@
     "to review",
     "Proposed: Franken"
   ],
+  "confidence": 0.99,
+  "research": "The archival abstract directly names Zeisolf von Rosenberg planning a weekly market at Haltenbergstetten. 1559-03-14.json explicitly identifies Zaisolf zu Haltenbergstetten petitioning to confirm the town privileges. The seat and particular municipal rights support the Franconian family.",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein We 10 Bü 2160",
@@ -25,7 +27,5 @@
     {
       "person": "Zaisolph von Rosenberg"
     }
-  ],
-  "confidence": 0.99,
-  "research": "The archival abstract directly names Zeisolf von Rosenberg planning a weekly market at Haltenbergstetten. 1559-03-14.json explicitly identifies Zaisolf zu Haltenbergstetten petitioning to confirm the town privileges. The seat and particular municipal rights support the Franconian family."
+  ]
 }

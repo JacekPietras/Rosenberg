@@ -4,6 +4,8 @@
     "to review",
     "Proposed: Franken"
   ],
+  "confidence": 0.98,
+  "research": "The archival inventory explicitly connects Albrecht von Rosenberg’s claim with the seizure and withholding of Boxberg Castle. The Franconian family account in data/books/ai_2026.json describes Albrecht’s Boxberg claims and the castle’s seizure in 1523; this distinctive estate and transaction support the assignment.",
   "entries": [
     {
       "source": "StAWü, Standbücher 896",
@@ -34,7 +36,5 @@
     {
       "place": "wurzburg"
     }
-  ],
-  "confidence": 0.98,
-  "research": "The archival inventory explicitly connects Albrecht von Rosenberg’s claim with the seizure and withholding of Boxberg Castle. The Franconian family account in data/books/ai_2026.json describes Albrecht’s Boxberg claims and the castle’s seizure in 1523; this distinctive estate and transaction support the assignment."
+  ]
 }

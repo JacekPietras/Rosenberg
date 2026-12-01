@@ -4,6 +4,8 @@
     "to review",
     "Proposed: Rosenbach"
   ],
+  "confidence": 0.9,
+  "research": "The Karlsruhe inventory names Adam Hektor von Rosenbach as guardian of the widowed Beatrix von Schönau née Reischach in the Pfaffwiesen dispute. The Swiss historical dictionary names Beatrix’s son Otto Rudolf von Schönau and his wife Anna Elisabeth, daughter of Adam Hektor (https://hls-dhs-dss.ch/de/articles/019711/2010-09-30/); a published Order archive inventory identifies Adam Hektor and his wife Maria Esther née Schönau as Anna Elisabeth’s parents (https://www.rambow.de/download/Deutsche-Adelsproben-Bd-2.pdf). 1591-11-05_1.json names an Adam Hektor son of Dietrich, and 1601-07-05_2.json documents Adam Hektor and brothers’ Berstadt fief; 1560-11-27.json links Dietrich and Walpurga née Karsbach to Stammheim. The rare full name and Schönau ties support the Rosenbach attribution, although identification of the guardian with the Berstadt heir remains an inference. The separate territorial name Rosenegg does not itself establish a Rosenegg-family interest.",
   "entries": [
     {
       "source": "Generallandesarchiv Karlsruhe 72 Nr. 8844",
@@ -22,7 +24,5 @@
     {
       "place": "schonau"
     }
-  ],
-  "confidence": 0.9,
-  "research": "The Karlsruhe inventory names Adam Hektor von Rosenbach as guardian of the widowed Beatrix von Schönau née Reischach in the Pfaffwiesen dispute. The Swiss historical dictionary names Beatrix’s son Otto Rudolf von Schönau and his wife Anna Elisabeth, daughter of Adam Hektor (https://hls-dhs-dss.ch/de/articles/019711/2010-09-30/); a published Order archive inventory identifies Adam Hektor and his wife Maria Esther née Schönau as Anna Elisabeth’s parents (https://www.rambow.de/download/Deutsche-Adelsproben-Bd-2.pdf). 1591-11-05_1.json names an Adam Hektor son of Dietrich, and 1601-07-05_2.json documents Adam Hektor and brothers’ Berstadt fief; 1560-11-27.json links Dietrich and Walpurga née Karsbach to Stammheim. The rare full name and Schönau ties support the Rosenbach attribution, although identification of the guardian with the Berstadt heir remains an inference. The separate territorial name Rosenegg does not itself establish a Rosenegg-family interest."
+  ]
 }

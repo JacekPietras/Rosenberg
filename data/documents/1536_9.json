@@ -4,6 +4,8 @@
     "to review",
     "Proposed: Franken"
   ],
+  "confidence": 0.94,
+  "research": "The archive describes Albrecht von Rosenberg negotiating with the former Swabian League estates over claims from the Rosenberg feud. The imperial archive describes Albrecht’s and his relatives’ claim for the restoration of Boxberg in that feud (https://www.archivinformationssystem.at/detail.aspx?ID=4303968); 1536_15.json identifies the related destruction of Hans Thomas’s Boxberg. The specific opponent and feud favor the Franken family.",
   "entries": [
     {
       "source": "StABa, Hochstift Bamberg, Archiv 863",
@@ -22,7 +24,5 @@
     {
       "place": "rosenberg-town"
     }
-  ],
-  "confidence": 0.94,
-  "research": "The archive describes Albrecht von Rosenberg negotiating with the former Swabian League estates over claims from the Rosenberg feud. The imperial archive describes Albrecht’s and his relatives’ claim for the restoration of Boxberg in that feud (https://www.archivinformationssystem.at/detail.aspx?ID=4303968); 1536_15.json identifies the related destruction of Hans Thomas’s Boxberg. The specific opponent and feud favor the Franken family."
+  ]
 }

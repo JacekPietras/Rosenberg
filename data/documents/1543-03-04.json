@@ -4,6 +4,8 @@
     "to review",
     "Proposed: Franken"
   ],
+  "confidence": 0.99,
+  "research": "The Würzburg archival abstract explicitly names Georg von Rosenberg and his wife Margareta Zobel in a marriage settlement secured on one quarter of Boxberg Castle. The distinctive Boxberg holding is documented for the Franconian family in data/books/ai_2026.json; 1518-10-14_1.json also identifies Georg zu Boxberg and Schweigern. The relationship and estate support Franken.",
   "entries": [
     {
       "source": "StAWü, Adelsarchiv Freiherren Zobel von Giebelstadt A 76",
@@ -22,7 +24,5 @@
     {
       "person": "Georg von Rosenberg"
     }
-  ],
-  "confidence": 0.99,
-  "research": "The Würzburg archival abstract explicitly names Georg von Rosenberg and his wife Margareta Zobel in a marriage settlement secured on one quarter of Boxberg Castle. The distinctive Boxberg holding is documented for the Franconian family in data/books/ai_2026.json; 1518-10-14_1.json also identifies Georg zu Boxberg and Schweigern. The relationship and estate support Franken."
+  ]
 }

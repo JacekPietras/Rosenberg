@@ -1,7 +1,11 @@
 {
   "date": "1559",
-  "label": ["to review", "Proposed: Franken"],
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "confidence": 0.88,
+  "research": "The inventory describes Albrecht von Rosenberg mediating a 1563 agreement with Eberhard von Stetten concerning the Kocherstetten high court. The Bavarian imperial-court inventory describes Eberhard von Stetten zu Kocherstetten as heir of the Franconian Albrecht von Rosenberg in a 1578 estate transaction (https://www.gda.bayern.de/fileadmin/user_upload/PDFs_fuer_Publikationen/Archivinventare/50-07-D-RKG-Inventar_Online-Druckfassung.pdf). The unusual matching combination of Albrecht, Eberhard and Kocherstetten supports Franken, although the inventory does not expressly identify the 1563 mediator with the later deceased estate owner; other court files concern Stetten and Hohenlohe.",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein La 30 Bü 2058",
@@ -29,6 +33,5 @@
     {
       "place": "wurzburg"
     }
-  ],
-  "research": "The inventory describes Albrecht von Rosenberg mediating a 1563 agreement with Eberhard von Stetten concerning the Kocherstetten high court. The Bavarian imperial-court inventory describes Eberhard von Stetten zu Kocherstetten as heir of the Franconian Albrecht von Rosenberg in a 1578 estate transaction (https://www.gda.bayern.de/fileadmin/user_upload/PDFs_fuer_Publikationen/Archivinventare/50-07-D-RKG-Inventar_Online-Druckfassung.pdf). The unusual matching combination of Albrecht, Eberhard and Kocherstetten supports Franken, although the inventory does not expressly identify the 1563 mediator with the later deceased estate owner; other court files concern Stetten and Hohenlohe."
+  ]
 }

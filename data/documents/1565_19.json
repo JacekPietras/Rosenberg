@@ -4,6 +4,8 @@
     "to review",
     "Proposed: Franken"
   ],
+  "confidence": 0.99,
+  "research": "The Mainz archival abstract identifies Albrecht von Rosenberg in an agreement over jurisdiction, homage and taxes in the Schüpfergrund and villages belonging to Oberschüpf Castle. The distinctive castle and family fief are documented in data/books/ai_2026.json and 1563-11-24.json identifies Albrecht zu Schüpf. The specific Rosenberg rights support Franken.",
   "entries": [
     {
       "source": "StAWü, Mainzer Regierungsarchiv Ritterschaft 572/2103",
@@ -31,7 +33,5 @@
     {
       "place": "rosenberg-town"
     }
-  ],
-  "confidence": 0.99,
-  "research": "The Mainz archival abstract identifies Albrecht von Rosenberg in an agreement over jurisdiction, homage and taxes in the Schüpfergrund and villages belonging to Oberschüpf Castle. The distinctive castle and family fief are documented in data/books/ai_2026.json and 1563-11-24.json identifies Albrecht zu Schüpf. The specific Rosenberg rights support Franken."
+  ]
 }

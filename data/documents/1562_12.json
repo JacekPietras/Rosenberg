@@ -4,6 +4,8 @@
     "to review",
     "Proposed: Franken"
   ],
+  "confidence": 0.98,
+  "research": "The archival description identifies Zaisolf von Rosenberg and Veit von Lichtenstein in disputes over 4,000 florins and the Ippesheim–Gnötzheim boundary. 1562_15.json identifies the 4,000-florin claimants as Zeisolf zu Haltenbergstetten versus Veit and Eva née Hutten; 1562_11.json identifies the same office and parties in the boundary dispute. These two distinctive matched cases support Franken.",
   "entries": [
     {
       "source": "StAWü, Gräflich Ortenburg´sches Schloßarchiv Birkenfeld Akten 3250",
@@ -25,7 +27,5 @@
     {
       "person": "Zaisolph von Rosenberg"
     }
-  ],
-  "confidence": 0.98,
-  "research": "The archival description identifies Zaisolf von Rosenberg and Veit von Lichtenstein in disputes over 4,000 florins and the Ippesheim–Gnötzheim boundary. 1562_15.json identifies the 4,000-florin claimants as Zeisolf zu Haltenbergstetten versus Veit and Eva née Hutten; 1562_11.json identifies the same office and parties in the boundary dispute. These two distinctive matched cases support Franken."
+  ]
 }

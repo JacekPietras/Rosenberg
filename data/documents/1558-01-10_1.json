@@ -4,6 +4,8 @@
     "to review",
     "Proposed: Franken"
   ],
+  "confidence": 0.96,
+  "research": "The acknowledgment by Philipp Jacob expressly refers to the fief in no. 2; 1408-06-21.json is G-Rep. 2a Rosenberg C 2 and identifies the fief as a share of Hirschlanden. 1553-04-25.json records the same holder and cross-reference; a scholarly family study identifies Philipp Jakob zu Rosenberg with Hirschlanden (https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/13009/file/BLB_Neumaier_Bauland.pdf). The specific fief supports Franken.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 2a Rosenberg C 20",
@@ -30,7 +32,5 @@
     {
       "place": "wertheim-stiftskirche"
     }
-  ],
-  "confidence": 0.96,
-  "research": "The acknowledgment by Philipp Jacob expressly refers to the fief in no. 2; 1408-06-21.json is G-Rep. 2a Rosenberg C 2 and identifies the fief as a share of Hirschlanden. 1553-04-25.json records the same holder and cross-reference; a scholarly family study identifies Philipp Jakob zu Rosenberg with Hirschlanden (https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/13009/file/BLB_Neumaier_Bauland.pdf). The specific fief supports Franken."
+  ]
 }

@@ -4,6 +4,8 @@
     "to review",
     "Proposed: Franken"
   ],
+  "confidence": 0.96,
+  "research": "The archive describes Ritter Albrecht’s complaint over the Schweigern parish fief and a Dörntal–Hohenstadt grazing dispute. 1553_12.json documents his correspondence about Dörntal and nearby Sachsenflur and Unterschüpf rights, and 1570-12-22.json records his Schweigern and Schüpf fiefs. The matching person and combination of specific rights support Franken; the precise relation of the two disputes remains inferred.",
   "entries": [
     {
       "source": "StAWü, Mainzer Regierungsarchiv Ritterschaft 565/1870",
@@ -37,7 +39,5 @@
     {
       "place": "schweigern"
     }
-  ],
-  "confidence": 0.96,
-  "research": "The archive describes Ritter Albrecht’s complaint over the Schweigern parish fief and a Dörntal–Hohenstadt grazing dispute. 1553_12.json documents his correspondence about Dörntal and nearby Sachsenflur and Unterschüpf rights, and 1570-12-22.json records his Schweigern and Schüpf fiefs. The matching person and combination of specific rights support Franken; the precise relation of the two disputes remains inferred."
+  ]
 }

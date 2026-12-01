@@ -18,7 +18,7 @@ Bernhard
 Berthold, Bertholt, Bertold, Bertolt, Betzmann
 Bolko
 Boppe, Bopp, Boppo, Poppo
-Brysing, Brising, Brisingk, Brissig, Brysingk, Preising, Brysinge
+Brysing, Brising, Brisingk, Brissig, Brysinge, Brysingk, Preising
 Burkhard, Burchard, Burchart, Burkard
 Busso
 Casimir, Kasimir, Kazmirus
@@ -89,7 +89,7 @@ Leonhard, Lenhart, Leonardus, Leonhardus, Leonhart, Lienhard, Lienhart, Linhard,
 Leopold, Lupold, Luppold
 Lionhart
 Lorenz, Lorentz
-Ludwig, Lucz, Ludewig, Ludovicus, Luitz, Lutz, Lutze, Lutzo, Lutzonis, Luz, Lotz
+Ludwig, Lotz, Lucz, Ludewig, Ludovicus, Luitz, Lutz, Lutze, Lutzo, Lutzonis, Luz
 Manegold
 Mangold
 Marcus, Marx

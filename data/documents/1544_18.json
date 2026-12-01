@@ -4,6 +4,8 @@
     "to review",
     "Proposed: Franken"
   ],
+  "confidence": 0.98,
+  "research": "The archival contents list specifies Albrecht von Rosenberg’s rights and disputes at Ober- and Unterschüpf, Sachsenflur and Schweigern, and his transaction with his cousin Eberhard Rüdt. The combination of Schüpfergrund estates matches the Franconian family holdings in data/books/ai_2026.json; 1561-02-27.json explicitly names Albrecht zu Boxberg and rights at Kupprichhausen. The collection contains additional documents concerning other parties.",
   "entries": [
     {
       "source": "StAWü, Mainzer Regierungsarchiv Ritterschaft 572/2101",
@@ -61,7 +63,5 @@
     {
       "place": "unterschuepf"
     }
-  ],
-  "confidence": 0.98,
-  "research": "The archival contents list specifies Albrecht von Rosenberg’s rights and disputes at Ober- and Unterschüpf, Sachsenflur and Schweigern, and his transaction with his cousin Eberhard Rüdt. The combination of Schüpfergrund estates matches the Franconian family holdings in data/books/ai_2026.json; 1561-02-27.json explicitly names Albrecht zu Boxberg and rights at Kupprichhausen. The collection contains additional documents concerning other parties."
+  ]
 }

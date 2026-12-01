@@ -4,6 +4,8 @@
     "to review",
     "Proposed: Franken"
   ],
+  "confidence": 0.95,
+  "research": "The Wertheim inventory explicitly refers to the male and castle fief in no. 5. The corresponding 1452-03-21.json, G-Rep. 2a Rosenberg C 5, describes half Hirschlanden and Wertheim castle service as the fief; the scholarly family study identifies Hans Cargus/Carius and Philipp Jakob von Rosenberg with Hirschlanden and Rosenberg (https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/13009/file/BLB_Neumaier_Bauland.pdf). The specific cross-reference supports Franken despite the abstract’s unusual name spelling.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 2a Rosenberg C 18",
@@ -24,7 +26,5 @@
     {
       "place": "rosenberg-town"
     }
-  ],
-  "confidence": 0.95,
-  "research": "The Wertheim inventory explicitly refers to the male and castle fief in no. 5. The corresponding 1452-03-21.json, G-Rep. 2a Rosenberg C 5, describes half Hirschlanden and Wertheim castle service as the fief; the scholarly family study identifies Hans Cargus/Carius and Philipp Jakob von Rosenberg with Hirschlanden and Rosenberg (https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/13009/file/BLB_Neumaier_Bauland.pdf). The specific cross-reference supports Franken despite the abstract’s unusual name spelling."
+  ]
 }

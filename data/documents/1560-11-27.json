@@ -1,6 +1,11 @@
 {
   "date": "1560-11-27",
-  "label": ["to review", "Proposed: Rosenbach"],
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.98,
+  "research": "The German archival description identifies Dietrich von Rosenbach, son of Konrad and Anna née Büches, marrying Walpurga von Karsbach, with rights and a widow’s house at Stammheim. 1547-06-05.json identifies those parents at Lindheim; the project family account identifies Lindheim and Stammheim with the Breuberg/Franconian Rosenbach house. The unusual parental pair and specific properties support the classification. English renders the surname as Rosenberg, contrary to the German catalogue.",
   "entries": [
     {
       "source": "HStAD, A 3, 349/1",
@@ -41,7 +46,4 @@
       "place": "rosenberg-town"
     }
   ]
-,
-  "research": "The German archival description identifies Dietrich von Rosenbach, son of Konrad and Anna née Büches, marrying Walpurga von Karsbach, with rights and a widow’s house at Stammheim. 1547-06-05.json identifies those parents at Lindheim; the project family account identifies Lindheim and Stammheim with the Breuberg/Franconian Rosenbach house. The unusual parental pair and specific properties support the classification. English renders the surname as Rosenberg, contrary to the German catalogue.",
-  "confidence": 0.98
 }

@@ -4,6 +4,8 @@
     "to review",
     "Proposed: Franken"
   ],
+  "confidence": 0.98,
+  "research": "The archive describes a request by the lord von Rosenberg zu Haltenbergstetten concerning serf dues of Schrozberg subjects. The specific named seat identifies the Franconian family; 1570_3.json describes a contemporary dispute involving Zaisolf and Schrozberg jurisdiction, but the present inventory does not name him.",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein Oe 97 Bü 44",
@@ -19,7 +21,5 @@
     {
       "place": "rosenberg-town"
     }
-  ],
-  "confidence": 0.98,
-  "research": "The archive describes a request by the lord von Rosenberg zu Haltenbergstetten concerning serf dues of Schrozberg subjects. The specific named seat identifies the Franconian family; 1570_3.json describes a contemporary dispute involving Zaisolf and Schrozberg jurisdiction, but the present inventory does not name him."
+  ]
 }

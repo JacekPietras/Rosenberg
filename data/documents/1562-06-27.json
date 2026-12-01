@@ -4,6 +4,8 @@
     "to review",
     "Proposed: Franken"
   ],
+  "confidence": 0.95,
+  "research": "The archive names Albrecht von Rosenberg with Neidlingen. 1555-11-21.json explicitly names Albrecht von Rosenberg zu Boxberg with that same holding, and 1553_4.json names Albrecht in connection with Neidlingen tithes. The matching specific property, name and chronology favor Franken, although this brief entry omits his seat.",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein GA 20 U 1658",
@@ -16,7 +18,5 @@
     {
       "person": "Albrecht von Rosenberg"
     }
-  ],
-  "confidence": 0.95,
-  "research": "The archive names Albrecht von Rosenberg with Neidlingen. 1555-11-21.json explicitly names Albrecht von Rosenberg zu Boxberg with that same holding, and 1553_4.json names Albrecht in connection with Neidlingen tithes. The matching specific property, name and chronology favor Franken, although this brief entry omits his seat."
+  ]
 }

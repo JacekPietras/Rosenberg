@@ -4,6 +4,8 @@
     "to review",
     "Proposed: Franken"
   ],
+  "confidence": 0.98,
+  "research": "The archival abstract states that Hans acquired Unterschüpf Castle from his brother Georg and his late brother’s son Albrecht. Unterschüpf is a documented Franconian Rosenberg estate in data/books/ai_2026.json; the named family transaction supports this attribution.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 2a Rosenberg A 8",
@@ -33,7 +35,5 @@
     {
       "place": "unterschuepf"
     }
-  ],
-  "confidence": 0.98,
-  "research": "The archival abstract states that Hans acquired Unterschüpf Castle from his brother Georg and his late brother’s son Albrecht. Unterschüpf is a documented Franconian Rosenberg estate in data/books/ai_2026.json; the named family transaction supports this attribution."
+  ]
 }

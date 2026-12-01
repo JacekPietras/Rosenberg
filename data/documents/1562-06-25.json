@@ -4,6 +4,8 @@
     "to review",
     "Proposed: Franken"
   ],
+  "confidence": 0.98,
+  "research": "The archival regest explicitly identifies arbitrator Ritter Albrecht von Rosenberg zu Oberschüpf. The Franconian family account in data/books/ai_2026.json identifies Albrecht with the Schüpf/Boxberg branch, and 1551-08-01.json directly names him zu Schüpf. This distinctive seat supports Franken; the matter concerns a separate Woellwarth dispute.",
   "entries": [
     {
       "source": "Staatsarchiv Ludwigsburg PL 9/2 U 337",
@@ -42,7 +44,5 @@
     {
       "place": "unterbalbach"
     }
-  ],
-  "confidence": 0.98,
-  "research": "The archival regest explicitly identifies arbitrator Ritter Albrecht von Rosenberg zu Oberschüpf. The Franconian family account in data/books/ai_2026.json identifies Albrecht with the Schüpf/Boxberg branch, and 1551-08-01.json directly names him zu Schüpf. This distinctive seat supports Franken; the matter concerns a separate Woellwarth dispute."
+  ]
 }

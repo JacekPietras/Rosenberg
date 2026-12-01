@@ -1,6 +1,11 @@
 {
   "date": "1577-1629",
-  "label": ["to review", "Proposed: Franken"],
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.99,
+  "research": "The Würzburg fief-court inventory describes arrangements among the heirs of Albrecht von Rosenberg and material on the Schüpfergrund, including Unterschüpf. 1563-11-24.json explicitly names Albrecht zu Schüpf; the distinctive family estate and inheritance support Franken. The collection includes other Schüpfergrund material whose parties may differ.",
   "entries": [
     {
       "source": "StAWü, Lehensachen 7243",
@@ -22,7 +27,5 @@
     {
       "place": "wurzburg"
     }
-  ],
-  "research": "The Würzburg fief-court inventory describes arrangements among the heirs of Albrecht von Rosenberg and material on the Schüpfergrund, including Unterschüpf. 1563-11-24.json explicitly names Albrecht zu Schüpf; the distinctive family estate and inheritance support Franken. The collection includes other Schüpfergrund material whose parties may differ.",
-  "confidence": 0.99
+  ]
 }

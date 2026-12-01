@@ -4,6 +4,8 @@
     "to review",
     "Proposed: Franken"
   ],
+  "confidence": 0.92,
+  "research": "The Nuremberg archive title names Albrecht von Rosenberg’s instrument of renunciation against the Swabian League estates in 1555. The same parties’ settlement over Boxberg is specifically documented in 1555-06-14_2.json, and 1555-09-25_2.json records the Nuremberg share of the settlement payment to Albrecht zu Boxberg. The matching parties, date and settlement context make the connection likely, although the renunciation title does not itself specify the estate.",
   "entries": [
     {
       "source": "StAN, Reichsstadt Nürnberg, Ratskanzlei, A-Laden, Akten 132/24",
@@ -19,7 +21,5 @@
     {
       "person": "Albrecht von Rosenberg"
     }
-  ],
-  "confidence": 0.92,
-  "research": "The Nuremberg archive title names Albrecht von Rosenberg’s instrument of renunciation against the Swabian League estates in 1555. The same parties’ settlement over Boxberg is specifically documented in 1555-06-14_2.json, and 1555-09-25_2.json records the Nuremberg share of the settlement payment to Albrecht zu Boxberg. The matching parties, date and settlement context make the connection likely, although the renunciation title does not itself specify the estate."
+  ]
 }

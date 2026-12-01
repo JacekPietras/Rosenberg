@@ -4,6 +4,8 @@
     "to review",
     "Proposed: Franken"
   ],
+  "confidence": 0.97,
+  "research": "The Wertheim inventory describes Urfehde letters given to lords von Rosenberg by their subjects in Uiffingen, Oberschüpf and Bofsheim. Oberschüpf and Bofsheim are Franconian family holdings in data/books/ai_2026.json; 1553_12.json records Albrecht’s rights at Unterschüpf and 1563-11-24.json identifies him as lord zu Schüpf. The combination of named subjects and distinctive estate group supports Franken, although the individual letters are not summarized separately.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim R-H 11 Nr. 66",
@@ -25,7 +27,5 @@
     {
       "place": "uiffingen"
     }
-  ],
-  "confidence": 0.97,
-  "research": "The Wertheim inventory describes Urfehde letters given to lords von Rosenberg by their subjects in Uiffingen, Oberschüpf and Bofsheim. Oberschüpf and Bofsheim are Franconian family holdings in data/books/ai_2026.json; 1553_12.json records Albrecht’s rights at Unterschüpf and 1563-11-24.json identifies him as lord zu Schüpf. The combination of named subjects and distinctive estate group supports Franken, although the individual letters are not summarized separately."
+  ]
 }

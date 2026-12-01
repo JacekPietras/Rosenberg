@@ -4,6 +4,8 @@
     "to review",
     "Proposed: Rosenbach"
   ],
+  "confidence": 0.9,
+  "research": "The German archival regest names Dietrich von Rosenbach as recipient of 16 gulden and 8 turnos annual castle fief from Orb; the English renders the name Rosenberg. 1591-11-05_2.json grants the same valued Orb fief to the late Dietrich von Rosenbach’s sons Adam Hektor, Konrad and Dietrich, and 1601-07-05_2.json names those three brothers holding Berstadt’s Steinhaus. 1570-12-01_3.json identifies Dietz and wife Walpurgis née Karsbach at the Berstadt house, matching the Stammheim family in 1560-11-27.json. These distinctive fief and family links support Rosenbach; continuity of the Orb fief is inferred.",
   "entries": [
     {
       "source": "HStAD, B 8, 9/208",
@@ -22,7 +24,5 @@
     {
       "place": "rosenberg-town"
     }
-  ],
-  "confidence": 0.9,
-  "research": "The German archival regest names Dietrich von Rosenbach as recipient of 16 gulden and 8 turnos annual castle fief from Orb; the English renders the name Rosenberg. 1591-11-05_2.json grants the same valued Orb fief to the late Dietrich von Rosenbach’s sons Adam Hektor, Konrad and Dietrich, and 1601-07-05_2.json names those three brothers holding Berstadt’s Steinhaus. 1570-12-01_3.json identifies Dietz and wife Walpurgis née Karsbach at the Berstadt house, matching the Stammheim family in 1560-11-27.json. These distinctive fief and family links support Rosenbach; continuity of the Orb fief is inferred."
+  ]
 }

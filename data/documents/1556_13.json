@@ -1,7 +1,11 @@
 {
   "date": "1556-1567",
-  "label": ["to review", "Proposed: Franken"],
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "confidence": 0.95,
+  "research": "The archive names Ursula von Rosenberg née Auerbach as creditor in receipts dated 1556–1567, alongside other separately named creditors. A 1560 Schwäbisch Gmünd archival finding aid identifies Ursula von Rosenberg née Auerbach as the widow of Lorenz von Rosenberg zu Rosenberg (https://ostalbum.hypotheses.org/files/2020/12/Schwaebisch-Gmuend-StadtA-Findbuch-A_02_10.pdf, Bü 147); the Crailsheim historical study associates Lorenz zu Gnötzheim and his wife Ursula von Auerbach with the Franconian family (https://crailsheimer-historischer-verein.de/workspace/media/documents/wollm11_zz3_www-5bca5f1ab910d.pdf, table 65). Her distinctive maiden and married names and close date support identification, though the Leuchtenberg inventory does not state her husband.",
   "entries": [
     {
       "source": "StAAm, Landgrafschaft Leuchtenberg, Kanzlei Amtsbücher und Akten 1223",
@@ -17,6 +21,5 @@
     {
       "person": "Ursula von Rosenberg"
     }
-  ],
-  "research": "The archive names Ursula von Rosenberg née Auerbach as creditor in receipts dated 1556–1567, alongside other separately named creditors. A 1560 Schwäbisch Gmünd archival finding aid identifies Ursula von Rosenberg née Auerbach as the widow of Lorenz von Rosenberg zu Rosenberg (https://ostalbum.hypotheses.org/files/2020/12/Schwaebisch-Gmuend-StadtA-Findbuch-A_02_10.pdf, Bü 147); the Crailsheim historical study associates Lorenz zu Gnötzheim and his wife Ursula von Auerbach with the Franconian family (https://crailsheimer-historischer-verein.de/workspace/media/documents/wollm11_zz3_www-5bca5f1ab910d.pdf, table 65). Her distinctive maiden and married names and close date support identification, though the Leuchtenberg inventory does not state her husband."
+  ]
 }

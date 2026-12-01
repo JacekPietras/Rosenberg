@@ -4,6 +4,8 @@
     "to review",
     "Proposed: Franken"
   ],
+  "confidence": 0.92,
+  "research": "The archival abstract identifies Wolfgang von Rosenberg as Hauskomtur at Mergentheim; the same distinctive office appears in 1527-09-16.json. The project family account (data/books/ai_2026.json) identifies the Mergentheim Hauskomtur Wolfgang with the Franconian family. Lorenz is an arbitrator, but his name and regional context alone do not prove his identity.",
   "entries": [
     {
       "source": "Staatsarchiv Ludwigsburg JL 425 Bd 20 Qu. 65",
@@ -64,7 +66,5 @@
     {
       "person": "Wolfgang von Rosenberg"
     }
-  ],
-  "confidence": 0.92,
-  "research": "The archival abstract identifies Wolfgang von Rosenberg as Hauskomtur at Mergentheim; the same distinctive office appears in 1527-09-16.json. The project family account (data/books/ai_2026.json) identifies the Mergentheim Hauskomtur Wolfgang with the Franconian family. Lorenz is an arbitrator, but his name and regional context alone do not prove his identity."
+  ]
 }

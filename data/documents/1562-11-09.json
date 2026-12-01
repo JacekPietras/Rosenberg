@@ -4,6 +4,8 @@
     "to review",
     "Proposed: Franken"
   ],
+  "confidence": 0.99,
+  "research": "The imperial grant names Albrecht von Rosenberg and expressly concerns his market town Unterschüpf. Unterschüpf is a documented Franconian Rosenberg estate in data/books/ai_2026.json and 1551-08-01.json identifies Albrecht zu Schüpf. The distinctive estate supports the assignment.",
   "entries": [
     {
       "source": "Generallandesarchiv Karlsruhe 43 Nr. 5037",
@@ -33,7 +35,5 @@
     {
       "place": "unterschuepf"
     }
-  ],
-  "confidence": 0.99,
-  "research": "The imperial grant names Albrecht von Rosenberg and expressly concerns his market town Unterschüpf. Unterschüpf is a documented Franconian Rosenberg estate in data/books/ai_2026.json and 1551-08-01.json identifies Albrecht zu Schüpf. The distinctive estate supports the assignment."
+  ]
 }

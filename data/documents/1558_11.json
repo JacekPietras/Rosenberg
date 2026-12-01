@@ -4,6 +4,8 @@
     "to review",
     "Proposed: Franken"
   ],
+  "confidence": 0.99,
+  "research": "The archive directly describes Albrecht von Rosenberg and the dispute over the lordship of Boxberg, a distinctive Franconian family holding in data/books/ai_2026.json. The specific estate and case support Franken.",
   "entries": [
     {
       "source": "Hauptstaatsarchiv Stuttgart A 71 Bü 965",
@@ -42,7 +44,5 @@
     {
       "place": "boxberg-town"
     }
-  ],
-  "confidence": 0.99,
-  "research": "The archive directly describes Albrecht von Rosenberg and the dispute over the lordship of Boxberg, a distinctive Franconian family holding in data/books/ai_2026.json. The specific estate and case support Franken."
+  ]
 }

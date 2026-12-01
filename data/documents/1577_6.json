@@ -1,6 +1,11 @@
 {
   "date": "1577",
-  "label": ["to review", "Proposed: Czechia"],
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "The Stuttgart inventory describes Wilhelm von Rosenberg marrying Anna Marie, sister of Margrave Philipp II of Baden-Baden; the precise wedding venue is queried in the catalogue. The biographical account identifies the Czech Rosenberg Wilhelm’s third wife Maria Anna of Baden (https://de.wikisource.org/wiki/BLK%C3%96%3ARosenberg%2C_Wilhelm_von), while the related marriage contract 1577-09-23.json names the couple. The distinctive bride and date identify the Czechia family.",
   "entries": [
     {
       "source": "Hauptstaatsarchiv Stuttgart A 71 Bü 1250",
@@ -72,7 +77,5 @@
     {
       "person": "Wilhelm von Rosenberg"
     }
-  ],
-  "research": "The Stuttgart inventory describes Wilhelm von Rosenberg marrying Anna Marie, sister of Margrave Philipp II of Baden-Baden; the precise wedding venue is queried in the catalogue. The biographical account identifies the Czech Rosenberg Wilhelm’s third wife Maria Anna of Baden (https://de.wikisource.org/wiki/BLK%C3%96%3ARosenberg%2C_Wilhelm_von), while the related marriage contract 1577-09-23.json names the couple. The distinctive bride and date identify the Czechia family.",
-  "confidence": 0.99
+  ]
 }

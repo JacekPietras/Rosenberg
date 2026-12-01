@@ -1,6 +1,11 @@
 {
   "date": "1563",
-  "label": ["to review", "Proposed: Franken"],
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.98,
+  "research": "The archival inventory describes Albrecht von Rosenberg’s application to receive the patronages of Oberbalbach and Edelfingen in exchange for his allodial lands. The 1563-11-24.json charter identifies Albrecht zu Schüpf with those same parishes and Edelfingen properties. The matching holder and distinctive rights strongly support Franken.",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein Ba 30 Bü 223",
@@ -22,7 +27,5 @@
     {
       "place": "rosenberg-town"
     }
-  ],
-  "research": "The archival inventory describes Albrecht von Rosenberg’s application to receive the patronages of Oberbalbach and Edelfingen in exchange for his allodial lands. The 1563-11-24.json charter identifies Albrecht zu Schüpf with those same parishes and Edelfingen properties. The matching holder and distinctive rights strongly support Franken.",
-  "confidence": 0.98
+  ]
 }

@@ -1,7 +1,11 @@
 {
   "date": "1556",
-  "label": ["to review", "Proposed: Franken"],
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "confidence": 0.99,
+  "research": "The archive explicitly describes correspondence about Ritter Albrecht von Rosenberg’s dispute over Boxberg. The specific lordship and claim match the Franconian family’s Boxberg possessions described in data/books/ai_2026.json and the contemporary negotiation in 1556_10.json.",
   "entries": [
     {
       "source": "Hauptstaatsarchiv Stuttgart A 71 Bü 776",
@@ -43,6 +47,5 @@
     {
       "place": "boxberg-town"
     }
-  ],
-  "research": "The archive explicitly describes correspondence about Ritter Albrecht von Rosenberg’s dispute over Boxberg. The specific lordship and claim match the Franconian family’s Boxberg possessions described in data/books/ai_2026.json and the contemporary negotiation in 1556_10.json."
+  ]
 }

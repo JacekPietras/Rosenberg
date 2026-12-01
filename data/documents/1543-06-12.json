@@ -4,6 +4,8 @@
     "to review",
     "Proposed: Franken"
   ],
+  "confidence": 0.9,
+  "research": "The Wertheim regest records Bronnbach appealing against Hans von Rosenberg’s fief heirs over the Kupprichhausen Marian chapel. 1543-05-25.json and 1543_7.json concern the same chapel dispute; 1544_18.json inventories a 1543 report on thirds of Kupprichhausen and Schüpf held by Albrecht von Rosenberg and others, and 1561-02-27.json identifies Albrecht zu Boxberg acquiring rights there. The specific chapel dispute and contemporary family stake favor Franken; Hans’s identity and the precise continuity of the rights remain inferred.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim R-US 1543 Juni 12",
@@ -39,7 +41,5 @@
     {
       "place": "wurzburg"
     }
-  ],
-  "confidence": 0.9,
-  "research": "The Wertheim regest records Bronnbach appealing against Hans von Rosenberg’s fief heirs over the Kupprichhausen Marian chapel. 1543-05-25.json and 1543_7.json concern the same chapel dispute; 1544_18.json inventories a 1543 report on thirds of Kupprichhausen and Schüpf held by Albrecht von Rosenberg and others, and 1561-02-27.json identifies Albrecht zu Boxberg acquiring rights there. The specific chapel dispute and contemporary family stake favor Franken; Hans’s identity and the precise continuity of the rights remain inferred."
+  ]
 }

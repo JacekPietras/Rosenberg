@@ -2,7 +2,6 @@
   "date": "1391-04-28",
   "label": "Mönch",
   "confidence": 0.99,
-  "research": "The archival abstract explicitly calls the buyer Kunz Munch genannt von Rosenberg and Vogt zu Steinsberg. This byname and office distinguish the Mönch family from the Palatine Vizedom Konrad of the Franconian Boxberg family (1391-05-25.json).",
   "entries": [
     {
       "source": "Staatsarchiv Ludwigsburg B 342 U 405",
@@ -22,7 +21,10 @@
   ],
   "mention": [
     {
-      "person": "Kunz Mönch"
+      "person": "Kunz Mönch von Rosenberg",
+      "personTitle": [
+        "Vogt zu Steinsberg"
+      ]
     },
     {
       "person": "Raban von Helmstatt",
@@ -32,9 +34,6 @@
     },
     {
       "person": "Raban von Talheim"
-    },
-    {
-      "place": "rosenberg-town"
     }
   ]
 }

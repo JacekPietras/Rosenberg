@@ -4,6 +4,8 @@
     "to review",
     "Proposed: Franken"
   ],
+  "confidence": 0.94,
+  "research": "The Wertheim inventory describes disputes of the Rosenbergs and Wolfskehl over tithes in Hirschlanden and Buch am Ahorn. 1452-03-21.json and 1408-06-21.json identify the Wertheim Hirschlanden fief; 1550-02-21_1.json explicitly identifies Albrecht von Rosenberg’s Buch am Ahorn fief, and 1550-02-21_2.json cross-references the relevant Wertheim fiefs. The combined specific estate rights favor Franken, though the undated continuation may include later matters and the inventory names no individual Rosenberg.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 2b Rosenberg 3",
@@ -28,7 +30,5 @@
     {
       "place": "wolffskeel"
     }
-  ],
-  "confidence": 0.94,
-  "research": "The Wertheim inventory describes disputes of the Rosenbergs and Wolfskehl over tithes in Hirschlanden and Buch am Ahorn. 1452-03-21.json and 1408-06-21.json identify the Wertheim Hirschlanden fief; 1550-02-21_1.json explicitly identifies Albrecht von Rosenberg’s Buch am Ahorn fief, and 1550-02-21_2.json cross-references the relevant Wertheim fiefs. The combined specific estate rights favor Franken, though the undated continuation may include later matters and the inventory names no individual Rosenberg."
+  ]
 }

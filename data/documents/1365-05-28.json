@@ -3,7 +3,6 @@
   "place": "Heidelberg",
   "label": "Mönch",
   "confidence": 0.98,
-  "research": "The regest explicitly names Lotz Munich von Rosenberg and his son Johannes, pastor at Eberbach. Munich is the Mönch family name, not merely a place association; Eberbach holdings fit this family. See https://de.wikipedia.org/wiki/M%C3%B6nchzell for the same Lutz and his Eberbach property.",
   "entries": [
     {
       "source": "RIplus Regg. Pfalzgrafen 1 n. 3560",
@@ -17,7 +16,7 @@
       "place": "heidelberg"
     },
     {
-      "place": "rosenberg-town"
+      "person": "Ludwig Mönch von Rosenberg"
     }
   ]
 }

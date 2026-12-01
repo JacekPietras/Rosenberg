@@ -1,6 +1,11 @@
 {
   "date": "1563-1797",
-  "label": ["to review", "Proposed: Franken"],
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.98,
+  "research": "The archive explicitly inventories Albrecht von Rosenberg’s 1563 exemption charter for excise duties in the Schüpfergrund. 1544_18.json documents Albrecht’s rights in that estate complex, and LEO-BW identifies Albrecht’s Schüpf holdings with the Franconian family (https://www.leo-bw.de/detail/-/Detail/details/PERSON/wlbblb_personen/132268914/Rosenberg%2BAlbrecht%3B%2Bvon). Later fiscal items need not concern the family individually.",
   "entries": [
     {
       "source": "StAWü, Mainzer Regierungsarchiv Ritterschaft 575/2184",
@@ -25,7 +30,5 @@
     {
       "place": "oberschuepf"
     }
-  ],
-  "research": "The archive explicitly inventories Albrecht von Rosenberg’s 1563 exemption charter for excise duties in the Schüpfergrund. 1544_18.json documents Albrecht’s rights in that estate complex, and LEO-BW identifies Albrecht’s Schüpf holdings with the Franconian family (https://www.leo-bw.de/detail/-/Detail/details/PERSON/wlbblb_personen/132268914/Rosenberg%2BAlbrecht%3B%2Bvon). Later fiscal items need not concern the family individually.",
-  "confidence": 0.98
+  ]
 }

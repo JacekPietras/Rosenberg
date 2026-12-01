@@ -4,6 +4,8 @@
     "to review",
     "Proposed: Franken"
   ],
+  "confidence": 0.96,
+  "research": "The archive names brothers Philipp Jakob and Contz inheriting their father Lorenz’s fiefs, referring to U 36. 1545-12-28.json is U 36 and details Lorenz’s Würzburg fiefs; 1553_11.json explicitly identifies Lorenz’s sons Philipp Jakob, Konrad and Hans as joint lords of Aub, a Franconian family holding. The matching father and two sons support Franken.",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein Ni 5 U 37",
@@ -28,7 +30,5 @@
     {
       "person": "Philipp Jakob von Rosenberg"
     }
-  ],
-  "confidence": 0.96,
-  "research": "The archive names brothers Philipp Jakob and Contz inheriting their father Lorenz’s fiefs, referring to U 36. 1545-12-28.json is U 36 and details Lorenz’s Würzburg fiefs; 1553_11.json explicitly identifies Lorenz’s sons Philipp Jakob, Konrad and Hans as joint lords of Aub, a Franconian family holding. The matching father and two sons support Franken."
+  ]
 }

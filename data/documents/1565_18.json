@@ -4,6 +4,8 @@
     "to review",
     "Proposed: Franken"
   ],
+  "confidence": 0.98,
+  "research": "The archival contents explicitly include Albrecht von Rosenberg’s 1565 instruction about hereditary homage in the villages of the Schüpfergrund, and his 1566 protest about Ahorn forest taxation. The specific Schüpf rights and estates identify the Franconian family; 1565_19.json records his agreement with Mainz over the same Schüpfergrund obligations. The larger file also includes later, separate disputes.",
   "entries": [
     {
       "source": "StAWü, Mainzer Regierungsarchiv Kurpfalz 1415",
@@ -28,7 +30,5 @@
     {
       "place": "uiffingen"
     }
-  ],
-  "confidence": 0.98,
-  "research": "The archival contents explicitly include Albrecht von Rosenberg’s 1565 instruction about hereditary homage in the villages of the Schüpfergrund, and his 1566 protest about Ahorn forest taxation. The specific Schüpf rights and estates identify the Franconian family; 1565_19.json records his agreement with Mainz over the same Schüpfergrund obligations. The larger file also includes later, separate disputes."
+  ]
 }

@@ -4,6 +4,8 @@
     "to review",
     "Proposed: Mönch"
   ],
+  "confidence": 0.98,
+  "research": "The archive names Joß München von Rosenberg receiving income from Wittichen abbey. The Landesarchiv identifies Jodok (Jost) Münch von Rosenberg as Obervogt on the Black Forest in 1534 (https://www.landesarchiv-bw.de/plink/?f=1-2651337); 1539-09-22.json identifies Jos Minch by that office. The distinctive name, date and regional institutional connection support the Mönch family, although the 1545 abstract itself gives no office.",
   "entries": [
     {
       "source": "Hauptstaatsarchiv Stuttgart U 18 = H 101/57 Bd. 9 Bl. 683, Bd. 10 Bl. 684, Bd. 26 Bl. 735",
@@ -16,7 +18,5 @@
     {
       "place": "rosenberg-town"
     }
-  ],
-  "confidence": 0.98,
-  "research": "The archive names Joß München von Rosenberg receiving income from Wittichen abbey. The Landesarchiv identifies Jodok (Jost) Münch von Rosenberg as Obervogt on the Black Forest in 1534 (https://www.landesarchiv-bw.de/plink/?f=1-2651337); 1539-09-22.json identifies Jos Minch by that office. The distinctive name, date and regional institutional connection support the Mönch family, although the 1545 abstract itself gives no office."
+  ]
 }

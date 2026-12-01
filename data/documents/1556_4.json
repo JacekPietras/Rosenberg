@@ -1,6 +1,11 @@
 {
   "date": "1556",
-  "label": ["to review", "Proposed: Franken"],
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.99,
+  "research": "The archival inventory explicitly identifies Zaisolf von Rosenberg zu Haltenbergstetten as litigant over the Münster and Wieset tithes against Ludwig Kasimir von Hohenlohe-Neuenstein. Haltenbergstetten is the distinctive Franconian family seat in data/books/ai_2026.json; the named person and estate support Franken.",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein Ni 10 Bd 52",
@@ -23,7 +28,4 @@
       ]
     }
   ]
-,
-  "research": "The archival inventory explicitly identifies Zaisolf von Rosenberg zu Haltenbergstetten as litigant over the Münster and Wieset tithes against Ludwig Kasimir von Hohenlohe-Neuenstein. Haltenbergstetten is the distinctive Franconian family seat in data/books/ai_2026.json; the named person and estate support Franken.",
-  "confidence": 0.99
 }

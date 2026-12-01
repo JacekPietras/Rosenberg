@@ -1,6 +1,11 @@
 {
   "date": "1556",
-  "label": ["to review", "Proposed: Franken"],
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.94,
+  "research": "The archive inventory includes a 1564 letter to Zaisolf concerning cattle seized at Ebertsbronn and earlier agreements with Hohenlohe-Weikersheim. 1562_13.json explicitly names Zaisolf zu Haltenbergstetten in a dispute with the Hohenlohe officer at Ebertsbronn; 1558-07-21_2.json records the 1558 settlement between Zaisolf zu Haltenbergstetten and Hohenlohe-Neuenstein on neighboring rights. The matching parties, place and particular agreement favor the Franconian estate, although the 1564 letter is not expressly identified with the arrest dispute. Later Hatzfeld matters are separate.",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein Ni 5 Bü 377",
@@ -23,7 +28,4 @@
       "person": "Zaisolph von Rosenberg"
     }
   ]
-,
-  "research": "The archive inventory includes a 1564 letter to Zaisolf concerning cattle seized at Ebertsbronn and earlier agreements with Hohenlohe-Weikersheim. 1562_13.json explicitly names Zaisolf zu Haltenbergstetten in a dispute with the Hohenlohe officer at Ebertsbronn; 1558-07-21_2.json records the 1558 settlement between Zaisolf zu Haltenbergstetten and Hohenlohe-Neuenstein on neighboring rights. The matching parties, place and particular agreement favor the Franconian estate, although the 1564 letter is not expressly identified with the arrest dispute. Later Hatzfeld matters are separate.",
-  "confidence": 0.94
 }

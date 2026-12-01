@@ -4,6 +4,8 @@
     "to review",
     "Proposed: Franken"
   ],
+  "confidence": 0.94,
+  "research": "The archival abstract describes Sebastian Schertlin’s letter about a packet from Wilhelm von Grumbach and Albrecht von Rosenberg’s departure from Saxon service. The scholarly review https://sehepunkte.info/2012/06/druckfassung/20864.html connects Albrecht of Boxberg with Grumbach’s conflict; 1564_14.json describes a related letter with the same parties and topic. The distinctive affair and named participants support Franken, though identity remains an inference from the abstract.",
   "entries": [
     {
       "source": "StAWü, Miscellanea 1959",
@@ -22,7 +24,5 @@
     {
       "person": "Wilhelm von Grumbach"
     }
-  ],
-  "confidence": 0.94,
-  "research": "The archival abstract describes Sebastian Schertlin’s letter about a packet from Wilhelm von Grumbach and Albrecht von Rosenberg’s departure from Saxon service. The scholarly review https://sehepunkte.info/2012/06/druckfassung/20864.html connects Albrecht of Boxberg with Grumbach’s conflict; 1564_14.json describes a related letter with the same parties and topic. The distinctive affair and named participants support Franken, though identity remains an inference from the abstract."
+  ]
 }

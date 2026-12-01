@@ -1,6 +1,11 @@
 {
   "date": "1563-1619",
-  "label": ["to review", "Proposed: Franken"],
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.97,
+  "research": "The archive describes Zeisolf von Rosenberg of Gnötzheim and a sheep-grazing dispute with Lichtenstein at Ippesheim. 1562_11.json identifies Zeisolf zu Haltenbergstetten in a Lichtenstein dispute about the Gnötzheim–Ippesheim boundary; the linked name, neighbouring estate and dispute support attribution to the Franconian family. The two disputes are not assumed to be identical.",
   "entries": [
     {
       "source": "StAWü, Gräflich Ortenburg´sches Schloßarchiv Birkenfeld Akten 3182",
@@ -19,7 +24,5 @@
     {
       "place": "rosenberg-town"
     }
-  ],
-  "research": "The archive describes Zeisolf von Rosenberg of Gnötzheim and a sheep-grazing dispute with Lichtenstein at Ippesheim. 1562_11.json identifies Zeisolf zu Haltenbergstetten in a Lichtenstein dispute about the Gnötzheim–Ippesheim boundary; the linked name, neighbouring estate and dispute support attribution to the Franconian family. The two disputes are not assumed to be identical.",
-  "confidence": 0.97
+  ]
 }

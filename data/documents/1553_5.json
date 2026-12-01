@@ -4,6 +4,8 @@
     "to review",
     "Proposed: Franken"
   ],
+  "confidence": 0.96,
+  "research": "The Hohenlohe archive names Zeisolf von Rosenberg and Haltermannstetten, a spelling of Haltenbergstetten. 1545-12-21_2.json identifies Zaisolf and his late father holding tithes there; the specific Rosenberg seat and family association in data/books/ai_2026.json support Franken, though the brief 1553 description does not specify the right.",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein GA 20 U 1654",
@@ -19,7 +21,5 @@
     {
       "person": "Zaisolph von Rosenberg"
     }
-  ],
-  "confidence": 0.96,
-  "research": "The Hohenlohe archive names Zeisolf von Rosenberg and Haltermannstetten, a spelling of Haltenbergstetten. 1545-12-21_2.json identifies Zaisolf and his late father holding tithes there; the specific Rosenberg seat and family association in data/books/ai_2026.json support Franken, though the brief 1553 description does not specify the right."
+  ]
 }

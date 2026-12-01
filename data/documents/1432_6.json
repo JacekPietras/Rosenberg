@@ -2,7 +2,6 @@
   "date": "1432",
   "label": "Mönch",
   "confidence": 0.99,
-  "research": "The Wertheim archival abstract directly names Hans Monche von Rosenberg as a sealer alongside Hans Schelm for testimony about the Herrnwiese. The distinctive Mönch byname identifies the Mönch family rather than the Franken house; 1432-05-22_1.json names Hans Monche in the same year with other Breuberg witnesses. The abstract states that the seals have fallen off.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 6 Lade VII-VIIIa Nr. 54",
@@ -21,7 +20,7 @@
   ],
   "mention": [
     {
-      "place": "rosenberg-town"
+      "person": "Hans Mönch von Rosenberg"
     },
     {
       "place": "wertheim-stiftskirche"
