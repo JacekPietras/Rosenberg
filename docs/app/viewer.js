@@ -54,7 +54,7 @@ function savePreferences() {
   });
 }
 const state = { manifest: null, active: preferences.active, place: preferences.place, person: preferences.person, record: preferences.record, recordSource: null, navigationRecord: null, navigationRecordSource: null, recordLabels: preferences.recordLabels, toTranscribe: preferences.toTranscribe, hiddenRecordLabels: preferences.hiddenRecordLabels, sealNames: preferences.sealNames, sealType: preferences.sealType, imageRegions: preferences.imageRegions || [], language: preferences.language, showFacts: preferences.showFacts, darkMode: preferences.darkMode, canEditDocuments: false, documents: new Map(), people: [], personRecords: [], places: [], calibrationCities: [], personPattern: null, placePattern: null, snapshot: '', yearHighlightCleanup: null, sealHighlightCleanup: null, sealMarkerCleanup: null, lastRenderedDocumentsYear: null };
-state.confidenceThreshold = 0;
+state.confidenceThreshold = 90;
 state.familyView = preferences.familyView || 'facts';
 state.familyFocus = preferences.familyFocus || null;
 state.changeFamilyFocus = async (focus) => {
@@ -1190,7 +1190,7 @@ function visibleRecordPaths(paths) {
   const selectedBefore = state.recordLabels.length;
   const hiddenBefore = (state.hiddenRecordLabels || []).length;
   state.recordLabels = state.recordLabels.filter((label) => availableLabels.has(label));
-  if (!hasProposedLabelFilter(state.recordLabels)) state.confidenceThreshold = 0;
+  if (!hasProposedLabelFilter(state.recordLabels)) state.confidenceThreshold = 90;
   state.hiddenRecordLabels = (state.hiddenRecordLabels || []).filter((label) => availableLabels.has(label));
   if (state.recordLabels.length !== selectedBefore || state.hiddenRecordLabels.length !== hiddenBefore) savePreferences();
   const selected = new Set(state.recordLabels);
