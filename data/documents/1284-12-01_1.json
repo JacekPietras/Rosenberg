@@ -1,9 +1,6 @@
 {
   "date": "1284-12-01",
-  "label": [
-    "to review",
-    "Proposed: Czechia"
-  ],
+  "label": "Czechia",
   "confidence": 0.93,
   "research": "The Latin charter names Heinrich de Rosenberch and Woko de Witigenow as the grantor Smil von Gratzen’s paternal uncles, and grants toll freedom to Hohenfurt. In 1281-11-12_1.json Heinrich son of Woko of Rosenberg grants property to that monastery with Woko von Witigenau among his witnesses. The kinship and shared associates support the South Bohemian attribution; the identification with the 1281 Heinrich remains an inference.",
   "transcribed": true,
@@ -26,7 +23,8 @@
       "english": "We, Smilo von Gratzen, Burggraf zu Podebrad, make known that, out of our affection for the religious brothers of the convent at Hohenfurt and for the sake of divine reward, we freely grant them safe passage for all goods transported to their monastery through our town of Gratzen and through our district on this side of it. Whether wine, grain, fish, or any other goods that can be transported, they may carry them freely without toll or customs duty and without any payment to us or our heirs, forever and in peace. We had this charter written and sealed to confirm the grant and prevent any future doubt. Witnesses present: both our uncles, namely Lord Heinrich von Rosenberg and Lord Woko von Witigenow; our kinsman Lord Wocko von Lobenstayn; Lord Albert von Strobnitz; the honorable dean Lord Berthold of Strobnitz; our parish priest Lord Heinrich at Gratzen; our Ritter at Petrinsdorf, Petrus; our steward Paulus; and many others. Done on 1 December 1284. The original charter no longer survives, though it still existed in Millauer’s time, who described its seal as round, hanging, and of white wax, bearing a triangular shield with the familiar rose and the inscription “Seal of Smilo von Gratzen.” Reference: Millauer, p. 88, no. 17.",
       "img": [
         {
-          "src": "https://images.monasterium.net/img/collections/UrkCistercienserHoh/00000051.png"
+          "src": "https://images.monasterium.net/img/collections/UrkCistercienserHoh/00000051.png",
+          "deleted": true
         }
       ]
     }

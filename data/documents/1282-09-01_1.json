@@ -1,9 +1,6 @@
 {
   "date": "1282-09-01",
-  "label": [
-    "to review",
-    "Proposed: Czechia"
-  ],
+  "label": "Czechia",
   "confidence": 0.93,
   "research": "The Latin charter names Heinrich de Rosenberch as witness to the Prueschinken brothers’ gift to Hohenfurt, alongside Wernhard and Heinrich von Schaumberg and their sons. In 1281-11-12_1.json Heinrich son of Woko of Rosenberg makes a gift to the same monastery with the same Schaumberg family among the witnesses. The matching institution, chronology and distinctive associates support identifying this witness with the South Bohemian family; a namesake remains possible.",
   "transcribed": true,
@@ -35,10 +32,12 @@
       "english": "We, Leutold, Ulrich, and Rueger, brothers called Prueschinchen, wishing to embrace the holy devotion of the venerable abbot and the whole convent of the Cistercian church at Hohenfurt, humbly commend ourselves to their good memory. We make known that we grant to that church, to possess perpetually, a mansus at Neuzadling with all its revenues and uses, which pay annually six measures of rye, one modius of oats, six Viennese solidi or a pig, a talent for tax, and other minor services. We have justly and reasonably assigned it there upon the altar of the most glorious Virgin Mary. To keep the gift firm and unshaken, we issued this charter confirmed by the appending of our seal. Witnesses: Wernhard von Schaumberg der Ältere and his brother Heinrich, their sons Heinrich der Ältere and Wernhard der Jüngere, Lord Heinrich von Rosenberg, Lord Johannes, venerable parish priest at Netolitz, Lord Ursus the chaplain, Rudolf, notary of the Prueschinken, and many other trustworthy men. Given at Protivins on the feast of Saint Giles, 1 September 1282. The well-preserved, thaler-sized seal of white wax hangs from a parchment strip: on the front is a round seal with a helmet and wing-shaped ornament, inscribed “Seal of Ulrich Pruesching”; the reverse shows a triangular shield divided by a crossbar, inscribed “Seal of Leutold Prueschin.” Reference: Millauer, p. 86, no. 16.",
       "img": [
         {
-          "src": "https://images.monasterium.net/img/collections/UrkCistercienserHoh/00000050.png"
+          "src": "https://images.monasterium.net/img/collections/UrkCistercienserHoh/00000050.png",
+          "deleted": true
         },
         {
-          "src": "https://images.monasterium.net/img/collections/UrkCistercienserHoh/00000051.png"
+          "src": "https://images.monasterium.net/img/collections/UrkCistercienserHoh/00000051.png",
+          "deleted": true
         }
       ]
     }
