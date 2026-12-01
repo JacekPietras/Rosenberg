@@ -152,6 +152,18 @@
     "showOnMap": false
   },
   {
+    "id": "bebenburg",
+    "variations": [
+      "Bebenburg",
+      "Bebenburk",
+      "Bebenborg",
+      "Beberbergk",
+      "Beberberg",
+      "Bebinburg"
+    ],
+    "showOnMap": false
+  },
+  {
     "id": "beckstein",
     "variations": [
       "Beckstein"
@@ -1137,6 +1149,8 @@
     "id": "hohenlohe",
     "variations": [
       "Hohenlohe",
+      "Hohenloch",
+      "Hohenloche",
       "Hohenloe"
     ],
     "showOnMap": false
@@ -1211,6 +1225,7 @@
       "Jagesperch",
       "Jaghesperch",
       "Jagesberg",
+      "Jagsperg",
       "Jagesperg",
       "Jackßberg",
       "Jasberg",

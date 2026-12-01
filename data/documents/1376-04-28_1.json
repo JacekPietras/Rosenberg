@@ -1,16 +1,13 @@
 {
   "date": "1376-04-28",
-  "label": [
-    "Czechia"
-  ],
+  "label": "Czechia",
   "confidence": 0.99,
-  "research": "The regest identifies Elisabeth as the sister and heir of Count Leopold von Hals and records the sale to her uncles, the landgraves of Leuchtenberg. The Bavarian archival abstract of the same transaction, 1376-04-28_2.json, identifies her husband Johann von Rosenberg and calls Peter her brother; the Krummau charter book calls Peter her brother-in-law. The 1370-07-14.json marriage-property regest names Johann and Elisabeth von Hals and Wildenstein; the historical study of Hals explicitly identifies her husband as a Bohemian nobleman: https://www.geschichte-bayerns.de/files/repo/kblg/hab-ai/kblg.hab.ai.45/HAB-AI-45_Jungmann-Stadler_1992.pdf#page=67. The published Krummau charter book independently lists this same 1376 transaction and names Johann and Peter: https://www.rbmonline.cz/portal/book/436?lpage=60. Together these identify Elisabeth as the wife of Johann I of the South Bohemian Rožmberks, rather than a member of the Franconian house. The original Franken label conflicts with the proposed Czechia classification and is retained for review. The rose on the seals is corroborative, not independently decisive.",
   "entries": [
     {
       "source": "HStA München, Grafschaft Hals, 1376 IV 28",
       "url": "https://www.monasterium.net/mom/OOEUB/1376_IV_28.2/charter",
       "german": "Frau Elisabeth von Rosenberg verkauft all ihr Erbtheil nach ihres Bruders Graf Leopolds von Hals tode, an der Herrschaft Hals ihren Oheimen Ulrich und Johanns Landgrafen zum Leuchtenberg.\n\nSiegel: Alle 3 Siegel * von rotem Wachs hängen: 1. Rosen- und Balkenschild. 2. Die Rose im Fünfpaß (frei). 3. Gevierte Schild, 1. und 4. Pallisaden, 2. und 3. Rose.",
-      "english": "Lady Elisabeth von Rosenberg sells all her inheritance share after the death of her brother Count Leopold of Hals, regarding the lordship of Hals, to her uncles Ulrich von Leuchtenberg, Landgraf von Leuchtenberg and Johanns von Leuchtenberg, Landgraf von Leuchtenberg.\n\nSeals: All 3 seals * in red wax are hanging: 1. Rose and bar shield. 2. The rose in a five-pas pattern (free). 3. Quartered shield, 1st and 4th palisades, 2nd and 3rd rose."
+      "english": "Lady Elisabeth von Rosenberg sells all her inheritance share after the death of her brother Count Leopold of Hals, regarding the lordship of Hals, to her uncles Ulrich von Leuchtenberg, Landgraf von Leuchtenberg and Hans von Leuchtenberg, Landgraf von Leuchtenberg.\n\nSeals: All 3 seals * in red wax are hanging: 1. Rose and bar shield. 2. The rose in a five-pas pattern (free). 3. Quartered shield, 1st and 4th palisades, 2nd and 3rd rose."
     },
     {
       "source": "Regesta Boica 9, 28 Apr. 1376",
@@ -34,7 +31,7 @@
       "type": "kin",
       "of": "Ulrich von Leuchtenberg",
       "ofTitle": [
-        "Landgraf"
+        "Landgraf von Leuchtenberg"
       ],
       "term": "Oheim"
     },
@@ -43,7 +40,7 @@
       "type": "kin",
       "of": "Hans von Leuchtenberg",
       "ofTitle": [
-        "Landgraf"
+        "Landgraf von Leuchtenberg"
       ],
       "term": "Oheim"
     },
@@ -76,9 +73,6 @@
       "personTitle": [
         "Landgraf von Leuchtenberg"
       ]
-    },
-    {
-      "place": "leuchtenberg"
     }
   ]
 }

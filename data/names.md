@@ -51,10 +51,10 @@ Gerhard, Gerhardus
 Gerlach
 Gero
 Gerung, Gerunch
-Gotfried, Godefrid, Gotfridus, Gotfrit, Gottfrid, Gottfried
+Gotfried, Godefrid, Gotfrid, Gotfridus, Gotfrit, Gottfrid, Gottfried
 Gozwin, Goczwin, Godezwin
 Gutend, Gudent, Gütenden
-Götz, Gocze, Goczen, Goetz, Gotze, Gotzen, Gotzze, Götzze
+Götz, Gocze, Goczen, Goetz, Gotze, Gotzen, Gotzze, Götzze, Göß
 Günther, Guentherus, Guntherus
 Hank
 Hans, Hanemann, Hannes, Hanns, Hanse, Hanss, Hanß, Iesco, Ioannes, Iohannes, Jan, Jann, Jeschko, Jescho, Jesco, Jesko, Jessco, Ješek, Joannes, Johan, Johann, Johannes, Johanns, Johans, Jon
@@ -86,7 +86,7 @@ Kuno, Cone, Cono, Cune, Cuno, Cuone, Kono, Kuon, Kuone
 Kunz, Chunt, Chuntz, Chuntze, Chunz, Concz, Concze, Conntz, Conntzen, Contz, Contze, Conz, Conze, Cuncz, Cuncze, Cunntz, Cunt, Cuntcz, Cuntz, Cuntze, Cuntzen, Cunz, Cuoncz, Guntz, Koncze, Kontz, Konz, Konze, Kuncz, Kuncze, Kunczen, Kuntz, Kuntze, Kunze // are shortened versions of Konrad, but not used as it\! [1401 March 5]
 Kurt
 Leonhard, Lenhart, Leonardus, Leonhardus, Leonhart, Lienhard, Lienhart, Linhard, Linhart
-Leopold, Lupold, Luppold
+Leopold, Lupold, Luppold, Luppolt
 Lionhart
 Lorenz, Lorentz
 Ludwig, Lotz, Lucz, Ludewig, Ludovicus, Luitz, Lutz, Lutze, Lutzo, Lutzonis, Luz
@@ -128,7 +128,7 @@ Swicker, Schweiker, Schwicker, Suiger, Swiger, Swigerus, Swigger, Swiggerus
 Thame
 Thomas, Thoma, Thoman
 Tönies
-Ulrich, Ullrich, Ulricus, Virich, Vlreich, Vlricus, Ulreich
+Ulrich, Ullrich, Ulreich, Ulricus, Virich, Vlreich, Vlricus
 Urban
 Valentin
 Veit

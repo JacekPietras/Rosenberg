@@ -42,7 +42,10 @@
       "person": "Eberhard von Rosenberg",
       "personDeceased": true,
       "type": "spouse",
-      "of": "Elisabeth von Bebenburg"
+      "of": "Elisabeth von Bebenburg",
+      "ofTitle": [
+        "zu Dürn"
+      ]
     },
     {
       "person": "Eberhard von Rosenberg",
@@ -56,6 +59,9 @@
     },
     {
       "person": "Elisabeth von Bebenburg",
+      "personTitle": [
+        "zu Dürn"
+      ],
       "type": "generic",
       "content": "sold their Eigenleute Heinrich Mulner, all his children and descendants, and his lawful wife Anne and all her children, formerly resident at Uffingen, to Ulrich Wambolt and the Teutonic Order house at Mergentheim, jointly with Engelhard von Rosenberg."
     },
@@ -63,11 +69,6 @@
       "person": "Engelhard von Rosenberg",
       "type": "generic",
       "content": "had their seal affixed to the charter for themselves and their heirs."
-    }
-  ],
-  "mention": [
-    {
-      "place": "wallduern"
     }
   ]
 }
