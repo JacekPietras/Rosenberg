@@ -2317,7 +2317,9 @@
     {
       "title": "Donzdorf St Martin, bronze memorial to Ulrich II von Rechberg, who died in 1496",
       "source": "https://drive.google.com/file/d/1ksr6nWx-O6S4p7OzTOqHumVfmF0i3s1l/view",
-      "url": "https://drive.google.com/thumbnail?id=1ksr6nWx-O6S4p7OzTOqHumVfmF0i3s1l&sz=w1600",
+      "type": "link",
+      "url": "https://drive.google.com/drive/folders/1glcO2oXsY2LoNXXe-ByUZjwVLYNnaoZU",
+      "coverImage": "https://drive.google.com/thumbnail?id=1ksr6nWx-O6S4p7OzTOqHumVfmF0i3s1l&sz=w1600",
       "date": "1496",
       "regions": [
         {
@@ -2329,7 +2331,14 @@
         }
       ],
       "label": "effigy",
-      "placeId": "donzdorf-st-martin"
+      "placeId": "donzdorf-st-martin",
+      "facts": [
+        {
+          "person": "Kunigunde von Rosenberg",
+          "type": "parent",
+          "of": "Ulrich von Rechberg"
+        }
+      ]
     },
     {
       "title": "Elfershausen Erthalschloss, arms of Georg Heinrich von Erthal and Regina Kunigunde von Rosenberg",
