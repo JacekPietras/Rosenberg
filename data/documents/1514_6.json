@@ -1,6 +1,11 @@
 {
   "date": "1514",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Sulzbach"
+  ],
+  "confidence": 0.75,
+  "research": "Document statement (StABa, A 95; GDA Bayern): Sebastian Stieber von Rosenberg, Burggraf zum Rothenberg (fortress, Lk Lauf a.d. Pegnitz), sits with Abbot Heinrich of Weißenohe and two others as arbitrator in the dispute between the Neunkirchen am Brand chapter and Stefan Muffel zu Ermreuth over the Ermreuth parish; no kin or Rosenberg estate is named. Evidence for family: the same man, with the same office, is recorded in 1520-04-25.json (StAAm, Kloster Weißenohe Urkunden 123), whose abstract identifies him as 'Sebastian \"Stieber\" von Rosenberg (Stadt Sulzbach-Rosenberg, Lkr. Amberg-Sulzbach), derzeit Burggraf zum Rothenberg', and 1532_7.json (StAAm, Kloster Michelfeld Urkunden 489; the sister abstract 488 reads the same: https://www.gda.bayern.de/service/findmitteldatenbank/Kapitel/14d2a619-3f24-4854-a1bb-c4e303a596cb). Further records of the same Burggraf: 1520-02-08.json, 1527_6.json, 1532-09-23.json, 1534-12-16.json, 1536_13.json. Inference: his 'von Rosenberg' is therefore the Rosenberg near Sulzbach in the Upper Palatinate, not the Bauland/Odenwald Rosenberg, and the Rothenberg/Weißenohe/Schnaittach setting is the Nuremberg-Upper Palatinate area, far from the Bauland/Odenwald; the existing Sulzbach labels on the related records are only leads and were not relied on. Competing attribution: Franken (1556-02-22_1.json names a Rufina Stiberin as wife of Albrecht von Rosenberg, but Stieber is a common Franconian surname and does not make this Stieber a Franken Rosenberg). The specific Sulzbach group (Lengenfelder, Raydenbach, Voit, Wirt) cannot be identified: Stieber is not among them and none is named here. Confidence 0.75: the 1514 record itself does not give his origin, which rests on the later same-office abstracts.",
   "entries": [
     {
       "source": "StABa, A 95",

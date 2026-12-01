@@ -1,6 +1,11 @@
 {
   "date": "1514",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.96,
+  "research": "Basis: catalogue abstract (Hohenlohe-Zentralarchiv Neuenstein We 10 Bü 1749, 1514-1590, https://www.landesarchiv-bw.de/plink/?f=3-258358): witness examination before the Reichskammergericht in the case of Job and Hans Lochinger von Archshofen against the Counts of Hohenlohe-Langenburg and 'Georg Siegmund von Rosenberg zu Haltenbergstetten' over hunting rights in the Münster Mark. The defendant is explicitly styled 'zu Haltenbergstetten': Haltenbergstetten was a Franken estate 1415-1621 and Georg Siegmund von Rosenberg zu Haltenbergstetten [1576-1630] is listed in ai_2026.json. The dated range starts in 1514 but the party is of the late 16th century (the file's date 1514 is the start of the bundle, not the Rosenberg party's period). No competing family. Confidence slightly below certainty only because the record is an abstract.",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein We 10 Bü 1749",

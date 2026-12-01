@@ -1,6 +1,11 @@
 {
   "date": "1522-1522",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.92,
+  "research": "Basis: StAWü archival abstract only (Mainzer Regierungsarchiv Ritterschaft 565/1867; no full text). Document statements: an imperial citation to the knight Contz v. Rosenberg and his Knechte Philipp Geyger, Gegker and Gilg over the capture of Rupprecht Zurcken of St. Veit in Carinthia. The prisoner was taken to Contz's castle 'Gurka', imprisoned in the tower, put in the stocks, tortured and extorted for 400 fl. The citation was posted at (Bad) Windsheim, Aub and Röttingen. Evidence: Aub (quarter share) and Röttingen are Franken Rosenberg places (ai_2026.json). The same series 565 covers the Eberstein/Rosenberg feud against Nuremberg: 1522_10.json (Franken: the same victim Rupprecht Zurcken, Mangold von Eberstein whose wife is née von Rosenberg) and 1522_9.json (proposed Franken). Kunz von Rosenberg, Ritter, of Waldmannshofen, Gnötzheim and Uttenhofen was Mangold's brother-in-law and took part, through his Knechte, in the 1522 raids of the Eberstein/Absberg feuds before the Swabian League destroyed his castles in 1523 (https://www.waldmannshofen.de/geschichte_plackerey_cuntz_v_rosenberg.htm; https://de.wikipedia.org/wiki/Burg_Gn%C3%B6tzheim). ai_2026.json lists Kunz von Rosenberg zu Gnötzheim [1520]. Inference and gaps: 'Gurka' is not identified (it may be a garbled name for one of his Franconian seats). The attribution does not depend on it. The Carinthian link is only the victim's origin, not a link to the Carinthian Orsini-Rosenberg house or to Gurk. No competing family fits a Franconian knight cited by the Reichsregiment with Windsheim, Aub and Röttingen postings. Confidence 0.92.",
   "entries": [
     {
       "source": "StAWü, Mainzer Regierungsarchiv Ritterschaft 565/1867",

@@ -1,6 +1,11 @@
 {
   "date": "1511",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.75,
+  "research": "Basis: the Landesarchiv BW catalogue abstract only (Staatsarchiv Wertheim G-Rep. 52 Nr. 225, https://www.landesarchiv-bw.de/plink/?f=7-5363); the letter itself is not transcribed. Nothing in it names a title, seat or by-name for Jörg/Georg von Rosenberg. Evidence for Franken is contextual: the same Wertheim correspondence series holds G-Rep. 52 Nr. 142, 'Korrespondenz von Graf Michael II. von Wertheim … mit den Herren von Rosenberg wegen des Dorfs Buchen' (1510, 1515, 1525, 1541), and Wertheim G-Rep. 49 Nr. 150/151 record Count Asmus von Wertheim's 1501-1504 feud with the knight Jörg von Rosenberg, with Palatine mediation (https://www.landesarchiv-bw.de/plink/?f=7-7661; Veesenmeyer, 'Nachricht von zwei Rosenbergischen Fehden'); Wikipedia/EBIDAT identify the Boxberg Rosenbergs (Franken) as the Rosenberg family tied to Wertheim, Mainz, Würzburg and the Palatinate (https://de.wikipedia.org/wiki/Rosenberg_(fr%C3%A4nkisches_Adelsgeschlecht)). Other writers (Schwarzenberg, Thüngen, Aufseß, Voit) are Franconian knights of the same region; this region is only a weak clue. Competing attribution: Kilian Münch is spelled Münch/Mönch, but the 'Mönch' family appears in ai_2026.json as 'Mönch von Rosenberg', recorded 1251-1421/1679 (not 1511), and a Dr. Kilian Münch was Eichstätt chancellor in 1503 (1503-08-21.json), so he does not point to the Mönch family. No Helmstatt, Schenk (Roßberg) or Sulzbach indicator. Georg zu Boxberg and Schweigern is attested 1517-1544 (ai_2026.json), and 1511-02-24_1.json refers to a Jörg von Rosenberg already deceased in February 1511, so the exact Jörg is uncertain; all candidate Georgs/Jörgs in the Wertheim/Boxberg area belong to Franken. Confidence 0.75: plausible and consistent, but identification rests on name plus Wertheim context.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 52 Nr. 225",

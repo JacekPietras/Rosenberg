@@ -1,6 +1,11 @@
 {
   "date": "1514",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.92,
+  "research": "Basis: catalogue abstract (Hohenlohe-Zentralarchiv Neuenstein GA 5 U 1912, https://www.landesarchiv-bw.de/plink/?f=3-192005): Bernhart and Hans von Berlichingen sell rents and tithes at Nagelsberg to Albrecht von Hohenlohe; sealers Bernhart, Hans and Moritz von Berlichingen and Lorenz von Rosenberg. Rosenberg appears only as a co-sealer; the transaction is a Berlichingen-Hohenlohe sale. Attribution is by person and region: Lorenz von Rosenberg is a documented Franken knight active 1505-1558 (1511-02-24_1.json names Zeißolf, Linhart and Lorenz von Rosenberg as 'Gevettern'; ai_2026.json lists Lorenz [1538-1551]), and the Franken family had earlier Nagelsberg ties (Eberhard von Rosenberg, Vogt zu Nagelsberg, 1341). Berlichingen/Hohenlohe/Nagelsberg lie in the same Franconian milieu; no Helmstatt, Mönch, Schenk or Sulzbach indicator. Confidence 0.92 because it is a single seal-mention of a given name plus family, not a transaction of the Rosenbergs.",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein GA 5 U 1912",

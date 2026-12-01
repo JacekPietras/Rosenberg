@@ -1,6 +1,11 @@
 {
   "date": "1516-12-11",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.95,
+  "research": "Document statement (Staatsarchiv Wertheim G-Rep. 2a Rosenberg A 6; https://www.landesarchiv-bw.de/plink/?f=7-198218): Arnold von Rosenberg issues a Revers to Count Michael of Wertheim for the feudal consent to sell the village of Buch for four years with right of repurchase to the widow Apollonia von Hettersdorf, née Locherin, for 500 fl. Evidence: Buch (Buch am Ahorn) is a Franken estate [1408-1560] in ai_2026.json and was a Wertheim fief; the record sits in the Wertheim archive's Rosenberg section; Arnold von Rosenberg is the Franken Arnold, father of Hans Thomas von Rosenberg zu Boxberg (1518 facts in the project, Boxberg dispute of Hans Thomas and brothers). The existing Franken labels on Arnold (1436-1514, 1528-1537) are only leads. No competing family has Buch or a Wertheim fief, so ambiguity is low.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 2a Rosenberg A 6",

@@ -1,6 +1,11 @@
 {
   "date": "1525-04-03",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.94,
+  "research": "Direct evidence: the Mergentheim commander Wolfgang von Bibra reports in April 1525 (Peasants' War, peasants near Niederstetten) that Zaisolph von Rosenberg and others had already issued similar written commitments to their subjects; the Deutschmeister approves. Identification: Zaisolph von Rosenberg is the Ritter/Amtmann of the Franken family (ai_2026.json lists Zaisolph von Rosenberg, Amtmann zu Crailsheim [1531]); Niederstetten/Haltenbergstetten is a Franken Rosenberg estate (ai_2026.json: Haltenbergstetten (castle and market) [1415-1621]). Related records: 1525_1.json to 1525_13.json, 1525-02-24.json and 1526 Zaisolph documents are Franken-labelled, and 1523_7.json, 1523-06-01.json, 1511-02-24_1.json attest the same Zeisolf. The Teutonic Order setting (Wolfgang von Bibra; Wolfgang von Rosenberg was Hauskomtur at Mergentheim) is also Franken-associated (1532-04-22_1.json). Zaisolph is only a secondary subject, but no competing Rosenberg family has this name/region. Confidence 0.94.",
   "entries": [
     {
       "source": "Hauptstaatsarchiv Stuttgart H 54 Bü 65, 6",

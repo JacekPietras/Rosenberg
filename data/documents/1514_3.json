@@ -1,6 +1,11 @@
 {
   "date": "1514",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.7,
+  "research": "Basis: catalogue abstract (Staatsarchiv Wertheim G-Rep. 102 Nr. 7934, https://www.landesarchiv-bw.de/plink/?f=7-710227): feud of Count Georg (II) of Wertheim with Werner von Lutter and Philipp Rüdigheim, 1514-1519; contents include Lutter's detention at Helmstadt and 'Dienst Lutters für die von Rosenberg', and a letter from Johann von Löwenstein, Amtmann at Schweinberg. The Rosenberg reference is only a family name without given names. In Wertheim's archive the only Rosenberg lords in feud/correspondence with the counts around 1500-1541 are the Franken Boxberg Rosenbergs (G-Rep. 49 Nr. 150, 151: Jörg von Rosenberg vs Asmus 1501-1504; G-Rep. 52 Nr. 142 Buchen; G-Rep. 102 Nr. 7544: Michael von Rosenberg 1541; R-US 1519 Mar 6: Georg, Eberhard and Melchior von Rosenberg; https://www.landesarchiv-bw.de/plink/?f=7-7661; https://www2.landesarchiv-bw.de/ofs21/olf/struktur.php?bestand=53159&letztesLimit=suchen&sprungId=8504373); the Wertheim feud with Lutter itself is G-Rep. 49 Nr. 153 (1514). Competing attributions considered: the Kraichgau Helmstatt branch 'Helmstatt gen. von Rosenberg' (recorded only to 1480 in ai_2026.json; 'Helmstadt' here is a place, probably the Würzburg-area village, not that family) and Mönch/Schenk (no indication). Confidence 0.7: probable by regional/relational elimination, but the abstract gives no person, estate or explicit Rosenberg identity, and the place mention 'rosenberg-town' is not stated in the source.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 102 Nr. 7934",

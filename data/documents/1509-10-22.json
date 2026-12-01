@@ -1,6 +1,11 @@
 {
   "date": "1509-10-22",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.96,
+  "research": "Document statements (HStAD, B 8, 9/88; https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=5181327): Archbishop Uriel of Mainz grants a Burglehen of 6 gulden from the Kellerei Steinheim to Wilhelm Wais v. Fauerbach as Lehnsträger of Konrad v. Rosenbach, underage son of the late Wiprecht v. Rosenbach; archive provenance 'v. Rosenbach'. The German reads Rosenbach throughout; the English translation and the mention list (Konrad/Wiprecht von Rosenberg, 'rosenberg-town') erroneously render 'Rosenberg', which is why the label-range tool lists Franken hits. Evidence: the identical Steinheim Burglehen succession and the same guardian/ward are already classified Rosenbach in this project - 1483-04-28.json (Wiprecht, 0.96), 1502-05-25.json (Brising v. Rosenbach as guardian of the same Konrad, 0.97), 1505-10-20_1.json and 1505-10-20_2.json (same Wilhelm Wais v. Fauerbach and Konrad, 0.97), plus the wardship records 1506_1.json and 1510_8.json. Those records tie the fief to the Breuberg/Hainstadt Rosenbach family (Brising, son of Peter v. Rosenbach, Deutsche Inschriften Online DI 63 Nr. 34/91: https://www.inschriften.net/di063/0091/; family overview https://de.wikipedia.org/wiki/Rosenbach_(Adelsgeschlecht)); data/books/ai_2026.json lists Wiprecht under Rosenbach. Competing attribution: Franken is excluded by the German surname and the archive provenance; only the mistranslated English suggests Rosenberg. Confidence 0.96: direct surname and same fief chain, but the abstract itself gives no genealogy. Classification basis: archival abstract.",
   "entries": [
     {
       "source": "HStAD, B 8, 9/88",

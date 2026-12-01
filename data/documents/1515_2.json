@@ -1,6 +1,11 @@
 {
   "date": "1515",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.9,
+  "research": "Document statement (Hohenlohe-Zentralarchiv Neuenstein Ni 5 U 10; https://www.landesarchiv-bw.de/plink/?f=3-74770): Karl von Heßberg (Amtmann zu Kollenberg) and Melchior von Birkenfels replace two former guarantors for Zaisolph von Rosenberg zu Niederstetten as creditor of 1,000 fl (50 fl yearly interest) lent to Christoph and Jörg von Wollmershausen. Evidence: Zaisolph von Rosenberg is the Franken Zaisolph (Zeisolf) of Haltenbergstetten/Niederstetten - 1510_1.json (StAWü, 'Zaisolf von Rosenberg zu Halmerstetten (Haltenbergstetten)') and 1519_2.json (Markgraf Kasimir arbitrates between the cousins Zeisolf and Lorenz von Rosenberg and the Berlichingen/Adelsheim parties); ai_2026.json lists Zaisolph von Rosenberg, Amtmann zu Crailsheim [1531], and Haltenbergstetten [1415-1621]; the Rosenberg share in Niederstetten is among the family's Hohenlohe-area holdings (https://de.wikipedia.org/wiki/Rosenberg_(fr%C3%A4nkisches_Adelsgeschlecht)). The Wollmershausen link (a later Rosenberg marriage into Wollmershausen, 1595, in ai_2026.json) is not relied on. The document names no other Rosenberg family and Zaisolph's seat identifies the Franken branch, though only the surname, title and Niederstetten are given.",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein Ni 5 U 10",

@@ -1,6 +1,8 @@
 {
   "date": "1519",
-  "label": "to review",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.9,
+  "research": "Direct: Hohenlohe-Zentralarchiv Neuenstein GA 10 U 614 and 615 (https://www.landesarchiv-bw.de/plink/?f=3-147599, https://www.landesarchiv-bw.de/plink/?f=3-147600; the second a paper copy of the first) record an agreement between the dean and chapter of Öhringen and Anton Koch von Widdern about the estate of canon Heinrich Hoffmann, arranged by Linhard von Dürn, Lorenz von Rosenberg (who seals), Heinz Rüdt von Bödigheim, Stephan von Adelsheim, Philipp Gewppel, Jörg Weygand (Keller at Buchen) and Ambrosius Erpach (Centgraf at Osterburken). Inference: Lorenz von Rosenberg is the Franken Lorenz, who sits with the same Odenwald officials in 1518-02-02.json and in many Franken records (1519_1.json, 1519_2.json, 1511-02-24_1.json). The Odenwald/Buchen/Osterburken/Nagelsberg officials place him in the Franken family's region; the document does not concern Rosenberg property. Related: 1519_5.json (Anton Koch's declaration sealed by Lorenz). Confidence 0.9 because the identity rests on association and office network, with no alternative Rosenberg Lorenz in this setting.",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein GA 10 U 614",

@@ -1,6 +1,11 @@
 {
   "date": "1510",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.9,
+  "research": "Document statements (Staatsarchiv Wertheim G-Rep. 52 Nr. 142; https://www.landesarchiv-bw.de/plink/?f=7-5218): correspondence (1510, 1515, 1525, 1541) of Count Michael II of Wertheim and Countess Barbara of Wertheim with the lords von Rosenberg about the village of Buchen. Evidence: 'Buchen' most plausibly means Buch am Ahorn, a Wertheim fief held by the Franken Rosenbergs: 1497-10-21.json (Proposed: Franken, 0.98; Arnold's Lehenrevers to Count Michael for half of Dorf Buch), 1550-02-21_1.json, 1557-05-03.json, 1572_8.json and 1576_8.json (Wertheim-Rosenberg fief disputes over Buch am Ahorn); data/books/ai_2026.json lists 'Buch am Ahorn [1408-1560]' among the Franken estates. The same Wertheim series G-Rep. 52 records Franken Rosenbergs corresponding with Count Michael II (1498_2.json 0.96, 1501_9.json 0.9, 1507_7.json 0.85); 1506-12-27_1.json (Franken) also shows Hanns von Rosenberg holding a Hof zu Buchen from Mainz. Michael and Barbara von Wertheim appear in Franken-labeled records (1530_1.json, 1532_11.json, 1533_9.json). Either reading of Buchen (Buch am Ahorn or Buchen/Rosenberg in the Odenwald) points to the Franken house; the Mönch von Rosenberg line is not suggested by a Wertheim lord-vassal relationship in this period. Confidence 0.9 because the abstract does not name the individual Rosenbergs and Buchen/Buch am Ahorn is inferred. Classification basis: archival abstract.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 52 Nr. 142",

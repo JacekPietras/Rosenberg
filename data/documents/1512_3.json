@@ -1,6 +1,11 @@
 {
   "date": "1512",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.95,
+  "research": "Leonhard von Rosenberg is explicitly 'Amtmann in Uffenheim' (Staatsarchiv Wertheim G-Rep. 52 Nr. 201, https://www.landesarchiv-bw.de/plink/?f=7-5367; abstract only). 1507_1.json (Margrave Friedrich of Brandenburg enfeoffs 'Linhart von Rosenberg, seinen Amtmann zu Uffenheim', with Waldmannshofen inherited from his brother Ritter Hieronymus) and 1514-10-01.json (Linhart von Rosenberg, Amtmann zu Uffenheim, again in 1514) identify the same office-holder; 1491_2.json names Linhart as a son of Ritter Erasmus von Rosenberg with brothers Hieronymus and Contz, and ai_2026.json lists Erasmus (Amtmann zu Uffenheim) and Leonhard zu Uttenhofen [1491-1511] in the Franken family; 1511-02-24_1.json lists Linhart among the Rosenberg 'Gevettern' with Zeißolf and Lorenz. Jörg Truchseß, Ritter, matches Georg Truchseß von Baldersheim, Ritter (1510-08-12_1.json, also an Uffenheim-region record). The distinctive office and genealogy leave no credible competing family; remaining uncertainty is only that this is an abstract of a letter with no text.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 52 Nr. 201",

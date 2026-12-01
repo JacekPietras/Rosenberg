@@ -1,6 +1,11 @@
 {
   "date": "1513",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.97,
+  "research": "Basis: catalogue abstract (Hohenlohe-Zentralarchiv Neuenstein Ni 5 Bü 612, https://www.landesarchiv-bw.de/plink/?f=3-75514): Georg Adelmann von Adelmannsfelden sells a third of the wine tithe at Haltenbergstetten to Zaisolf von Rosenberg, 1513 (copies). Haltenbergstetten (castle and market) was a Franken estate 1415-1621 and Zaisolph von Rosenberg is a documented Franken knight (ai_2026.json; Ritter Zeißolf in 1511-02-24_1.json; label-range results for Zaisolph von Rosenberg are Franken). The same Neuenstein Bestand Ni 5 documents the 'Herrschaft Haltenbergstetten' of Zaisolf and Georg Sigmund von Rosenberg (Bü 612-621). Unique estate plus person; no credible competing family (note: the mention 'niederstetten-schloss' is only a nearby place).",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein Ni 5 Bü 612",

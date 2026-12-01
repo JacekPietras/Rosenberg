@@ -1,6 +1,8 @@
 {
   "date": "1519",
-  "label": "to review",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.9,
+  "research": "Direct: Staatsarchiv Wertheim G-Rep. 32 Nr. 289 (https://www.landesarchiv-bw.de/plink/?f=7-776846) is a miscellaneous Wertheim file (1519-1787) that includes the correspondence of Count Georg II of Wertheim with the lords von Rosenberg (1519-1522) about the Rosenbergs' claims to Kupprichhausen against Bronnbach Abbey and the arrangement of a hearing before Mainz. Inference: the Rosenbergs of Boxberg/Franken held Kupprichhausen and nearby rights on the Tauber (1395-08-23.json, 1479_1.json, 1519-03-06.json where Georg, Eberhard and Melchior von Rosenberg dispute with Kupprichhausen and Bronnbach, 1597_2.json, 1628_12.json, all Franken). No other Rosenberg house operated around Bronnbach. The rest of the file (Wertheim/Bronnbach, witch trials, etc.) is unrelated, but the Rosenberg part is a Franken family matter. Confidence 0.9.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 32 Nr. 289",

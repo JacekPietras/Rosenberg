@@ -1,6 +1,11 @@
 {
   "date": "1517-08-28",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.9,
+  "research": "Document statement (Hauptstaatsarchiv Stuttgart A 18 Bü 2 c, 25; https://www.landesarchiv-bw.de/plink/?f=1-2779334): Hans Melchior von Rosenberg gives a Revers to Duke Ulrich of Württemberg for his Bestallung (appointment/service); the rest of the abstract is unclear. Evidence: Hans Melchior is the Franken brother of Hans Thomas von Rosenberg zu Boxberg (1517-06-04.json names him as 'Bruder des Hans Thoman von Rosenberg zu Boxberg'; 1521-04-08_1.json and 1521-04-08_2.json show him ceding his share of Boxberg to the Palatinate; 1518-10-14_1.json names him with Hans Thomas and Hans Ulrich). ai_2026.json lists Hans Melchior von Rosenberg [1517-1523]. The project's facts also show Hans Thomas dealing with Duke Ulrich in 1534-1535 (sent by Herzog Ulrich to the Landgraf), so a Württemberg link fits the family, though it is not proof here. The document does not mention Boxberg itself, so the identification rests on the name and 1517 date; no other Rosenberg family has a Hans Melchior in the project data.",
   "entries": [
     {
       "source": "Hauptstaatsarchiv Stuttgart A 18 Bü 2 c, 25",

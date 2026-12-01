@@ -1,6 +1,11 @@
 {
   "date": "1523",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.9,
+  "research": "Direct evidence: Friedrich von Rosenberg writes to the Würzburg bishop about the Palatinate's dispute over his right of collation to the parish of Boxberg. The Boxberg parish patronage belonged to the Franken Rosenberg (ai_2026.json: Boxberg (castle and town) [1381-1561], patronage of Wölchingen etc. bought 1381); 1511-07-18.json has Arnold von Rosenberg as patron and lord of the Boxberg parish, and 1511-02-24_1.json has Friedrich von Rosenberg zu Boxberg (heir of Jörg von Rosenberg, with Zeisolf as guarantor). Related: the Friedrich von Rosenberg records of 1463-1521 (found with scripts/document_label_ranges.mjs) are labelled Franken; Boxberg returned to the Palatinate after the 1523 destruction (https://de.wikipedia.org/wiki/Boxberg_(Baden)), which fits the Palatinate/Rosenberg patronage conflict. Uncertainty: the abstract's date 1523 is catalogued, and Friedrich is attested up to 1521, so the exact author/date is uncertain, but no other family has Boxberg patronage. Confidence 0.9.",
   "entries": [
     {
       "source": "StAWü, Geistliche Sachen 1451",

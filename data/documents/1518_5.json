@@ -1,6 +1,8 @@
 {
   "date": "1518",
-  "label": "to review",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.95,
+  "research": "Direct: Hohenlohe-Zentralarchiv Neuenstein Ni 5 Bü 1 (https://www.landesarchiv-bw.de/plink/?f=3-74753) records an arbitration award by Count Palatine Friedrich and Margrave Kasimir of Brandenburg in the Boxberg disputes between Hans Thomas von Rosenberg and his brothers and Georg von Rosenberg and his brothers. Boxberg (castle and town) was the principal Franken possession of the Rosenbergs (ai_2026.json: Boxberg [1381-1561]; destroyed by the Swabian League in 1523). Related records: 1517_3.json (Hans Thomas von Rosenberg, Würzburg correspondence with Elector Ludwig of the Palatinate, Franken) and 1536_15.json (Boxberg castle of Hans Thomas von Rosenberg destroyed 1523). The record directly documents an internal Franken family partition dispute with no competing family. Confidence is high; no credible alternative.",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein Ni 5 Bü 1",

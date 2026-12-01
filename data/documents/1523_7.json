@@ -1,6 +1,11 @@
 {
   "date": "1523-1523",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.93,
+  "research": "Direct evidence: the abstract names Zeysolf von Rosenberg, Ritter, as defendant before the Reichsregiment in Nuremberg (breach of the peace for helping a wounded retainer of his brother-in-law Mangold von Eberstein; correspondence with the Elector Palatine). Identification: Zeisolf is the brother of Margaretha von Rosenberg, Mangold's wife (1492_1.json, 1522_10.json, 1526_1.json - all Franken); ai_2026.json lists Zaisolph von Rosenberg, Amtmann zu Crailsheim, and Margaretha, widow of Mangold von Eberstein, under the Franken family. Zeisolf is Ritter, and a guarantor with Franken Rosenbergs in 1510-08-19.json and 1511-02-24_1.json; 1523-06-01.json (Lorenz Fries, Hohe Registratur) has the Würzburg bishop address Zaiselph von Rosenberg in the same Swabian League crisis; 1525-04-03.json also names him at Niederstetten. External: Mangold von Eberstein's feud, with his Rosenberg brothers-in-law Zeisolf, Kunz and Lorenz as allies (https://slaegtsbibliotek.dk/2025/956252.pdf); Rosenberg involvement in the 1523 Absberger Fehde (https://www.waldmannshofen.de/geschichte_plackerey_cuntz_v_rosenberg.htm). The abstract's 'Schwager ... Pfalzgraf bei Rhein' is odd but does not affect the family. No competing family; confidence 0.93.",
   "entries": [
     {
       "source": "StAWü, Mainzer Regierungsarchiv Ritterschaft 565/1869",

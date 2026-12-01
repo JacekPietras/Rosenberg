@@ -1,6 +1,8 @@
 {
   "date": "1518",
-  "label": "to review",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.8,
+  "research": "Direct: Staatsarchiv Wertheim G-Rep. 102 Nr. 2481 (https://www.landesarchiv-bw.de/plink/?f=7-323885), a file on the parish of Pülfringen (1518-1632), lists disputes between the pastor and Lorenz von Rosenberg in 1518. Inference: this is the Franken Lorenz von Rosenberg, who appears in many Franken records (1519_1.json, 1519_2.json, 1511-02-24_1.json, 1533-01-30.json). Related Franken records show the Rosenbergs claiming rights in the Pülfringen parish and its filials: 1554_8.json (pastor of Pülfringen v. Konrad von Rosenberg zu Waldmannshofen over the parish and Brehmen tithes) and 1566_2.json (Wertheim v. the Rosenberg knights over the parish rights of Pülfringen and Hirschlanden, with filials Brehmen and Hohenstadt), both Franken. Brehmen and Hirschlanden are listed Franken estates in ai_2026.json. The abstract does not state the subject of the 1518 dispute, so the link is inferred from the Rosenberg rights over this parish; no competing Rosenberg house operates in the Tauber/Wertheim region. Confidence reflects that only a one-line mention of the dispute survives.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 102 Nr. 2481",

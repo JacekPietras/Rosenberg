@@ -1,6 +1,11 @@
 {
   "date": "1510",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.95,
+  "research": "Document statements (HStAD, E 12, 11/34; https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=5195214): Reichskammergericht case of Hans von Bleichenbach against Wilhelm Wais von Fauerbach over the guardianship (Vormundschaft) of Konrad von Rosenbach, 1510. The German reads Rosenbach; the English translation and mention ('Konrad von Rosenberg') erroneously render Rosenberg, which is why the label-range tool lists Franken hits for Konrad. Evidence: Wilhelm Wais v. Fauerbach is the guardian and fief-holder of the underage Konrad v. Rosenbach, son of the late Wiprecht, in 1505-10-20_1.json, 1505-10-20_2.json (both Proposed: Rosenbach, 0.97) and 1509-10-22.json; 1502-05-25.json (0.97) shows Brising v. Rosenbach as the earlier guardian of the same Konrad, and 1506_1.json (0.95) records the guardian's disputes over Konrad's fief succession around Ortenberg/Lindheim. Bleichenbach lies in the Ortenberg area where the Rosenbach/Wiprecht holdings are recorded (1455-11-19.json, 1476_2.json). The family is the Breuberg/Hainstadt Rosenbach (https://de.wikipedia.org/wiki/Rosenbach_(Adelsgeschlecht); data/books/ai_2026.json). Competing attribution: Franken excluded by the German surname; no Rosenberg estate or person is named. Confidence 0.95: same ward and guardian as the classified series, but this abstract names no estate and gives no genealogy. Classification basis: archival abstract.",
   "entries": [
     {
       "source": "HStAD, E 12, 11/34",

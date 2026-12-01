@@ -1,6 +1,11 @@
 {
   "date": "1515-04-27",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.96,
+  "research": "Direct text: the German abstract (HStAD, B 8, 9/98; https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=5535473) reads 'Konrad v. Rosenbach, Sohn des verstorbenen Wiprecht', not Rosenberg; the English translation and the mention field wrongly render it 'Konrad von Rosenberg' (left unchanged). Archbishop Albrecht of Mainz grants him a Burglehen of 6 gulden yearly from the Kellerei Steinheim. Corroboration: the identical 6-gulden Steinheim Burglehen runs through the project's Rosenbach series - Wiprecht von Rosenbach in 1470-03-18_2.json (HStAD B 8, 9/42) and 1483-04-28.json (B 8, 9/52); and Konrad, underage son of the late Wiprecht, under guardians Brising von Rosenbach (1502-05-25.json, B 8, 9/74), Wilhelm Weise von Fauerbach (1505-10-20_1.json, 1509-10-22.json, B 8, 9/88). This is the next renewal of that fief after the 1509 grant (inference, same fief, same Konrad son of Wiprecht). Genealogical anchor: Deutsche Wikipedia on Wiprecht von Rosenbach (1549-1607, Grand Prior of the Order of St John) gives him as a son of Konrad von Rosenbach zu Lindheim of the Breuberg/Hainstadt family (https://de.wikipedia.org/wiki/Wiprecht_von_Rosenbach); the identification of this Konrad with that Konrad is inference from the shared name and Wiprecht naming pattern. Competing attribution: Franken, only through the translated spelling 'Rosenberg'; no Franken record shows a Konrad son of a Wiprecht with a Steinheim Burglehen (the Franken Wiprecht of 1321-1332 is two centuries earlier). Existing 'Proposed: Rosenbach' on related records agrees but was not relied on alone.",
   "entries": [
     {
       "source": "HStAD, B 8, 9/98",

@@ -1,6 +1,11 @@
 {
   "date": "1524",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.83,
+  "research": "Basis: Staatsarchiv Wertheim G-Rep. 102 Nr. 2239 catalogue abstract only. The Amorbach monastery's claim against the mayor of Pülfringen (Bastian Schaffer), who relies on seizures by 'Lorenz von Rosenberg, Amtmann zu Möckmühl'. Identification (inference): Lorenz von Rosenberg is attested in this period only among Franken Rosenbergs: Zehntstreit with Mosbach, Diedersheim and Zimmern (1519_1.json), Bürge for Kunz von Rosenberg in 1523 and Kunz's cousin (https://www.waldmannshofen.de/geschichte_plackerey_cuntz_v_rosenberg.htm), ally of Mangold von Eberstein (https://slaegtsbibliotek.dk/2025/956252.pdf), arbitrator in 1526-27 (1526_25.json, 1527-09-04.json), fiefs at Baldersheim (1538_2.json), father of Philipp Jakob and Kunz der Ältere (1553_1.json); ai_2026.json lists Lorenz von Rosenberg [1538-1551] under Franken. Pülfringen and Amorbach lie in the Tauber/Odenwald area. Gap: Möckmühl was Württemberg after 1504 and the known Amtmänner there include Götz von Berlichingen (1518/19) and Wolf von Vellberg after 1525 (https://de.wikipedia.org/wiki/Oberamt_M%C3%B6ckm%C3%BChl); a Lorenz as Amtmann of Möckmühl is not otherwise confirmed in the project (the earlier Möckmühl Rosenberg Amtmann was Ulrich in 1458). The office may be an archivist's error or another office, but no non-Franken Lorenz von Rosenberg is known. Confidence 0.83.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 102 Nr. 2239",

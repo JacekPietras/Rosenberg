@@ -1,6 +1,11 @@
 {
   "date": "1516",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.9,
+  "research": "Document statement (Staatsarchiv Wertheim G-Rep. 102 Nr. 3579; https://www.landesarchiv-bw.de/plink/?f=7-342396): the correspondence of Count Georg II of Wertheim with Joachim von Stettenberg includes a 1516 dispute over Stettenberg's alleged lies when escorting home the wife of Hans Thomas von Rosenberg. Evidence: Hans Thomas von Rosenberg is the Franken Hans Thomas zu Boxberg (1517-06-04.json names him as such, with his brother Hans Melchior; 1518_5.json and 1518-10-14_1.json concern the Boxberg dispute among Rosenberg cousins; 1523-01-14.json his role with Sickingen; ai_2026.json lists him as Hans Thomas von Rosenberg zu Boxberg [1517-1537]), and the Wertheim archive also holds Rosenberg-related 1516 material (1516-12-11.json). The abstract does not give his seat, so the identification is inference from the unusual double name and 1516 date; no other Hans Thomas von Rosenberg is known from the project's other families. The wife's identity and the substance of the quarrel are not stated.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 102 Nr. 3579",

@@ -1,6 +1,11 @@
 {
   "date": "1524",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.88,
+  "research": "Basis: Staatsarchiv Wertheim R-Lit. Br Nr. 1091 catalogue abstract only: disputes with the lords von Rosenberg over rights at Kupprichshausen, containing a compilation of the 'Rosenbergische Rechte'. The text names no individual. Evidence (inference from place): Kupprichshausen belonged to the Herrschaft Schüpf in the Schüpfergrund, held by the Franken Rosenberg (ai_2026.json: Schüpf and Unterschüpf [1439-1617]); the Rosenberg share in Kupprichshausen is attested in 1544_18.json, 1543_7.json (Albrecht von Rosenberg, Kupprichshausen) and 1624_4.json. External: https://www.boxberg.de/stadt-boxberg/die-stadtteile (until 1632 under the Rosenberg lordship of Schüpf, shared with Dottenheim since 1388; village arms are the Rosenberg arms) and https://wp.peterdietz.de/herkunftsorte-der-familie-dietz/ (Albrecht von Rosenberg fief 1479-1572). Reasoning: a place alone is not proof, but Kupprichshausen is distinctive and the Schüpfergrund is documented Franken Rosenberg territory; no other Rosenberg family held lordship there. The Bronnbach/Wertheim archive series does not name which Rosenberg in 1524. Confidence 0.88.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim R-Lit. Br Nr. 1091",
