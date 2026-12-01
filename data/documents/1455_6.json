@@ -2,7 +2,6 @@
   "date": "1455",
   "label": "Mönch",
   "confidence": 0.99,
-  "research": "The abstract names Ludwig Münch von Rosenberg, son of the deceased Hans Münch; the distinctive Münch designation directly identifies this family. The date, father, and Wertheim grant match 1455-04-11.json, which describes half the Hohenstadt tithe.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 2a Rosenberg B 6",
@@ -21,13 +20,10 @@
   ],
   "mention": [
     {
-      "person": "Hans Mönch"
+      "person": "Hans Mönch von Rosenberg"
     },
     {
-      "person": "Ludwig Mönch"
-    },
-    {
-      "place": "rosenberg-town"
+      "person": "Ludwig Mönch von Rosenberg"
     }
   ]
 }

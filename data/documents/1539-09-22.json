@@ -2,7 +2,6 @@
   "date": "1539-09-22",
   "label": "Mönch",
   "confidence": 0.99,
-  "research": "The charter explicitly calls Jos Minch von Rosenberg Obervogt am Schwarzwald, acting ex officio. The Landesarchiv identifies Jodok (Jost) Münch von Rosenberg as appointed Obervogt zu Schwarzwald in 1534 (https://www.landesarchiv-bw.de/plink/?f=1-2651337); 1532-12-02.json records Jos Munich in the same office in 1535. The distinctive surname and office identify the Mönch house, rather than Franken.",
   "entries": [
     {
       "source": [
@@ -21,7 +20,10 @@
   ],
   "mention": [
     {
-      "place": "rosenberg-town"
+      "person": "Jost Mönch von Rosenberg",
+      "personTitle": [
+        "Obervogt zu Schwarzwald"
+      ]
     }
   ]
 }

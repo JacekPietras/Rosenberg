@@ -34,7 +34,7 @@ repeated extraction adds nothing. The probabilities are uncalibrated.
 | Family | see below | 35 | Total capped at 16 |
 
 Titles are compared by meaning: equivalents from `data/titles-age.md` and `data/titles-office.md`, place
-variants from `data/places.json`. Office words are `Vogt`, `Amtmann`,
+variants from `data/places.json`. Office words are `Vogt`, `Obervogt`, `Amtmann`,
 `Hofmeister`, `Burggraf`, `Domherr`, `Vizedom`, `Komtur`, `Keller`,
 `Schultheiß`. `Reichsvogt` (including `Reichs Vogt` and `Reichs-Vogt`) is
 compared as `Vogt` for scoped office evidence, while its distinct title is

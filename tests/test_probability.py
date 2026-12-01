@@ -116,6 +116,11 @@ class ProbabilityTests(unittest.TestCase):
         self.assertFalse(any('office scope' in f['name'] for f in different['features']))
         self.assertLess(different['probability'], exact['probability'])
 
+    def test_obervogt_is_a_scoped_office(self):
+        self.assertEqual(('office', 'obervogt north'), title_category('Obervogt zu North', self.names))
+        comparison = self.model.compare(self.profile('Obervogt zu North'), self.profile('Obervogt in North'))
+        self.assertTrue(any(f['name'] == 'office title: obervogt north' for f in comparison['features']))
+
     def test_source_factors_and_guess_factor_apply_independently(self):
         for category, source_factor in [('documents', 1), ('images', 1), ('books', .5), ('notes', .5)]:
             for kind, guess_factor in [('facts', 1), ('guesses', DEFAULTS['guessWeight'])]:

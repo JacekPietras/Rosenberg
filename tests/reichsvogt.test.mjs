@@ -17,3 +17,10 @@ test('recognizes Reichsvogt variants and retains the imperial title', () => {
       [{ route: 'Eberhard von Rosenberg', values: ['Reichsvogt zu Lauda'] }]);
   }
 });
+
+test('recognizes Obervogt as an office title', () => {
+  const pattern = buildSourcePersonPattern(names, 'von', places, titles);
+  const result = findPersonNameMentions('Eberhard von Rosenberg, Obervogt zu Lauda', titles, '', 'von', names, '', places, pattern);
+  assert.deepEqual(result.singles.map(({ route, titles: values }) => ({ route, values })),
+    [{ route: 'Eberhard von Rosenberg', values: ['Obervogt zu Lauda'] }]);
+});
