@@ -2,18 +2,17 @@
   "date": "1376-06-25",
   "label": "Rorschach",
   "confidence": 0.98,
-  "research": "The abstract names Rudolf von Rosenberg as creditor of Reichenau concerning imprisonment of its Steckborn officer. The scholarly Chartularium Sangallense, no. 5515, explicitly identifies him with Rosenberg at Herisau: https://stadtarchiv.ch/inhalt/CS_Bd_09.pdf#page=205. Its no. 5493 identifies a contemporary Rudolf of Rosenberg at Berneck; compare 1378 evidence for Rudolf of Zuckenriet at https://www.e-rara.ch/download/pdf/29750455.pdf#page=10. The identification with the eastern Swiss Rorschach house is strong; exact branch is not necessary.",
   "entries": [
     {
       "source": "Bürgerarchiv Steckborn, 2., 1376 VI 25",
       "url": "https://www.monasterium.net/mom/CSGIX/1376_VI_25.1/charter",
       "german": "Abt Eberhard der Reichenau 1 verpfändet den Gotteshausleuten von Steckborn und Berlingen 2 für 40 Pfund . . ., die selben pfenning gentzlich komen sint an die gúlt, die wir herr Růdolffen von Rosenberg 3 schuldig siien von der geuangnúst wegen Johansen des Smides v´nsers ammans von Stekboren 4 , . . . den Weinzehnten in Steckborn und Berlingen.",
-      "english": "Abbot Eberhard of Reichenau pledges to the abbey’s people of Steckborn and Berlingen the wine tithe in Steckborn and Berlingen for 40 pounds … . The money has all gone toward the debt owed by us to Lord Růdolf von Rosenberg because of the imprisonment of Johann the Smith, our Amtmann zu Steckborn."
+      "english": "Abbot Eberhard of Reichenau pledges to the abbey’s people of Steckborn and Berlingen the wine tithe in Steckborn and Berlingen for 40 pounds … . The money has all gone toward the debt owed by us to Lord Rudolf von Rosenberg because of the imprisonment of Johann the Smith, our Amtmann zu Steckborn."
     }
   ],
   "mention": [
     {
-      "place": "rosenberg-town"
+      "person": "Rudolf von Rosenberg"
     }
   ]
 }

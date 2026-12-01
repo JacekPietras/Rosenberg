@@ -2,7 +2,6 @@
   "date": "1459-12-20",
   "label": "Schenk",
   "confidence": 0.98,
-  "research": "The German archival abstract explicitly identifies Peter Busch’s opponent as Burkhard Schenk von Roßberg in litigation before the Würzburg courts. His Schenk designation and Roßberg identify the Schenk family rather than the Franconian von Rosenbergs. The English translation omits his name, and the archival abstract’s closing clause is incomplete.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 7a Lade XXIII D Nr. 70",
@@ -25,6 +24,9 @@
       "personTitle": [
         "Bischof zu Würzburg"
       ]
+    },
+    {
+      "person": "Burkhard Schenk von Rosenberg"
     },
     {
       "place": "wurzburg"
