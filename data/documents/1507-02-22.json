@@ -1,6 +1,11 @@
 {
   "date": "1507-02-22",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.9,
+  "research": "Document statements (Hohenlohe-Zentralarchiv Neuenstein Oe 1 Bü 9994): Count Johann von Hohenlohe sells his share in the village and its rights at Münster to Zaisolph von Rosenberg. Evidence: the same Count Johann von Hohenlohe (with Count Kraft) wrote to Erasmus, Friedrich and Zaisolf von Rosenberg in 1501_13.json (Franken) about redeeming five villages, and 'Zeisolf von Rosenberg, Ritter, zu Haltenbergstetten' appears in 1509-02-03.json (Franken) giving surety for a Hohenlohe debt; Haltenbergstetten is a Franken seat [1415-1621] per data/books/ai_2026.json, which also lists the family members Zaisolph (Amtmann zu Crailsheim [1531]; brother of Ludwig [1540-1560]; [1577]). The distinctive name Zaisolph is attested only in the Franken family, and the Hohenlohe provenance of the archive and parties is the Franken heartland. Competing attribution: none known. Confidence 0.9: the buyer's identity with the Franken Zaisolph is inferred from the distinctive name and the identical Hohenlohe counterparties, not stated by a seat title in this abstract. Classification basis: archival abstract.",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein Oe 1 Bü 9994",

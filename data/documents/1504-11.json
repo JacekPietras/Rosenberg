@@ -1,7 +1,12 @@
 {
   "date": "1504-11",
   "place": "sine loco",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.95,
+  "research": "The history of Wilwolt von Schaumburg, probably by Ludwig von Eyb the Younger (RI XIV,4,1 n. 19286, https://www.regesta-imperii.de/id/1504-11-00_1_0_14_4_0_3570_19286), judges that Duke Ruprecht of the Palatinate entrusted the conduct of the Landshut War of Succession to 'a Bavarian' — Jörg Wisbeck, Georg von Rosenberg, and Adam von Törring — men who had never properly led a major war. The document gives Georg no seat, so the family attribution is inference from the identical person, role, and campaign in sibling records: the same captain trio (Wispekh, Rosenberg, Törringen) seals the hostile manifesto in 1504-11-06.json; Georg fled Traunstein/Trostberg (1504-11-01.json, 1504-11-02.json) and was gravely wounded in the arm (1504-12-03.json, 1504-12-06.json); RI XIV,4,1 n. 19256 (1504-10-22_2.json) calls 'Jörg von Rosenberg und andere aus dem Land Franken' adherents of the late Duke Ruprecht under the imperial ban executed by Erasmus von Wertheim (same mandate as 1504-10-12.json and 1504-10-22_1.json, both labeled Franken). Sibling records identify this captain as Ritter Jörg von Rosenberg zu Boxberg: councillor and Hauptmann of Kurfürst Philipp von der Pfalz (1503-08-07.json, GLA Karlsruhe 67 Nr. 819, 184, Franken), 'Ritter Jörg von Rosenberg zu Boxberg' (1502-06-05.json, GLA 69 von Helmstatt U 599, Franken), feuding with Graf Asmus von Wertheim (1501_8.json, 1501_10.json; scholarship cited there incl. Klaus Graf, https://hsozkult.geschichte.hu-berlin.de/BEITRAG/essays/grkl0500.htm), and holding Lauda fiefs of the Palatinate in 1505 (1505-08-12.json, Franken). Boxberg is a signature estate of the Franken (Bauland/Odenwald) Rosenbergs, who served the counts palatine (data/books/ai_2026.json). Competing families are implausible: Schenk bearers are styled 'Schenk' and belong to Würzburg/Roßberg, the Rožmberks (Czechia) had no Georg in 1504, and Mönch is unattested after 1421. Proposed: Franken, confidence 0.95.",
   "entries": [
     {
       "source": "RI XIV,4,1 n. 19286",

@@ -1,6 +1,11 @@
 {
   "date": "1503-04-03",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.93,
+  "research": "Document statements: Peter von Gebsattel certifies that he replaces the late Kunz Rüdt von Collenberg as guarantor of the 100-fl. life annuity granted by Graf Johann von Wertheim on 1 June 1458 to Wilhelm von Dottenheim zu Schüpf and his cousin Wilhelm zu Messelhausen; the 1458 guarantors were Asmus (Erasmus) von Rosenberg, Kunz Rüdt von Collenberg, Moritz von Thüngen and Wendel von Riedern, and the dorsal note records that Eberhard von Hartheim requested to act in place of the late lord Asmus von Rosenberg ('hern Asmus von Rosenberg seligen stat Eberhart von Hartheim ersucht'). Inference for attribution: the deceased guarantor is Erasmus von Rosenberg of the Franconian (Franken) house — attested as Amtmann zu Uffenheim 1451-1495 (data/books/ai_2026.json) and alive in 1501, when he bought the 'five villages' (Neubronn, Oberndorf, Rinderfeld, Wermutshausen, Streichental) with Zaisolph von Rosenberg from the Counts of Hohenlohe (1501_7.json, Proposed: Franken 0.98; 1501_13.json, Franken, a 1501 letter of the Hohenlohe counts to Erasmus, Friedrich and Zaisolph von Rosenberg); his death thus fell in 1501-1503, matching the 'seligen' note. The annuity beneficiaries are Dottenheim lords of Schüpf — the Schüpf/Oberschüpf Ganerbschaft held jointly by the Franken Rosenbergs and the Dottenheims (ai_2026.json Franken estates Schüpf/Unterschüpf; 1501_11.json research). Eberhard von Hartheim, acting in the late Erasmus's place, belongs to the same kin network: Walpurga von Rosenberg married Georg von Hartheim (1484-04-13.json, Franken). Wertheim, Thüngen, Riedern and Collenberg are all Tauber-Franconian nobles. No competing Rosenberg family held Schüpf or the five villages. Confidence 0.93.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 100 U 1503 April 3",

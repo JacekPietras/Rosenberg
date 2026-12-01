@@ -1,7 +1,12 @@
 {
   "date": "1503-12-09",
   "place": "Ingolstadt",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.85,
+  "research": "Document statement: Ludwig von Hutten reports to Bishop Lorenz of Würzburg that, after the Bishop of Eichstätt recalled his horsemen on Duke Georg of Bavaria-Landshut's death, the Lower Bavarian councillors sent 'Herrn Jörg von Rosenberg' to that bishop asking him to let the horsemen remain until the Landtag ended or the funeral (RI XIV,4,2 n. 20813; https://www.regesta-imperii.de/id/1503-12-09_1_0_14_4_1_1308_20813); the Würzburg horsemen were still at Ingolstadt. The letter does not state Jörg's seat or family. Attribution inference: the contemporary chronicler Kilian Leib (1504-04.json) names 'the famed warrior (bellator famosus) Georg von Rosenberg' among the Franconian golden knights of the Würzburg contingent under Siegmund von Thüngen in this same Landshut succession affair ('sie alle waren Franken und goldene Ritter'), and data/books/bauer_1872.json records that Georg (Jörg II) von Rosenberg zu Boxberg, Ritter — the Franconian (Franken) knight who feuded with Graf Asmus von Wertheim 1500-1504 (1501_1.json, 1501_10.json, 1502_5.json, 1502_6.json, all Franken) and served as Palatine Amtmann at Lauda in 1502 (1502_3.json, Franken) — fought on the Palatine side in the Bavarian Succession War of 1504 and was dead by 1509. No other Georg von Rosenberg is attested in 1503 (Georg III appears only from 1513; data/books/ai_2026.json), and no competing Rosenberg house has Landshut-war or Würzburg-contingent ties. The envoy is therefore very probably the same Franken knight, but the document's silence on his identity keeps a residue of doubt. Parallel letter: 1503-12-09_2.json. Confidence 0.85.",
   "entries": [
     {
       "source": "RI XIV,4,2 n. 20813",

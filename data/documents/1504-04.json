@@ -1,7 +1,12 @@
 {
   "date": "1504-04",
   "place": "sine loco",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.95,
+  "research": "RI XIV,4,2 n. 21103 (https://www.regesta-imperii.de/id/1504-04-26_11_0_14_4_1_1600_21103): the contemporary chronicler Kilian Leib (d. 1553), in his Annales sui temporis on the outbreak of the Bavarian war (Landshuter Erbfolgekrieg), names among the horsemen serving Herzog Ruprecht 'desgleichen Georg von Velberg, der berühmte Kriegsheld =bellator famosus Georg von Rosenberg und Wolfgang Gf von Castel; sie alle waren Franken und goldene Ritter' — a direct statement that this Georg von Rosenberg was a Franconian ('sie alle waren Franken'). He served alongside Georg Truchseß von Baldersheim under the 'goldenen Ritter' Siegmund von Thüngen, leading the horsemen Bischof Lorenz Bibra of Würzburg had sent Herzog Georg von Bayern-Landshut. This is the Boxberg-line knight of the Bauland von Rosenberg (Franken): the same commander addressed by the king in March 1504 (1504-03-18_1.json, 1504-03-31.json), who forced the surrender of the city of Landshut from the castle's guns on 17 April 1504 (1504-04-19.json) and sealed the Landshut estates' feud declaration of 3 May 1504 (1504-05-03.json); modern scholarship confirms him as one of Ruprecht's commanders (Gugau, 'Der Bairische Krieg': https://www.utzverlag.de/assets/pdf/44387dbl.pdf; https://de.wikipedia.org/wiki/Landshuter_Erbfolgekrieg). His Franken identity is independently corroborated by his Palatine service at Lauda (1501-08-21.json, labeled Franken), his 1500 imperial-ban absolution with Graf Asmus von Wertheim and Sigmund von Thüngen (1500-04-16.json, Proposed: Franken, with research), and the Boxberg feuds with the bishops of Würzburg in the Hohe Registratur of Lorenz Fries (https://www.historisches-unterfranken.uni-wuerzburg.de/fries/fries-results.php?eintrag=1663). The chronicle's explicit 'Franken' statement and the consistent command network leave no credible competing attribution.",
   "entries": [
     {
       "source": "RI XIV,4,2 n. 21103",

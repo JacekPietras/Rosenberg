@@ -1,6 +1,8 @@
 {
   "date": "1507-11-30",
-  "label": "to review",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.9,
+  "research": "Direct: The archival abstract (Hauptstaatsarchiv Stuttgart A 130 Bü 2, 2, 1; https://www.landesarchiv-bw.de/plink/?f=1-2846076) reports a dispute between the Master of the Teutonic Order (Deutschmeister) and Arnold von Rosenberg over the costs of a lawsuit Arnold won concerning his right to tax a Teutonic Order farm near Mergentheim called Ullingen; the order seeks advice on responding to the Kammergericht judgment and protection against Rosenberg's violence. Inference: This Arnold belongs to the Franken (Bauland/Odenwald) kin group seated at Boxberg near Mergentheim: 1484-03-28_1.json (GLA Karlsruhe 43 Nr. 1236, Franken) names the brothers Michael, Arnold and Friedrich von Rosenberg dividing shares in the three lakes and ditches at Boxberg; 1498_2.json (Proposed: Franken, 0.96) groups Arnold with Ritters Jörg, Friedrich, Asmus and Lorenz von Rosenberg in letters to Graf Michael II von Wertheim, including disputes between Arnold and Lorenz; and the same Deutschmeister Hartmann von Stockheim asked Duke Ulrich von Württemberg for advice on his proceedings against Arnold von Rosenberg in 1505-09-09.json (HStA A 130 Bü 2, 2). Competing attributions: no other Rosenberg family appears in Teutonic Order litigation around Mergentheim in this period; the Mönch von Rosenberg served the order in Prussia (commander at Osterode, ai_2026 Mönch entry) but consistently used the Mönch epithet and are not tied to Boxberg or Mergentheim taxation rights.",
   "entries": [
     {
       "source": "Hauptstaatsarchiv Stuttgart A 130 Bü 2, 2, 1",

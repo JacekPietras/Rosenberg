@@ -1,6 +1,11 @@
 {
   "date": "1503",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.95,
+  "research": "Document statement: Friedrich von Brandenburg confirms in 1503 a contract between Johann von Hohenlohe and Zaisolph (Zeisolf) von Rosenberg, concluded at Haltenbergstetten, over rights and privileges in Münster (Hohenlohe-Zentralarchiv Neuenstein GL 5 U 429; https://www.landesarchiv-bw.de/plink/?f=3-151993). Attribution: Haltenbergstetten (castle and market) was a seat of the Franconian (Franken) Rosenbergs 1415-1621 (data/books/ai_2026.json), and this Zaisolph is the Franken lord whom the Bishop of Würzburg enfeoffed on 29 April 1503, after his father Friedrich's death, with the neighboring five-villages complex of Rinderfeld, Wermutshausen and Streichental (1503-04-29.json; the 1463 original enfeoffment of his father Friedrich in 1463-08-14.json, Franken; 1501_7.json and 1501_13.json, Franken, on the Hohenlohe sale of the five villages to Erasmus and Zaisolph in 1501). He later appears as Ritter Zaisolph von Rosenberg zu Haltenbergstetten (1509-02-03.json, Franken). Münster adjoins Haltenbergstetten/Niederstetten in the same Hohenlohe-Brandenburg border area, and the Hohenlohe counts are the family's documented neighbors (1492_1.json, Franken). No competing Rosenberg house held Haltenbergstetten or dealt in Münster rights. Confidence 0.95.",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein GL 5 U 429",

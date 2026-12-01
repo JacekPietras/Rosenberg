@@ -1,6 +1,8 @@
 {
   "date": "1509-02-08",
-  "label": "to review",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.9,
+  "research": "Direct: The charter regest (Deutschordenszentralarchiv Wien, Mergentheim 4617; https://www.monasterium.net/mom/AT-DOZA/Urkunden/4617/charter) records that Caspar and Gabriel von Stetten stand surety to the German Master for Wolf von Rosenberg, a candidate for admission to the Teutonic Order; Mergentheim, 8 February 1509. Inference: This Wolf is the later Hauskomtur and Richter zu Mergentheim of the Teutonic Order attested sealing for the Mergentheim community in 1525-08-26.json (Franken; ai_2026 Franken: 'Wolfgang von Rosenberg, Hauskomtur zu Mergentheim [1525-1537]'); his surviving 1509 admission-oath record is 1509-99-99.json (Franken, DOZA Ahnenproben Nr. 1503). The sureties von Stetten of Kocherstetten, Franconian imperial knights of the Odenwald canton (https://de.wikipedia.org/wiki/Stetten_(Adelsgeschlecht)), repeatedly acted for and intermarried with the Franken Rosenbergs — Caspar von Stetten's wife was Anna von Rosenberg (1509-02-25.json) and Wolf von Stetten married Anna von Rosenberg in 1540-08-01.json (Franken). Competing attributions: the Mönch and Rorschach families also had Teutonic Order members, but the Mergentheim commandery career and the Stetten sureties place this Wolf in the Franken house.",
   "entries": [
     {
       "source": "Deutschordenszentralarchiv, Wien Mergentheim, 4617",

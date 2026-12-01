@@ -1,6 +1,11 @@
 {
   "date": "1503",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.95,
+  "research": "Document statement: the volume (Hohenlohe-Zentralarchiv Neuenstein Ni 10 Bd 47; https://www.landesarchiv-bw.de/plink/?f=3-97928) collects contracts of the lords von Rosenberg and the counts von Hatzfeldt with neighboring lordships, including over the jointly held village of Münster (1503, 1553-1640), naming Zaisolph von Rosenberg (hunting-rights agreement with Hans von Finsterlohe, 1564; Münster hunting-rights agreement with Graf Georg Friedrich von Hohenlohe and Hans Ludwig Lochinger zu Archshofen, 1614) and Georg Siegmund von Rosenberg (settlement with the city of Rothenburg, 1603). Attribution: both named Rosenbergs belong to the Franconian (Franken) house. Zaisolph is the line enfeoffed by Würzburg with the five villages in 1503 (1503-04-29.json; 1463-08-14.json, 1501_7.json, 1501_13.json, all Franken; Zaisolph von Rosenberg [1540-1560] in data/books/ai_2026.json), and Georg Siegmund von Rosenberg zu Haltenbergstetten [1576-1630] held the Franken seat Haltenbergstetten (ai_2026.json), which adjoins Münster (see 1503_3.json for the 1503 Zaisolph-Hohenlohe contract over Münster rights). The Rosenberg-Hatzfeldt condominium over Münster matches the Hohenlohe-Brandenburg border setting of the Franken Rosenbergs; no competing Rosenberg house held Haltenbergstetten or Münster shares. Confidence 0.95.",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein Ni 10 Bd 47",

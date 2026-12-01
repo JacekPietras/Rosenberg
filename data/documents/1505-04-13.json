@@ -1,6 +1,11 @@
 {
   "date": "1505-04-13",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.95,
+  "research": "The archival abstract (Generallandesarchiv Karlsruhe 67 Nr. 821, 89, https://www.landesarchiv-bw.de/plink/?f=4-5466304) records that 'Bischofselekt Philipp von Speyer', acting on instructions of Pope Julius II, released Kurfürst Philipp von der Pfalz and his companions from the excommunication incurred for proceeding against Weißenburg monastery in the Speyer diocese, granting absolution at Speyer on 13 April 1505; the bishop-elect is the sealer. The document styles him only by his see, so the Rosenberg identification is chronological inference, but it is unambiguous: the only Philipp holding the Speyer see in April 1505 is Philipp (I.) von Rosenberg, elected bishop on 6 September 1504 after Ludwig von Helmstatt's death, papally confirmed 8 November 1504 and consecrated 9 February 1505 (https://de.wikipedia.org/wiki/Philipp_von_Rosenberg; https://www.catholic-hierarchy.org/bishop/brosep.html; NDB, Ammerich: https://www.deutsche-biographie.de/gnd119809060.html). NDB gives his father as Erasmus von Rosenberg and his mother as Margarethe von Helmstatt, daughter of Hans von Helmstatt — matching data/books/ai_2026.json, which lists 'Philipp von Rosenberg, Bischof zu Speyer [1479-1513]' as son of 'Erasmus von Rosenberg, Amtmann zu Uffenheim [1451-1495]' within the Franken (Bauland/Odenwald) family; his uncle Bishop Ludwig I von Helmstatt preceded him at Speyer. No other Rosenberg family produced a bishop of Speyer, so there is no competing attribution. Note the document does not name Georg von Rosenberg; it belongs to the same post-war settlement context (absolution of the Palatine party after the Landshut War of Succession) but classifies through the sealer. Proposed: Franken, confidence 0.95.",
   "entries": [
     {
       "source": "Generallandesarchiv Karlsruhe 67 Nr. 821, 89",

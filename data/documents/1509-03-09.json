@@ -1,6 +1,8 @@
 {
   "date": "1509-03-09",
-  "label": "to review",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.95,
+  "research": "Direct: The archival abstract (Hauptstaatsarchiv Stuttgart A 474 U 1377; https://www.landesarchiv-bw.de/plink/?f=1-1375128) records the foundation of a new benefice in the parish church of Magstadt by Georg Kenlin and the executors of Schultheiss Johannes Wiest, who ask Bishop Philipp [I. von Rosenberg] of Speyer or his vicar general to confirm the foundation; the confirmation followed on 15 March 1509 (1509-03-15.json, A 474 U 1378). Inference: Philipp I. von Rosenberg, Bishop of Speyer 1479-1513, was a son of Erasmus von Rosenberg, Amtmann zu Uffenheim, of the Franken (Bauland/Odenwald) house (ai_2026 Franken members: 'Philipp von Rosenberg, Bischof zu Speyer [1479-1513]'; cf. 1505_3.json for his father Erasmus/Asmus); the project's Franken-labeled series from 1485_3.json through 1513_4.json documents his episcopate, and the 1509 diocesan acts at Magstadt (diocese of Speyer) fall within it. External corroboration: https://de.wikipedia.org/wiki/Philipp_von_Rosenberg. Competing attributions: none; the episcopal office uniquely identifies him.",
   "entries": [
     {
       "source": "Hauptstaatsarchiv Stuttgart A 474 U 1377",

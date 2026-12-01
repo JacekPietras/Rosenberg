@@ -1,6 +1,11 @@
 {
   "date": "1505-09-09",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.9,
+  "research": "Document statements (Hauptstaatsarchiv Stuttgart A 130 Bü 2, 2): Hartmann von Stockheim, Deutschmeister, writes to Duke Ulrich of Württemberg about a court day to settle a dispute with the Württemberg serf Marx Ziegler and asks advice on what to do in the proceedings against Arnold von Rosenberg. Evidence: every Arnold von Rosenberg attested in this project between 1484 and 1514 belongs to the Franken Boxberg/Schüpf branch — 1505-05-04.json (Franken; Arnolt von Rosenberg and a Würzburg court day set by Johann von Schwarzenberg), 1512-11-16.json (Franken; Arnold proves his wife Margarethe von Dottenheim's claims on his goods and fiefs at Boxberg), 1514-10-23.json (Franken; the deceased Arnold's sons dispute Boxberg shares with their cousins Friedrich, Jörg and Hans von Rosenberg), 1498-09-04_1.json (Proposed: Franken; Arnold's dispute with Konrad von Tottenheim, enforcement assigned around Schüpf, a Franken estate) and 1501_11.json (Proposed: Franken; the continuing Tottenheim-Rosenberg dispute over Oberschüpf). No other Rosenberg family in data/books/ai_2026.json attests an Arnold, and the Deutschmeister's seat at Mergentheim lies in the Franken Bauland heartland. Competing attribution: none known. Confidence 0.9: same-name continuity across 1498-1514 is inferred from the shared Boxberg/Schüpf context rather than stated in this abstract, which names no estate for Arnold. Classification basis: archival abstract.",
   "entries": [
     {
       "source": "Hauptstaatsarchiv Stuttgart A 130 Bü 2, 2",
