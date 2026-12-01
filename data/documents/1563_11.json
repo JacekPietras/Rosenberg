@@ -1,6 +1,6 @@
 {
   "date": "1563",
-  "label": "to review",
+  "label": ["to review", "Proposed: Rosenbach"],
   "entries": [
     {
       "source": "HStAM, 86, 26905",
@@ -16,5 +16,7 @@
     {
       "place": "rosenberg-town"
     }
-  ]
+  ],
+  "research": "The Hessian archival abstract names Diez von Rosenbach and his wife Walpurga née von Karsbach. Their 1560 marriage agreement in 1560-11-27.json names the same couple, Diez’s parents Konrad and Anna née Büches, and their rights and residence at Stammheim. The spouse and distinctive property link this transaction to the Breuberg/Franconian Rosenbach family; Lindheim is also documented for his parents in 1547-06-05.json.",
+  "confidence": 0.98
 }

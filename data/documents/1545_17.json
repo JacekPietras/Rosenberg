@@ -1,6 +1,9 @@
 {
   "date": "1545",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "entries": [
     {
       "source": "StACo, LA G 374",
@@ -19,5 +22,7 @@
     {
       "place": "rosenberg-town"
     }
-  ]
+  ],
+  "confidence": 0.95,
+  "research": "The Coburg archival abstract names Albrecht von Rosenberg and his cases against the Swabian League estates, with a submission at Donauwörth. The imperial archival case describes the continuing Rosenberg feud against those estates, the Boxberg restitution claim and Albrecht’s participation, including a Donauwörth League assembly: https://www.archivinformationssystem.at/detail.aspx?ID=4303968 . 1544_12.json identifies Albrecht zu Boxberg in the same League conflict. The named claimant and specific opponent support the Franconian family."
 }

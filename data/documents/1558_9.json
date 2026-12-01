@@ -1,6 +1,7 @@
 {
   "date": "1558",
-  "label": "to review",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.99,
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein We 5 Bü 3685",
@@ -28,5 +29,6 @@
         "zu Haltenbergstetten"
       ]
     }
-  ]
+  ],
+  "research": "The archive explicitly names Zeisolf von Rosenberg zu Haltenbergstetten as a party to the 1558 agreement with Ludwig Casimir von Hohenlohe, included in a file of Hohenlohe–Rosenberg disputes. The distinctive seat and family association in 1545-12-21_2.json support Franken, without attributing every item in the mixed file."
 }

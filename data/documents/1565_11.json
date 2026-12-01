@@ -1,6 +1,9 @@
 {
   "date": "1565",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "entries": [
     {
       "source": "Staatsarchiv Ludwigsburg B 503 II Bü 402",
@@ -31,5 +34,7 @@
     {
       "place": "unterschuepf"
     }
-  ]
+  ],
+  "confidence": 0.99,
+  "research": "The archive explicitly names Albrecht von Rosenberg zu Schüpf and his exchange of meadows between Unterschüpf, Sachsenflur and Königshofen. The specific Schüpfergrund seat and rights identify the Franconian family."
 }

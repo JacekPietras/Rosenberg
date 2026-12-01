@@ -1,6 +1,6 @@
 {
   "date": "1560-02-07",
-  "label": "to review",
+  "label": ["to review", "Proposed: Rosenbach"],
   "entries": [
     {
       "source": "HHStAW, 121, U von Waldmannshausen 1560 Februar 7",
@@ -32,4 +32,7 @@
       "place": "rosenberg-town"
     }
   ]
+,
+  "research": "The German archival regest names Katharina von Rosenbach, daughter of Konrad and Anna née Büches, and her brother Dietrich. 1547-06-05.json explicitly names Konrad and Anna living at Lindheim; 1560-11-27.json names the same parents for Dietrich and records his Stammheim rights. The parents and specific family estates support the Rosenbach house. The English rendition says Rosenberg, unlike the German catalogue.",
+  "confidence": 0.96
 }

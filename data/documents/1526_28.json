@@ -1,6 +1,11 @@
 {
   "date": "1526",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.96,
+  "research": "The archival abstract explicitly addresses Georg von Rosenberg zu Schweigern and names Ritter Zeisolf as Odenwald canton representative. Schweigern and Boxberg are named together as Georg’s seats in data/books/ai_2026.json, and 1511-02-24_1.json associates Ritter Zeisolf with Friedrich von Rosenberg zu Boxberg and his kin. The surname, seat and matching distinctive participants support Franken; these links do not depend on the Odenwald location alone.",
   "entries": [
     {
       "source": "Staatsarchiv Ludwigsburg JL 425 Bd 6 Qu. 28",

@@ -1,6 +1,9 @@
 {
   "date": "1565",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein Ni 10 Bd 53",
@@ -22,5 +25,7 @@
         "zu Haltenbergstetten"
       ]
     }
-  ]
+  ],
+  "confidence": 0.99,
+  "research": "The inventory explicitly identifies Zaisolf von Rosenberg zu Haltenbergstetten in a dispute over Münster and Wieset tithes and boundaries. The distinctive family seat and rights directly support Franken; related agreements include 1556-05-11.json and 1558-07-21_2.json."
 }

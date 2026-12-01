@@ -1,6 +1,9 @@
 {
   "date": "1565-1794",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "entries": [
     {
       "source": "StAWü, Mainzer Regierungsarchiv Ritterschaft 574/2169",
@@ -31,5 +34,7 @@
     {
       "place": "wurzburg"
     }
-  ]
+  ],
+  "confidence": 0.97,
+  "research": "The archival inventory explicitly includes an extract of Albrecht von Rosenberg’s 1565 agreement with Archbishop Daniel about Schüpfergrund homage and service. 1565_19.json describes that agreement and identifies Oberschüpf Castle and its fiefholders. The specific transaction and estate support Franken; many later items in this mixed collection concern other parties."
 }

@@ -1,6 +1,9 @@
 {
   "date": "1568-1570",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "entries": [
     {
       "source": "StACo, LA G 512",
@@ -22,5 +25,7 @@
         "zu Haltenbergstetten"
       ]
     }
-  ]
+  ],
+  "confidence": 0.99,
+  "research": "The archive explicitly identifies Zaisolf von Rosenberg zu Haldenbergstetten as Fritz von Sternberg’s brother-in-law in correspondence about Wilhelm von Lichtenstein’s death. The Haltenbergstetten seat is a documented Franconian Rosenberg estate in data/books/ai_2026.json, and 1562_15.json also explicitly names Zeisolf at that seat."
 }

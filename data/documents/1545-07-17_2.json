@@ -1,6 +1,9 @@
 {
   "date": "1545-07-17",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "entries": [
     {
       "source": "StAN, Reichsstadt Nürnberg, E-Laden, Urkunden 11",
@@ -25,5 +28,7 @@
     {
       "person": "Wolf von Stetten"
     }
-  ]
+  ],
+  "confidence": 0.98,
+  "research": "The Nuremberg archival abstract names Albrecht von Rosenberg as brother-in-law of Wolf von Stetten zu Kochenstetten and connects his helpers with the capture of Hieronymus Paumbgartner on return from the Speyer Diet. 1544_12.json explicitly describes the same capture by Albrecht von Rosenberg zu Boxberg. The distinctive event identifies the Franconian family. See also https://digi.econbiz.de/viewer/fulltext/897232399/35/ for the capture."
 }

@@ -1,6 +1,6 @@
 {
   "date": "1557-05-03",
-  "label": "to review",
+  "label": ["to review", "Proposed: Franken"],
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 2a Rosenberg A 12",
@@ -35,4 +35,7 @@
       "person": "Hans Thomas von Rosenberg"
     }
   ]
+,
+  "research": "The archive explicitly names Albrecht von Rosenberg, knight of Boxberg, and his deceased cousin Hans Thomas in a fief acknowledgment. Boxberg and the named kinship identify the Franconian house, as also documented in data/books/ai_2026.json and 1550-02-21_2.json.",
+  "confidence": 0.99
 }

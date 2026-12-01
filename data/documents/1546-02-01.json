@@ -1,6 +1,9 @@
 {
   "date": "1546-02-01",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Mönch"
+  ],
   "entries": [
     {
       "source": "Hauptstaatsarchiv Stuttgart U 19 = H 101/57 Bd. 9 Bl. 686, Bd. 10 Bl. 687, Bd. 26 Bl. 739",
@@ -13,5 +16,7 @@
     {
       "place": "rosenberg-town"
     }
-  ]
+  ],
+  "confidence": 0.99,
+  "research": "The Württemberg archival abstract explicitly identifies Joß München von Rosenberg as Obervogt am Schwarzwald. An archival appointment identifies Jodok or Jost Münch von Rosenberg in that exact office from 1534: https://www.landesarchiv-bw.de/plink/?f=1-2651337 . The distinctive surname and office identify the Mönch family rather than the separate Franconian family."
 }

@@ -1,6 +1,9 @@
 {
   "date": "1569-05-18",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
   "entries": [
     {
       "source": "HStAM, Urk. 128, 13",
@@ -40,5 +43,7 @@
     {
       "place": "wolffskeel"
     }
-  ]
+  ],
+  "confidence": 0.9,
+  "research": "The German marriage agreement names Dietz von Rosenbach among negotiators for Elisabeth von Stockheim in her marriage to Quirin von Karben. 1563-01-11.json identifies Diether von Rosenbach and wife Walpurga, daughter of Philipp von Karsbach, in a settlement with Quirin von Karben and Quirin’s then wife Katharina, Walpurga’s mother. 1560-11-27.json connects that Dietrich and Walpurga with Stammheim and Lindheim family records. The uncommon combination of Dietz and Quirin and their close documented connection supports the family, though the 1569 charter does not explicitly identify Dietz by his wife."
 }

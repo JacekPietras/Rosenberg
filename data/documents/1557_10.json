@@ -1,6 +1,6 @@
 {
   "date": "1557-1601",
-  "label": "to review",
+  "label": ["to review", "Proposed: Rosenbach"],
   "entries": [
     {
       "source": "BayHStA, Reichskammergericht 2450/I-II",
@@ -68,4 +68,7 @@
       ]
     }
   ]
+,
+  "research": "The court inventory includes a 1598 fief acknowledgment by Adam Hektor von Rosenbach and co-heirs in the Eberstein case. 1598-06-09_1.json describes the same Fulda fief acknowledgment by Adam Hektor, Quirin Riedesel and Mansbach parties for Schackau and other rights; 1601-07-05_2.json names Adam Hektor with brothers Johann Konrad and Johann Dietrich holding the Berstadt Steinhaus. 1570-12-01_3.json connects Dietz von Rosenbach and wife Walpurgis with that house, and the Rosenbach collection 1551_8.json combines Berstadt, Lindheim and Staden. The distinctive person and property establish a strong Rosenbach-family connection, though continuity of the Berstadt holding is inferred. 1526_1.json concerns a Margaretha von Rosenberg, widow of Mangold von Eberstein, but does not prove she or her Franken relatives held the later disputed rights; no additional Franken proposal is made on that basis.",
+  "confidence": 0.93
 }

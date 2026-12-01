@@ -1,6 +1,8 @@
 {
   "date": "1530",
-  "label": "to review",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.87,
+  "research": "The archival description identifies a printed bond or reconciliation of Conrad von Rosenberg with the Swabian League, also listed with matching participants in 1522_3.json. A local historical study describes Kunz von Rosenberg of Waldmannshofen, whose castle and rights were seized by the League and whose Urfehde is discussed (https://www.waldmannshofen.de/geschichte_plackerey_cuntz_v_rosenberg.htm). This distinctive league reconciliation and date make the Waldmannshofen Franken man a strong inference; the abstract does not itself give his seat or identify the exact dated bond.",
   "entries": [
     {
       "source": "Hauptstaatsarchiv Stuttgart J 9 Bü 31",

@@ -1,6 +1,9 @@
 {
   "date": "1570-12-01",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
   "entries": [
     {
       "source": "HStAM, Urk. 76, 696",
@@ -24,5 +27,7 @@
     {
       "place": "rosenberg-town"
     }
-  ]
+  ],
+  "confidence": 0.99,
+  "research": "Dietrich von Rosenbach acknowledges the Berstadt Steinhaus fief for wife Walburga née Karsbach. 1560-11-27.json identifies the same couple and Dietrich’s parents and Stammheim rights; the matching spouse and distinctive estates identify the Rosenbach family."
 }

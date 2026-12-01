@@ -1,6 +1,9 @@
 {
   "date": "1545-07-20",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "entries": [
     {
       "source": "StAN, Reichsstadt Nürnberg, Päpstliche und fürstliche Privilegien sowie übrige Urkunden der 39 Laden 606",
@@ -24,5 +27,7 @@
     {
       "person": "Albrecht von Rosenberg"
     }
-  ]
+  ],
+  "confidence": 0.96,
+  "research": "The imperial arbitration names Albrecht and the capture of Hieronymus Baumgartner and Christoph Grether in his dispute with the former Swabian League. The same specific dispute and Boxberg restitution claim appear in 1545_11.json, while 1545_14.json records payment for the two captives. The connection to the Boxberg case identifies the Franken family; the archival description spells the name Rosenburg. The 1544_12.json archive abstract explicitly names Albrecht von Rosenberg zu Boxberg as Paumgartner’s captor, directly identifying the protagonist of this case."
 }

@@ -1,6 +1,8 @@
 {
   "date": "1537-1539",
-  "label": "to review",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.94,
+  "research": "The archival inventory describes Zaisolf von Rosenberg acquiring the Wernitzer share of rights at Vorbachzimmern. The Würzburg Fries register describes the same acquisition from the Wernitzer called Behaim (https://www.historisches-unterfranken.uni-wuerzburg.de/fries/fries-results.php?eintrag=475). The 1531-12-08.json record independently names Zaisolf as Amtmann at Crailsheim, acting through his Haltenbergstetten cellarer, and claiming jurisdiction at Vorbachzimmern. The unusual name, date and specific local rights make it likely that the buyer was that Franken officeholder, although the purchase abstract does not itself state his seat.",
   "entries": [
     {
       "source": "StAWü, Würzburger Archivalien 2792",

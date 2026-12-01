@@ -1,6 +1,7 @@
 {
   "date": "1556-05-11",
-  "label": "to review",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.98,
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein GL 5 U 430",
@@ -31,5 +32,6 @@
     {
       "person": "Zaisolph von Rosenberg"
     }
-  ]
+  ],
+  "research": "The archive describes the 1556 treaty of Zeisolf and Albrecht von Rosenberg with Hohenlohe over Münster rights and the Haltenbergstetten–Sichertshausen boundary. 1545-12-21_2.json explicitly names Zaisolf and his father’s Haltenbergstetten tithes; the specific Rosenberg rights and Haltenbergstetten estate support the Franconian family. The local historical account also records the 1556 Hohenlohe–Zeisolf settlement over Münster parish rights: https://de.wikisource.org/wiki/Beschreibung_des_Oberamts_Mergentheim/Kapitel_B_26."
 }

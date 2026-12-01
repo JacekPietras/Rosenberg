@@ -1,6 +1,8 @@
 {
   "date": "1526-03",
-  "label": "to review",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.95,
+  "research": "The Rothenburg archival abstract concerns procedural matters in its dispute with Zaisolf von Rosenberg. The same city’s 1525_13.json identifies the damage claimant as Zaisolf zu Haltenbergstetten, and 1525_15.json describes the Peasants’ War dispute. Fries records Zaisolf’s Haltenbergstetten enfeoffment in 1520 (https://www.historisches-unterfranken.uni-wuerzburg.de/fries/fries-results.php?eintrag=3266); that seat belongs to Franken in ai_2026.json. Name, time and same dispute support the attribution.",
   "entries": [
     {
       "source": "StAN, Reichsstadt Rothenburg, Akten und Bände (Bauernkriegsakten) - Systematisches Repertorium 337/fol. 250",

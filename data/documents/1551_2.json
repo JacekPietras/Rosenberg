@@ -1,6 +1,8 @@
 {
   "date": "1551",
-  "label": "to review",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.98,
+  "research": "The Neuenstein archive describes a 1551 settlement of Zaisolf von Rosenberg with the heirs of his guardian Ludwig von Hutten. The contemporaneous 1551-06-01.json describes the same outstanding guardianship accounts and explicitly calls Zaysolf zu Haltenbergstetten. That specific transaction and seat identify the Franconian family, although this abbreviated copy does not repeat the seat.",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein Ni 5 Bü 10",

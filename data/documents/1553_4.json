@@ -1,6 +1,9 @@
 {
   "date": "1553",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein GA 20 U 1653",
@@ -16,5 +19,7 @@
     {
       "place": "assamstadt"
     }
-  ]
+  ],
+  "confidence": 0.94,
+  "research": "The archival description names Albrecht von Rosenberg as holder of Neidlingen and Dache tithes and the Harbach farm at Assamstadt. 1555-11-21.json identifies Albrecht von Rosenberg zu Boxberg holding Neidlingen; 1534_10.json describes the same combination of Neidlingen, Dache and Harbach. These specific holdings and matching person support Franken, with continuity inferred."
 }

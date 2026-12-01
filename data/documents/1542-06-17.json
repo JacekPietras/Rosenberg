@@ -1,6 +1,11 @@
 {
   "date": "1542-06-17",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.9,
+  "research": "The archival regest identifies Georg von Rosenberg as party to Bronnbach litigation over rights in Kupprichhausen. 1544_18.json inventories a 1543 report allocating Kupprichhausen among Mainz, Albrecht von Rosenberg and Kunz von Dottenheim; 1561-02-27.json explicitly identifies Albrecht zu Boxberg acquiring rights there. 1519_6.json also documents earlier Bronnbach–Rosenberg claims over Kupprichhausen before Mainz. These specific rights and the near-contemporary family interest support Franken, though Georg’s identity and the continuity of the disputes are inferred, not established by the regest. The archive notes that the year’s written two was overwritten with three in the original; this should be checked when dating the proceeding.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim R-US 1542 Juni 17",

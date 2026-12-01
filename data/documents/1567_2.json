@@ -1,6 +1,6 @@
 {
   "date": "1567",
-  "label": "to review",
+  "label": ["to review", "Proposed: Franken"],
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein We 10 Bü 2317",
@@ -19,5 +19,7 @@
     {
       "person": "Zaisolph von Rosenberg"
     }
-  ]
+  ],
+  "research": "The archive names Zeisolf von Rosenberg and Asmus Dilling in reports about obligations and Weikersheim cellarer Georg Repner. 1561_6.json identifies Dilling as the Ebertsbronn Schultheiß imprisoned at Haltenbergstetten by a Rosenberg; 1561_11.json explicitly names Zaisolf zu Haltenbergstetten in the related arrest dispute. The rare name, same person and close chronology support the Franconian family, although the present debt notices are not asserted to be that arrest case.",
+  "confidence": 0.93
 }

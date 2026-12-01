@@ -1,6 +1,9 @@
 {
   "date": "1547-06-05",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
   "entries": [
     {
       "source": "HStAD, B 8, 9/150",
@@ -19,5 +22,7 @@
     {
       "place": "stockheim"
     }
-  ]
+  ],
+  "confidence": 0.91,
+  "research": "The German archival abstract explicitly names Konrad von Rosenbach and wife Anna née Büches resident at Lindheim; the English renders the surname Rosenberg. 1560-11-27.json names their son Dietrich and assigns him rights and a house at Stammheim, with Rosenbach kin among the sealers. The same spouse and two distinctive estates support the Breuberg/Franconian Rosenbach family recorded in data/books/ai_2026.json, though attribution of the family is an inference from the kinship and holdings."
 }

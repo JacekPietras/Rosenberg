@@ -1,6 +1,9 @@
 {
   "date": "1562-1572",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "entries": [
     {
       "source": "StAWü, Adel 1209",
@@ -28,5 +31,7 @@
     {
       "person": "Zaisolph von Rosenberg"
     }
-  ]
+  ],
+  "confidence": 0.99,
+  "research": "The archival abstract expressly identifies Zeisolf von Rosenberg zu Haldenbergstetten as plaintiff and Ursula, daughter of Ludwig von Hutten the Elder, as his mother. Haltenbergstetten is the distinctive Franconian seat documented in 1545-12-21_2.json. The matching 4,000-florin claim against Veit von Lichtenstein is also described in 1562_12.json."
 }

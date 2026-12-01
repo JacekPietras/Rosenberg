@@ -1,6 +1,8 @@
 {
   "date": "1555-09-25",
-  "label": "to review",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.98,
+  "research": "The abstract concerns allocation among the estates of 39,000 florins payable to Albrecht von Rosenberg. 1555-09-25_2.json explicitly names Albrecht zu Boxberg and the same 39,000-florin settlement, while 1555_10.json identifies Abbot Gerwig of Weingarten and Ochsenhausen with authentication of Albrecht’s receipt for the Boxberg compensation. The exact amount, date and shared parties connect this report to the Franconian Boxberg case.",
   "entries": [
     {
       "source": "Hauptstaatsarchiv Stuttgart B 486 Bü 70",

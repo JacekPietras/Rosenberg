@@ -1,6 +1,9 @@
 {
   "date": "1545",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "entries": [
     {
       "source": "StABa, MBKB, GHAP, AuB 5653",
@@ -19,5 +22,7 @@
     {
       "person": "Hans Thomas von Rosenberg"
     }
-  ]
+  ],
+  "confidence": 0.98,
+  "research": "The archive describes Hans Thomas von Rosenberg’s claims regarding Boxberg in the Swabian League war files. The specific claimant and Boxberg rights identify the Franconian family; the imperial case also identifies Hans Thomas and his brother as Boxberg claimants (https://www.rhrdigital.de/altepragerakten.4.4396)."
 }

@@ -1,6 +1,9 @@
 {
   "date": "1566",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "entries": [
     {
       "source": "StAWü, Mainzer Regierungsarchiv Fragmente 598/107",
@@ -25,5 +28,7 @@
     {
       "place": "sachsenflur"
     }
-  ]
+  ],
+  "confidence": 0.95,
+  "research": "The archive describes Albrecht von Rosenberg’s complaint about a Mainz customs post between Königshofen and Sachsenflur. 1566_11.json describes the same named complaint about a post in Sachsenflur, while 1553_12.json records Albrecht’s rights around Königshofen, Sachsenflur and Unterschüpf. The named claimant and specific setting support the Franconian family, with identity inferred from the related rights."
 }

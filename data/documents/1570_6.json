@@ -1,6 +1,9 @@
 {
   "date": "1570",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "entries": [
     {
       "source": "Staatsarchiv Wertheim R-Lit. St Nr. 361",
@@ -16,5 +19,7 @@
     {
       "place": "wurzburg"
     }
-  ]
+  ],
+  "confidence": 0.97,
+  "research": "The archive describes a 1570 commission concerning Saxony and Würzburg’s criminal accusation against Albrecht von Rosenberg. The Reichshofrat archival inventory identifies the same opposing parties and ongoing 1570 proceedings, and includes Albrecht’s 1565 letter as Ritter auf Boxberg (https://www.esv.info/download/media/9783503188338/978-3-503-18833-8_RHR-I-Alte-Prager-Akten-Band-5.pdf). The specific accusation and parties support Franken."
 }

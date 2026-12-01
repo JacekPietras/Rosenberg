@@ -1,6 +1,9 @@
 {
   "date": "1571",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "entries": [
     {
       "source": "Abteilung Westfalen, B 001, Nr. 11022",
@@ -25,5 +28,7 @@
     {
       "place": "speyer"
     }
-  ]
+  ],
+  "confidence": 0.98,
+  "research": "The Westphalian archival inventory includes imperial mandates concerning imprisoned knight Albrecht von Rosenberg, Elector August of Saxony and Bishop Friedrich of Würzburg in the Grumbach affair. The scholarly review https://www.sehepunkte.net/2012/06/druckfassung/20864.html identifies Albrecht of Boxberg and Schüpf and his arrest over Grumbach in 1566. The distinctive imprisonment, case and participants identify the Franconian family; the many other documents in the file address separate matters."
 }

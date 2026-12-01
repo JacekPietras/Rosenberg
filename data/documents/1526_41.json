@@ -1,6 +1,8 @@
 {
   "date": "1526",
-  "label": "to review",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.94,
+  "research": "The archival abstract concerns the 1525–26 Rothenburg dispute involving Zeisolf von Rosenberg. The contemporary file 1526_24.json names Zeisolf in the Ansbach witness proceedings and Haltenbergstetten; the University of Würzburg’s historical register identifies Zeisolf as holder of Haltenbergstetten in 1520 (https://www.historisches-unterfranken.uni-wuerzburg.de/fries/fries-results.php?jahr_anfang=&jahr_ende=&max_eintraege=10&name=394&sache=&stadt=). The 1525 Rothenburg peasant episode at his castle is described in https://de.wikisource.org/wiki/Beschreibung_des_Oberamts_Gerabronn/Kapitel_B_20. Together the unusual name, dispute and seat identify the Franken house; the archive text is an abstract.",
   "entries": [
     {
       "source": "StAN, Reichsstadt Rothenburg, Akten und Bände (Bauernkriegsakten) - Systematisches Repertorium 337/fol. 202 - 204 a",

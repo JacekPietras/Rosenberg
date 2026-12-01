@@ -1,6 +1,8 @@
 {
   "date": "1551",
-  "label": "to review",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.9,
+  "research": "The Bavarian court inventory describes the debt claim of Georg Grösser, continued by his son Christoph, against Lorenz and Zeisolf as heirs of the late Konrad von Rosenberg. 1540_1.json explicitly identifies Lorenz and Zeisolf among the heirs of Ritter Konrad in the Aub fief, and 1540_2.json identifies Lorenz as Konrad’s cousin and heir at Waldmannshofen. 1538_6.json describes the same Grösser claim against Konrad’s heirs. The matching unusual combination of decedent and heirs and the close chronology strongly support the Franken family; the abstracts do not explicitly identify the fief heirs with the debt respondents.",
   "entries": [
     {
       "source": "BayHStA, Reichskammergericht 6068",

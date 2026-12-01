@@ -1,6 +1,8 @@
 {
   "date": "1555-03-23",
-  "label": "to review",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.99,
+  "research": "The Nuremberg regest explicitly identifies Ritter Albrecht von Rosenberg’s dispute with the former Swabian League over the capture of Boxberg. The Franconian family account (data/books/ai_2026.json) documents the 1523 loss and Albrecht’s Boxberg claims; 1555-06-14_2.json records the resulting settlement. The specific castle and dispute identify Franken.",
   "entries": [
     {
       "source": "StAN, Reichsstadt Nürnberg, Ratskanzlei, A-Laden, Urkunden 188",

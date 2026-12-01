@@ -1,6 +1,9 @@
 {
   "date": "1575-1591",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "entries": [
     {
       "source": "StAWü, Würzburger Archivalien 2795",
@@ -25,5 +28,7 @@
         "zu Haltenbergstetten"
       ]
     }
-  ]
+  ],
+  "confidence": 0.99,
+  "research": "The archival inventory explicitly identifies Zaisolf von Rosenberg zu Haltenbergstetten in hunting disputes involving Laudenbach, Dunzendorf and other woods. His distinctive seat and rights identify the Franconian family."
 }

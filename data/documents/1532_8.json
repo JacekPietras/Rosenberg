@@ -1,6 +1,8 @@
 {
   "date": "1532",
-  "label": "to review",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.94,
+  "research": "The archival abstract identifies the sealer Wolfgang von Rosenberg as Hauskomtur zu Mergentheim. The same distinctive office appears in 1527-09-16.json and 1532-04-20.json; data/books/ai_2026.json identifies the contemporary Mergentheim Hauskomtur Wolfgang as a member of the Franconian family. The office match supports Franken; the abstract itself does not state his parentage.",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein GA 10 U 1099",

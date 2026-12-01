@@ -1,6 +1,9 @@
 {
   "date": "1576-08-07",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein GA 20 U 1663",
@@ -16,5 +19,7 @@
     {
       "person": "Eberhard von Stetten"
     }
-  ]
+  ],
+  "confidence": 0.88,
+  "research": "The Hohenlohe abstract names Eberhard von Stetten as guardian of Albrecht von Rosenberg’s children in a Neidlingen fief matter. 1555-11-21.json explicitly associates Neidlingen with Albrecht zu Boxberg, and the 1578 imperial court inventory names Eberhard von Stetten among that Albrecht’s property heirs (https://www.gda.bayern.de/fileadmin/user_upload/PDFs_fuer_Publikationen/Archivinventare/50-07-D-RKG-Inventar_Online-Druckfassung.pdf). Those specific names and fief support Franken, but the stated children conflict with accounts that the Boxberg Albrecht died without children; inspect the original to establish the guardianship and whether the same Albrecht is meant."
 }

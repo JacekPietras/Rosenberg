@@ -1,6 +1,9 @@
 {
   "date": "1555-12-16",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
   "entries": [
     {
       "source": "HStAD, B 8, 9/174",
@@ -22,5 +25,7 @@
     {
       "person": "Wiprecht von Rosenberg"
     }
-  ]
+  ],
+  "confidence": 0.88,
+  "research": "The German archival abstract grants Konrad von Rosenbach, son of Wiprecht, a six-gulden Steinheim castle fief; the English renders the surname as Rosenberg. 1505-10-20_2.json identifies the same father, son and distinctive fief; 1560-01-10.json grants that fief to Dietrich, son of the deceased Konrad. 1560-11-27.json names Dietrich as son of Konrad and Anna née Büches and documents Stammheim rights; 1547-06-05.json places that couple at Lindheim. The matching succession and uncommon fief support the Rosenbach attribution, although Dietrich’s identity across the records is inferred."
 }

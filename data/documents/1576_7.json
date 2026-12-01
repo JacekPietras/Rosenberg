@@ -1,6 +1,9 @@
 {
   "date": "1576",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein Ni 15 Bü 2",
@@ -16,5 +19,7 @@
     {
       "person": "Zaisolph von Rosenberg"
     }
-  ]
+  ],
+  "confidence": 0.97,
+  "research": "The archive describes a 1576 accounting up to Zaisolf von Rosenberg’s death and the guardianship of his children, prepared by the Vogt at Haltenbergstetten. 1582_10.json identifies the minor sons Albrecht Christoph and Georg Sigmund of Zaisolf among the Franconian heirs and names their guardians. The distinctive administration, death and guardianship support Franken; the abstract does not name the children."
 }

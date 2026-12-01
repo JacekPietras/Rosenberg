@@ -1,6 +1,9 @@
 {
   "date": "1562",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "entries": [
     {
       "source": "StAWü, Mainzer Regierungsarchiv Fragmente 598/178",
@@ -22,5 +25,7 @@
     {
       "place": "rosenberg-town"
     }
-  ]
+  ],
+  "confidence": 0.94,
+  "research": "The Mainz archival abstract describes disputes about cent jurisdiction in the Schüpfer Grund, a documented Franconian Rosenberg estate complex (data/books/ai_2026.json). 1544_18.json inventories Albrecht von Rosenberg’s rights in the same Schüpfergrund, and 1563-11-24.json explicitly names him zu Schüpf. The record concerns the family’s specific local rights; the abstract’s addressee Daniel should not be assumed identical with Albrecht or with Archbishop Daniel without examining the letter."
 }

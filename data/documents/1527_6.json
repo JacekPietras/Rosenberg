@@ -1,6 +1,9 @@
 {
   "date": "1527",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Unrelated"
+  ],
   "entries": [
     {
       "source": "StABa, A 95",
@@ -22,5 +25,7 @@
         "Burggraf zu Rotenberg"
       ]
     }
-  ]
+  ],
+  "confidence": 0.9,
+  "research": "The archival abstract names Sebastian Stieber von Rosenberg, Burggraf at Rothenberg. The Rosenberg church study identifies Sebastian as a son of Albrecht Stiber zu Rosenberg and connects the family with its share in Rothenberg; the estate is Rosenberg near Sulzbach, but the Stiber family is distinct from the Lengenfelder, Raydenbach, Voit and Wirt groups covered by the project’s Sulzbach label. See https://www.evangelisch-rosenberg.de/system/files/dateien/die_grabgedenksteine_in_der_st._johannis-kirche_in_rosenberg_-_endfassung.pdf . A 1522 regest independently names Bastian Stieber as Burggraf at Rothenburg and his brother Pangratz: https://www.spaetmittelalter.uni-hamburg.de/Urkundenbuch/pub/orden1522.html ."
 }

@@ -1,6 +1,9 @@
 {
   "date": "1555",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein GA 20 U 151",
@@ -23,5 +26,7 @@
     {
       "place": "hohenlohe"
     }
-  ]
+  ],
+  "confidence": 0.99,
+  "research": "The archival abstract explicitly identifies Ritter Albrecht von Rosenberg zu Boxberg as purchaser of the Oberschüpf wine tithe. Both Boxberg and Schüpf are distinctive Franconian family holdings in data/books/ai_2026.json. The stated seat and transaction support the assignment."
 }

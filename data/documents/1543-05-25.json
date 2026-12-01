@@ -1,6 +1,9 @@
 {
   "date": "1543-05-25",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "entries": [
     {
       "source": "Staatsarchiv Wertheim R-US 1543 Mai 25",
@@ -33,5 +36,7 @@
     {
       "place": "kupprichhausen"
     }
-  ]
+  ],
+  "confidence": 0.9,
+  "research": "The Wertheim regest records Bronnbach’s dispute with Hans von Rosenberg or his fief heirs over the Kupprichhausen chapel. 1543_7.json inventories a judgment in the same 1543 Bronnbach–Hans chapel case alongside a 1560 Kupprichhausen report to Albrecht. 1544_18.json separately inventories a 1543 report on thirds of Kupprichhausen and Schüpf held by Albrecht von Rosenberg and others; 1561-02-27.json identifies Albrecht zu Boxberg acquiring rights there. The specific village, chapel dispute and contemporary family rights favor Franken, though the identity of Hans and continuity of all the rights remain inferred."
 }

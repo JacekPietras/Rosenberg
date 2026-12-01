@@ -1,6 +1,6 @@
 {
   "date": "1573",
-  "label": "to review",
+  "label": ["to review", "Proposed: Franken"],
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein GA 20 Bü 1582",
@@ -22,5 +22,7 @@
     {
       "place": "rosenberg-town"
     }
-  ]
+  ],
+  "research": "The archive names Hans Werner von Wollmershausen and his wife Anna Susanna née von Rosenberg, with marriage security at Amlishagen. The Crailsheim historical study explicitly identifies Hans Werner’s wife Anna Susanna/Rosina von Rosenberg zu Waldmannshofen (https://crailsheimer-historischer-verein.de/workspace/media/documents/wollm11_zz3_www-5bca5f1ab910d.pdf, p. 192). The exact couple and distinctive family seat support Franken; this is a family attribution, not an assertion that the wife owned the castle.",
+  "confidence": 0.96
 }

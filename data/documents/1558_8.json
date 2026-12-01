@@ -1,6 +1,7 @@
 {
   "date": "1558",
-  "label": "to review",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.99,
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein Wa 25 Bü 24",
@@ -774,5 +775,6 @@
         "zu Haltenbergstetten"
       ]
     }
-  ]
+  ],
+  "research": "The archival inventory explicitly identifies Zeisolf von Rosenberg zu Haltenbergstetten as the chief subject of the fief matters. 1545-12-21_2.json names Zaisolf and his father in the inheritance of tithes at Haltenbergstetten; data/books/ai_2026.json documents this estate for the Franconian family. Other items in the file need not individually concern him."
 }

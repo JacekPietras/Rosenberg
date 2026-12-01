@@ -1,6 +1,9 @@
 {
   "date": "1578",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein GA 5 Bü 97-4",
@@ -13,5 +16,7 @@
     {
       "place": "rosenberg-town"
     }
-  ]
+  ],
+  "confidence": 0.97,
+  "research": "The charter inventory names Conrad von Vellberg and Hans von Steinau as attorneys for unspecified von Rosenbergs. The detailed Landesarchiv catalogue places this exact item under the seven-villages redemption case (https://www.leo-bw.de/en/detail/-/Detail/details/DOKUMENT/labw_findmittel_04/labw-3-193202/), and the imperial-court inventory identifies the same case and both men as guardians for Zaisolf von Rosenberg’s children alongside Konrad zu Haltenbergstetten (https://www.gda.bayern.de/fileadmin/user_upload/PDFs_fuer_Publikationen/Archivinventare/11-H-Bd1-RKG-Druck.pdf, pp. 537–538). The named representatives and specific case support Franken; the short title alone does not state the family."
 }

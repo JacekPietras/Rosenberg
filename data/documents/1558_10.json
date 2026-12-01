@@ -1,6 +1,9 @@
 {
   "date": "1558",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "entries": [
     {
       "source": "Hauptstaatsarchiv Stuttgart A 71 Bü 842",
@@ -48,5 +51,7 @@
     {
       "place": "boxberg-town"
     }
-  ]
+  ],
+  "confidence": 0.99,
+  "research": "The archival abstract directly identifies Ritter Albrecht von Rosenberg’s dispute over the lordship of Boxberg, a characteristic Franconian family estate in data/books/ai_2026.json. The stated estate and claim support the assignment."
 }

@@ -1,6 +1,9 @@
 {
   "date": "1572",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 2b Rosenberg 2",
@@ -22,5 +25,7 @@
     {
       "place": "wertheim-stiftskirche"
     }
-  ]
+  ],
+  "confidence": 0.99,
+  "research": "The Wertheim inventory expressly concerns the Rosenberg agnates’ claim to the Buch am Ahorn fief after Albrecht von Rosenberg’s death. 1550-02-21_1.json documents Albrecht’s Buch fief; the distinctive estate and succession establish Franken."
 }

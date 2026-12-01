@@ -1,6 +1,9 @@
 {
   "date": "1579",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein Ni 5 Bü 2",
@@ -25,5 +28,7 @@
     {
       "place": "rosenberg-town"
     }
-  ]
+  ],
+  "confidence": 0.97,
+  "research": "The archive describes an agreement between the Rosenbergs, Albrecht von Dienheim and Eberhard von Stetten zu Kocherstetten on division of Albrecht von Rosenberg’s fiefs and allodial property. 1539_3.json inventories Dienheim’s 1579 settlement with Albrecht’s heirs over Schüpf, Sachsenflur, Dainbach and other estates. The distinctive succession, year and parties support the Franconian family."
 }

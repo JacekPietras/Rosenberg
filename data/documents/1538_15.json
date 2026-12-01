@@ -1,6 +1,8 @@
 {
   "date": "1538",
-  "label": "to review",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.98,
+  "research": "The linked fief-book image identifies Jörg von Rosenberg and describes his half share of Schweigern, with his castle and residence there, and an exchange involving Winzingen. Georg von Rosenberg zu Boxberg and Schweigern is explicitly named in 1518-10-14_1.json. The matching family, place and distinctive holding support Franken; this is stronger than the catalogue title alone.",
   "entries": [
     {
       "source": "Generallandesarchiv Karlsruhe 67 Nr. 1058, 322",

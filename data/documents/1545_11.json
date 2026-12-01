@@ -1,6 +1,9 @@
 {
   "date": "1545",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 48 Nr. 32",
@@ -28,5 +31,7 @@
     {
       "place": "wertheim-stiftskirche"
     }
-  ]
+  ],
+  "confidence": 0.99,
+  "research": "The inventory explicitly identifies Albrecht von Rosenberg’s demand for return of Boxberg in proceedings against the former Swabian League and mentions his subjects and mill there. The specific estate and dispute establish the Franconian Rosenberg family."
 }

@@ -1,6 +1,9 @@
 {
   "date": "1576-03-20",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein Ni 5 U 77",
@@ -16,5 +19,7 @@
         "zu Haltenbergstetten"
       ]
     }
-  ]
+  ],
+  "confidence": 0.99,
+  "research": "The Rottweil court abstract expressly names Zaisolf von Rosenberg zu Haltenbergstetten and his rights in a wood in the Sandgrube. The specific family seat identifies Franken. The abstract does not locate this wood at Pfitzingen; that identity should not be assumed."
 }

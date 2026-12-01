@@ -1,6 +1,8 @@
 {
   "date": "1550-02-21",
-  "label": "to review",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.98,
+  "research": "The Wertheim regest records Albrecht von Rosenberg’s proposed life pledge of Buch am Ahorn with the feudal lord’s consent. 1497-10-21.json records Arnold von Rosenberg holding half the same village as a Wertheim fief, and the project family account (data/books/ai_2026.json) identifies Buch am Ahorn among the Franconian estates. The specific fief and grant support Franken.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 2a Rosenberg A 10",

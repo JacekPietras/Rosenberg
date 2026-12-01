@@ -1,6 +1,9 @@
 {
   "date": "1561",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "entries": [
     {
       "source": "StAWü, Würzburger Archivalien 3499",
@@ -25,5 +28,7 @@
     {
       "place": "rosenberg-town"
     }
-  ]
+  ],
+  "confidence": 0.95,
+  "research": "The archive describes a dispute with Zaysolph von Rosenberg over the parish patronage at Haltenbergstetten. 1558-07-21_2.json identifies Zaisolf zu Haltenbergstetten and his disputes over parish rights with Hohenlohe, while 1561_11.json identifies him at the same seat. The specific office of patronage and associated seat support Franken; this case’s identity with earlier disputes is not assumed."
 }

@@ -1,6 +1,9 @@
 {
   "date": "1561-1562",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "entries": [
     {
       "source": "StAWü, Würzburger Archivalien 4015",
@@ -25,5 +28,7 @@
         "zu Haltenbergstetten"
       ]
     }
-  ]
+  ],
+  "confidence": 0.99,
+  "research": "The inventory explicitly identifies Zaisolf von Rosenberg zu Haltenbergstetten in the dispute over Münster tithes and Ebertsbronn officials. Haltenbergstetten is the distinctive Franconian family seat documented in 1545-12-21_2.json. The named seat and rights support Franken."
 }

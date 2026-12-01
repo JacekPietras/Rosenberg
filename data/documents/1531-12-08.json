@@ -1,6 +1,11 @@
 {
   "date": "1531-12-08",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.98,
+  "research": "The archival abstract names Zaisolph von Rosenberg, Amtmann zu Crailsheim, acting through his cellarer at Haltenbergstetten in a jurisdictional dispute. The 1511-02-24_1.json charter places Ritter Zeisolf among kin of Friedrich von Rosenberg zu Boxberg; the Oberamtsbeschreibung describes Zeisolf at Haltenbergstetten in 1525: https://de.wikisource.org/wiki/Beschreibung_des_Oberamts_Gerabronn/Kapitel_B_20. Distinctive name, office, seat and chronology make the attribution strong.",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein Ni 5 U 61",

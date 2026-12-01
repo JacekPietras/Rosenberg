@@ -1,6 +1,9 @@
 {
   "date": "1576-1606",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "entries": [
     {
       "source": "BayHStA, Reichskammergericht 3927",
@@ -40,5 +43,7 @@
         "zu Haltenbergstetten"
       ]
     }
-  ]
+  ],
+  "confidence": 0.99,
+  "research": "The imperial court inventory explicitly identifies Zaisolf von Rosenberg zu Haltenbergstetten und Gnötzheim as defendant in a pasture-rights dispute and describes his Streichental subjects. These distinctive Franconian seats and rights directly support the family; the listed 1580 evidence is part of the same litigation."
 }

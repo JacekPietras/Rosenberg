@@ -1,6 +1,8 @@
 {
   "date": "1544",
-  "label": "to review",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.98,
+  "research": "The Nuremberg archival inventory describes Albrecht von Rosenberg’s capture of Hieronymus Paumgartner returning from Speyer. 1544_12.json explicitly identifies the attacker in that incident as Albrecht von Rosenberg zu Boxberg; the specific victim and event establish the connection to the Franconian Boxberg family. The capture is independently described in https://digi.econbiz.de/viewer/fulltext/897232399/35/ .",
   "entries": [
     {
       "source": "StAN, Reichsstadt Nürnberg, Ratskanzlei, A-Laden, Akten 156",
