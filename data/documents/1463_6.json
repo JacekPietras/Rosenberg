@@ -1,6 +1,11 @@
 {
   "date": "1463",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.97,
+  "research": "The Wertheim archival abstract directly names Ulrich von Rosenberg as a Schüpf co-heir, along with Heinrich Zobel and Engelhard von Seinsheim. Compare 1463_8.json, where Ulrich is kin to Wilhelm von Dottenheim and holds a half of Schüpf Castle jointly with him, and 1446_1.json for the Franconian Rosenbergs and Wilhelm among the earlier Schüpf co-heirs. The document concerns a named co-heir’s affairs in the specific Schüpf condominium, a stronger connection than regional presence or a shared surname.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 102 Nr. 6547",

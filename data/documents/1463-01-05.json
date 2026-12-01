@@ -1,7 +1,12 @@
 {
   "date": "1463-01-05",
   "place": "Wiener Neustadt",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.95,
+  "research": "The regest names an otherwise unnamed von Rosenberg among King Georg of Bohemia’s relief force and the mediators of the 1462 Vienna siege. An edition of Johann von Rosenberg’s correspondence states that he joined the Vienna campaign late in 1462 and wrote from Aspern and Korneuburg to his Krumau captain: https://sbc.org.pl/Content/651572/PDF/ii1976171-1887_1888-lb04-0001.pdf. The matching campaign and locations support identifying the unnamed participant as the South Bohemian lord; this is an inference from context.",
   "entries": [
     {
       "source": "[RI XIII] H. 10 n. 234",

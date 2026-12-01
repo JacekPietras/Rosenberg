@@ -1,7 +1,9 @@
 {
   "date": "1467-01-08",
   "place": "Wiener Neustadt",
-  "label": "to review",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.96,
+  "research": "This regest concerns Elisabeth, wife of Hans von Helmstatt, and the 2,000-florin Klingenberg judgment against Barbara and Helena von Rosenberg and their niece. 1453-04-04_1.json records the same Klingenberg redemption and 2,000-florin claim of Konrad von Rosenberg’s daughter Else von Gültlingen; 1454-08-12_1.json names Hans von Helmstatt’s wife Els as stepmother of a Gültlingen. This distinctive transaction supports attribution to the Franken house.",
   "entries": [
     {
       "source": "[RI XIII] H. 38 n. 181",
