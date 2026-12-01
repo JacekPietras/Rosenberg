@@ -32,8 +32,7 @@ Dietzel
 Eberhard, Eberh, Eberhardi, Eberhards, Eberhardt, Eberhardts, Eberhardum, Eberhardus, Eberhart, Eberharten, Ebert, Ebhart, Ebhrhard, Ebirbard, Ebirh, Ebirhard, Ebirhardo, Ebirhardus, Ebirhardz, Ebirhart, Ebirharten, Ebyrhard, eebhrt, erberhart, Erhart, Everard, Everhard, Everhart, Ewerhard, rebhart
 Eckhard, Eckehardus, Eckhart, Ege, Eghart, Ekhart, Ekkard, Ekkehard, Ekkehart
 Eduard
-Egelolf
-Egilolf, Egli, Eglof, Eglolf, Eglolff
+Egilolf, Egli, Eglof, Eglolf, Eglolff, Egollff, Egelolf
 Engel
 Engelhard, Engelhardus, Engelhart, Engelhert, Engilhard
 Erasmus, Asinus, Asmus
