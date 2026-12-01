@@ -1,4 +1,4 @@
-Mönch, Münch, Munch, Mönich, Monich, Münchin, Monche, Monch, Mönchin, Muench, Monehe, Münching, Munich, Mönching, Münche, Münich, Moinche // derives from "Monk"
+Mönch, Münch, Munch, Mönich, Minch, München, Monich, Münchin, Monche, Monch, Mönchin, Muench, Monehe, Münching, Munich, Mönching, Münche, Münich, Moinche // derives from "Monk"
 Schenk, Schenck
 Lengenfelder, Lengenfelderin, Lengenfeld, Lengenvelder, Lengfeld
 Voit, Voith, Voyt, Voyth
