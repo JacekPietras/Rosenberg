@@ -1,7 +1,12 @@
 {
   "date": "1496-03-14",
   "place": "Donauwörth",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.98,
+  "research": "The RI XIV,2 n. 3838 regest (https://www.regesta-imperii.de/id/1496-03-14_2_0_14_2_0_159_3838) explicitly states that King Maximilian permits his councillor and chamberlain Heinrich Prüschenk to charge the feudal lordships of Osterburg and Amt Sighartskirchen (Lower Austria) with the marriage portion (Heiratsgut) of his wife Elisabeth von Rosenberg; it does not itself state her natal house or parents. Identification with the South Bohemian Rožmberks (Czechia) rests on direct documentary continuity over the exact same marriage settlement and Osterburg estate: three weeks earlier, in 1496-02-21.json (Hardegger Urk 0484, labeled Czechia; https://www.monasterium.net/mom/AT-NOeLA/HA_Seefeld-HardeggerUrk/Hardegger_Urk_0484/charter), Heinrich Prüschenk, Freiherr zu Stettenberg (later Count of Hardegg), bequeaths Schloss and Herrschaft Osterburg an der Pielach to his wife Elisabeth geborene von Rosenberg; and in 1504-08-07.json (Hardegger Urk 0583, labeled Czechia; https://www.monasterium.net/mom/AT-NOeLA/HA_Seefeld-HardeggerUrk/Hardegger_Urk_0583/charter), Elisabeth von Rosenberg, wife of Heinrich von Hardegg, issues a declaration on Schloss Osterburg an der Pielach sealed explicitly by her brothers Peter von Rosenberg and Wok von Rosenberg (Peter IV and Wok II von Rosenberg, sons of Johann II von Rosenberg of the South Bohemian Witigon Rožmberk line; see data/books/ai_2026.json and https://de.wikipedia.org/wiki/Rosenberg_(b%C3%B6hmisches_Adelsgeschlecht)). Competing Austrian houses (Orsini, Grabner, Kamptal, Styrian) and Franken are conclusively excluded by her named brothers Peter and Wok in the same Osterburg dossier.",
   "entries": [
     {
       "source": "RI XIV,2 n. 3838",

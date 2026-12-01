@@ -1,6 +1,11 @@
 {
   "date": "1501-1600",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.88,
+  "research": "The brief archival title (Generallandesarchiv Karlsruhe 69 von Waldkirch Nr. 616; https://www.landesarchiv-bw.de/plink/?f=4-3723694) explicitly states only 'Die Verletzung der Immunität von Sindolsheim durch die Herren von Rosenberg', dated '(16. Jh.)', 1 leaf, without naming individual family members or the exact year. Provenance and local territorial evidence nevertheless point strongly to the Franconian von Rosenberg (Franken): the archival introduction to GLA Karlsruhe 69 von Waldkirch (https://www2.landesarchiv-bw.de/ofs21/olf/einfueh.php?bestand=14447) shows that this estate archive preserves the Sindolsheim lordship records (Nr. 616–622 concern immunity and Cent jurisdiction of Schloss Sindolsheim, held by the Rüdt von Bödigheim/Collenberg from 1461 to 1696; see also Helmut Neumaier, Die Binnenstruktur der Reichsritterlandschaft Bauland, https://d-nb.info/1267916621/34). Sindolsheim lies immediately adjacent to Rosenberg in the Bauland (today part of the municipality of Rosenberg), where the Franconian Herren von Rosenberg held the neighboring castle and lordship of Rosenberg throughout the 16th century, possessed Würzburg tithes and revenues in Sindolsheim itself (1496_2.json, 1507-11-13.json, 1512-10-18.json), and waged documented 16th-century jurisdictional, boundary, and tithe disputes with Stefan Rüdt von Bödigheim over Sindolsheim (1573_14.json, 1584_6.json, 1585-11-16.json [Sindolsheimer Vertrag], 1587_8.json). Competing families such as Mönch von Rosenberg (also originally from the Bauland, but distinguished by the prefix Mönch/Münch and without attested 16th-century Sindolsheim lordship or disputes) or Rosenbach/Schenk are not attested as 'die Herren von Rosenberg' bordering Sindolsheim in the 16th century. Confidence is 0.88 because the single-line archival title names no individual Rosenbergs and the original leaf has not been inspected.",
   "entries": [
     {
       "source": "Generallandesarchiv Karlsruhe 69 von Waldkirch Nr. 616",

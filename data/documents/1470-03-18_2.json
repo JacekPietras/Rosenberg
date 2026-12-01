@@ -1,7 +1,11 @@
 {
   "date": "1470-03-18",
-  "label": "to review",
-  "research": "The German archival abstract explicitly names Wiprecht von Rosenbach, although the English rendering says Rosenberg. His Steinheim castle-fief grant does not establish that he belonged to the specific Hainstadt Rosenbach family. Compare the unproven Ortenberg identification discussed in 1466-12-22.json; further genealogical or heraldic evidence is needed.",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.95,
+  "research": "Direct text: The German archival abstract (HStAD, B 8, 9/42; provenance v. Rosenbach) explicitly names Wiprecht von Rosenbach—NOT von Rosenberg, as rendered in the English translation—receiving a castle fief (Burglehen) of 6 gulden annual rent from the Kellerei Steinheim from Diether von Isenburg, Count of Büdingen (formerly Archbishop of Mainz). Only the parchment strip of the issuer's seal survives, and the abstract itself gives no genealogy (compare the unproven Ortenberg identification discussed in 1466-12-22.json). Inference and corroboration: The identical 6-gulden Kellerei Steinheim Burglehen directly anchors this grant to the Breuberg/Hainstadt von Rosenbach family. In 1502-05-25.json (HStAD, B 8, 9/74; https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=1717331), Archbishop Berthold of Mainz granted this exact 6-gulden Steinheim castle fief to Brising von Rosenbach as guardian (Vormünder) of Konrad von Rosenbach, underage son of the deceased Wiprecht von Rosenbach (continuing Wiprecht's 1483 grant in 1483-04-28.json, HStAD, B 8, 9/52, and passing down the same HStAD B 8 v. Rosenbach fonds to documented 17th-century Hainstadt Rosenbach heirs such as Franz Christoph and Johann Konrad von Rosenbach in 1648-09-22_2.json, 1657-08-14_1.json, 1677-04-05_1.json, and 1681-06-18_1.json). Authoritative epigraphic scholarship in Deutsche Inschriften Online, DI 63 (Odenwaldkreis), Nr. 34† (https://nbn-resolving.de/urn:nbn:de:0238-di063mz09k0003401) and Nr. 91† (https://www.inschriften.net/di063/0091/), proves that Brising von Rosenbach (d. 1504, Burgmann zu Michelstadt) was the son of Peter von Rosenbach (Kurmainzer Viztum zu Aschaffenburg and Burgmann zu Michelstadt, 1435–1450, listed under Rosenbach in data/books/ai_2026.json) and Eva Schelm von Bergen (see 1449-10-20.json, Rosenbach). Competing Rosenberg families and the early South Tyrolean Rosenbachs (Triest) are excluded by the explicit surname, archival fonds, and uninterrupted Steinheim Burglehen succession (0.95 because this record is an archival abstract without surviving seal or explicit kinship).",
   "entries": [
     {
       "source": "HStAD, B 8, 9/42",

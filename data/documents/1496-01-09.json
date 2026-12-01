@@ -1,6 +1,11 @@
 {
   "date": "1496-01-09",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.97,
+  "research": "The Deutschordenszentralarchiv regest (Wien, Nr. 4407; https://www.monasterium.net/mom/AT-DOZA/Urkunden/4407/charter, citing Arnold/Tumler) explicitly states that Friedrich von Rosenberg permits Hans Rudolff zu Boxberg to settle in Mergentheim. Exercising lordly consent over a Boxberg subject moving into neighboring Teutonic Order territory directly ties Friedrich to Boxberg, the principal seat of the Franconian von Rosenberg family from 1381 to 1523/1561 (data/books/ai_2026.json). Contemporary repository records explicitly attest Friedrich von Rosenberg as co-lord of Boxberg alongside Michael, Georg, and Arnold (1479_1.json, 1480-01-03.json, 1484-03-28_1.json, 1484-03-28_2.json, 1484-03-28_3.json, 1511-02-24_1.json, 1517-06-04.json). No competing Rosenberg family (such as Mönch, Schenk, Rosenbach, or Czechia) held Boxberg or lordship over Boxberg residents in 1496. Confidence is 0.97 rather than 1.0 only because the JSON contains an archival regest and the attached charter/seal images have not yet been transcribed.",
   "entries": [
     {
       "source": "Deutschordenszentralarchiv, Wien, 4407",

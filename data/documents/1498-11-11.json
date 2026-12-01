@@ -1,6 +1,11 @@
 {
   "date": "1498-11-11",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.92,
+  "research": "Direct text: The German archival abstract (Staatsarchiv Wertheim G-Rep. 101 Nr. 24/45 Quittung 5; https://www.landesarchiv-bw.de/plink/?f=7-151839) explicitly names 'Wiprecht von Rosenbach'—both as issuer and sealer (with one applied seal)—acknowledging receipt of 3 Pfund Geld for his Burglehen (castle fief) in a roll of five Breuberg receipts ('5 Breuberger Quittungen'). Note that the English translation and mention field erroneously render the surname as 'Rosenberg'. Inference and corroboration: The explicit surname 'von Rosenbach', the recurring family given name Wiprecht/Weiprecht, and the exact 3-pound Breuberg Burglehen match the Wertheim-Breuberg noble family von Rosenbach (Rosenbach in data/distinctFamilies.md; ancestral seat Hof/Burg Rosenbach near Hainstadt in the Herrschaft Breuberg; https://www.lagis-hessen.de/de/subjects/drec/current/946/pageSize/30/mode/confessions/sn/ol). Repository Wertheim-Breuberg charters establish the identical 3-pound Burglehen series for this house: 1409-01-09.json (https://www.landesarchiv-bw.de/plink/?f=7-234680, Cuntz von Rosenbach enfeoffed with Hof Rosenbach, 1 Hube at Seckmauern, and '3 Pfund Geld Burglehen zu Breuberg'), 1445_10.json (https://www.landesarchiv-bw.de/plink/?f=7-24574, fief-reverse of Conrad and Weiprecht von Rosenbach over Hof Rosenbach and Herrschaft Breuberg lands), 1408_5.json / 1470_13.json (Wertheim Breuberg vassal file naming Weiprecht von Rosenbach at Hof Rosenbach in 1472 and 1485–1486 Burglehen receipts), and 1555-12-02.json (https://www.landesarchiv-bw.de/plink/?f=7-235747, Konrad von Rosenbach enfeoffed with Seckmauern and '3 Pfund Geld zu Burglehen'); compare also 1465_3.json and 1466_2.json (Lenhard von Rosenbach's 3-pound Breuberg Burglehen receipts). Competing possibilities: Rules out Franken and other Rosenberg houses; remaining minor gap is that the brief 1498 receipt abstract does not state Wiprecht's parentage or blazon his uninspected applied seal.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 101 Nr. 24/45 Quittung 5",

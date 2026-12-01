@@ -1,7 +1,12 @@
 {
   "date": "1498-04-27",
   "place": "Freiburg",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.98,
+  "research": "The RI XIV,2 n. 8576 regest from the 1498 Imperial Diet at Freiburg explicitly names Arnold von Rosenberg and Konrad von Tottenheim in an Imperial Chamber Court enforcement resolution (Acht und Aberacht by the Imperial Marshal, plus ecclesiastical ban by the spiritual judge at Würzburg) if Arnold fails to accept the Assembly's settlement by 1 May. While this entry does not itself name the disputed estate, it belongs directly to the continuous 1498 Freiburg Imperial Diet proceeding documented in 1498-03-19.json (RI XIV,2 n. 8526, explicitly identifying the case as a disputed share in 'Schloß Schupff in Franken'), 1498-04-17.json (RI XIV,2 n. 8560), 1498-05-05.json (RI XIV,2 n. 8590), and the Freiburg Reichstagsabschied 1498-09-04_1.json (RI XIV,2 n. 8812, explicitly linking Arnold von Rosenberg, Konrad von Tottenheim, and Schüpf). Schüpf Castle (Oberschüpf/Schüpfergrund) was a core condominium estate of the Franconian von Rosenberg house (Franken), where Arnold von Rosenberg and Dottenheim co-heirs appear in 1446_1.json, 1463_6.json, 1463_8.json, 1469_2.json, 1506-01-08.json, data/books/bauer_1872.json, and data/books/ai_2026.json. No competing Rosenberg house held Schüpf or faced Würzburg ecclesiastical enforcement over a dispute with Konrad von Dottenheim.",
   "entries": [
     {
       "source": "RI XIV,2 n. 8576",

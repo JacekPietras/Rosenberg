@@ -1,7 +1,12 @@
 {
   "date": "1497-09-01",
   "place": "Heidelberg",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.8,
+  "research": "The RI XIV,2 n. 8274 regest (printing Ludewig, Reliquiae Manuscriptorum VI, 96 Nr. 1) explicitly states only that Count Palatine Philipp wrote from Heidelberg on 1 September 1497 recommending the two nobiles armigeri Christoph von Rosemberg and Anselm von Sansheim (Seinsheim) to King Charles VIII of France for military service; it gives no estate, parentage, or arms for Christoph. Attribution to Franken is an inference resting on three converging points: (1) Christoph is directly paired as a fellow noble squire with Anselm von Seinsheim, a member of the neighboring Franconian knightly house closely allied and intermarried with the Franconian Rosenbergs (attested in Würzburg 1495–1519 in Lorenz Fries's Hohe Registratur entry 6412: https://www.historisches-unterfranken.uni-wuerzburg.de/fries/fries-results.php?eintrag=6412; compare 1463_6.json); (2) the recommender is Elector Palatine Philipp at Heidelberg, the principal territorial patron of the Franconian Rosenbergs (letter context in B. Müsegades, https://d-nb.info/1252384475/34, p. 115); and (3) Hermann Bauer (data/books/bauer_1872.json) assigns this exact Ludewig VI letter to Christoph von Rosenberg of the Franconian house (a Christoph von Rosenberg later holds half of Hirschlanden in 1527-04-03.json and 1535-09-02.json). Competing houses in ai_2026.json fit poorly: the Bohemian Rožmberks (Czechia) had no Christoph and were magnates rather than Palatine armigeri; Schenk, Mönch, and Austrian Grabner ordinarily carried those distinguishing names; and Rosenegg were Augsburg merchants. Confidence is 0.8 rather than higher because the 1497 letter itself omits Christoph's seat and kin, and Bauer's identification with Hans's son Christoph remains a secondary inference.",
   "entries": [
     {
       "source": "RI XIV,2 n. 8274",

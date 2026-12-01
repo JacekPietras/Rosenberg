@@ -1,6 +1,11 @@
 {
   "date": "1496-02-23",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.96,
+  "research": "The Staatsarchiv München regest (StAM, Vogt von Hunoltstein, Akten Nr. 178; https://www.gda.bayern.de/gvl/document/3c27ad37-2dd2-4214-a2fb-714e470902b4) explicitly names the issuers as the brothers Eberhart Schenk and Jorge Schenk, Herren von Erpach (the Odenwald Schenken von Erbach, NOT the Würzburg Schenken von Roßberg/Rosenberg), selling a 25-florin rent to Diether and Ditherich von Erlebach, and explicitly names the second sealer as 'der veste Preysing von Rosenbach (LK Erbach)' sealing for Jorge Schenk. (The record's mention list erroneously tags Eberhard Schenk, Georg Schenk, and rosenberg-town, whereas the charter concerns Rosenbach, not Rosenberg.) Authoritative epigraphic and prosopographical evidence in Deutsche Inschriften Online, DI 63 (Odenwaldkreis), Nr. 34† (https://nbn-resolving.de/urn:nbn:de:0238-di063mz09k0003401) and Nr. 91† (https://www.inschriften.net/di063/0091/), proves that Brising von Rosenbach (documentary variants explicitly attested as Brising, Brysingk, Prysingk, Prisingk; d. 1504) was Burgmann zu Michelstadt (an Erbach castle fief of the Breuberg/Odenwald von Rosenbach house; see data/books/ai_2026.json under Rosenbach), husband of Kunigunde von Tann, and son of Peter von Rosenbach (Kurmainz Viztum zu Aschaffenburg in 1435 and Burgmann zu Michelstadt, explicitly listed under Rosenbach in ai_2026.json) and Eva Schelm von Bergen. This directly matches repository records 1449-10-20.json (labeled Rosenbach, naming brothers Brising and Reinhard von Rosenbach, sons of the late Peter von Rosenbach), 1468-02-26_2.json (Beysing von Rosenbach, Orb castle fief), 1468-03-14_1.json (Brising/Breising von Rosenbach sealing for Erbach), and 1498-02-05_1.json (Brising von Rosenbach sealing for Hans Gans von Otzberg). Competing houses (Schenk, Franken, Mönch) are excluded by the explicit Rosenbach (LK Erbach) designation and established genealogy. Confidence is 0.96 because the record is an archival abstract without an attached original scan or seal image.",
   "entries": [
     {
       "source": "StAM, Vogt von Hunoltstein",

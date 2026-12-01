@@ -1,7 +1,12 @@
 {
   "date": "1498-09-03",
   "place": "Freiburg",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Unrelated"
+  ],
+  "confidence": 0.97,
+  "research": "The Freiburg court chamber protocol of 3 September 1498 directly names Niklas Rosenberger, envoy of the King of Poland, to whom King Maximilian through Queen Bianca Maria ordered a red brooch with a diamond rose worth 80 Rhenish florins (exchanged for a diamond ring on 4 September in 1498-09-04_2.json). No other Rosenberg person or house appears (Schenk Matthias Riedler is unrelated to Schenk von Roßberg/Rosenberg). Polish Crown Chancery records and biographical scholarship unambiguously identify King Jan I Olbracht’s 1498 Freiburg envoy (also in 1498-07-07.json, 1498-07-14.json, 1498-07.json, 1498-08-09.json, and as Nicolaus de Rosis in 1499-04-10.json) as Mikołaj Rozembarski (ca. 1447–1506/1507), Polish royal secretary, diplomat, and Bochnia salt-mine official of the Polish Jastrzębiec heraldic clan: AGAD Sumariusz Ksiąg Poselstw Metryki Koronnej, vol. 1 (2019), Libri Legationum LL 3 nos. 47, 48, 50 (https://bibliotekanauki.pl/books/2148635.pdf); Marian Brudzisz, Archiwa, Biblioteki i Muzea Kościelne 109 (2018), pp. 19–38 (https://doi.org/10.31743/abmk.2018.109.03, citing Krzysztof Baczkowski in Polski Słownik Biograficzny 32, pp. 384–388). His surname derives from the Lesser Polish village of Rosumberk/Rosenberg/Rozembark near Biecz (today Rożnowice), where his family originated as village headmen (sołtysi) ennobled into the Jastrzębiec clan by 1428/1429. He is unrelated to Franken, Czechia (Bohemian Rožmberks), Prussian, or any other house in distinctFamilies.md, strongly supporting Unrelated.",
   "entries": [
     {
       "source": "RI XIV,2 n. 8810",

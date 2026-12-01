@@ -1,6 +1,11 @@
 {
   "date": "1498-02-19",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.94,
+  "research": "The Wertheim archival abstract (G-Rep. 5 Lade IX D Nr. 17) explicitly names Ritter Jorg von Rosenberg, styled 'Schwager Jorgs' (brother-in-law / affine of the grantor Ritter Jörg Truchsess von Baldersheim), sealing alongside Jörg Truchsess, his mother Margaretha Truchsessin von Baldersheim née von Vinsterloe, and her brother Amtmann Peter von Vinsterloe on a rent sale to the Teutonic Order at Mergentheim secured on Wertheim fiefs at Dainbach and Schweigern (adjoining Bobstadt). The seals are missing and the abstract does not state Georg's seat, so identifying him as Ritter Georg (II.) von Rosenberg zu Boxberg of the Franconian house (Franken) is an inference, but a very strong one supported by multiple independent links: (1) Ritter Jörg von Rosenberg zu Boxberg is attested in the exact same month (1498-03-13.json) and in Wertheim correspondence (1498_2.json); (2) co-sealer Peter von Vinsterloe acted in 1496 as arbitrator specifically on behalf of Ritter Georg, Michel, and Arnold von Rosenberg zu Boxberg (data/books/freiburger_dioecesan_archiv_1896_25.json); (3) Georg von Rosenberg mediated an award involving Georg Truchsess von Baldersheim in 1490 (1490-03-15.json), and Bauer's genealogies of the Truchsesse von Baldersheim (https://doi.org/10.53458/zhvwf.v6i1.4185) and von Eicholzheim (https://doi.org/10.53458/zhvwf.v7i3.4939; cf. data/books/bauer_1872.json) document the marriage network connecting Georg von Rosenberg's wife Osanna von Eicholzheim, the von Vinsterlohe, and the Truchsess von Baldersheim (compare later Dainbach tithe arbitrations 1534-01-18.json and 1534-06-18.json, where Georg von Rosenberg zu Schweigern calls Sigmund and Philipp Truchsess von Baldersheim his 'Vettern und Schwägern'); and (4) Schweigern and Dainbach lie in the core Franconian Rosenberg estate area. No competing house in data/books/ai_2026.json has a Ritter Georg von Rosenberg in 1498 (Georg Schenk von Roßberg appears only in 1520–1537 and used the Schenk style). Confidence is 0.94 because the seals are missing and the exact Schwager link is inferred rather than stated in the regest.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 5 Lade IX D Nr. 17",

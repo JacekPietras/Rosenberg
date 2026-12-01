@@ -1,7 +1,12 @@
 {
   "date": "1498-05-18",
   "place": "Ulm",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.95,
+  "research": "The imperial regest explicitly states that King Maximilian acknowledged the Freiburg Imperial Assembly’s report on, inter alia, the lawsuit between Konrad von Tottenheim and Arnold von Rosenberg, summoned both parties anew at Rosenberg’s request, and granted Rosenberg six weeks and three days of safe conduct. Although this 18 May entry does not itself name the disputed estate, it directly replies to the Freiburg Assembly’s 5 May transmission in the same lawsuit (1498-05-05.json). The same 1498 Freiburg Diet proceedings are explicitly identified in 1498-03-19.json (RI XIV,2 n. 8526) as concerning a contested share in Schloss Schüpf in Franconia, corroborated by the enforcement order in the Freiburg recess 1498-09-04_1.json (RI XIV,2 n. 8812, invoking princes and estates neighboring Schüpf) and by Archbishop Berthold of Mainz’s 1493 arbitration over Schloss Schüpf between Konz von Dottenheim and Arnold von Rosenberg (1493-05-09.json; https://www.landesarchiv-bw.de/plink/?f=4-1786781; see also 1498-04-27.json and 1498-07-06.json). Because Schloss Schüpf belongs specifically to the Franconian Bauland/Odenwald house and excludes competing regional families such as Mönch, Schenk, or Rosenbach, this direct procedural continuity strongly supports Franken.",
   "entries": [
     {
       "source": "RI XIV,2 n. 6183",

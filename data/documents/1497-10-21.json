@@ -1,6 +1,11 @@
 {
   "date": "1497-10-21",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.98,
+  "research": "The Wertheim archival abstract (G-Rep. 2a Rosenberg A 5) explicitly records Arnold von Rosenberg's fief acknowledgment to Count Michel (of Wertheim) for all fiefs listed in no. 4 (3 December 1466) plus half the village of Buch, a quarter of its court, and a farm there. The explicit cross-reference to G-Rep. 2a Rosenberg A 4 (1466-12-03.json; https://www.landesarchiv-bw.de/plink/?f=7-198215) directly identifies the inherited estate complex as core Franconian Rosenberg holdings—the grain tithe of Schweigern, the Hochhaus at Unterschüpf, vineyards between Ober- and Unterschüpf, Sachsenflur, Oberwittstadt, Wölchingen, and Bobstadt (also attested in 1446_1.json and data/books/ai_2026.json). The added Wertheim fief at Buch (Buch am Ahorn) matches Arnold von Rosenberg's 1491 purchase from Balthasar Kettel noted in 1445_1.json and continues under Arnold in G-Rep. 2a Rosenberg A 6 (1516-12-11.json). No competing Rosenberg house held this Schweigern–Schüpf–Buch Wertheim fief series. The abbreviated regest relies on cross-reference to A 4 rather than re-listing every parcel, leaving only negligible residual uncertainty.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 2a Rosenberg A 5",

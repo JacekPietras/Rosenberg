@@ -1,6 +1,11 @@
 {
   "date": "1501",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.98,
+  "research": "The archival entry (Hohenlohe-Zentralarchiv Neuenstein GA 5 Bü 97-22; https://www.landesarchiv-bw.de/plink/?f=3-193220) explicitly states that Kraft and Johann von Hohenlohe sold 'die fünf Dörfer' (the five villages) to Asmus (Erasmus) and Zeisolf (Zaisolph) von Rosenberg in 1501 (later copy). Both archival structure and repository records tie this directly to the Franconian von Rosenberg (Franken): the parent file GA 5 Bü 97 ('Streitsache der Grafschaft Hohenlohe gegen das Stift Würzburg und die Herren von Rosenberg wegen Ablösung der \"sieben Dörfer\" (1578-1591)', item GA 5 Bü 97-20; compare GA 5 Bü 98-23, https://www.landesarchiv-bw.de/plink/?f=3-193235) explicitly identifies 'die fünf Dörfer' as Neubronn, Oberndorf, Rinderfeld, Wermutshausen (Wermertshausen), and Streichental—villages belonging to the Franconian Rosenberg Haltenbergstetten/Waldmannshofen estate complex (see 1496_2.json, 1507-11-13.json, and 1576_17.json, where Würzburg enfeoffs Konrad and Albrecht Christoph von Rosenberg with Haltenbergstetten and 'die fünf Dörfer'). The exact same 1501 transaction is corroborated in 1501_13.json (BayHStA, Reichskammergericht 799/I-II, Franken: letter of Counts Kraft and Johann von Hohenlohe to Erasmus, Friedrich, and Zaisolf von Rosenberg regarding redemption of the five villages, 1501) and reflected in 1509-02-03.json (Franken: Ritter Zaisolph von Rosenberg zu Haltenbergstetten and Leonhard von Rosenberg, Amtmann zu Uffenheim, as guarantors for Count Johann von Hohenlohe). Both given names (Asmus/Erasmus and Zeisolf/Zaisolph) are characteristic of Franken (data/books/ai_2026.json), and no competing Rosenberg house held Haltenbergstetten or these Tauber-Franconian villages. Confidence is 0.98.",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein GA 5 Bü 97-22",

@@ -1,7 +1,12 @@
 {
   "date": "1497-07-07",
   "place": "Zürich",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.75,
+  "research": "The RI XIV,2 n. 8152 regest (https://www.regesta-imperii.de/id/1497-07-07_2_0_14_2_0_4504_8152; original Innsbruck TLA, ma I/41, fol. 37) explicitly reports Hans von Liebenfels gen. Lantz writing from Zürich to King Maximilian about Swiss-French-Württemberg-Palatinate intrigues and advising the arrest of the Württemberg envoy (K. Holtzinger) to learn what Württemberg, Elector Palatine Philipp, Hans von Trotha, and '(Christoph von) Rosenberg' intend. The given name '(Christoph von)' is editorially supplied in parentheses by the Regesta Imperii editor, indicating that the original letter likely wrote only the surname 'Rosenberg' and linking it to the Palatinate-France diplomatic context documented eight weeks later in 1497-09-01.json (RI XIV,2 n. 8274; https://www.regesta-imperii.de/id/1497-09-01_1_0_14_2_0_4626_8274; discussed in B. Müsegades, https://d-nb.info/1252384475/34, p. 115), where Elector Palatine Philipp recommends the two noble squires Christoph von Rosemberg and Anselm von Seinsheim from Heidelberg to King Charles VIII of France for military service. Attribution to Franken is an inference resting on two layers: (1) Hermann Bauer (data/books/bauer_1872.json) assigns this 1497 Palatine-recommended Christoph von Rosenberg to the Franconian Rosenberg house (a Christoph von Rosenberg later holds half of Hirschlanden in 1527-04-03.json and 1535-09-02.json), and his 1497-09-01 pairing with Franconian knight Anselm von Seinsheim under Elector Palatine Philipp reinforces Franken; (2) even if Lantz's original bare 'Rosenberg' referred instead to another Palatine-aligned Rosenberg active alongside Hans von Trotha in 1497–1498 (such as Arnold von Rosenberg, paired with Hans von Trotha in Maximilian's 1498 Freiburg Diet complaints in 1498-04-17.json and 1498-07-06.json, or Kurpfalz Vogt Friedrich von Rosenberg in 1496-10-13.json), those contemporary Palatine-circle knights are likewise Franken. Competing houses fit poorly: Bohemian Rožmberks (Czechia) had no Christoph and were magnates rather than Palatine retainers; Schenk and Mönch ordinarily carried their distinguishing titles/bynames (though Mönch von Rosenberg also held Palatine fiefs and cannot be wholly excluded without inspecting the Innsbruck original); Austrian Grabner zu Rosenburg and Augsburg Rosenegg were outside this Kurpfalz/Hans von Trotha network. Confidence is tempered to 0.75 because '(Christoph von)' is editorially supplied, the original letter has not been inspected, and Bauer's identification of Christoph is secondary.",
   "entries": [
     {
       "source": "RI XIV,2 n. 8152",

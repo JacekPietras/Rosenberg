@@ -1,6 +1,11 @@
 {
   "date": "1498-07-04",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.96,
+  "research": "The Wertheim archival abstract (Staatsarchiv Wertheim G-Rep. 2a Rosenberg C 15) explicitly states that Lorenz von Rosenberg issued a feudal acknowledgment (Lehenrevers) to Count Michael of Wertheim for the male fief named under no. 2 in the same series. While this abbreviated abstract does not itself spell out the estate name, Lorenz’s father, or his seat (and the attached charter scans are not transcribed here), the explicit cross-reference to no. 2 links it to 1408-06-21.json (G-Rep. 2a Rosenberg C 2; https://www.landesarchiv-bw.de/plink/?f=7-198239), Hans von Rosenberg der Ältere’s acknowledgment for his share in Hirschlanden, a core Franconian Rosenberg estate (1317–1559). The continuous fief chain in this series—1476-10-08.json (C 10, Kunz von Rosenberg), 1491-05-18.json (C 12, Erasmus/Asmus von Rosenberg acting as representative for his late brother’s son Lorenz), 1496-11-24.json (C 13, Lorenz to Count Johann), and this 1498 renewal to Count Michael (C 15)—matches the Franconian minor Lorenz, son of late Konrad von Rosenberg, represented in 1490-10-28.json (GLA Karlsruhe 44 Nr. 8083) for a quarter of Burg Rosenberg (later attested at Rosenberg, Waldmannshofen, and Aub in 1546_1.json, 1549_4.json, and 1553_2.json). Although Mönch and Rosenbach also appear in Bauland and Wertheim records, the specific Hirschlanden fief continuity and documented lineage strongly support Franken.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 2a Rosenberg C 15",

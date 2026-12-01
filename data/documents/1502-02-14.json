@@ -1,6 +1,11 @@
 {
   "date": "1502-02-14",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.97,
+  "research": "The archival regest (StAN, Hochstift Eichstätt, Urkunden nach 1500 1502/Feb/14(1); https://www.gda.bayern.de/gvl/document/378784b8-5bc1-4f07-b96a-01fcebac03ee) explicitly names 'Ritter Jheronimus von Rosennberg' as sealer (Siegler) of a sale by Pauls Maier of Paulushofen (near Beilngries) of two woodland plots near Mantlach to Prince-Bishop Gabriel (von Eyb) of Eichstätt, archived under 'Hirsperg Lad. 1 N. 49' (the Eichstätt Pflegamt Hirschberg). Although this brief regest does not state Hieronymus's office or parentage, repository charters and external sources unambiguously identify him as the Franconian knight Hieronymus von Rosenberg (Franken), Eichstätt court steward (Hofmeister) to Bishop Gabriel and Pfleger zu Hirschberg, seated at Uttenhofen/Jettenhofen: see 1497-08-11.json (Franken: 'Ritter Jeronimus von Rosenberg ... zu Uttenhoven, Pfleger zu Hirsperg'), 1491_5.json, 1492-03-08.json, 1497-06-27.json, 1503-01-25.json, and 1503-08-21.json (all Franken, Hofmeister of Eichstätt). His membership in Franken—rather than Sulzbach (despite a tentative archivist query 'BA. Sulzbach?' in 1497-08-11.json)—is proven by primary charters showing him as the knightly son of Ritter Erasmus (Asmus) von Rosenberg (Amtmann zu Uffenheim), brother of Kunz and Leonhard von Rosenberg, and holder of Schloss Waldmannshofen (1491_2.json, 1494-08-28.json, 1504-11-18_1.json), whose Uttenhofen/Oberried fiefs near Hirschberg passed upon his 1507 death to his brother Leonhard alongside the Franconian estates Neubronn, Oberndorf, Waldmannshofen, Sindolsheim, and Bofsheim (1507-11-13.json, 1507_5.json; corroborated by Eichstätt local histories citing Felix Mader, https://de.wikipedia.org/wiki/Fuchsm%C3%BChle_(Freystadt) and https://de.wikipedia.org/wiki/%C3%96sterberg_(Greding)). No competing Rosenberg family (including Sulzbach) has a knight Hieronymus in this period. Confidence is 0.97.",
   "entries": [
     {
       "source": "StAN, Hochstift Eichstätt, Urkunden nach 1500 1502/Feb/14(1)",
