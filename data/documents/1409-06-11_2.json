@@ -2,6 +2,7 @@
   "date": "1409-06-11",
   "place": "Heidelberg",
   "label": "to review",
+  "research": "The regest says Hans sold the Palatine fief Mure to Hanmann and Hans von Sickingen. 1408-04-19_3.json records Hans disposing of the same castle and village, and 1398_1.json records the holder as a knight; 1409-06-11_1.json duplicates this regest. Those records do not independently establish his family, and a Hans Mönch occurs in a separate transaction on the same day in 1408-04-19_2.json. Searches for Mure, Hirschhorn, Sickingen and Hans did not resolve the identification; the existing Franken labels are not proof. https://www.regesta-imperii.de/id/1409-06-11_1_0_10_0_0_5847_5840.",
   "entries": [
     {
       "source": "[Regg. Pfalzgrafen 2] n. 5840",
@@ -23,6 +24,5 @@
     {
       "place": "sickingen"
     }
-  ],
-  "research": "The regest says Hans sold the Palatine fief Mure to Hanmann and Hans von Sickingen. 1408-04-19_3.json records Hans disposing of the same castle and village, and 1398_1.json records the holder as a knight; 1409-06-11_1.json duplicates this regest. Those records do not independently establish his family, and a Hans Mönch occurs in a separate transaction on the same day in 1408-04-19_2.json. Searches for Mure, Hirschhorn, Sickingen and Hans did not resolve the identification; the existing Franken labels are not proof. https://www.regesta-imperii.de/id/1409-06-11_1_0_10_0_0_5847_5840."
+  ]
 }

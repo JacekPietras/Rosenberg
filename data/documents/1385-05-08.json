@@ -4,6 +4,8 @@
     "to review",
     "Proposed: Rorschach"
   ],
+  "confidence": 0.94,
+  "research": "The St Gallen archival abstract names Rudolf von Rosenberg as an arbitrator and sealer for Bürglen and Sax. 1395-04-20_1.json names Rudolf seated at Bernang alongside Albrecht von Bürglen and Egloff von Rorschach; 1386-04-30.json identifies Rudolf as knight resident at Berneck. The shared associate and distinctive seat support the Rorschach house, though the 1385 abstract does not itself specify his seat.",
   "entries": [
     {
       "source": [
@@ -42,7 +44,5 @@
     {
       "person": "Rudolf von Rosenberg"
     }
-  ],
-  "research": "The St Gallen archival abstract names Rudolf von Rosenberg as an arbitrator and sealer for Bürglen and Sax. 1395-04-20_1.json names Rudolf seated at Bernang alongside Albrecht von Bürglen and Egloff von Rorschach; 1386-04-30.json identifies Rudolf as knight resident at Berneck. The shared associate and distinctive seat support the Rorschach house, though the 1385 abstract does not itself specify his seat.",
-  "confidence": 0.94
+  ]
 }

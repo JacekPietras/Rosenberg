@@ -1,6 +1,11 @@
 {
   "date": "1349-05-21",
-  "label": ["to review", "Proposed: Czechia"],
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.95,
+  "research": "The Latin charter calls Chrumpnaw the town of the lords of Rosenberg and requires sureties to perform their obligation there. This directly identifies the South Bohemian lords and their town, although the sale of Okol is by Nikolaus von Swietlik to Hohenfurt, not a Rosenberg transaction. The attribution rests on the named lords and their lordship, not on the place alone.",
   "transcribed": true,
   "entries": [
     {
@@ -25,7 +30,5 @@
     {
       "place": "rosenberg-town"
     }
-  ],
-  "research": "The Latin charter calls Chrumpnaw the town of the lords of Rosenberg and requires sureties to perform their obligation there. This directly identifies the South Bohemian lords and their town, although the sale of Okol is by Nikolaus von Swietlik to Hohenfurt, not a Rosenberg transaction. The attribution rests on the named lords and their lordship, not on the place alone.",
-  "confidence": 0.95
+  ]
 }

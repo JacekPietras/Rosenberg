@@ -1,7 +1,12 @@
 {
   "date": "1431-08-28",
   "place": "Nürnberg (w Normbercze)",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "RI Neubearbeitung no. 146 and RI XI no. 8818 in 1431-08-28_4.json describe the same 28 August letter in response to Ulrich’s report of the failed crusade. The edition identifies it with Rynešová’s Oldřich of Rožmberk correspondence I no. 188, establishing the South Bohemian family. https://dokumen.pub/regesten-kaiser-sigismunds-1410-1437-die-urkunden-und-briefe-aus-den-archiven-ve-bibliotheken-west-nord-ve-ostbhmens-9783205204022.html",
   "entries": [
     {
       "source": "RI XI Neubearb., 3 n. 146",

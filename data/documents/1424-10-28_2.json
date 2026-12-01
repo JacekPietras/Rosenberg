@@ -1,7 +1,12 @@
 {
   "date": "1424-10-28",
   "place": "Totis (w Tatte)",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "The regest concerns Sigismund’s order to Ulrich not to implement the Hussite agreement and his invitation to Vienna. AHISTO indexes this exact 28 October letter under Oldřich z Rožmberka, identifying the South Bohemian family: https://www.rbmonline.cz/portal/entity/p111116. See also 1424-10-28_4.json for the abbreviated counterpart.",
   "entries": [
     {
       "source": "RI XI Neubearb., 3 n. 98",

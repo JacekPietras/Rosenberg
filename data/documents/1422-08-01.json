@@ -1,7 +1,12 @@
 {
   "date": "1422-08-01",
   "place": "Nürnberg",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Helmstatt"
+  ],
+  "confidence": 0.99,
+  "research": "The RI regest expressly names the buyer Hans von Helmstatt called von Rosenberg and describes his acquisition of a share of Helmstadt with his Helmstatt cousin Andreas. The Helmstatt designation and family holding identify the Helmstatt branch, rather than a member of the separate Franken house; 1380-05-21_1.json records a Hans with that exact designation and his brother Peter participating in the Helmstadt castle peace. The identification of the branch is stronger than an assumption that both records necessarily name the same Hans.",
   "entries": [
     {
       "source": "RI XI,1 n. 4930",

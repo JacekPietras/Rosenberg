@@ -1,7 +1,12 @@
 {
   "date": "1448-09-23",
   "place": "Wien",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.96,
+  "research": "RI XIII H. 26 n. 482 is Frederick’s letter to Ulrich about Zajimac and prisoners, involving Count Johann von Schaunberg. Compare 1448-01-28.json, Frederick’s earlier letter to Oldřich z Rožmberka concerning Zajimac and the Prague assembly, identified in Rynešová (https://www.rbmonline.cz/portal/book/1180?lpage=VI). The same unusual parties and contemporary dispute support the family identification.",
   "entries": [
     {
       "source": "[RI XIII] H. 26 n. 482",

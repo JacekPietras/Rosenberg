@@ -1,7 +1,12 @@
 {
   "date": "1436-10-01",
   "place": "Prag",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "RI no. 11446 names Ulrich von Rosenberg among witnesses to Sigismund’s confirmation of Prague New Town privileges. AHISTO indexes this exact 1 October confirmation under Oldřich z Rožmberka: https://nlp.fi.muni.cz/projekty/ahisto/portal/search.php?regOsobaA=rbm%3Ap111116&type=regest. Thus the witness is linked to the South Bohemian family.",
   "entries": [
     {
       "source": "Or. Prag Landes-A.; RR. L 11 107/116., RI XI,2 n. 11446",

@@ -4,6 +4,8 @@
     "to review",
     "Proposed: Rosenbach"
   ],
+  "confidence": 0.9,
+  "research": "The archival abstract describes a 1414 copy concerning a vineyard in Breuberg sold by Heiner von Rosenbach to Cuntz Pfile von Ulnbach. The distinct Rosenbach family originated at Rosenbach near Hainstadt in the lordship of Breuberg (data/books/ai_2026.json); the explicit surname and Breuberg holding together support this house rather than a Rosenberg namesake. The abstract does not independently establish Heiner’s relationship to other members; the copy should be checked for further identifiers.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 24 Nr. 132",
@@ -16,7 +18,5 @@
     {
       "place": "rosenberg-town"
     }
-  ],
-  "research": "The archival abstract describes a 1414 copy concerning a vineyard in Breuberg sold by Heiner von Rosenbach to Cuntz Pfile von Ulnbach. The distinct Rosenbach family originated at Rosenbach near Hainstadt in the lordship of Breuberg (data/books/ai_2026.json); the explicit surname and Breuberg holding together support this house rather than a Rosenberg namesake. The abstract does not independently establish Heiner’s relationship to other members; the copy should be checked for further identifiers.",
-  "confidence": 0.9
+  ]
 }

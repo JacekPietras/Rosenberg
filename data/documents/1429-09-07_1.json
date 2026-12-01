@@ -1,7 +1,12 @@
 {
   "date": "1429-09-07",
   "place": "Pressburg",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.98,
+  "research": "The RI regest orders Ulrich to obtain royal Zvíkov from Kunata Kaplíř. AHISTO indexes the 7 September royal Zvíkov negotiation letter to Oldřich z Rožmberka (https://www.rbmonline.cz/portal/entity/g111270), identifying the South Bohemian lord. The related detailed version 1429-09-07_2.json is identified as a forgery in the later RI edition (https://dokumen.pub/regesten-kaiser-sigismunds-1410-1437-die-urkunden-und-briefe-aus-den-archiven-ve-bibliotheken-west-nord-ve-ostbhmens-9783205204022.html, pp. 337–344); this caveat should be considered when using details as historical evidence.",
   "entries": [
     {
       "source": "Or. Wittingau., RI XI,2 n. 7400",

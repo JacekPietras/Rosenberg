@@ -1,6 +1,11 @@
 {
   "date": "1432-02-25",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "The regest asks Ulrich to persuade the Prague party to attend the Basel Council. AHISTO identifies the exact 25 February letter as addressed to Oldřich z Rožmberka: https://nlp.fi.muni.cz/projekty/ahisto/portal/entity/p111113. This is the South Bohemian family.",
   "entries": [
     {
       "source": "Or. Wittingau., RI XI,2 n. 9054",

@@ -1,6 +1,11 @@
 {
   "date": "1433-06-03",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "The edition cross-references the letter announcing the imperial coronation as RI XI no. 9473 and LOR I no. 227 (https://dokumen.pub/regesten-kaiser-sigismunds-1410-1437-die-urkunden-und-briefe-aus-den-archiven-ve-bibliotheken-west-nord-ve-ostbhmens-9783205204022.html, no. 158). 1433-06-03_2.json and 1433-06-03_3.json describe the same letter to Ulrich; its place in the documented royal correspondence with Oldřich of Rožmberk supports Czechia. The edition considers the letter likely a general circular adapted for the recipient.",
   "entries": [
     {
       "source": "Or. Wittingau A., RI XI,2 n. 9473",

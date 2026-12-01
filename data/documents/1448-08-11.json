@@ -1,7 +1,12 @@
 {
   "date": "1448-08-11",
   "place": "Wiener Neustadt",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "Frederick grants safe conduct for Ulrich and Heinrich among the named Bohemian lords attending the Vienna negotiations. The contemporaneous correspondence identifies Heinrich as Ulrich’s son and Ulrich with Krumau: https://www.rbmonline.cz/portal/book/373?lpage=XIX. These are Oldřich II and his son Jindřich of the Bohemian family.",
   "entries": [
     {
       "source": "[RI XIII] H. 26 n. 476",

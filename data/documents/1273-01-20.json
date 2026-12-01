@@ -1,7 +1,11 @@
 {
   "date": "1273-01-20",
-  "label": ["to review", "Proposed: delete"],
+  "label": [
+    "to review",
+    "Proposed: delete"
+  ],
   "confidence": 0.96,
+  "research": "The available archival abstract describes Anno von Sangerhausen transferring Teutonic Order rights to Tiefenthal. It names no Rosenberg family member or family right; the broader copy volume citation alone does not establish whether the underlying charter has a relevant connection. The earlier uncertainty is resolved by the fuller text. Follow-up: Gudenus, Codex diplomaticus IV, no. 48, p. 920 prints Anno’s letter in full: he releases the Order and the abbess and convent of Diesfendal from reciprocal obligations and asks the brothers to help them; no Rosenberg participant or right is named. https://www.e-rara.ch/download/pdf/11947887.pdf#page=58 The complete text and context support deletion.",
   "entries": [
     {
       "source": "Staatsarchiv Ludwigsburg JL 425 Bd 40 Qu. 5",
@@ -9,6 +13,5 @@
       "german": "Abschriften aus Valentin Ferdinand von Gudenus [teilweise leicht gekürzt]: Nr. 43: Übergabe aller dem DO gehörigen Rechte und Gerechtigkeiten an das Zisterzienserkloster Neunhof gen. Elisabethenthal [= Tiefenthal] durch den HM Anno von Sangerhausen, 1273 Jan. 20.",
       "english": "Copies from Valentin Ferdinand von Gudenus [partly slightly abridged]: No. 43: Transfer of all rights and privileges belonging to the Teutonic Order to the Cistercian convent of Neunhof, called Elisabethenthal [= Tiefenthal], by Hochmeister Anno von Sangerhausen, 20 January 1273."
     }
-  ],
-  "research": "The available archival abstract describes Anno von Sangerhausen transferring Teutonic Order rights to Tiefenthal. It names no Rosenberg family member or family right; the broader copy volume citation alone does not establish whether the underlying charter has a relevant connection. The earlier uncertainty is resolved by the fuller text. Follow-up: Gudenus, Codex diplomaticus IV, no. 48, p. 920 prints Anno’s letter in full: he releases the Order and the abbess and convent of Diesfendal from reciprocal obligations and asks the brothers to help them; no Rosenberg participant or right is named. https://www.e-rara.ch/download/pdf/11947887.pdf#page=58 The complete text and context support deletion."
+  ]
 }

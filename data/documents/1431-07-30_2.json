@@ -1,7 +1,12 @@
 {
   "date": "1431-07-30",
   "place": "Nürnberg",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "RI no. 8771 thanks Ulrich for his news of the Hussites and discusses the crusading army. The edition of Oldřich’s correspondence gives the full text of this exact letter and identifies Oldřich z Rožmberka: https://www.rbmonline.cz/portal/book/350?lpage=126. 1431-07-30_5.json is a detailed regest of it.",
   "entries": [
     {
       "source": "Or. ib., RI XI,2 n. 8771",

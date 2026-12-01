@@ -1,7 +1,12 @@
 {
   "date": "1442-12-04",
   "place": "Feldkirch",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rorschach"
+  ],
+  "confidence": 0.97,
+  "research": "Chmel n. 1263 identifies Rudolf as the seller of the Achewisen portion of Kriessern to the Bayer brothers. Stiftsarchiv St. Gallen AA4 Nr. 9 identifies Rudolf von Rosenberg zu Zuckenriet as holder of the upper Kriessern court in 1428 (https://scope.stiftsarchiv.sg.ch/archivplansuche.aspx?ID=18826); the specific property and name support the Rorschach line. Same-named father and son are possible (https://www.igal.at/verein/zeitung/Wurzeln_Wege_01_2026.pdf), without affecting the family attribution.",
   "entries": [
     {
       "source": "Chmel n. 1263",

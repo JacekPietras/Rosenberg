@@ -1,6 +1,11 @@
 {
   "date": "1438-08-22",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.98,
+  "research": "The Baden regest names Hans Senolt von Rosenbach and explicitly identifies his family location as Rosenbach near Höchst in Hesse. That specific ancestral seat is Burg Rosenbach in the Breuberg lordship, corresponding to the Rosenbach family in data/books/ai_2026.json, rather than a similarly named Rosenberg house. The fiefed Oberau property itself is distinct from the ancestral seat.",
   "entries": [
     {
       "source": "RIplus Regg. Baden 3 n. 5756",

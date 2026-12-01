@@ -1,7 +1,12 @@
 {
   "date": "1437-04-19",
   "place": "Prag",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "RI no. 11766 forbids Ulrich to demand homage from the Kostelec estate of Břevnov monastery, pledged to the Zmrzlík brothers. AHISTO indexes this exact 19 April letter to Oldřich z Rožmberka: https://www.rbmonline.cz/portal/entity/g111271. The specific contested estate distinguishes it from the Zvíkov feudal rights letter in 1437-04-19_2.json.",
   "entries": [
     {
       "source": "Or. Wittingau. (v pátek po s. Tiburtii). MarešMareš., RI XI,2 n. 11766",

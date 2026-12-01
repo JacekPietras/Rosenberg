@@ -1,6 +1,11 @@
 {
   "date": "1420-01-12",
-  "label": ["to review", "Proposed: Franken"],
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.94,
+  "research": "The Regesta Boica abstract names brothers Hans and Kunz and their Lore tithe, formerly granted by Ruprecht and enfeoffed by Sigismund. 1415-08-12.json identifies knight Hans and the exact 1415 judgment and locates Lore between Rothenburg and Insingen; 1420-02-26.json confirms that judgment to Kunz. The 1896 history of the Franconian family explicitly identifies Hans and his brother Konrad with the Lohr imperial tithe dispute and records the same 1420 confirmation: https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/22740/file/BLB_Freiburger_Dioecesan_Archiv_1896_25.pdf#page=191. This specific transaction supports Franken; the history’s further identification of Hans as Nuremberg Reichsschultheiß is secondary and not needed for this classification.",
   "entries": [
     {
       "source": "Regesta Boica 12",
@@ -61,7 +66,5 @@
     {
       "place": "weinsberg"
     }
-  ],
-  "research": "The Regesta Boica abstract names brothers Hans and Kunz and their Lore tithe, formerly granted by Ruprecht and enfeoffed by Sigismund. 1415-08-12.json identifies knight Hans and the exact 1415 judgment and locates Lore between Rothenburg and Insingen; 1420-02-26.json confirms that judgment to Kunz. The 1896 history of the Franconian family explicitly identifies Hans and his brother Konrad with the Lohr imperial tithe dispute and records the same 1420 confirmation: https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/22740/file/BLB_Freiburger_Dioecesan_Archiv_1896_25.pdf#page=191. This specific transaction supports Franken; the history’s further identification of Hans as Nuremberg Reichsschultheiß is secondary and not needed for this classification.",
-  "confidence": 0.94
+  ]
 }

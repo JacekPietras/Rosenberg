@@ -4,6 +4,8 @@
     "to review",
     "Proposed: Franken"
   ],
+  "confidence": 0.92,
+  "research": "The archival abstract explicitly identifies Konrad von Rosenberg as Vizedom at Amberg. This distinctive office and name match contemporary records such as 1371-02-07.json and the Franconian Konrad listed in data/books/ai_2026.json. The office connects the official, rather than the court location alone, to the proposed house.",
   "entries": [
     {
       "source": "StAAm, Fürstentum Obere Pfalz, Kloster Ensdorf Urkunden 156",
@@ -42,7 +44,5 @@
         "Vizedom zu Amberg"
       ]
     }
-  ],
-  "research": "The archival abstract explicitly identifies Konrad von Rosenberg as Vizedom at Amberg. This distinctive office and name match contemporary records such as 1371-02-07.json and the Franconian Konrad listed in data/books/ai_2026.json. The office connects the official, rather than the court location alone, to the proposed house.",
-  "confidence": 0.92
+  ]
 }

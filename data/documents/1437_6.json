@@ -1,7 +1,12 @@
 {
   "date": "1437",
   "place": "Prag (Prage)",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "The modern RI regest purports to grant Ulrich the fortress Lomnitz. The same purported royal grant is recorded as RI no. 11841 in 1437-06-25_1.json, whose source explicitly calls the original a forgery; AHISTO indexes the purported grant to Oldřich z Rožmberka (https://www.rbmonline.cz/portal/entity/g111177). The claim belongs to the South Bohemian family’s affairs, but the alleged grant must not be treated as an authentic royal act.",
   "entries": [
     {
       "source": "RI XI Neubearb., 3 n. 248",

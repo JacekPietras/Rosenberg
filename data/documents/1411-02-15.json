@@ -4,6 +4,8 @@
     "to review",
     "Proposed: Franken"
   ],
+  "confidence": 0.83,
+  "research": "The Regesta Boica abstract names Ulrich von Rosenberg among the sealers with Adel, Eberhard and Wilhelm von Dottenheim and Reinhard von Hartheim. In 1419_3.json Ulrich appears with Adel and Eberhard von Dottenheim and Reinhard von Hartheim, and in 1415-04-28.json an Ulrich and Dottenheim men stand surety for the sale of a Boxberg quarter between Rosenbergs. This recurring, distinctive company supports Franken, though individual identities across the records are inferred rather than stated; namesakes and the abbreviated regest limit certainty. Label-range searches also found Czech and Mönch candidates, but no comparable link to this group.",
   "entries": [
     {
       "source": "Regesta Boica 12",
@@ -39,7 +41,5 @@
     {
       "person": "Wilhelm von Dottenheim"
     }
-  ],
-  "research": "The Regesta Boica abstract names Ulrich von Rosenberg among the sealers with Adel, Eberhard and Wilhelm von Dottenheim and Reinhard von Hartheim. In 1419_3.json Ulrich appears with Adel and Eberhard von Dottenheim and Reinhard von Hartheim, and in 1415-04-28.json an Ulrich and Dottenheim men stand surety for the sale of a Boxberg quarter between Rosenbergs. This recurring, distinctive company supports Franken, though individual identities across the records are inferred rather than stated; namesakes and the abbreviated regest limit certainty. Label-range searches also found Czech and Mönch candidates, but no comparable link to this group.",
-  "confidence": 0.83
+  ]
 }

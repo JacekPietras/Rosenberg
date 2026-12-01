@@ -1,7 +1,12 @@
 {
   "date": "1429-11-04",
   "place": "Pressburg",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "RI XI no. 7462 is the same letter as 1429-11-04_3.json, asking Ulrich to prolong a truce with Krajíř. Reitinger identifies this exact 4 November 1429 request, including the 11 November expiry and 23 April extension, with Oldřich of Rožmberk and Lipolt Krajíř, identifying the South Bohemian family: https://cms.flu.cas.cz/wp-content/uploads/2020/11/SMB_10_199-240-74d.pdf#page=29",
   "entries": [
     {
       "source": "RI XI,2 n. 7462",

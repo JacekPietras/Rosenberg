@@ -1,7 +1,12 @@
 {
   "date": "1436-10-16",
   "place": "Wittingau (w Trzebony)",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "The modern RI regest records Ulrich and Přibík von Klenau’s terms for Sigismund and Tabor. AHISTO indexes the exact 16 October negotiations as led by Oldřich z Rožmberka and Přibík: https://www.rbmonline.cz/portal/entity/g114078. 1436-10-16_2.json contains the companion terms concerning Friedrich von Straßnitz.",
   "entries": [
     {
       "source": "RI XI Neubearb., 3 n. 191a",

@@ -1,7 +1,12 @@
 {
   "date": "1437-03-30",
   "place": "Prag",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "This is the same RI no. 11743 as 1437-03-30_1.json and the fuller modern regest 1437-03-30_2.json. AHISTO identifies the exact 30 March tax letter as addressed to Oldřich z Rožmberka and Jan z Malovic: https://www.rbmonline.cz/portal/entity/g114864.",
   "entries": [
     {
       "source": "RI XI,2 n. 11743",

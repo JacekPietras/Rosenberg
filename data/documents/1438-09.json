@@ -1,7 +1,12 @@
 {
   "date": "1438-09",
   "place": "Prag",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.98,
+  "research": "The regest explicitly lists Ulrich II von Rosenberg among Albrecht’s Bohemian electors and those at his coronation. The 1438 coronation account 1438-06-29.json identifies Ulrich among the crown bearers; the Rožmberk chronicle edition confirms these specific contemporaries and ceremony (https://www.rbmonline.cz/portal/book/153?lpage=109). This supports the South Bohemian house rather than a namesake.",
   "entries": [
     {
       "source": "RI XII n. 361",

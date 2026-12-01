@@ -1,7 +1,12 @@
 {
   "date": "1447-09-10",
   "place": "Wien",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "RI XIII H. 26 n. 463 asks Ulrich to protect Frederick’s envoys Prokop von Rabenstein and Georg Kainacher to the Neuhaus meeting. Rynešová no. 378 identifies the same letter as addressed to Oldřich z Rožmberka (https://www.rbmonline.cz/portal/book/1180?lpage=267).",
   "entries": [
     {
       "source": "[RI XIII] H. 26 n. 463",

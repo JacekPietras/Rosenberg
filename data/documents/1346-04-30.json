@@ -4,6 +4,8 @@
     "to review",
     "Proposed: Franken"
   ],
+  "confidence": 0.9,
+  "research": "The archival abstract identifies Johannes de Rosenberg as Würzburg canon and Eichel parish priest. 1328-03-26.json identifies a Würzburg canon Johannes as son of Eberhard, Vogt zu Dürn, alongside the family’s Uissigheim and Sindolsheim holdings; 1341-05-12.json places a canon of the same name as surety for Eberhard von Rosenberg. The matching office and chronology strongly support the Franconian identification, though the Eichel abstract does not state his parentage.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 14 Lade XIX Nr. 34",
@@ -33,7 +35,5 @@
     {
       "place": "wurzburg"
     }
-  ],
-  "confidence": 0.9,
-  "research": "The archival abstract identifies Johannes de Rosenberg as Würzburg canon and Eichel parish priest. 1328-03-26.json identifies a Würzburg canon Johannes as son of Eberhard, Vogt zu Dürn, alongside the family’s Uissigheim and Sindolsheim holdings; 1341-05-12.json places a canon of the same name as surety for Eberhard von Rosenberg. The matching office and chronology strongly support the Franconian identification, though the Eichel abstract does not state his parentage."
+  ]
 }

@@ -1,7 +1,12 @@
 {
   "date": "1447-10-14",
   "place": "Wien",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "RI XIII H. 26 n. 469 grants duty-free passage for 40 dreilings of Austrian wine for Ulrich von Rosenberg. Rynešová’s edition identifies the matching 40-dreiling exemption for Oldřich z Rožmberka (https://nlp.fi.muni.cz/projekty/ahisto/portal/fulltext.php?docid=1180&search=Johannis, p. 280).",
   "entries": [
     {
       "source": "[RI XIII] H. 26 n. 469",

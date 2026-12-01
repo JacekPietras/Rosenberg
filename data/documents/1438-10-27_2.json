@@ -1,7 +1,12 @@
 {
   "date": "1438-10-27",
   "place": "Zittau",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "The RI regest gives the actual address to Oldřich z Rožmberka and commands him to provide troops against the Polish invasion under Ulrich of Cilli. The coronation account 1438-06-29.json and the Rožmberk chronicle edition (https://www.rbmonline.cz/portal/book/153?lpage=109) identify the contemporary Bohemian Oldřich involved with King Albrecht. The distinctive political role and explicit address identify the South Bohemian family.",
   "entries": [
     {
       "source": "RI XII n. 421",

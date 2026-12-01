@@ -1,7 +1,12 @@
 {
   "date": "1425-10-28",
   "place": "Im Feldlager bei Drašow",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "The modern edition no. 108 cross-references this exact letter, RI XI no. 6449, and identifies it with LOR I no. 114 (https://dokumen.pub/regesten-kaiser-sigismunds-1410-1437-die-urkunden-und-briefe-aus-den-archiven-ve-bibliotheken-west-nord-ve-ostbhmens-9783205204022.html). It connects the truce letter to Ulrich’s draft concerning his unpaid Breslau grant; the Rosenberg research database identifies the latter with Oldřich z Rožmberka (https://www.rbmonline.cz/portal/entity/g111115). This is the South Bohemian family.",
   "entries": [
     {
       "source": "Or. Wittingau., RI XI,2 n. 6449",

@@ -5,6 +5,8 @@
     "to review",
     "Proposed: Franken"
   ],
+  "confidence": 0.78,
+  "research": "The imperial regest appoints Arnold von Rosenberg to the Schweinfurt Amman office. 1401-02-24_1.json records Arnold the elder as Schweinfurt Vogt and Amtmann, while 1409-04-14_2.json records Arnold the younger receiving its tax; the two namesakes complicate identification. Beck’s Schweinfurt chronicle places the younger Arnold in the office from 1409 (https://www.stadtarchiv-schweinfurt.de/media/www.stadtarchiv-schweinfurt.de/org/med_5473/45271_chronik_sw_beck.pdf#page=57), and Fouquet links the older Arnold to the family’s Lauda and Palatine service, though his discussion of the 1409 assignment conflicts with the regest’s younger designation (https://www.historischekommission-muenchen.de/fileadmin/user_upload/dateien/abteilungen/Schriftenreihe/fouquet-2022-die-geliehene-zeit-eines-koenigs.pdf#page=154). The family attribution is plausible through continuity of office, but the 1413 regest does not specify which Arnold.",
   "entries": [
     {
       "source": "RI XI,1 n. 822",
@@ -17,7 +19,5 @@
     {
       "person": "Arnold von Rosenberg"
     }
-  ],
-  "confidence": 0.78,
-  "research": "The imperial regest appoints Arnold von Rosenberg to the Schweinfurt Amman office. 1401-02-24_1.json records Arnold the elder as Schweinfurt Vogt and Amtmann, while 1409-04-14_2.json records Arnold the younger receiving its tax; the two namesakes complicate identification. Beck’s Schweinfurt chronicle places the younger Arnold in the office from 1409 (https://www.stadtarchiv-schweinfurt.de/media/www.stadtarchiv-schweinfurt.de/org/med_5473/45271_chronik_sw_beck.pdf#page=57), and Fouquet links the older Arnold to the family’s Lauda and Palatine service, though his discussion of the 1409 assignment conflicts with the regest’s younger designation (https://www.historischekommission-muenchen.de/fileadmin/user_upload/dateien/abteilungen/Schriftenreihe/fouquet-2022-die-geliehene-zeit-eines-koenigs.pdf#page=154). The family attribution is plausible through continuity of office, but the 1413 regest does not specify which Arnold."
+  ]
 }

@@ -1,6 +1,11 @@
 {
   "date": "1432",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Mönch"
+  ],
+  "confidence": 0.99,
+  "research": "The archival abstract directly names Junker Hans Monch von Rosenberg as a sealer alongside Hans Schelm for testimony about the Auwe and Weidenwiese. The distinctive Mönch byname identifies the Mönch family rather than Franken. 1432_6.json likewise names the same pair on related Wertheim testimony; both seals are nearly lost according to the abstract.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 6 Lade VII-VIIIa Nr. 53",

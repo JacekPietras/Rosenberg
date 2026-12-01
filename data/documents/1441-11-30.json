@@ -1,7 +1,12 @@
 {
   "date": "1441-11-30",
   "place": "Graz",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.9,
+  "research": "The detailed RI regest concerns Frederick’s request that Ulrich intervene with Aleš von Sternberg and Hinko Krušina von Schwamberg in their Nuremberg feud; 1441-11-29.json reports a closely related request. The study https://www.academia.edu/45619438/Po%C4%8D%C3%A1tky_rodu_erbu_p%C5%AFlm%C4%9Bs%C3%ADce_Ryt%C3%AD%C5%99i_z_V%C5%99esovic_v_pozdn%C3%ADm_st%C5%99edov%C4%9Bku_Praha_2015 identifies Oldřich z Rožmberka as writing Aleš to seek reconciliation with Nuremberg. It supports the Bohemian attribution while exact identity of the RI addressee is an inference.",
   "entries": [
     {
       "source": "[RI XIII] H. 14 n. 81",

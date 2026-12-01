@@ -1,6 +1,11 @@
 {
   "date": "1422",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.97,
+  "research": "The archival abstract records Kunz von Rosenberg and Leopold von Seldeneck summoning the Bartenstein judges about tithe jurisdiction at Herrentierbach. The 1419-08-26.json archive abstract records Kunz buying Seldeneck interests in Bartenstein and the village of Tierbach, with Leopold as guarantor; 1422-10-25.json explicitly describes Kunz and Leopold both residing at Bartenstein. The matching parties, estate and jurisdiction connect this transaction to the Franconian family associated with Bartenstein and Schweigern, rather than relying merely on the common name. Sources: https://www.landesarchiv-bw.de/plink/?f=2-1555812 and https://www.landesarchiv-bw.de/plink/?f=3-189430.",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein GA 5 U 1384",

@@ -1,6 +1,11 @@
 {
   "date": "1368-12-28",
-  "label": ["to review", "Proposed: Sulzbach"],
+  "label": [
+    "to review",
+    "Proposed: Sulzbach"
+  ],
+  "confidence": 0.98,
+  "research": "The Prague archival description identifies the seal of Nicolai Raidenbach de Rosenberg and a Sulzbach citizen. 1368-02-06.json explicitly names Niklas Raydenbach von Rosenberg and his wife Elsbeth; the distinctive full name and date identify the Raydenbach group associated with Rosenberg near Sulzbach. This is not a claim that the seller belonged to that family.",
   "entries": [
     {
       "source": "Národní archiv Praha, 1021",
@@ -21,7 +26,5 @@
     {
       "place": "rosenberg-town"
     }
-  ],
-  "research": "The Prague archival description identifies the seal of Nicolai Raidenbach de Rosenberg and a Sulzbach citizen. 1368-02-06.json explicitly names Niklas Raydenbach von Rosenberg and his wife Elsbeth; the distinctive full name and date identify the Raydenbach group associated with Rosenberg near Sulzbach. This is not a claim that the seller belonged to that family.",
-  "confidence": 0.98
+  ]
 }

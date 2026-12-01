@@ -1,7 +1,12 @@
 {
   "date": "1431-07-13",
   "place": "Nürnberg",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "This is the same RI no. 8699 and 13 July pledge as 1431-07-13_1.json. The edition of Oldřich’s correspondence identifies its consenting lord as Oldřich z Rožmberka and gives the identical 9,600-schock transaction: https://www.rbmonline.cz/portal/book/350?lpage=125.",
   "entries": [
     {
       "source": "RI XI,2 n. 8699",

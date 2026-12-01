@@ -1,6 +1,11 @@
 {
   "date": "1431-06-08",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "The edition of Oldřich z Rožmberk’s correspondence explicitly identifies the 8 June 1431 royal authorization to negotiate Zvíkov/Klingenberg with Kunat Kapler (https://nlp.fi.muni.cz/projekty/ahisto/portal/book/350?lpage=124, no. 182). The duplicate abstracts in 1431-06-08_2.json and 1431-06-08_3.json identify the same transaction. The authorization is distinct from the purported earlier Klingenberg forgeries.",
   "entries": [
     {
       "source": "Or. Wittingau., RI XI,2 n. 8611",

@@ -1,7 +1,12 @@
 {
   "date": "1435-12-04",
   "place": "Totis (w Tatie)",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "The modern RI regest concerns Sigismund’s response to Ulrich’s reports on the transfer of Lomnitz by the Taborites and on his dispute with Burian von Gutenstein. AHISTO indexes the exact 4 December letter as addressed to Oldřich z Rožmberka: https://www.rbmonline.cz/portal/entity/p111116. 1435-12-04_3.json is the abbreviated version.",
   "entries": [
     {
       "source": "RI XI Neubearb., 3 n. 179",

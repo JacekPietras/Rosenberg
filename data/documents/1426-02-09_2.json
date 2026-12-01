@@ -1,6 +1,11 @@
 {
   "date": "1426-02-09",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.97,
+  "research": "This lost order to Breslau about Ulrich’s matter is reconstructed by the edition from the surviving 9 February letter 1426-02-09_3.json; its precise form and payment details are inferred, not from an extant copy. The same letter is no. 123 in Rynešová’s edition of Oldřich of Rožmberk (https://nlp.fi.muni.cz/projekty/ahisto/portal/fulltext.php?docid=350&search=Zikmund), identifying the South Bohemian recipient. The edition dates the order before 9 February, rather than that day. https://dokumen.pub/regesten-kaiser-sigismunds-1410-1437-die-urkunden-und-briefe-aus-den-archiven-ve-bibliotheken-west-nord-ve-ostbhmens-9783205204022.html",
   "entries": [
     {
       "source": "RI XI Neubearb., 3 n. 113",

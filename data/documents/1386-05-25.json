@@ -5,6 +5,8 @@
     "to review",
     "Proposed: Franken"
   ],
+  "confidence": 0.99,
+  "research": "The regest explicitly names Konrad von Rosenberg, Vizedom at Heidelberg, as recipient of a quarter of Boxberg. His distinctive office and share in Boxberg identify the Franconian family; see the related Boxberg acquisition records 1381-05-25_1.json and 1381-05-25_3.json.",
   "entries": [
     {
       "source": "RIplus Regg. Pfalzgrafen 1 n. 4651",
@@ -26,7 +28,5 @@
         "Vizedom zu Heidelberg"
       ]
     }
-  ],
-  "confidence": 0.99,
-  "research": "The regest explicitly names Konrad von Rosenberg, Vizedom at Heidelberg, as recipient of a quarter of Boxberg. His distinctive office and share in Boxberg identify the Franconian family; see the related Boxberg acquisition records 1381-05-25_1.json and 1381-05-25_3.json."
+  ]
 }

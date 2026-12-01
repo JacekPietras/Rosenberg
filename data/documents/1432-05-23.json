@@ -1,7 +1,12 @@
 {
   "date": "1432-05-23",
   "place": "Parma (w Parmie)",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "RI XI no. 9155 and modern edition no. 246 describe the same purported royal order to the Mühlhausen, Moldauthein and Frauenberg subjects to pay homage to Ulrich. The modern edition includes it among forgeries made for the South Bohemian Oldřich of Rožmberk, and dates the text 23 May 1432 rather than the older 24 May. Its statements about the subjects and supposed rights are claims in the forged document, not independently established facts. https://dokumen.pub/regesten-kaiser-sigismunds-1410-1437-die-urkunden-und-briefe-aus-den-archiven-ve-bibliotheken-west-nord-ve-ostbhmens-9783205204022.html",
   "entries": [
     {
       "source": "RI XI Neubearb., 3 n. 246",

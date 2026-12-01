@@ -1,6 +1,11 @@
 {
   "date": "1425-12-05",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "The edition identifies RI XI no. 6468 with its no. 110 and LOR I no. 117 (https://dokumen.pub/regesten-kaiser-sigismunds-1410-1437-die-urkunden-und-briefe-aus-den-archiven-ve-bibliotheken-west-nord-ve-ostbhmens-9783205204022.html), matching 1425-12-05_2.json. The proposal for the Pilsen league and invitation follow the same December correspondence as the distinctive Breslau payment to Oldřich z Rožmberka in 1425-12-03_2.json; their same addressee and sequence identify the Bohemian family.",
   "entries": [
     {
       "source": "Or. Wittingau., RI XI,2 n. 6468",

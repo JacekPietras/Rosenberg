@@ -5,6 +5,8 @@
     "to review",
     "Proposed: Czechia"
   ],
+  "confidence": 0.98,
+  "research": "The regest explicitly names brothers Jodok and Johann von Rosenberg as witnesses. The matching brothers in the Bohemian house are independently identified in Eva Schlotheuber, https://www.geschichte.hhu.de/fileadmin/redaktion/Fakultaeten/Philosophische_Fakultaet/Geschichtswissenschaften/Mittelalterliche_Geschichte/Publikationen/ausbau.pdf; compare 1366-01-21.json. The shared brotherhood is stronger evidence than the Prague setting alone.",
   "entries": [
     {
       "source": "RIplus Regg. EB Mainz 2,1 n. 2056",
@@ -59,7 +61,5 @@
     {
       "place": "wurzburg"
     }
-  ],
-  "research": "The regest explicitly names brothers Jodok and Johann von Rosenberg as witnesses. The matching brothers in the Bohemian house are independently identified in Eva Schlotheuber, https://www.geschichte.hhu.de/fileadmin/redaktion/Fakultaeten/Philosophische_Fakultaet/Geschichtswissenschaften/Mittelalterliche_Geschichte/Publikationen/ausbau.pdf; compare 1366-01-21.json. The shared brotherhood is stronger evidence than the Prague setting alone.",
-  "confidence": 0.98
+  ]
 }

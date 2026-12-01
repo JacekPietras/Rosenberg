@@ -4,6 +4,7 @@
     "to review",
     "Proposed: Franken"
   ],
+  "confidence": 0.91,
   "research": "The regest names Ilanns von Rosenberg, knight, in a complaint against Balthasar von Maspach over Lohr and its tithe; the archival abstract in 1415_1.json names Hans, the same judge and defendant and same tithe, though its year-only date does not establish that it is the same document. The 1414 grant to knight Hans (1414-09-27.json) and August 1415 judgment for Johannes (1415-08-12.json) concern the same Lohr tithe. The 1896 history of the Franken family identifies knight Hans as holder of that tithe and Nürnberg Reichsschultheiß and records litigation with brother Konrad (data/books/freiburger_dioecesan_archiv_1896_25.json). Its account and the shared unusual right support the family attribution; it is a later source and does not directly describe this January suit. Verify the printed scan before normalizing Ilanns. See https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/22740/file/BLB_Freiburger_Dioecesan_Archiv_1896_25.pdf#page=191.",
   "entries": [
     {
@@ -36,6 +37,5 @@
     {
       "place": "rosenberg-town"
     }
-  ],
-  "confidence": 0.91
+  ]
 }

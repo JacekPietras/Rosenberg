@@ -4,6 +4,8 @@
     "to review",
     "Proposed: Czechia"
   ],
+  "confidence": 0.98,
+  "research": "The Latin instrument names noble Heinrich von Rosenberg as patron of Striczicz church and consenting to the exchange of its rents in Bohemia. The same published entry also incorporates a 1411 Krumau instrument about Hohenfurt monastery and the burial there of Heinrich’s forebears; compare 1411-02-17.json. This combination of patronage and the Rožmberk burial monastery supports the Bohemian house; the 1411 document is a separate instrument, not evidence that the whole text dates to 1409.",
   "transcribed": true,
   "entries": [
     {
@@ -40,7 +42,5 @@
     {
       "place": "prag"
     }
-  ],
-  "confidence": 0.98,
-  "research": "The Latin instrument names noble Heinrich von Rosenberg as patron of Striczicz church and consenting to the exchange of its rents in Bohemia. The same published entry also incorporates a 1411 Krumau instrument about Hohenfurt monastery and the burial there of Heinrich’s forebears; compare 1411-02-17.json. This combination of patronage and the Rožmberk burial monastery supports the Bohemian house; the 1411 document is a separate instrument, not evidence that the whole text dates to 1409."
+  ]
 }

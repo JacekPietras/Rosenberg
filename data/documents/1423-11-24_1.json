@@ -1,7 +1,12 @@
 {
   "date": "1423-11-24",
   "place": "Stuhlweißenburg (in Alba Regali)",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "The edited record describes Sigismund’s instruction to Ulrich concerning the Bohemian agreements and envoys Johann of Opočno and Půta of Častolovice. The edition identifies this exact letter with RI XI no. 5679 (1423-11-24_2.json), cites Rynešová’s edition of Oldřich of Rožmberk’s correspondence (LOR I no. 80) and Kubíková’s study of Oldřich II (https://dokumen.pub/regesten-kaiser-sigismunds-1410-1437-die-urkunden-und-briefe-aus-den-archiven-ve-bibliotheken-west-nord-ve-ostbhmens-9783205204022.html, no. 78). This identifies the South Bohemian Rožmberk rather than a same-named Franconian.",
   "entries": [
     {
       "source": "RI XI Neubearb., 3 n. 78",

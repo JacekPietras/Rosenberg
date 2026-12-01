@@ -1,7 +1,12 @@
 {
   "date": "1437-04-16",
   "place": "Prag",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "This is the same RI no. 11760 as 1437-04-16_1.json and the fuller modern regest 1437-04-16_2.json. AHISTO indexes the exact 16 April royal-tax instruction as addressed to Oldřich z Rožmberka: https://www.rbmonline.cz/portal/entity/g111180.",
   "entries": [
     {
       "source": "RI XI,2 n. 11760",

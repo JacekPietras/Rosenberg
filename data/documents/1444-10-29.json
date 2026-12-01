@@ -1,7 +1,12 @@
 {
   "date": "1444-10-29",
   "place": "Wiener Neustadt",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "RI XIII H. 26 n. 78 has Frederick ask Ulrich to prevent Jan von Vöttau and Jan von Pernstein recruiting troops through his dominion into Austria. The same 29 October 1444 letter is included in the edition of Oldřich z Rožmberka’s correspondence (https://nlp.fi.muni.cz/projekty/ahisto/portal/fulltext.php?docid=351&search=Rudolf), identifying the Czech family.",
   "entries": [
     {
       "source": "[RI XIII] H. 26 n. 78",

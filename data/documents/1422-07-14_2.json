@@ -1,7 +1,12 @@
 {
   "date": "1422-07-14",
   "place": "Ebelsberg (Ebersberg)",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "RI XI no. 4887 is the same letter as the fuller RI Neubearbeitung no. 57 in 1422-07-14_1.json: both record Sigismund’s 14 July 1422 invitation to Ulrich to attend the Regensburg meeting and the expected military aid. The latter identifies the Bohemian context and cites literature on Oldřich II of Rožmberk; the edition explicitly cross-references no. 4887: https://dokumen.pub/regesten-kaiser-sigismunds-1410-1437-die-urkunden-und-briefe-aus-den-archiven-ve-bibliotheken-west-nord-ve-ostbhmens-9783205204022.html, no. 57. This is the South Bohemian family.",
   "entries": [
     {
       "source": "RI XI,1 n. 4887",

@@ -1,7 +1,12 @@
 {
   "date": "1435-09-11",
   "place": "Tirnau",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "RI XI no. 11182 and modern edition no. 178 describe the same 11 September letter to Ulrich following a military victory. Rynešová prints and identifies the correspondence with Oldřich of Rožmberk as no. 275, noting the victory near Křeč: https://nlp.fi.muni.cz/projekty/ahisto/portal/book/350?lpage=186. This specific event and addressee establish the South Bohemian family.",
   "entries": [
     {
       "source": "Or. Wittingau., RI XI,2 n. 11182",

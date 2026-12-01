@@ -1,7 +1,12 @@
 {
   "date": "1442-12-24",
   "place": "Krumau",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "Chmel n. 1300 identifies Ulrich von Rosenberg receiving 3,000 Hungarian gulden at Krumau from Frederick as guardian of Ladislaus. The distinctive Krumau receipt and royal debt match the South Bohemian Oldřich correspondence (Rynešová no. 227, https://www.rbmonline.cz/portal/book/351?lpage=212); compare 1441-10-11_1.json and 1441-10-11_2.json.",
   "entries": [
     {
       "source": "Chmel n. 1300",

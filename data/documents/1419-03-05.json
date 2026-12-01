@@ -1,6 +1,11 @@
 {
   "date": "1419-03-05",
-  "label": ["to review", "Proposed: Franken"],
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.9,
+  "research": "The archival abstract identifies Hans as Fritz von Thüren called von Ripperg’s father-in-law and describes a Wertheim fief comprising a third of the Hirschlanden tithe and a farm there. Hirschlanden is a documented estate of the Bauland Rosenbergs; the specific hereditary property provides a stronger link than regional proximity, though a namesake cannot be excluded absolutely. Compared Rosenberg family accounts and related Hirschlanden records; the abstract, not a complete transcription, is the basis.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 2a Rosenberg C 3",
@@ -27,7 +32,5 @@
     {
       "place": "wertheim-stiftskirche"
     }
-  ],
-  "research": "The archival abstract identifies Hans as Fritz von Thüren called von Ripperg’s father-in-law and describes a Wertheim fief comprising a third of the Hirschlanden tithe and a farm there. Hirschlanden is a documented estate of the Bauland Rosenbergs; the specific hereditary property provides a stronger link than regional proximity, though a namesake cannot be excluded absolutely. Compared Rosenberg family accounts and related Hirschlanden records; the abstract, not a complete transcription, is the basis.",
-  "confidence": 0.9
+  ]
 }

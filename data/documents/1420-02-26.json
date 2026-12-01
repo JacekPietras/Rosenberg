@@ -1,6 +1,11 @@
 {
   "date": "1420-02-26",
-  "label": ["to review", "Proposed: Franken"],
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.94,
+  "research": "The Regesta Boica abstract confirms to Kunz the 12 August 1415 judgment on the great and small Lore tithe. 1415-08-12.json records the same judgment for knight Hans, while 1420-01-12.json names Hans and Kunz as brothers and joint holders. The 1896 history of the Franconian family links Hans and his brother Konrad to the Lohr imperial tithe and reproduces the 1420 confirmation: https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/22740/file/BLB_Freiburger_Dioecesan_Archiv_1896_25.pdf#page=191. The matching transaction and secondary family attribution support Franken; the court and region alone would not.",
   "entries": [
     {
       "source": "Regesta Boica 12",
@@ -32,7 +37,5 @@
     {
       "person": "Kunz von Rosenberg"
     }
-  ],
-  "research": "The Regesta Boica abstract confirms to Kunz the 12 August 1415 judgment on the great and small Lore tithe. 1415-08-12.json records the same judgment for knight Hans, while 1420-01-12.json names Hans and Kunz as brothers and joint holders. The 1896 history of the Franconian family links Hans and his brother Konrad to the Lohr imperial tithe and reproduces the 1420 confirmation: https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/22740/file/BLB_Freiburger_Dioecesan_Archiv_1896_25.pdf#page=191. The matching transaction and secondary family attribution support Franken; the court and region alone would not.",
-  "confidence": 0.94
+  ]
 }

@@ -1,7 +1,12 @@
 {
   "date": "1424-10-14",
   "place": "Totis (w Tattye)",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "The regest is the 14 October Tata invitation to Ulrich to attend the 25 November Vienna diet. AHISTO indexes this exact invitation under Oldřich z Rožmberka, identifying the South Bohemian house: https://www.rbmonline.cz/portal/entity/p111116. 1424-10-14_2.json is an abbreviated regest of the same invitation.",
   "entries": [
     {
       "source": "RI XI Neubearb., 3 n. 96",

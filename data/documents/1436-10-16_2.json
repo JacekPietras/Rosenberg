@@ -1,7 +1,12 @@
 {
   "date": "1436-10-16",
   "place": "Wittingau (w Trzeboni)",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "The modern RI regest records Ulrich and Přibík von Klenau’s proposed settlement of Friedrich von Straßnitz’s rights at Kolin. AHISTO indexes the exact 16 October pair of negotiations to Oldřich z Rožmberka and Přibík: https://www.rbmonline.cz/portal/entity/g114078. 1436-10-16_1.json contains the companion Tabor terms.",
   "entries": [
     {
       "source": "RI XI Neubearb., 3 n. 191b",

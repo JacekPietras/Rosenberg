@@ -1,7 +1,12 @@
 {
   "date": "1450-02-09",
   "place": "Wiener Neustadt",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.98,
+  "research": "RI XIII H. 26 n. 498 identifies Ulrich von Rosenberg as a Bohemian representative requesting an assembly through Andreas, parish priest of Budweis. Compare Frederick’s identified correspondence with Oldřich z Rožmberka on the Bohemian assembly and royal guardianship (Rynešová, https://www.rbmonline.cz/portal/book/1180?lpage=VI); the named intermediary and political setting support the same Czech leader.",
   "entries": [
     {
       "source": "[RI XIII] H. 26 n. 498",

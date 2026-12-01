@@ -1,7 +1,12 @@
 {
   "date": "1437-06-29",
   "place": "Prag (v Praze)",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "The modern RI regest describes Sigismund’s appeal to Ulrich for troops against Sion and Johann Roháč von Duba. AHISTO indexes the exact 29 June siege letter to Oldřich z Rožmberka: https://www.rbmonline.cz/portal/entity/g115141. 1437-06-29_1.json is the abbreviated version.",
   "entries": [
     {
       "source": "RI XI Neubearb., 3 n. 218",

@@ -1,7 +1,12 @@
 {
   "date": "1437-05-04",
   "place": "Prag",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "RI XI no. 11780 is the same letter as 1437-05-04_2.json, concerning the contested Kostelec estate and Zvíkov. AHISTO identifies the exact 4 May instruction as addressed to Oldřich of Rožmberk: https://www.rbmonline.cz/portal/entity/g111177. The specific estate and correspondence identify the South Bohemian family.",
   "entries": [
     {
       "source": "Or. Wittingau., RI XI,2 n. 11780",

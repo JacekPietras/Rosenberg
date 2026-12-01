@@ -1,7 +1,12 @@
 {
   "date": "1438-06-29",
   "place": "Prag",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "The RI coronation account names Ulrich von Rosenberg among four men carrying the crown at Albrecht’s coronation. The published edition of the Rožmberk chronicle identifies this exact 1438 coronation and the same crown bearers, distinguishing their role from carrying the orb: https://www.rbmonline.cz/portal/book/153?lpage=109. It identifies the Bohemian house.",
   "entries": [
     {
       "source": "RI XII n. 242a",

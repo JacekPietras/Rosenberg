@@ -4,6 +4,8 @@
     "to review",
     "Proposed: Czechia"
   ],
+  "confidence": 0.98,
+  "research": "The transcription names Heinrich von Rosenberg as a requested sealing witness to Marquard von Poreschin’s grant to Hohenfurt, alongside Přibík, burgrave at Krumau, and a Žimutice witness. The contemporary 1396-12-02.json places Heinrich with a Žimutice sealer in a Krumau church foundation. These specific South Bohemian associations identify the Rožmberk lord, not merely a person with a matching name.",
   "transcribed": true,
   "entries": [
     {
@@ -39,7 +41,5 @@
     {
       "person": "Heinrich von Rosenberg"
     }
-  ],
-  "research": "The transcription names Heinrich von Rosenberg as a requested sealing witness to Marquard von Poreschin’s grant to Hohenfurt, alongside Přibík, burgrave at Krumau, and a Žimutice witness. The contemporary 1396-12-02.json places Heinrich with a Žimutice sealer in a Krumau church foundation. These specific South Bohemian associations identify the Rožmberk lord, not merely a person with a matching name.",
-  "confidence": 0.98
+  ]
 }

@@ -1,7 +1,12 @@
 {
   "date": "1370-02-20",
   "place": "Dietfurt",
-  "label": ["to review", "Proposed: Franken"],
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.96,
+  "research": "The transcription and regest name Konrad von Rosenberg, Vizedom at Amberg, as protector of the Kastl judgment. 1368-05-12.json identifies the holder of this distinctive office as husband of Else von Seckendorf; 1350-02-11.json links Elisabeth von Seckendorf to Konrad son of Erhart von Rosenberg. This supports the Franconian identification. 1370-02-20_2.json abstracts the same judgment, not independent evidence.",
   "transcribed": true,
   "entries": [
     {
@@ -121,7 +126,5 @@
     {
       "place": "unterbuchfeld"
     }
-  ],
-  "research": "The transcription and regest name Konrad von Rosenberg, Vizedom at Amberg, as protector of the Kastl judgment. 1368-05-12.json identifies the holder of this distinctive office as husband of Else von Seckendorf; 1350-02-11.json links Elisabeth von Seckendorf to Konrad son of Erhart von Rosenberg. This supports the Franconian identification. 1370-02-20_2.json abstracts the same judgment, not independent evidence.",
-  "confidence": 0.96
+  ]
 }

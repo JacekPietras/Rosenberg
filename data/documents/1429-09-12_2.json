@@ -1,7 +1,12 @@
 {
   "date": "1429-09-12",
   "place": "Fischamend (u Ffyssermundie)",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "RI XI no. 7420 and the modern edition no. 242 describe the same purported letter to Ulrich concerning Zvíkov/Klingenberg. The modern edition includes it among forgeries connected to the South Bohemian Oldřich of Rožmberk; it says Sigismund’s purported journey to Vienna conflicts with his itinerary and links this letter to the forged 7 September letter, no. 241. The classification identifies the subject and family, not the authenticity of the alleged royal command: https://dokumen.pub/regesten-kaiser-sigismunds-1410-1437-die-urkunden-und-briefe-aus-den-archiven-ve-bibliotheken-west-nord-ve-ostbhmens-9783205204022.html",
   "entries": [
     {
       "source": "RI XI Neubearb., 3 n. 242",

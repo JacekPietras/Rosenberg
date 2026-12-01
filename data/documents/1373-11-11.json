@@ -4,6 +4,8 @@
     "to review",
     "Proposed: Rorschach"
   ],
+  "confidence": 0.97,
+  "research": "The charter refers to the deceased Eglolf von Rosenberg and his life annuity. The 1364 Reichenau charter in Chartularium Sangallense VIII no. 4968 records a life annuity for knight Eglolf von Rosenberg, with Otto am Hard as surety; the edition identifies Rosenberg with Herisau: https://stadtarchiv.ch/inhalt/CS_Bd_08.pdf#page=179. The same annuity, monastery and surety strongly support the Rorschach-Rosenberg family; the attribution is an inference from this matching transaction.",
   "entries": [
     {
       "source": "Chartularium Sangallense IX, Nr. 5385, S. 60 (Thurg. UB VI, 3240.)., 1373 XI 11",
@@ -16,7 +18,5 @@
     {
       "place": "rosenberg-town"
     }
-  ],
-  "confidence": 0.97,
-  "research": "The charter refers to the deceased Eglolf von Rosenberg and his life annuity. The 1364 Reichenau charter in Chartularium Sangallense VIII no. 4968 records a life annuity for knight Eglolf von Rosenberg, with Otto am Hard as surety; the edition identifies Rosenberg with Herisau: https://stadtarchiv.ch/inhalt/CS_Bd_08.pdf#page=179. The same annuity, monastery and surety strongly support the Rorschach-Rosenberg family; the attribution is an inference from this matching transaction."
+  ]
 }

@@ -1,7 +1,12 @@
 {
   "date": "1397",
   "place": "Prag",
-  "label": ["to review", "Proposed: Franken"],
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.97,
+  "research": "The regest names brothers Arnold and Eberhard as owners of Schweigern and recipients of high jurisdiction there. The distinctive joint estate and relationship fit the Franken Boxberg family; compare the 1381 purchase by Arnold and Eberhard and other Rosenbergs in 1381-05-25_1.json, and the family estate summary in data/books/ai_2026.json. The identity of each individual purchaser is not assumed solely from a shared name.",
   "entries": [
     {
       "source": "[RIplus] Regg. Wenzel [n. 2934]",
@@ -20,7 +25,5 @@
     {
       "place": "schweigern"
     }
-  ],
-  "research": "The regest names brothers Arnold and Eberhard as owners of Schweigern and recipients of high jurisdiction there. The distinctive joint estate and relationship fit the Franken Boxberg family; compare the 1381 purchase by Arnold and Eberhard and other Rosenbergs in 1381-05-25_1.json, and the family estate summary in data/books/ai_2026.json. The identity of each individual purchaser is not assumed solely from a shared name.",
-  "confidence": 0.97
+  ]
 }

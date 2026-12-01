@@ -5,6 +5,8 @@
     "to review",
     "Proposed: Czechia"
   ],
+  "confidence": 0.98,
+  "research": "The detailed Regesta Imperii abstract names Ulrich Vavák of Neuhaus, his co-executors Ulrich von Rosenberg and Johann von Leskowetz, and Ulrich’s kinship to the Neuhaus orphans. This distinctive South Bohemian Neuhaus inheritance links the addressee to Oldřich II of Rožmberk, not the contemporary Franconian Ulrich. Compare the same dispute in 1421-10-15.json and 1420-07-01_1.json. The Göttingen Academy describes Neuhaus and Rosenberg as Wittigonian houses (https://adw-goe.de/digitale-bibliothek/hoefe-und-residenzen-im-spaetmittelalterlichen-reich/id/rf15_IV-3085).",
   "entries": [
     {
       "source": "RI XI Neubearb., 3 n. 47",
@@ -26,7 +28,5 @@
     {
       "person": "Ulrich von Rosenberg"
     }
-  ],
-  "research": "The detailed Regesta Imperii abstract names Ulrich Vavák of Neuhaus, his co-executors Ulrich von Rosenberg and Johann von Leskowetz, and Ulrich’s kinship to the Neuhaus orphans. This distinctive South Bohemian Neuhaus inheritance links the addressee to Oldřich II of Rožmberk, not the contemporary Franconian Ulrich. Compare the same dispute in 1421-10-15.json and 1420-07-01_1.json. The Göttingen Academy describes Neuhaus and Rosenberg as Wittigonian houses (https://adw-goe.de/digitale-bibliothek/hoefe-und-residenzen-im-spaetmittelalterlichen-reich/id/rf15_IV-3085).",
-  "confidence": 0.98
+  ]
 }

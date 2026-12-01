@@ -1,6 +1,11 @@
 {
   "date": "1368-03-17",
-  "label": ["to review", "Proposed: Franken"],
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.96,
+  "research": "The Wertheim archival abstract identifies Anna née von Rosenberg and the Großrinderfeld tithe. The same tithe was sold by Anna, widow of Johannes Phal, on 1368-02-28.json; 1368-03-28.json identifies her as daughter of knight Johannes von Rosenberg. The matching person, property and immediate chronology support the Franconian family despite the abstract omitting her husband.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim F-US 9 Nr. 77",
@@ -21,7 +26,5 @@
     {
       "person": "Anna von Rosenberg"
     }
-  ],
-  "research": "The Wertheim archival abstract identifies Anna née von Rosenberg and the Großrinderfeld tithe. The same tithe was sold by Anna, widow of Johannes Phal, on 1368-02-28.json; 1368-03-28.json identifies her as daughter of knight Johannes von Rosenberg. The matching person, property and immediate chronology support the Franconian family despite the abstract omitting her husband.",
-  "confidence": 0.96
+  ]
 }

@@ -1,7 +1,12 @@
 {
   "date": "1426-05-01",
   "place": "Gran",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "The grant of Veliš, Brada, Jičín, Bydžov, Veselé and Lipnice to Ulrich is identified in the AHISTO regest as the claim made for Oldřich of Rožmberk: https://www.rbmonline.cz/portal/regest/9dcf7a17fa. AHISTO and the modern edition regard the surviving text as a forgery; it is evidence of a purported grant, not proof of actual possession. AHISTO notes that the surviving copy has no day and the May 1 or 2 date in older regests is unsupported by it.",
   "entries": [
     {
       "source": "RI XI,2 n. 6632",

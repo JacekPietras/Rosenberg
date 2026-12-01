@@ -1,7 +1,12 @@
 {
   "date": "1429-09-07",
   "place": "Pressburg (v Prespurcze)",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.98,
+  "research": "The regest addresses Ulrich about securing Zvíkov from Kunata Kaplíř. AHISTO indexes the 7 September Zvíkov negotiation letter as addressed to Oldřich z Rožmberka: https://www.rbmonline.cz/portal/entity/g111270. RI Neubearbeitung no. 241 is identified as a forgery in the later RI edition (https://dokumen.pub/regesten-kaiser-sigismunds-1410-1437-die-urkunden-und-briefe-aus-den-archiven-ve-bibliotheken-west-nord-ve-ostbhmens-9783205204022.html, pp. 337–344), so its details are not unquestioned evidence of the actual transaction; its association with the Bohemian house remains clear.",
   "entries": [
     {
       "source": "RI XI Neubearb., 3 n. 241",

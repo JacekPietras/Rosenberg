@@ -5,6 +5,8 @@
     "to review",
     "Proposed: Czechia"
   ],
+  "confidence": 0.96,
+  "research": "The regest grants Ulrich and heirs the royal rights and tax in Veselí on the Lužnice. The older parallel is 1421-12-31_5.json. In context of the same royal series and 1421-12-21_1.json, this concerns Oldřich II of Rožmberk; compare the scholarly discussion of his South Bohemian estate system (https://obchod.hiu.cas.cz/user_uploads/Knihy%20ke%20sta%C5%BEen%C3%AD/spravni_system_slechtickeho_dominia_simunek.pdf).",
   "entries": [
     {
       "source": "RI XI Neubearb., 3 n. 235",
@@ -17,7 +19,5 @@
     {
       "person": "Ulrich von Rosenberg"
     }
-  ],
-  "research": "The regest grants Ulrich and heirs the royal rights and tax in Veselí on the Lužnice. The older parallel is 1421-12-31_5.json. In context of the same royal series and 1421-12-21_1.json, this concerns Oldřich II of Rožmberk; compare the scholarly discussion of his South Bohemian estate system (https://obchod.hiu.cas.cz/user_uploads/Knihy%20ke%20sta%C5%BEen%C3%AD/spravni_system_slechtickeho_dominia_simunek.pdf).",
-  "confidence": 0.96
+  ]
 }

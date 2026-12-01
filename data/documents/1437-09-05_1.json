@@ -1,7 +1,12 @@
 {
   "date": "1437-09-05",
   "place": "Prag",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "RI XI no. 12067 and the modern edition no. 225 describe the same 5 September letter notifying Ulrich that the assembly has been moved to Prague. AHISTO identifies this specific letter with Oldřich of Rožmberk: https://www.rbmonline.cz/portal/entity/g111177. The correspondence identifies the South Bohemian family.",
   "entries": [
     {
       "source": "Or. Wittingau., RI XI,2 n. 12067",

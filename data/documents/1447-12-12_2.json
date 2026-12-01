@@ -1,7 +1,12 @@
 {
   "date": "1447-12-12",
   "place": "Wiener Neustadt",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "RI XIII H. 26 n. 471 asks Ulrich for information on the Kuttenberg assembly and a coming general meeting. Rynešová identifies Frederick’s 12 December request about this meeting as sent to Oldřich z Rožmberka (https://www.rbmonline.cz/portal/book/1180?lpage=VI). Compare 1447-12-12_1.json.",
   "entries": [
     {
       "source": "[RI XIII] H. 26 n. 471",

@@ -1,6 +1,11 @@
 {
   "date": "1422-04-08",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.91,
+  "research": "The Regesta Boica abstract grants knight Hans von Rosenberg the Neumünster office at Tauberrettersheim and specifies its revenues and tithe. The archival abstract in 1428_3.json describes a Neumünster fief of the same office to Hans and his wife Selande; 1443-07-29.json records its demesne farm inherited by his brother Konrad. This distinctive office and brother link provide stronger identification than the region alone. The Bavarian archival inventory links the 1443 Konrad who acquired five villages to the Rosenberg family later holding Haltenbergstetten, and his wife Margaretha von Seinsheim: https://www.gda.bayern.de/fileadmin/user_upload/PDFs_fuer_Publikationen/Archivinventare/11-H-Bd1-RKG-Druck.pdf#page=552 and #page=556. The inference is that Hans belonged to that Franconian family; the identification of the two Konrads is not explicitly stated in this abstract.",
   "entries": [
     {
       "source": "Regesta Boica 12",

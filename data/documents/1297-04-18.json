@@ -4,6 +4,8 @@
     "to review",
     "Proposed: Rorschach"
   ],
+  "confidence": 0.95,
+  "research": "The transcribed St Gall charter names Egelolf von Rosenberg the elder as a witness. The distinctive name and repeated St Gall setting compare with 1293-03-05.json and 1294-10-15.json; the Historical Dictionary of Switzerland describes the Rorschach family’s Rosenberg branch and St Gall service: https://hls-dhs-dss.ch/de/articles/020308/2010-11-11/. These circumstances strongly support Rorschach, although the exact identity among same-named men is not independently established.",
   "transcribed": true,
   "entries": [
     {
@@ -46,7 +48,5 @@
     {
       "person": "Jakob von Falkenstein"
     }
-  ],
-  "research": "The transcribed St Gall charter names Egelolf von Rosenberg the elder as a witness. The distinctive name and repeated St Gall setting compare with 1293-03-05.json and 1294-10-15.json; the Historical Dictionary of Switzerland describes the Rorschach family’s Rosenberg branch and St Gall service: https://hls-dhs-dss.ch/de/articles/020308/2010-11-11/. These circumstances strongly support Rorschach, although the exact identity among same-named men is not independently established.",
-  "confidence": 0.95
+  ]
 }

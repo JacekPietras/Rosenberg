@@ -1,7 +1,12 @@
 {
   "date": "1424-10-28",
   "place": "Totis",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "This abbreviated regest concerns Sigismund’s opposition to Ulrich’s Zdice agreement, the same letter described in detail in 1424-10-28_1.json. AHISTO identifies the addressee of Sigismund’s objections to the agreement as Oldřich II z Rožmberka: https://www.rbmonline.cz/portal/regest/fe72014d0d. The family is Czechia.",
   "entries": [
     {
       "source": "RI XI,1 n. 6009",

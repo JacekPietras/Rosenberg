@@ -1,7 +1,12 @@
 {
   "date": "1423-02-05",
   "place": "Pressburg (Posonii)",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.97,
+  "research": "The RI abstract addresses Ulrich von Rosenberg regarding his dispute with Leopold Kraiger and his obligations to Goldenkron monastery. Sigismund’s Goldenkron revocation for the same Ulrich appears in 1422-07-23.json; this specific monastery and its possessions identify the South Bohemian Rožmberks rather than relying merely on a common name or royal court context. The edition discusses the dispute and the monastery at https://dokumen.pub/regesten-kaiser-sigismunds-1410-1437-die-urkunden-und-briefe-aus-den-archiven-ve-bibliotheken-west-nord-ve-ostbhmens-9783205204022.html.",
   "entries": [
     {
       "source": "RI XI Neubearb., 3 n. 73",

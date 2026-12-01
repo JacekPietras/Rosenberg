@@ -1,7 +1,12 @@
 {
   "date": "1430-03-16",
   "place": "Tyrnau (w Trnawě)",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "The modern edition identifies this specific 16 March letter to Ulrich as RI XI no. 7651, also 1430-03-16_1.json, and as Rynešová’s Oldřich of Rožmberk correspondence I no. 171. It describes his Bohemian news and his role in diplomacy; the edition reports the original as lost but the text survives in copies. The subject is the South Bohemian lord: https://dokumen.pub/regesten-kaiser-sigismunds-1410-1437-die-urkunden-und-briefe-aus-den-archiven-ve-bibliotheken-west-nord-ve-ostbhmens-9783205204022.html",
   "entries": [
     {
       "source": "RI XI Neubearb., 3 n. 130",

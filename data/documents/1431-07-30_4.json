@@ -1,6 +1,11 @@
 {
   "date": "1431-07-30",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.98,
+  "research": "The modern RI edition reconstructs this lost letter to Frederick of Brandenburg from the surviving 30 July letter to Ulrich, 1431-07-30_5.json, which explicitly says the king forwarded Ulrich’s letter about the negotiations. The edition cautions that the nature of those negotiations is unknown and dates the missing letter between 28 and 30 July: https://dokumen.pub/regesten-kaiser-sigismunds-1410-1437-die-urkunden-und-briefe-aus-den-archiven-ve-bibliotheken-west-nord-ve-ostbhmens-9783205204022.html, no. 142. Oldřich’s letter is the direct subject, supporting Czechia despite the loss of the forwarded letter.",
   "entries": [
     {
       "source": "RI XI Neubearb., 3 n. 142",

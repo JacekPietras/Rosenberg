@@ -1,7 +1,12 @@
 {
   "date": "1424-10-10",
   "place": "Totis",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "This abbreviated RI regest describes the same 10 October Tata letter and Taborite hearing as the fuller 1424-10-10_1.json. AHISTO identifies that exact letter’s addressee as Oldřich z Rožmberka: https://nlp.fi.muni.cz/projekty/ahisto/portal/regest/739020132d. The family is therefore Czechia.",
   "entries": [
     {
       "source": "RI XI,1 n. 5996",

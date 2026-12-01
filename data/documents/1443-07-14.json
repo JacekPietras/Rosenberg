@@ -1,7 +1,12 @@
 {
   "date": "1443-07-14",
   "place": "Wien",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.97,
+  "research": "RI XIII H. 26 no. 41 requests Ulrich’s help for Prokop Klaricz and his brother Gregor to recover their brother Christoph’s Budweis court: https://www.regesta-imperii.de/id/1443-07-14_1_0_13_26_0_41_41. Listář II, p. 284, records a further royal letter dated 17 November 1443 to Oldřich of Rožmberk about Prokop Klaric’s same inheritance of the Budweis court: https://nlp.fi.muni.cz/projekty/ahisto/portal/fulltext.php?docid=351&search=Prokopovi. The distinctive claimant and inheritance identify the recipient, although the edition’s letter is a later one.",
   "entries": [
     {
       "source": "[RI XIII] H. 26 n. 41",

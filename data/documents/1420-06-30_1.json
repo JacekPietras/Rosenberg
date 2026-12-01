@@ -1,7 +1,12 @@
 {
   "date": "1420-06-30",
   "place": "auf dem Hügel oberhalb von Prag (na březe nad Prahú)",
-  "label": ["to review", "Proposed: Czechia"],
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "The regest concerns Ulrich’s use of the Milevsko abbot’s men at Tabor. The published correspondence prints this same letter addressed to Oldřich of Rožmberk and discusses the 29 June Puchberg order: https://www.rbmonline.cz/portal/book/350?lpage=17. The scholarly account connects both actions to Oldřich II: https://cms.flu.cas.cz/wp-content/uploads/2020/11/SMB_10_199-240-74d.pdf.",
   "entries": [
     {
       "source": "RI XI Neubearb., 3 n. 23",
@@ -17,7 +22,5 @@
     {
       "person": "Ulrich von Rosenberg"
     }
-  ],
-  "confidence": 0.99,
-  "research": "The regest concerns Ulrich’s use of the Milevsko abbot’s men at Tabor. The published correspondence prints this same letter addressed to Oldřich of Rožmberk and discusses the 29 June Puchberg order: https://www.rbmonline.cz/portal/book/350?lpage=17. The scholarly account connects both actions to Oldřich II: https://cms.flu.cas.cz/wp-content/uploads/2020/11/SMB_10_199-240-74d.pdf."
+  ]
 }

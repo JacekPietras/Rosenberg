@@ -4,6 +4,8 @@
     "to review",
     "Proposed: Rosenbach"
   ],
+  "confidence": 0.85,
+  "research": "The Wertheim file contains a 1408 copy of Synold von Rosenbach’s feudal acknowledgment, alongside later evidence concerning the court at Rosenbach and castle fiefs. 1409-01-09.json specifies the court at Rosenbach, Seckmauern and a Breuberg castle fief held by Cuntz von Rosenbach from Wertheim; together these point to the distinct Breuberg Rosenbach family and its ancestral seat. The inventory does not say all later papers concern Synold, and no direct kinship with Cuntz is asserted. https://www.landesarchiv-bw.de/plink/?f=7-234680",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 24 Nr. 136",
@@ -16,7 +18,5 @@
     {
       "place": "rosenberg-town"
     }
-  ],
-  "confidence": 0.85,
-  "research": "The Wertheim file contains a 1408 copy of Synold von Rosenbach’s feudal acknowledgment, alongside later evidence concerning the court at Rosenbach and castle fiefs. 1409-01-09.json specifies the court at Rosenbach, Seckmauern and a Breuberg castle fief held by Cuntz von Rosenbach from Wertheim; together these point to the distinct Breuberg Rosenbach family and its ancestral seat. The inventory does not say all later papers concern Synold, and no direct kinship with Cuntz is asserted. https://www.landesarchiv-bw.de/plink/?f=7-234680"
+  ]
 }

@@ -4,6 +4,8 @@
     "to review",
     "Proposed: Rosenbach"
   ],
+  "confidence": 0.9,
+  "research": "The archive collection covers 1413–1493 and specifically lists Henne and Wiprecht von Rosenbach as Breuberg castle fief holders in 1434; its German uses Rosenbach, despite Rosenberg in the translation. 1445_10.json records Conrad and Wiprecht von Rosenbach holding the Rosenbach farm and other lands in the Breuberg lordship, supporting attribution to the Rosenbach house rather than the similarly named Franken family. The catalogue is https://www.landesarchiv-bw.de/plink/?f=7-267683; identity of the two Wiprechts is inferred, not stated.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 102 Nr. 1272",
@@ -37,7 +39,5 @@
     {
       "person": "Wiprecht von Rosenberg"
     }
-  ],
-  "confidence": 0.9,
-  "research": "The archive collection covers 1413–1493 and specifically lists Henne and Wiprecht von Rosenbach as Breuberg castle fief holders in 1434; its German uses Rosenbach, despite Rosenberg in the translation. 1445_10.json records Conrad and Wiprecht von Rosenbach holding the Rosenbach farm and other lands in the Breuberg lordship, supporting attribution to the Rosenbach house rather than the similarly named Franken family. The catalogue is https://www.landesarchiv-bw.de/plink/?f=7-267683; identity of the two Wiprechts is inferred, not stated."
+  ]
 }

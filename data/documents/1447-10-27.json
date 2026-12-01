@@ -1,7 +1,12 @@
 {
   "date": "1447-10-27",
   "place": "Wien",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.96,
+  "research": "RI XIII H. 26 n. 470 asks Ulrich to stop attackers traveling from Bohemia through his lordship to Austria, referring to peace with Tábor, Písek and Vodňany. A study identifies Oldřich z Rožmberka as party to the 1444 peace with those three towns (https://cms.flu.cas.cz/wp-content/uploads/2018/06/SMB_14_69-113-24a.pdf), a distinctive match to his border political affairs.",
   "entries": [
     {
       "source": "[RI XIII] H. 26 n. 470",

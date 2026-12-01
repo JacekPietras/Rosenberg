@@ -1,7 +1,12 @@
 {
   "date": "1448-02-24",
   "place": "Wien",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "RI XIII H. 26 no. 473 reports Frederick’s reply to Ulrich about the Prague assembly, the papal legate and Hungarian envoys: https://www.regesta-imperii.de/id/1448-02-24_1_0_13_26_0_473_473. Rynešová’s Listář III introduction identifies Frederick’s specific 24 February 1448 inquiry about the same assembly as correspondence with Oldřich of Rožmberk: https://www.rbmonline.cz/portal/book/1180?lpage=VI. This identifies the Czech family.",
   "entries": [
     {
       "source": "[RI XIII] H. 26 n. 473",

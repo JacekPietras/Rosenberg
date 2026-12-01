@@ -4,6 +4,8 @@
     "to review",
     "Proposed: Franken"
   ],
+  "confidence": 0.92,
+  "research": "The archival abstract directly names Hans von Rosemberg as Nürnberg Schultheiß, as does 1415-01-30.json. Bidermann [1751], table CCCCIII (data/books/bidermann_1751.json), places Hans von und zu Rosenberg, Ritter and Reichsschultheiß zu Nürnberg, in the Franconian family. The distinctive office and contemporary period support this attribution, though Bidermann is a late genealogy. The Regesta Boica entry 1412-08-17.json names the officer’s wife Elisabeth, whereas Bidermann names Helena Langmantel; this discrepancy could reflect different marriages or error and limits certainty. No identification with the separate Lohr litigant is assumed.",
   "entries": [
     {
       "source": "StAN, Reichsstadt Nürnberg, Landalmosenamt, Urkunden 41",
@@ -36,7 +38,5 @@
     {
       "place": "nuremberg"
     }
-  ],
-  "research": "The archival abstract directly names Hans von Rosemberg as Nürnberg Schultheiß, as does 1415-01-30.json. Bidermann [1751], table CCCCIII (data/books/bidermann_1751.json), places Hans von und zu Rosenberg, Ritter and Reichsschultheiß zu Nürnberg, in the Franconian family. The distinctive office and contemporary period support this attribution, though Bidermann is a late genealogy. The Regesta Boica entry 1412-08-17.json names the officer’s wife Elisabeth, whereas Bidermann names Helena Langmantel; this discrepancy could reflect different marriages or error and limits certainty. No identification with the separate Lohr litigant is assumed.",
-  "confidence": 0.92
+  ]
 }

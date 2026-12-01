@@ -1,7 +1,12 @@
 {
   "date": "1447-12-12",
   "place": "Neustadt",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "Chmel n. 2385 asks Ulrich for intelligence about the Poděbrady party’s Kuttenberg assembly. Rynešová explicitly identifies Frederick’s 12 December request about that meeting as sent to Oldřich z Rožmberka (https://www.rbmonline.cz/portal/book/1180?lpage=VI). Compare the fuller regest 1447-12-12_2.json.",
   "entries": [
     {
       "source": "Chmel n. 2385",

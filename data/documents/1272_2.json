@@ -4,6 +4,8 @@
     "to review",
     "Proposed: Rosenbach"
   ],
+  "confidence": 0.85,
+  "research": "The archival abstract names witness Markward von Rosenbach among the Breuberg and Frankenstein circle. 1272-99-99.json repeats this transaction; 1273-02-10.json names Markward in a nearby transaction sealed by the same two lords. The shared name, chronology and associates support the Breuberg Rosenbach family, though identification across records remains an inference. See https://www.hgv-luetzelbach.de/wp/luetzelbach/.",
   "entries": [
     {
       "source": "StAWü, Jesuitenkolleg Aschaffenburg Urkunden 28",
@@ -22,7 +24,5 @@
     {
       "place": "rosenberg-town"
     }
-  ],
-  "research": "The archival abstract names witness Markward von Rosenbach among the Breuberg and Frankenstein circle. 1272-99-99.json repeats this transaction; 1273-02-10.json names Markward in a nearby transaction sealed by the same two lords. The shared name, chronology and associates support the Breuberg Rosenbach family, though identification across records remains an inference. See https://www.hgv-luetzelbach.de/wp/luetzelbach/.",
-  "confidence": 0.85
+  ]
 }

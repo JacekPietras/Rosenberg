@@ -1,7 +1,12 @@
 {
   "date": "1424-10-14",
   "place": "Totis",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "The abbreviated regest states the same 14 October invitation to the Vienna diet on 25 November as 1424-10-14_1.json. AHISTO indexes this exact invitation under Oldřich z Rožmberka: https://www.rbmonline.cz/portal/entity/p111116. Thus the relevant family is Czechia.",
   "entries": [
     {
       "source": "RI XI,1 n. 5997",

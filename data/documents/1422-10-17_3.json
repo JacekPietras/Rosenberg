@@ -1,7 +1,12 @@
 {
   "date": "1422-10-17",
   "place": "Passau",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.98,
+  "research": "RI XI no. 5358 records Sigismund’s debt of 3,500 Schock to Ulrich for service and damages. The scholarly Neubearbeitung no. 67 explicitly cross-references this regest and provides the full accounting, identifying the king as acting for his successors in Bohemia; it links the debt in scholarly interpretation to the return of the Goldenkron monastery pledge, and cites scholarship on Oldřich II of Rožmberk. See the same record 1422-10-17_1.json and https://dokumen.pub/regesten-kaiser-sigismunds-1410-1437-die-urkunden-und-briefe-aus-den-archiven-ve-bibliotheken-west-nord-ve-ostbhmens-9783205204022.html, no. 67. The proposed Goldenkron compensation is interpretation, not a statement of the charter.",
   "entries": [
     {
       "source": "RI XI,1 n. 5358",

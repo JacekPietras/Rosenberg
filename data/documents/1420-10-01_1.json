@@ -1,9 +1,12 @@
 {
   "date": "1420-10-01",
-  "label": ["to review", "Proposed: Czechia"],
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
   "confidence": 0.99,
-  "transcribed": true,
   "research": "The transcribed charter pledges the entire Goldenkron (Zlatá Koruna) monastery estate to Ulrich von Rosenberg for military expenses fighting Wycliffites. The Czech archival heading explicitly identifies him as Oldřich z Rožmberka; the same pledge appears in 1420-10-01_2.json. This specific South Bohemian estate and campaign distinguish him from the contemporary Franconian Ulrich.",
+  "transcribed": true,
   "entries": [
     {
       "source": "Národní archiv Praha, 1035",

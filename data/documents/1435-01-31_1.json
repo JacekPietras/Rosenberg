@@ -1,6 +1,11 @@
 {
   "date": "1435-01-31",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "RI no. 11017 describes Sigismund’s 31 January letter explaining why he cannot assist Ulrich immediately and summoning him to Brno; 1435-01-31_2.json gives its fuller text. AHISTO indexes the exact letter to Oldřich z Rožmberka: https://www.rbmonline.cz/portal/entity/p112424.",
   "entries": [
     {
       "source": "Or. Wittingau., RI XI,2 n. 11017",

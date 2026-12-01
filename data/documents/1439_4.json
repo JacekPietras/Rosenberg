@@ -1,7 +1,12 @@
 {
   "date": "1439",
   "place": "Ofen",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.94,
+  "research": "RI XII no. 1004 describes Albrecht informing Ulrich von Rosenberg about the Polish armistice and planned meeting at Bardejov: https://www.regesta-imperii.de/id/1439-06-19_12_0_12_1_0_1078_1004. The contemporaneous edition identifies Oldřich of Rožmberk as Bohemian captain under Albrecht: https://www.rbmonline.cz/portal/book/351?lpage=33. That matching role and political context strongly support the Bohemian addressee; the edition cited here does not itself reproduce this specific letter.",
   "entries": [
     {
       "source": "RI XII n. 1004",

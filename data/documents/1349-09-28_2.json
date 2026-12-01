@@ -1,6 +1,11 @@
 {
   "date": "1349-09-28",
-  "label": ["to review", "Proposed: Franken"],
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.85,
+  "research": "The archival abstract names the squire Hans von Rosenberg as arbitrator and sealer with Eberhard Rüdt von Bödigheim and Hermann Pilgrim von Dürn in the Höpfingen jurisdiction dispute. 1349-09-28_1.json describes the same arbitration, not independent corroboration. The local Rüdt and Dürn association supports Franken, but Mönch also held interests at Höpfingen and the abstract gives no family relationship or distinctive epithet.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 102 Nr. 2329 (Bl. 11r-v)",
@@ -37,7 +42,5 @@
     {
       "person": "Walter von Hartheim"
     }
-  ],
-  "research": "The archival abstract names the squire Hans von Rosenberg as arbitrator and sealer with Eberhard Rüdt von Bödigheim and Hermann Pilgrim von Dürn in the Höpfingen jurisdiction dispute. 1349-09-28_1.json describes the same arbitration, not independent corroboration. The local Rüdt and Dürn association supports Franken, but Mönch also held interests at Höpfingen and the abstract gives no family relationship or distinctive epithet.",
-  "confidence": 0.85
+  ]
 }

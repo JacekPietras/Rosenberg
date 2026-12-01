@@ -1,7 +1,12 @@
 {
   "date": "1430-03-16",
   "place": "Tirnau",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "RI XI no. 7651 is the same letter as modern edition no. 130 and 1430-03-16_3.json, inviting Ulrich to travel to Nuremberg and discussing Bohemian negotiations. The edition identifies it with Rynešová’s edition of the correspondence of Oldřich of Rožmberk I no. 171; the original is lost and the text survives in copies. This identifies the South Bohemian lord: https://dokumen.pub/regesten-kaiser-sigismunds-1410-1437-die-urkunden-und-briefe-aus-den-archiven-ve-bibliotheken-west-nord-ve-ostbhmens-9783205204022.html",
   "entries": [
     {
       "source": "Or. Wittingau, RI XI,2 n. 7651",

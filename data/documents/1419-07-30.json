@@ -1,6 +1,11 @@
 {
   "date": "1419-07-30",
-  "label": ["to review", "Proposed: Franken"],
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.99,
+  "research": "The archival abstract names Arnold and his wife Christina von Handschuhsheim and describes Boxberg appurtenances. The same couple bought a quarter of Boxberg in the transcribed 1415-08-01.json; 1419-07-22.json is the matching consent. These specific links establish the Franconian house.",
   "entries": [
     {
       "source": "Staatsarchiv Ludwigsburg B 503 I U 441",
@@ -36,7 +41,5 @@
         "der Junge"
       ]
     }
-  ],
-  "research": "The archival abstract names Arnold and his wife Christina von Handschuhsheim and describes Boxberg appurtenances. The same couple bought a quarter of Boxberg in the transcribed 1415-08-01.json; 1419-07-22.json is the matching consent. These specific links establish the Franconian house.",
-  "confidence": 0.99
+  ]
 }

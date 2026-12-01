@@ -1,6 +1,11 @@
 {
   "date": "1425-10-12",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "The RI regest explicitly refers back to the Trebitsch campaign order no. 6445, recorded as 1425-10-09_1.json and 1425-10-09_2.json. AHISTO indexes the 12 October campaign letter addressed to Oldřich z Rožmberka: https://www.rbmonline.cz/portal/entity/g112603. Thus the relevant house is Czechia.",
   "entries": [
     {
       "source": "Or. Wittingau., RI XI,2 n. 6446",

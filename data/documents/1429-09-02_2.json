@@ -1,7 +1,12 @@
 {
   "date": "1429-09-02",
   "place": "Pressburg",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.98,
+  "research": "This is the same RI no. 7395 as 1429-09-02_1.json, concerning the pledge of Goldenkron’s royal taxes and rents to Ulrich. The edited charter appears in the Goldenkron edition (https://www.rbmonline.cz/portal/book/944?lpage=421), which also records the 1420 pledge to Ulrich; 1422-08-23.json identifies the same monastic interest with the South Bohemian house. The shared specific transaction supports Czechia.",
   "entries": [
     {
       "source": "RI XI,2 n. 7395",

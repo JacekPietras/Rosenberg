@@ -1,6 +1,11 @@
 {
   "date": "1421",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.88,
+  "research": "The archival abstract directly identifies Conrad von Rosenberg, resident at Röttingen, and his acquisition of Bartenstein from Hans von Seldeneck. The 1432 charter 1432-03-12.json names Conrad, the Bartenstein share purchased from Hans von Seldeneck, and a house at Röttingen, supporting continuity of the same acquisition. The 1423 charter 1423-04-23_1.json places Kunz von Rosenberg zu Bartenstein among sureties for Reinhard von Uissigheim alongside a second Kunz zu Reichelsburg. These estate and association details support the Franken family described in data/books/ai_2026.json, although the identification across records remains an inference; Schenk and Mönch cannot be chosen from regional context alone.",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein GA 20 U 1648",

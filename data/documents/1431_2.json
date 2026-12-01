@@ -1,6 +1,11 @@
 {
   "date": "1431",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "RI XI no. 8052a explicitly identifies its January 8 date as a printing error for June 8. This is the same authorization for Ulrich to negotiate with Kapler about Zvíkov as 1431-06-08_1.json and 1431-06-08_2.json; Rynešová prints the exact letter as no. 182 of Oldřich of Rožmberk’s correspondence: https://nlp.fi.muni.cz/projekty/ahisto/portal/book/350?lpage=124. The genuine June authorization is distinct from forged earlier Zvíkov letters.",
   "entries": [
     {
       "source": "RI XI,2 n. 8052a",

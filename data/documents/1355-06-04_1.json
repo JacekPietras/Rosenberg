@@ -4,6 +4,8 @@
     "to review",
     "Proposed: Franken"
   ],
+  "confidence": 0.9,
+  "research": "Both archival abstracts identify Johannes de Rosenberg as the resigning priest of Eichel. 1346-04-30.json identifies that priest as a Würzburg canon; 1328-03-26.json names a Würzburg canon Johannes as son of Eberhard, Vogt zu Dürn, in the Uissigheim and Sindolsheim transaction. The office and chronology support Franken, though this resignation does not state his parentage.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 14 Lade XIX Nr. 44 Libell #2",
@@ -47,7 +49,5 @@
     {
       "place": "wurzburg"
     }
-  ],
-  "research": "Both archival abstracts identify Johannes de Rosenberg as the resigning priest of Eichel. 1346-04-30.json identifies that priest as a Würzburg canon; 1328-03-26.json names a Würzburg canon Johannes as son of Eberhard, Vogt zu Dürn, in the Uissigheim and Sindolsheim transaction. The office and chronology support Franken, though this resignation does not state his parentage.",
-  "confidence": 0.9
+  ]
 }

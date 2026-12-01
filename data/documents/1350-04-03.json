@@ -1,7 +1,12 @@
 {
   "date": "1350-04-03",
   "place": "Würzburg",
-  "label": ["to review", "Proposed: Franken"],
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.85,
+  "research": "The Latin names Johann de Rosenberg among the executors appointed by Eberhard von Riedern, dean of Würzburg. The same dean and canon appear together in the cathedral context of 1353-10-31.json; 1346-08-31_1.json also names the Würzburg canon Johann. The identification with the Franken canon listed in ai_2026.json is plausible from the specific office and chronology, although this charter does not state his parentage.",
   "transcribed": true,
   "entries": [
     {
@@ -174,7 +179,5 @@
     {
       "place": "wurzburg"
     }
-  ],
-  "research": "The Latin names Johann de Rosenberg among the executors appointed by Eberhard von Riedern, dean of Würzburg. The same dean and canon appear together in the cathedral context of 1353-10-31.json; 1346-08-31_1.json also names the Würzburg canon Johann. The identification with the Franken canon listed in ai_2026.json is plausible from the specific office and chronology, although this charter does not state his parentage.",
-  "confidence": 0.85
+  ]
 }

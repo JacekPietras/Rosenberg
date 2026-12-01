@@ -4,6 +4,8 @@
     "to review",
     "Proposed: Rosenbach"
   ],
+  "confidence": 0.94,
+  "research": "The archive explicitly names Cuntz von Rosenbach and his Wertheim fiefs: a court at Rosenbach, property at Seckmauern, Wörth and a Breuberg castle fief. These specific connected holdings locate the court at the ancestral seat near Hainstadt of the distinct Breuberg Rosenbach house; compare the related Wertheim inventory 1408_5.json. The Breuberg territory includes Rosenbach and Seckmauern: https://www.leo-bw.de/en-GB/detail/-/Detail/details/DOKUMENT/labw_findmittel_07/labw-7-311091/Atlas%20totius%20dynastiae%20Breuberg%20in%20se%20continens%20territorium%20Neustadt%20centenam%20H%C3%B6chst%20centenam%20Kirchbrombach%20et%20centenam%20",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim R-US 1409 Januar 9",
@@ -33,7 +35,5 @@
     {
       "place": "rosenberg-town"
     }
-  ],
-  "confidence": 0.94,
-  "research": "The archive explicitly names Cuntz von Rosenbach and his Wertheim fiefs: a court at Rosenbach, property at Seckmauern, Wörth and a Breuberg castle fief. These specific connected holdings locate the court at the ancestral seat near Hainstadt of the distinct Breuberg Rosenbach house; compare the related Wertheim inventory 1408_5.json. The Breuberg territory includes Rosenbach and Seckmauern: https://www.leo-bw.de/en-GB/detail/-/Detail/details/DOKUMENT/labw_findmittel_07/labw-7-311091/Atlas%20totius%20dynastiae%20Breuberg%20in%20se%20continens%20territorium%20Neustadt%20centenam%20H%C3%B6chst%20centenam%20Kirchbrombach%20et%20centenam%20"
+  ]
 }

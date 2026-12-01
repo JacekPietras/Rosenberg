@@ -4,6 +4,8 @@
     "to review",
     "Proposed: Czechia"
   ],
+  "confidence": 0.96,
+  "research": "The brief regest names Ulrich von Rosenberg, Johann von Neuhaus and Ulrich Vavák von Neuhaus. The earlier, detailed 1421-09-22.json identifies the same Neuhaus inheritance and Ulrich as Vavák’s executor and a kinsman of the Neuhaus orphans; this identifies the South Bohemian Rožmberk context rather than a Franconian namesake. The Göttingen Academy describes the Neuhaus and Rosenberg houses as Wittigonian (https://adw-goe.de/digitale-bibliothek/hoefe-und-residenzen-im-spaetmittelalterlichen-reich/id/rf15_IV-3085).",
   "entries": [
     {
       "source": "RI XI Neubearb., 3 n. 49",
@@ -22,7 +24,5 @@
     {
       "person": "Ulrich von Rosenberg"
     }
-  ],
-  "research": "The brief regest names Ulrich von Rosenberg, Johann von Neuhaus and Ulrich Vavák von Neuhaus. The earlier, detailed 1421-09-22.json identifies the same Neuhaus inheritance and Ulrich as Vavák’s executor and a kinsman of the Neuhaus orphans; this identifies the South Bohemian Rožmberk context rather than a Franconian namesake. The Göttingen Academy describes the Neuhaus and Rosenberg houses as Wittigonian (https://adw-goe.de/digitale-bibliothek/hoefe-und-residenzen-im-spaetmittelalterlichen-reich/id/rf15_IV-3085).",
-  "confidence": 0.96
+  ]
 }

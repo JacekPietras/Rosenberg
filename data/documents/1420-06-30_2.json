@@ -1,7 +1,12 @@
 {
   "date": "1420-06-30",
   "place": "Im Felde bei Prag",
-  "label": ["to review", "Proposed: Czechia"],
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "The older abstract corresponds to the fuller regest 1420-06-30_1.json: both concern the Milevsko abbot’s men serving Ulrich at Tabor. The published correspondence identifies the recipient as Oldřich of Rožmberk: https://www.rbmonline.cz/portal/book/350?lpage=17; scholarly discussion identifies the campaign with Oldřich II: https://cms.flu.cas.cz/wp-content/uploads/2020/11/SMB_10_199-240-74d.pdf. These are accounts of the same letter.",
   "entries": [
     {
       "source": "RI XI,1 n. 4149",
@@ -17,7 +22,5 @@
     {
       "person": "Ulrich von Rosenberg"
     }
-  ],
-  "confidence": 0.99,
-  "research": "The older abstract corresponds to the fuller regest 1420-06-30_1.json: both concern the Milevsko abbot’s men serving Ulrich at Tabor. The published correspondence identifies the recipient as Oldřich of Rožmberk: https://www.rbmonline.cz/portal/book/350?lpage=17; scholarly discussion identifies the campaign with Oldřich II: https://cms.flu.cas.cz/wp-content/uploads/2020/11/SMB_10_199-240-74d.pdf. These are accounts of the same letter."
+  ]
 }

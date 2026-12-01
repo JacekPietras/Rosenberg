@@ -5,6 +5,8 @@
     "to review",
     "Proposed: Franken"
   ],
+  "confidence": 0.92,
+  "research": "Ruprecht acknowledges a debt to Conrad the younger including redemption of royal people pledged to his parents and wages for Lombardy, Nuremberg and Heidelberg. Fouquet identifies this exact 1409 debt (RP II 5704) as owed to a further member of the family of Arnold von Rosenberg, Amtmann at Lauda, and links the family to the Amberg and Heidelberg vicedom offices: https://www.historischekommission-muenchen.de/fileadmin/user_upload/dateien/abteilungen/Schriftenreihe/fouquet-2022-die-geliehene-zeit-eines-koenigs.pdf#page=154. Compare 1403-01-03.json and 1401-07-27.json for Arnold the elder’s office and Boxberg family kinship. The scholar’s identification supplies the connection absent from the short regest.",
   "entries": [
     {
       "source": "[Regg. Pfalzgrafen 2] n. 5704",
@@ -26,7 +28,5 @@
     {
       "place": "nuremberg"
     }
-  ],
-  "confidence": 0.92,
-  "research": "Ruprecht acknowledges a debt to Conrad the younger including redemption of royal people pledged to his parents and wages for Lombardy, Nuremberg and Heidelberg. Fouquet identifies this exact 1409 debt (RP II 5704) as owed to a further member of the family of Arnold von Rosenberg, Amtmann at Lauda, and links the family to the Amberg and Heidelberg vicedom offices: https://www.historischekommission-muenchen.de/fileadmin/user_upload/dateien/abteilungen/Schriftenreihe/fouquet-2022-die-geliehene-zeit-eines-koenigs.pdf#page=154. Compare 1403-01-03.json and 1401-07-27.json for Arnold the elder’s office and Boxberg family kinship. The scholar’s identification supplies the connection absent from the short regest."
+  ]
 }

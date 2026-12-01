@@ -1,7 +1,12 @@
 {
   "date": "1437-04-16",
   "place": "Prag (v Praze)",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "The modern RI regest concerns Ulrich’s proposed collection of royal tax from his hereditary and ecclesiastical subjects and Sigismund’s reminder of agreed procedures. AHISTO indexes the exact 16 April letter to Oldřich z Rožmberka: https://www.rbmonline.cz/portal/entity/g111180. 1437-04-16_1.json and 1437-04-16_3.json abbreviate the same letter.",
   "entries": [
     {
       "source": "RI XI Neubearb., 3 n. 207",

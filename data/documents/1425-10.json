@@ -1,6 +1,11 @@
 {
   "date": "1425-10",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "The edition reconstructs this lost assignment from Ulrich’s surviving-in-edition draft about the unpaid Breslau tax grant and dates it before October 1425, rather than precisely in October (https://dokumen.pub/regesten-kaiser-sigismunds-1410-1437-die-urkunden-und-briefe-aus-den-archiven-ve-bibliotheken-west-nord-ve-ostbhmens-9783205204022.html, no. 103). The Rosenberg research database identifies the same specific assignment as Oldřich z Rožmberka’s (https://www.rbmonline.cz/portal/entity/g111115). The exact original date and amount remain unknown.",
   "entries": [
     {
       "source": "RI XI Neubearb., 3 n. 103",

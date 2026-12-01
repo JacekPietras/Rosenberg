@@ -1,7 +1,12 @@
 {
   "date": "1431-06-08",
   "place": "Bamberg (w Bambercze)",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "The edition of Oldřich z Rožmberk’s correspondence reproduces this exact 8 June 1431 authorization to negotiate Klingenberg with Kunat Kapler (https://nlp.fi.muni.cz/projekty/ahisto/portal/book/350?lpage=124, no. 182); 1431-06-08_1.json and 1431-06-08_3.json abstract the same act. The scholar Přemysl Bar distinguishes this genuine authority from the earlier forged documents (https://cms.flu.cas.cz/wp-content/uploads/2018/06/SMB_14_69-113-24a.pdf#page=11).",
   "entries": [
     {
       "source": "RI XI Neubearb., 3 n. 139",

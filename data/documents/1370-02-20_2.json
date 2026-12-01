@@ -1,6 +1,11 @@
 {
   "date": "1370-02-20",
-  "label": ["to review", "Proposed: Franken"],
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.96,
+  "research": "The Bavarian archival abstract names Chunrat von Rosenberg, Vizedom at Amberg, in the protection order. 1368-05-12.json names the holder of this distinctive office and his wife Else von Seckendorf; 1350-02-11.json links Elisabeth von Seckendorf to Konrad son of Erhart von Rosenberg. This supports the Franconian identification. 1370-02-20_1.json transcribes and abstracts the same judgment, not independent evidence.",
   "entries": [
     {
       "source": "StAAm, Fürstentum Obere Pfalz, Kloster Kastl Urkunden 187",
@@ -28,7 +33,5 @@
     {
       "place": "unterbuchfeld"
     }
-  ],
-  "research": "The Bavarian archival abstract names Chunrat von Rosenberg, Vizedom at Amberg, in the protection order. 1368-05-12.json names the holder of this distinctive office and his wife Else von Seckendorf; 1350-02-11.json links Elisabeth von Seckendorf to Konrad son of Erhart von Rosenberg. This supports the Franconian identification. 1370-02-20_1.json transcribes and abstracts the same judgment, not independent evidence.",
-  "confidence": 0.96
+  ]
 }

@@ -1,7 +1,12 @@
 {
   "date": "1423-11-30",
   "place": "Stuhlweissenburg",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "The same letter appears in the more detailed modern edition as no. 79 (1423-11-30_1.json), which explicitly cross-references RI XI no. 5686 and cites scholarship on Oldřich II of Rožmberk (https://dokumen.pub/regesten-kaiser-sigismunds-1410-1437-die-urkunden-und-briefe-aus-den-archiven-ve-bibliotheken-west-nord-ve-ostbhmens-9783205204022.html). Its distinctive envoys, Prague diet and proposed Brno hearing establish that both entries describe the same correspondence with the South Bohemian lord.",
   "entries": [
     {
       "source": "RI XI,1 n. 5686",

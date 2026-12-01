@@ -1,7 +1,12 @@
 {
   "date": "1424-04-14",
   "place": "Gran",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.98,
+  "research": "RI XI no. 5836 is identified by the later edition as its no. 91, the same surviving letter as 1424-04-14_2.json, printed in Rynešová’s Listář a listinář Oldřicha z Rožmberka I no. 85. The latter edition discusses several interpretations of the misfortune, so the exact event remains uncertain; the addressed Rožmberk is identified by the specific letter, not merely by its Bohemian setting. https://dokumen.pub/regesten-kaiser-sigismunds-1410-1437-die-urkunden-und-briefe-aus-den-archiven-ve-bibliotheken-west-nord-ve-ostbhmens-9783205204022.html",
   "entries": [
     {
       "source": "RI XI,1 n. 5836",

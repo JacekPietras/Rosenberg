@@ -1,6 +1,11 @@
 {
   "date": "1448-10-29",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.96,
+  "research": "Wertheim G-Rep. 2a Ochsenfurt 5 describes Georg von Rosenberg’s former half of Eubigheim Castle transferred to Bernhard von Ehenheim. The earlier fief 1443-05-06.json explicitly states Georg purchased the same half from Anselm von Rosenberg; 1429-07-14.json shows Anselm holding it. Together with the contemporary documented Anselm and Boxberg surety group, these distinctive holdings support Franken.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 2a Ochsenfurt, Ehenheim gen. von 5",

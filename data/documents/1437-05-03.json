@@ -1,7 +1,12 @@
 {
   "date": "1437-05-03",
   "place": "Prag (v Prazie)",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "The letter asks Ulrich to treat the people of Milevsko monastery, now under his authority, well. AHISTO identifies this exact 3 May request as addressed to Oldřich of Rožmberk: https://www.rbmonline.cz/portal/entity/g111177. This supports Czechia using the specific lordship and correspondence.",
   "entries": [
     {
       "source": "RI XI Neubearb., 3 n. 210",

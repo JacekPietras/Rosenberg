@@ -4,6 +4,8 @@
     "to review",
     "Proposed: Helmstatt"
   ],
+  "confidence": 0.99,
+  "research": "The archive abstract explicitly calls the principal seller Peter von Helmstatt genannt von Rosenberg and names his brother Raban; the property is their own claim. Kunz Münch genannt von Rosenberg seals for Raban, representing the distinct Mönch family rather than the principal transaction. Compare 1379-11-28.json, which names Peter and Kunz separately and identifies their mothers as sisters.",
   "entries": [
     {
       "source": "Staatsarchiv Ludwigsburg B 503 I U 853",
@@ -42,7 +44,5 @@
     {
       "place": "schoental-monastery"
     }
-  ],
-  "confidence": 0.99,
-  "research": "The archive abstract explicitly calls the principal seller Peter von Helmstatt genannt von Rosenberg and names his brother Raban; the property is their own claim. Kunz Münch genannt von Rosenberg seals for Raban, representing the distinct Mönch family rather than the principal transaction. Compare 1379-11-28.json, which names Peter and Kunz separately and identifies their mothers as sisters."
+  ]
 }

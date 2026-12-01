@@ -4,6 +4,8 @@
     "to review",
     "Proposed: Czechia"
   ],
+  "confidence": 0.93,
+  "research": "The Latin charter names Heinrich de Rosenberch as witness to the Prueschinken brothers’ gift to Hohenfurt, alongside Wernhard and Heinrich von Schaumberg and their sons. In 1281-11-12_1.json Heinrich son of Woko of Rosenberg makes a gift to the same monastery with the same Schaumberg family among the witnesses. The matching institution, chronology and distinctive associates support identifying this witness with the South Bohemian family; a namesake remains possible.",
   "transcribed": true,
   "entries": [
     {
@@ -45,7 +47,5 @@
     {
       "person": "Heinrich von Rosenberg"
     }
-  ],
-  "research": "The Latin charter names Heinrich de Rosenberch as witness to the Prueschinken brothers’ gift to Hohenfurt, alongside Wernhard and Heinrich von Schaumberg and their sons. In 1281-11-12_1.json Heinrich son of Woko of Rosenberg makes a gift to the same monastery with the same Schaumberg family among the witnesses. The matching institution, chronology and distinctive associates support identifying this witness with the South Bohemian family; a namesake remains possible.",
-  "confidence": 0.93
+  ]
 }

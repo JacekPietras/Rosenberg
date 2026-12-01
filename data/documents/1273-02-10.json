@@ -4,6 +4,8 @@
     "to review",
     "Proposed: Rosenbach"
   ],
+  "confidence": 0.93,
+  "research": "The archival abstract identifies Markward von Rosenbach as seller, with Breuberg and Frankenstein as sealers and property in the Breuberg region. Local historical research identifies this very transaction with the Rosenbach family: https://www.hgv-luetzelbach.de/wp/luetzelbach/. 1272_2.json and 1272-99-99.json likely name the same Markward as a witness with the same associates.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim R-US 1273 Februar 10",
@@ -30,7 +32,5 @@
     {
       "place": "rosenberg-town"
     }
-  ],
-  "research": "The archival abstract identifies Markward von Rosenbach as seller, with Breuberg and Frankenstein as sealers and property in the Breuberg region. Local historical research identifies this very transaction with the Rosenbach family: https://www.hgv-luetzelbach.de/wp/luetzelbach/. 1272_2.json and 1272-99-99.json likely name the same Markward as a witness with the same associates.",
-  "confidence": 0.93
+  ]
 }

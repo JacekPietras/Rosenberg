@@ -4,6 +4,8 @@
     "to review",
     "Proposed: Franken"
   ],
+  "confidence": 0.88,
+  "research": "The archival abstract names Fritz von Uissigheim and his wife Patrissa leasing a vineyard. The same couple, Petrisa and Fritz, appear with Kraft in the same-day Bronnbach charter 1324-06-28_1.json; 1322-12-28.json identifies Friedrich and Kraft as brothers and sons of Eberhard von Uissigheim, Vizedom of Aschaffenburg. Their connection to the Uissigheim house associated with the Franconian Rosenbergs supports Franken, although identification across the records is inferential.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim R-US 1324 Juni 28",
@@ -34,7 +36,5 @@
     {
       "place": "uissigheim"
     }
-  ],
-  "research": "The archival abstract names Fritz von Uissigheim and his wife Patrissa leasing a vineyard. The same couple, Petrisa and Fritz, appear with Kraft in the same-day Bronnbach charter 1324-06-28_1.json; 1322-12-28.json identifies Friedrich and Kraft as brothers and sons of Eberhard von Uissigheim, Vizedom of Aschaffenburg. Their connection to the Uissigheim house associated with the Franconian Rosenbergs supports Franken, although identification across the records is inferential.",
-  "confidence": 0.88
+  ]
 }

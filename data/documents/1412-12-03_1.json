@@ -4,6 +4,8 @@
     "to review",
     "Proposed: Franken"
   ],
+  "confidence": 0.93,
+  "research": "The archival abstract names Hans von Rosemberg as Nürnberg Schultheiß, as do the other 1412 court charters 1412-07-18.json, 1412-12-03_1.json and 1412-12-10.json. Bidermann [1751], table CCCCIII (data/books/bidermann_1751.json), explicitly places Hans von und zu Rosenberg, Reichsschultheiß at Nürnberg, in the Franconian family; the unusual office and period support identifying him with this issuer. His genealogy is late and contains questionable traditional material, so it is not independent contemporary proof. 1413-01-18.json refers directly to the Haller dispute in 1412-12-10.json. The Regesta Boica record 1412-08-17.json names the same official and his wife Elisabeth, while Bidermann names Helena Langmantel as his wife; this discrepancy might reflect different marriages or an error and reduces confidence without disproving the family attribution. Searches for name variants, the Stain pledge and Pappenheim associates did not independently establish his descent.",
   "entries": [
     {
       "source": "74",
@@ -48,7 +50,5 @@
     {
       "place": "nuremberg"
     }
-  ],
-  "research": "The archival abstract names Hans von Rosemberg as Nürnberg Schultheiß, as do the other 1412 court charters 1412-07-18.json, 1412-12-03_1.json and 1412-12-10.json. Bidermann [1751], table CCCCIII (data/books/bidermann_1751.json), explicitly places Hans von und zu Rosenberg, Reichsschultheiß at Nürnberg, in the Franconian family; the unusual office and period support identifying him with this issuer. His genealogy is late and contains questionable traditional material, so it is not independent contemporary proof. 1413-01-18.json refers directly to the Haller dispute in 1412-12-10.json. The Regesta Boica record 1412-08-17.json names the same official and his wife Elisabeth, while Bidermann names Helena Langmantel as his wife; this discrepancy might reflect different marriages or an error and reduces confidence without disproving the family attribution. Searches for name variants, the Stain pledge and Pappenheim associates did not independently establish his descent.",
-  "confidence": 0.93
+  ]
 }

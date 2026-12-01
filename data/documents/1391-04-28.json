@@ -4,6 +4,8 @@
     "to review",
     "Proposed: Mönch"
   ],
+  "confidence": 0.99,
+  "research": "The archival abstract explicitly calls the buyer Kunz Munch genannt von Rosenberg and Vogt zu Steinsberg. This byname and office distinguish the Mönch family from the Palatine Vizedom Konrad of the Franconian Boxberg family (1391-05-25.json).",
   "entries": [
     {
       "source": "Staatsarchiv Ludwigsburg B 342 U 405",
@@ -37,7 +39,5 @@
     {
       "place": "rosenberg-town"
     }
-  ],
-  "confidence": 0.99,
-  "research": "The archival abstract explicitly calls the buyer Kunz Munch genannt von Rosenberg and Vogt zu Steinsberg. This byname and office distinguish the Mönch family from the Palatine Vizedom Konrad of the Franconian Boxberg family (1391-05-25.json)."
+  ]
 }

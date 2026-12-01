@@ -1,7 +1,12 @@
 {
   "date": "1431-06-08",
   "place": "Bamberg",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "This is the same 8 June 1431 RI XI no. 8611 authorization to negotiate Klingenberg as 1431-06-08_1.json and 1431-06-08_2.json. The correspondence edition identifies its recipient directly as Oldřich z Rožmberka (https://nlp.fi.muni.cz/projekty/ahisto/portal/book/350?lpage=124, no. 182); the genuine authorization is distinct from the forged earlier claims.",
   "entries": [
     {
       "source": "RI XI,2 n. 8611",

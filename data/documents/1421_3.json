@@ -1,6 +1,11 @@
 {
   "date": "1421",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.85,
+  "research": "This is a mixed archival volume, not a single 1421 charter: its abstract describes Zaisolf von Rosenberg’s 1503 tax agreement with Johann von Hohenlohe and 1507 pledge of the Hohenlohe share of Münster. The 1501 record 1501_13.json names Zaisolf with Erasmus and Friedrich von Rosenberg in Hohenlohe negotiations; the Fries register identifies a Zaisolf as holder of Haltenbergstetten in 1520 and notes Münster in the margin (https://www.historisches-unterfranken.uni-wuerzburg.de/fries/fries-results.php?eintrag=3267). The unusual name, Hohenlohe transactions and estate context together favor the Franken family, while the abstract does not itself prove identity with the 1520 man.",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein Ni 10 Bd 10",

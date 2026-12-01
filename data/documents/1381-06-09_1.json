@@ -4,6 +4,8 @@
     "to review",
     "Proposed: Czechia"
   ],
+  "confidence": 0.99,
+  "research": "The Třeboň archive regest explicitly names Petr, Oldřich, Jan and Jindřich z Rožmberka together with Jindřich z Hradce in an Austrian conflict. The names and the related 1381-03-28_3.json identify the South Bohemian Rožmberks.",
   "entries": [
     {
       "source": "Státní oblastní archiv v Třeboni, 43",
@@ -20,7 +22,5 @@
         }
       ]
     }
-  ],
-  "research": "The Třeboň archive regest explicitly names Petr, Oldřich, Jan and Jindřich z Rožmberka together with Jindřich z Hradce in an Austrian conflict. The names and the related 1381-03-28_3.json identify the South Bohemian Rožmberks.",
-  "confidence": 0.99
+  ]
 }

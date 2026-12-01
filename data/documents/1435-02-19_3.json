@@ -1,7 +1,12 @@
 {
   "date": "1435-02-19",
   "place": "Pressburg",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "This is the same RI no. 11062 as 1435-02-19_1.json and the fuller modern regest 1435-02-19_2.json. AHISTO indexes the 19 February letter about losses and promised aid as addressed to Oldřich z Rožmberka: https://nlp.fi.muni.cz/projekty/ahisto/portal/search.php?regOsobaA=rbm%3Ap111401&type=regest.",
   "entries": [
     {
       "source": "RI XI,2 n. 11062",

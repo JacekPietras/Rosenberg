@@ -5,6 +5,8 @@
     "to review",
     "Proposed: Czechia"
   ],
+  "confidence": 0.99,
+  "research": "The regest names Ulrich, Johann and Heinrich von Rosenberg with Heinrich von Neuhaus, extending peace with Duke Albrecht, and places the act at Krumau. The same group and duke conclude the earlier truce in 1380-10-25.json; the specific company and Rožmberk seat identify the Bohemian family rather than similarly named Franconian men.",
   "entries": [
     {
       "source": "[RIplus] Regg. Wenzel, Reichssachen n. 561",
@@ -26,7 +28,5 @@
     {
       "person": "Ulrich von Rosenberg"
     }
-  ],
-  "research": "The regest names Ulrich, Johann and Heinrich von Rosenberg with Heinrich von Neuhaus, extending peace with Duke Albrecht, and places the act at Krumau. The same group and duke conclude the earlier truce in 1380-10-25.json; the specific company and Rožmberk seat identify the Bohemian family rather than similarly named Franconian men.",
-  "confidence": 0.99
+  ]
 }

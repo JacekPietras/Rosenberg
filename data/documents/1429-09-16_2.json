@@ -1,7 +1,12 @@
 {
   "date": "1429-09-16",
   "place": "Wien [sic!]",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "RI XI no. 7430 and modern edition no. 243 refer to the same purported letter to Ulrich about the Zvíkov castle exchange. The modern edition identifies it as a forgery linked with other texts created for the South Bohemian Oldřich of Rožmberk; the purported original is lost and the text survives through copies. It corrects the older RI date of 16 September to 17 September. Its narrative of possession should not be treated as established fact. Compare 1429-09-12_2.json: https://dokumen.pub/regesten-kaiser-sigismunds-1410-1437-die-urkunden-und-briefe-aus-den-archiven-ve-bibliotheken-west-nord-ve-ostbhmens-9783205204022.html",
   "entries": [
     {
       "source": "RI XI,2 n. 7430",

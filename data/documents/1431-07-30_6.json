@@ -1,7 +1,12 @@
 {
   "date": "1431-07-30",
   "place": "Nürnberg (w Normbercze)",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "Sigismund asks Ulrich to aid the Brandenburg margrave and break any truce with the enemy. The edition of Oldřich’s correspondence identifies and prints this exact letter to Oldřich z Rožmberka, citing RI no. 8770: https://www.rbmonline.cz/portal/book/350?lpage=125. 1431-07-30_1.json is the abbreviated regest.",
   "entries": [
     {
       "source": "RI XI Neubearb., 3 n. 144",

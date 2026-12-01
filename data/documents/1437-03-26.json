@@ -1,7 +1,12 @@
 {
   "date": "1437-03-26",
   "place": "Prag (w Praze)",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.9,
+  "research": "The act transfers Hradiště and Sezimovo Ústí to Tabor without naming a Rosenberg. The modern edition connects this exact purchase to the crown’s 23 March pledge of Lomnitz to the dispossessed Johann the Younger of Ústí as compensation, and says Johann’s claim could not be fulfilled because Ulrich von Rosenberg refused to surrender Lomnitz (https://dokumen.pub/regesten-kaiser-sigismunds-1410-1437-die-urkunden-und-briefe-aus-den-archiven-ve-bibliotheken-west-nord-ve-ostbhmens-9783205204022.html, no. 204). A study likewise connects the Tabor grant, the compensation and Oldřich II’s prior possession (https://www.academia.edu/38925445/Zikmund_Lucembursk%C3%BD_a_Hradi%C5%A1t%C4%9B_hory_T%C3%A1bor_Sigismund_of_Luxembourg_and_Hradi%C5%A1t%C4%9B_on_the_Tabor_Hill). The direct compensation transaction affected the Bohemian family’s established estate interest; that connection is external to the charter’s abstract.",
   "entries": [
     {
       "source": "RI XI Neubearb., 3 n. 204",

@@ -1,7 +1,12 @@
 {
   "date": "1425-10-28",
   "place": "im Feld bei Drásov (polem podle -Drassowa)",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "This detailed abstract is the same letter as 1425-10-28_1.json: same date, addressee and no-truce instruction. The edition explicitly cross-references RI XI no. 6449 and ties the letter to Ulrich’s draft about his Breslau grant (https://dokumen.pub/regesten-kaiser-sigismunds-1410-1437-die-urkunden-und-briefe-aus-den-archiven-ve-bibliotheken-west-nord-ve-ostbhmens-9783205204022.html, no. 108); https://www.rbmonline.cz/portal/entity/g111115 identifies that matter with Oldřich z Rožmberka. The specific correspondence identifies the Bohemian house.",
   "entries": [
     {
       "source": "RI XI Neubearb., 3 n. 108",
