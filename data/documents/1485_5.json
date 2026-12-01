@@ -1,6 +1,8 @@
 {
   "date": "1485-1771",
-  "label": "to review",
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.96,
+  "research": "This composite file includes Theinfeld tithe grants to the barons von Rosenbach zu Thundorf. The Thundorf local history identifies the 1676 purchasers as the family of Johann Hartmann von Rosenbach, bishop of Würzburg 1673–1675: https://www.schweinfurter-oberland.de/wp-content/uploads/2019/12/olk-52_web.pdf#page=12 . That distinctive office identifies the family treated under Rosenbach in ai_2026.json. The file also contains earlier and other parties’ material; its dates do not mean the barons possessed the tithe throughout.",
   "entries": [
     {
       "source": "StAWü, G-Akten 6348",

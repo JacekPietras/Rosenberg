@@ -1,6 +1,8 @@
 {
   "date": "1480-07-01",
-  "label": "to review",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.96,
+  "research": "The archive abstract names Walpurg von Rosenberg and husband Georg von Hardheim in the Betzwiesen sale. Its accompanying surety instrument 1480-07-08.json identifies Jörg and Michael von Rosenberg, cousins, as kinsmen of the couple; 1477-08-13_2.json identifies the same contemporary pair and their stated cousinship in the Boxberg and Schüpf settlement. This specific shared relationship supports the Franconian identification, while the match between the two pairs remains an inference.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 5 Lade IX B Nr. 14",

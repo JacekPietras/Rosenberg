@@ -1,7 +1,9 @@
 {
   "date": "1487-01-10",
   "place": "Speyer",
-  "label": "to review",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.96,
+  "research": "The imperial abstract orders ecclesiastical proceedings against the Rosenbergs and their helpers for attacks on Bishop Rudolf II's Würzburg see and cites earlier mandates. The same dispute, opponents and imperial measures appear weeks earlier in 1486-11-27_7.json and 1486-11-27_8.json, which name Georg, Arnold and Friedrich, the Boxberg-associated family in 1479_1.json. The identification is an inference from the dated proceedings; this short regest does not name the individuals.",
   "entries": [
     {
       "source": "[RI XIII] H. 10 n. 536",

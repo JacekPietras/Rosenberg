@@ -1,7 +1,9 @@
 {
   "date": "1479-02-27",
   "place": "Graz",
-  "label": "to review",
+  "label": ["to review", "Proposed: Czechia"],
+  "confidence": 0.96,
+  "research": "The imperial regest summons an unnamed von Rosenberg alongside the von Schwamberg and other Bohemians to Linz over claims for payments. An Upper Austrian historical study specifies that Wok von Rosenberg and Grand Prior Johann von Schwamberg attended a Linz conference at the beginning of 1479: https://www.ooegeschichte.at/media/migrated/bibliografiedb/jbmusver_1886_044_0003-0045.pdf#page=35. The timing, place, partners and topic identify the Bohemian house with high confidence, although the regest itself does not give the first name.",
   "entries": [
     {
       "source": "[RI XIII] H. 26 n. 725",
