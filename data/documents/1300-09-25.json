@@ -1,11 +1,7 @@
 {
   "date": "1300-09-25",
-  "label": [
-    "to review",
-    "Proposed: Czechia"
-  ],
+  "label": "Czechia",
   "confidence": 0.98,
-  "research": "The charter identifies Hedwig von Schaunberg as mother of Heinrich von Rosenberg and records his consent to her sale. The historical exhibition identifies Hedwig as wife of Vok I von Rosenberg: https://www.ooegeschichte.at/ausstellungen/die-herren-von-rosenberg/vernunftehen. Their relationship and chronology distinguish the South Bohemian family from Austrian namesakes.",
   "transcribed": true,
   "entries": [
     {
@@ -17,13 +13,13 @@
   ],
   "mention": [
     {
+      "person": "Hedwig von Rosenberg"
+    },
+    {
+      "person": "Hedwig von Schaunberg"
+    },
+    {
       "person": "Heinrich von Rosenberg"
-    },
-    {
-      "place": "rosenberg-town"
-    },
-    {
-      "place": "schaunberg"
     }
   ]
 }

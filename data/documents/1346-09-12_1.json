@@ -1,11 +1,7 @@
 {
   "date": "1346-09-12",
-  "label": [
-    "to review",
-    "Proposed: Czechia"
-  ],
+  "label": "Czechia",
   "confidence": 0.96,
-  "research": "The appended contemporary report explicitly names a knight, the lord of Rosenberg in Bohemia, among those reportedly killed at Crécy. This identifies the South Bohemian house; the report’s casualty claim is its own statement and need not establish the individual’s identity or actual death.",
   "transcribed": true,
   "entries": [
     {
@@ -15,10 +11,12 @@
       "english": "Sir John von Schönfeld writes to Bishop Gottfried of Passau about the battle of Crécy, in which he took part, enclosing a report of the battle. The letter was written at Bruges on 12 September 1346. To his venerable father in Christ and most beloved lord, Lord Gottfried, by God's grace bishop of Passau, John von Schönfeld, knight, sends the reverence due with humble greetings. I inform your gracious lordship by this letter that I am now in the town of Bruges and came from France wounded on the right side of my face; moreover, an arrow nearly a finger's length is still lodged in my head, but I hope by God's grace to be healed well. Know that I was with the most illustrious King of England in the battle that he fought in France against the king of France, near a day's journey from Saint George, by a town called Crécy. By God's grace the king of England won victory and triumph in that battle, destroying his enemies with a powerful hand. In that battle the king of England killed the adversaries who had come there to fight with the king of France, namely: the elder king of Bohemia, the king of Majorca, the count of Albon, brother of the king of France and legitimate on both his father's and his mother's side, the count of Flanders, two bishops, thirteen counts, and 1,500 among barons, knights, and nobles, and many others. The king of England lost only one knight in that battle. I shall send you the names of the dead on a slip enclosed with this letter. May the Most High preserve your reverend person in prosperity and honor. Written in Bruges, in the diocese of Tournai in Flanders, on 12 September. In the year of the Lord 1346, indiction 14, in the fifth year of the pontificate of Pope Clement VI, on 26 August, there was an immense battle between the two kings, England and France, in which that illustrious king of England by God's grace won victory and triumph. The battle was in France near a town called Crécy, five miles from Montreuil in Ponthieu. These were the princes killed in the French king's army by the king of England, while the king of England lost only one knight in his army: the elder king of Bohemia; the king of Majorca; the duke of Lorraine; the count of Albon, the legitimate brother of the king of France; the count of Flanders; the count of Namur; the lord of Rosenberg in Bohemia, a knight; the count of Artois; the count of Blois; the archbishop of Chalon in Burgundy; the bishop of Noyon, called Nordmann; the count of Salm; the count of Tancarville; the count of Montbéliard; the count of Grandpré; the grand prior of France, with 2,000 horsemen; the abbot of Corbie, with 500 horsemen; the viscount of Thouars; the lord of Morceaux; Lord James de Bourbon; the lord of Caen; the lord of Tzenaud; and many other nobles and commoners, too numerous to count, from the army and auxiliaries of the king of France, who barely escaped alive. The battle lasted from vespers on the Saturday after Bartholomew's day until the following day at the ninth hour. Copied from a fourteenth-century copy in manuscript Salzburg 416, folio 75, in Vienna. — Regesta Imperii, Reichssachen no. 443. The appended report was printed in Pez, Scriptores I, 967; a small excerpt in Wurdtwein, Nova subsidia III, 237.",
       "img": [
         {
-          "src": "https://images.monasterium.net/img/collections/DeuKoenigeKaiser/00000830.png"
+          "src": "https://images.monasterium.net/img/collections/DeuKoenigeKaiser/00000830.png",
+          "deleted": true
         },
         {
-          "src": "https://images.monasterium.net/img/collections/DeuKoenigeKaiser/00000831.png"
+          "src": "https://images.monasterium.net/img/collections/DeuKoenigeKaiser/00000831.png",
+          "deleted": true
         }
       ]
     }
