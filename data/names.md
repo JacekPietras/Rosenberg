@@ -135,7 +135,7 @@ Veit
 Viktor
 Walter, Wolter
 Weigrecht
-Wenceslaus, Wenzel
+Wenceslaus, Venceslaus, Václav, Waczlaw, Watzlaus, Wenzel, Wenzeslaus, Wenzezlaus
 Werenher
 Wernher, Werner
 Wernlein, Wirdlin
