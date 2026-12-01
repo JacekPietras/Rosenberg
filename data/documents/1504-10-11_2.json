@@ -1,7 +1,10 @@
 {
   "date": "1504-10-11",
   "place": "Landshut",
-  "label": ["to review", "Proposed: Franken"],
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "confidence": 0.9,
   "research": "Document statement (RI XIV,4,2 n. 21595, the Landshut captains, governors and councillors of Herzöge Ottheinrich and Philipp to Ritter Jörg Wispeck): 'Ritter Jörg von Rosenberg berichtete aus Wasserburg' on the King's and Herzog Albrecht's movements around Rosenheim and Wasserburg (29-30 Sep 1504) — Rosenberg is named explicitly as a Ritter reporting from Wasserburg for the Landshut party in the Landshut War of Succession. Identification (inference): the same Palatine captain Georg/Jörg von Rosenberg who issued the Fehdeansage of 3-5 May 1504 with Wispeck (data/documents/1504-05-03.json, data/documents/1504-05-05.json), commanded at Landau (data/documents/1504-07-08.json), and attacked Rosenheim from Wasserburg on 8 Oct 1504 (data/documents/1504-10-11_1.json). The 'Ritter' style matches data/documents/1502-06-05.json (GLA Karlsruhe 69 von Helmstatt U 599): 'Ritter Jörg von Rosenberg zu Boxberg' — Boxberg is the core Franken seat (ai_2026.json, Boxberg [1381-1561]). Kilian Leib (data/documents/1504-04.json) calls him 'bellator famosus Georg von Rosenberg', one of the 'Franken und goldene Ritter' around Truchseß von Baldersheim, Velberg and Castel — a direct contemporary statement that he was Franconian. GLA Karlsruhe 67 Nr. 1662 (13 Aug 1477, https://www.archivportal-d.de/item/FNWZGQZHDABRDP55TSB67XBJ7DC7LXSB) documents Georg (Jörg) von Rosenberg holding a quarter of Boxberg and a share of Unterschüpf; https://de.wikipedia.org/wiki/Georg_Wisbeck names him (co-)supreme commander of the Palatine forces, after whose death Wisbeck resumed command; the imperial ban against him followed on 12 Oct 1504 (data/documents/1504-10-12.json, already labeled Franken); https://talhoffer.wordpress.com/2011/12/20/1478-a-knightly-duel/ describes Georg of Schüpf and Boxberg attested 1480-1504. Competing attributions: no Georg/Jörg in the South Bohemian Rožmberk family (Czechia) around 1504; the Schenk family used 'Schenk von Roßberg' forms and served Würzburg, not the Bavarian dukes. Confidence 0.9: convergent evidence; residue only because the war records never add the 'zu Boxberg' predicate.",
   "entries": [

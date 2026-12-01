@@ -1,7 +1,10 @@
 {
   "date": "1504-08-21",
   "place": "Speyer",
-  "label": ["to review", "Proposed: Franken"],
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "confidence": 0.95,
   "research": "Document statement (RI XIV,4,2 n. 21363, Basellius's continuation of Nauclerus): Bischof Ludwig von Helmstatt of Speyer died and 'Philippus de Rosenberg (Philipp von Rosenberg), Kantor des Domkapitels (von Speyer)' succeeded him by election, governing about nine years and transferring the Odenheim collegiate chapter to Bruchsal. Identification: Philipp I. von Rosenberg, Prince-Bishop of Speyer 1504-1513. The Neue Deutsche Biographie (Hans Ammerich, NDB 20 (2001), https://www.deutsche-biographie.de/gnd119809060.html) gives: son of Erasmus von Rosenberg (Amtmann zu Uffenheim in Ansbach service, founder of the Uttenhofen line) and Margarete von Helmstatt; nephew of his predecessor Bischof Ludwig von Helmstatt; Domherr in Speyer from 1480, Domkantor 1495 (matching the document's 'Kantor des Domkapitels'), elected bishop 6 Sep 1504, died 4 Feb 1513 (matching 'ca 9 Jahre'). https://de.wikipedia.org/wiki/Philipp_von_Rosenberg and https://en.wikipedia.org/wiki/Philip_I_of_Rosenberg confirm he 'entstammte dem fränkischen Adelsgeschlecht von Rosenberg', Ritterkanton Odenwald. This is the Franken family of ai_2026.json, which lists 'Philipp von Rosenberg, Bischof zu Speyer [1479-1513]' under Erasmus von Rosenberg, Amtmann zu Uffenheim. Project corroboration: document_label_ranges lists Philipp von Rosenberg across many Franken-labeled records [1485-1513], including data/documents/1504-11-09.json and 1504-11-10.json (his papal confirmation of 8 Nov 1504). Competing attributions: none credible — no other Rosenberg house produced a bishop of Speyer. Note: the chronicle dates Ludwig's death '12. Kalend. Septembres' (21 Aug) while NDB gives 24 Aug 1504; immaterial to the classification. Confidence 0.95: unambiguous, independently corroborated identification.",
   "entries": [

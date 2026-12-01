@@ -1,7 +1,10 @@
 {
   "date": "1504-08-15",
   "place": "Offenburg",
-  "label": ["to review", "Proposed: Franken"],
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "confidence": 0.9,
   "research": "Document statement (RI XIV,4,1 n. 19065, King Maximilian to Pfalzgraf Alexander): the King contrasts a negotiated settlement with what 'Georg Weispeckh (Wispeck), Georg von Rosenberg oder Heinrich Cammerschreiber mit dem Schwert in der Hand' could force from him and Herzog Albrecht — Rosenberg is named among the principal war leaders of the Palatine/Landshut party in the Landshut War of Succession. Identification (inference): the same Georg/Jörg von Rosenberg who issued the Fehdeansage of 3-5 May 1504 with Wispeck (data/documents/1504-05-03.json, data/documents/1504-05-05.json), commanded at Landau (data/documents/1504-07-08.json) and was later named with Wispeck continuing the war as guardian of Ruprecht's children (data/documents/1504-10-05.json, data/documents/1504-10-08.json). Kilian Leib (data/documents/1504-04.json) calls him 'bellator famosus Georg von Rosenberg', one of the 'Franken und goldene Ritter' around Truchseß von Baldersheim, Velberg and Castel — a direct contemporary statement that he was Franconian. Franken tie: data/documents/1502-06-05.json (GLA Karlsruhe 69 von Helmstatt U 599) records 'Ritter Jörg von Rosenberg zu Boxberg'; Boxberg is the core Franken seat (ai_2026.json, Boxberg [1381-1561]); GLA Karlsruhe 67 Nr. 1662 (13 Aug 1477, https://www.archivportal-d.de/item/FNWZGQZHDABRDP55TSB67XBJ7DC7LXSB) documents Georg (Jörg) von Rosenberg holding a quarter of Boxberg and a share of Unterschüpf; https://de.wikipedia.org/wiki/Georg_Wisbeck names him (co-)supreme commander of the Palatine forces, after whose death Wisbeck resumed command; https://talhoffer.wordpress.com/2011/12/20/1478-a-knightly-duel/ describes Georg of Schüpf and Boxberg attested 1480-1504. Competing attributions: no Georg/Jörg in the South Bohemian Rožmberk family (Czechia) around 1504; the Schenk family used 'Schenk von Roßberg' forms and served Würzburg, not the Bavarian dukes. Confidence 0.9: convergent evidence; residue only because the war records never add the 'zu Boxberg' predicate.",
   "entries": [
