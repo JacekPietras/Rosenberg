@@ -1,6 +1,11 @@
 {
   "date": "1376-04-28",
-  "label": "Franken",
+  "label": [
+    "Franken",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "The regest identifies Elisabeth as the sister and heir of Count Leopold von Hals and records the sale to her uncles, the landgraves of Leuchtenberg. The Bavarian archival abstract of the same transaction, 1376-04-28_2.json, identifies her husband Johann von Rosenberg and calls Peter her brother; the Krummau charter book calls Peter her brother-in-law. The 1370-07-14.json marriage-property regest names Johann and Elisabeth von Hals and Wildenstein; the historical study of Hals explicitly identifies her husband as a Bohemian nobleman: https://www.geschichte-bayerns.de/files/repo/kblg/hab-ai/kblg.hab.ai.45/HAB-AI-45_Jungmann-Stadler_1992.pdf#page=67. The published Krummau charter book independently lists this same 1376 transaction and names Johann and Peter: https://www.rbmonline.cz/portal/book/436?lpage=60. Together these identify Elisabeth as the wife of Johann I of the South Bohemian Rožmberks, rather than a member of the Franconian house. The original Franken label conflicts with the proposed Czechia classification and is retained for review. The rose on the seals is corroborative, not independently decisive.",
   "entries": [
     {
       "source": "HStA München, Grafschaft Hals, 1376 IV 28",
