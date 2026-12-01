@@ -1,6 +1,9 @@
 {
   "date": "1535-10-04",
-  "label": ["to review", "Proposed: Franken"],
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "confidence": 0.98,
   "research": "The 1535 archival regest transcribes the arbitrators’ 18 June 1534 award concerning Üttingen and Dainbach tithes. The actual preceding award, 1534-06-18.json, identifies this same arbitrator Georg von Rosenberg explicitly as zu Schweigern and names the same Bastian Geier and the Truchsess parties. Schweigern is a documented Franken seat (data/books/ai_2026.json), so the identity rests on the identical award, not the regional proximity alone.",
   "entries": [

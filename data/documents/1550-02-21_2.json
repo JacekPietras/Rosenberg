@@ -1,6 +1,9 @@
 {
   "date": "1550-02-21",
-  "label": ["to review", "Proposed: Franken"],
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "confidence": 0.97,
   "research": "The abstract explicitly refers to prior Wertheim fief letters nos. 1 and 5, except the Buch farm. These are 1428-08-23.json (G-Rep. 2a Rosenberg A 1), concerning Schweigern and Schüpf rights, and 1497-10-21.json (A 5), concerning Buch. Their distinctive fiefs are associated with the Franconian Rosenbergs in data/books/ai_2026.json; the internal references connect this 1550 acknowledgment directly with them. The 1550-02-21_1.json companion concerns Albrecht’s pledge of Buch am Ahorn.",
   "entries": [
