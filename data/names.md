@@ -76,7 +76,7 @@ Hoyer
 Jakob, Jacob, Jacobus, James, Jeckel
 Joachim
 Joseph, Ioseph, Josef, Joseff, Josephus
-Jost, Jaus, Jauss, Jauß, Jobst, Jodocus, Jodok, Jodokus, Joos, Jooß, Jos, Joß, Jous, Jošt, Judocus
+Jost, Idonis, Jaus, Jauss, Jauß, Jobst, Jodocus, Jodok, Jodokus, Joos, Jooß, Jos, Joß, Jous, Jošt, Judocus
 Julius
 Karl, Carl
 Kilian
@@ -186,7 +186,7 @@ Lambert, Lambertus, Lambrecht, Lampert, Lamprecht, Landebert
 Magdalena
 Margaretha, Greta, Grete, Grethe, Margareta, Margarete, Margarethe, Margarethå, Margarita, Margeth, Margett, Margret, Margreth, Margretha
 Maria
-Mathilde, Mathildis, Matilda, Mechthild, Mechtild, Mechtilde
+Mathilde, Mathildis, Matilda, Mecela, Mechthild, Mechtild, Mechtilde, Mecze, Meczela, Mette, Metz, Metze
 Osanna, Joanna
 Ottilia, Otilia, Ottilie
 Petrisa, Petersch, Petrissa

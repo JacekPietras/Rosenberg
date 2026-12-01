@@ -1,18 +1,14 @@
 {
   "date": "1357-11-30",
   "place": "zu der Eyche",
-  "label": [
-    "to review",
-    "Proposed: Czechia"
-  ],
+  "label": "Czechia",
   "confidence": 0.96,
-  "research": "The regest directly names Metze von Rosenberg as Johann von Leuchtenberg’s wife and identifies the Bohemian crown fief Bleistein. The same act appears in 1357-11-30_1.json. The Foundation for Medieval Genealogy identifies Mecella, Johann’s wife, as Peter von Rosenberg’s daughter: https://fmg.ac/Projects/MedLands/BAVARIAN%20NOBILITY.htm. Together these support the South Bohemian family.",
   "entries": [
     {
       "source": "RI VIII n. 2724",
       "url": "https://www.regesta-imperii.de/id/1357-11-30_1_0_8_0_0_3056_2724",
       "german": "erlaubt dem landgrafen Johann von Leuchtenberg, seiner gemahlin Metze von Rosenberg 2500 schock prager groschen zu leibgeding, heimsteuer und widerlage auf die von der krone Böhmen zu lehen gehende feste Bleistein zu verschreiben. Aus UB. der herren von Rosenberg sec. 17 im stiftsarchiv zu Hohenfurt durch M. Pangerl. ‒ Der ausstellort dieser wie der folgenden urkunden ist Dub oder Böhmisch Aicha südwestlich von Reichenberg.",
-      "english": "He permits Hans von Leuchtenberg, Landgraf, to assign to his wife Metze von Rosenberg 2,500 schock of Prague groschen as her life endowment, marriage portion, and counter-dower, charged on Bleistein Castle, which is held as a fief from the Crown of Bohemia. From the seventeenth-century book of the lords von Rosenberg in Hohenfurt Abbey’s archive, communicated by M. Pangerl. The place of issue of this and the following charters is Dub, or Böhmisch Aicha, southwest of Reichenberg."
+      "english": "He permits Hans von Leuchtenberg, Landgraf, to assign to his wife Mathilde von Rosenberg 2,500 schock of Prague groschen as her life endowment, marriage portion, and counter-dower, charged on Bleistein Castle, which is held as a fief from the Crown of Bohemia. From the seventeenth-century book of the lords von Rosenberg in Hohenfurt Abbey’s archive, communicated by M. Pangerl. The place of issue of this and the following charters is Dub, or Böhmisch Aicha, southwest of Reichenberg."
     }
   ],
   "mention": [
@@ -21,6 +17,9 @@
       "personTitle": [
         "Landgraf"
       ]
+    },
+    {
+      "person": "Mathilde von Rosenberg"
     },
     {
       "place": "prag"
