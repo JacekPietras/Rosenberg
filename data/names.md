@@ -128,7 +128,7 @@ Swicker, Schweiker, Schwicker, Suiger, Swiger, Swigerus, Swigger, Swiggerus
 Thame
 Thomas, Thoma, Thoman
 Tönies
-Ulrich, Ullrich, Ulricus, Virich, Vlreich, Vlricus
+Ulrich, Ullrich, Ulricus, Virich, Vlreich, Vlricus, Ulreich
 Urban
 Valentin
 Veit
