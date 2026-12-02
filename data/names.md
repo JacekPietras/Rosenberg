@@ -93,6 +93,7 @@ Ludwig, Lotz, Lucz, Ludewig, Ludovicus, Luitz, Lutz, Lutze, Lutzo, Lutzonis, Luz
 Manegold
 Mangold
 Marcus, Marx
+Markward, Marcardus, Marcward, Marcwardus, Marcwart, Markvart, Markwart, Marquard, Marquardus, Marquart
 Marquard
 Marquart
 Martin, Martein, Martinus, Mertein, Merten, Merteyn, Mertin
