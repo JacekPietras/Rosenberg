@@ -5,7 +5,7 @@
     "Proposed: Franken"
   ],
   "confidence": 0.99,
-  "research": "The archival abstract identifies Arnold’s quarter of Boxberg castle and town and links the permission to the purchase charter 1419-07-30.json. The 1415-08-01.json transcription shows Arnold and Christiana von Handschuhsheim acquiring a quarter of Boxberg, firmly identifying the Franconian house. This is the archival abstract, supplemented by the related transcription.",
+  "research": "The archival abstract identifies Arnold’s quarter of Boxberg castle and town and links the permission to the purchase charter 1419-07-30.json. The 1415-08-01.json transcription shows Arnold and Christiana von Handschuhsheim acquiring a quarter of Boxberg, firmly identifying the Franconian house. This is the archival abstract, supplemented by the related transcription. Schönhuth dates the consent to St Margaret's Day (20 July), while the archival abstract gives Saturday after that feast (22 July). His passage was supplied by the user; its page number and transcription have not been independently checked against the scan.",
   "entries": [
     {
       "source": "Staatsarchiv Ludwigsburg B 503 I U 440",
@@ -20,6 +20,12 @@
           "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=1771&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_2%2Folf%2Fbestand_0000001771%2Ftitlaufn_0000624350%2F02_0000624350_0004_2-624350-4.jpg"
         }
       ]
+    },
+    {
+      "source": "Ottmar Friedrich Heinrich Schönhuth, Chronik des Klosters Schönthal aus urkundlichen Quellen, Mergentheim, 1850",
+      "url": "https://books.google.pl/books?id=A3SGcai8cY8C",
+      "german": "Vier- zehn Tage zuvor schon , an St. Margarethen , hatte Pfalz- graf Ludwig bei Rhein als Lehensherr des von Rosenberg zu dem Verkauf des lehtgenannten Viertheils der Gült sei- nen Consens gegeben .",
+      "english": "Fourteen days earlier, on St Margaret's Day, Count Palatine Ludwig of the Rhine, as von Rosenberg's feudal lord, had already consented to the sale of the last-mentioned quarter of the rent."
     }
   ],
   "mention": [

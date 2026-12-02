@@ -5,7 +5,7 @@
     "Proposed: Franken"
   ],
   "confidence": 0.94,
-  "research": "The Landesarchiv abstract names Arnold the elder of Schüpf and his wife Elsbeth selling properties to Schöntal. His specific Schüpf seat and dealings with that monastery fit the Bauland family; compare the related Boxberg and Schöntal transaction in 1408-11-11_1.json. Arnold the elder and Arnold the younger of Boxberg need not be the same person. Source: https://www.landesarchiv-bw.de/plink/?f=2-556594.",
+  "research": "The Landesarchiv abstract names Arnold the elder of Schüpf and his wife Elsbeth selling properties to Schöntal. His specific Schüpf seat and dealings with that monastery fit the Bauland family; compare the related Boxberg and Schöntal transaction in 1408-11-11_1.json. Arnold the elder and Arnold the younger of Boxberg need not be the same person. Source: https://www.landesarchiv-bw.de/plink/?f=2-556594. Schönhuth describes one saltworks at Niedernhall and gives the price as 26 gulden; the archival abstract lists two saltworks and does not specify a price. The chronicle passage was supplied by the user; its page number and transcription have not been independently checked against the scan.",
   "entries": [
     {
       "source": "Staatsarchiv Ludwigsburg B 503 I U 354",
@@ -20,6 +20,12 @@
           "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=1771&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_2%2Folf%2Fbestand_0000001771%2Ftitlaufn_0000556594%2F02_0000556594_0004_2-556594-4.jpg"
         }
       ]
+    },
+    {
+      "source": "Ottmar Friedrich Heinrich Schönhuth, Chronik des Klosters Schönthal aus urkundlichen Quellen, Mergentheim, 1850",
+      "url": "https://books.google.pl/books?id=A3SGcai8cY8C",
+      "german": "An Philippi und Jakobi verkauft Arnold von Rosenberg der Aeltere , gesessen zu Schüpf , mit seiner Haus- frau Elisabeth , alle seine Güter und Gülten zu Oberdie- pach und Crispenhoven , so wie eine Saline zu Niedernhall für 26 Gülden an das Kloster .",
+      "english": "On the feast of Saints Philip and James, Arnold von Rosenberg the elder, residing at Schüpf, and his wife Elisabeth sell all his properties and rents at Oberdiepach and Crispenhoven, as well as a saltworks at Niedernhall, to the monastery for 26 gulden."
     }
   ],
   "mention": [

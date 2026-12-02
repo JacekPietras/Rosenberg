@@ -5,7 +5,7 @@
     "Proposed: Franken"
   ],
   "confidence": 0.99,
-  "research": "The archival abstract names Arnold and his wife Christina von Handschuhsheim and describes Boxberg appurtenances. The same couple bought a quarter of Boxberg in the transcribed 1415-08-01.json; 1419-07-22.json is the matching consent. These specific links establish the Franconian house.",
+  "research": "The archival abstract names Arnold and his wife Christina von Handschuhsheim and describes Boxberg appurtenances. The same couple bought a quarter of Boxberg in the transcribed 1415-08-01.json; 1419-07-22.json is the matching consent. These specific links establish the Franconian house. Schönhuth appears to describe this quarter sale but dates it to Saturday after St James's Day (29 July), whereas the archival abstract dates it to Sunday (30 July); he also describes a separate sale of three quarters on the same day. The passage was supplied by the user; its page number and transcription have not been independently checked against the scan.",
   "entries": [
     {
       "source": "Staatsarchiv Ludwigsburg B 503 I U 441",
@@ -20,6 +20,12 @@
           "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=1771&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_2%2Folf%2Fbestand_0000001771%2Ftitlaufn_0000624357%2F02_0000624357_0004_2-624357-4.jpg"
         }
       ]
+    },
+    {
+      "source": "Ottmar Friedrich Heinrich Schönhuth, Chronik des Klosters Schönthal aus urkundlichen Quellen, Mergentheim, 1850",
+      "url": "https://books.google.pl/books?id=A3SGcai8cY8C",
+      "german": "Am nämli chen Tag verkauft derselbe noch den vierten Theil jener Gült , 7 Malter Korn , 5 Malter Hafer , 14 Eimer Wein , und 15 Schillinge Hellergült , welchen , wie die genannten 3 Theile , die von Schönthal wegen des kleinen und großen Zehenten von ihrem Hof zu Gommersdorf zu entrich- ten hatten , um 250 guter rheinischer Gülden .",
+      "english": "On the same day, Arnold also sells the fourth part of that rent—7 Malter of grain, 5 Malter of oats, 14 Eimer of wine, and 15 shillings in Heller rent—for 250 good Rhenish gulden. Like the three parts mentioned, it was owed by Schöntal on account of the small and great tithes from its farm at Gommersdorf."
     }
   ],
   "mention": [
