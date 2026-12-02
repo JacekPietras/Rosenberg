@@ -2,7 +2,6 @@ Mönch, Münch, Munch, Mönich, Minch, München, Monich, Münchin, Monche, Monch
 Schenk, Schenck
 Lengenfelder, Lengenfelderin, Lengenfeld, Lengenvelder, Lengfeld
 Voit, Voith, Voyt, Voyth
-Raydenbach, Raidenbach, Raitenbach
 Stieber, Stiebar, Stiber
 Kemnater, Kempnater
 Schaffner
