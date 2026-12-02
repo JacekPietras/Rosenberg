@@ -1,7 +1,7 @@
 {
   "date": "1447-05-02",
   "label": "to review",
-  "research": "Thomas and Götz von Dottenheim settle a Kupprichhausen dispute; the 1446 charter https://www.landesarchiv-bw.de/plink/?f=2-1871569 names Thomas and Wilhelm von Dottenheim as judges at Mergentheim. This suggests a local network but neither parallel establishes a particular Thomas’s family. The project account lists Thomas the knight in Franken in this period, but this deed does not supply his knighthood or a family link; unresolved.",
+  "research": "Thomas and Götz von Dottenheim settle a Kupprichhausen dispute; the 1446 charter https://www.landesarchiv-bw.de/plink/?f=2-1871569 names Thomas and Wilhelm von Dottenheim as judges at Mergentheim. This suggests a local network but neither parallel establishes a particular Thomas’s family. The project account lists Thomas the knight in Franken in this period, but this deed does not supply his knighthood or a family link; unresolved. The Würzburg catalogue describes the same 1447 settlement as an enclosure in a later patronage file. In 1415-04-28.json Thomas and Götz appear together as sureties for a sale of a share of Boxberg by Kunz von Rosenberg; the associates, chronology and transaction support a Franconian attribution, but do not by themselves establish an individual identity.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim R-US 1447 Mai 2",
@@ -16,20 +16,15 @@
           "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=2561&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000002561%2Ftitlaufn_0000234875%2F07_0000234875_0002_7-234875-2.jpg"
         }
       ]
-    }
-  ],
-  "mention": [
-    {
-      "place": "bronnbach"
     },
     {
-      "person": "Götz von Dottenheim"
-    },
-    {
-      "place": "kupprichhausen"
-    },
-    {
-      "person": "Thomas von Rosenberg"
+      "source": "StAWü, Mainzer Regierungsarchiv Ritterschaft 574/2165",
+      "url": [
+        "https://www.gda.bayern.de/gvl/document/4151b5cd-1b6c-4869-a7ad-3bab33fa69db",
+        "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++C264358D-A518-4375-9175-1F05D96B76AC&parent_id="
+      ],
+      "german": "Patronatrechtsgesuch des Zisterzienserklosters Bronnbach bei der kurfürstl. Kommission zu Königshofen/Tauber im Hinblick auf die Kirche zu Kupprichshausen nach dem Heimfall der Hatzfeld'schen Lehen. (89 Bl.).\n\nEnthält-/Darin-Vermerke: Enthält: Vergleichsvertrag zwischen den Bauern zu Kupprichshausen und dem dortigen Kaplan, gestiftet von Thomas v. Rosenberg und Götz v. Dottenheim (1447);",
+      "english": "Petition concerning the patronage rights of Cistercian Bronnbach Abbey before the electoral commission at Königshofen on the Tauber, regarding the church at Kupprichhausen after the Hatzfeld fiefs reverted to their lord (89 folios). Contents and enclosures: settlement between the farmers of Kupprichhausen and their chaplain, endowed by Thomas von Rosenberg and Götz von Dottenheim (1447);"
     }
   ]
 }
