@@ -7,6 +7,12 @@
       "url": "https://archive.org/details/bub_gb_dnQ-AAAAYAAJ/page/n263/mode/1up",
       "german": "Ruprecht verspricht Conrad von Rosenberg, seinem vitztum zu Amberg, die gewöhnliche steuer daselbst und den „slegeschatz“ der münze bis zur einnähme von 2000 gulden, die er ihm wegen zugelds seiner gemahlin Margarethe von Hirschhorn schuldig und die an der pfandschaft Rheinhausen und Neckarau abgehen.\n\nKarlsr. Coph. 540,221.\n\nRuprecht bewilligt Conrad von Rosenberg seinem vitztum zu Amberg ein wittum für seine frau Margarethe von Hirschhorn von 4000 gulden auf dorf und feste Mure.",
       "english": "Ruprecht promises to Konrad von Rosenberg, his viztame¹ at Amberg, the ordinary tax there and the \"seigniorage\" of the mint up to a revenue of 2000 guilders, which he owes him on account of the dowry of his [Konrad's] wife, Margaretha von Hirschhorn, and which are to be deducted from the pledge of Rheinhausen and Neckarau.\n\nKarlsr. Coph. 540,221.\n\nRuprecht grants to Konrad von Rosenberg, his Vizedom zu Amberg, a dower for his [Konrad's] wife, Margaretha von Hirschhorn, of 4000 guilders on the village and fortress of Mure."
+    },
+    {
+      "source": "RIplus Regg. Pfalzgrafen 1 n. 4024",
+      "url": "https://www.regesta-imperii.de/id/dc6803f9-01b1-4131-8de1-1d436be90212",
+      "german": "verspricht Conrad von Rosenberg, seinem vitztum zu Amberg, die gewöhnliche Steuer daselbst und den \"slegeschatz\" der münze bis zur einnahme von 2000 gulden, die er ihm wegendes zugelds seiner gemahlin Margarethe von Hirschhorn schuldig und die an der pfandschaft Rheinhausen und Neckarau abgehen. Karlsr. Copb. 540,220v.",
+      "english": "[The count palatine] promises Konrad von Rosenberg, his Vizedom zu Amberg, the customary tax there and the “slegeschatz” of the mint until a sum of 2,000 florins has been received. He owes Conrad this sum for his wife Margaretha von Hirschhorn’s dowry, which is charged against the pledged estates of Rheinhausen and Neckarau. Karlsruher Kopialbuch 540, fol. 220v."
     }
   ],
   "facts": [
@@ -40,6 +46,9 @@
       "content": "was granted a Wittum on the village and fortress of Mure by Ruprecht."
     }
   ],
+  "place": "Heidelberg",
+  "confidence": 0.97,
+  "research": "The regest identifies Konrad as Vizedom of Amberg and Margarethe von Hirschhorn as his wife. 1392-09-13_1.json and 1392-09-17.json connect the same office and spouse to his later affairs. The distinctive office and spouse support the Franconian Vizedom, rather than a same-named member of another family.",
   "mention": [
     {
       "place": "amberg"
