@@ -94,8 +94,6 @@ Manegold
 Mangold
 Marcus, Marx
 Markward, Marcardus, Marcward, Marcwardus, Marcwart, Markvart, Markwart, Marquard, Marquardus, Marquart
-Marquard
-Marquart
 Martin, Martein, Martinus, Mertein, Merten, Merteyn, Mertin
 Mathern
 Matthias, Mathias, Mathis, Mathys, Matis, Matthis
