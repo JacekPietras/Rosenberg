@@ -14,7 +14,7 @@ Wirt
 Pahl, Pfahl, Pfal, Phal
 Hund, Hundt
 Winther, Winter
-Marschalk, Marschalken, Marschalkin, Marſchalk, Marschalch, Marschall
+Marschalk, Marschalken, Marschalkin, Marſchalk, Marschalch, Marschall, Marschalkein
 Rüd, Rude, Rüdt, Rüde
 Truchsess, truchsessen, Truchseß, Truchſeß, Truchsesen, Truchſeſſen, Truchssess, Truchsezz, Truchsezzen
 Landschad, Landschade, Landschaden, Lantschad, Lantschade, Landschadt, Landtschad, Landtschadt, Landschadin, Landſchadin
