@@ -20,10 +20,10 @@
       ],
       "personDeceased": true,
       "type": "spouse",
-      "of": "Anna Marschalkein von Pappenheim"
+      "of": "Anna Marschalk von Pappenheim"
     },
     {
-      "person": "Anna Marschalkein von Pappenheim",
+      "person": "Anna Marschalk von Pappenheim",
       "type": "parent",
       "of": "Kunz von Rosenberg"
     },
@@ -36,7 +36,7 @@
       "diedBefore": "1394-01-31"
     },
     {
-      "person": "Anna Marschalkein von Pappenheim",
+      "person": "Anna Marschalk von Pappenheim",
       "type": "generic",
       "content": "undertook to pay an annual grain rent from a farm at Ewrheusen to the Carthusian monastery at Tükelhusen for the anniversary of her late husband Kunz von Rosenberg."
     },
@@ -73,6 +73,9 @@
     }
   ],
   "mention": [
+    {
+      "person": "Anna Marschalk"
+    },
     {
       "place": "boxberg-town"
     }

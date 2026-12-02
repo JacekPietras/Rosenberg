@@ -1,6 +1,8 @@
 {
   "date": "1373-08-24",
+  "place": "Heidelberg",
   "label": "Franken",
+  "confidence": 0.97,
   "entries": [
     {
       "source": "Regesten der Pfalzgrafen am Rhein 1214 - 1508\nKarlsr. Coph. 540,220r.",
@@ -46,12 +48,12 @@
       "content": "was granted a Wittum on the village and fortress of Mure by Ruprecht."
     }
   ],
-  "place": "Heidelberg",
-  "confidence": 0.97,
-  "research": "The regest identifies Konrad as Vizedom of Amberg and Margarethe von Hirschhorn as his wife. 1392-09-13_1.json and 1392-09-17.json connect the same office and spouse to his later affairs. The distinctive office and spouse support the Franconian Vizedom, rather than a same-named member of another family.",
   "mention": [
     {
       "place": "amberg"
+    },
+    {
+      "place": "heidelberg"
     }
   ]
 }

@@ -2898,7 +2898,7 @@
     },
     {
       "german": "Brüder der Anna erscheinen später; a. 1387 empfangen Götz v. Rosenberg und seine Brüder (oder sein Bruder?) an Rosenberg ihren Theil und ein Burglehen zu Rodenfels und Güter zu Esselbach. Der Vater war also wohl todt. 1385 verkauften Hans v. R. & ux. Anna v. Kronemberg und sein Bruder Götz ihre Feste Urhausen, wie sie unser Vater selig auf uns vererbt hat, um 215 fl. Es bürgten dabei: Ritter Eberhard v. R., Vogt zu Lauda und Conz v. R. zu Boxberg gesessen.",
-      "english": "Brothers of Anna appear later; in 1387, Götz von Rosenberg and his brothers (or brother?) received their share in Rosenberg, a castle fief in Rodenfels, and properties in Esselbach. The father was likely deceased by then. In 1385, Hans von Rosenberg & his wife Anna von Kronenberg and his brother Götz sold their fortress in Urhausen, as it had been inherited from their late father, for 215 florins. The guarantors were: Eberhard von Rosenberg, Ritter, Vogt zu Lauda, and Kunz von Rosenberg, residing in Boxberg.",
+      "english": "Brothers of Anna appear later; in 1387, Götz von Rosenberg and his brothers (or brother?) received their share in Rosenberg, a castle fief in Rodenfels, and properties in Esselbach. The father was likely deceased by then. In 1385, Hans von Rosenberg & his wife Anna von Cronberg and his brother Götz sold their fortress in Urhausen, as it had been inherited from their late father, for 215 florins. The guarantors were: Eberhard von Rosenberg, Ritter, Vogt zu Lauda, and Kunz von Rosenberg, residing in Boxberg.",
       "mention": [
         {
           "place": "urhausen-castle"
@@ -2914,7 +2914,7 @@
         {
           "person": "hans_brother_of_gotz",
           "type": "spouse",
-          "of": "Anna von Kronenberg",
+          "of": "Anna von Cronberg",
           "date": "1385"
         },
         {
@@ -2942,7 +2942,7 @@
           "date": "1385"
         },
         {
-          "person": "Anna von Kronenberg",
+          "person": "Anna von Cronberg",
           "type": "generic",
           "content": "participated in the sale of the fortress of Urhausen by her husband Hans von Rosenberg and his brother Götz; they had inherited it from their deceased father.",
           "date": "1385"

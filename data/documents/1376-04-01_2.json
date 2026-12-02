@@ -3,7 +3,6 @@
   "place": "Nürnberg",
   "label": "Franken",
   "confidence": 0.97,
-  "research": "The RI abstract addresses the noble Rosenberg as the count palatine’s Vizedom at Amberg. The independent 1377-04-06.json names Konrad von Rosenberg, Vizedom at Amberg, among Seligenporten’s protectors; 1376-04-01_1.json abstracts the same imperial order. The distinctive office and same monastery strongly identify the addressee with the Franconian Konrad, not a local Sulzbach Rosenberg.",
   "entries": [
     {
       "source": "RIplus URH 10 n. 312",
@@ -14,13 +13,13 @@
   ],
   "mention": [
     {
-      "place": "amberg"
-    },
-    {
       "place": "nuremberg"
     },
     {
-      "place": "rosenberg-town"
+      "person": "vitztum_zu_Heidelberg",
+      "personTitle": [
+        "Vizedom zu Amberg"
+      ]
     }
   ]
 }
