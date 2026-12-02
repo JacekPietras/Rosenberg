@@ -1,57 +1,33 @@
 {
   "date": "1370",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
-  "confidence": 0.92,
-  "research": "The archival abstract explicitly identifies Konrad von Rosenberg as Vizedom at Amberg. This distinctive office and name match contemporary records such as 1371-02-07.json and the Franconian Konrad listed in data/books/ai_2026.json. The office connects the official, rather than the court location alone, to the proposed house.",
+  "place": "Prag",
+  "label": "Czechia",
   "entries": [
     {
-      "source": "StAAm, Fürstentum Obere Pfalz, Kloster Ensdorf Urkunden 156",
-      "url": "https://www.gda.bayern.de/gvl/document/197b8f2a-c5bf-441b-b2b9-ebb4ada40570",
-      "german": "A: Konrad von Rosenberg, Viztum zu Amberg\nE: Abt Friedrich von Kloster Ensdorf\nGerichtsbrief in der Klage des Klosters Ensdorf gegen Friedrich und Hartnid die Theuerner zu Theuern wegen 2 Holzstätten bei Theuern, genannt die Sunnleiten und die Mad.\n\nBesiegelung/Beglaubigung: Landgericht Amberg (fehlt)",
-      "english": "A: Konrad von Rosenberg, Vizedom zu Amberg\nE: Abbot Friedrich of Ensdorf Monastery\n\nCourt record in the lawsuit of Ensdorf Monastery against Friedrich and Hartnid die Theuerner zu Theuern concerning two timber plots near Theuern, called Sunnleiten and Mad.\n\nSealing/authentication: Amberg regional court (missing).",
-      "img": [
-        {
-          "src": "https://www.gda.bayern.de/digitalisat/iiif/197b8f2a-c5bf-441b-b2b9-ebb4ada40570/1/full/max/0/default.jpg",
-          "regions": [
-            {
-              "x": 0.0914,
-              "y": 0.1274,
-              "width": 0.6051,
-              "height": 0.3558,
-              "name": "text"
-            }
-          ]
-        },
-        {
-          "src": "https://www.gda.bayern.de/digitalisat/iiif/197b8f2a-c5bf-441b-b2b9-ebb4ada40570/2/full/max/0/default.jpg"
-        }
-      ]
+      "source": "RI VIII n. 4801",
+      "url": "https://www.regesta-imperii.de/id/1370-01-19_1_0_8_0_0_5256_4801",
+      "german": "bestätigt den seitens der gebrüder Peter, Johann und Ulrich von Rosenberg mit Johann und Sigiost landgrafen von Leuchtenberg geschlossenen vertrag, wornach letztere beim etwaigen aussterben des hauses Rosenberg die güter desselben erben sollen. (Aus urk. im Wittingauer archiv?) durch Th. Wagner.",
+      "english": "[The emperor] confirms the agreement concluded by the brothers Peter, Johann, and Ulrich von Rosenberg with Johann and Sigiost, Landgraves of Leuchtenberg, whereby the latter are to inherit the Rosenberg family's estates should the house of Rosenberg die out. (From a document in the Wittingau archive?) By Th. Wagner."
     }
   ],
   "mention": [
     {
-      "place": "amberg"
+      "person": "Hans von Rosenberg"
     },
     {
-      "place": "ensdorf-oberpfalz"
+      "place": "leuchtenberg"
     },
     {
-      "person": "Friedrich",
-      "personTitle": [
-        "Abt zu Ensdorf"
-      ]
+      "person": "Peter von Rosenberg"
     },
     {
-      "place": "theuern-oberpfalz"
+      "place": "prag"
     },
     {
-      "person": "vitztum_zu_Heidelberg",
-      "personTitle": [
-        "Vizedom zu Amberg"
-      ]
+      "place": "rosenberg-town"
+    },
+    {
+      "person": "Ulrich von Rosenberg"
     }
   ]
 }

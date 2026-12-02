@@ -11,11 +11,21 @@
         "https://www.gda.bayern.de/gvl/document/197b8f2a-c5bf-441b-b2b9-ebb4ada40570",
         "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++48D88BB5-7D76-4051-95AB-3174687B155F&parent_id="
       ],
-      "german": "A: Konrad von Rosenberg, Viztum zu Amberg. E: Abt Friedrich von Kloster Ensdorf. Gerichtsbrief in der Klage des Klosters Ensdorf gegen Friedrich und Hartnid die Theuerner zu Theuern wegen 2 Holzstätten bei Theuern, genannt die Sunnleiten und die Mad.",
-      "english": "Konrad von Rosenberg, Vizedom zu Amberg, issued a court record in Ensdorf Monastery's lawsuit against Friedrich and Hartnid die Theuerner of Theuern concerning two woodlots near Theuern, called the Sunnleiten and the Mad.",
+      "summary": "A: Konrad von Rosenberg, Viztum zu Amberg. E: Abt Friedrich von Kloster Ensdorf. Gerichtsbrief in der Klage des Klosters Ensdorf gegen Friedrich und Hartnid die Theuerner zu Theuern wegen 2 Holzstätten bei Theuern, genannt die Sunnleiten und die Mad.",
+      "german": "Ich Cunrat von Rosenberg vitztum ze Amberg bekenn offenbar mit dem brief. daz Abt Fridreich von\nEnstorf. vor mir vf der Lantschrann ze Amberg. hat an behabt. Fridreich vnd Hertneid den Tew-\nnern von Tewrn. mit volg. mit vrag. mit vrtail. vnd mit dem rehten. als reht ist\ndi zwo Holzstet genant di Sunleyten vnd di Mad bey Tewrn gelegen. also daz di selben\nTewrn. di vorgenanten Holzstet hayen sulln vnd wenn man daz holcz verkawft. So sulln si dar\nvmb den dritten pfennig nemen. von dem gelt. vnd di zwen pfennig antwürten. Dem\nAbt. vnd dem Gotzhaws ze Enstorf. vnd sol auch der Abt vnd sein Gotzhaws der vorgenanten\nHolzstet bey nutz vnd gewer sitzen. als vor geschriben stat. vnd von nutz vnd gewir antw-\nten. wer dar vf iht ze sprechen hat. als reht ist. vnd dar zu sol ich in od wer meins\nherren oberst Ambtman ist schützen vnd schermen. als der Lantschrann reht ist. dez wart im\nvon gerihtz wegen ain brief ertailt mit dez Lantgerihtz[?] Insigel. daz dar an hanget. Der\ngeben ist an Montag nach sand Gallen tag. do man zalt. von Christes geburt. drew-\ntzehen hundert Jar. vnd dar nach in dem Sibentzigsten Jar.",
+      "english": "I, Konrad von Rosenberg, Vitztum zu Amberg, declare publicly with this letter that Abbot Friedrich of Ensdorf has established before me at the Landschranne at Amberg, against Friedrich and Hertneid the Tewner of Tewrn, with pursuit, with inquiry, with judgment and with the law, as is right, the two wood-sites called the Sunleyten and the Mad, situated near Tewrn, so that the same Tewrn shall tend [?] the aforesaid wood-sites, and when the wood is sold they shall take the third pfennig of the money for it and hand over the two pfennigs to the abbot and the monastery at Ensdorf. The abbot and his monastery shall also hold the aforesaid wood-sites in use and possession, as written above, and shall answer for use and possession to whoever has any claim on them, as is right. And in addition I, or whoever is my lord's highest official, shall protect and defend them, as is right at the Landschranne. For this the court awarded him a letter with the seal of the Landgericht [?], which hangs on it. Given on the Monday after St. Gall's day, when one counted from Christ's birth thirteen hundred years and thereafter in the seventieth year.",
       "img": [
         {
-          "src": "https://www.gda.bayern.de/digitalisat/iiif/197b8f2a-c5bf-441b-b2b9-ebb4ada40570/1/full/max/0/default.jpg"
+          "src": "https://www.gda.bayern.de/digitalisat/iiif/197b8f2a-c5bf-441b-b2b9-ebb4ada40570/1/full/max/0/default.jpg",
+          "regions": [
+            {
+              "x": 0.0914,
+              "y": 0.1274,
+              "width": 0.6051,
+              "height": 0.3558,
+              "name": "text"
+            }
+          ]
         },
         {
           "src": "https://www.gda.bayern.de/digitalisat/iiif/197b8f2a-c5bf-441b-b2b9-ebb4ada40570/2/full/max/0/default.jpg"
@@ -59,14 +69,6 @@
         "Vizedom zu Amberg"
       ],
       "type": "generic",
-      "content": "issued the letter at the Landschranne at Amberg confirming Abbot Friedrich of Ensdorf's claim to two wood-sites near Tewrn."
-    },
-    {
-      "person": "vitztum_zu_Heidelberg",
-      "personTitle": [
-        "Vizedom zu Amberg"
-      ],
-      "type": "generic",
       "content": "promised to protect and defend Ensdorf Monastery in its possession of the wood-sites, as the Landschranne rules."
     },
     {
@@ -83,7 +85,7 @@
         "von Tewrn"
       ],
       "type": "generic",
-      "content": "was the opponent of the Abbot of Ensdorf at the Landschranne at Amberg and has to fence the two wood-sites."
+      "content": "was the opponent of the Abbot of Ensdorf at the Landschranne at Amberg."
     },
     {
       "person": "Hertneyd Tewner",
@@ -91,15 +93,7 @@
         "von Tewrn"
       ],
       "type": "generic",
-      "content": "was the opponent of the Abbot of Ensdorf at the Landschranne at Amberg and has to fence the two wood-sites."
-    },
-    {
-      "person": "vitztum_zu_Heidelberg",
-      "personTitle": [
-        "Vizedom zu Amberg"
-      ],
-      "type": "generic",
-      "content": "promised to protect Abbot Friedrich of Ensdorf concerning the Sunnleiten and the Mad woodlots near Theuern."
+      "content": "was the opponent of the Abbot of Ensdorf at the Landschranne at Amberg."
     }
   ],
   "mention": [
