@@ -917,16 +917,6 @@
     "showOnMap": false
   },
   {
-    "id": "wittstadt",
-    "variations": [
-      "Wittstadt",
-      "Wittigstadt",
-      "Wittigstatt",
-      "Wittstatt"
-    ],
-    "showOnMap": false
-  },
-  {
     "id": "giebelstadt",
     "variations": [
       "Giebelstadt",
@@ -2899,6 +2889,16 @@
     "lat": 50.108061,
     "lon": 11.607823,
     "description": "In 1387 Wirsberg was a market settlement, represented as village in the city/village schema. The municipal history documents it as a Markt by the end of the 13th century."
+  },
+  {
+    "id": "wittstadt",
+    "variations": [
+      "Wittstadt",
+      "Wittigstadt",
+      "Wittigstatt",
+      "Wittstatt"
+    ],
+    "showOnMap": false
   },
   {
     "id": "woelchingen",

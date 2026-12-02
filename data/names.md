@@ -54,7 +54,7 @@ Gerung, Gerunch
 Gotfried, Godefrid, Gotfrid, Gotfridus, Gotfrit, Gottfrid, Gottfried
 Gozwin, Goczwin, Godezwin
 Gutend, Gudent, Gütenden
-Götz, Gocze, Goczen, Goetz, Gotze, Gotzen, Gotzze, Götzze, Göß
+Götz, Gocze, Goczen, Goetz, Gotze, Gotzen, Gotzze, Göß, Götzze
 Günther, Guentherus, Guntherus
 Hank
 Hans, Hanemann, Hannes, Hanns, Hanse, Hanss, Hanß, Iesco, Ioannes, Iohannes, Jan, Jann, Jeschko, Jescho, Jesco, Jesko, Jessco, Ješek, Joannes, Johan, Johann, Johannes, Johanns, Johans, Jon

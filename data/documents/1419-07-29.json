@@ -1,13 +1,26 @@
 {
   "date": "1419-07-29",
   "label": "Franken",
-  "research": "Schönhuth describes a sale of three quarters of the Gommersdorf rent, distinct from the quarter sale recorded in 1419-07-30.json, which he places on the same day. He dates the sales to Saturday after St James's Day (29 July), but the archival abstract for the quarter sale gives Sunday, 30 July. His claim that consent was granted fourteen days earlier also conflicts with these dates; see 1419-07-22.json. The supplied transcription's quantities '224' and '2 H' are unclear and should be checked against the scan, as should the page number. No corresponding archival record for the three-quarter sale has been identified.",
   "entries": [
     {
       "source": "Ottmar Friedrich Heinrich Schönhuth, Chronik des Klosters Schönthal aus urkundlichen Quellen, Mergentheim, 1850",
       "url": "https://books.google.pl/books?id=A3SGcai8cY8C",
       "german": "I. I. 1419 am Samstag nach . Jakobi verkauft Arnold von Rosenberg mit seiner Hausfrau Christina von Hentschuchsheim von dem Hof zu Gommers- dorf 3 Theile seiner Gült , welche ehedem zur Burg Bor- berg gehörte , und 224 Malter Korn , 15 Malter Hafer , 41 Eimer Wein , so wie 2 H und 5 Schillinge , beträgt , um 740 guter rheinischer Gülden an das Kloster .",
-      "english": "In 1419, on the Saturday after St James's Day, Arnold von Rosenberg and his wife Christina von Handschuhsheim sell to the monastery three parts of his rent from the farm at Gommersdorf, formerly belonging to Boxberg Castle, for 740 good Rhenish gulden. The supplied transcription gives the rent as 224 Malter of grain, 15 Malter of oats, 41 Eimer of wine, and 2 H and 5 shillings; the readings '224' and '2 H' need verification."
+      "english": "In 1419, on the Saturday after St James's Day, Arnold von Rosenberg and his wife Christiana von Handschuhsheim sell to the monastery three parts of his rent from the farm at Gommersdorf, formerly belonging to Boxberg Castle, for 740 good Rhenish gulden. The supplied transcription gives the rent as 224 Malter of grain, 15 Malter of oats, 41 Eimer of wine, and 2 H and 5 shillings; the readings '224' and '2 H' need verification."
+    }
+  ],
+  "mention": [
+    {
+      "person": "Arnold von Rosenberg"
+    },
+    {
+      "place": "boxberg-town"
+    },
+    {
+      "person": "Christiana von Handschuhsheim"
+    },
+    {
+      "place": "gommersdorf"
     }
   ]
 }
