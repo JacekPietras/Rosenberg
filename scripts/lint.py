@@ -143,11 +143,19 @@ def main(argv=None):
         capture_output=True,
         text=True,
     )
-    sys.stdout.write("".join(
-        line for line in enrichment.stdout.splitlines(keepends=True) if not line.startswith("Checked fact titles")))
+    enriched_titles = False
+    for line in enrichment.stdout.splitlines(keepends=True):
+        if line.startswith("Checked fact titles"):
+            match = re.search(r": (\d+) finding\(s\)", line)
+            enriched_titles = not match or int(match[1]) > 0
+        else:
+            sys.stdout.write(line)
     sys.stdout.write(enrichment.stderr)
     failed = failed or enrichment.returncode != 0
-    failed = generate_mentions() or failed
+    # Generated mentions only depend on the data, so they are stale again only
+    # when enrichment rewrote something (or its outcome is unknown).
+    if enriched_titles or enrichment.returncode != 0:
+        failed = generate_mentions() or failed
     title_check = subprocess.run(
         ["node", str(LINTERS / "split_person_titles.mjs")],
         cwd=ROOT,

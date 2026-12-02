@@ -5,15 +5,19 @@
 // `--check` reports files whose stored lists are stale and exits non-zero.
 import { readdir, readFile, writeFile } from 'node:fs/promises';
 import { relative, resolve } from 'node:path';
-import { pathToFileURL } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 import { availableParallelism } from 'node:os';
-import { Worker, isMainThread, parentPort, workerData } from 'node:worker_threads';
+import { fork } from 'node:child_process';
 import { buildSourcePersonPattern, findPersonNameMentions, placePatternSource } from '../../docs/app/data/person-name-recognition.js';
 import { parsePlaces } from '../../docs/app/data/entities.js';
 import { titleForms } from './title_forms.mjs';
 
 const root = resolve(import.meta.dirname, '../..');
 const check = process.argv.includes('--check');
+const BATCH_SIZE = 20;
+// Each process holds ~1 GB of compiled recognition patterns, so more workers
+// than this thrash memory instead of speeding things up.
+const MAX_WORKERS = 6;
 const read = (path) => readFile(resolve(root, path), 'utf8').catch(() => '');
 const registryPeople = JSON.parse(await read('data/people.json'));
 const registry = new Map(registryPeople.map((person) => [person.id, person.name]));
@@ -193,23 +197,39 @@ export function regenerate(value, file, counter, issuance = []) {
   });
 }
 
-if (!isMainThread && workerData?.mentionFiles) {
-  parentPort.postMessage(await processFiles(workerData.mentionFiles));
-} else if (isMainThread && process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+const isMentionWorker = process.env.MENTION_WORKER === '1' && typeof process.send === 'function';
+if (isMentionWorker) {
+  // Pull batches from the main process until none are left.
+  process.on('message', async (message) => {
+    if (message.done) { process.disconnect(); return; }
+    process.send({ result: await processFiles(message.files) });
+  });
+  process.send({ ready: true });
+} else if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   await main();
 }
 
 async function main() {
 const files = (await jsonFiles(resolve(root, 'data')))
   .filter((path) => !/\/(tree|people|places|matching)\.json$/.test(path)).sort();
-const count = Math.min(4, availableParallelism(), files.length);
-const batches = Array.from({ length: count }, () => []);
-files.forEach((file, index) => batches[index % count].push(file));
-const results = await Promise.all(batches.map((mentionFiles) => new Promise((resolve, reject) => {
-  const worker = new Worker(new URL(import.meta.url), { workerData: { mentionFiles } });
-  worker.once('message', resolve);
+const count = Math.min(MAX_WORKERS, availableParallelism(), Math.ceil(files.length / BATCH_SIZE));
+// Recognition cost varies widely per file and per core, so workers pull small
+// batches from a shared queue instead of receiving a fixed share up front.
+const queue = [];
+for (let index = 0; index < files.length; index += BATCH_SIZE) queue.push(files.slice(index, index + BATCH_SIZE));
+const results = [];
+await Promise.all(Array.from({ length: count }, () => new Promise((resolve, reject) => {
+  // Separate processes: worker threads in one process contend heavily here.
+  const worker = fork(fileURLToPath(import.meta.url), process.argv.slice(2), {
+    env: { ...process.env, MENTION_WORKER: '1' },
+  });
+  worker.on('message', (message) => {
+    if (message.result) results.push(message.result);
+    const files = queue.shift();
+    worker.send(files ? { files } : { done: true });
+  });
   worker.once('error', reject);
-  worker.once('exit', (code) => { if (code !== 0) reject(new Error(`Mention worker exited with code ${code}`)); });
+  worker.once('exit', (code) => (code === 0 ? resolve() : reject(new Error(`Mention worker exited with code ${code}`))));
 })));
 const counter = results.reduce((total, result) => ({
   files: total.files + result.files, mentions: total.mentions + result.mentions,

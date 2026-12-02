@@ -1411,17 +1411,6 @@
     "showOnMap": false
   },
   {
-    "id": "raydenbach",
-    "variations": [
-      "Raydenbach",
-      "Raitenbach",
-      "Reitenbach",
-      "Rittenbach",
-      "Richtenbach"
-    ],
-    "showOnMap": false
-  },
-  {
     "id": "leyen",
     "variations": [
       "Leyen"
@@ -1930,6 +1919,17 @@
       "Rannenberg",
       "Ranneberg",
       "Kannenberg"
+    ],
+    "showOnMap": false
+  },
+  {
+    "id": "raydenbach",
+    "variations": [
+      "Raydenbach",
+      "Raitenbach",
+      "Reitenbach",
+      "Rittenbach",
+      "Richtenbach"
     ],
     "showOnMap": false
   },
