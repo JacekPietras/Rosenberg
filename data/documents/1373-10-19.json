@@ -17,15 +17,18 @@
   ],
   "facts": [
     {
-      "person": "Niklas Raydenbach",
+      "person": "Niklas von Raydenbach",
       "personTitle": [
-        "zu Rosenberg gesessen"
+        "zu Rosenberg"
       ],
       "type": "generic",
       "content": "was seated at Rosenberg."
     },
     {
-      "person": "Niklas Raydenbach",
+      "person": "Niklas von Raydenbach",
+      "personTitle": [
+        "zu Rosenberg"
+      ],
       "type": "generic",
       "content": "sold his own property at Boppental to Abbot Konrad Perchtoltzhofer and the convent of Reichenbach."
     },
