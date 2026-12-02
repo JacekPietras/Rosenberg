@@ -26,7 +26,7 @@ class DocumentFilenameTests(unittest.TestCase):
             with contextlib.redirect_stdout(io.StringIO()) as output:
                 self.assertEqual((1, True), module.normalize(directory))
             self.assertIn("bad.json: warning", output.getvalue())
-            for index, original in enumerate(names[:7], 1):
+            for index, original in enumerate([names[6], *names[1:6], names[0]], 1):
                 self.assertEqual(original, (directory / f"1580_{index}.json").read_text())
             self.assertEqual("1600_4.json", (directory / "1600_1.json").read_text())
             for name in names[8:]:
@@ -34,6 +34,19 @@ class DocumentFilenameTests(unittest.TestCase):
             with contextlib.redirect_stdout(io.StringIO()) as output:
                 self.assertEqual((1, True), module.normalize(directory))
             self.assertNotIn("Renamed", output.getvalue())
+
+    def test_only_highest_files_move_to_fill_multiple_gaps(self):
+        with tempfile.TemporaryDirectory() as temp:
+            directory = Path(temp)
+            subprocess.run(['git', 'init', '-q', str(directory)], check=True)
+            for index in (2, 4, 6, 8):
+                (directory / f"1300_{index}.json").write_text(str(index))
+            with contextlib.redirect_stdout(io.StringIO()) as output:
+                self.assertEqual((0, True), module.normalize(directory))
+            self.assertEqual(['8', '2', '6', '4'],
+                             [(directory / f"1300_{index}.json").read_text()
+                              for index in range(1, 5)])
+            self.assertEqual(2, output.getvalue().count('Renamed '))
 
     def test_renames_stage_only_affected_tracked_and_untracked_files(self):
         with tempfile.TemporaryDirectory() as temp:

@@ -33,8 +33,11 @@ def normalize(directory):
             continue
         members.sort(key=lambda item: (-1 if item[1] is None else int(item[1]), item[0].name))
         available = (name for index in count(1) if (name := f"{date}_{index}.json") not in reserved)
-        moves = [(path, directory / next(available)) for path, _ in members]
-        moves = [(source, target) for source, target in moves if source != target]
+        targets = {directory / next(available) for _ in members}
+        existing = {path for path, _ in members}
+        missing = sorted(targets - existing, key=lambda path: int(FILENAME.fullmatch(path.name).group(2)))
+        displaced = [path for path, _ in reversed(members) if path not in targets]
+        moves = list(zip(displaced, missing))
         sources = {source for source, _ in moves}
         if any(target.exists() and target not in sources for _, target in moves):
             print(f"{directory / date}: error: cannot normalize filenames: destination exists")
