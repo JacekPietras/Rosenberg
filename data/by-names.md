@@ -11,7 +11,7 @@ Geyer, Geyern, Geyerin
 Pirchan
 Grabner
 Wirt
-Pahl, Pfahl, Pfal
+Pahl, Pfahl, Pfal, Phal
 Hund, Hundt
 Winther, Winter
 Marschalk, Marschalken, Marschalkin, Marſchalk, Marschalch, Marschall
