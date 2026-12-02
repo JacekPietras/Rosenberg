@@ -917,6 +917,16 @@
     "showOnMap": false
   },
   {
+    "id": "wittstadt",
+    "variations": [
+      "Wittstadt",
+      "Wittigstadt",
+      "Wittigstatt",
+      "Wittstatt"
+    ],
+    "showOnMap": false
+  },
+  {
     "id": "giebelstadt",
     "variations": [
       "Giebelstadt",
