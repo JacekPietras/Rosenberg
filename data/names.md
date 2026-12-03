@@ -132,7 +132,7 @@ Urban
 Valentin
 Veit
 Viktor
-Walter, Wolter
+Walter, Wolter, Walther, Walter, Walther, Wolter, Wolther, Walthar, Wouter, Walterus, Waltherus, Wolterus, Gualterus, Gualterius
 Weigrecht
 Wenceslaus, Venceslaus, Václav, Waczlaw, Watzlaus, Wenzel, Wenzeslaus, Wenzezlaus
 Werenher
