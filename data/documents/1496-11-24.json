@@ -1,8 +1,8 @@
 {
   "date": "1496-11-24",
   "label": [
-    "to review",
-    "Proposed: Franken"
+    "Suspicious",
+    "to review"
   ],
   "confidence": 0.97,
   "research": "The Staatsarchiv Wertheim finding-aid entry (G-Rep. 2a Rosenberg C 13; https://www.landesarchiv-bw.de/plink/?f=7-198251) explicitly states that Lorenz von Rosenberg issued a fief acknowledgment (Lehenrevers) to Count Johann zu Wertheim for 'das Num. 2 benannte Mannlehen' on 24 November 1496, without naming the locality inside this short abstract. Attribution to Franken rests on direct archival cross-reference within the same numbered Wertheim fief series G-Rep. 2a Rosenberg C: item C 2 (1408-06-21.json; https://www.landesarchiv-bw.de/plink/?f=7-198239) defines 'Num. 2' as Hans von Rosenberg der Ältere's share in Hirschlanden, a core Franconian Rosenberg estate held 1317–1559 (data/books/ai_2026.json). The direct succession of this exact fief runs through Kunz von Rosenberg in C 10 (1476-10-08.json), Asmus von Rosenberg acting as Träger for his late brother's son Lorenz von Rosenberg in C 12 (1491-05-18.json), Lorenz himself coming of age here in C 13 (1496-11-24.json), and Lorenz renewing the same 'Num. 2' fief to Count Michel in C 15 (1498-07-04.json). Independently, 1490-10-28.json (GLA Karlsruhe 44 Nr. 8083, Franken) identifies the minor Lorenz, son of the late Konrad von Rosenberg, as holding a quarter of Burg und Vorhof zu Rosenberg, and 1511-02-24_1.json pairs Lorenz with Friedrich von Rosenberg zu Boxberg, Zaisolph, and Leonhard. No competing house (Mönch, Schenk, Rosenbach) held this Wertheim Hirschlanden fief or had a Lorenz in this succession chain. Confidence is 0.97 rather than 1.0 only because the 1496 abstract abbreviates the estate as 'Num. 2' and the linked scans have not yet been transcribed.",
@@ -14,7 +14,8 @@
       "english": "Lorenz von Rosenberg's fief acknowledgment issued to His Grace Count Johann concerning the male fief specified as No. 2.\n\nDate: 24 November 1496 (on Saint Catherine's Eve).",
       "img": [
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=637&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000000637%2Ftitlaufn_0000198251%2F07_0000198251_0001_7-198251-1.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=637&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000000637%2Ftitlaufn_0000198251%2F07_0000198251_0001_7-198251-1.jpg",
+          "deleted": true
         },
         {
           "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=637&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000000637%2Ftitlaufn_0000198251%2F07_0000198251_0002_7-198251-2.jpg"
