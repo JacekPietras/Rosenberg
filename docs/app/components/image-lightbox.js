@@ -25,6 +25,8 @@ export function setupImageLightbox({ state, repository, rerender, markSaved = ()
   const collectionPrevious = $('#image-lightbox-collection-previous');
   const collectionNext = $('#image-lightbox-collection-next');
   const collectionPosition = $('#image-lightbox-collection-position');
+  const previousImage = $('#image-lightbox-previous');
+  const nextImage = $('#image-lightbox-next');
   const closeButton = $('#image-lightbox-close');
   const cropButton = $('#image-lightbox-crop');
   const transcriptionButton = $('#image-lightbox-transcription');
@@ -168,6 +170,7 @@ export function setupImageLightbox({ state, repository, rerender, markSaved = ()
   };
   let context = null;
   let collectionLinks = null;
+  let documentLinks = null;
   let visibleRegions = [];
   let selectedIndex = null;
   let selectedRegionIndex = null;
@@ -279,6 +282,8 @@ export function setupImageLightbox({ state, repository, rerender, markSaved = ()
     document.querySelectorAll('input[name="image-lightbox-seal-type"]').forEach((input) => { input.disabled = !selected; input.checked = Boolean(selected && (SEAL_TYPES.has(selected.type) ? selected.type : 'unknown') === input.value); });
     if (collectionNavigation) collectionNavigation.hidden = !collectionLinks || collectionLinks.links.length < 2;
     if (collectionPosition) collectionPosition.textContent = collectionLinks ? `${collectionLinks.index + 1} / ${collectionLinks.links.length}` : '';
+    if (previousImage) previousImage.hidden = !documentLinks || documentLinks.index === 0;
+    if (nextImage) nextImage.hidden = !documentLinks || documentLinks.index === documentLinks.links.length - 1;
     if (cropButton) cropButton.hidden = !context?.path?.startsWith('data/documents/') || !currentRegions().some((region) => region?.name === 'text');
     if (transcriptionButton) transcriptionButton.hidden = !context?.path?.startsWith('data/documents/') || !currentRegions().some((region) => region?.name === 'text');
   };
@@ -458,14 +463,37 @@ export function setupImageLightbox({ state, repository, rerender, markSaved = ()
         return currentDriveId ? driveFileId(source) === currentDriveId : source === currentCover;
       });
       const index = matchingLink >= 0 ? matchingLink : 0;
+      documentLinks = null;
       collectionLinks = { entry, entryIndex, links, index };
       openImageLink(links[index]);
       return;
     }
     const link = event.target?.closest?.('.image-link'); if (!link) return; event.preventDefault();
     collectionLinks = null;
+    const gallery = link.dataset.documentPath?.startsWith('data/documents/') && link.closest('.entry-images');
+    const links = gallery ? [...gallery.querySelectorAll('.image-link')] : [];
+    documentLinks = links.length > 1 ? { links, index: links.indexOf(link) } : null;
     openImageLink(link);
   });
+  const moveDocumentImage = async (step) => {
+    if (!documentLinks) return;
+    const nextIndex = documentLinks.index + step;
+    if (nextIndex < 0 || nextIndex >= documentLinks.links.length) return;
+    if (previousImage) previousImage.disabled = true;
+    if (nextImage) nextImage.disabled = true;
+    try {
+      if (context && !await save()) return;
+      documentLinks.index = nextIndex;
+      magnifierPoint = null;
+      magnifierDismissed = false;
+      openImageLink(documentLinks.links[nextIndex]);
+    } finally {
+      if (previousImage) previousImage.disabled = false;
+      if (nextImage) nextImage.disabled = false;
+    }
+  };
+  previousImage?.addEventListener('click', () => moveDocumentImage(-1));
+  nextImage?.addEventListener('click', () => moveDocumentImage(1));
   const moveCollectionCover = async (step) => {
     if (!collectionLinks) return;
     const nextIndex = (collectionLinks.index + step + collectionLinks.links.length) % collectionLinks.links.length;
@@ -707,5 +735,5 @@ export function setupImageLightbox({ state, repository, rerender, markSaved = ()
   descriptionClose?.addEventListener('click', () => { if (description) { description.hidden = true; updateDescriptionLayout(); } });
   lightbox.addEventListener('click', (event) => { if (!context && event.target === lightbox) close(); });
   lightbox.addEventListener('cancel', (event) => { event.preventDefault(); if (lightbox.classList.contains('is-cropping')) stopCrop(); else close(); });
-  lightbox.addEventListener('close', () => { clearTimeout(sealViewTimer); stopCrop(); cropSources = []; setTranscriptionMode(false); if (transcriptionButton) { transcriptionButton.textContent = 'Transcription'; transcriptionButton.disabled = false; transcriptionButton.hidden = true; } image.removeAttribute('src'); annotations.replaceChildren(); if (descriptionText) descriptionText.textContent = ''; if (description) description.hidden = true; stage.style.height = ''; if (preview) preview.hidden = true; context = null; collectionLinks = null; if (collectionNavigation) collectionNavigation.hidden = true; visibleRegions = []; selectedIndex = null; selectedRegionIndex = null; drag = null; regionDrag = null; regionMode = false; regionOverlay?.classList.remove('is-visible', 'is-editing', 'has-pointer'); magnifierPoint = null; magnifierDismissed = false; lightbox.classList.remove('is-editable'); setStatus(''); });
+  lightbox.addEventListener('close', () => { clearTimeout(sealViewTimer); stopCrop(); cropSources = []; setTranscriptionMode(false); if (transcriptionButton) { transcriptionButton.textContent = 'Transcription'; transcriptionButton.disabled = false; transcriptionButton.hidden = true; } image.removeAttribute('src'); annotations.replaceChildren(); if (descriptionText) descriptionText.textContent = ''; if (description) description.hidden = true; stage.style.height = ''; if (preview) preview.hidden = true; context = null; collectionLinks = null; documentLinks = null; if (previousImage) previousImage.hidden = true; if (nextImage) nextImage.hidden = true; if (collectionNavigation) collectionNavigation.hidden = true; visibleRegions = []; selectedIndex = null; selectedRegionIndex = null; drag = null; regionDrag = null; regionMode = false; regionOverlay?.classList.remove('is-visible', 'is-editing', 'has-pointer'); magnifierPoint = null; magnifierDismissed = false; lightbox.classList.remove('is-editable'); setStatus(''); });
 }

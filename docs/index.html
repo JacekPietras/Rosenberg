@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#0d0f11">
   <link rel="icon" type="image/svg+xml" href="assets/von-rosenberg.svg">
   <title>Rosenberg sources</title>
-  <link rel="stylesheet" href="styles.css?v=187">
+  <link rel="stylesheet" href="styles.css?v=189">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css">
 </head>
 <body>
@@ -53,6 +53,8 @@
 
   <dialog id="image-lightbox" class="image-lightbox" aria-label="Image viewer">
     <button id="image-lightbox-close" class="image-lightbox-close" type="button" aria-label="Close image viewer" title="Close"><span class="image-lightbox-close-icon" aria-hidden="true"></span></button>
+    <button id="image-lightbox-previous" class="image-lightbox-navigation previous" type="button" aria-label="Previous image" title="Previous image" hidden>‹</button>
+    <button id="image-lightbox-next" class="image-lightbox-navigation next" type="button" aria-label="Next image" title="Next image" hidden>›</button>
     <div class="image-lightbox-crop-controls">
       <button id="image-lightbox-crop" type="button">Crop</button>
       <button id="image-lightbox-transcription" type="button" hidden>Transcription</button>
@@ -101,6 +103,6 @@
 
   <script defer src="https://cdn.jsdelivr.net/npm/mermaid@10.9.1/dist/mermaid.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
-  <script type="module" src="app.js?v=244"></script>
+  <script type="module" src="app.js?v=245"></script>
 </body>
 </html>
