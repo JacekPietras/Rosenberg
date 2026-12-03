@@ -203,6 +203,6 @@ Susanna, Susanne
 Ursula, Urssel
 Uta, Utha
 Veronika
-Walpurga, Walburga
+Walpurga, Walburga, Walpurg
 Wiltraut, Willertraud, Willtrud, Wiltraud, Wiltrud
 Wyclo, Wiclo, Wiela, Wiele, Wyela, Wyklo, Wyle
