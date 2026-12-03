@@ -1,10 +1,7 @@
 {
   "date": "1414-10-24",
   "place": "Nürnberg",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
+  "label": "Franken",
   "confidence": 0.93,
   "research": "The archival abstract names Hans von Rosenberg as Nürnberg Schultheiß. The same office and period match 1413-05-24.json and 1414-07-12.json; Bidermann [1751], table CCCCIII (data/books/bidermann_1751.json), places the Nürnberg Reichsschultheiß Hans von und zu Rosenberg in the Franken family. This later genealogy is not contemporary proof: 1412-08-17.json calls his wife Elisabeth while Bidermann names Helena Langmantel, leaving a discrepancy. Sulzbach and other same-named houses were considered; the unusual office supports this identification. Bavarian archive: https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++AEE95D6D-5FB5-4BA5-BA61-E70B64215C03. The same dispute appears in 1414-10-24_2.json; 1414-07-12.json names the widow and property in a related transaction.",
   "entries": [
@@ -12,7 +9,7 @@
       "source": "Regesta Boica 12",
       "url": "https://www.digitale-sammlungen.de/en/view/bsb10333804",
       "german": "Ritter Hans von Rosenberg, Schultheiss und die Schöpfen der Stadt zu Nuremberg entscheiden die Streitsache Meister Albrechts, Pfarrers zu sant Sebolt daselbst gegen Anna, Eberhart Quetrers seligen Wittib, wegen der neu erbauten Häuslein unter sant Sebolts Kirchhof am Weinmark zwischen der Schule und des Jacob Gutkauffs Hause dahin, dass diese neuen Häuslein alle nicht höher gebaut werden sollen, als die vorhin abgebrochenen gewesen sind. Zeugen: Weygel Graser und Paulus Vorchtell. G. am Mitwochen vor der heiligen Zwelfpoten tag Symonis vnd Jude.",
-      "english": "Hans von Rosenberg, Ritter and Schultheiß zu Nürnberg, and the city’s Schöpfen decide a dispute between Albrecht, Meister and pastor of St. Sebolt in Nürnberg, and Anna, widow of Eberhard Quetrer, over newly built houses below St. Sebolt’s churchyard at the Weinmarkt, between the school and Jakob Gutkauff’s house. They rule that the new houses must not be built higher than those previously demolished. Witnesses: Weygel Graser and Pauls Vorchtell. Given on the Wednesday before the feast of the apostles Saints Simon and Jude."
+      "english": "Hans von Rosenberg, Ritter, Schultheiß zu Nürnberg, and the city’s Schöpfen decide a dispute between Albrecht, Meister and pastor of St. Sebolt in Nürnberg, and Anna, widow of Eberhard Quetrer, over newly built houses below St. Sebolt’s churchyard at the Weinmarkt, between the school and Jakob Gutkauff’s house. They rule that the new houses must not be built higher than those previously demolished. Witnesses: Weygel Graser and Pauls Vorchtell. Given on the Wednesday before the feast of the apostles Saints Simon and Jude."
     }
   ],
   "facts": [

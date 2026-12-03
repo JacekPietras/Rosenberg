@@ -1,12 +1,8 @@
 {
   "date": "1401-02-24",
   "place": "Nürnberg",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
+  "label": "Franken",
   "confidence": 0.91,
-  "research": "The regest appoints Arnold von Rosenberg imperial Vogt and Amtmann of Schweinfurt. Fouquet connects Arnold the elder, Amtmann of Lauda, with royal claims on Schweinfurt and with the Amberg/Heidelberg Rosenbergs: https://www.historischekommission-muenchen.de/fileadmin/user_upload/dateien/abteilungen/Schriftenreihe/fouquet-2022-die-geliehene-zeit-eines-koenigs.pdf. Compare 1401-02-07_3.json; the city chronicle distinguishes the elder from a later younger Arnold: https://www.stadtarchiv-schweinfurt.de/media/www.stadtarchiv-schweinfurt.de/org/med_5473/45271_chronik_sw_beck.pdf. This supports Franken.",
   "entries": [
     {
       "source": "[Regg. Pfalzgrafen 2] n. 555",
@@ -21,6 +17,9 @@
     },
     {
       "place": "nuremberg"
+    },
+    {
+      "place": "schweinfurt"
     }
   ]
 }

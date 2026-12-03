@@ -2063,6 +2063,7 @@
       "Rosemberg",
       "Rossenberg",
       "Rosseberc",
+      "Rosenberk",
       "Rassenberg",
       "Rossberg",
       "Roesperg",
@@ -2303,6 +2304,19 @@
     "lat": 49.4903925,
     "lon": 9.6695919,
     "description": "The von Rosenbergs owned the village and held tithe rights. In 1397 King Wenceslas granted Arnold and Eberhard von Rosenberg high-court jurisdiction there."
+  },
+  {
+    "id": "schweinfurt",
+    "variations": [
+      "Schweinfurt",
+      "Swinfurt",
+      "Swinfurd",
+      "Schweinfurth"
+    ],
+    "lat": 50.0499945,
+    "lon": 10.233302,
+    "category": "city",
+    "description": "Schweinfurt was an imperial city by 1282."
   },
   {
     "id": "seckendorff",

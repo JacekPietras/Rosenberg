@@ -1,11 +1,7 @@
 {
   "date": "1413-02-18/1461-03-07",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
+  "label": "Franken",
   "confidence": 0.93,
-  "research": "The archival abstract names knight Hans von Rosemberg as Nürnberg Schultheiß. Bidermann [1751], table CCCCII (data/books/bidermann_1751.json), explicitly identifies Hans von und zu Rosenberg, Reichsschultheiß at Nürnberg, with the Franconian family; the matching unusual office and period support the attribution. The related court and Haller inheritance record 1412-12-10.json and 1413-05-24.json corroborate the office, rather than independently proving ancestry. Competing Sulzbach and other Rosenberg families share the name, but no contrary family evidence appears in this abstract. This later vidimus inserts the 1413 court charter, preserved separately as 1413-02-18_2.json.",
   "entries": [
     {
       "source": "StAN, Reichsstadt Nürnberg, Landpflegamt, Kirchen und Orte auf dem Land, Urkunden 94",
@@ -14,12 +10,15 @@
         "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++92E11161-5687-4DDC-B6D1-32BD4DF7D941&parent_id="
       ],
       "german": "Abt Georius d. Klosters St. Egidien in Nüremberg, St. BenedictenO Bamberger Bistums, vidimiert (Veranlasser nicht genannt) den wörtlich inserierten Nürnberger Stadtgerichtsbrief von 1413 Februar 18 (Schultheiß Rr Hans von Rosemberg).",
-      "english": "Abbot Georius of the monastery of St. Egidien in Nüremberg, of the Order of St. Benedict in the Bamberg diocese, authenticates a verbatim insertion of the Nürnberg city court charter of 1413 February 18 (Schultheiß Rr Hans von Rosenberg); the person who requested this is not named."
+      "english": "Abbot Georius of the monastery of St. Egidien in Nüremberg, of the Order of St. Benedict in the Bamberg diocese, authenticates a verbatim insertion of the Nürnberg city court charter of 1413 February 18 (Hans von Rosenberg, Schultheiß); the person who requested this is not named."
     }
   ],
   "mention": [
     {
-      "person": "Hans von Rosenberg"
+      "person": "Hans von Rosenberg",
+      "personTitle": [
+        "Schultheiß"
+      ]
     },
     {
       "place": "nuremberg"

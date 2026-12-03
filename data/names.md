@@ -57,7 +57,7 @@ Gutend, Gudent, Gütenden
 Götz, Gocze, Goczen, Goetz, Gotze, Gotzen, Gotzze, Göß, Götzze
 Günther, Guentherus, Guntherus
 Hank
-Hans, Hanemann, Hannes, Hanns, Hanse, Hanss, Hanß, Iesco, Ioannes, Iohannes, Jan, Jann, Jeschko, Jescho, Jesco, Jesko, Jessco, Ješek, Joannes, Johan, Johann, Johannes, Johanns, Johans, Jon
+Hans, Hanemann, Hannes, Hanns, Hanse, Hansen, Hanss, Hanß, Iesco, Ioannes, Iohannes, Jan, Jann, Jeschko, Jescho, Jesco, Jesko, Jessco, Ješek, Joannes, Johan, Johann, Johannes, Johanns, Johans, Jon
 Hartlieb, Hartlibus
 Hartmann
 Hartmut
@@ -178,7 +178,7 @@ Irmtrud, Irmendrut, Irmentrurt, Irmtraut, Jrmtrudis
 Johanna
 Juliana, Juliane, Julianen
 Jutta, Guda, Gude, Guota, Guote, Gut, Guta, Gute, Gutta, Jeute, Juta
-Katharina, Catharina, Catherine, Katerina, Katherina, Katherine, Kathrein
+Katharina, Catharina, Catherine, Katerina, Katherina, Katherine, Kathrein, Keterlin, Ketherlin, Ketlin, Ketterlin, Kettlin
 Kunigunde, Conegundis, Cunegunda, Cunigunda, Konigunt, Kunegunde, Kunegunt, Kunegunth, Kunigunda, Kunigundis, Kunnegunt, Kunnigund
 Kunne
 Lambert, Lambertus, Lambrecht, Lampert, Lamprecht, Landebert

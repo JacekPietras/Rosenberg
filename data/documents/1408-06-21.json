@@ -1,11 +1,7 @@
 {
   "date": "1408-06-21",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
+  "label": "Franken",
   "confidence": 0.94,
-  "research": "The Wertheim archival regest explicitly identifies Hans the Elder’s fief share in Hirschlanden. Compare the earlier Rosenberg holdings there in 1317 and later records in ai_2026.json: the named holder and specific continuing fief support the Bauland family. Mönch also held nearby lands, so the name and region alone would be insufficient; the Hirschlanden share is the stronger link.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 2a Rosenberg C 2",
@@ -14,10 +10,22 @@
       "english": "Hans von Rosenberg der Ältere issued a fief acknowledgment to Johann zu Wertheim, Graf for his share in Hirschlanden, with all appurtenances in the fields and village.\n\nDate: 21 June 1408 (on the Thursday before the feast of the Nativity of John the Baptist).",
       "img": [
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=637&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000000637%2Ftitlaufn_0000198239%2F07_0000198239_0001_7-198239-1.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=637&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000000637%2Ftitlaufn_0000198239%2F07_0000198239_0001_7-198239-1.jpg",
+          "deleted": true
         },
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=637&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000000637%2Ftitlaufn_0000198239%2F07_0000198239_0002_7-198239-2.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=637&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000000637%2Ftitlaufn_0000198239%2F07_0000198239_0002_7-198239-2.jpg",
+          "seals": [
+            {
+              "person": "Hans von Rosenberg",
+              "position": "0.4564,0.4848",
+              "size": 0.06599999999999999,
+              "width": 0,
+              "wideningRotation": 0,
+              "rotation": -16.8,
+              "type": "full"
+            }
+          ]
         }
       ]
     }
