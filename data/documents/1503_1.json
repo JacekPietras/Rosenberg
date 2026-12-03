@@ -1,9 +1,6 @@
 {
   "date": "1503",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
+  "label": "Franken",
   "confidence": 0.93,
   "research": "Document statements: Bernhard von Berlichingen and Hans von Rosenberg, chosen as guardians of their cousin Hans Jörg von Aschhausen with the consent of Archbishop Berthold of Mainz, settle with the ward's stepfather Martin von Sickingen and mother Margaretha von Berlichingen the use and maintenance of Aschhausen; 'Jörg von Rosenberg, Ritter' seals third among the relatives, alongside the Göler von Ravensburg and Berlichingen cousins, with the consent of Counts Kraft von Hohenlohe and Michael II von Wertheim (Staatsarchiv Ludwigsburg B 503 I U 167; https://www.landesarchiv-bw.de/plink/?f=2-528526). Attribution: the Aschhausen/Jagst-valley network is that of the Franconian (Franken) Rosenbergs. Jörg von Rosenberg, Ritter (Jörg II zu Boxberg) and his brother Michael had already acted as arbitrators for the same Hans von Aschhausen — alongside the same Martin von Sickingen — in 1494-02-16.json (Franken); Konrad and Bernhard von Berlichingen had jointly held shares of Widdern with Georg von Rosenberg and the Seldenecks in 1494-03-01.json and 1495-03-30.json (both Franken); and the sureties of the 1478 Aschhausen debt charter included Hans and Arnold von Rosenberg with the same Göler cousins (1478-10-03.json, same B 503 I series). The Franken house served the archbishops of Mainz, whose consent frames this guardianship (data/books/ai_2026.json). No competing Rosenberg family has Berlichingen, Aschhausen, Göler or Schwäbisch Hall ties. Confidence 0.93.",
   "entries": [
@@ -14,7 +11,27 @@
       "english": "1503 [no month or day] (the year follows at the end of the text)\nBernhard von Berlichingen and Hans von Rosenberg, appointed guardians of their cousin Hans Jörg von Aschhausen with the consent of Erzbischof Berthold von Mainz and on behalf of the family, conclude an amicable agreement with Martin von Sickingen, Hans Jörg’s stepfather, and his wife Margaretha von Berlichingen, Hans Jörg’s mother. The agreement governs the couple’s use and structural maintenance over the next 15 years of Aschhausen and its appurtenances, as inherited from the late Hans von Aschhausen; payment of sums owed to the Archbishop of Mainz; the couple’s obligations to Hans Jörg von Aschhausen and to Anna, sister of the late Hans von Aschhausen; and the transfer of Aschhausen to Hans Jörg after the 15 years have elapsed. In a deed quoted verbatim and dated 1503 (the year follows, with a gap in the text), the couple undertook to abide by this agreement. With the consent of Grafen Kraft von Hohenlohe and Michael [II] von Wertheim, they pledge the dower assigned to Margarethe by the guardians. The two guardians promise to uphold the agreement. The relatives who also affix their seals attest that they appointed Bernhard von Berlichingen and Hans von Rosenberg as guardians and promise to uphold the agreement.\nSeal bearers: 1–2, the parties; 3, Georg von Rosenberg, Ritter; 4–5, the cousins Albrecht and Bernhard Göler [von Ravensburg]; and 6–7, the cousins Götz and Beringer von Berlichingen, all relatives of Hans Jörg von Aschhausen.\nFair copy [?], parchment, incompletely dated; seven seals, of which 1, 4, and 6 are detached [?], 5 damaged, and the wax seal at 7 detached; the tags for seals 1 and 2 are inscribed; dorsal note.\nNote: According to the 1825 finding aid, p. 48a, it arrived from the [subsidiary] archive at Mergentheim [in the Main State Archive in Stuttgart] on 21/22 March 1867.\nProvenance: von Aschhausen.\n\nDate range: 1503.\n\nExtent: 1 charter.",
       "img": [
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=1771&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_2%2Folf%2Fbestand_0000001771%2Ftitlaufn_0000528526%2F02_0000528526_0003_2-528526-3.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=1771&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_2%2Folf%2Fbestand_0000001771%2Ftitlaufn_0000528526%2F02_0000528526_0003_2-528526-3.jpg",
+          "seals": [
+            {
+              "person": "Hans von Rosenberg",
+              "position": "0.3328,0.9225",
+              "size": 0.048499999999999974,
+              "width": 0.109,
+              "wideningRotation": -23.7,
+              "rotation": -15.2,
+              "type": "full"
+            },
+            {
+              "person": "Georg von Rosenberg",
+              "position": "0.4234,0.9147",
+              "size": 0.04599999999999997,
+              "width": 0.19,
+              "wideningRotation": 258.7,
+              "rotation": 9.4,
+              "type": "full"
+            }
+          ]
         },
         {
           "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=1771&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_2%2Folf%2Fbestand_0000001771%2Ftitlaufn_0000528526%2F02_0000528526_0004_2-528526-4.jpg"

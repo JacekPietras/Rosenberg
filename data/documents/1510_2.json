@@ -1,9 +1,6 @@
 {
   "date": "1510",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
+  "label": "Franken",
   "confidence": 0.98,
   "research": "Document statements (Staatsarchiv Ludwigsburg B 397 II Bü 914 and Bü 915; https://www.landesarchiv-bw.de/plink/?f=2-23901 and ?f=2-23902): deliberations of the members of the dissolved Swabian League about the League's expulsion of the von Rosenberg family from Schloss Boxberg, the sale of the Rosenberg inheritance to Elector Palatine Ludwig, and the feud of Hans Thomas von Rosenberg against the Elector Palatine (files dated 1536-1555, with 1510-1511 in the date range). Evidence: data/books/ai_2026.json describes the Franken family as having bought Boxberg in 1381 and lost the castle to the Swabian League in 1523, lists Hans Thomas von Rosenberg zu Boxberg [1517-1537] and the sale of claims to the Palatinate in 1561; Hans Thomas appears in the many Franken documents listed by the label-range tool (e.g. 1516_1.json, 1523_1.json, 1534_1.json, 1537_2.json). Boxberg, the League's action and the Palatine feud are all specific to the Franken house; no competing Rosenberg family is attested at Boxberg. Direct: place, family expulsion, sale to the Palatinate and Hans Thomas are stated in the abstract. Inference: none beyond matching these with the Franken house. Confidence 0.98. Classification basis: archival abstract.",
   "entries": [

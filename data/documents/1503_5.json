@@ -1,9 +1,6 @@
 {
   "date": "1503",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
+  "label": "Franken",
   "confidence": 0.95,
   "research": "Archival abstract (Hohenlohe-Zentralarchiv Neuenstein We 5 Bü 3719): agreement drawn up by Markgraf Friedrich II von Brandenburg-Ansbach on the division of the tax revenues of the village of Münster between Hohenlohe and the Herren von Rosenberg, 1503. The same archive's parallel fonds identifies the parties precisely: 'Schiedsspruch des Markgrafen Friedrich von Brandenburg-Ansbach in Streitigkeiten zwischen Graf Johann von Hohenlohe und Zaisolf von Rosenberg wegen Raisgeld und anderer Schatzungen zu Münster, 1503' (Ni 10 Bd 2, fol. 139, certified copy of 1661; the same contract with Zaisolf's 1507 Revers on the pledged Hohenlohe share of Münster in Ni 10 Bd 10, fol. 136-153; findbuch: https://www2.landesarchiv-bw.de/ofs21/olf/struktur.php?anzeigeKlassi=001.001&bestand=19790&klassi= and https://www.archivportal-d.de/item/KWYC3ZZZCK44OX4VNYTLEWGFKYBQFFTA). Ni 10 is the fonds 'Rosenberg-Hatzfeldtsche Herrschaften', centered on Haltenbergstetten-Laudenbach; Haltenbergstetten (castle and market) is a documented seat of the Bauland von Rosenberg (Franken) [1415-1621] in data/books/ai_2026.json and passed after the line ended (1632) to the counts of Hatzfeld (https://de.wikipedia.org/wiki/Schloss_Haltenbergstetten). The counterparty Zaisolf von Rosenberg (d. 1538), 'Herr' of Haltenbergstetten, was enfeoffed with Schloss and Markt Haltenbergstetten by Bishop Konrad von Thüngen of Würzburg in 1520 (Hohe Registratur des Lorenz Fries: https://www.historisches-unterfranken.uni-wuerzburg.de/fries/fries-results.php?eintrag=3266) and appears as 'Zaisolf von Rosenberg zu Niederstetten' in 1509-03-19_2.json — Niederstetten adjoins Münster (Main-Tauber-Kreis). Attribution to Franken is thus direct (named Zaisolf plus the Rosenberg-Hatzfeld fonds context), not merely regional; no competing Rosenberg family held rights in Münster, and the Mönch von Rosenberg holdings (Adelsheim area) lie farther west.",
   "entries": [

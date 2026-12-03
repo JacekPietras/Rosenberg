@@ -1,10 +1,7 @@
 {
   "date": "1504-11-06",
   "place": "Rosenheim",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
+  "label": "Franken",
   "confidence": 0.95,
   "research": "King Maximilian's letter to the late Duke Georg of Bavaria's subjects (RI XIV,4,1 n. 19301, https://www.regesta-imperii.de/id/1504-11-06_3_0_14_4_0_3585_19301) answers a hostile manifesto reportedly issued under the seals of Count Johann zum Leichtenberg, Johann Herr zu Weytmul, Jörg Wispekh, Mang von Habsperg, Georg von Rosenberg, Adam von Törringen, Sigmund von Tingen, and Kaspar von Wallenfells — the captains of Duke Ruprecht's party in the Landshut War of Succession. The document gives Georg no seat, so the family attribution is inference from the identical person, role, and campaign in sibling records: he fled Traunstein/Trostberg (1504-11-01.json, 1504-11-02.json), is named among Ruprecht's war leaders with Wisbeck and Törring in 1504-11.json, and was gravely wounded in the arm (1504-12-03.json, 1504-12-06.json); RI XIV,4,1 n. 19256 (1504-10-22_2.json) calls 'Jörg von Rosenberg und andere aus dem Land Franken' adherents of the late Duke Ruprecht under the imperial ban executed by Erasmus von Wertheim (same mandate as 1504-10-12.json and 1504-10-22_1.json, both labeled Franken). Sibling records identify this captain as Ritter Jörg von Rosenberg zu Boxberg: councillor and Hauptmann of Kurfürst Philipp von der Pfalz (1503-08-07.json, GLA Karlsruhe 67 Nr. 819, 184, Franken), 'Ritter Jörg von Rosenberg zu Boxberg' (1502-06-05.json, GLA 69 von Helmstatt U 599, Franken), feuding with Graf Asmus von Wertheim (1501_8.json, 1501_10.json; scholarship cited there incl. Klaus Graf, https://hsozkult.geschichte.hu-berlin.de/BEITRAG/essays/grkl0500.htm), and holding Lauda fiefs of the Palatinate in 1505 (1505-08-12.json, Franken). Boxberg is a signature estate of the Franken (Bauland/Odenwald) Rosenbergs, who served the counts palatine (data/books/ai_2026.json). Competing families are implausible: Schenk bearers are styled 'Schenk' and belong to Würzburg/Roßberg, the Rožmberks (Czechia) had no Georg in 1504, and Mönch is unattested after 1421. Proposed: Franken, confidence 0.95.",
   "entries": [

@@ -3,7 +3,7 @@
 // Age titles are in titles-age.md.
 
 // offices
-Amtmann, Amtman, Ambtman, Ambtmann, Amptman, Amptmann, Ambetman, Amman
+Amtmann, Amtman, Ambtman, Ambtmann, Amptman, Amptmann, Ambetman, Amman, Amtmanns
 Vogt, Voigt, advocatus, Vogtei, Voyt, Foyt, Voit, Voget, voyd, Vogts, Vauth
 Obervogt
 Reichsvogt, Reichs Vogt, Reichs-Vogt
@@ -27,7 +27,7 @@ der Rote, Rufus
 König Armleder, Armleder, King Armleder, Rex Armleder
 
 // territorial titles
-Bischof, Bischove, Bischofe, Bischofs, Bischofes, Bischoff, Bischoffe, Bischoffs, Bischoffes, Biſchof, Biſchofs, Biſchoff, Biſchoffs, episcopus, episcopi, episcopo, episcopum, Bishop
+Bischof, Bischove, Bischofe, Bischofs, Bischofes, Bischoff, Bischoffe, Bischoffs, Bischoffes, Biſchof, Biſchofs, Biſchoff, Biſchoffs, episcopus, episcopi, episcopo, episcopum, Bishop, Bischofselekt
 Fürstbischof, Fürstbischofs, Prince-Bishop, Prince Bishop
 Erzbischof, Erzbischove, Erzbischofe, Erzbischofs, Erzbischofes, Erzbischoff, Erzbischoffe, Erzbischoffs, Erzbischoffes, archiepiscopus, Archbishop
 Pfalzgraf, Pfalzgrafen, Pfalzgrave, Pfalzgraven, Count Palatine

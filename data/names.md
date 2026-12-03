@@ -37,7 +37,7 @@ Egilolf, Egelolf, Egli, Eglof, Eglolf, Eglolff, Egollff
 Eitel, Eydel, Eytal, Eytel, Ital, Itel, Ydel, Ytel
 Engel
 Engelhard, Engelhardus, Engelhart, Engelhert, Engilhard
-Erasmus, Asinus, Asmus
+Erasmus, Asinus, Asmus, Eraßmus
 Erhard
 Erkinger
 Ernst, Arnest, Arnestus, Ehrenfried, Erinze, Erwin
