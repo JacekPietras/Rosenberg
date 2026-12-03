@@ -179,6 +179,7 @@ def order_document(document):
         isinstance(labels, list) and RESEARCH_LABELS.intersection(labels)
     ):
         reordered.pop("research")
+        reordered.pop("confidence", None)
         changed = True
     if reordered.get("deleted") == "true":
         reordered["deleted"] = True
@@ -353,6 +354,7 @@ def main(argv=None):
                 )
                 if research_removed:
                     document.pop("research", None)
+                    document.pop("confidence", None)
                 if labels is not None or research_removed:
                     try:
                         original = path.read_text(encoding="utf-8")

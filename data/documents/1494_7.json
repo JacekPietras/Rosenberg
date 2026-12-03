@@ -1,11 +1,7 @@
 {
   "date": "1494",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
+  "label": "Franken",
   "confidence": 0.97,
-  "research": "The regest names Erasmus von Rosenberg as Amtmann zu Uffenheim and sealer of the Welbhausen sale. 1494-08-28.json identifies Asmus of that office and his son Jeronimus with Waldmannshofen property; local history identifies the Uffenheim official as the buyer of Waldmannshofen and a member of the Franconian house (https://www.waldmannshofen.de/geschichtlicher_ueberblick.htm). The office and chronology provide a distinctive identification.",
   "entries": [
     {
       "source": "StABa, Kloster Michelsberg, Urkunden 1552",
@@ -19,7 +15,10 @@
   ],
   "mention": [
     {
-      "person": "Erasmus von Rosenberg"
+      "person": "Erasmus von Rosenberg",
+      "personTitle": [
+        "Amtmann zu Uffenheim"
+      ]
     },
     {
       "place": "michelsberg"

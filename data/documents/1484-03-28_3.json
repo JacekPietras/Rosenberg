@@ -1,8 +1,6 @@
 {
   "date": "1484-03-28",
   "label": "Franken",
-  "confidence": 0.94,
-  "research": "The Wertheim regest records Friedrich von Rosenberg exchanging property at Boxberg with Michel Arnold. Boxberg is the distinctive seat acquired by the Franconian Rosenbergs, and 1470-03-19.json records their holdings and conflict there. The abstract does not identify Friedrich’s branch, but the specified estate supports Franken.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim R-US 1484 März 28",
@@ -21,13 +19,16 @@
   ],
   "mention": [
     {
+      "person": "Arnold von Rosenberg"
+    },
+    {
       "place": "boxberg-town"
     },
     {
       "person": "Friedrich von Rosenberg"
     },
     {
-      "person": "Michael Arnold von Rosenberg"
+      "person": "Michael von Rosenberg"
     }
   ]
 }
