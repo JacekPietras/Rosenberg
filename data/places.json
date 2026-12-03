@@ -336,6 +336,14 @@
     "showOnMap": false
   },
   {
+    "id": "brandenstein",
+    "variations": [
+      "Brandenstein",
+      "Brandenstain"
+    ],
+    "showOnMap": false
+  },
+  {
     "id": "braniewo",
     "showOnMap": false,
     "variations": [
@@ -1030,7 +1038,8 @@
     "variations": [
       "Gültlingen",
       "Giltlingen"
-    ]
+    ],
+    "showOnMap": false
   },
   {
     "id": "haardt",
