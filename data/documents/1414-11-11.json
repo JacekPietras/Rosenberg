@@ -1,9 +1,6 @@
 {
   "date": "1414-11-11",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
+  "label": "Franken",
   "confidence": 0.98,
   "research": "The regest calls the co-sealer Eberhard von Rosenberg zu Jagsperk. The 1408 charter 1408-11-11_1.json names Eberhard zu Jagstberg as brother of Arnold the Younger zu Boxberg and cousin of Konrad zu Boxberg, establishing the Franken connection directly. The Würzburg university edition documents Eberhard’s 1411–1412 Jagstberg pledge: https://www.historisches-unterfranken.uni-wuerzburg.de/fries/fries-results.php?eintrag=3781. The contemporary seat and unusual name strongly identify the 1414 co-sealer with him.",
   "entries": [
@@ -11,14 +8,14 @@
       "source": "Regesta Boica 12",
       "url": "https://www.digitale-sammlungen.de/en/view/bsb10333804",
       "german": "Eberhart von Bachenstein vermacht seiner ehelichen Hausfrau Justina, gebornen von Seckendorff, 1800fl. rhn, Schwäbische Währung als Morgengabe auf alle Güter, die er von seinem Schwager, Arnolt von Seckendorff zu Mern erkauft hat, mit Namen Annfelden, Heczelsweyler, Erlachen, Mewsselsweyler, den Zehenten zu Waczendorf und Stainpachlein, endlich ein Gütlein und 5 Tagwerk Wiesen an der Art bey Windsheim an der Aysch, doch unbeschadet des Wiederlösungs-Rechts, welches genanntem von Seckendorff darauf verwilligt ist. Mitsiegler: Engelhart von Bachenstein, sein Bruder, Chorherr zu Eystet, Eberhart von Rosenberk zu Jagsperk und die Burger des Rats der Stat Herriden. G. an sand Merteinstag. (c. 4 S.)",
-      "english": "Eberhard von Bachenstein assigns his lawful wife Justina von Seckendorf a Morgengabe of 1,800 Rhine guilders in Swabian currency, secured on all the properties he bought from his Schwager Arnold von Seckendorf, zu Mern: Annfelden, Heczelsweyler, Erlachen and Mewsselsweyler; the tithes at Waczendorf and Stainpachlein; and a small property and five Tagwerk of meadows on the Art near Windsheim an der Aysch. Arnold’s agreed right of redemption is preserved. Co-sealers: Engelhard von Bachenstein, Eberhard’s brother and Chorherr zu Eystet; Eberhard von Rosenberk, zu Jagsperk; and the citizens of the council of Herriden. Given on St. Martin’s Day. (With four seals.)"
+      "english": "Eberhard von Bachenstein assigns his lawful wife Justina von Seckendorf a Morgengabe of 1,800 Rhine guilders in Swabian currency, secured on all the properties he bought from his Schwager Arnold von Seckendorf, zu Mern: Annfelden, Heczelsweyler, Erlachen and Mewsselsweyler; the tithes at Waczendorf and Stainpachlein; and a small property and five Tagwerk of meadows on the Art near Windsheim an der Aysch. Arnold’s agreed right of redemption is preserved. Co-sealers: Engelhard von Bachenstein, Eberhard’s brother and Chorherr zu Eystet; Eberhard von Rosenberg, zu Jagsperk; and the citizens of the council of Herriden. Given on St. Martin’s Day. (With four seals.)"
     }
   ],
   "facts": [
     {
-      "person": "Eberhard von Rosenberk",
+      "person": "Eberhard von Rosenberg",
       "personTitle": [
-        "zu Jagsperk"
+        "zu Jagstberg"
       ],
       "type": "generic",
       "content": "co-sealed Eberhard von Bachenstein’s assignment of a Morgengabe to his wife Justina von Seckendorf."
@@ -57,6 +54,9 @@
     }
   ],
   "mention": [
+    {
+      "place": "jagstberg"
+    },
     {
       "place": "seckendorff"
     }
