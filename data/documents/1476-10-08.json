@@ -1,9 +1,6 @@
 {
   "date": "1476-10-08",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
+  "label": "Franken",
   "confidence": 0.96,
   "research": "The Wertheim regest identifies Kunz’s fief by reference to no. 2 of the same series. 1408-06-21.json describes the no. 2 fief as Hans the Elder’s Hirschlanden share, and 1454-06-27.json records a later acknowledgment for the same fief. This specific continuity supports Franken despite the abbreviated present abstract.",
   "entries": [
@@ -23,7 +20,18 @@
           "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=637&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000000637%2Ftitlaufn_0000198248%2F07_0000198248_0003_7-198248-3.jpg"
         },
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=637&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000000637%2Ftitlaufn_0000198248%2F07_0000198248_0004_7-198248-4.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=637&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000000637%2Ftitlaufn_0000198248%2F07_0000198248_0004_7-198248-4.jpg",
+          "seals": [
+            {
+              "person": "Kunz von Rosenberg",
+              "position": "0.4623,0.5821",
+              "size": 0.05949999999999998,
+              "width": 0.116,
+              "wideningRotation": -35.1,
+              "rotation": -11.5,
+              "type": "full"
+            }
+          ]
         }
       ]
     }
