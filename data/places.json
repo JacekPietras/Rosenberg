@@ -1463,6 +1463,18 @@
     "showOnMap": false
   },
   {
+    "id": "lohr",
+    "variations": [
+      "Lohr",
+      "Lore",
+      "Lorch"
+    ],
+    "category": "village",
+    "lat": 49.328056,
+    "lon": 10.168611,
+    "description": "Lohr, now part of Insingen, lies between Rothenburg ob der Tauber and Insingen. A 1415 judgment concerned the great and small tithes there; its confirmation to Kunz von Rosenberg followed in 1420. The related 1418 record describes Lore as a village between Rothenburg and Insingen."
+  },
+  {
     "id": "madenburg",
     "variations": [
       "Madenburg",
