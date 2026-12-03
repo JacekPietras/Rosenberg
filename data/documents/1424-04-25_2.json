@@ -1,25 +1,91 @@
 {
   "date": "1424-04-25",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
+  "label": "Franken",
   "confidence": 0.95,
   "research": "The archive abstract identifies Kunz the Younger of Bartenstein among sureties for Reinhard von Ossiken. The same transaction in 1424-04-25_1.json names both Kunz the Younger zu Bartenstein and Kunz the Elder zu Reichelsburg, and 1423-04-23_1.json links these two men as sureties for Reinhard von Uissigheim. Bartenstein acquisition and Röttingen house are matched to Konrad in 1421_2.json and 1432-03-12.json; these distinctive estate and transaction links support the Franconian family over Mönch or Schenk, though the precise identities of same-named Kunz bearers remain inferred.",
+  "transcribed": true,
   "entries": [
     {
       "source": "Deutschordenszentralarchiv, Wien Mergentheim, 3165",
       "url": "https://www.monasterium.net/mom/AT-DOZA/Urkunden/3165/charter",
-      "german": "Kunz v. Rosenberg der Jüngere zu Bartenstein, Kunz v. Ochsenfurt, Rudeger Suczel, Hans v. Dettenheim, Dietrich Geyer und Hartrecht, Truchseß, bürgen dem Deutschmeister Eberhard v. Saunsheim für Reinhard v. Ossiken über 2.800 fl für Schloß Zimmern.\n\nSiegel: 7 Siegel der Aussteller an Perg.-Streifen, 4. fehlt.",
-      "english": "Kunz von Rosenberg der Jüngere zu Bartenstein, Kunz von Ochsenfurt, Rudeger Suczel, Hans von Dettenheim, Dietrich Geyer, and Hartrecht Truchseß stand surety to the Teutonic Order's Grand Master Eberhard von Seinsheim for Reinhard von Ossiken for 2,800 florins for Zimmern Castle.\n\nSeals: Seven seals of the issuers on parchment strips; the fourth is missing.",
+      "summary": "Kunz v. Rosenberg der Jüngere zu Bartenstein, Kunz v. Ochsenfurt, Rudeger Suczel, Hans v. Dettenheim, Dietrich Geyer und Hartrecht, Truchseß, bürgen dem Deutschmeister Eberhard v. Saunsheim für Reinhard v. Ossiken über 2.800 fl für Schloß Zimmern.\n\nSiegel: 7 Siegel der Aussteller an Perg.-Streifen, 4. fehlt.",
+      "german": "Ich Cuntz von Rosenberg der alte zu Reychelsh[?] Ich Cuntz von Rosenberg der Junge zu Bartenstein Ich Cuntz von Ochsenfurt Ich Rudiger\nSützel Ich Hans von Dottenheim Ich Dietrich Geyer vnd Ich Hartrach Truchses bekennen offenlich mit diesem brieffe Als wir vns\nverstanden haben vnd burgen worden sin dem Erwirdigen vnserm herren herren Eberhart von Seinsheim[?] Meister Deutsches ordens\nin Dutschen vnd welschen landen vnd sinen nachkomen für Reinhart von Uissikem[?] vnd sin erben für zweytusent vnd\nachthundert gulden als von des Slosz wegen Zymern nach Inhaltunge solichs brieffs der darüber geben ist vnd den vor versigelt\nhaben die der selbe Reinhart dem obgenanten vnserm herren dem Meister vff Sant Peters tag Cathedra genant nehstvergangen\nbezalt solt haben darumbe vnser herre der Meister im ziele geben hat bis vff Sant Peters tag Cathedra nehstkomende Also\ngloben vnd geredden wir in guten truwen in solcher burgschafft vnentlassen[?] zu beliben Als lange bis der obgenante\nMeister oder sin nachkomen von Reinhart bezalt oder sinen erben solicher Summe geldes gentzlich entricht vnd bezalet wirt\nvnd stete vnd veste zu halten vnd zu thun in aller masse als wir vns in dem obgenanten brieffe verschriben haben on alle geuerde\nvnd des zu vrkunde hat vnser iglicher sin eigen Ingesigel an diesen brieff gehangen der geben ist an Sant Marcus tag\nNach Cristi geburte vierzehenhundert vnd in dem vier vnd zwentzigisten Jare",
+      "english": "We, Kunz von Rosenberg der Alte zu Reichelsburg[?], Kunz von Rosenberg der Junge zu Bartenstein, Kunz von Ochsenfurt, Rüdiger Sützel, Hans von Dottenheim, Dietrich Geyer and Hartrach Truchsess, publicly acknowledge with this letter that we have bound ourselves and become sureties to the venerable our lord, lord Eberhard von Seinsheim[?], Master of the Teutonic Order in German and Welsh lands, and his successors, for Reinhard von Uissigheim[?] and his heirs for two thousand eight hundred gulden concerning the castle of Zimmern, according to the contents of the letter given about it, which we previously sealed; this sum the said Reinhard should have paid to our aforementioned lord the Master on St. Peter's Chair day last past. Because our lord the Master has given him a term until the next St. Peter's Chair day, we therefore promise in good faith to remain in this suretyship unreleased[?] until the aforementioned Master or his successors are fully satisfied and paid that sum of money by Reinhard or his heirs, and to keep this firmly and steadfastly and to do so in every respect as we bound ourselves in the aforementioned letter, without any fraud. And in witness whereof each of us has hung his own seal on this letter, which was given on St. Mark's day, after Christ's birth fourteen hundred and in the twenty-fourth year.",
       "img": [
         {
-          "src": "https://images.monasterium.net/pics/AT-DOZA/Urkunden/DOZA-Urkunden_14240425_r.jpg"
+          "src": "https://images.monasterium.net/pics/AT-DOZA/Urkunden/DOZA-Urkunden_14240425_r.jpg",
+          "regions": [
+            {
+              "x": 0.1416,
+              "y": 0.2348,
+              "width": 0.6338,
+              "height": 0.3053,
+              "name": "text"
+            }
+          ],
+          "seals": [
+            {
+              "person": "Kunz von Rosenberg",
+              "position": "0.1896,0.7465",
+              "size": 0.10600000000000002,
+              "width": 0.486,
+              "wideningRotation": -0.7,
+              "rotation": 4.7,
+              "type": "full"
+            },
+            {
+              "person": "Kunz? von Rosenberg",
+              "position": "0.4973,0.7411",
+              "size": 0.11050000000000001,
+              "width": 0.036,
+              "wideningRotation": -16.6,
+              "rotation": -5.8,
+              "type": "full"
+            }
+          ]
         },
         {
-          "src": "https://images.monasterium.net/pics/AT-DOZA/Urkunden/DOZA-Urkunden_14240425_v.jpg"
+          "src": "https://images.monasterium.net/pics/AT-DOZA/Urkunden/DOZA-Urkunden_14240425_v.jpg",
+          "deleted": true
         }
       ]
+    }
+  ],
+  "facts": [
+    {
+      "person": "Kunz von Rosenberg",
+      "personTitle": [
+        "der Alte",
+        "zu Reichelsburg"
+      ],
+      "type": "generic",
+      "content": "stood surety to Eberhard von Seinsheim for Reinhard von Uissigheim regarding payment for Zimmern Castle."
+    },
+    {
+      "person": "Kunz von Rosenberg",
+      "personTitle": [
+        "der Junge",
+        "zu Bartenstein"
+      ],
+      "type": "generic",
+      "content": "stood surety to Eberhard von Seinsheim for Reinhard von Uissigheim regarding payment for Zimmern Castle."
+    },
+    {
+      "person": "Eberhard von Seinsheim",
+      "personTitle": [
+        "Meister Deutsches Ordens in Deutschen und welschen Landen"
+      ],
+      "type": "title"
+    },
+    {
+      "person": "Eberhard von Seinsheim",
+      "type": "generic",
+      "content": "granted Reinhard von Uissigheim a term for payment for Zimmern Castle until the next St. Peter's Chair day."
+    },
+    {
+      "person": "Reinhard von Uissigheim",
+      "type": "generic",
+      "content": "owed Eberhard von Seinsheim payment for Zimmern Castle."
     }
   ],
   "mention": [
@@ -27,14 +93,7 @@
       "person": "Dietrich Geyer"
     },
     {
-      "person": "Eberhard von Seinsheim"
-    },
-    {
-      "person": "Kunz von Rosenberg",
-      "personTitle": [
-        "der Jüngere",
-        "zu Bartenstein"
-      ]
+      "person": "Hans von Dottenheim"
     },
     {
       "place": "zimmern"
