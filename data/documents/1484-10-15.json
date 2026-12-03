@@ -1,0 +1,25 @@
+{
+  "date": "1484-10-15",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.98,
+  "research": "The archival finding aid dates this receipt to 1484, outside its stated collection range of 1454–1479. The associated 1478 service contract refers to Boxberg and Oberschüpf, holdings of the Franken family; see 1452-10-02_1.json for Rosenberg co-heirs and their Boxberg shares. The collection dates remain unresolved.",
+  "entries": [
+    {
+      "source": "Staatsarchiv Ludwigsburg JL 425 Bd 4 Qu. 119",
+      "url": "https://www.landesarchiv-bw.de/plink/?f=2-753924",
+      "german": "Quittung des Jörg [II.] von Rosenberg über den Empfang seines Dienstgeldes gegen DM Reinhard von Neipperg, 1484 Okt. 15.\n\nLaufzeit: 1454-1479",
+      "english": "receipt by Jörg [II] von Rosenberg for the payment of his service wages, with Master Reinhard von Neipperg, 15 October 1484."
+    }
+  ],
+  "mention": [
+    {
+      "person": "Georg von Rosenberg"
+    },
+    {
+      "person": "Reinhard von Neipperg"
+    }
+  ]
+}
