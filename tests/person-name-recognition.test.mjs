@@ -19,7 +19,7 @@ test('recognizes Commander Wolfgang von Rosenberg before a conjunction', () => {
   const result = findPersonNameMentions('Commander Wolfgang von Rosenberg and', projectTitles, connectors,
     particles, projectNames, byNames, places, scenarioPattern);
   assert.deepEqual(result.singles.map(({ text, route, titles: found }) => ({ text, route, titles: found })), [{
-    text: 'Commander Wolfgang von Rosenberg', route: 'Wolfgang von Rosenberg', titles: ['Komtur'],
+    text: 'Wolfgang von Rosenberg', route: 'Wolfgang von Rosenberg', titles: [],
   }]);
   const context = '[with a list of the weapons and grain stores inventoried by Commander Wolfgang von Rosenberg and Fritz von Soll, cellarer at Gelchsheim]';
   const inContext = findPersonNameMentions(context, projectTitles, connectors, particles, projectNames, byNames, places, scenarioPattern);

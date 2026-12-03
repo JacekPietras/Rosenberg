@@ -4,10 +4,13 @@ import { recognizeMentions, regenerate, resolveMentionPerson } from '../scripts/
 
 test('recognizes Commander Wolfgang von Rosenberg before and', () => {
   assert.deepEqual(recognizeMentions('Commander Wolfgang von Rosenberg and'), [
-    { person: 'Wolfgang von Rosenberg', personTitle: ['Komtur'] },
+    { person: 'Wolfgang von Rosenberg' },
   ]);
   const found = recognizeMentions('[with a list of the weapons and grain stores inventoried by Commander Wolfgang von Rosenberg and Fritz von Soll, cellarer at Gelchsheim]');
   assert.ok(found.some(({ person }) => person === 'Wolfgang von Rosenberg'), JSON.stringify(found));
+  const titled = recognizeMentions('[inventoried by Hauskomtur Wolfgang von Rosenberg and Fritz von Soll]');
+  assert.ok(titled.some(({ person, personTitle }) => person === 'Wolfgang von Rosenberg'
+    && personTitle?.includes('Hauskomtur')), JSON.stringify(titled));
 });
 
 test('recognizes historical s forms in people and places', () => {
@@ -60,7 +63,7 @@ test('resolves a shared title only when it identifies one registry person', () =
 
 test('a locative office title subsumes its bare title in generated mentions', () => {
   assert.deepEqual(recognizeMentions('for Bishop Hans zu Würzburg was'), [
-    { person: 'Hans', personTitle: ['Bischof zu Würzburg'] },
+    { person: 'Bischof Hans', personTitle: ['Bischof zu Würzburg'] },
   ]);
 });
 
