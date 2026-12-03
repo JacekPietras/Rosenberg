@@ -1,12 +1,8 @@
 {
   "date": "1442",
   "place": "Frankfurt",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
+  "label": "Franken",
   "confidence": 0.98,
-  "research": "Chmel no. 904 identifies knight Konrad, his wife Margaretha née Seinsheim, and Gutzheim Castle: https://www.regesta-imperii.de/id/1442-00-00_72_0_13_0_0_904_904. Würzburg University’s castle database identifies the same named couple with Gnötzheim and the Rosenberg tenure lasting until ca. 1600–1632: https://www.historisches-unterfranken.uni-wuerzburg.de/burgen/burgen-einzeln.php?burg=125. The unusually specific spouse and estate match the Franken branch; Gutzheim is interpreted as Gnötzheim.",
   "entries": [
     {
       "source": "Chmel n. 904",
@@ -16,6 +12,9 @@
     }
   ],
   "mention": [
+    {
+      "place": "gnoetzheim"
+    },
     {
       "person": "Konrad von Rosenberg",
       "personTitle": [
