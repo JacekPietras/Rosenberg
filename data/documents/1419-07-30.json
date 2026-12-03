@@ -1,9 +1,6 @@
 {
   "date": "1419-07-30",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
+  "label": "Franken",
   "confidence": 0.99,
   "research": "The archival abstract names Arnold and his wife Christina von Handschuhsheim and describes Boxberg appurtenances. The same couple bought a quarter of Boxberg in the transcribed 1415-08-01.json; 1419-07-22.json is the matching consent. These specific links establish the Franconian house. Schönhuth appears to describe this quarter sale but dates it to Saturday after St James's Day (29 July), whereas the archival abstract dates it to Sunday (30 July); he also describes a separate sale of three quarters on the same day. The passage was supplied by the user; its page number and transcription have not been independently checked against the scan.",
   "entries": [
@@ -14,7 +11,18 @@
       "english": "30 July 1419 (Sunday after St James the Apostle's Day). Arnold von Rosenberg and his wife Christiana von Handschuhsheim sell to Schönthal Abbey their annual rent from the Schönthal farm and village of Gommersdorf, formerly an appurtenance of Boxberg Castle, arising from the tithe in the village and district of Gommersdorf and held as a fief from Elector Ludwig [III], Count Palatine of the Rhine.\nSureties: (1) Herold von Aschhausen, (2) Wiprecht von Thann, (3) Lupold der Junge von Seldeneck and (4) Fritz von Weiler.\nSealers: (1–2) the grantors; (3–6) the sureties.\nOriginal parchment; 6 seals, the 2nd, 3rd and 5th damaged, with labeled slips. Reverse: Charter of purchase of one quarter of the rent at Gommersdorf; “A letter of purchase for the other quarter of the rent or annual dues which we are to pay yearly from the tithe and farm at Gommersdorf.”\nNote: See the Electoral Palatine letter of consent of 22 July 1419, U 440.\n\nTerm: 1419\n\nExtent: 1 charter",
       "img": [
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=1771&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_2%2Folf%2Fbestand_0000001771%2Ftitlaufn_0000624357%2F02_0000624357_0003_2-624357-3.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=1771&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_2%2Folf%2Fbestand_0000001771%2Ftitlaufn_0000624357%2F02_0000624357_0003_2-624357-3.jpg",
+          "seals": [
+            {
+              "person": "Arnold von Rosenberg",
+              "position": "0.2048,0.7711",
+              "size": 0.048999999999999974,
+              "width": 0.501,
+              "wideningRotation": -16.7,
+              "rotation": -6.1,
+              "type": "full"
+            }
+          ]
         },
         {
           "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=1771&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_2%2Folf%2Fbestand_0000001771%2Ftitlaufn_0000624357%2F02_0000624357_0004_2-624357-4.jpg"
