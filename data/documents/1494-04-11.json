@@ -1,9 +1,6 @@
 {
   "date": "1494-04-11",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
+  "label": "Franken",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein GA 5 U 2084",
@@ -12,10 +9,22 @@
       "english": "11 April 1494: Heinrich Wernlin, Frühmesser at the Holy Cross in Weikersheim, sells to Count Gotfried von Hohenlohe several vineyards, kitchen gardens, arable plots, and meadows at Weikersheim for 110 Rhenish gulden. Sealers: Siegmund von Uissigheim zu Zimmern; Konrad von Finsterlohr zu Laudenbach. Dated Friday after the Sunday of Quasimodogeniti 1494. Parchment; both seals are hanging.\n\nTerm: 1494\n\nExtent: One charter",
       "img": [
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000295872%2F03_0000295872_0001_3-295872-1.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000295872%2F03_0000295872_0001_3-295872-1.jpg",
+          "seals": [
+            {
+              "person": "Siegmund von Uissigheim",
+              "position": "0.3493,0.8505",
+              "size": 0.062499999999999986,
+              "width": 0.126,
+              "wideningRotation": 267.2,
+              "rotation": 0,
+              "type": "full"
+            }
+          ]
         },
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000295872%2F03_0000295872_0002_3-295872-2.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000295872%2F03_0000295872_0002_3-295872-2.jpg",
+          "deleted": true
         }
       ]
     }

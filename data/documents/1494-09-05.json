@@ -1,10 +1,7 @@
 {
   "date": "1494-09-05",
   "place": "Löwen",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
+  "label": "Franken",
   "confidence": 0.95,
   "research": "Direct text: The imperial regest (RI XIV,1 n. 990) states that King Maximilian voided the summons against Cunz von Tattenhein and referred Arnold von Rosenberg, who had appealed to the king against a judgment of the Archbishop of Mainz, back to the Mainz court; it does not itself name the disputed estate or state the parties' kinship. Inference and corroboration: Although 1470-03-19.json alone (listing Arnold von Rosenberg among Schüpf co-heirs alongside Dottenheim relatives) did not previously establish identity, new corroboration directly links this appeal to the documented Franconian Schloss Schüpf dispute. On 9 May 1493 Archbishop Berthold of Mainz issued an arbitration award between Konz von Dottenheim and Arnold von Rosenberg over possession of Schloss Schüpf and its appurtenances (1493-05-09.json, GLA Karlsruhe 43 Nr. 5041, https://www.landesarchiv-bw.de/plink/?f=4-1786781), matching the Mainz judgment appealed here 16 months later. The continuing litigation before the Imperial Chamber Court and the 1498 Freiburg Imperial Diet explicitly identifies the lawsuit between Arnold von Rosenberg and Konrad (Konz/Cunz) von Tottenheim/Dottenheim as concerning a contested share in Schloss Schüpf in Franconia (1498-03-19.json, RI XIV,2 n. 8526; see also 1498-04-17.json, 1498-04-27.json, 1498-05-05.json, 1498-05-18.json, 1498-07-06.json, and the Freiburg recess 1498-09-04_1.json). Because Schloss Schüpf was a core condominium estate of the Franconian Bauland/Odenwald house (data/books/ai_2026.json) and no competing Rosenberg house held Schüpf or litigated against Konz von Dottenheim, the procedural continuity strongly supports Franken (0.95 because this regest omits the estate name).",
   "entries": [
