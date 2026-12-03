@@ -1,9 +1,6 @@
 {
   "date": "1490",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
+  "label": "Franken",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein GA 5 U 3623",
@@ -12,10 +9,22 @@
       "english": "Georg von Rosenberg zu Boxberg, Edelknecht; seal: Georg von Rosenberg.\n\nTerm: 1490\n\nExtent: One parchment charter",
       "img": [
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000196096%2F03_0000196096_0001_3-196096-1.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000196096%2F03_0000196096_0001_3-196096-1.jpg",
+          "seals": [
+            {
+              "person": "Georg von Rosenberg",
+              "position": "0.4364,0.7494",
+              "size": 0.05899999999999998,
+              "width": 0.172,
+              "wideningRotation": -56.4,
+              "rotation": 24.2,
+              "type": "full"
+            }
+          ]
         },
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000196096%2F03_0000196096_0002_3-196096-2.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000196096%2F03_0000196096_0002_3-196096-2.jpg",
+          "deleted": true
         }
       ]
     }
