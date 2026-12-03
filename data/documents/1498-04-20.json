@@ -1,9 +1,6 @@
 {
   "date": "1498-04-20",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
+  "label": "Franken",
   "confidence": 0.98,
   "research": "The Wertheim archival abstract (G-Rep. 2a Rosenberg C 14) explicitly records a fief acknowledgment by Hans von Rosenberg zu Rosenberg to Count Michel zu Wertheim for the manorial and castle fief (Mann- und Burglehen) described above under no. 5. Cross-referencing G-Rep. 2a Rosenberg C 5 (1452-03-21.json; https://www.landesarchiv-bw.de/plink/?f=7-198243) explicitly defines that no. 5 fief as half the village of Hirschlanden plus 6 pounds Burggut at Wertheim, inherited from Hans von Rosenberg's father. The same Wertheim Hirschlanden series links directly to the Franconian von Rosenberg house (Franken) in C 4 (1428-06-13.json, naming Hans, cousin Konrad, and Kunz von Rosenberg zu Bartenstein), C 11 (1490-10-03.json, the immediately preceding renewal of the no. 5 fief by Hans von Rosenberg to Count Johann zu Wertheim, with annotated seal), and C 23 (1577-02-04.json, renewal of the same no. 5 fief by the Franconian Rosenbergs of Waldmannshofen, Haltenbergstetten, and Rosenberg; cf. data/books/ai_2026.json). Although the Mönch family also had early Bauland/Rosenberg ties, they did not hold this Wertheim Hirschlanden Mann- und Burglehen; nor did Czechia or Rosenegg. Only the abbreviated reliance on cross-reference to no. 5 leaves negligible residual uncertainty.",
   "entries": [
@@ -17,7 +14,18 @@
           "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=637&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000000637%2Ftitlaufn_0000198252%2F07_0000198252_0001_7-198252-1.jpg"
         },
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=637&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000000637%2Ftitlaufn_0000198252%2F07_0000198252_0002_7-198252-2.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=637&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000000637%2Ftitlaufn_0000198252%2F07_0000198252_0002_7-198252-2.jpg",
+          "seals": [
+            {
+              "person": "Hans von Rosenberg",
+              "position": "0.4878,0.5426",
+              "size": 0.061499999999999985,
+              "width": 0,
+              "wideningRotation": 0,
+              "rotation": -16.2,
+              "type": "full"
+            }
+          ]
         }
       ]
     }

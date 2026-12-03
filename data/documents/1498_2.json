@@ -1,9 +1,6 @@
 {
   "date": "1498",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
+  "label": "Franken",
   "confidence": 0.96,
   "research": "Direct text: This Wertheim archival dossier (Staatsarchiv Wertheim G-Rep. 52 Nr. 311, 1498–1515; https://www.landesarchiv-bw.de/plink/?f=7-5292) contains letters from Ritter Jörg, Friedrich, and Asmus (Erasmus) von Rosenberg to Count Michael II. von Wertheim concerning a farm (Hof) in Hohenstadt, disputes between Arnold and Lorenz von Rosenberg, and compensation for lost horses. Inference and corroboration: The dossier combines five well-attested members of the Franconian von Rosenberg family active together in 1498–1515 (compare 1484-03-28_1.json naming Michael, Arnold, Friedrich, and Jörg; 1505_3.json naming Ritter Asmus and Lorenz; 1511-02-24_1.json naming Friedrich zu Boxberg, Jörg, and Lorenz; 1514-10-23.json naming late Arnold's sons against cousins Friedrich, Jörg, and Hans) addressing their major feudal lord Count Michael II. von Wertheim (1486_3.json, 1497-10-21.json) over Hohenstadt in the Bauland, a core Franconian Rosenberg holding alongside Rosenberg and Bofsheim (1445_1.json, 1512-10-18.json, data/books/bauer_1872.json, data/books/bidermann_1751.json; compare HZAN Ni 10 Bd 1, https://www2.landesarchiv-bw.de/ofs21/olf/struktur.php?anzeigeKlassi=001.001&bestand=19790&klassi=). Competing possibilities: Although Mönch von Rosenberg held a half tithe at Hohenstadt in 1455-04-11.json, that house consistently used the epithet 'Münch' and never included this five-man kin group of Ritter Jörg, Friedrich, Asmus, Arnold, and Lorenz; all other competing families in data/distinctFamilies.md are excluded.",
   "entries": [

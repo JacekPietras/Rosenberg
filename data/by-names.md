@@ -16,6 +16,6 @@ Hund, Hundt
 Winther, Winter
 Marschalk, Marschalken, Marschalkin, Marſchalk, Marschalch, Marschall, Marschalkein
 Rüd, Rude, Rüdt, Rüde
-Truchsess, truchsessen, Truchseß, Truchſeß, Truchsesen, Truchſeſſen, Truchssess, Truchsezz, Truchsezzen
+Truchsess, truchsessen, Truchseß, Truchſeß, Truchsesen, Truchſeſſen, Truchssess, Truchsezz, Truchsezzen, Truchsessein
 Landschad, Landschade, Landschaden, Lantschad, Lantschade, Landschadt, Landtschad, Landtschadt, Landschadin, Landſchadin
 Wolper, Wolber, Wollber, Wolleber
