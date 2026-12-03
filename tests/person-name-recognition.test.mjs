@@ -299,6 +299,18 @@ test('recognizes Juliane née von Rosenberg with or without parentheses', () => 
   }
 });
 
+test('recognizes Anna Pfal von Grünsfeld with her birth name in a charter description', () => {
+  const scenarioPlaces = [...places, { name: 'Grünsfeld', variations: ['Grünsfeld'] },
+    { name: 'Großrinderfeld', variations: ['Großrinderfeld'] }];
+  const scenarioPattern = buildSourcePersonPattern(projectNames, particles, scenarioPlaces, projectTitles, connectors, byNames);
+  const sentence = 'The pleading contains copies of three charters from 1368 concerning the purchase of the tithe at Großrinderfeld from Anna Pfal von Grünsfeld, née von Rosenberg.';
+  const result = findPersonNameMentions(sentence, projectTitles, connectors, particles,
+    projectNames, byNames, scenarioPlaces, scenarioPattern);
+  assert.deepEqual(result.singles.map(({ text, route, titles: found }) => ({ text, route, titles: found })), [
+    { text: 'Anna Pfal von Grünsfeld, née von Rosenberg', route: 'Anna von Rosenberg', titles: ['Pahl von Grünsfeld'] },
+  ]);
+});
+
 test('recognizes Elsbeth Rosenberg with her Marschalk birth surname as one mention', () => {
   const phrase = 'Issuer 2: Elsbeth Rosenberg, née Marschalk von Pappenheim';
   const noMarschalkPlace = buildSourcePersonPattern(names, particles,
