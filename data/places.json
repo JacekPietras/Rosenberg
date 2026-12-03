@@ -1827,6 +1827,17 @@
     "parent": "oberschuepf"
   },
   {
+    "id": "oberstetten",
+    "variations": [
+      "Oberstetten",
+      "Obernsteten"
+    ],
+    "category": "village",
+    "lat": 49.3767,
+    "lon": 9.9463,
+    "description": "Obernsteten, the place associated with Wolf von Rosenberg in 1542, is tentatively identified with Oberstetten near Niederstetten."
+  },
+  {
     "id": "oggersheim",
     "variations": [
       "Oggersheim",

@@ -1,9 +1,6 @@
 {
   "date": "1536-03-10",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
+  "label": "Franken",
   "confidence": 0.93,
   "research": "The Wertheim archival abstract identifies Hans von Rosenberg’s 1536 feudal acknowledgment as concerning the male fiefs in no. 2. That explicit cross-reference identifies 1408-06-21.json (G-Rep. 2a Rosenberg C 2), which describes a share of Hirschlanden; 1498-07-04.json repeats the same C 2 reference for Lorenz. Hirschlanden was a Wertheim fief of the Rosenbergs (https://www.leo-bw.de/detail-gis/-/Detail/details/ORT/labw_ortslexikon/6161/Hirschlanden); the successive named fief acknowledgments support the Franken family rather than the earlier Mönch presence at Hirschlanden, though continuity must be inferred from the archival cross-reference.",
   "entries": [
@@ -23,7 +20,18 @@
           "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=637&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000000637%2Ftitlaufn_0000198254%2F07_0000198254_0003_7-198254-3.jpg"
         },
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=637&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000000637%2Ftitlaufn_0000198254%2F07_0000198254_0004_7-198254-4.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=637&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000000637%2Ftitlaufn_0000198254%2F07_0000198254_0004_7-198254-4.jpg",
+          "seals": [
+            {
+              "person": "Hans von Rosenberg",
+              "position": "0.4575,0.6989",
+              "size": 0.06699999999999999,
+              "width": 0,
+              "wideningRotation": 0,
+              "rotation": -12.6,
+              "type": "full"
+            }
+          ]
         }
       ]
     }

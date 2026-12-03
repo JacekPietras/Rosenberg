@@ -1,9 +1,6 @@
 {
   "date": "1532",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
+  "label": "Franken",
   "confidence": 0.94,
   "research": "The archival abstract identifies the sealer Wolfgang von Rosenberg as Hauskomtur zu Mergentheim. The same distinctive office appears in 1527-09-16.json and 1532-04-20.json; data/books/ai_2026.json identifies the contemporary Mergentheim Hauskomtur Wolfgang as a member of the Franconian family. The office match supports Franken; the abstract itself does not state his parentage.",
   "entries": [
@@ -14,10 +11,22 @@
       "english": "Martin Schader zu Bernsfelden grants the monastery of Schäftersheim the fields cleared by Lienhard Bach and undertakes to pay a perpetual annual rent; issued at an unspecified place, 1532 (Thursday after Quasimodogeniti); parchment, seal: Wolfgang von Rosenberg, Hauskomtur zu Mergentheim.\n\nTerm: 1532.\n\nExtent: 1 charter.",
       "img": [
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=339&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000339%2Ftitlaufn_0000148895%2F03_0000148895_0001_3-148895-1.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=339&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000339%2Ftitlaufn_0000148895%2F03_0000148895_0001_3-148895-1.jpg",
+          "seals": [
+            {
+              "person": "Wolfgang von Rosenberg",
+              "position": "0.4098,0.8133",
+              "size": 0.051499999999999976,
+              "width": 0,
+              "wideningRotation": 0,
+              "rotation": 0,
+              "type": "full"
+            }
+          ]
         },
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=339&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000339%2Ftitlaufn_0000148895%2F03_0000148895_0002_3-148895-2.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=339&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000339%2Ftitlaufn_0000148895%2F03_0000148895_0002_3-148895-2.jpg",
+          "deleted": true
         }
       ]
     }
