@@ -57,7 +57,7 @@ Gutend, Gudent, Gütenden
 Götz, Gocze, Goczen, Goetz, Gotze, Gotzen, Gotzze, Göß, Götzze
 Günther, Guentherus, Guntherus
 Hank
-Hans, Hanemann, Hannes, Hanns, Hanse, Hansen, Ilanns, Hanss, Hanß, Iesco, Ioannes, Iohannes, Jan, Jann, Jeschko, Jescho, Jesco, Jesko, Jessco, Ješek, Joannes, Johan, Johann, Johannes, Johanns, Johans, Jon
+Hans, Hanemann, Hannes, Hanns, Hanse, Hansen, Hanss, Hanß, Iesco, Ilanns, Ioannes, Iohannes, Jan, Jann, Jeschko, Jescho, Jesco, Jesko, Jessco, Ješek, Joannes, Johan, Johann, Johannes, Johanns, Johans, Jon
 Hartlieb, Hartlibus
 Hartmann
 Hartmut
