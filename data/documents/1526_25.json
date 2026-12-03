@@ -1,8 +1,6 @@
 {
   "date": "1526",
   "label": "Franken",
-  "confidence": 0.94,
-  "research": "The Ludwigsburg collection abstract reports a 1527 arbitration in which Wolfgang von Rosenberg is Hauskomtur at Mergentheim and Lorenz von und zu Rosenberg is an arbitrator. data/books/ai_2026.json identifies Wolfgang with precisely that office at Mergentheim in 1525–1537 as a Franken member. The exact office and date support the classification; 1511-02-24_1.json also names a Lorenz among relatives of Friedrich von Rosenberg zu Boxberg, though identity with the 1527 arbitrator remains an inference. The 1527-09-04.json record describes the same arbitration.",
   "entries": [
     {
       "source": "Staatsarchiv Ludwigsburg JL 425 Bd 6 Qu. 10",
@@ -60,7 +58,7 @@
     {
       "person": "Wolfgang von Rosenberg",
       "personTitle": [
-        "Komtur zu Mergentheim"
+        "Hauskomtur zu Mergentheim"
       ]
     }
   ]
