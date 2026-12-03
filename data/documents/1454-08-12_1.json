@@ -48,13 +48,18 @@
     {
       "person": "Elisabeth von Rosenberg",
       "type": "kin",
-      "of": "Gompolt von Giltlingen",
+      "of": "Gompolt von Gültlingen",
       "term": "Stiefmutter"
     },
     {
       "person": "Elisabeth von Rosenberg",
       "type": "generic",
       "content": "sold the villages of Wilferdingen and Darmsbach with her stepson Gompolt von Giltlingen to Margrave Bernhard II of Baden."
+    }
+  ],
+  "mention": [
+    {
+      "place": "gueltlingen"
     }
   ]
 }

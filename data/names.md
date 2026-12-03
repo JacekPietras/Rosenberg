@@ -13,7 +13,6 @@ Arnold, Arnod, Arnolden, Arnoldi, Arnoldus, Arnolt
 Balthasar
 Bartholomäus, Barthel, Barthelme, Barthelmä, Bartholomaeus, Bartholomä, Bartholomê
 Batt
-Gumpold, Gumpolt, Gumbold, Gombold, Gumbald, Gundbald, Gundobald, Gundebald, Guntbald, Gundpald, Guntpold, Gumpoldus, Cumpoldus, Gundebaldus, Guntbaldus
 Bernger, Berngern
 Bernhard
 Berthold, Bertholt, Bertold, Bertolt, Betzmann
@@ -55,6 +54,7 @@ Gero
 Gerung, Gerunch
 Gotfried, Godefrid, Gotfrid, Gotfridus, Gotfrit, Gottfrid, Gottfried
 Gozwin, Goczwin, Godezwin
+Gumpold, Cumpoldus, Gombold, Gumbald, Gumbold, Gumpoldus, Gumpolt, Gundbald, Gundebald, Gundebaldus, Gundobald, Gundpald, Guntbald, Guntbaldus, Guntpold
 Gutend, Gudent, Gütenden
 Götz, Gocze, Goczen, Goetz, Gotze, Gotzen, Gotzze, Göß, Götzze
 Günther, Guentherus, Guntherus
