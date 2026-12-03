@@ -1,8 +1,6 @@
 {
   "date": "1506-08-28",
   "label": "Franken",
-  "confidence": 0.9,
-  "research": "Document statements (Staatsarchiv Ludwigsburg GL 155 U 10): Albrecht, provost and lord of Ellwangen, releases his brother Conrad Thum von Neuburg, Marschall, from the surety he had undertaken for 'Zaisolff von Rosenberg, Ritter' over a 50-florin annual rent that had belonged hereditarily to the late Neithart von Wolmershausen. Evidence: the distinctive name Zaisolph/Zeisolf is attested only in the Franken family — 1501_13.json (Franken; Counts Kraft and Johann von Hohenlohe write to Erasmus, Friedrich and Zaisolf von Rosenberg about redeeming five villages) and 1509-02-03.json (Franken; 'Zeisolf von Rosenberg, Ritter, zu Haltenbergstetten' gives surety for a Hohenlohe debt); Haltenbergstetten is a Franken seat [1415-1621] in data/books/ai_2026.json. The Ellwangen/Hohenlohe setting fits the Franken region, and Wollmershausen near Crailsheim matches the family's Crailsheim ties (Zaisolph, Amtmann zu Crailsheim [1531]; Anna Susanna von Rosenberg married into the von Wollmershausen family [1595], both listed under Franken). Competing attribution: none — no other Rosenberg family attests the name Zaisolph. Confidence 0.9: the identification rests on the distinctive name plus the matching Hohenlohe/Wollmershausen milieu; this abstract names no estate for Zaisolph himself. Classification basis: archival abstract.",
   "entries": [
     {
       "source": "Staatsarchiv Ludwigsburg GL 155 U 10",

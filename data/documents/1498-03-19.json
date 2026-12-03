@@ -2,17 +2,18 @@
   "date": "1498-03-19",
   "place": "Freiburg",
   "label": "Franken",
-  "confidence": 0.98,
-  "research": "The RI XIV,2 n. 8526 regest from the 1498 Imperial Diet at Freiburg explicitly records the hearing (20–23 March) of the dispute between A. von Rosenberg and K. von Tottenheim over a disputed share in 'Schloß Schupff in Franken' (Schüpf Castle in Franconia), ending with confirmation of the Imperial Chamber Court's judgment in favor of Tottenheim. Companion Freiburg Diet entries from the same proceeding spell out the full names Arnold von Rosenberg and Konrad von Tottenheim (1498-04-27.json, 1498-05-05.json, and the Freiburg Reichstagsabschied 1498-09-04_1.json, which explicitly names Arnold von Rosenberg, Konrad von Tottenheim, and Schüpf; see also 1498-04-17.json). Schüpf Castle (Oberschüpf/Schüpfergrund) was a core condominium estate (Ganerbschaft) of the Franconian von Rosenberg house (Franken), where Arnold von Rosenberg and Dottenheim co-heirs are directly attested across 1446_1.json, 1463_6.json, 1463_8.json, 1469_2.json, 1496_3.json, 1506-01-08.json, data/books/bauer_1872.json, and data/books/ai_2026.json. No competing Rosenberg house held any share in Schüpf. Only the use of initials ('A.' and 'K.') in this entry makes the identification of Arnold an inference from the companion Freiburg records.",
   "entries": [
     {
       "source": "RI XIV,2 n. 8526",
       "url": "https://www.regesta-imperii.de/id/1498-03-19_1_0_14_2_0_4876_8526",
       "german": "Auf Montag nach Oculi legt der Mainzer (Ebf Berthold) der Reichsversammlung das Ansuchen der Abgesandten (der Kfsten und Fsten, über einen Reichstagsabschied zu verhandeln) vor und erklärt, man könne aus allen Schreiben KMs entnehmen, daß dieser bald nach Freiburg aufbrechen wolle. -- Vorgenommen werden der Streit zwischen A. von Rosenberg und K. von Tottenheim sowie der Weißenburger und der Kölner Streit. -- Auf denselbigen Montag nach Mittage folgen die Beratungen über den Weißenburger und über den Kölner Handel. -- Der näher geschilderte Fall Rosenberg gegen Tottenheim wegen eines strittigen Anteils an Schloß Schupff in Franken wird von Dienstag bis Freitag (20.--23. März) verhört und endet mit der Bestätigung des Kammergerichtsurteils zugunsten des Tottenheim.",
-      "english": "On the Monday after Oculi, the man from Mainz (Archbishop Berthold) presents to the Imperial Assembly the request of the envoys (the electors and princes to negotiate an imperial diet's recess) and explains that it can be inferred from all of King Maximilian's letters that he intends to depart for Freiburg soon. — The dispute between Arnold von Rosenberg and Konrad von Tottenheim, as well as the disputes of Weißenburg and Cologne, are taken up. — On that same Monday afternoon, deliberations follow on the Weißenburg and Cologne affairs. — The more fully described Rosenberg–Tottenheim case, concerning a disputed share in Schupff Castle in Franconia, is heard from Tuesday to Friday (20–23 March) and ends with confirmation of the Chamber Court's judgment in favor of Tottenheim."
+      "english": "On the Monday after Oculi, the man from Mainz (Archbishop Berthold) presents to the Imperial Assembly the request of the envoys (the electors and princes to negotiate an imperial diet's recess) and explains that it can be inferred from all of King Maximilian's letters that he intends to depart for Freiburg soon. — The dispute between Arnold von Rosenberg and Konrad von Dottenheim, as well as the disputes of Weißenburg and Cologne, are taken up. — On that same Monday afternoon, deliberations follow on the Weißenburg and Cologne affairs. — The more fully described Rosenberg–Tottenheim case, concerning a disputed share in Schupff Castle in Franconia, is heard from Tuesday to Friday (20–23 March) and ends with confirmation of the Chamber Court's judgment in favor of Tottenheim."
     }
   ],
   "mention": [
+    {
+      "person": "Arnold von Rosenberg"
+    },
     {
       "place": "dottenheim"
     },
@@ -21,6 +22,9 @@
       "personTitle": [
         "König"
       ]
+    },
+    {
+      "person": "Konrad von Dottenheim"
     },
     {
       "place": "mainz"

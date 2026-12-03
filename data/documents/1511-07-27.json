@@ -1,11 +1,6 @@
 {
   "date": "1511-07-27",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
-  "confidence": 0.93,
-  "research": "Document statements (Hauptstaatsarchiv Stuttgart A 131 Bü 1, 1; https://www.landesarchiv-bw.de/plink/?f=1-2932411): agreement of 27 July 1511 between Bishop Philipp of Speyer and the chapters of Vaihingen, Gröningen, Marbach, Weil and Bönnigheim about subsidies imposed by Duke Ulrich of Württemberg. The abstract names no surname. Identification (external): the only Bishop Philipp of Speyer in 1511 is Philipp von Rosenberg, elected 6 Sept 1504, consecrated 9 Feb 1505, died 4 Feb 1513; NDB gives his parents as Erasmus and Margarete von Helmstatt, nephew of Bishop Ludwig von Helmstatt (Ammerich, NDB 20 (2001): https://www.deutsche-biographie.de/gnd119809060.html). Erasmus is the Amtmann zu Uffenheim listed in data/books/ai_2026.json under the Franken family, which also lists 'Philipp von Rosenberg, Bischof zu Speyer [1479-1513]'. The named chapters lie in the Speyer diocese. Project precedent: the same bishop is classified Franken in 1504-08-21.json (0.95), 1505-04-13.json (0.95), 1505-08-09.json (0.9) and 1509-03-09.json (0.95). Direct: bishop's first name and see, date. Inference: the Rosenberg identification rests on chronology (no other Philipp held the see in 1511); the subsidy dispute concerns Württemberg and the diocese rather than the family's own affairs, so the document is relevant to the Franken bishop only as his episcopal act. Competing attribution: none known. Confidence 0.93. Classification basis: archival abstract.",
+  "label": "Franken",
   "entries": [
     {
       "source": "Hauptstaatsarchiv Stuttgart A 131 Bü 1, 1",
@@ -16,13 +11,13 @@
   ],
   "mention": [
     {
-      "person": "Bischof Philipp",
+      "place": "boennigheim"
+    },
+    {
+      "person": "Philipp von Rosenberg",
       "personTitle": [
         "Bischof zu Speyer"
       ]
-    },
-    {
-      "place": "boennigheim"
     }
   ]
 }

@@ -2,8 +2,6 @@
   "date": "1498-09-04",
   "place": "Freiburg",
   "label": "Franken",
-  "confidence": 0.96,
-  "research": "Direct text: The Freiburg Imperial Diet recess (RI XIV,2 n. 8812; https://www.regesta-imperii.de/id/1498-09-04_1_0_14_2_0_5162_8812) explicitly orders the Reichserbmarschall (Wilhelm von Pappenheim), assisted by neighboring princes and estates around Schupf (Schüpf), to enforce the Imperial Chamber Court (Kammergericht) judgment against Arnold von Rosenberg in his dispute with Konrad von Tottenheim (Konrad von Dottenheim). Inference and corroboration: This clause directly concludes the 1498 Freiburg Diet proceedings over the contested share in Schloss Schüpf in Franconia documented in 1498-03-19.json (RI XIV,2 n. 8526, explicitly naming 'Schloß Schupff in Franken'), 1498-04-17.json, 1498-04-27.json, 1498-05-05.json, 1498-05-18.json, and 1498-07-06.json, following Archbishop Berthold of Mainz's 1493 Schüpf arbitration in 1493-05-09.json (https://www.landesarchiv-bw.de/plink/?f=4-1786781). Arnold von Rosenberg (d. 1512) and Schüpf Castle belong squarely to the Franconian von Rosenberg family (data/books/bauer_1872.json, data/books/ai_2026.json). Competing possibilities: Although the recess also mentions the Hungarian and Polish embassies promising attendance at Worms (the Polish mission then included Mikołaj Rozembarski h. Jastrzębiec, see 1498-09-04_2.json), it does not name Rozembarski; the sole Rosenberg named is Franconian Arnold von Rosenberg at Schüpf, ruling out all competing houses.",
   "entries": [
     {
       "source": "RI XIV,2 n. 8812",

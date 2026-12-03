@@ -1,8 +1,6 @@
 {
   "date": "1505",
   "label": "Franken",
-  "confidence": 0.9,
-  "research": "Document statements (Staatsarchiv Wertheim A-62 Nr. 11; original GLAK Abt. 67 Nr. 821 f. 126-133): Elector Palatine Philipp sells Lauda castle and town with villages, tithes and rights to the knight Ludwig von Hutten for 25,000 fl., including among the sold items 'die 3 Ritterlehen der Zobel, von Rosenberg und Adelsheim' — the three knightly fiefs of Zobel, von Rosenberg and Adelsheim. Evidence: the parallel record of the same sale, 1505-02-19_1.json (labeled Franken), specifies 'drei Ritterlehen, die jetzt Moritz Zobel, die von Rosenberg und Bastian von Adelsheim tragen', i.e. fiefs currently held by the von Rosenberg family at Lauda. A family's estates and rights classify it even when its members are not principal parties: the Franken family held the Lauda Vogtei (Eberhard von Rosenberg, Vogt zu Lauda [1381-1387] in data/books/ai_2026.json) and intermarried with the Zobel (Katharina von Rosenberg, wife of Frideman Zobel [1383]); Lauda lies in the Tauber/Bauland Franken heartland. Note: the generated mention list's 'rosenberg-town' misreads the noble family name as the place; the text documents the family's Ritterlehen, not the town. Competing attribution: the Mönch von Rosenberg also held Bauland lands (Adelsheim/Höpfingen) but no Lauda fief is attested for them, while the Franken Lauda Vogtei is documented; no other family claims the Lauda Ritterlehen. Classification basis: archival abstract.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim A-62 Nr. 11",

@@ -1,8 +1,6 @@
 {
   "date": "1505-08-09",
   "label": "Franken",
-  "confidence": 0.9,
-  "research": "Document statements (Generallandesarchiv Karlsruhe 67 Nr. 819, 411): Abbot Wilhelm, Prior Christian and the convent of St Peter and Paul at Weißenburg (Wissembourg) acknowledge receipt of 3,000 gulden from Elector Philipp of the Palatinate toward a 15,000-gulden settlement that 'der Bischof Philipp von Speyer herbeigeführt hat'. Identification (external): the only Bishop Philipp of Speyer in 1505 is Philipp von Rosenberg — elected 6 Sep 1504, consecrated 9 Feb 1505, died 3 Feb 1513; his predecessor Ludwig von Helmstatt died 24 Aug 1504 (https://www.bistum-speyer.de/bistum/geschichte/zeittafeln-zu-den-bischoefen/; NDB: https://www.deutsche-biographie.de/gnd119809060.html). The NDB gives his father as Erasmus, matching Erasmus von Rosenberg, Amtmann zu Uffenheim [1451-1495] in data/books/ai_2026.json, which lists Philipp as Bishop of Speyer under the Franken family. Inference: the record documents a Franken family member acting in his episcopal office as mediator of the Palatine-Weißenburg settlement. Competing attribution: none — the bishop's identity is unambiguous. Contrast 1490-09-09.json (unclassified), where the bishop named is Ludwig von Helmstatt, not a Rosenberg. Confidence 0.9: the family identification is certain; the document concerns the bishop's mediation of another party's payment rather than a family estate. Classification basis: archival abstract.",
   "entries": [
     {
       "source": "Generallandesarchiv Karlsruhe 67 Nr. 819, 411",
@@ -18,9 +16,9 @@
   ],
   "mention": [
     {
-      "person": "Philipp von Speyer",
+      "person": "Philipp von Rosenberg",
       "personTitle": [
-        "Bischof"
+        "Bischof zu Speyer"
       ]
     },
     {

@@ -1,9 +1,6 @@
 {
   "date": "1514",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
+  "label": "Franken",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein GA 5 U 1676",
@@ -12,10 +9,22 @@
       "english": "Kilian von Stetten sells to Albrecht von Hohenlohe, Graf his share in the small castle of Bartenau. Seals: Kilian von Stetten and Siegmund von Uissigheim.\n\nDate range: 1514\n\nExtent: 1 charter",
       "img": [
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000191381%2F03_0000191381_0001_3-191381-1.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000191381%2F03_0000191381_0001_3-191381-1.jpg",
+          "seals": [
+            {
+              "person": "Siegmund von Uissigheim",
+              "position": "0.4269,0.7964",
+              "size": 0.04799999999999997,
+              "width": 0.026,
+              "wideningRotation": 51.4,
+              "rotation": 45.8,
+              "type": "full"
+            }
+          ]
         },
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000191381%2F03_0000191381_0002_3-191381-2.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000191381%2F03_0000191381_0002_3-191381-2.jpg",
+          "deleted": true
         }
       ]
     }

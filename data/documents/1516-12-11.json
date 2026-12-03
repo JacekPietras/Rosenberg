@@ -1,11 +1,6 @@
 {
   "date": "1516-12-11",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
-  "confidence": 0.95,
-  "research": "Document statement (Staatsarchiv Wertheim G-Rep. 2a Rosenberg A 6; https://www.landesarchiv-bw.de/plink/?f=7-198218): Arnold von Rosenberg issues a Revers to Count Michael of Wertheim for the feudal consent to sell the village of Buch for four years with right of repurchase to the widow Apollonia von Hettersdorf, née Locherin, for 500 fl. Evidence: Buch (Buch am Ahorn) is a Franken estate [1408-1560] in ai_2026.json and was a Wertheim fief; the record sits in the Wertheim archive's Rosenberg section; Arnold von Rosenberg is the Franken Arnold, father of Hans Thomas von Rosenberg zu Boxberg (1518 facts in the project, Boxberg dispute of Hans Thomas and brothers). The existing Franken labels on Arnold (1436-1514, 1528-1537) are only leads. No competing family has Buch or a Wertheim fief, so ambiguity is low.",
+  "label": "Franken",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 2a Rosenberg A 6",
@@ -14,10 +9,22 @@
       "english": "Letter of acknowledgment from Arnold von Rosenberg to His Highness Count Michael, concerning the feudal lord’s consent he received to sell the village of Buch for four years, with right of repurchase, to the widowed Frau Apollonia von Hettersdorf, née Locherin, for 500 florins.\n\nDate: 11 December 1516 (Wednesday after the Conception of Mary)",
       "img": [
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=637&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000000637%2Ftitlaufn_0000198218%2F07_0000198218_0001_7-198218-1.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=637&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000000637%2Ftitlaufn_0000198218%2F07_0000198218_0001_7-198218-1.jpg",
+          "deleted": true
         },
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=637&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000000637%2Ftitlaufn_0000198218%2F07_0000198218_0002_7-198218-2.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=637&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000000637%2Ftitlaufn_0000198218%2F07_0000198218_0002_7-198218-2.jpg",
+          "seals": [
+            {
+              "person": "Arnold von Rosenberg",
+              "position": "0.5115,0.5532",
+              "size": 0.05849999999999998,
+              "width": 0.014,
+              "wideningRotation": 1.4,
+              "rotation": -5.8,
+              "type": "full"
+            }
+          ]
         }
       ]
     }

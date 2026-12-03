@@ -944,6 +944,18 @@ test('a birth name becomes the route while the married designation stays a title
     [{ route: 'Elisabeth Marschalk von Pappenheim', titles: ['von Rosenberg'] }]);
 });
 
+test('recognizes Lady Elcha with her birth name before the verb died', async () => {
+  const projectPlaces = JSON.parse(await readFile(new URL('../data/places.json', import.meta.url), 'utf8'));
+  const sourcePattern = buildSourcePersonPattern(projectNames, particles, projectPlaces, projectTitles, connectors, byNames);
+  const result = findPersonNameMentions(' Lady Elcha von Rosenberg, born von Ridern, died',
+    projectTitles, connectors, particles, projectNames, byNames, projectPlaces, sourcePattern);
+  assert.deepEqual(result.singles.map(({ text, route, titles: found }) => ({ text, route, titles: found })), [{
+    text: 'Lady Elcha von Rosenberg, born von Ridern',
+    route: 'Elichin von Riedern',
+    titles: ['von Rosenberg'],
+  }]);
+});
+
 test('recognizes Anna Marschalk von Pappenheim and her son Kunz von Rosenberg', () => {
   const names = `${ruleNames}\nAnna\nKunz`;
   const places = [...rulePlaces, { name: 'Minneburg', variations: ['Minneburg'] }];

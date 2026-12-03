@@ -166,7 +166,7 @@ Christiana, Christina, Christine, Cristin
 Clara, Clare, Klara
 Dorothea
 Ela
-Elichin, Elchana, Elche, Elchina, Elchine, Elke // might be Adelheid or Elisabeth
+Elichin, Elcha, Elchana, Elche, Elchina, Elchine, Elke // might be Adelheid or Elisabeth
 Elisabeth, Eilse, Elisabet, Elizabet, Elizabeth, Els, Elsa, Elsbet, Elsbeth, Else, Elspet, Elspeth, Elsse, Elyzabeth
 Eva
 Felizitas, Felicitas
