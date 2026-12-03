@@ -16,7 +16,7 @@ from family_graph.dates import date_bounds, death_interval, inherited_date_bound
 from family_graph.export import apply, pack_evidence, serialize, unpack_evidence, validate_generated
 from family_graph.model import fingerprint, registry_keys
 from family_graph.names import Names
-from family_graph.probability import DEFAULTS
+from family_graph.probability import DEFAULTS, title_category
 from family_graph.policy import OfficeRule
 from family_graph.sources import input_manifest, walk_assertions
 from family_graph.scoring import places_for
@@ -86,6 +86,16 @@ class FamilyGraphTests(unittest.TestCase):
         tree = serialize(inputs, [build(inputs)])
         validate_generated(tree, inputs.people, self.root)
         self.assertTrue(any('Obervogt zu North' in n.get('titles', []) for n in tree['evidence']['facts']['nodes']))
+
+    def test_komtur_offices_survive_build_and_export(self):
+        self.write('data/titles-office.md', 'Komtur\nHauskomtur\nLandkomtur\n')
+        for title in ('Hauskomtur', 'Landkomtur'):
+            with self.subTest(title=title):
+                inputs = self.inputs(facts=[relation('Konrad von North', 'a', 'sibling', personTitle=[f'{title} in North'])])
+                tree = serialize(inputs, [build(inputs)])
+                validate_generated(tree, inputs.people, self.root)
+                self.assertTrue(any(f'{title} zu North' in n.get('titles', []) for n in tree['evidence']['facts']['nodes']))
+                self.assertEqual(('office', f'{title.lower()} north'), title_category(f'{title} zu North'))
 
     def test_source_selection_requires_franken_only_for_documents(self):
         self.write('data/people.json', [person('a', 'Alex')])

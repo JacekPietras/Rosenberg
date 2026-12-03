@@ -2,6 +2,14 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { recognizeMentions, regenerate, resolveMentionPerson } from '../scripts/linters/generate_mentions.mjs';
 
+test('recognizes Commander Wolfgang von Rosenberg before and', () => {
+  assert.deepEqual(recognizeMentions('Commander Wolfgang von Rosenberg and'), [
+    { person: 'Wolfgang von Rosenberg', personTitle: ['Komtur'] },
+  ]);
+  const found = recognizeMentions('[with a list of the weapons and grain stores inventoried by Commander Wolfgang von Rosenberg and Fritz von Soll, cellarer at Gelchsheim]');
+  assert.ok(found.some(({ person }) => person === 'Wolfgang von Rosenberg'), JSON.stringify(found));
+});
+
 test('recognizes historical s forms in people and places', () => {
   for (const spelling of ['Roßenberg', 'Roſenberg']) {
     const mentions = recognizeMentions(`of a meeting of the guardians Georg Sigmund von ${spelling}, Martin Conrad von Eyb,`);

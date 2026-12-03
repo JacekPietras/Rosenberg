@@ -260,7 +260,7 @@ def chronology_blocked(mentions, settings, names=None):
     return 'birth' in level and 'last' in level and (level['last'][0] - level['birth'][0]) / YEAR > settings['maxAgeYears']
 
 
-OFFICES = {'vogt', 'obervogt', 'reichsvogt', 'amtmann', 'hofmeister', 'burggraf', 'domherr', 'vizedom', 'komtur', 'keller', 'schultheiss'}
+OFFICES = {'vogt', 'obervogt', 'reichsvogt', 'amtmann', 'hofmeister', 'burggraf', 'domherr', 'vizedom', 'komtur', 'hauskomtur', 'landkomtur', 'keller', 'schultheiss'}
 DESIGNATED = r'(?:called|born|genannt|gennant|genant|gen|dictus|dicti|dicta|geboren|geborene|geb|nee|nata)'
 CONNECTOR = r'(?:von|vom|van|de|zu|ze|zum|zur|in|of|at)'
 

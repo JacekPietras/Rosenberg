@@ -1,12 +1,7 @@
 {
   "date": "1515-06-06",
   "place": "Rosenberg",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
-  "confidence": 0.95,
-  "research": "Direct text: epitaph recorded in Koellenberger, Die Inschriften der Landkreise Mosbach, Buchen und Miltenberg (DI 8, 1964), https://digi.hadw-bw.de/view/di008; place Rosenberg (now Buchen). Elcha von Rosenberg, born von Ridern, died on the eve of Corpus Christi 1515; she had been the wife of Konrad von Rosenberg. Corroboration in project records: Konrad von Rosenberg married Elichin von Riedern, daughter of Philipp der Ältere von Riedern, in 1475 (1475-10-02.json, Staatsarchiv Ludwigsburg B 94 a U 42) and both renounced Riedern inheritance in 1477-06-02.json (B 94 a U 73); as 'Elchana' she sold land at Hügelsdorf for herself and 'Cuntz von Rosenbergs Kinder' in 1501-02-22.json; and as widow, executing her husband's will, she endowed a weekly mass in the parish church at Rosenberg from her farm at Rosenberg in 1506-03-26.json (GLA Karlsruhe 43 Nr. 4768). The same wife (Riedern), the Rosenberg parish church and farm, and the Bauland location match the Franken Rosenbergs of the Rosenberg seat; the existing Franken labels on those records are leads only. Competing attributions: Mönch von Rosenberg (also at Rosenberg, but not named here and not linked to Riedern) and the Rosenbach family (Konrad v. Rosenbach in 1515-04-27.json is a different, Breuberg-based namesake). The wife's identity ties this epitaph to the 1475-1506 Konrad of Rosenberg, so ambiguity is low.",
+  "label": "Franken",
   "transcribed": true,
   "entries": [
     {
@@ -30,7 +25,10 @@
   ],
   "mention": [
     {
-      "place": "riedern"
+      "person": "Elichin von Riedern",
+      "personTitle": [
+        "von Rosenberg"
+      ]
     },
     {
       "place": "rosenberg-town"

@@ -35,7 +35,7 @@ repeated extraction adds nothing. The probabilities are uncalibrated.
 
 Titles are compared by meaning: equivalents from `data/titles-age.md` and `data/titles-office.md`, place
 variants from `data/places.json`. Office words are `Vogt`, `Obervogt`, `Amtmann`,
-`Hofmeister`, `Burggraf`, `Domherr`, `Vizedom`, `Komtur`, `Keller`,
+`Hofmeister`, `Burggraf`, `Domherr`, `Vizedom`, `Komtur`, `Hauskomtur`, `Landkomtur`, `Keller`,
 `Schultheiß`. `Reichsvogt` (including `Reichs Vogt` and `Reichs-Vogt`) is
 compared as `Vogt` for scoped office evidence, while its distinct title is
 retained for display. One strongest title per category counts. A title on a

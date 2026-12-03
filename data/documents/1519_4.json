@@ -1,11 +1,6 @@
 {
   "date": "1519",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
-  "confidence": 0.9,
-  "research": "Direct: Hohenlohe-Zentralarchiv Neuenstein GA 10 U 614 and 615 (https://www.landesarchiv-bw.de/plink/?f=3-147599, https://www.landesarchiv-bw.de/plink/?f=3-147600; the second a paper copy of the first) record an agreement between the dean and chapter of Öhringen and Anton Koch von Widdern about the estate of canon Heinrich Hoffmann, arranged by Linhard von Dürn, Lorenz von Rosenberg (who seals), Heinz Rüdt von Bödigheim, Stephan von Adelsheim, Philipp Gewppel, Jörg Weygand (Keller at Buchen) and Ambrosius Erpach (Centgraf at Osterburken). Inference: Lorenz von Rosenberg is the Franken Lorenz, who sits with the same Odenwald officials in 1518-02-02.json and in many Franken records (1519_1.json, 1519_2.json, 1511-02-24_1.json). The Odenwald/Buchen/Osterburken/Nagelsberg officials place him in the Franken family's region; the document does not concern Rosenberg property. Related: 1519_5.json (Anton Koch's declaration sealed by Lorenz). Confidence 0.9 because the identity rests on association and office network, with no alternative Rosenberg Lorenz in this setting.",
+  "label": "Franken",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein GA 10 U 614",
@@ -14,13 +9,26 @@
       "english": "Leonhard von Dürn, Amtmann zu Wildenburg; Lorenz von Rosenberg; Heinz Rüdt von Bödigheim, Amtmann zu Nagelsberg; Stephan von Adelsheim; Philipp Gewppel, Hauptmann; Jörg Weygand, Keller zu Buchen; and Ambrosius Erpach, Centgraf zu Osterburken, conclude an agreement between the dean and chapter of Öhringen, on the one hand, and Anton Koch von Widdern, on the other, concerning the estate of Heinrich Hoffmann, canon of Öhringen;\nissued at an unspecified place, 1519 (Saturday after Kilian);\nparchment, seals: Lorenz von Rosenberg, Stephan von Adelsheim, Jörg Weygand, and Ambrosius Erpach.\n\nPeriod: 1519\n\nExtent: 1 charter.",
       "img": [
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=339&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000339%2Ftitlaufn_0000147599%2F03_0000147599_0001_3-147599-1.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=339&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000339%2Ftitlaufn_0000147599%2F03_0000147599_0001_3-147599-1.jpg",
+          "seals": [
+            {
+              "person": "Lorenz von Rosenberg",
+              "position": "0.3044,0.8289",
+              "size": 0.01,
+              "width": 0,
+              "wideningRotation": 0,
+              "rotation": -3.6,
+              "type": "full"
+            }
+          ]
         },
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=339&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000339%2Ftitlaufn_0000147599%2F03_0000147599_0002_3-147599-2.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=339&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000339%2Ftitlaufn_0000147599%2F03_0000147599_0002_3-147599-2.jpg",
+          "deleted": true
         },
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=339&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000339%2Ftitlaufn_0000147599%2F03_0000147599_0003_3-147599-3.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=339&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000339%2Ftitlaufn_0000147599%2F03_0000147599_0003_3-147599-3.jpg",
+          "deleted": true
         }
       ]
     },

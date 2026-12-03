@@ -810,7 +810,7 @@ export function findPersonNameMentions(text, titleText = '', connectorText = '',
   const coordinated = coordinatedByNameMatches(value, titleText, connectorText, particleText, namesText, byNamesText, places);
   const singles = [];
   const bracketedFamily = new RegExp(`^\\[\\s*(?:${d.alt.particle || never})\\s+(?:${d.alt.place || never})\\s*\\]$`, 'iu');
-  const explicitIds = [...value.matchAll(/\[[^\]]+\]/gu)]
+  const explicitIds = [...value.matchAll(/\[[\p{L}\p{N}_-]+\]/gu)]
     .filter((match) => !/^\[\s*[IVXLCDM]+\.?\s*\]$/u.test(match[0]) && !bracketedFamily.test(match[0]))
     .map((match) => [match.index, match.index + match[0].length]);
   const patterns = [

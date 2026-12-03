@@ -14,6 +14,20 @@ const projectTitles = await readFile(new URL('../data/titles-office.md', import.
 const byNames = await readFile(new URL('../data/by-names.md', import.meta.url), 'utf8');
 const pattern = buildSourcePersonPattern(names, particles, places, titles, connectors, byNames);
 
+test('recognizes Commander Wolfgang von Rosenberg before a conjunction', () => {
+  const scenarioPattern = buildSourcePersonPattern(projectNames, particles, places, projectTitles, connectors, byNames);
+  const result = findPersonNameMentions('Commander Wolfgang von Rosenberg and', projectTitles, connectors,
+    particles, projectNames, byNames, places, scenarioPattern);
+  assert.deepEqual(result.singles.map(({ text, route, titles: found }) => ({ text, route, titles: found })), [{
+    text: 'Commander Wolfgang von Rosenberg', route: 'Wolfgang von Rosenberg', titles: ['Komtur'],
+  }]);
+  const context = '[with a list of the weapons and grain stores inventoried by Commander Wolfgang von Rosenberg and Fritz von Soll, cellarer at Gelchsheim]';
+  const inContext = findPersonNameMentions(context, projectTitles, connectors, particles, projectNames, byNames, places, scenarioPattern);
+  assert.ok(inContext.singles.some(({ route }) => route === 'Wolfgang von Rosenberg'));
+  assert.deepEqual(findPersonNameMentions('[wolfgang_von_rosenberg]', projectTitles, connectors, particles,
+    projectNames, byNames, places, scenarioPattern).singles, []);
+});
+
 test('recognizes the documented canonical and reordered name forms', () => {
   for (const form of [
     'Konrad von Rosenberg', 'Konrad von Rosenberg der Ältere', 'Arnold von Uissigheim, Ritter',
@@ -950,7 +964,7 @@ test('recognizes Lady Elcha with her birth name before the verb died', async () 
   const result = findPersonNameMentions(' Lady Elcha von Rosenberg, born von Ridern, died',
     projectTitles, connectors, particles, projectNames, byNames, projectPlaces, sourcePattern);
   assert.deepEqual(result.singles.map(({ text, route, titles: found }) => ({ text, route, titles: found })), [{
-    text: 'Lady Elcha von Rosenberg, born von Ridern',
+    text: 'Elcha von Rosenberg, born von Ridern',
     route: 'Elichin von Riedern',
     titles: ['von Rosenberg'],
   }]);

@@ -13,7 +13,9 @@ Domherr, canonicus, Kanoniker, Kanonikus
 Schultheiß, Schultheiss, scultetus
 Presbyter
 Baron
-Komtur
+Komtur, Deutschordenskomtur, Johanniterkomtur, Kt
+Hauskomtur, Hkt
+Landkomtur, Lkt
 Deutschmeister, DM, D.M.
 
 // ranks

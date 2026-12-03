@@ -1,9 +1,6 @@
 {
   "date": "1526",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
+  "label": "Franken",
   "confidence": 0.94,
   "research": "The Ludwigsburg collection abstract reports a 1527 arbitration in which Wolfgang von Rosenberg is Hauskomtur at Mergentheim and Lorenz von und zu Rosenberg is an arbitrator. data/books/ai_2026.json identifies Wolfgang with precisely that office at Mergentheim in 1525–1537 as a Franken member. The exact office and date support the classification; 1511-02-24_1.json also names a Lorenz among relatives of Friedrich von Rosenberg zu Boxberg, though identity with the 1527 arbitrator remains an inference. The 1527-09-04.json record describes the same arbitration.",
   "entries": [
@@ -11,7 +8,7 @@
       "source": "Staatsarchiv Ludwigsburg JL 425 Bd 6 Qu. 10",
       "url": "https://www.landesarchiv-bw.de/plink/?f=2-754148",
       "german": "Schiedspruch des Grafen Wolfgang von Hohenlohe[-Schillingsfürst-Weikersheim], Philipp [d.Ä.] von Berlichingen zu Bieringen, Marx Stumpf von Schweinberg, Amtmann zu Krautheim, Lorenz von [und zu] Rosenberg, Hans Albrecht von Adelsheim, Amtmann zu Lauda, Ludwig [I.] von Neipperg, Burggraf zu Starkenburg, Wolf von Vellberg, Amtmann zu Möckmühl, Daniel Treutwein, Amtmann zu Boxberg, und Stefan von Adelsheim zwischen Wolfgang von Bibra, Kt, und Wolfgang von Rosenberg, Hkt Mgh, namens des DM einerseits und Franz von Adelsheim, Kanoniker zu Bruchsal, andererseits wegen des durch letzteren an Konrad von Rodenstein, DOR, Trappier zu Mgh, verübten Totschlags, 1527 Sept. 4 [Regest].\n\nLaufzeit: 1526-1543",
-      "english": "Arbitration award by Count Wolfgang von Hohenlohe[-Schillingsfürst-Weikersheim], Philipp von Berlichingen zu Bieringen der Ältere, Marx Stumpf von Schweinberg, Amtmann zu Krautheim, Lorenz von [und zu] Rosenberg, Hans Albrecht von Adelsheim, Amtmann zu Lauda, Ludwig [I.] von Neipperg, Burggraf zu Starkenburg, Wolf von Vellberg, Amtmann zu Möckmühl, Daniel Treutwein, Amtmann zu Boxberg, and Stephan von Adelsheim between Wolfgang von Bibra, commander, and Wolfgang von Rosenberg, commander at Mergentheim, on behalf of the Deutschmeister on the one hand, and Franz von Adelsheim, canon at Bruchsal, on the other, concerning the homicide committed by the latter against Konrad von Rodenstein, a Teutonic Order member and Trappier at Mergentheim, 4 September 1527 [regest].\n\nDate range: 1526–1543"
+      "english": "Arbitration award by Count Wolfgang von Hohenlohe[-Schillingsfürst-Weikersheim], Philipp von Berlichingen zu Bieringen der Ältere, Marx Stumpf von Schweinberg, Amtmann zu Krautheim, Lorenz von [und zu] Rosenberg, Hans Albrecht von Adelsheim, Amtmann zu Lauda, Ludwig [I.] von Neipperg, Burggraf zu Starkenburg, Wolf von Vellberg, Amtmann zu Möckmühl, Daniel Treutwein, Amtmann zu Boxberg, and Stephan von Adelsheim between Wolfgang von Bibra, commander, and Wolfgang von Rosenberg, Hauskomtur zu Mergentheim, on behalf of the Deutschmeister on the one hand, and Franz von Adelsheim, canon at Bruchsal, on the other, concerning the homicide committed by the latter against Konrad von Rodenstein, a Teutonic Order member and Trappier at Mergentheim, 4 September 1527 [regest].\n\nDate range: 1526–1543"
     }
   ],
   "mention": [
@@ -61,7 +58,10 @@
       ]
     },
     {
-      "person": "Wolfgang von Rosenberg"
+      "person": "Wolfgang von Rosenberg",
+      "personTitle": [
+        "Komtur zu Mergentheim"
+      ]
     }
   ]
 }

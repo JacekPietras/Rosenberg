@@ -24,7 +24,7 @@ Burkhard, Burchard, Burchart, Burkard
 Busso
 Casimir, Kasimir, Kazmirus
 Caspar, Caſpar, Casper, Kaspar
-Christoph, Chriftoph, Christof, Christoff, Christpoh, Gristoph
+Christoph, Chriftoph, Christof, Christoff, Christophel, Christpoh, Gristoph
 Cornelius, Cornelis
 Derick, Darck
 Diether, Dieter, Dytheri
@@ -149,7 +149,7 @@ Wolfgang
 Wolfram, Wolframus
 Wulfing
 Yttel
-Zaisolph, Hansolf, Jeysel, Seisolph, Zaisolf, Zaisolff, Zeisel, Zeisolf, Zeisolff, Zeisolph, Zeißolff, Zeysolph
+Zaisolph, Hansolf, Jeysel, Seisolph, Zaisolf, Zaisolff, Zeisel, Zeisolf, Zeisolff, Zeisolph, Zeißolff, Zeysolf, Zeysolph
 
 # Women
 

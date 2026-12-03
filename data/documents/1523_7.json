@@ -1,11 +1,6 @@
 {
   "date": "1523-1523",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
-  "confidence": 0.93,
-  "research": "Direct evidence: the abstract names Zeysolf von Rosenberg, Ritter, as defendant before the Reichsregiment in Nuremberg (breach of the peace for helping a wounded retainer of his brother-in-law Mangold von Eberstein; correspondence with the Elector Palatine). Identification: Zeisolf is the brother of Margaretha von Rosenberg, Mangold's wife (1492_1.json, 1522_10.json, 1526_1.json - all Franken); ai_2026.json lists Zaisolph von Rosenberg, Amtmann zu Crailsheim, and Margaretha, widow of Mangold von Eberstein, under the Franken family. Zeisolf is Ritter, and a guarantor with Franken Rosenbergs in 1510-08-19.json and 1511-02-24_1.json; 1523-06-01.json (Lorenz Fries, Hohe Registratur) has the Würzburg bishop address Zaiselph von Rosenberg in the same Swabian League crisis; 1525-04-03.json also names him at Niederstetten. External: Mangold von Eberstein's feud, with his Rosenberg brothers-in-law Zeisolf, Kunz and Lorenz as allies (https://slaegtsbibliotek.dk/2025/956252.pdf); Rosenberg involvement in the 1523 Absberger Fehde (https://www.waldmannshofen.de/geschichte_plackerey_cuntz_v_rosenberg.htm). The abstract's 'Schwager ... Pfalzgraf bei Rhein' is odd but does not affect the family. No competing family; confidence 0.93.",
+  "label": "Franken",
   "entries": [
     {
       "source": "StAWü, Mainzer Regierungsarchiv Ritterschaft 565/1869",
@@ -14,7 +9,7 @@
         "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++0D9DC57D-9C30-4F8B-AC38-78FD2E21204D&parent_id="
       ],
       "german": "Klage des Reichs-Fiskalats vor dem Reichsregiment zu Nürnberg auf Landfriedensbruch gegen Zeysolf v. Rosenberg, Ritter, der einem verwundeten Knecht seines Schwagers Mangold v. Eberstein, namens Klaus Schmidt, Hilfe zuteil werden ließ. (32 Bl.).\n\nEnthält-/Darin-Vermerke: Enthält: \"Mandatum procuratorium\" und \"Protestatio et Petitio\" des Rosenberger, sowie dessen Korrespondenz mit seinem Schwager, dem Pfalzgrafen bei Rhein, und Stellungnahmen des Fiskals und des Rosenberger in obiger Klagsache.",
-      "english": "Lawsuit by the Imperial Fiscal Procurator before the Imperial Government at Nuremberg for breach of the public peace against Zeysolf von Rosenberg, Ritter, who gave assistance to a wounded retainer of his brother-in-law Mangold von Eberstein, named Klaus Schmidt. (32 folios.) Contents: ‘Mandatum procuratorium’ and ‘Protestatio et Petitio’ of the Rosenberger, as well as his correspondence with his brother-in-law, the Elector Palatine by the Rhine, and statements by the fiscal procurator and the Rosenberger in the above lawsuit."
+      "english": "Lawsuit by the Imperial Fiscal Procurator before the Imperial Government at Nuremberg for breach of the public peace against Zaisolph von Rosenberg, Ritter, who gave assistance to a wounded retainer of his brother-in-law Mangold von Eberstein, named Klaus Schmidt. (32 folios.) Contents: ‘Mandatum procuratorium’ and ‘Protestatio et Petitio’ of the Rosenberger, as well as his correspondence with his brother-in-law, the Elector Palatine by the Rhine, and statements by the fiscal procurator and the Rosenberger in the above lawsuit."
     }
   ],
   "mention": [
@@ -26,6 +21,12 @@
     },
     {
       "place": "rosenberg-town"
+    },
+    {
+      "person": "Zaisolph von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ]
     }
   ]
 }

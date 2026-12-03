@@ -1,11 +1,6 @@
 {
   "date": "1520",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
-  "confidence": 0.95,
-  "research": "Basis: Landesarchiv BW abstract (Hohenlohe-Zentralarchiv Neuenstein Ni 5 Bü 671; the original was not read). Document statements: an agreement between Zaisolph von Rosenberg and Philipp and Kunz von Berlichingen settles disputes over rents at Haltenbergstetten and the farmstead (Hofstatt) there. Evidence: Haltenbergstetten (Niederstetten) is a core Franken estate (ai_2026.json: castle and market [1415-1621]; Zaisolph von Rosenberg, Amtmann zu Crailsheim [1531]). Related records involve the same parties: 1519_2.json (Margrave Kasimir's arbitration between the cousins Zeisolf and Lorenz von Rosenberg and Philipp and Contz von Berlichingen and Wolf von Adelsheim), and 1520-01-30.json and 1520_2.json (Zaisolf takes Haltenbergstetten, a Würzburg fief, from Konrad von Thüngen in January 1520). The 1520 agreement is probably the settlement of the 1519 dispute. That link is inference, but the Rosenberg identity does not depend on it. No competing Rosenberg house holds Haltenbergstetten. Confidence 0.95.",
+  "label": "Franken",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein Ni 5 Bü 671",
