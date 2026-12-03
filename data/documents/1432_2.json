@@ -2,7 +2,6 @@
   "date": "1432",
   "label": "Franken",
   "confidence": 0.95,
-  "research": "The archive abstract identifies Conrad resident at Bartenstein, and concerns that castle and his Röttingen house and courtyard. 1432-03-12.json records the same day and parties, the Bartenstein share bought from Hans von Seldeneck, and the Röttingen house; 1421_2.json also records Conrad’s purchase from Seldeneck. These specific estate and transaction details support the Franconian Bartenstein branch rather than Mönch or Schenk, though the connection across the archive descriptions is an inference.",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein GA 20 U 1649",
@@ -13,7 +12,10 @@
   ],
   "mention": [
     {
-      "person": "Konrad von Rosenberg"
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "zu Bartenstein"
+      ]
     },
     {
       "person": "Kraft von Hohenlohe",

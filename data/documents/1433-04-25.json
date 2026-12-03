@@ -1,9 +1,6 @@
 {
   "date": "1433-04-25",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
+  "label": "Franken",
   "entries": [
     {
       "source": "Staatsarchiv Ludwigsburg B 375 S U 362",
@@ -12,10 +9,22 @@
       "english": "Kunz von Rosenberg zu Bartenstein’s fief acknowledgment to Abbot Gotfried von Stetten of Comburg Abbey, concerning a forfeited fief at Enslingen formerly held by the late Kunz Lecher.\n\nDate: 25 April 1433 (on the Saturday immediately after Saint Gregory’s Day).\n\nSeal description: One seal.\n\nSealer: Kunz von Rosenberg.",
       "img": [
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=1419&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_2%2Folf%2Fbestand_0000001419%2Ftitlaufn_0001956263%2F02_0001956263_0001_2-1956263-1.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=1419&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_2%2Folf%2Fbestand_0000001419%2Ftitlaufn_0001956263%2F02_0001956263_0001_2-1956263-1.jpg",
+          "seals": [
+            {
+              "person": "Kunz von Rosenberg",
+              "position": "0.3930,0.8085",
+              "size": 0.09200000000000001,
+              "width": 0,
+              "wideningRotation": 0,
+              "rotation": 23.3,
+              "type": "full"
+            }
+          ]
         },
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=1419&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_2%2Folf%2Fbestand_0000001419%2Ftitlaufn_0001956263%2F02_0001956263_0002_2-1956263-2.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=1419&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_2%2Folf%2Fbestand_0000001419%2Ftitlaufn_0001956263%2F02_0001956263_0002_2-1956263-2.jpg",
+          "deleted": true
         }
       ]
     }

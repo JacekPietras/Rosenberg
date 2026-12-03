@@ -2,7 +2,6 @@
   "date": "1415-08-12",
   "label": "Franken",
   "confidence": 0.94,
-  "research": "Regesta Boica records Ritter Johannes von Rosenberg obtaining possession of the Lohr tithes; 1415_1.json concerns his litigation over the same place and tithe. A historical study of the Franconian Rosenbergs explicitly links the 1415 award to the family and reports the 1418 action by Hans and his brother Cunz: https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/22740/file/BLB_Freiburger_Dioecesan_Archiv_1896_25.pdf#page=191. The knight’s identification with Nuremberg Schultheiß Hans is not established by this transaction.",
   "entries": [
     {
       "source": "Regesta Boica 12",
@@ -32,7 +31,31 @@
       "place": "bickenbach"
     },
     {
+      "person": "Caspar von Bibra"
+    },
+    {
+      "person": "Engelhard von Eberstein",
+      "personTitle": [
+        "Domherr zu Wirozpurg"
+      ]
+    },
+    {
+      "person": "Hans Adel von Dottenheim"
+    },
+    {
+      "person": "Hans von Wertheim",
+      "personTitle": [
+        "Graf"
+      ]
+    },
+    {
+      "place": "lohr"
+    },
+    {
       "place": "nuremberg"
+    },
+    {
+      "person": "Peter Truchsess"
     },
     {
       "place": "rothenburg"
@@ -41,7 +64,16 @@
       "place": "seckendorff"
     },
     {
+      "person": "Thomas von Rieneck",
+      "personTitle": [
+        "Graf"
+      ]
+    },
+    {
       "place": "thuengen"
+    },
+    {
+      "person": "Wilhelm von Grumbach"
     },
     {
       "place": "wurzburg"
