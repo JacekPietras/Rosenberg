@@ -1,11 +1,6 @@
 {
   "date": "1542-02-22",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
-  "confidence": 0.91,
-  "research": "The archival abstract identifies Wolf von Rosenberg zu Obernsteten as surety for Casimir von Seckendorf zu Kressberg. In 1538-07-15.json the same Casimir borrows from Wolf and his brothers Christoph, Ludwig and Zeisolf von Rosenberg zu Haltenbergstetten, expressly described as his brothers-in-law. 1540_1.json confirms this distinctive group of four as cousins holding the Aub fief. The matching borrower, rare name and close date support identification of this surety with the Franken lender, though the 1542 abstract spells his seat Obernsteten and does not expressly state the relationship.",
+  "label": "Franken",
   "entries": [
     {
       "source": "StAN, Herrschaft Sugenheim, Urkunden 250",
@@ -46,7 +41,10 @@
       "person": "Wilhelm von Seckendorf"
     },
     {
-      "person": "Wolf von Rosenberg"
+      "person": "Wolf von Rosenberg",
+      "personTitle": [
+        "zu Oberstetten"
+      ]
     }
   ]
 }

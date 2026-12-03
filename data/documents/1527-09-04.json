@@ -1,8 +1,6 @@
 {
   "date": "1527-09-04",
   "label": "Franken",
-  "confidence": 0.92,
-  "research": "The archival abstract identifies Wolfgang von Rosenberg as Hauskomtur at Mergentheim; the same distinctive office appears in 1527-09-16.json. The project family account (data/books/ai_2026.json) identifies the Mergentheim Hauskomtur Wolfgang with the Franconian family. Lorenz is an arbitrator, but his name and regional context alone do not prove his identity.",
   "entries": [
     {
       "source": "Staatsarchiv Ludwigsburg JL 425 Bd 20 Qu. 65",
@@ -52,7 +50,10 @@
       "person": "Stephan von Adelsheim"
     },
     {
-      "person": "Wolfgang von Bibra"
+      "person": "Wolfgang von Bibra",
+      "personTitle": [
+        "Komtur"
+      ]
     },
     {
       "person": "Wolfgang von Hohenlohe",
@@ -61,7 +62,10 @@
       ]
     },
     {
-      "person": "Wolfgang von Rosenberg"
+      "person": "Wolfgang von Rosenberg",
+      "personTitle": [
+        "Hauskomtur zu Mergentheim"
+      ]
     }
   ]
 }

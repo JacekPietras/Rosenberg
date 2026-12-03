@@ -6,7 +6,7 @@ Stieber, Stiebar, Stiber
 Kemnater, Kempnater
 Schaffner
 Rödel, Rodel
-Zobel, Zobelin
+Zobel, Zobelin, Zoblin
 Geyer, Geyern, Geyerin, Geier
 Pirchan
 Grabner
