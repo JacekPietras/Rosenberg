@@ -1,23 +1,22 @@
 {
   "date": "1397",
   "place": "Prag",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
+  "label": "Franken",
   "confidence": 0.97,
-  "research": "The regest names brothers Arnold and Eberhard as owners of Schweigern and recipients of high jurisdiction there. The distinctive joint estate and relationship fit the Franken Boxberg family; compare the 1381 purchase by Arnold and Eberhard and other Rosenbergs in 1381-05-25_1.json, and the family estate summary in data/books/ai_2026.json. The identity of each individual purchaser is not assumed solely from a shared name.",
   "entries": [
     {
       "source": "[RIplus] Regg. Wenzel [n. 2934]",
       "url": "https://www.regesta-imperii.de/id/a8e34ed9-d320-4f6e-a041-f665b79754a1",
       "german": "Wenzel verleiht den Brüdern Arnold und Eberhard Rosenberg die hohe Gerichtsbarkeit in ihrem Dorf Schweigern.",
-      "english": "Wenceslas grants the high jurisdiction in their village of Schweigern to the brothers Arnold and Eberhard Rosenberg."
+      "english": "Wenceslas grants the high jurisdiction in their village of Schweigern to the brothers Arnold and Eberhard von Rosenberg."
     }
   ],
   "mention": [
     {
-      "person": "Eberhard Rosenberg"
+      "person": "Arnold von Rosenberg"
+    },
+    {
+      "person": "Eberhard von Rosenberg"
     },
     {
       "place": "prag"

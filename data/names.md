@@ -9,7 +9,7 @@ Andreas
 Anselm, Anshelm, Anßhelm
 Anton
 Aplo
-Arnold, Arnolt
+Arnold, Arnod, Arnolden, Arnoldi, Arnoldus, Arnolt
 Balthasar
 Bartholomäus, Barthel, Barthelme, Barthelmä, Bartholomaeus, Bartholomä, Bartholomê
 Batt
