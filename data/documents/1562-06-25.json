@@ -25,7 +25,11 @@
   ],
   "mention": [
     {
-      "person": "Albrecht von Rosenberg"
+      "person": "Albrecht von Rosenberg",
+      "personTitle": [
+        "Ritter",
+        "zu Schüpf"
+      ]
     },
     {
       "person": "Eberhard von Stetten",
@@ -38,9 +42,6 @@
     },
     {
       "place": "kocherstetten-marienkirche"
-    },
-    {
-      "place": "oberschuepf"
     },
     {
       "place": "unterbalbach"

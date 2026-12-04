@@ -1,8 +1,6 @@
 {
   "date": "1561",
   "label": "Franken",
-  "confidence": 0.95,
-  "research": "The archive describes a dispute with Zaysolph von Rosenberg over the parish patronage at Haltenbergstetten. 1558-07-21_2.json identifies Zaisolf zu Haltenbergstetten and his disputes over parish rights with Hohenlohe, while 1561_11.json identifies him at the same seat. The specific office of patronage and associated seat support Franken; this case’s identity with earlier disputes is not assumed.",
   "entries": [
     {
       "source": "StAWü, Würzburger Archivalien 3499",
@@ -11,7 +9,7 @@
         "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++DAEEED03-5E90-4178-98BF-D2C3FD4326F7&parent_id="
       ],
       "german": "Schreiben von Dechant und Kapitel des Stifts Neumünster an den Würzburger Bischof Friedrich von Wirsberg wegen eines Streits mit Zaysolph von Rosenberg über die Kollatur der Pfarrei zu Haltenbergstetten",
-      "english": "Letter from the dean and chapter of Neumünster to Bishop Friedrich von Wirsberg concerning a dispute with Zaysolph von Rosenberg over collation to the parish at Haltenbergstetten."
+      "english": "Letter from the dean and chapter of Neumünster to Bishop Friedrich von Wirsberg concerning a dispute with Zaisolph von Rosenberg over collation to the parish at Haltenbergstetten."
     }
   ],
   "mention": [
@@ -25,7 +23,7 @@
       "place": "niederstetten-schloss"
     },
     {
-      "place": "rosenberg-town"
+      "person": "Zaisolph von Rosenberg"
     }
   ]
 }
