@@ -1,8 +1,6 @@
 {
   "date": "1575",
   "label": "Franken",
-  "confidence": 0.95,
-  "research": "The inventory includes a dispute with cousins Konrad and Zeisolf von Rosenberg over the Gülchsheim grain tithe. 1574_7.json explicitly identifies Zeisolf zu Haltenbergstetten seeking redemption of a third of the Gülchsheim tithe. The same unusual name and specific tithe support the Franconian family, although the descriptions do not establish that every item in the mixed collection concerns them.",
   "entries": [
     {
       "source": "StAWü, Stift St. Burkard Würzburg 232",
@@ -15,6 +13,9 @@
     }
   ],
   "mention": [
+    {
+      "place": "guelchsheim"
+    },
     {
       "person": "Hans Gotfried von Berlichingen"
     },

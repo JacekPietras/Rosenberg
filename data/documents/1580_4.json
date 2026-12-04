@@ -1,8 +1,6 @@
 {
   "date": "1580",
   "label": "Franken",
-  "confidence": 0.99,
-  "research": "The Hohenlohe archive explicitly identifies Conrad von Rosenberg d.J. zu Gnötzheim in a sheep-pasture and hunting agreement at Rodheim. Gnötzheim is a specific Franconian Rosenberg seat in data/books/ai_2026.json; 1582_10.json identifies Konrad zu Gnötzheim as brother of Zeisolf’s heirs. The named seat supports Franken.",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein Ni 5 Bü 751",
@@ -13,12 +11,6 @@
   ],
   "mention": [
     {
-      "place": "aub"
-    },
-    {
-      "place": "baldersheim"
-    },
-    {
       "person": "Konrad von Rosenberg",
       "personTitle": [
         "der Jüngere",
@@ -26,7 +18,10 @@
       ]
     },
     {
-      "person": "Siegmund Truchsess"
+      "person": "Siegmund Truchsess von Baldersheim",
+      "personTitle": [
+        "zu Aub"
+      ]
     }
   ]
 }

@@ -1,8 +1,6 @@
 {
   "date": "1577-1578",
   "label": "Franken",
-  "confidence": 0.9,
-  "research": "The Bavarian archival abstract describes Philipp, Jacob, Conrad, Hans and Christoph von Rosenberg disputing family fiefs with named Wolfskeel parties. 1576_5.json describes Philipp Jakob, Konrad and Zeisolf and their brothers and cousins disputing Hans Carius von Rosenberg’s estate with Wolf, Hans and Jakob Wolfskeel; 1576_8.json identifies a contemporaneous Rosenberg–Wolfskeel fief dispute at Hirschlanden and Buch am Ahorn. The unusual combination of opponents, participants and fief dispute supports Franken, although the abbreviated 1577 abstract does not itself specify the land or establish that all items concern the same proceeding.",
   "entries": [
     {
       "source": "BayHStA, GL Obere und Junge Pfalz Sulzbach 61",
@@ -35,6 +33,9 @@
     },
     {
       "place": "rosenberg-town"
+    },
+    {
+      "place": "wurzburg"
     }
   ]
 }

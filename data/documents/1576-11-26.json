@@ -1,8 +1,6 @@
 {
   "date": "1576-11-26",
   "label": "Franken",
-  "confidence": 0.98,
-  "research": "The Hohenlohe inventory names Conrad von Rosenberg zu Haltenbergstetten, a distinctive Franconian family seat documented in data/books/ai_2026.json. The archival description does not specify the nature of the charter; classification follows the stated seat.",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein GA 20 U 1664",
@@ -13,7 +11,10 @@
   ],
   "mention": [
     {
-      "person": "Konrad von Rosenberg"
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "zu Niederstetten"
+      ]
     }
   ]
 }
