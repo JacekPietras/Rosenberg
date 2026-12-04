@@ -15,13 +15,13 @@
   ],
   "mention": [
     {
-      "person": "Hans von Rosenberg",
-      "personTitle": [
-        "Schultheiß"
-      ]
+      "place": "nuremberg"
     },
     {
-      "place": "nuremberg"
+      "person": "schultheiss_zu_nurnberg",
+      "personTitle": [
+        "Schultheiß zu Nürnberg"
+      ]
     }
   ]
 }
