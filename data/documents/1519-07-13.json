@@ -1,8 +1,9 @@
 {
   "date": "1519-07-13",
   "label": [
-    "to review",
-    "Proposed: Franken"
+    "Proposed: Franken",
+    "Split",
+    "to review"
   ],
   "confidence": 0.8,
   "research": "Direct: Staatsarchiv Ludwigsburg B 375 S Bü 112 (https://www.landesarchiv-bw.de/plink/?f=2-1958172) is a deed of sale from Gabriel von Stetten to Georg von Rosenberg for revenues from his fief at Künzelsau (100 Rhenish gulden, redeemable), enclosing Georg von Rosenberg's counter-deed of 17 September 1535. Inference: Georg von Rosenberg is a Franken Rosenberg active 1518-1538 around Boxberg/Hohenlohe (1518_5.json, 1535-01-29_1.json, 1538_7.json, 1535_13.json). The von Stetten of Kocherstetten near Künzelsau intermarried with and stood surety for the Franken Rosenbergs (1509-02-25.json, 1509-02-08.json, 1538_7.json); the Rosenberg of Franken held Nagelsberg and Künzelsau interests earlier (1330-01-01.json). No other Rosenberg house is documented in the Künzelsau area. Georg's exact branch is not stated in the abstract, which is why confidence is below 0.9. Reassessed: the abstract names only 'Georg von Rosenberg' with no title, seat or kin, and the Georg of 1519 and 1535 may not be one person (a Georg II. Ritter was active until about 1501, and several Georgs appear in the 1518 Boxberg dispute, 1518_5.json). Competing groups: Czechia has no Georg in 1519 and no Hohenlohe/Künzelsau ties; Schenk von Roßberg had a Georg (1520-1537, ai_2026.json) but is named Schenk and held Würzburg-area Roßberg, not Künzelsau fiefs; Sulzbach, Mönch and others are not documented in this period. The Franken attribution therefore rests on region (Künzelsau/Nagelsberg, Hohenlohe) and the Stetten connection, not on an identified Georg, so confidence was lowered from 0.85 to 0.8.",

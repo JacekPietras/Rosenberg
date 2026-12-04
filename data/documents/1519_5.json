@@ -1,9 +1,6 @@
 {
   "date": "1519",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
+  "label": "Franken",
   "confidence": 0.85,
   "research": "Direct: Hohenlohe-Zentralarchiv Neuenstein GA 10 U 617 (https://www.landesarchiv-bw.de/plink/?f=3-147602): Antonius Koch von Widdern declares he is ready for an amicable settlement in his dispute with the Öhringen collegiate foundation; the paper charter bears the impressed seal of Lorenz von Rosenberg. It is the first step of the same dispute settled in 1519_4.json (agreement among Linhard von Dürn, Lorenz von Rosenberg and others, Saturday after Kilian 1519; here Sunday Reminiscere 1519). Inference: Lorenz von Rosenberg is the Franken Lorenz, active in Odenwald/Neckar officials' circles (1518-02-02.json, 1519_1.json, 1519_2.json). Confidence slightly lower than for 1519_4.json because the abstract gives only the seal, with no office or associates.",
   "entries": [
@@ -14,7 +11,18 @@
       "english": "Antonius Koch von Widdern declares that he is prepared to reach an amicable settlement in the dispute with the collegiate foundation;\nissued at an unspecified place, 1519 (Sunday Reminiscere);\npaper, seal impressed: Lorenz von Rosenberg.\n\nPeriod: 1519\n\nExtent: 1 charter.",
       "img": [
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=339&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000339%2Ftitlaufn_0000147602%2F03_0000147602_0001_3-147602-1.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=339&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000339%2Ftitlaufn_0000147602%2F03_0000147602_0001_3-147602-1.jpg",
+          "seals": [
+            {
+              "person": "Lorenz von Rosenberg",
+              "position": "0.3917,0.7796",
+              "size": 0.0725,
+              "width": 0,
+              "wideningRotation": 0,
+              "rotation": -4.1,
+              "type": "full"
+            }
+          ]
         },
         {
           "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=339&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000339%2Ftitlaufn_0000147602%2F03_0000147602_0002_3-147602-2.jpg"

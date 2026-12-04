@@ -1,9 +1,6 @@
 {
   "date": "1520-07-27",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
+  "label": "Franken",
   "confidence": 0.82,
   "research": "Basis: Landesarchiv BW catalogue abstract only (StAWt R-US 1520 Juli 27; the charter text was not read). Document statements: Appollonia née von Stettenberg, widow of Wylant Georg von Ramberg, issues a charter on 27 July 1520; the sealers are Appollonia, Philipp Camerer von Worms and Balthasar von Rosenberg (seal damaged). The Rosenberg is only a sealer, not a party. Identification (inference): this Balthasar von Rosenberg belongs to the Palatine/Speyer/Lower-Alsace circle in which he is attested in other project records: 1510-05-24.json (sealer of a Helmstatt/Ingelheim/Fleckenstein marriage agreement with Landau as widow's seat), 1515-05-07.json (acting with the Speyer bishop's Hofmeister), 1523-07-16.json (listed as 'Vogt zu Lüdersberg', probably a miscopied Lauterburg, with Wolf Kämmerer von Worms gen. von Dalberg), 1524-10-07_1.json and 1524-10-07_2.json (Amtmann zu Lauterburg, wife Attala von Ingelheim), 1537-04-14.json (Vogt zu Lauterburg). His membership of the Franken house is shown by 1561-08-25.json: Anna Krantz von Geispitzheim, widow of Balthasar von Rosenberg, and the guardians of his sons Friedrich and Hans Christoph give agnatic consent to the Boxberg cession together with Philipp Jakob, Konz, Hans Casimir and Zeisolf von Rosenberg; ai_2026.json lists Balthasar von Rosenberg, Vogt zu Lauterburg [1537], under Franken. Fit with the document (external): Ramberg lies in the southern Palatinate near Landau; the Ramberg family died out in 1520 and Ramburg was sold in 1519 to Philipp and Wolfgang Kämmerer von Worms gen. von Dalberg, and Georg von Ramberg lived in Landau (https://de.wikipedia.org/wiki/Ramburg; https://ag-landeskunde-oberrhein.de/wp-content/uploads/2022/03/Protokoll_553.pdf). 'Philipp Camerer von Worms' is therefore the Dalberg buyer, in the same circle as Balthasar in 1523-07-16.json. Caveats: the series name 'Rosenbergisches Archiv, Rosenberger Urkundenselekt' is not evidence of Rosenberg involvement, because the Scharfeneck/Löwenstein documents were integrated into it (https://www.landesarchiv-bw.de/de/themen/praesentationen---themenzugaenge/71704). A Bulgarian Wikipedia page makes Balthasar, husband of Attala von Ingelheim, a Bohemian Rosenberg (https://bg.wikipedia.org/wiki/Балтазар_фон_Розенберг). That is not supported by the project evidence above or by the Czech lineage in ai_2026.json, so it is treated as unreliable. Gap: his exact parentage in the Franken house is not established and the record is only a sealing mention. Confidence 0.82.",
   "entries": [
@@ -14,13 +11,15 @@
       "english": "Appollonia, née von Stettenberg, widow of the late Georg von Ramberg\n\nDate range: 27 July 1520 (Friday after Mary Magdalene's day, in the year 1520)\n\nSeal description: Parchment strips bear the seals of Appollonia von Ramberg (damaged), Philipp Camerer von Worms, and Balthasar von Rosenberg (damaged).\n\nSealers: Appollonia von Ramberg; Philipp Camerer von Worms; Balthasar von Rosenberg.",
       "img": [
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=2561&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000002561%2Ftitlaufn_0000704799%2F07_0000704799_0003_7-704799-3.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=2561&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000002561%2Ftitlaufn_0000704799%2F07_0000704799_0003_7-704799-3.jpg",
+          "deleted": true
         },
         {
           "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=2561&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000002561%2Ftitlaufn_0000704799%2F07_0000704799_0001_7-704799-1.jpg"
         },
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=2561&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000002561%2Ftitlaufn_0000704799%2F07_0000704799_0002_7-704799-2.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=2561&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000002561%2Ftitlaufn_0000704799%2F07_0000704799_0002_7-704799-2.jpg",
+          "deleted": true
         }
       ]
     }

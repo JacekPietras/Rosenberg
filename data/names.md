@@ -14,6 +14,7 @@ Balthasar
 Bartholomäus, Barthel, Barthelme, Barthelmä, Bartholomaeus, Bartholomä, Bartholomê
 Batt
 Bernger, Berngern
+Gabriel
 Bernhard
 Berthold, Bertholt, Bertold, Bertolt, Betzmann
 Bolko

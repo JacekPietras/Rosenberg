@@ -4,7 +4,7 @@
     "to review",
     "Proposed: Franken"
   ],
-  "confidence": 0.82,
+  "confidence": 0.62,
   "research": "Basis: the StAWü archival abstract only (no full text). The summons names Mangold von Eberstein as 'Schwager des Frhrn. v. Rosenberg'. Related project records identify Mangold's wife as Margaretha von Rosenberg, sister of Zeisolf von Rosenberg (1492_1.json, 1522_10.json - same StAWü series 565, Brandenstein feud against Nuremberg, 1526_1.json: 'Margarethe von Rosenberg, Witwe des Mangold von Eberstein'); all three are already labelled Franken, and ai_2026.json lists Margaretha von Rosenberg, widow of Mangold von Eberstein [1526], and Zaisolph von Rosenberg under the Franken family. External: Mangold von Eberstein zum Brandenstein's feud 1519-1522 with Nuremberg, allies incl. his Rosenberg brothers-in-law Kunz (Uttenhofen), Zeisolf and Lorenz (https://slaegtsbibliotek.dk/2025/956252.pdf; https://www.burg-brandenstein.de/zusammenfassung-zum-vortrag-dem-landfrieden-ist-nicht-zu-trauen-die-fehde-des-mangold-von-eberstein-zum-brandenstein-gegen-die-reichsstadt-nuernber-1519/). Reasoning: the Rosenberg is only named indirectly ('the Baron von Rosenberg', an anachronistic archivist's title) and the defendants are Eberstein and the Fuchs; the document concerns the Eberstein feud, which is Rosenberg-kin context rather than Rosenberg's own affairs. Direct evidence is the in-law link to the Franken Rosenbergs (inferred from the sibling records above, not from this abstract). No competing Rosenberg family is plausible for a Franconian/Brandenstein feud. Confidence 0.82 because the Rosenberg individual is unnamed in this abstract.",
   "entries": [
     {
@@ -14,7 +14,7 @@
         "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++F92EEF99-AFE9-435D-B4EB-A7D8C29E36D5&parent_id="
       ],
       "german": "Kaiserliche Vorladung wegen der Klage des Reichs-Fiskalats des Mangold v. Eberstein, Schwagers des Frhrn. v. Rosenberg, sowie des Clas und Wilhelm Fuchs, vor das Reichsregiment zu Nürnberg wegen Landfriedensbruchs; sie hatten unweit Iphofen den Nürnberger Bürger Hannsen Kummer gefangen, nach Brandenstein geführt und um 400 fl. Geld und 14 fl. Atzung geschatzt. (3 Bl.).",
-      "english": "Imperial summons following a lawsuit by the Imperial Fiscal Procurator against Mangold von Eberstein, brother-in-law of the Baron von Rosenberg, and Clas and Wilhelm Fuchs, before the Imperial Government at Nuremberg for breach of the public peace: they had seized the Nuremberg citizen Hannsen Kummer near Iphofen, taken him to Brandenstein, and extorted 400 florins and 14 florins for board. (3 folios.)"
+      "english": "Imperial summons to appear before the Imperial Regency at Nürnberg on a complaint by the imperial fiscal authorities against Mangold von Eberstein, brother-in-law of the Baron von Rosenberg, and Clas and Wilhelm Fuchs for breach of the public peace. They had seized Hannsen Kummer, a citizen of Nürnberg, near Iphofen, taken him to Brandenstein, and compelled him to pay 400 florins and 14 florins for board. (3 leaves.)"
     }
   ],
   "mention": [
