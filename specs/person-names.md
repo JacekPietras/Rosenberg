@@ -108,7 +108,7 @@ Non-canonical, to be recognized and rewritten: `Ritter Arnold von Uissigheim`,
 `data/titles-office.md` classifies some titles by its `//` sections; the
 recognizer treats the place after them differently from other offices.
 
-- `// territorial titles` (Bischof, Erzbischof, Abt, Äbtissin, Herzog,
+- `// territorial titles` (Bischof, Erzbischof, Pfarrer, Abt, Äbtissin, Herzog,
   Kurfürst, Pfalzgraf, Landgraf, Marggraf, Burggraf): the place belongs to the
   office, never to the family name. `Bishop Konrad of Würzburg`, `Konrad zu
   Würzburg, Bischof`, and `Konrad, Bischof zu Würzburg` all give the name

@@ -867,6 +867,16 @@ test('territorial titles take the place after them, never the family name', () =
   }
 });
 
+test('recognizes Pfarrer and its parish as a church title', () => {
+  const scenarioPattern = buildSourcePersonPattern(projectNames, particles, places, projectTitles, connectors, byNames);
+  for (const [text, expected] of [['Hans von Rosenberg, Pfarrer zu Lauda', ['Pfarrer zu Lauda']], ['Pfarrer Hans von Rosenberg zu Lauda', ['Pfarrer', 'zu Lauda']]]) {
+    const result = findPersonNameMentions(text, projectTitles, connectors, particles, projectNames, byNames, places, scenarioPattern);
+    assert.deepEqual(result.singles.map(({ route, titles: found }) => ({ route, titles: found })), [
+      { route: 'Hans von Rosenberg', titles: expected },
+    ], text);
+  }
+});
+
 test('a count takes the place as family name and keeps the source particle', () => {
   for (const [text, route, found] of [
     ['Thomas, Graf von Rieneck', 'Thomas von Rieneck', ['Graf von Rieneck']],

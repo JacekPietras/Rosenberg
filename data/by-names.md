@@ -14,6 +14,7 @@ Wirt
 Pahl, Pfahl, Pfal, Phal
 Hund, Hundt
 Winther, Winter
+Pilgrim, Pilgerim, Bilgeryn, Bilgerin, Pilgerin
 Marschalk, Marschalken, Marschalkin, Marſchalk, Marschalch, Marschall, Marschalkein
 Rüd, Rude, Rüdt, Rüde, Ruedt
 Truchsess, truchsessen, Truchseß, Truchſeß, Truchsesen, Truchſeſſen, Truchssess, Truchsezz, Truchsezzen, Truchsessein
