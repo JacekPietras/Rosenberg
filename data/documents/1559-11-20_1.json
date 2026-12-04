@@ -10,16 +10,56 @@
       "source": "Generallandesarchiv Karlsruhe 43 Nr. 3427",
       "url": "https://www.landesarchiv-bw.de/plink/?f=4-1747754",
       "german": "Albrecht von Rosenberg zu Boxberg und die Brüder und Vettern Philipp Jakob, Konrad und Hans Eucharius von Rosenberg zu Rosenberg und Waldmannshofen schließen einen Vertrag wegen des Schaftriebs ihrer Untertanen zu Hohenstadt, Rosenberg und Hirschlanden.\n\nLaufzeit: 1559 November 20\n\nSiegelbeschreibung: Mit 9 Siegeln",
-      "english": "Albrecht von Rosenberg to Boxberg and the brothers and cousins Philipp Jakob, Konrad, and Hans Karius von Rosenberg zu Rosenberg zu Waldmannshofen conclude an agreement regarding the sheep drives of their subjects in Hohenstadt, Rosenberg, and Hirschlanden.\n\nPeriod: November 20, 1559",
+      "english": "Albrecht von Rosenberg zu Boxberg and the brothers and cousins Philipp Jakob, Konrad, and Hans Karius von Rosenberg zu Rosenberg zu Waldmannshofen conclude an agreement regarding the sheep drives of their subjects in Hohenstadt, Rosenberg, and Hirschlanden.\n\nPeriod: November 20, 1559",
       "img": [
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=3198&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_4%2Folf%2Fbestand_0000003198%2Ftitlaufn_0001747754%2F04_0001747754_0001_4-1747754-1.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=3198&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_4%2Folf%2Fbestand_0000003198%2Ftitlaufn_0001747754%2F04_0001747754_0001_4-1747754-1.jpg",
+          "seals": [
+            {
+              "person": "Albrecht von Rosenberg",
+              "position": "0.2934,0.8305",
+              "size": 0.04549999999999997,
+              "width": 0.057,
+              "wideningRotation": -10.2,
+              "rotation": -13,
+              "type": "full"
+            },
+            {
+              "person": "Philipp Jakob von Rosenberg",
+              "position": "0.3490,0.8423",
+              "size": 0.04599999999999997,
+              "width": 0,
+              "wideningRotation": 0,
+              "rotation": 0,
+              "type": "full"
+            },
+            {
+              "person": "Konrad von Rosenberg",
+              "position": "0.4090,0.8390",
+              "size": 0.04599999999999997,
+              "width": 0.123,
+              "wideningRotation": -40.7,
+              "rotation": -38,
+              "type": "full"
+            },
+            {
+              "person": "Hans Karius von Rosenberg",
+              "position": "0.4705,0.8540",
+              "size": 0.04749999999999997,
+              "width": 0.185,
+              "wideningRotation": 14.4,
+              "rotation": 21.3,
+              "type": "full"
+            }
+          ]
         },
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=3198&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_4%2Folf%2Fbestand_0000003198%2Ftitlaufn_0001747754%2F04_0001747754_0002_4-1747754-2.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=3198&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_4%2Folf%2Fbestand_0000003198%2Ftitlaufn_0001747754%2F04_0001747754_0002_4-1747754-2.jpg",
+          "deleted": true
         },
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=3198&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_4%2Folf%2Fbestand_0000003198%2Ftitlaufn_0001747754%2F04_0001747754_0003_4-1747754-3.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=3198&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_4%2Folf%2Fbestand_0000003198%2Ftitlaufn_0001747754%2F04_0001747754_0003_4-1747754-3.jpg",
+          "deleted": true
         }
       ]
     }
@@ -35,9 +75,6 @@
     }
   ],
   "mention": [
-    {
-      "place": "boxberg-town"
-    },
     {
       "person": "Hans Karius von Rosenberg",
       "personTitle": [
