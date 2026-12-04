@@ -20,6 +20,7 @@ an assertion across entries of the same document.
 | `kin` | `person`, `of`, `term` | as `parent` | Other kinship; `term` is the source's word (`Vetter`) |
 | `title` | `person`, `personTitle` | `personDeceased`, `date` | A designation of `person` |
 | `death` | `person`, `diedOn` or `diedBefore` (exactly one) | `personTitle`, `date`, `circumstances` | A death and its date or exclusive upper bound |
+| `estate` | `person` or `subject` (exactly one), `placeIds`, `estateType` | `personTitle`, `personDeceased`, `date`, `description` | Acquisition, disposal, or holding of an estate by a Rosenberg or Uissigheim family member or family |
 
 Other types (`father`, `child`, `widow` …) and fields (`text`, `id`,
 `evidence`, `assessment`) are rejected. A child is recorded as `parent` with the
@@ -37,7 +38,7 @@ parent in `person`; relationships are stored once, without reverse copies.
 - `personDeceased`, `ofDeceased`: `true` when the participant was dead by the
   fact's date; otherwise omitted (never `false`). An unmarked participant was
   alive then. `ofDeceased` only on facts with `of`.
-- `subject` (generic only): a literal description of a family, place,
+- `subject` (generic or estate only): a literal description of a family, place,
   institution, object, or unidentified figure; never a person ID or invented
   name, and never combined with `personTitle` or `personDeceased`.
 - `content` (generic only): an English continuation starting with the
@@ -87,6 +88,28 @@ start of a relationship.
   {"type": "death", "person": "Eberhard von Rosenberg", "date": "1314", "diedOn": "1314"},
   {"type": "death", "person": "vogt_zu_Lauda", "date": "1393", "diedBefore": "1394"}
 ]
+```
+
+### Estates
+
+- `placeIds`: a non-empty array of unique, exact IDs from `data/places.json`
+  identifying the places the estate fact concerns. Include only places the
+  source identifies with the property; distinguish a village from its castle.
+- `estateType`: `acquired`, `sold`, or `kept`. Use `acquired` for property
+  received, bought, or inherited; `sold` for property sold or otherwise disposed
+  of; and `kept` for property held or retained. The value describes the action
+  from the named family's or person's perspective.
+- `description`: an optional non-empty English string for essential details,
+  such as the asset, other parties, price, fief status, or the precise kind of
+  transfer when the category alone does not express it. Preserve distinctions
+  such as donation, exchange, or pledge; do not imply a sale where none is stated.
+- `person` identifies the family member concerned; use `subject` for a family
+  when the source does not identify an individual. The usual title, deceased
+  status, and date rules apply. Record only estates of Rosenberg or Uissigheim
+  families as `estate` facts.
+
+```json
+{"type": "estate", "person": "Example von Rosenberg", "placeIds": ["boxberg"], "estateType": "kept", "description": "Held the village as a fief."}
 ```
 
 ### Validation

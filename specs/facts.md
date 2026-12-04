@@ -46,6 +46,7 @@ names, titles, places, and epithets.
 | Other kinship (`Vetter`, `Oheim` …) | `kin` with the source's `term`, without guessing its degree |
 | A designation at a date | `title` |
 | A death, or that someone was dead by a date | `death`; cause, manner or place in `circumstances` |
+| Acquisition, disposal, or holding of a Rosenberg or Uissigheim family estate | `estate` with place IDs and the action from that family's perspective |
 | Anything else about a person | `generic` with `person` |
 | A family, place, institution, object, or unidentified figure | `generic` with `subject` |
 
@@ -73,7 +74,16 @@ For property and transactions, state the people, property, place, and parties:
 [asset] to Y`, `X exchanged [asset] for [asset]`, `X held [asset] as a [type]
 fief from Y`, `X inherited or received [asset] from Y`. Also extract witnesses,
 arbitrators, sureties, and official duties. Omit prices, amounts, measurements,
-and administrative detail unless needed to identify the event.
+and administrative detail unless needed to identify the event. Use `estate`
+for estates of Rosenberg or Uissigheim families, with essential details such
+as price, fief status, other parties, and the precise transfer in `description`
+when supported and relevant. Do not use `estate` for other families' estates;
+record relevant transactions involving them as `generic` facts. Pay particular
+attention to transactions involving the village or castle of Rosenberg or
+Boxberg, including relevant transactions without a target-family participant.
+Distinguish village and castle and do not infer family ownership from a place's
+name. Follow the source when deciding whether an estate was acquired, disposed
+of, or held, and do not treat a pledge or other transfer as a sale in prose.
 
 ### Deceased participants
 
@@ -165,7 +175,8 @@ identity review.
 
 Remove facts only about unrelated nobility or clergy, unrelated administration,
 amounts or measurements, or third-party transactions without a target-family
-participant.
+participant, except transactions involving the village or castle of Rosenberg
+or Boxberg.
 
 `Schenk von Rosenberg` and `Mönch` (`Münch`) `von Rosenberg` are separate
 families, distinct from each other and from the primary von Rosenberg family.
