@@ -1071,6 +1071,18 @@
     "showOnMap": false
   },
   {
+    "id": "guelchsheim",
+    "variations": [
+      "Gülchsheim",
+      "Gullihisheim",
+      "Gulichsheim"
+    ],
+    "lat": 49.581389,
+    "lon": 10.091944,
+    "category": "village",
+    "description": "Village now part of Hemmersheim, recorded in 1119. Source: https://www.hemmersheim.de/v4/index.php/guelchsheim; https://www.gda.bayern.de/gvl/print.xhtml?id=Vz++++++9C8FB68A-2B6F-485B-B306-13D619C5E189"
+  },
+  {
     "id": "gueltlingen",
     "variations": [
       "Gültlingen",
@@ -1775,6 +1787,7 @@
     "id": "niederstetten",
     "variations": [
       "Niederstetten",
+      "Haltenerstetten",
       "Haldemarstetten",
       "Haldermanstetten",
       "Zaltenbergstetten",
