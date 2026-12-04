@@ -13,13 +13,35 @@
       "english": "Hans Israel von Zillenhart, Hans Lochinger, Amtmann zu Creglingen, Sebastian Geyer von Giebelstadt, Amtmann zu Bütthard, and Stephan Zobel von Giebelstadt, Amtmann zu Röttingen, mediate a settlement between Lorenz and Hans Karius von Rosenberg and between the latter and the community of Rosenberg regarding building obligations at the castle there and various other disputes.\n\nDuration: November 27, 1550 (Thursday after St. Catherine's Day 1550)",
       "img": [
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=3198&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_4%2Folf%2Fbestand_0000003198%2Ftitlaufn_0001781905%2F04_0001781905_0001_4-1781905-1.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=3198&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_4%2Folf%2Fbestand_0000003198%2Ftitlaufn_0001781905%2F04_0001781905_0001_4-1781905-1.jpg",
+          "seals": [
+            {
+              "person": "Hans Karius von Rosenberg",
+              "position": "0.3732,0.8803",
+              "size": 0.061999999999999986,
+              "width": 0.071,
+              "wideningRotation": -77.5,
+              "rotation": 3.2,
+              "type": "full"
+            },
+            {
+              "person": "Lorenz von Rosenberg",
+              "position": "0.3055,0.8725",
+              "size": 0.06399999999999999,
+              "width": 0,
+              "wideningRotation": 0,
+              "rotation": -5.8,
+              "type": "full"
+            }
+          ]
         },
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=3198&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_4%2Folf%2Fbestand_0000003198%2Ftitlaufn_0001781905%2F04_0001781905_0002_4-1781905-2.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=3198&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_4%2Folf%2Fbestand_0000003198%2Ftitlaufn_0001781905%2F04_0001781905_0002_4-1781905-2.jpg",
+          "deleted": true
         },
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=3198&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_4%2Folf%2Fbestand_0000003198%2Ftitlaufn_0001781905%2F04_0001781905_0003_4-1781905-3.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=3198&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_4%2Folf%2Fbestand_0000003198%2Ftitlaufn_0001781905%2F04_0001781905_0003_4-1781905-3.jpg",
+          "deleted": true
         }
       ]
     }

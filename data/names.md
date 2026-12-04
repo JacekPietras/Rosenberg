@@ -79,7 +79,7 @@ Joachim
 Joseph, Ioseph, Josef, Joseff, Josephus
 Jost, Idonis, Jaus, Jauss, Jauß, Jobst, Jodocus, Jodok, Jodokus, Joos, Jooß, Jos, Joß, Jous, Jošt, Judocus
 Julius
-Karius, Cargus, Carius, Ekarius, Eucharius, Eukarius, Ewkarius
+Karius, Cargus, Carius, Charius, Ekarius, Eucharius, Eukarius, Ewkarius, Karges, Karin, Karins
 Karl, Carl, Karll
 Kilian
 Konrad, Chonradus, Chunrad, Chunrado, Chunradus, Chunrat, Chuonrad, Chuonradus, Chuonrat, Chvnradus, Connrad, Connrat, Conrad, Conrade, Conradi, Conrado, Conrads, Conradt, Conradts, Conradus, Conrat, Conrath, Conratten, Cunrad, Cunraden, Cunradi, Cunradt, Cunradus, Cunrat, Cunrath, Cunreth, Cuonradus, Cvnrad
