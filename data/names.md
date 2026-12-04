@@ -80,6 +80,7 @@ Joachim
 Joseph, Ioseph, Josef, Joseff, Josephus
 Jost, Idonis, Jaus, Jauss, Jauß, Jobst, Jodocus, Jodok, Jodokus, Joos, Jooß, Jos, Joß, Jous, Jošt, Judocus
 Julius
+Karius, Carius, Ekarius, Eucharius, Eukarius, Ewkarius
 Karl, Carl, Karll
 Kilian
 Konrad, Chonradus, Chunrad, Chunrado, Chunradus, Chunrat, Chuonrad, Chuonradus, Chuonrat, Chvnradus, Connrad, Connrat, Conrad, Conrade, Conradi, Conrado, Conrads, Conradt, Conradts, Conradus, Conrat, Conrath, Conratten, Cunrad, Cunraden, Cunradi, Cunradt, Cunradus, Cunrat, Cunrath, Cunreth, Cuonradus, Cvnrad
@@ -149,7 +150,6 @@ Wolfgang
 Wolfram, Wolframus
 Wulfing
 Yttel
-Karius, Carius, Eucharius, Eucharius, Ekarius, Eukarius, Ewkarius
 Zaisolph, Hansolf, Jeysel, Seisolph, Zaisolf, Zaisolff, Zaysolf, Zaysolph, Zeisel, Zeisolf, Zeisolff, Zeisolph, Zeißolff, Zeitlof, Zeysolf, Zeysolph
 
 # Women

@@ -1,6 +1,6 @@
 {
   "date": "1555-08-01",
-  "label": "Franken",
+  "label": "Suspicious",
   "entries": [
     {
       "source": [
@@ -67,7 +67,7 @@
       "content": "renounced further claims not specifically reserved against the estates of the Swabian League and especially the city of Nuremberg after settlement of the disputes over the burning of Poxberg Castle and Nuremberg's incursion into Haldermansstetten."
     },
     {
-      "person": "Eucharius von Rosenberg",
+      "person": "Karius von Rosenberg",
       "type": "generic",
       "content": "renounced further claims not specifically reserved against the estates of the Swabian League and especially the city of Nuremberg after settlement of the disputes over the burning of Poxberg Castle and Nuremberg's incursion into Haldermansstetten."
     },
@@ -103,7 +103,7 @@
     {
       "person": "Albrecht von Rosenberg",
       "type": "kin",
-      "of": "Eucharius von Rosenberg",
+      "of": "Karius von Rosenberg",
       "term": "Vetter"
     },
     {
