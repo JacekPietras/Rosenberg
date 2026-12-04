@@ -1,8 +1,6 @@
 {
   "date": "1545",
   "label": "Franken",
-  "confidence": 0.97,
-  "research": "The abstract names Albrecht von Rosenberg and the payment for release of Hieronymus Paumgartner and Christoph Gröter. The same two captives are named in the imperial settlement 1545-07-20.json, whose dispute with the former League matches the Boxberg restitution case in 1545_11.json. This distinctive transaction supports Franken. The 1544_12.json archive abstract explicitly names Albrecht von Rosenberg zu Boxberg as Paumgartner’s captor, directly identifying the protagonist of this case.",
   "entries": [
     {
       "source": "StAN, Reichsstadt Nürnberg, Ratskanzlei, A-Laden, Akten 132/12",
@@ -17,6 +15,9 @@
   "mention": [
     {
       "person": "Albrecht von Rosenberg"
+    },
+    {
+      "person": "Hieronymus Paungartner"
     }
   ]
 }
