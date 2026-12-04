@@ -1943,6 +1943,19 @@
     "description": "The seat of the Sturmfeder family since the Middle Ages. A charter of 1391 describes Oppenweiler as a village."
   },
   {
+    "id": "osterburken",
+    "variations": [
+      "Osterburken",
+      "Burgkenn",
+      "Burckheym",
+      "Burgheim"
+    ],
+    "lat": 49.4305787,
+    "lon": 9.4273773,
+    "category": "city",
+    "description": "Osterburken received city rights in 1356. Source: https://www.leo-bw.de/de/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/6149/Osterburken"
+  },
+  {
     "id": "pappenheim",
     "variations": [
       "Pappenheim",
