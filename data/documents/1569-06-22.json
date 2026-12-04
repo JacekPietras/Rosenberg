@@ -14,9 +14,6 @@
   ],
   "mention": [
     {
-      "place": "giebelstadt"
-    },
-    {
       "person": "Hans Konrad von Rosenberg",
       "personTitle": [
         "zu Waldmannshofen"
@@ -26,7 +23,10 @@
       "person": "Regina von Berlichingen"
     },
     {
-      "person": "Sebastian Geyer"
+      "person": "Sebastian Geyer von Giebelstadt",
+      "personTitle": [
+        "zu Giebelstadt"
+      ]
     },
     {
       "person": "Walpurga Geyer"

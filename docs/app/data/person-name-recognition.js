@@ -236,7 +236,7 @@ function composeSourceSource(d) {
     ? `[\\s,;]+\\(?\\s*(?:${alt.birth})[\\s,;]+(?:(?:${given}|${alt.byName || never})\\s+)?${particle}\\s+${place}\\s*\\)?`
     : never;
   const byNameSurname = alt.byName
-    ? `,?\\s+(?:${alt.byName})${N}(?:\\s+(?:\\[\\s*(?=[^\\]\\n]*\\])|)${particle}\\s+${place}(?:\\s*\\])?)?(?:\\s+(?:zu|zum)\\s+${placeAny})?${placeNote}${trailingTitles}(?:${birth})?`
+    ? `,?\\s+(?:${alt.byName})${N}(?:\\s+(?:\\[\\s*(?=[^\\]\\n]*\\])|)(?:von\\s+(?:und|u\\.|and)\\s+zu|${particle})\\s+${place}(?:\\s*\\])?)?(?:\\s+(?:zu|zum)\\s+${placeAny})?${placeNote}${trailingTitles}(?:${birth})?`
     : never;
   const familyPart = `(?:(?:${particle}|\\(\\s*${particle}\\s*\\))|von\\s+(?:und|u\\.|and)\\s+zu)\\s+${placeClause}`;
   const familySurname = `[\\s,]+(?:\\[\\s*(?=[^\\]\\n]*\\])|)${familyPart}(?:\\s*\\])?${placeNote}${trailingTitles}${designation}(?:${birth})?`;

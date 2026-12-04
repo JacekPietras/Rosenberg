@@ -38,9 +38,6 @@
       "person": "Christoph Siegmund von Wirsberg"
     },
     {
-      "place": "giebelstadt"
-    },
-    {
       "place": "gnoetzheim"
     },
     {
@@ -65,7 +62,10 @@
       "place": "oberschuepf"
     },
     {
-      "person": "Philipp Geyer"
+      "person": "Philipp Geyer von Giebelstadt",
+      "personTitle": [
+        "zu Giebelstadt"
+      ]
     },
     {
       "person": "Philipp Karl von Berlichingen"

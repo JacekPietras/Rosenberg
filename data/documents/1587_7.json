@@ -32,10 +32,10 @@
       "person": "Hans Christoph von Berlichingen"
     },
     {
-      "person": "Hans Jakob Hund"
-    },
-    {
-      "person": "Hans Jakob Hund von Wenkheim"
+      "person": "Hans Jakob Hund von Wenkheim",
+      "personTitle": [
+        "zu Wenkheim"
+      ]
     },
     {
       "place": "homburg"
@@ -48,9 +48,6 @@
     },
     {
       "place": "uissigheim"
-    },
-    {
-      "place": "wenkheim"
     },
     {
       "place": "wurzburg"

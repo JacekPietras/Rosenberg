@@ -14,6 +14,18 @@ const projectTitles = await readFile(new URL('../data/titles-office.md', import.
 const byNames = await readFile(new URL('../data/by-names.md', import.meta.url), 'utf8');
 const pattern = buildSourcePersonPattern(names, particles, places, titles, connectors, byNames);
 
+test('recognizes Philipp Geyer von und zu Giebelstadt before a conjunction', async () => {
+  const projectPlaces = JSON.parse(await readFile(new URL('../data/places.json', import.meta.url), 'utf8'));
+  const scenarioPattern = buildSourcePersonPattern(projectNames, particles, projectPlaces, projectTitles, connectors, byNames);
+  const result = findPersonNameMentions('Marriage charter between Philipp Geyer von und zu Giebelstadt and',
+    projectTitles, connectors, particles, projectNames, byNames, projectPlaces, scenarioPattern);
+  assert.deepEqual(result.singles.map(({ text, route, titles: found }) => ({ text, route, titles: found })), [{
+    text: 'Philipp Geyer von und zu Giebelstadt',
+    route: 'Philipp Geyer von Giebelstadt',
+    titles: ['zu Giebelstadt'],
+  }]);
+});
+
 test('recognizes Commander Wolfgang von Rosenberg before a conjunction', () => {
   const scenarioPattern = buildSourcePersonPattern(projectNames, particles, places, projectTitles, connectors, byNames);
   const result = findPersonNameMentions('Commander Wolfgang von Rosenberg and', projectTitles, connectors,

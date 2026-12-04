@@ -86,9 +86,6 @@
       ]
     },
     {
-      "place": "giebelstadt"
-    },
-    {
       "person": "Hans Georg von Seckendorf"
     },
     {
@@ -113,7 +110,10 @@
       "place": "oberschuepf"
     },
     {
-      "person": "Philipp Geyer"
+      "person": "Philipp Geyer von Giebelstadt",
+      "personTitle": [
+        "zu Giebelstadt"
+      ]
     },
     {
       "place": "roettingen"
