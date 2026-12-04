@@ -1,9 +1,6 @@
 {
   "date": "1557-05-08",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
+  "label": "Franken",
   "confidence": 0.95,
   "research": "The archive names the aforementioned Albrecht von Rosenberg and locates his fief acknowledgment at Boxberg. The immediately preceding item of the same archival series, 1557-05-03.json (A 12), explicitly names Albrecht, knight of Boxberg, and records the relevant fiefs. The subsequent A 13 acknowledgment and same place and date strongly suggest the same Franconian holder, although the abstract does not repeat his title.",
   "entries": [
@@ -14,10 +11,22 @@
       "english": "Letter of acknowledgment by the aforementioned Albrecht von Rosenberg, stating that, with the feudal lord’s permission, he performed the feudal obligation—which he had been unable to perform in person because the feudal lord was prevented—before the latter’s duly authorized official at Wertheim, Friedrich von Ratzenberg.\n\nTerm: 8 May 1557 (at Boxberg on Saturday).",
       "img": [
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=637&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000000637%2Ftitlaufn_0000198224%2F07_0000198224_0001_7-198224-1.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=637&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000000637%2Ftitlaufn_0000198224%2F07_0000198224_0001_7-198224-1.jpg",
+          "deleted": true
         },
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=637&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000000637%2Ftitlaufn_0000198224%2F07_0000198224_0002_7-198224-2.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=637&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000000637%2Ftitlaufn_0000198224%2F07_0000198224_0002_7-198224-2.jpg",
+          "seals": [
+            {
+              "person": "Albrecht von Rosenberg",
+              "position": "0.4625,0.6547",
+              "size": 0.06349999999999999,
+              "width": 0,
+              "wideningRotation": 0,
+              "rotation": 0,
+              "type": "full"
+            }
+          ]
         }
       ]
     }
