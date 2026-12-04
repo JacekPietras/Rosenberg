@@ -694,6 +694,17 @@
     "description": "Edelfingen is a village in Bad Mergentheim, southwest of Würzburg."
   },
   {
+    "id": "ehenheim",
+    "variations": [
+      "Ehenheim",
+      "Enheim",
+      "Aehenheim"
+    ],
+    "category": "village",
+    "showOnMap": false,
+    "description": "Village now part of Martinsheim, recorded as Ehenheim in 1230. Source: https://www.martinsheim.de/kultur-freizeit/geschichte/chronik-enheim.html"
+  },
+  {
     "id": "eicholzheim",
     "variations": [
       "Eicholzheim",
@@ -727,16 +738,6 @@
     ],
     "lat": 49.972771,
     "lon": 10.657967
-  },
-  {
-    "id": "ehenheim",
-    "variations": [
-      "Ehenheim",
-      "Enheim",
-      "Aehenheim"
-    ],
-    "category": "village",
-    "description": "Village now part of Martinsheim, recorded as Ehenheim in 1230. Source: https://www.martinsheim.de/kultur-freizeit/geschichte/chronik-enheim.html"
   },
   {
     "id": "ensdorf-oberpfalz",
@@ -3118,6 +3119,7 @@
       "Wilmarshusen",
       "Walmershusen"
     ],
+    "showOnMap": false,
     "description": "Settlement near Crailsheim, recorded in 1261; the von Wollmershausen family held a castle there. Source: https://www.leo-bw.de/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/2864/Wollmershausen%20-%20Wohnplatz"
   },
   {

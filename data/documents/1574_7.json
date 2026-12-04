@@ -1,8 +1,6 @@
 {
   "date": "1574-1605",
   "label": "Franken",
-  "confidence": 0.99,
-  "research": "The inventory explicitly identifies Zeisolf von Rosenberg zu Haltenbergstetten as claimant seeking redemption of a third of the Gülchsheim tithe. The distinctive seat and estate rights support the Franconian family; 1575_7.json also records Konrad and Zeisolf disputing the Gülchsheim grain tithe.",
   "entries": [
     {
       "source": "StAWü, Stift St. Burkard Würzburg 846",
@@ -15,6 +13,9 @@
     }
   ],
   "mention": [
+    {
+      "person": "Hans Konrad von Ehenheim"
+    },
     {
       "person": "Zaisolph von Rosenberg",
       "personTitle": [

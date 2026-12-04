@@ -1,9 +1,6 @@
 {
   "date": "1573",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
+  "label": "Franken",
   "confidence": 0.96,
   "research": "The archive names Hans Werner von Wollmershausen and his wife Anna Susanna née von Rosenberg, with marriage security at Amlishagen. The Crailsheim historical study explicitly identifies Hans Werner’s wife Anna Susanna/Rosina von Rosenberg zu Waldmannshofen (https://crailsheimer-historischer-verein.de/workspace/media/documents/wollm11_zz3_www-5bca5f1ab910d.pdf, p. 192). The exact couple and distinctive family seat support Franken; this is a family attribution, not an assertion that the wife owned the castle.",
   "entries": [
@@ -11,7 +8,7 @@
       "source": "Hohenlohe-Zentralarchiv Neuenstein GA 20 Bü 1582",
       "url": "https://www.landesarchiv-bw.de/plink/?f=3-212046",
       "german": "Zustimmung (Consens\") des Grafen Albrecht von Hohenlohe-Langenburg für Hans Werner von Wollmershausen, Schloss Amlishagen und das zugehörige Lehen dessen Ehefrau Anna Susanna von Wollmershausen, geborene von Rosenberg, als Widerlage für das eingebrachte Heiratsgut und Widdum zu verwenden.\n\nLaufzeit: 1573\n\nUmfang: 3 St.",
-      "english": "Consent of Count Albrecht of Hohenlohe-Langenburg for Hans Werner von Wollmershausen to use Amlishagen Castle and its associated fief, held by his wife Anna Susanna von Wollmershausen, née von Rosenberg, as security for her marriage portion and widow’s jointure."
+      "english": "Consent of Count Albrecht of Hohenlohe-Langenburg for Hans Wernher von Wollmershausen to use Amlishagen Castle and its associated fief, held by his wife Anna Susanna von Wollmershausen, née von Rosenberg, as security for her marriage portion and widow’s jointure."
     }
   ],
   "mention": [
@@ -25,7 +22,13 @@
       "place": "amlishagen"
     },
     {
-      "place": "rosenberg-town"
+      "person": "Anna Susanna von Rosenberg",
+      "personTitle": [
+        "von Wollmershausen"
+      ]
+    },
+    {
+      "person": "Hans Wernher von Wollmershausen"
     }
   ]
 }
