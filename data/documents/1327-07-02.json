@@ -11,12 +11,45 @@
       "source": "RIplus Regg. EB Mainz 1,1 n. 2832",
       "url": "https://www.regesta-imperii.de/id/a041ec04-d9be-4629-a027-cfc51915e5e4",
       "german": "Erzbischof Mathias schuldet den Würzburger Juden Gottlieb Gumprecht von Krautheim (Krut-), Abraham von Weimar (Winmar), Frau Schön und ihrem Sohne Jakob von Bingen 600 ℔ Heller und will sie ihnen am 29. Juli (Peter- und Paulstag) bezahlen. Gibt er ihnen schon im laufenden Jahre 400 ℔ und „swas sich dovon geburt von dem tak und der brief gegeben wart“, so ist die Schuld beglichen. Er setzt ihnen zu Bürgen: Johann von Riedern (Rye-), Reinhard von Hartheim, Arnold von Üssigheim (ussenkeim), Wiprecht Rüdt (Rude), Ritter, Rüdiger Pfal, Eberhard von Ranne[n]berg, Edelknechte, Gernot Irremut, Schultheißen zu Wertheim, Johann Brunlin, Bürger zu Würzburg, Gebhard, Schultheißen zu Miltenberg, Fritz von Ergersheim, Bürger daselbst, Winther, Schultheißen zu [Tauber-] Bischofheim, und Wignant, Bürger daselbst, mit der Verpflichtung, auf Verlangen der Juden in deren Stall je ein Pferd zu senden; nach dem 29. Juni [1328] vermehrt sich das Kapital, wenn es nicht zurückgezahlt wurde, um 2 Heller für jedes Pfund jede Woche. Der Erzbischof wird sie dieser Heller wegen nicht vor Gericht ziehen. Solange die Juden den Brief in Händen haben, ist der Erzbischof ihr Schuldner, und er ist verpflichtet, die Bürgen zu lösen.",
-      "english": "Archbishop Mathias owes the Würzburg Jews Gottlieb Gumprecht von Krautheim, Abraham von Weimar, Frau Schön and her son Jakob von Bingen 600 pounds of Heller, which he intends to pay them on 29 July (the feast of Peter and Paul). If he pays them 400 pounds during the current year, together with whatever accrues on that amount from the day the charter was issued, the debt is settled. He appoints as sureties Johann von Riedern, Ritter; Reinhard von Hartheim, Ritter; Arnold von Uissigheim, Ritter; and Wiprecht Rüdt, Ritter; Rüdiger Pfal and Eberhard von Rannenberg, Edelknechte; Gernot Irremut, Schultheiß zu Wertheim; Johann Brunlin, citizen of Würzburg; Gebhard, Schultheiß zu Miltenberg; Fritz von Ergersheim, citizen there; Winther, Schultheiß zu Tauberbischofsheim; and Wignant, citizen there. At the Jews’ request, each surety must send a horse to their stable. After 29 June 1328, if the principal has not been repaid, it increases by 2 Heller per pound each week. The archbishop will not take them to court over these Heller. As long as the Jews hold the charter, the archbishop remains their debtor and is obliged to release the sureties."
+      "english": "Archbishop Mathias owes the Würzburg Jews Gottlieb Gumprecht von Krautheim, Abraham von Weimar, Frau Schön and her son Jakob von Bingen 600 pounds of Heller, which he intends to pay them on 29 July (the feast of Peter and Paul). If he pays them 400 pounds during the current year, together with whatever accrues on that amount from the day the charter was issued, the debt is settled. He appoints as sureties Hans von Riedern, Ritter; Reinhard von Hartheim, Ritter; Arnold von Uissigheim, Ritter; and Wiprecht Rüdt, Ritter; Rüdiger Pfal and Eberhard von Rannenberg, Edelknechte; Gernot Irremut, Schultheiß zu Wertheim; Johann Brunlin, citizen of Würzburg; Gebhard, Schultheiß zu Miltenberg; Fritz von Ergersheim, citizen there; Winther, Schultheiß zu Tauberbischofsheim; and Wignant, citizen there. At the Jews’ request, each surety must send a horse to their stable. After 29 June 1328, if the principal has not been repaid, it increases by 2 Heller per pound each week. The archbishop will not take them to court over these Heller. As long as the Jews hold the charter, the archbishop remains their debtor and is obliged to release the sureties."
     }
   ],
   "mention": [
     {
-      "person": "Arnold von Uissigheim"
+      "person": "Arnold von Uissigheim",
+      "personTitle": [
+        "Ritter"
+      ]
+    },
+    {
+      "place": "bischofsheim"
+    },
+    {
+      "person": "Eberhard von Rannenberg"
+    },
+    {
+      "person": "Hans von Riedern",
+      "personTitle": [
+        "Ritter"
+      ]
+    },
+    {
+      "person": "Reinhard von Hartheim",
+      "personTitle": [
+        "Ritter"
+      ]
+    },
+    {
+      "person": "Rüdiger Pahl"
+    },
+    {
+      "place": "wertheim-stiftskirche"
+    },
+    {
+      "person": "Wiprecht Rüd",
+      "personTitle": [
+        "Ritter"
+      ]
     },
     {
       "place": "wurzburg"

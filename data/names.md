@@ -190,6 +190,7 @@ Maria
 Mathilde, Mathildis, Matilda, Mecela, Mechthild, Mechtild, Mechtilde, Mecze, Meczela, Mette, Metz, Metze
 Osanna, Joanna
 Ottilia, Otilia, Ottilie
+Patrissa
 Petrisa, Petersch, Petrissa
 Regina
 Richtze, Reytza, Richenza, Richesa, Richeza, Richisa, Richza, Rixa, Rychtze
@@ -198,7 +199,6 @@ Rufina, Rofina, Ruffina
 Sabina
 Selind, Selant, Selende, Sieglinde, Siglind
 Septia
-Patrissa
 Sibylla, Sibyl
 Sophia
 Susanna, Susanne
