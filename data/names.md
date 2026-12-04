@@ -41,7 +41,6 @@ Erasmus, Asinus, Asmus, Eraßmus
 Erhard
 Erkinger
 Ernst, Arnest, Arnestus, Ehrenfried, Erinze, Erwin
-Eucharius, Cargus, Carius
 Franz, Franziskus
 Friedmann, Fredeman, Frideman, Fridman, Friedemann
 Friedrich, Frederick, Fridereich, Friderich, Friderici, Friderico, Fridericus, Fridrich, Fritz, Fritze, Friz, Frize
@@ -80,7 +79,7 @@ Joachim
 Joseph, Ioseph, Josef, Joseff, Josephus
 Jost, Idonis, Jaus, Jauss, Jauß, Jobst, Jodocus, Jodok, Jodokus, Joos, Jooß, Jos, Joß, Jous, Jošt, Judocus
 Julius
-Karius, Carius, Ekarius, Eucharius, Eukarius, Ewkarius
+Karius, Cargus, Carius, Ekarius, Eucharius, Eukarius, Ewkarius
 Karl, Carl, Karll
 Kilian
 Konrad, Chonradus, Chunrad, Chunrado, Chunradus, Chunrat, Chuonrad, Chuonradus, Chuonrat, Chvnradus, Connrad, Connrat, Conrad, Conrade, Conradi, Conrado, Conrads, Conradt, Conradts, Conradus, Conrat, Conrath, Conratten, Cunrad, Cunraden, Cunradi, Cunradt, Cunradus, Cunrat, Cunrath, Cunreth, Cuonradus, Cvnrad
