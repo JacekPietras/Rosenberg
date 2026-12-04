@@ -105,7 +105,7 @@ Michael, Michel, Micheln
 Nicolaus, Claes, Clais, Claus, Nicholas, Nicolaum, Niklaus, Nikolaus
 Niklas, Niclas, Nyclaus, Nyclos
 Otto, Attel
-Pankraz
+Pankraz, Pangratz
 Pauls, Paul, Paulus
 Peter, Petr, Petrus
 Philipp, Philips
@@ -191,6 +191,7 @@ Mathilde, Mathildis, Matilda, Mecela, Mechthild, Mechtild, Mechtilde, Mecze, Mec
 Osanna, Joanna
 Ottilia, Otilia, Ottilie
 Petrisa, Petersch, Petrissa
+Sabina
 Regina
 Richtze, Reytza, Richenza, Richesa, Richeza, Richisa, Richza, Rixa, Rychtze
 Rosina

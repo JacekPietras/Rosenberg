@@ -1,9 +1,6 @@
 {
   "date": "1553-04-25",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
+  "label": "Franken",
   "confidence": 0.94,
   "research": "The Wertheim fief acknowledgment for Philipp Jacob explicitly refers to no. 2. 1408-06-21.json, G-Rep. 2a Rosenberg C 2, describes Hans’s share of Hirschlanden; the historical study identifies Philipp Jakob von Rosenberg zu Rosenberg as a lord of Hirschlanden (https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/13009/file/BLB_Neumaier_Bauland.pdf). The specific fief cross-reference and name support Franken.",
   "entries": [
@@ -14,10 +11,22 @@
       "english": "Feudal letter of reversal issued by Philipp Jakob von Rosenberg to Michel, Graf concerning the male fief contained in no. 2.\n\nDate range: 25 April 1553 (Tuesday, 25 April 1553)",
       "img": [
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=637&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000000637%2Ftitlaufn_0000198257%2F07_0000198257_0001_7-198257-1.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=637&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000000637%2Ftitlaufn_0000198257%2F07_0000198257_0001_7-198257-1.jpg",
+          "deleted": true
         },
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=637&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000000637%2Ftitlaufn_0000198257%2F07_0000198257_0002_7-198257-2.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=637&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000000637%2Ftitlaufn_0000198257%2F07_0000198257_0002_7-198257-2.jpg",
+          "seals": [
+            {
+              "person": "Philipp Jakob von Rosenberg",
+              "position": "0.4850,0.7607",
+              "size": 0.072,
+              "width": 0,
+              "wideningRotation": 0,
+              "rotation": -33.4,
+              "type": "full"
+            }
+          ]
         }
       ]
     }
