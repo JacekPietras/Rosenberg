@@ -149,6 +149,7 @@ Wolfgang
 Wolfram, Wolframus
 Wulfing
 Yttel
+Karius, Carius, Eucharius, Eucharius, Ekarius, Eukarius, Ewkarius
 Zaisolph, Hansolf, Jeysel, Seisolph, Zaisolf, Zaisolff, Zaysolf, Zaysolph, Zeisel, Zeisolf, Zeisolff, Zeisolph, Zeißolff, Zeitlof, Zeysolf, Zeysolph
 
 # Women
