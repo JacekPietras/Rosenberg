@@ -14,6 +14,20 @@ const projectTitles = await readFile(new URL('../data/titles-office.md', import.
 const byNames = await readFile(new URL('../data/by-names.md', import.meta.url), 'utf8');
 const pattern = buildSourcePersonPattern(names, particles, places, titles, connectors, byNames);
 
+test('recognizes abbreviated age titles in a list of Rosenberg names', async () => {
+  const ageTitles = await readFile(new URL('../data/titles-age.md', import.meta.url), 'utf8');
+  const allTitles = `${ageTitles}\n${projectTitles}`;
+  const sourcePattern = buildSourcePersonPattern(projectNames, particles, places, allTitles, connectors, byNames);
+  const text = 'Konrad von Rosenberg d.Ä., Philipp Jakob von Rosenberg, Konrad von Rosenberg d.J., Hans Christoph von Rosenberg - Oberbalbach;';
+  const result = findPersonNameMentions(text, allTitles, connectors, particles, projectNames, byNames, places, sourcePattern);
+  assert.deepEqual(result.singles.map(({ route, titles: found }) => ({ route, titles: found })), [
+    { route: 'Konrad von Rosenberg', titles: ['der Ältere'] },
+    { route: 'Philipp Jakob von Rosenberg', titles: [] },
+    { route: 'Konrad von Rosenberg', titles: ['der Jüngere'] },
+    { route: 'Hans Christoph von Rosenberg', titles: [] },
+  ]);
+});
+
 test('recognizes Philipp Geyer von und zu Giebelstadt before a conjunction', async () => {
   const projectPlaces = JSON.parse(await readFile(new URL('../data/places.json', import.meta.url), 'utf8'));
   const scenarioPattern = buildSourcePersonPattern(projectNames, particles, projectPlaces, projectTitles, connectors, byNames);

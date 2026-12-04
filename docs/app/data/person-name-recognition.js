@@ -290,12 +290,16 @@ function cleanSpan(raw, d) {
     .replace(/\s*\(\s*or\s+[^)]*\)/giu, '')
     .replace(/\(\s*([IVXLCDM]+)\.?\s*\)|\[\s*([IVXLCDM]+)\.?\s*\]/gu, (_, round, square) => round ?? square);
   if (d.re.birthParen) text = text.replace(d.re.birthParen, '$1');
-  return text
+  text = text
     .replace(/(\s*)\(-?[\p{L}\p{N}]+-?\)(\s*)/gu, (_, before, after) => (before || after ? ' ' : ''))
     .replace(/\s*\([^)]*\)\s*$/u, '')
     .replace(/\s+([,;])/gu, '$1')
     .trim()
-    .replace(/[\s,;.]+$/u, '');
+    .replace(/[\s,;]+$/u, '');
+  if (!d.alt.title || !new RegExp(`(?:^|[\\s,;])(?:${d.alt.title})$`, 'iu').test(text)) {
+    text = text.replace(/\.+$/u, '');
+  }
+  return text;
 }
 
 function scan(text, d) {
