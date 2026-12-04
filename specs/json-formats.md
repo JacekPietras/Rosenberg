@@ -20,7 +20,7 @@ an assertion across entries of the same document.
 | `kin` | `person`, `of`, `term` | as `parent` | Other kinship; `term` is the source's word (`Vetter`) |
 | `title` | `person`, `personTitle` | `personDeceased`, `date` | A designation of `person` |
 | `death` | `person`, `diedOn` or `diedBefore` (exactly one) | `personTitle`, `date`, `circumstances` | A death and its date or exclusive upper bound |
-| `estate` | `person` or `subject` (exactly one), `placeIds`, `estateType` | `personTitle`, `personDeceased`, `date`, `description` | Acquisition, disposal, or holding of an estate by a Rosenberg or Uissigheim family member or family |
+| `estate` | `person` or `subject` (exactly one), `placeIds`, `estateType`, `propertyType`, `tenure` | `personTitle`, `personDeceased`, `date`, `description` | Acquisition, disposal, or holding of property by a Rosenberg or Uissigheim family member or family |
 
 Other types (`father`, `child`, `widow` …) and fields (`text`, `id`,
 `evidence`, `assessment`) are rejected. A child is recorded as `parent` with the
@@ -92,24 +92,45 @@ start of a relationship.
 
 ### Estates
 
-- `placeIds`: a non-empty array of unique, exact IDs from `data/places.json`
-  identifying the places the estate fact concerns. Include only places the
-  source identifies with the property; distinguish a village from its castle.
-- `estateType`: `acquired`, `sold`, or `kept`. Use `acquired` for property
-  received, bought, or inherited; `sold` for property sold or otherwise disposed
-  of; and `kept` for property held or retained. The value describes the action
-  from the named family's or person's perspective.
-- `description`: an optional non-empty English string for essential details,
-  such as the asset, other parties, price, fief status, or the precise kind of
-  transfer when the category alone does not express it. Preserve distinctions
-  such as donation, exchange, or pledge; do not imply a sale where none is stated.
-- `person` identifies the family member concerned; use `subject` for a family
-  when the source does not identify an individual. The usual title, deceased
-  status, and date rules apply. Record only estates of Rosenberg or Uissigheim
-  families as `estate` facts.
+An estate fact records Rosenberg or Uissigheim property. Use `person` for
+an identified family member or `subject` for the family. The usual date,
+title, and deceased status rules apply.
+
+| Field | Rule |
+| --- | --- |
+| `placeIds` | Required. One or more unique IDs from `data/places.json` for places the source associates with the property. |
+| `estateType` | Required. `acquired` for property received, `sold` for any disposal, or `kept` for property held or retained. Use the named holder's perspective. |
+| `propertyType` | Required. Choose one asset type from the table below. |
+| `tenure` | Required. Choose `fief`, `allodial` (held free of feudal tenure), `other` (another stated tenure), or `unknown` (tenure unspecified). |
+| `description` | Non-empty English text for essential details. Required for `propertyType` values `right` and `other`, for `tenure: "other"`, and to name a non-sale disposal recorded as `sold`. Otherwise optional. |
+
+| `propertyType` | What it covers |
+| --- | --- |
+| `house` | A dwelling. |
+| `castle` | A castle or other fortified residence. |
+| `settlement` | A village, town, or city held as property. |
+| `land` | Land such as fields, woodland, or vineyards. |
+| `building` | Another building, such as a mill or barn. |
+| `estate` | A manor, farm, lordship, or other composite holding treated as one unit. |
+| `tithe` | A right to collect a tithe. |
+| `rent` | A right to rent, an annuity, or another recurring payment. |
+| `jurisdiction` | A right to exercise judicial or governing authority. |
+| `patronage` | A church patronage right, such as presenting a priest. |
+| `office` | An office explicitly held as a property interest. |
+| `right` | Another identified right, such as grazing, fishing, or repurchase. |
+| `other` | An identified asset outside these categories. |
+| `unknown` | The source leaves the asset type unspecified. |
 
 ```json
-{"type": "estate", "person": "Example von Rosenberg", "placeIds": ["boxberg"], "estateType": "kept", "description": "Held the village as a fief."}
+{
+  "type": "estate",
+  "person": "Example von Rosenberg",
+  "placeIds": ["boxberg"],
+  "estateType": "kept",
+  "propertyType": "tithe",
+  "tenure": "fief",
+  "description": "Held one third of the tithe from the bishop."
+}
 ```
 
 ### Validation
@@ -120,6 +141,7 @@ python3 scripts/lint.py
 
 It checks syntax, fields, dates, and registry references, not historical
 support. An ID-like string that matches no ID is a warning.
+Estate facts are currently specified here and are pending validator support.
 
 ## Entry text fields
 

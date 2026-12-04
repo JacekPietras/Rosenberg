@@ -46,7 +46,7 @@ names, titles, places, and epithets.
 | Other kinship (`Vetter`, `Oheim` …) | `kin` with the source's `term`, without guessing its degree |
 | A designation at a date | `title` |
 | A death, or that someone was dead by a date | `death`; cause, manner or place in `circumstances` |
-| Acquisition, disposal, or holding of a Rosenberg or Uissigheim family estate | `estate` with place IDs and the action from that family's perspective |
+| Acquisition, disposal, or holding of Rosenberg or Uissigheim family property | `estate` |
 | Anything else about a person | `generic` with `person` |
 | A family, place, institution, object, or unidentified figure | `generic` with `subject` |
 
@@ -69,21 +69,26 @@ names, titles, places, and epithets.
 - `generic` `content` begins with the predicate and does not repeat the
   subject's name or titles.
 
-For property and transactions, state the people, property, place, and parties:
-`X holds [asset] at [place]`, `X sold [asset] at [place] to Y`, `X donated
-[asset] to Y`, `X exchanged [asset] for [asset]`, `X held [asset] as a [type]
-fief from Y`, `X inherited or received [asset] from Y`. Also extract witnesses,
-arbitrators, sureties, and official duties. Omit prices, amounts, measurements,
-and administrative detail unless needed to identify the event. Use `estate`
-for estates of Rosenberg or Uissigheim families, with essential details such
-as price, fief status, other parties, and the precise transfer in `description`
-when supported and relevant. Do not use `estate` for other families' estates;
-record relevant transactions involving them as `generic` facts. Pay particular
-attention to transactions involving the village or castle of Rosenberg or
-Boxberg, including relevant transactions without a target-family participant.
-Distinguish village and castle and do not infer family ownership from a place's
-name. Follow the source when deciding whether an estate was acquired, disposed
-of, or held, and do not treat a pledge or other transfer as a sale in prose.
+### Estates
+
+- Choose both required values from the [estate format](json-formats.md#estates).
+  `propertyType` identifies what was held or transferred. `tenure` identifies
+  how the named holder held it. A tithe held as a fief is `tithe` and `fief`.
+  A fief with an unspecified asset is `unknown` and `fief`. Use the source
+  to determine each value independently.
+- Classify the asset involved. A share of a house or title to it is `house`.
+  An annuity payable from tithes is `rent`. Use `title` for personal
+  designations and `generic` for appointments, unless the office itself
+  was granted as property.
+- Split a grant into separate facts for each kind of asset it lists. Keep
+  a composite holding together when the source mentions its components
+  only as appurtenances.
+- Use `description` for the share, the named lord and terms of a fief, other
+  parties, and details of the transfer, such as a donation or exchange.
+  Include prices and measurements only when needed to identify the event.
+- Record relevant transactions involving other families' property as
+  `generic`, including those involving the village or castle of Rosenberg or
+  Boxberg. Also extract witnesses, arbitrators, sureties, and official duties.
 
 ### Deceased participants
 
