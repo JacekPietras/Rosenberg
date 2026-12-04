@@ -1,7 +1,6 @@
 {
   "date": "1574-12-02",
   "label": [
-    "Suspicious",
     "to review",
     "Proposed: Franken"
   ],
@@ -38,6 +37,9 @@
     },
     {
       "place": "oberschuepf"
+    },
+    {
+      "place": "unterschuepf"
     }
   ]
 }
