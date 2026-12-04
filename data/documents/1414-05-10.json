@@ -1,9 +1,6 @@
 {
   "date": "1414-05-10",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
+  "label": "Franken",
   "confidence": 0.85,
   "research": "The Nuremberg court records and the contemporary office identify this Hans with the Schultheiß named in 1412-08-17.json, where his wife is Elisabeth and he holds Stein in pledge. Bidermann [1751], table CCCCII (data/books/bidermann_1751.json), places Hans von und zu Rosenberg, Reichsschultheiß at Nürnberg, in the Franconian family. This is a later genealogy rather than independent contemporary proof; it names his wife Helena Langmantel, differing from the 1412 record. The office and chronology support Franken despite this discrepancy; other same-name families, including Sulzbach, remain alternatives. The Bavarian archive also records his office in 1414: https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++A8241811-87EF-4202-9F43-7C005E9E8DB6.",
   "entries": [
@@ -17,19 +14,22 @@
         "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++3D334411-0CBC-4D28-A3AF-95F6DA0C5601&parent_id="
       ],
       "german": "Ritter Hans von Rosemberg, Schultheiß, und die Schöffen der Stadt Nürnberg beurkunden auf Zeugnis des Lorenz Schurstab, Hans Schurstab und Hans Tucher d. Jüng., daß Elspet die Wolffel, Färberin, Bürgerin zu Nürnberg, ihren Hof zu Flextorff (Erbbesitzer: Herman Veldner) und ihren Hof zu Weyterndorff (Erbbesitzer: der Kugler) dem Neuen Spital zu Nürnberg (Pfleger: Herdegen Valczner) und den Siechen im Siechgraben vermacht hat.",
-      "english": "Hans von Rosenberg, Ritter, the mayor, and the aldermen of the city of Nürnberg certify, on the testimony of Lorenz Schurstab, Hans Schurstab, and Hans Tucher der Jüngere, that Elspet die Wolffel, dyer and citizen of Nürnberg, bequeathed her farm at Flextorff (hereditary holder: Herman Veldner) and her farm at Weyterndorff (hereditary holder: der Kugler) to the New Hospital in Nürnberg (administrator: Herdegen Valczner) and the sick in the Siechgraben.",
+      "english": "Hans von Rosenberg, Ritter, Schultheiß zu Nürnberg, and the aldermen of the city of Nürnberg certify, on the testimony of Lorenz Schurstab, Hans Schurstab, and Hans Tucher der Jüngere, that Elspet die Wolffel, dyer and citizen of Nürnberg, bequeathed her farm at Flextorff (hereditary holder: Herman Veldner) and her farm at Weyterndorff (hereditary holder: der Kugler) to the New Hospital in Nürnberg (administrator: Herdegen Valczner) and the sick in the Siechgraben.",
       "img": [
         {
           "src": "https://images.monasterium.net/pics/DE-StANuernberg/hl-geist-spital/de_sta-nuernberg_hl-geist-spital-uk_0079-1414-mai-10__26750051-60d7-4cb9-84e1-ccc37884e908_r.JPG"
         },
         {
-          "src": "https://images.monasterium.net/pics/DE-StANuernberg/hl-geist-spital/de_sta-nuernberg_hl-geist-spital-uk_0079-1414-mai-10__26750051-60d7-4cb9-84e1-ccc37884e908_v.JPG"
+          "src": "https://images.monasterium.net/pics/DE-StANuernberg/hl-geist-spital/de_sta-nuernberg_hl-geist-spital-uk_0079-1414-mai-10__26750051-60d7-4cb9-84e1-ccc37884e908_v.JPG",
+          "deleted": true
         },
         {
-          "src": "https://www.gda.bayern.de/digitalisat/iiif/26750051-60d7-4cb9-84e1-ccc37884e908/1/full/max/0/default.jpg"
+          "src": "https://www.gda.bayern.de/digitalisat/iiif/26750051-60d7-4cb9-84e1-ccc37884e908/1/full/max/0/default.jpg",
+          "deleted": true
         },
         {
-          "src": "https://www.gda.bayern.de/digitalisat/iiif/26750051-60d7-4cb9-84e1-ccc37884e908/2/full/max/0/default.jpg"
+          "src": "https://www.gda.bayern.de/digitalisat/iiif/26750051-60d7-4cb9-84e1-ccc37884e908/2/full/max/0/default.jpg",
+          "deleted": true
         }
       ]
     }

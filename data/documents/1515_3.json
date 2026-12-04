@@ -1,9 +1,6 @@
 {
   "date": "1515",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
+  "label": "Franken",
   "confidence": 0.8,
   "research": "Document statement (Hohenlohe-Zentralarchiv Neuenstein Oe 1 Bü 6726; https://www.landesarchiv-bw.de/plink/?f=3-242466): file on the Öhringen hospital's active debts, with Georg von Rosenberg's principal bond for 300 gulden (1515); the debt later passed to Adam von Kreyt, Amtmann zu Boxberg (dates 1564, 1584). The abstract does not give Georg's seat or title. Inference: the debt's passing to the Amtmann of Boxberg ties the obligation to the Boxberg lordship, held by the Franken Rosenbergs until Albrecht ceded his claims to the Electoral Palatinate in 1561 (ai_2026.json; https://de.wikipedia.org/wiki/Albrecht_von_Rosenberg), and the Öhringen hospital lies in the Hohenlohe area where the Franken Rosenbergs (Haltenbergstetten/Niederstetten) are active. The contemporary Georg von Rosenberg zu Boxberg und Schweigern [1517-1544] (1518-10-14_1.json) is the likely debtor, but 1515_3 does not say which Georg; ai_2026.json also lists a Georg, Amtmann zu Hanau [1530-1531], and the Georg of 1483-1485, who would fit less well. No competing family appears. Confidence 0.8 because the identification rests on the Boxberg Amtmann and the Georg name.",
   "entries": [

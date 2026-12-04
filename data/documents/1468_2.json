@@ -1,9 +1,6 @@
 {
   "date": "1468",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
+  "label": "Franken",
   "confidence": 0.82,
   "research": "The abstract names Jörg von Rosenberg and fellow sealer Wilhelm von Dottenheim in a service obligation involving Berlichingen. 1459_1.json has an exceptionally similar obligation and pair; in 1469_2.json a Jörg and Wilhelm jointly endowed the Sachsenflur chapel, and 1446_1.json names the pair among the coheirs of Schüpf. These connected associations suggest the Franken family, although the 1468 abstract does not itself establish that the same Jörg and Wilhelm appear in the other records.",
   "entries": [
@@ -14,7 +11,18 @@
       "english": "Georg von Rosenberg: service and horses in relation to HEE von Berlichingen; seals: Georg von Rosenberg and Wilhelm von Dottenheim.\n\nTerm: 1468\n\nExtent: 1 paper charter.",
       "img": [
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000194346%2F03_0000194346_0001_3-194346-1.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000194346%2F03_0000194346_0001_3-194346-1.jpg",
+          "seals": [
+            {
+              "person": "Georg von Rosenberg",
+              "position": "0.3219,0.8348",
+              "size": 0.09650000000000002,
+              "width": 0,
+              "wideningRotation": 0,
+              "rotation": 0,
+              "type": "full"
+            }
+          ]
         },
         {
           "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000194346%2F03_0000194346_0002_3-194346-2.jpg"

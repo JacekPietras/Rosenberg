@@ -1,9 +1,6 @@
 {
   "date": "1470",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
+  "label": "Franken",
   "confidence": 0.86,
   "research": "The archival abstract names Jörg von Rosenberg and his fellow sealer Wilhelm von Dottenheim in a service obligation. In 1470-03-19.json a Jörg holding Schüpf and a Wilhelm von Dottenheim among its co-heirs occur in the same contemporary conflict; 1446_1.json names Jörg and Wilhelm among the Schüpf co-heirs. Their association supports Franken, although this abbreviated 1470 regest gives no seat and the identification remains an inference.",
   "entries": [
@@ -14,7 +11,18 @@
       "english": "Georg von Rosenberg: service obligation concerning horses toward HEE von Berlichingen. Seals: Georg von Rosenberg and Wilhelm von Dottenheim.\n\nTerm: 1470.\n\nExtent: one paper charter.",
       "img": [
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000194348%2F03_0000194348_0001_3-194348-1.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000194348%2F03_0000194348_0001_3-194348-1.jpg",
+          "seals": [
+            {
+              "person": "Georg von Rosenberg",
+              "position": "0.4414,0.4398",
+              "size": 0.10800000000000003,
+              "width": 0,
+              "wideningRotation": 0,
+              "rotation": 0,
+              "type": "full"
+            }
+          ]
         },
         {
           "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000194348%2F03_0000194348_0002_3-194348-2.jpg"
