@@ -1,7 +1,7 @@
 import { personHasFamilyName, personRouteName } from '../data/person-name-recognition.js?v=30';
-import { factDate } from '../rendering/facts.js?v=9';
+import { factDate } from '../rendering/facts.js?v=10';
 import { dateSortValue } from '../rendering/dates.js';
-import { renderFactsView } from '../components/facts_view.js?v=10';
+import { renderFactsView } from '../components/facts_view.js?v=12';
 import { confidencePercentage } from './document-confidence.js';
 
 export function createDocumentRenderer({

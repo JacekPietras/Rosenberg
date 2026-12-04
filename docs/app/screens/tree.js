@@ -1,7 +1,7 @@
 import { buildRelationshipGraph, focusFamilyGraph, resolveEvidencePointer } from '../data/relationships.js?v=14';
 import { relationshipControls } from '../rendering/relationships.js?v=13';
-import { factText, factPersonMatch, factDate } from '../rendering/facts.js?v=9';
-import { renderFactsView } from '../components/facts_view.js?v=10';
+import { factText, factPersonMatch, factDate } from '../rendering/facts.js?v=10';
+import { renderFactsView } from '../components/facts_view.js?v=12';
 import { createMarkupRenderer } from '../rendering/markup.js';
 import { documentNavigationUrl } from '../rendering/navigation.js';
 import { dateSortValue } from '../rendering/dates.js';
@@ -61,7 +61,7 @@ function personFacts(person, documentRecords, people) {
   return facts.sort((a, b) => dateSortValue(a.date) - dateSortValue(b.date));
 }
 
-export function renderPeopleTree(people = [], documents = [], { graph, focus, inlineMarkup = createMarkupRenderer({ state: { people } }).inlineMarkup } = {}) {
+export function renderPeopleTree(people = [], documents = [], { graph, focus, places = [], inlineMarkup = createMarkupRenderer({ state: { people } }).inlineMarkup } = {}) {
   graph ||= buildRelationshipGraph(Array.isArray(people) ? people : []);
   graph = focusFamilyGraph(graph, focus);
   const records = graph.records.filter((person) => person?.name);
@@ -138,7 +138,7 @@ export function renderPeopleTree(people = [], documents = [], { graph, focus, in
   const factsTemplates = [];
   const nodes = cards.map(({ person, x, y }, index) => {
     const facts = personFacts(person, documentRecords, people);
-    const evidence = renderFactsView(facts, { people, personNames: graph.records.map((person) => person.name), inlineMarkup, sourceHref: (fact) => fact.sourceHref });
+    const evidence = renderFactsView(facts, { people, places, personNames: graph.records.map((person) => person.name), inlineMarkup, sourceHref: (fact) => fact.sourceHref });
     factsTemplates.push(`<template data-tree-facts="${index}">${evidence || '<p class="status">No recorded facts or guesses for this person.</p>'}</template>`);
     const nodeHeight = nodeHeightFor(person);
     const text = personLines(person).map((line, index) => `<tspan class="${line.name ? 'people-tree-name' : 'people-tree-detail'}${line.technical ? ' people-tree-technical' : ''}${line.prominent ? ' people-tree-office' : ''}" x="${x + nodeWidth / 2}" dy="${index ? 18 : 0}">${svgEscape(line.text)}</tspan>`).join('');

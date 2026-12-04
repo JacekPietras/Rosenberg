@@ -1,6 +1,6 @@
 import { imageCardMarkup } from '../rendering/images.js?v=13';
-import { factText, factPersonMatch, sourceFactDate, isTypedFact } from '../rendering/facts.js?v=9';
-import { renderFactsView } from '../components/facts_view.js?v=11';
+import { factText, factPersonMatch, sourceFactDate, isTypedFact } from '../rendering/facts.js?v=10';
+import { renderFactsView } from '../components/facts_view.js?v=12';
 import { findPlaceByName } from '../data/entities.js?v=90';
 import { resolvePerson, resolveEvidencePointer } from '../data/relationships.js?v=14';
 import { relationshipControls, relationshipPanel } from '../rendering/relationships.js?v=13';
@@ -8,7 +8,7 @@ import { relationshipControls, relationshipPanel } from '../rendering/relationsh
 export function createEntityScreens({
   state,
   getDocuments,
-  getPlaces,
+  getPlaces = () => [],
   getPeople,
   buildPlacePattern,
   buildPersonPattern,
@@ -31,17 +31,18 @@ export function createEntityScreens({
   const fieldText = (entry, field) => Array.isArray(entry[field]) ? entry[field].map((value) => field === 'facts' ? factText(value, getPeople()) : String(value)).join('\n') : String(entry[field] || '');
 
   function mentionsFor(entity, kind) {
+    const matchesPlace = (fact) => fact?.type === 'estate' && fact.placeIds?.includes(entity.id);
     const patterns = kind === 'person' ? buildPersonPattern([entity]).map(({ pattern }) => pattern) : [buildPlacePattern([entity])];
     const mentions = [];
     getDocuments().forEach((doc, path) => {
       const documentFacts = path.startsWith('data/documents/') ? [...(doc.facts || []), ...(doc.guesses || [])] : [];
       const documentMatch = kind === 'person'
         ? documentFacts.some((fact) => factPersonMatch(fact, state.person || entity.id || entity.name, getPeople()))
-        : documentFacts.some((fact) => patterns.some((pattern) => { pattern.lastIndex = 0; return pattern.test(factText(fact, getPeople())); }));
+        : documentFacts.some((fact) => matchesPlace(fact) || patterns.some((pattern) => { pattern.lastIndex = 0; return pattern.test(factText(fact, getPeople())); }));
       const entries = Array.isArray(doc?.entries) ? doc.entries : [];
       const start = mentions.length;
       entries.forEach((entry, index) => {
-      const factMatch = kind === 'person' && [...(entry.facts || []), ...(entry.guesses || [])].some((fact) => factPersonMatch(fact, state.person || entity.id || entity.name, getPeople()));
+      const factMatch = [...(entry.facts || []), ...(entry.guesses || [])].some((fact) => kind === 'person' ? factPersonMatch(fact, state.person || entity.id || entity.name, getPeople()) : matchesPlace(fact));
       if (factMatch || patterns.some((pattern) => pattern && fields.some((field) => {
         if (kind === 'person' && field === 'facts') return false;
         pattern.lastIndex = 0;
@@ -72,7 +73,7 @@ export function createEntityScreens({
         mentionIndex, factIndex, sourceHref: documentNavigationUrl(path, isDocument ? 0 : index),
         personMatch: personQuery ? factPersonMatch(fact, personQuery, people) : 'direct',
       }))
-      .filter((fact) => factText(fact, people).trim() && factMatches(factText(fact, people)) && fact.personMatch));
+      .filter((fact) => factText(fact, people).trim() && factMatches(factText(fact, people), fact) && fact.personMatch));
     })
       .sort((left, right) => dateSortValue(left.date) - dateSortValue(right.date) || left.mentionIndex - right.mentionIndex || left.factIndex - right.factIndex);
     if (!facts.length) return '';
@@ -80,7 +81,7 @@ export function createEntityScreens({
     state.deferDocumentMarkupLinks = true;
     let items;
     try { items = renderFactsView(facts, {
-      people,
+      people, places: getPlaces(),
       personNames: factPersonNames(),
       inlineMarkup,
       sourceHref: (fact) => fact.sourceHref,
@@ -124,7 +125,7 @@ export function createEntityScreens({
       const date = entry.date || doc.date || '';
       return `<article class="document ${kind}-mention" role="link" tabindex="0" data-document-href="${escapeHtml(documentNavigationUrl(path, index))}"><p class="entry-title">${markdownLinks(entry.title || documentTitle(doc, path))}</p>${date ? `<p class="entry-date">${escapeHtml(formatDate(date))}</p>` : ''}${entry.source ? `<p class="source">${markdownLinks(entry.source)}</p>` : ''}${entry.german || entry.latin || entry.english ? languageMarkup(entry, pattern) : ''}${extraMarkup(doc, entry)}</article>`;
     }).join('');
-    return `${heading}${leadingMarkup}${renderFacts(mentions, factMatches)}${content ? `<h3 class="entity-section-title">Direct quotations</h3>${content}` : '<article class="document"><p class="status">No mentions found.</p></article>'}`;
+    return `${heading}${leadingMarkup}${renderFacts(mentions, factMatches)}${content ? content : '<article class="document"><p class="status">No mentions found.</p></article>'}`;
   }
 
   function renderPersonPage() {
@@ -156,7 +157,7 @@ export function createEntityScreens({
       const previousDeferredLinks = state.deferDocumentMarkupLinks;
       state.deferDocumentMarkupLinks = true;
       let factsMarkup;
-      try { factsMarkup = renderFactsView(attestations, { people, personNames: factPersonNames(), inlineMarkup, sourceHref: (fact) => fact.sourceHref, showSourceLabels: true, dimSourceLabels: distinctFamilies, hideSourceLabels: new Set(['franken', 'important']) }); }
+      try { factsMarkup = renderFactsView(attestations, { people, places: getPlaces(), personNames: factPersonNames(), inlineMarkup, sourceHref: (fact) => fact.sourceHref, showSourceLabels: true, dimSourceLabels: distinctFamilies, hideSourceLabels: new Set(['franken', 'important']) }); }
       finally { state.deferDocumentMarkupLinks = previousDeferredLinks; }
       return `<article class="document person-document-heading"><h2>${escapeHtml(node.name)}</h2>${node.status === 'contextual' ? '<p>Inferred identity across source passages; dated titles, places, family context and weighted source evidence supply the links.</p>' : ''}</article><section class="entity-facts" data-deferred-entity-facts><h3>Facts</h3>${factsMarkup}</section>`;
     }
@@ -217,7 +218,8 @@ export function createEntityScreens({
     const pattern = place ? buildPlacePattern([place]) : /$a/;
     const mentions = place ? mentionsFor(place, 'place') : [];
     const effigies = place ? (state.manifest?.collections || []).filter((item) => item.placeId === place.id) : [];
-    const factMatches = (text) => {
+    const factMatches = (text, fact) => {
+      if (fact.type === 'estate' && fact.placeIds?.includes(place.id)) return true;
       if (!pattern) return false;
       pattern.lastIndex = 0;
       const matches = pattern.test(String(text || ''));

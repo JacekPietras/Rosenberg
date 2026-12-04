@@ -1,4 +1,4 @@
-import { renderFactText, factDate, isTypedFact } from '../rendering/facts.js?v=9';
+import { renderFactText, factDate, isTypedFact } from '../rendering/facts.js?v=10';
 import { personMentionClass } from '../data/person-name-recognition.js?v=29';
 import { formatDate } from '../rendering/dates.js';
 import { escapeHtml } from '../rendering/html.js';
@@ -30,7 +30,7 @@ export function renderFactsView(facts, { people = [], personNames = [], inlineMa
         : ' class="fact-source-dimmed"';
     }
     const sourceLabelMarkup = sourceLabels.map((label) => `<span class="record-label fact-source-label">${escapeHtml(label)}</span>`).join(' ');
-    return `<li${href ? ' data-fact-source' : ''}${rowClass}>${dateMarkup}<span class="fact-row-content"><span class="fact-text${fact.isGuess ? ' fact-guess' : ''}">${fact.isGuess ? '<span class="visually-hidden">Guess: </span>' : ''}${renderFactText(fact, { people, personNames: knownNames, inlineMarkup })}${sourceLink}</span>${sourceLabelMarkup ? `<span class="fact-source-labels">${sourceLabelMarkup}</span>` : ''}</span></li>`;
+    return `<li${href ? ' data-fact-source' : ''}${rowClass}>${dateMarkup}<span class="fact-row-content"><span class="fact-text${fact.isGuess ? ' fact-guess' : ''}">${fact.isGuess ? '<span class="visually-hidden">Guess: </span>' : ''}${renderFactText(fact, { people, places, personNames: knownNames, inlineMarkup })}${sourceLink}</span>${sourceLabelMarkup ? `<span class="fact-source-labels">${sourceLabelMarkup}</span>` : ''}</span></li>`;
   }).join('')}${mentionRows}</ul>`;
 }
 

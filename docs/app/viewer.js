@@ -2,10 +2,10 @@ import { buildRelationshipGraph, resolvePerson, remapSourcePerson } from './data
 import { escapeHtml, urlMarkup } from './rendering/html.js';
 import { imageLabels } from './image-labels.js';
 import { formatDate, dateSortValue } from './rendering/dates.js';
-import { renderPeopleTree, setupPeopleTreeZoom } from './screens/tree.js?v=125';
+import { renderPeopleTree, setupPeopleTreeZoom } from './screens/tree.js?v=126';
 import { renderActiveScreen } from './screens/router-view.js?v=28';
 import { documentAtMarker } from './components/document-navigation.js';
-import { createDocumentRenderer } from './screens/documents.js?v=49';
+import { createDocumentRenderer } from './screens/documents.js?v=50';
 import { hasProposedLabelFilter, meetsConfidenceThreshold } from './screens/document-confidence.js';
 import { setupDocumentTextEditor } from './components/document-text-editor.js?v=2';
 import { setupRecordLabelSelector } from './screens/record-label-selector.js?v=20';
@@ -14,7 +14,7 @@ import { parsePlaces, buildPlacePattern, parsePeople, buildPersonPattern } from 
 import { createSealScreen } from './screens/seals.js?v=4';
 import { createImageScreen } from './screens/images.js?v=38';
 import { createDataLoader } from './data/loader.js?v=39';
-import { createEntityScreens } from './screens/entities.js?v=118';
+import { createEntityScreens } from './screens/entities.js?v=120';
 import { createTabs } from './components/tabs.js?v=2';
 import { setupControls } from './components/controls.js?v=61';
 import { setupSealAnnotations as setupImageSealAnnotations, positionSealCrop as positionImageSealCrop } from './components/seal-annotations.js?v=6';
@@ -1518,7 +1518,7 @@ async function renderActive() {
     sealSortYear: sealScreen.sealSortYear,
     sealMatchesSelected: sealScreen.sealMatchesSelected,
     sealMatchesType: sealScreen.sealMatchesType,
-    renderPeopleTree: (people, documents, options) => renderPeopleTree(people, documents, { ...options, inlineMarkup: markupRenderer.inlineMarkup }),
+    renderPeopleTree: (people, documents, options) => renderPeopleTree(people, documents, { ...options, places: state.places, inlineMarkup: markupRenderer.inlineMarkup }),
     setupPeopleTreeZoom,
     renderMapPage: mapScreen.renderMapPage,
     setupMap: mapScreen.setupMap,

@@ -25,7 +25,14 @@ function titles(value) {
   return Array.isArray(value) ? value.filter((title) => typeof title === 'string' && title.trim()).join(', ') : '';
 }
 
-function typedText(fact, participant, literal) {
+function typedText(fact, participant, literal, place) {
+  if (fact.type === 'estate') {
+    const subject = Object.hasOwn(fact, 'subject') ? literal(fact.subject) : participant(fact.person, fact.personTitle);
+    const action = { acquired: 'acquired', sold: 'disposed of', kept: 'held' }[fact.estateType] || 'held';
+    const locations = (fact.placeIds || []).map(place).join(', ');
+    const description = fact.description ? ` ${literal(fact.description)}` : '';
+    return `${subject}${fact.personDeceased === true ? ' (deceased)' : ''} ${action} property at ${locations}.${description}`;
+  }
   if (fact.type === 'generic' && Object.hasOwn(fact, 'subject')) return `${literal(fact.subject)} ${literal(fact.content || '')}`;
   if (fact.type === 'title') return `${participant(fact.person)} is designated ${literal(titles(fact.personTitle))}.`;
   if (fact.type === 'death') {
@@ -41,12 +48,12 @@ function typedText(fact, participant, literal) {
   return RELATIONS[fact.type] ? `${person} ${RELATIONS[fact.type]} ${other}.` : '';
 }
 
-export function factText(fact, people = []) {
+export function factText(fact, people = [], places = []) {
   if (!isTypedFact(fact)) return '';
   return typedText(fact, (value, designations) => {
     const title = titles(designations);
     return `${personName(value, people)}${title ? `, ${title}` : ''}`;
-  }, String);
+  }, String, (id) => places.find((place) => place.id === id)?.name || String(id));
 }
 
 // Returns an exact ID match, a name-only discovery match, or no match.
@@ -71,7 +78,7 @@ export function factPersonMatch(fact, query, people = []) {
 }
 
 // Explicit IDs stay specific; plain names use the generic name route.
-export function renderFactText(fact, { people = [], personNames = [], inlineMarkup }) {
+export function renderFactText(fact, { people = [], places = [], personNames = [], inlineMarkup }) {
   const peopleById = new Map(people.filter((person) => person.id).map((person) => [person.id, person]));
   if (isTypedFact(fact)) {
     return typedText(fact, (value, designations) => {
@@ -80,7 +87,10 @@ export function renderFactText(fact, { people = [], personNames = [], inlineMark
       const title = titles(designations);
       const mentionClass = person?.id ? 'person-id-link' : personMentionClass(name);
       return `<a class="person-link ${mentionClass}" href="?person=${encodeURIComponent(person?.id || name)}">${escapeHtml(name)}</a>${title ? `, ${escapeHtml(title)}` : ''}`;
-    }, (value) => inlineMarkup ? inlineMarkup(String(value ?? '')) : escapeHtml(value));
+    }, (value) => inlineMarkup ? inlineMarkup(String(value ?? '')) : escapeHtml(value), (id) => {
+      const name = places.find((place) => place.id === id)?.name || id;
+      return `<a class="place-link" href="?place=${encodeURIComponent(id)}">${escapeHtml(name)}</a>`;
+    });
   }
   return '';
 }

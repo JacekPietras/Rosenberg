@@ -643,3 +643,23 @@ test('mentions render as people and places lines including people already in fac
   assert.match(markup, /Mentions also people:[^<]*<a[^>]*>Eberhard/);
   assert.match(markup, /Mentions also places:.*href="\?place=Boxberg"/);
 });
+
+test('estate facts render and appear on the exact place page by ID', () => {
+  const places = [{ id: 'castle', name: 'Castle' }, { id: 'village', name: 'Village' }];
+  const people = [{ id: 'arnold', name: 'Arnold' }];
+  const estate = { type: 'estate', person: 'arnold', placeIds: ['castle'], estateType: 'acquired', description: 'Received as a fief.' };
+  const documents = new Map([['data/documents/estate.json', { date: '1400', facts: [estate], entries: [{}] }]]);
+  const state = { place: 'castle' };
+  const screens = createEntityScreens({ state, getPeople: () => people, getPlaces: () => places,
+    getDocuments: () => documents, buildPersonPattern, buildPlacePattern, escapeHtml,
+    inlineMarkup: escapeHtml, markdownLinks: escapeHtml, documentNavigationUrl,
+    dateSortValue: (date) => Number.parseInt(date, 10) || 0, formatDate: String,
+    documentTitle: () => 'Source', displayedLanguagesFor: () => [], imageMarkup: () => '' });
+  const html = screens.renderPlacePage();
+  assert.match(html, /acquired property at <a class="place-link" href="\?place=castle">Castle<\/a>\. Received as a fief\./);
+  assert.match(html, /fact-source-link/);
+  state.place = 'village';
+  assert.doesNotMatch(screens.renderPlacePage(), /Received as a fief/);
+  const family = renderFactsView([{ type: 'estate', subject: 'The Rosenberg family', placeIds: ['castle'], estateType: 'sold' }], { ...options, places });
+  assert.match(family, /The Rosenberg family disposed of property at/);
+});
