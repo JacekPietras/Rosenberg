@@ -488,7 +488,8 @@
   {
     "id": "burg-oberlauda",
     "variations": [
-      "Burg Oberlauda"
+      "Burg Oberlauda",
+      "Oberlauda"
     ],
     "category": "castle",
     "lat": 49.5645,
@@ -1373,6 +1374,20 @@
     "lon": 8.15752,
     "category": "village",
     "description": "Medieval village north of Gimmeldingen with a surviving Gothic tower at its parish church."
+  },
+  {
+    "id": "koenigshofen",
+    "variations": [
+      "Königshofen",
+      "Königshofen an der Tauber",
+      "Cuningashaoba",
+      "Chuningeshofe",
+      "Kinishofen"
+    ],
+    "lat": 49.547222,
+    "lon": 9.731389,
+    "category": "village",
+    "description": "Königshofen on the Tauber, now part of Lauda-Königshofen. Its city title became established only in the 18th century; two annual markets were privileged in 1492. Source: https://www.leo-bw.de/de/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/3999/K%C3%B6nigshofen"
   },
   {
     "id": "kollenberg",

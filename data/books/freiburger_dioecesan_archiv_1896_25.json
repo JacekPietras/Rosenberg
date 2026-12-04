@@ -3717,7 +3717,12 @@
     },
     {
       "german": "1560 empfängt Elchine von Eicholzheim Wittwe, geborene v. R., ½ Zehnten zu Seckach und ſo noch 1571.",
-      "english": "In 1560, Elchine von Eicholzheim, widow and née von Rosenberg, received half the tithe at Seckach; she still held it in 1571.",
+      "english": "In 1560, Elichin von Eicholzheim, widow and née von Rosenberg, received half the tithe at Seckach; she still held it in 1571.",
+      "mention": [
+        {
+          "place": "eicholzheim"
+        }
+      ],
       "facts": [
         {
           "person": "Elichin von Rosenberg",
