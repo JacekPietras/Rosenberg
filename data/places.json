@@ -1028,6 +1028,21 @@
     "description": "The KMZ notes property associated with the Vogt of Lauda but does not identify the holder as a von Rosenberg."
   },
   {
+    "id": "grosseicholzheim",
+    "variations": [
+      "Großeicholzheim",
+      "Grosseicholzheim",
+      "Eicholzheim",
+      "Eichholzheim",
+      "Heicholfesheim",
+      "Echoluesheim"
+    ],
+    "category": "village",
+    "lat": 49.44485,
+    "lon": 9.28867,
+    "description": "The village was a seat of the lords von Eicholzheim. Eicholzheim can also refer to the nearby village of Kleineicholzheim."
+  },
+  {
     "id": "grumbach",
     "variations": [
       "Grumbach",
