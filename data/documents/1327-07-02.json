@@ -1,8 +1,6 @@
 {
   "date": "1327-07-02",
   "label": "Franken",
-  "confidence": 0.78,
-  "research": "The archival regest names knight Arnold von Uissigheim among the archbishop’s sureties. The Uissigheim and Franconian Rosenberg families were close kin; the historical study https://uissigheim.de/wp-content/uploads/2023/10/ARNOLD-VON-UISSIGHEIM.pdf discusses the 1332 evidence and Eberhard von Rosenberg’s descent from the Uissigheim house. The identification of this Arnold with that knight is probable from date and region but the abstract does not state the relationship.",
   "entries": [
     {
       "source": "RIplus Regg. EB Mainz 1,1 n. 2832",
@@ -13,7 +11,40 @@
   ],
   "mention": [
     {
-      "person": "Arnold von Uissigheim"
+      "person": "Arnold von Uissigheim",
+      "personTitle": [
+        "Ritter"
+      ]
+    },
+    {
+      "place": "bischofsheim"
+    },
+    {
+      "person": "Eberhard von Rannenberg"
+    },
+    {
+      "person": "Hans von Riedern",
+      "personTitle": [
+        "Ritter"
+      ]
+    },
+    {
+      "person": "Reinhard von Hartheim",
+      "personTitle": [
+        "Ritter"
+      ]
+    },
+    {
+      "person": "Rüdiger Pahl"
+    },
+    {
+      "place": "wertheim-stiftskirche"
+    },
+    {
+      "person": "Wiprecht Rüd",
+      "personTitle": [
+        "Ritter"
+      ]
     },
     {
       "place": "wurzburg"

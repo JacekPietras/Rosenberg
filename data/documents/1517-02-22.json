@@ -31,10 +31,13 @@
   ],
   "mention": [
     {
-      "person": "Kilian von Stetten"
+      "person": "Gabriel von Stetten",
+      "personTitle": [
+        "zu Kocherstetten"
+      ]
     },
     {
-      "place": "kocherstetten-marienkirche"
+      "person": "Kilian von Stetten"
     },
     {
       "place": "mainz"
@@ -47,9 +50,6 @@
       "personTitle": [
         "Amtmann zu Nagelsberg"
       ]
-    },
-    {
-      "place": "stetten"
     }
   ]
 }

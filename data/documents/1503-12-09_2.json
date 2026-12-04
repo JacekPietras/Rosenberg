@@ -2,8 +2,6 @@
   "date": "1503-12-09",
   "place": "Ingolstadt",
   "label": "Franken",
-  "confidence": 0.85,
-  "research": "Document statement: Ludwig von Hutten writes to the Würzburg cathedral canon Peter von Aufseß that the Lower Bavarian councillors sent Jörg von Rosenberg to the Bishop of Eichstätt, who had recalled his men, asking him to let them stay until after Duke Georg of Bavaria-Landshut's funeral (held that day in Landshut); the bishop refused (RI XIV,4,2 n. 20814; https://www.regesta-imperii.de/id/1503-12-09_2_0_14_4_1_1309_20814). The letter does not state Jörg's seat or family. Attribution inference: the contemporary chronicler Kilian Leib (1504-04.json) names 'the famed warrior (bellator famosus) Georg von Rosenberg' among the Franconian golden knights of the Würzburg contingent under Siegmund von Thüngen in this same Landshut succession affair ('sie alle waren Franken'), and data/books/bauer_1872.json records that Georg (Jörg II) von Rosenberg zu Boxberg, Ritter — the Franconian (Franken) knight of the 1500-1504 Wertheim feud (1501_1.json, 1501_10.json, 1502_5.json, 1502_6.json, all Franken) and Palatine Amtmann at Lauda in 1502 (1502_3.json, Franken) — fought on the Palatine side in the Bavarian Succession War of 1504 and was dead by 1509. No other Georg von Rosenberg is attested in 1503 (Georg III appears only from 1513; data/books/ai_2026.json), and no competing Rosenberg house has Landshut-war or Würzburg-contingent ties. The envoy is therefore very probably the same Franken knight, but the document's silence on his identity keeps a residue of doubt. Parallel letter: 1503-12-09_1.json. Confidence 0.85.",
   "entries": [
     {
       "source": "RI XIV,4,2 n. 20814",

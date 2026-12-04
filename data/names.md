@@ -14,7 +14,6 @@ Balthasar
 Bartholomäus, Barthel, Barthelme, Barthelmä, Bartholomaeus, Bartholomä, Bartholomê
 Batt
 Bernger, Berngern
-Gabriel
 Bernhard
 Berthold, Bertholt, Bertold, Bertolt, Betzmann
 Bolko
@@ -47,6 +46,7 @@ Friedmann, Fredeman, Frideman, Fridman, Friedemann
 Friedrich, Frederick, Fridereich, Friderich, Friderici, Friderico, Fridericus, Fridrich, Fritz, Fritze, Friz, Frize
 Frizo
 Fürderer, Forderer, Furderer, Förderer
+Gabriel
 Georg, Georgs, Goerg, Gorg, Jiří, Jorg, Jorge, Jorgen, Jurgun, Jörg, Jörgen, Jürgen
 Gerhard, Gerhardus
 Gerlach
@@ -94,7 +94,7 @@ Lionhart
 Lorenz, Lorentz
 Ludwig, Lotz, Lucz, Ludewig, Ludovicus, Luitz, Lutz, Lutze, Lutzo, Lutzonis, Luz
 Manegold
-Mangold
+Mangold, Mangolt
 Marcus, Marx
 Markward, Marcardus, Marcward, Marcwardus, Marcwart, Markvart, Markwart, Marquard, Marquardus, Marquart
 Martin, Martein, Martinus, Mertein, Merten, Merteyn, Mertin

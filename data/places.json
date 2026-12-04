@@ -704,6 +704,14 @@
     "description": "Village now part of Martinsheim, recorded as Ehenheim in 1230. Source: https://www.martinsheim.de/kultur-freizeit/geschichte/chronik-enheim.html"
   },
   {
+    "id": "eichel",
+    "variations": [
+      "Eichel",
+      "Echil"
+    ],
+    "showOnMap": false
+  },
+  {
     "id": "eicholzheim",
     "variations": [
       "Eicholzheim",
@@ -1371,6 +1379,7 @@
     "id": "kocherstetten-marienkirche",
     "variations": [
       "Kocherstetten",
+      "Cochenstetten",
       "Marienkirche Kocherstetten",
       "Rocherstetten"
     ],
@@ -1431,14 +1440,6 @@
     "variations": [
       "Kranberg",
       "Cranberg"
-    ],
-    "showOnMap": false
-  },
-  {
-    "id": "eichel",
-    "variations": [
-      "Eichel",
-      "Echil"
     ],
     "showOnMap": false
   },
