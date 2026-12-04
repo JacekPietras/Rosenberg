@@ -198,6 +198,7 @@ Rufina, Rofina, Ruffina
 Sabina
 Selind, Selant, Selende, Sieglinde, Siglind
 Septia
+Patrissa
 Sibylla, Sibyl
 Sophia
 Susanna, Susanne
