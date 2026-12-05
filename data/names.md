@@ -200,7 +200,7 @@ Richtze, Reytza, Richenza, Richesa, Richeza, Richisa, Richza, Rixa, Rychtze
 Rosina
 Rufina, Rofina, Ruffina
 Sabina
-Selind, Selant, Selende, Sieglinde, Siglind
+Selind, Selant, Selende, Sieglinde, Siglind, Sieglinde, Sieglind, Siglind, Siglinde, Selinde, Selind, Selant, Selende, Selande, Selena, Selene
 Septia
 Sibylla, Sibyl
 Sophia
