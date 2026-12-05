@@ -175,11 +175,10 @@ def order_document(document):
     labels = reordered.get("label", [])
     if isinstance(labels, str):
         labels = [labels]
-    if "research" in reordered and not (
+    if "confidence" in reordered and not (
         isinstance(labels, list) and RESEARCH_LABELS.intersection(labels)
     ):
-        reordered.pop("research")
-        reordered.pop("confidence", None)
+        reordered.pop("confidence")
         changed = True
     if reordered.get("deleted") == "true":
         reordered["deleted"] = True
@@ -348,14 +347,13 @@ def main(argv=None):
                 labels_for_research = document.get("label", [])
                 if isinstance(labels_for_research, str):
                     labels_for_research = [labels_for_research]
-                research_removed = (
-                    "research" in document
+                confidence_removed = (
+                    "confidence" in document
                     and not RESEARCH_LABELS.intersection(labels_for_research)
                 )
-                if research_removed:
-                    document.pop("research", None)
+                if confidence_removed:
                     document.pop("confidence", None)
-                if labels is not None or research_removed:
+                if labels is not None or confidence_removed:
                     try:
                         original = path.read_text(encoding="utf-8")
                         trailing_newline = original.endswith("\n")
@@ -366,7 +364,7 @@ def main(argv=None):
                         action = (
                             "removed review label from deleted document"
                             if labels is not None
-                            else "removed research from document without review label"
+                            else "removed confidence from document without review label"
                         )
                         print(f"{display_path(path)}: {action}")
                     except (OSError, UnicodeError) as exc:
