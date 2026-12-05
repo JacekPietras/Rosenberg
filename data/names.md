@@ -109,7 +109,7 @@ Otto, Attel
 Pankraz, Pangratz
 Pauls, Paul, Paulus
 Peter, Petr, Petrus
-Philipp, Philip, Philips
+Philipp, Philip, Philippus, Philips
 Raban, Rabanus, Raben, Rafan, Rafen, Ras, Rasen, Raven, Rhaban, Rhabanus
 Reichard, Reichart, Richard
 Reinbot
