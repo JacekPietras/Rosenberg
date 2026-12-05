@@ -1,6 +1,8 @@
 {
   "date": "1759",
-  "label": "to review",
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.98,
+  "research": "The German HStAM abstract explicitly names Johann Philipp and Adalbert Friedrich von Rosenbach, granted Schackau and Eckweisbach; its English translation incorrectly calls them Rosenberg. The same brothers and Schackau appear in 1758-04-06_1.json; 1731-01-18_2.json supplies earlier family context. A legal history groups Schackau and Thundorf among the same eighteenth-century Rosenbach holdings: https://www.koeblergerhard.de/HELD-HP/held820140318schoenegger_zweispaltig.pdf. The catalog says the charter is undated and belongs to Abbot Heinrich’s 1759–1788 rule; 1759-01-01.json describes the same charter.",
   "entries": [
     {
       "source": "HStAM, Urk. 80, 537",

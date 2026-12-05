@@ -1,6 +1,9 @@
 {
   "date": "1794",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "entries": [
     {
       "source": "Staatsarchiv Wertheim F-Rep. 182 Nr. 29",
@@ -22,5 +25,7 @@
     {
       "place": "niederstetten-schloss"
     }
-  ]
+  ],
+  "research": "The abstract identifies Kunz von Rosenberg zu Bocksberg and the 1415 Limpurg sale of half of Haldenbergstetten. 1794_2.json independently describes the same purchaser, Boxberg seat, year, seller and castle transaction. The 1415-04-28.json charter names Kunz the younger at Boxberg and his wife Else, documenting the Boxberg family in the same year; the specific identity and transaction support Franken.",
+  "confidence": 0.99
 }

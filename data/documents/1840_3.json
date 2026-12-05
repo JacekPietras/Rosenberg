@@ -1,6 +1,8 @@
 {
   "date": "1840",
-  "label": "to review",
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.99,
+  "research": "The Guttenberg family archive explicitly inventories documents of the von Rosenbach family concerning Maßbach, Thundorf and Schackau. 1734-10-22_1.json names the Thundorf heirs and their Maßbach rights, and 1731-01-18_2.json names members in the Schackau fief. These distinctive combined estates identify the Breuberg/Thundorf Rosenbach family.",
   "entries": [
     {
       "source": "StABa, Archiv der Freiherren von Guttenberg zu Guttenberg (G 67), Amts- und Geschäftsbücher B 524",

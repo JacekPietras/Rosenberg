@@ -1,6 +1,8 @@
 {
   "date": "1758-1760",
-  "label": "to review",
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.98,
+  "research": "The archive abstract identifies Maria Anna von Aufseß zu Freienfels, née von Rosenbach, as widow of Philipp Friedrich. The Aufseß family history identifies this wife as Maria Anna Johanna von Rosenbach: https://die-aufsess.de/persoenlichkeiten/philipp-friedrich-frhr-v-aufsess/. The archival lawsuit in 1741_3.json names her brothers Johann Philipp, Adalbert Friedrich and Carl Anton, who held the distinctive Schackau fief in 1731-01-18_2.json; this supports the Breuberg/Franconian Rosenbach family.",
   "entries": [
     {
       "source": "StABa, Ritterkanton Gebirg, Familienakten (G 11/II) 230",

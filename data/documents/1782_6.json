@@ -1,6 +1,9 @@
 {
   "date": "1782-1851",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
   "entries": [
     {
       "source": "StAWü, Rentamt Münnerstadt (Bände) 14/c",
@@ -19,5 +22,7 @@
     {
       "place": "wurzburg"
     }
-  ]
+  ],
+  "research": "The Thundorf register inventories Maßbach fiefs, rights and revenues explicitly described as Altrosenbachisch. The Haus der Bayerischen Geschichte records the Rosenbach family holding the Thundorf Rittergut from 1676 (https://hdbg.eu/juedisches_leben/gemeinde/thundorf-iufr/908). It directly describes the family property.",
+  "confidence": 0.99
 }

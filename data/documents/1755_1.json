@@ -1,6 +1,9 @@
 {
   "date": "1755-1803",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
   "entries": [
     {
       "source": "BayHStA, Reichskammergericht 7123/I-II",
@@ -50,4 +53,7 @@
       "place": "uffenheim"
     }
   ]
+,
+  "research": "The German archival abstract lists the 1605 agreement of Ordensmeister Weipert von Rosenbach (Q 13), and letters by Komtur Johann Konrad von Rosenbach and his brother Johann Dietrich (Q 35 IV–VIII). The English rendering incorrectly calls the latter Rosenberg; the archival German is decisive. A scholarly catalogue identifies Weiprecht von Rosenbach as a Johanniter grand prior from 1600 (https://www.e-periodica.ch/cntmng?pid=zak-002%3A1937%3A39%3A%3A387#page=13); the Order service and Franconian records support the Rosenbach family in ai_2026.json.",
+  "confidence": 0.95
 }

@@ -1,6 +1,9 @@
 {
   "date": "1770-1777",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
   "entries": [
     {
       "source": "StABa, Ritterkanton Gebirg, Familienakten (G 11/II) 240",
@@ -19,5 +22,7 @@
     {
       "place": "wurzburg"
     }
-  ]
+  ],
+  "research": "The abstract names the defendant, widow Maria Anna von Aufseß zu Freienfels, née von Rosenbach. 1741_3.json identifies Maria Anna Johanna née Rosenbach as sister of Johann Philipp and Adalbert Friedrich; 1755-12-12_1.json places those brothers in the Rosenbach Thundorf family. The Aufseß family biography identifies Maria Anna Johanna as wife of Philipp Friedrich, resident at Freienfels (https://die-aufsess.de/persoenlichkeiten/philipp-friedrich-frhr-v-aufsess/).",
+  "confidence": 0.99
 }
