@@ -1,6 +1,6 @@
 {
   "date": "1503",
-  "label": "to review",
+  "label": "Franken",
   "research": "Consolidated with the archival record formerly in 1503_3.json; both source entries are retained.",
   "entries": [
     {
@@ -10,10 +10,22 @@
       "english": "Agreement between the surviving sons of Count Kraft: Albrecht, Sigmund, Ludwig, Georg, and Philipp. Graf Albrecht and Georg remain laymen; the other three enter ecclesiastical offices. Seals and signatures of Grafen Albrecht, Georg, Sigmund, Philipp, Ludwig, and Georg von Rosenberg, and of the von Finsterlohr family.\n\nDate range: 1503.\n\nExtent: 1 charter.",
       "img": [
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000188937%2F03_0000188937_0001_3-188937-1.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000188937%2F03_0000188937_0001_3-188937-1.jpg",
+          "seals": [
+            {
+              "person": "? von Rosenberg",
+              "position": "0.5871,0.8609",
+              "size": 0.04449999999999997,
+              "width": 0,
+              "wideningRotation": 0,
+              "rotation": 28.6,
+              "type": "full"
+            }
+          ]
         },
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000188937%2F03_0000188937_0002_3-188937-2.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000188937%2F03_0000188937_0002_3-188937-2.jpg",
+          "deleted": true
         }
       ]
     },
@@ -24,10 +36,22 @@
       "english": "Agreement between the surviving sons of Count Kraft: Albrecht, Sigmund, Ludwig, Georg, and Philipp. Graf Albrecht and Georg remain laymen; the other three enter ecclesiastical offices. Seals and signatures of Grafen Albrecht, Georg, Sigmund, Philipp, Ludwig, and Georg von Rosenberg, and of the von Finsterlohr family.\n\nDate range: 1503.\n\nExtent: 1 charter (duplicate).",
       "img": [
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000188938%2F03_0000188938_0001_3-188938-1.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000188938%2F03_0000188938_0001_3-188938-1.jpg",
+          "seals": [
+            {
+              "person": "? von Rosenberg",
+              "position": "0.5653,0.8511",
+              "size": 0.04349999999999997,
+              "width": 0,
+              "wideningRotation": 0,
+              "rotation": 0,
+              "type": "full"
+            }
+          ]
         },
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000188938%2F03_0000188938_0002_3-188938-2.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000188938%2F03_0000188938_0002_3-188938-2.jpg",
+          "deleted": true
         }
       ]
     }

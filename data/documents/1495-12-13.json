@@ -1,6 +1,6 @@
 {
   "date": "1495-12-13",
-  "label": "to review",
+  "label": "Franken",
   "research": "The Schöntal regest records Arnold von Rosenberg and Wilhelm von Angelloch as sealers of a farm lease. 1470-03-19.json identifies an Arnold among the Boxberg–Schüpf coheirs, but this 1495 abstract supplies no identifying seat or family relationship tying the sealer to him; the seal or charter may help.",
   "entries": [
     {
@@ -10,10 +10,22 @@
       "english": "On 13 December 1495 (Saint Lucy's Day), Stefan Schmidt and his wife Margarethe lease from Abbot Georg [Hertlein] and the convent of Schöntal the monastery's freehold farm of Hopfengarten, with all rights and appurtenances, especially rights to drive livestock and to graze sheep, as an inheritable fief.\n\nSeal bearers: Arnold von Rosenberg, Junker, and Wilhelm von Gauangelloch, Junker.\n\nOriginal, parchment, damaged; two seals, the first damaged. Reverse: “Littera feodalis curie Hopffgarten” [Fief charter of the Hopfengarten estate].\n\nDate range: 1495.\n\nExtent: 1 charter.",
       "img": [
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=1771&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_2%2Folf%2Fbestand_0000001771%2Ftitlaufn_0000642809%2F02_0000642809_0003_2-642809-3.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=1771&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_2%2Folf%2Fbestand_0000001771%2Ftitlaufn_0000642809%2F02_0000642809_0003_2-642809-3.jpg",
+          "seals": [
+            {
+              "person": "Arnold von Rosenberg",
+              "position": "0.3173,0.8279",
+              "size": 0.05799999999999998,
+              "width": 0,
+              "wideningRotation": 0,
+              "rotation": 0,
+              "type": "full"
+            }
+          ]
         },
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=1771&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_2%2Folf%2Fbestand_0000001771%2Ftitlaufn_0000642809%2F02_0000642809_0004_2-642809-4.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=1771&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_2%2Folf%2Fbestand_0000001771%2Ftitlaufn_0000642809%2F02_0000642809_0004_2-642809-4.jpg",
+          "deleted": true
         }
       ]
     }

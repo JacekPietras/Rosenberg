@@ -1,6 +1,6 @@
 {
   "date": "1486-06-21",
-  "label": "to review",
+  "label": "Franken",
   "research": "The abstract states that Linhart and Götling Hunt and Agatha Gayerin recover chests of letters from the Teutonic commander at Mergentheim. It names no Rosenberg participant. A Hunt family connection is possible but the abstract does not identify a relationship, so the reason for inclusion and any relation to a Rosenberg house remain unresolved.",
   "entries": [
     {
@@ -10,7 +10,18 @@
       "english": "Linhart Hunt, Götling Hunt, and Agatha Gayerin attest that Lord Jörg, Count of Henneberg and Komtur zu Mergentheim, returned to them several chests of letters that he had been holding in safekeeping for them.",
       "img": [
         {
-          "src": "https://images.monasterium.net/pics/AT-DOZA/Urkunden/DOZA-Urkunden_14860621_r.jpg"
+          "src": "https://images.monasterium.net/pics/AT-DOZA/Urkunden/DOZA-Urkunden_14860621_r.jpg",
+          "seals": [
+            {
+              "person": "Michael von Rosenberg",
+              "position": "0.4223,0.7717",
+              "size": 0.09100000000000001,
+              "width": 0,
+              "wideningRotation": 0,
+              "rotation": 0,
+              "type": "full"
+            }
+          ]
         },
         {
           "src": "https://images.monasterium.net/pics/AT-DOZA/Urkunden/DOZA-Urkunden_14860621_v.jpg"
