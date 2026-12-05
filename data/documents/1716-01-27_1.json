@@ -11,7 +11,7 @@
       "source": "HStAM, Urk. 76, 3355",
       "url": "https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=2855481",
       "german": "Revers Philipp Ludwigs von Rosenbach und seiner Brüder bezüglich der Belehnung mit Schackau und weiteren im Einzelnen aufgeführten Lehen durch Konstantin [von Buttlar], Abt von Fulda\n\nPhilipp Ludwig, Franz Albrecht und Anton Konrad Philibert von Rosenbach bestätigen die Belehnung mit Schackau (Schackaw) samt allen seinen Zubehörungen in Holz und Feld sowie einem Gut ebendort, mit Kleinsassen (Sasszen), Gerharts (Gerhardts) [alle Orte Gem. Hofbieber, Lkr. Fulda] und weiteren im Einzelnen aufgeführten Lehen durch Konstantin [von Buttlar], Abt von Fulda. Lehenbrief inseriert. Siegelankündigung.\n\nFormalbeschreibung: Ausfertigung, Pergament, anhängendes Siegel in Holzkapsel\n\nSiegler: Johann Martin Ludwig Freiherr von Schleifras (Schleifrasz)\n\nZusatzinformationen: Revers bietet kein eigenes Datum, sondern verweist auf dasjenige des Inserts.",
-      "english": "Acknowledgment by Philipp Ludwig von Rosenberg and his brothers concerning their enfeoffment with Schackau and other individually listed fiefs by Konstantin [von Buttlar], Abbot of Fulda.\n\nPhilipp Ludwig, Franz Albrecht, and Anton Konrad Philibert von Rosenbach confirm their enfeoffment by Konstantin [von Buttlar], Abbot of Fulda, with Schackau (Schackaw), including all its appurtenances in woodland and fields and an estate there, with Kleinsassen (Sasszen), Gerharts (Gerhardts) [all places in the municipality of Hofbieber, Fulda district], and other individually listed fiefs. The enfeoffment charter is inserted. Seals are announced.\n\nDescription: Original, parchment, pendant seal in a wooden case.\n\nSeal-bearer: Johann Martin Ludwig Baron von Schleifras (Schleifrasz).\n\nAdditional information: The acknowledgment has no date of its own and refers to the date of the inserted document.",
+      "english": "Acknowledgment by Philipp Ludwig von Rosenberg and his brothers concerning their enfeoffment with Schackau and other individually listed fiefs by Konstantin [von Buttlar], Abbot of Fulda.\n\nPhilipp Ludwig, Franz Albrecht, and Anton Konrad Philibert von Rosenberg confirm their enfeoffment by Konstantin [von Buttlar], Abbot of Fulda, with Schackau (Schackaw), including all its appurtenances in woodland and fields and an estate there, with Kleinsassen (Sasszen), Gerharts (Gerhardts) [all places in the municipality of Hofbieber, Fulda district], and other individually listed fiefs. The enfeoffment charter is inserted. Seals are announced.\n\nDescription: Original, parchment, pendant seal in a wooden case.\n\nSeal-bearer: Johann Martin Ludwig Baron von Schleifras (Schleifrasz).\n\nAdditional information: The acknowledgment has no date of its own and refers to the date of the inserted document.",
       "img": [
         {
           "src": "https://digitalisate-he.arcinsys.de/hstam/urk._76/3355/00001.jpg"
@@ -25,7 +25,7 @@
       "source": "Hessisches Staatsarchiv Marburg (HStAM) Urkunde in der Datenbank des Archivs, 3355",
       "url": "https://www.monasterium.net/mom/DE-HStAMa/urk76/3355/charter",
       "german": "Philipp Ludwig, Franz Albrecht und Anton Konrad Philibert von Rosenbach bestätigen die Belehnung mit Schackau (Schackaw) samt allen seinen Zubehörungen in Holz und Feld sowie einem Gut ebendort, mit Kleinsassen (Sasszen), Gerharts (Gerhardts) [alle Orte Gem. Hofbieber, Lkr. Fulda] und weiteren im Einzelnen aufgeführten Lehen durch Konstantin [von Buttlar], Abt von Fulda. Lehenbrief inseriert. Siegelankündigung.\n\nSiegler: Johann Martin Ludwig Freiherr von Schleifras (Schleifrasz)\n\nSiegel: anhängendes Siegel in Holzkapsel Johann Martin Ludwig Freiherr von Schleifras (Schleifrasz)",
-      "english": "Philipp Ludwig, Franz Albrecht, and Anton Konrad Philibert von Rosenbach confirm their enfeoffment by Konstantin [von Buttlar], Abbot of Fulda, with Schackau (Schackaw), including all its appurtenances in woodland and fields and an estate there, with Kleinsassen (Sasszen), Gerharts (Gerhardts) [all places in the municipality of Hofbieber, Fulda district], and other individually listed fiefs. The enfeoffment charter is inserted. Seals are announced.\n\nSeal-bearer: Johann Martin Ludwig Baron von Schleifras (Schleifrasz).\n\nSeal: pendant seal in a wooden case, Johann Martin Ludwig Baron von Schleifras (Schleifras).",
+      "english": "Philipp Ludwig, Franz Albrecht, and Anton Konrad Philibert von Rosenberg confirm their enfeoffment by Konstantin [von Buttlar], Abbot of Fulda, with Schackau (Schackaw), including all its appurtenances in woodland and fields and an estate there, with Kleinsassen (Sasszen), Gerharts (Gerhardts) [all places in the municipality of Hofbieber, Fulda district], and other individually listed fiefs. The enfeoffment charter is inserted. Seals are announced.\n\nSeal-bearer: Johann Martin Ludwig Baron von Schleifras (Schleifrasz).\n\nSeal: pendant seal in a wooden case, Johann Martin Ludwig Baron von Schleifras (Schleifras).",
       "img": [
         {
           "src": "https://images.monasterium.net/img/DE-HStAMa/Urk76/Urk.%2076%20Nr.%203355%20Vorderseite%20%281716%20Januar%2027%29.jpg"
@@ -38,13 +38,16 @@
   ],
   "mention": [
     {
+      "person": "Anton Konrad Philibert von Rosenberg"
+    },
+    {
+      "person": "Franz Albrecht von Rosenberg"
+    },
+    {
       "place": "fulda-cathedral"
     },
     {
       "person": "Philipp Ludwig von Rosenberg"
-    },
-    {
-      "place": "rosenberg-town"
     }
   ]
 }

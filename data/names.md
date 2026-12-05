@@ -28,7 +28,7 @@ Christoph, Chriftoph, Christof, Christoff, Christoffel, Christophel, Christpoh, 
 Cornelius, Cornelis
 Derick, Darck
 Diether, Dieter, Dytheri
-Dietrich, Dicz, Diecz, Diederich, Diedrich, Diethrich, Dietz, Dietze, Diez, Ditrich, Dittrich, Ditz, Dyetz, Dytz, Theoderici, Theodericus, Theodoricus, Theodricus
+Dietrich, Dicz, Diecz, Diederich, Diedrich, Dieterich, Diethrich, Dietz, Dietze, Diez, Ditrich, Dittrich, Ditz, Dyetz, Dytz, Theoderici, Theodericus, Theodoricus, Theodricus
 Dietzel
 Eberhard, Eberh, Eberhardi, Eberhards, Eberhardt, Eberhardts, Eberhardum, Eberhardus, Eberhart, Eberharten, Ebert, Ebhart, Ebhrhard, Ebirbard, Ebirh, Ebirhard, Ebirhardo, Ebirhardus, Ebirhardz, Ebirhart, Ebirharten, Ebyrhard, eebhrt, erberhart, Erhart, Everard, Everhard, Everhart, Ewerhard, rebhart
 Eckhard, Eckehardus, Eckhart, Ege, Eghart, Ekhart, Ekkard, Ekkehard, Ekkehart
@@ -61,7 +61,7 @@ Günther, Guentherus, Guntherus
 Hank
 Hans, Hanemann, Hannes, Hanns, Hanse, Hansen, Hanss, Hanß, Iesco, Ilanns, Ioannes, Iohannes, Jan, Jann, Jeschko, Jescho, Jesco, Jesko, Jessco, Ješek, Joannes, Johan, Johann, Johannes, Johanns, Johans, Jon
 Hartlieb, Hartlibus
-Hartmann, Hartman
+Hartmann, Hartman, Harttmann
 Hartmut
 Hartnid, Hartel, Hertel, Hertneid, Härtel
 Haubt, Haupt
@@ -109,6 +109,7 @@ Otto, Attel
 Pankraz, Pangratz
 Pauls, Paul, Paulus
 Peter, Petr, Petrus
+Philibert, Filbert, Filibert, Filiberto, Filibertus, Filuberht, Philbert, Philibertus
 Philipp, Philip, Philippus, Philips
 Raban, Rabanus, Raben, Rafan, Rafen, Ras, Rasen, Raven, Rhaban, Rhabanus
 Reichard, Reichart, Richard
@@ -144,7 +145,7 @@ Wernher, Werner
 Wernlein, Wirdlin
 Wigand, Weigand, Weygand, Wiegand, Wiegant, Wigandus, Wigant, Wigantus, Wygand, Wygant
 Wilhelm, Vilém, Wilhem
-Wiprecht, Weiprecht, Welprecht, Wibrecht, Wipert, Wipprecht, Wynprecht, Wyprecht, Weippert
+Wiprecht, Weipert, Weippert, Weiprecht, Welprecht, Wibrecht, Wipert, Wipprecht, Wynprecht, Wyprecht
 Wirich, Weirich, Weyreich, Weyrich
 Wok, Bocho, Vok, Witiko, Wocco, Wocho, Wockh, Wocko, Wokh, Woko
 Wolf, Wolff
