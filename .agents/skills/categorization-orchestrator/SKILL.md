@@ -10,7 +10,7 @@ Coordinate a large document-classification queue through the `family-document-cl
 ## Set up the queue
 
 - Read the classification skill and applicable project instructions. Have each agent read and follow the classification skill and project rules; ask it to work only on its assigned files and report each result, sources, uncertainty, and validation.
-- Snapshot the eligible filenames before dispatch. Apply the user's precise directory, recursion, and label criteria. For the common request for top-level `data/documents/` records with only `to review`, accept either `"label": "to review"` or `"label": ["to review"]`, and exclude records with any other label. Use json query and exclude records that already have `research` field in json.
+- Snapshot the eligible filenames before dispatch. Apply the user's precise directory, recursion, and label criteria. For the common request for top-level `data/documents/` records with only `to review`, accept either `"label": "to review"` or `"label": ["to review"]`, and exclude records with any other label. Use json query.
 - Track the original snapshot, exact disjoint assignments, completion, failures, and follow-up batches in a resumable manifest outside `data/`. The manifest is operational state, not the source of truth for classifications. Mark a batch assigned only after dispatch succeeds and completed only after the agent confirms its results and edits. Keep in-flight batches separate from unassigned work, and reconcile file state on resume. Do not rely on labels alone to count completed records: an unresolved review retains `to review`.
 
 ## Coordinate the research

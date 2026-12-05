@@ -15,16 +15,19 @@
   ],
   "mention": [
     {
-      "person": "Hans Joachim von Seckendorf"
+      "person": "Brigitta von Rosenberg",
+      "personTitle": [
+        "von Seckendorf"
+      ]
+    },
+    {
+      "person": "Hans Joachim von Seckendorf",
+      "personTitle": [
+        "zu Jochspurg"
+      ]
     },
     {
       "place": "jochspurg"
-    },
-    {
-      "place": "rosenberg-town"
-    },
-    {
-      "place": "seckendorff"
     }
   ]
 }

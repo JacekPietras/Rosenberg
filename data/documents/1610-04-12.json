@@ -18,13 +18,19 @@
       "person": "Brigitta von Rosenberg"
     },
     {
-      "person": "Hans Joachim von Seckendorf"
+      "person": "Hans Joachim von Seckendorf",
+      "personTitle": [
+        "zu Jochspurg"
+      ]
     },
     {
       "person": "Joachim Ernst",
       "personTitle": [
         "Marggraf zu Brandenburg"
       ]
+    },
+    {
+      "place": "jochspurg"
     }
   ]
 }

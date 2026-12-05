@@ -21,5 +21,40 @@
       "german": "Kaufvertrag zwischen Konrad und Philipp von Rosenberg sowie Johann Sebastian, Rudolf, Walter und Hieronymus von Hürnheim über Jettenhofen 1530 (Q 245)",
       "english": "purchase contract for Jettenhofen between Konrad and Philipp von Rosenberg and Johann Sebastian, Rudolf, Walter and Hieronymus von Hürnheim, 1530 (Q 245)"
     }
+  ],
+  "mention": [
+    {
+      "place": "brandenburg"
+    },
+    {
+      "person": "Georg",
+      "personTitle": [
+        "Marggraf von Brandenburg"
+      ]
+    },
+    {
+      "person": "Hans Sebastian von Hürnheim"
+    },
+    {
+      "person": "Hieronymus von Hürnheim"
+    },
+    {
+      "place": "hürnheim"
+    },
+    {
+      "person": "Konrad von Rosenberg"
+    },
+    {
+      "person": "Philipp von Rosenberg"
+    },
+    {
+      "person": "Rudolf von Hürnheim"
+    },
+    {
+      "place": "uttenhofen"
+    },
+    {
+      "person": "Walter von Hürnheim"
+    }
   ]
 }
