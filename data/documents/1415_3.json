@@ -1,0 +1,31 @@
+{
+  "date": "1415",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.99,
+  "research": "The abstract identifies Kunz von Rosenberg zu Bocksberg and the 1415 Limpurg sale of half of Haldenbergstetten. 1794_2.json independently describes the same purchaser, Boxberg seat, year, seller and castle transaction. The 1415-04-28.json charter names Kunz the younger at Boxberg and his wife Else, documenting the Boxberg family in the same year; the specific identity and transaction support Franken.",
+  "entries": [
+    {
+      "source": "Staatsarchiv Wertheim F-Rep. 182 Nr. 29",
+      "url": "https://www.landesarchiv-bw.de/plink/?f=7-76579",
+      "german": "Ein in dem limpurgischen Archiv vorgefundener alter Reversbrief von Kunz von Rosenberg zu Bocksberg über den ihm von Limpurg anno 1415 verkauften halben Flecken und Schloß Haldenbergstetten\n\nLaufzeit: 1794",
+      "english": "An old letter of acknowledgment found in the Limpurg archive, issued by Kunz von Rosenberg zu Bocksberg concerning the half-town and castle of Haldenbergstetten sold to him by Limpurg in 1415.\n\nTerm: 1794."
+    }
+  ],
+  "mention": [
+    {
+      "person": "Kunz von Rosenberg",
+      "personTitle": [
+        "zu Boxberg"
+      ]
+    },
+    {
+      "place": "limpurg"
+    },
+    {
+      "place": "niederstetten-schloss"
+    }
+  ]
+}
