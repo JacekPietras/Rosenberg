@@ -23,17 +23,14 @@
   "facts": [
     {
       "person": "Philipp von Rosenberg",
+      "personTitle": [
+        "Propst"
+      ],
       "type": "generic",
       "content": "as provost of St. German and Mauritius in Speyer invested Jakob Grymm von Nöttingen as parish priest at Stein."
     }
   ],
   "mention": [
-    {
-      "person": "Philipp von Rosenberg",
-      "personTitle": [
-        "Propst"
-      ]
-    },
     {
       "place": "speyer"
     }

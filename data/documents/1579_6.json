@@ -1,6 +1,6 @@
 {
   "date": "1579",
-  "label": "to review",
+  "label": "Rosenbach",
   "research": "The archival regest names Conrad Kremer as Borken commander and includes an uncertain signature attribution to Philipp von Rosenbach. 1579_7.json and 1579_8.json identify Philipp as commander of Borken, Arnhem and Nijmegen; 1560-11-27.json names a Johanniter commander Philipp von Rosenbach at Rottweil, but the distinct offices do not establish that they are the same person or his family. The original signature and biographical evidence need checking.",
   "entries": [
     {
@@ -12,7 +12,10 @@
   ],
   "mention": [
     {
-      "place": "rosenberg-town"
+      "person": "Philipp von Rosenberg",
+      "personTitle": [
+        "Komtur"
+      ]
     }
   ]
 }
