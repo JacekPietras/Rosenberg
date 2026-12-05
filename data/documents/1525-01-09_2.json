@@ -13,7 +13,7 @@
     {
       "person": "Balthasar von Rosenberg",
       "personTitle": [
-        "Amtmann zu Lauterburg"
+        "Amtmann zu Lauterbourg"
       ],
       "type": "kin",
       "of": "Hans von Ingelheim",
@@ -23,7 +23,7 @@
     {
       "person": "Balthasar von Rosenberg",
       "personTitle": [
-        "Amtmann zu Lauterburg"
+        "Amtmann zu Lauterbourg"
       ],
       "type": "spouse",
       "of": "Attela von Ingelheim"
@@ -31,13 +31,16 @@
     {
       "person": "Balthasar von Rosenberg",
       "personTitle": [
-        "Amtmann zu Lauterburg"
+        "Amtmann zu Lauterbourg"
       ],
       "type": "generic",
       "content": "received an additional payment and the properties at Neustadt in the division of his deceased brother-in-law Hans von Ingelheim’s estate."
     }
   ],
   "mention": [
+    {
+      "person": "Elisabeth von Ingelheim"
+    },
     {
       "person": "Hans von Helmstatt",
       "personTitle": [

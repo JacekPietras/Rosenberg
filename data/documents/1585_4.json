@@ -1,11 +1,6 @@
 {
   "date": "1585-1597",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
-  "confidence": 0.96,
-  "research": "The archive inventories a 1530 rent book compiled for the sale of Jettenhofen by Konz and Philipp von Rosenberg to the Hürnheim brothers. 1530_16.json identifies the same specific sale and brother pair, and 1530_5.json identifies their associated Oberried/Uttenhofen fiefs. A local Jettenhofen history identifies the sellers as sons of Leonhard and heirs of Hieronymus (https://de.wikipedia.org/wiki/Schloss_Jettenhofen); the latter names are listed in the Franconian Uttenhofen line in data/books/ai_2026.json. The file dates from 1585–1597 but contains the earlier book.",
+  "label": "Franken",
   "entries": [
     {
       "source": "StAN, Eichstätter Archivalien 4692",

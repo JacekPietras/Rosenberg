@@ -13,7 +13,7 @@
     {
       "person": "Balthasar von Rosenberg",
       "personTitle": [
-        "Amtmann zu Lauterburg"
+        "Amtmann zu Lauterbourg"
       ],
       "type": "spouse",
       "of": "Attela von Ingelheim"
@@ -21,13 +21,19 @@
     {
       "person": "Balthasar von Rosenberg",
       "personTitle": [
-        "Amtmann zu Lauterburg"
+        "Amtmann zu Lauterbourg"
       ],
       "type": "generic",
       "content": "received the properties at Neustadt an der Hardt in the division of the estate of Hans and Margarete von Ingelheim."
     }
   ],
   "mention": [
+    {
+      "person": "Barbara von Ingelheim"
+    },
+    {
+      "person": "Elisabeth von Ingelheim"
+    },
     {
       "place": "fleckenstein"
     },
@@ -41,7 +47,13 @@
       ]
     },
     {
+      "person": "Hans von Ingelheim"
+    },
+    {
       "place": "helmstatt"
+    },
+    {
+      "place": "ingelheim"
     },
     {
       "person": "Jakob von Fleckenstein"
@@ -53,7 +65,13 @@
       "person": "Margaretha von Handschuhsheim"
     },
     {
+      "person": "Margaretha von Ingelheim"
+    },
+    {
       "place": "rosenberg-town"
+    },
+    {
+      "person": "Ursula von Ingelheim"
     }
   ]
 }

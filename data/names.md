@@ -24,7 +24,7 @@ Burkhard, Burchard, Burchart, Burkard
 Busso
 Casimir, Kasimir, Kazmirus
 Caspar, Caſpar, Casper, Kaspar
-Christoph, Chriftoph, Christof, Christoff, Christophel, Christpoh, Gristoph, Christoffel
+Christoph, Chriftoph, Christof, Christoff, Christoffel, Christophel, Christpoh, Gristoph
 Cornelius, Cornelis
 Derick, Darck
 Diether, Dieter, Dytheri
@@ -162,6 +162,7 @@ Agnes, Agnese
 Amalie, Amalia
 Anastasia
 Anna, Anne, Ennel, Ennelin
+Attalia, Artila, Atala, Athala, Attala
 Barbara
 Berta, Berchta, Berchte, Bertha, Perch, Perchta
 Brigitta
