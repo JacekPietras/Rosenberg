@@ -1,9 +1,6 @@
 {
   "date": "1609-07-13",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
+  "label": "Franken",
   "confidence": 0.97,
   "research": "The archive describes the Teutonic grand master’s ratification of the settlement with Ober- and Unternzenn holders and names Georg Sigmund von Rosenberg among sealers. The same-day original 1609-07-13_2.json identifies him explicitly as guardian Georg Sigmund zu Haldenbergstetten and names Martin Konrad von Eyb and the same parties. The direct cross-reference and distinctive seat identify the Franconian family.",
   "entries": [
@@ -17,7 +14,18 @@
       "english": "Archduke Maximilian of Austria, as Grand Master of the Teutonic Order, ratifies the settlement concluded on the same day between the Teutonic House at Virnsberg and the holders of Obern- and Unternzenn, or their representatives (record 5975). Sealed by: the issuer, Georg Siegmund von Rosenberg, Martin Conrad von Eyb, and Hans Wolf von Seckendorf.",
       "img": [
         {
-          "src": "https://www.gda.bayern.de/digitalisat/iiif/5035cbe4-c32e-475a-8d20-17e0debaa5c4/1/full/max/0/default.jpg"
+          "src": "https://www.gda.bayern.de/digitalisat/iiif/5035cbe4-c32e-475a-8d20-17e0debaa5c4/1/full/max/0/default.jpg",
+          "seals": [
+            {
+              "person": "Georg Siegmund von Rosenberg",
+              "position": "0.4098,0.8567",
+              "size": 0.05299999999999998,
+              "width": 0,
+              "wideningRotation": 0,
+              "rotation": 0,
+              "type": "full"
+            }
+          ]
         },
         {
           "src": "https://www.gda.bayern.de/digitalisat/iiif/5035cbe4-c32e-475a-8d20-17e0debaa5c4/2/full/max/0/default.jpg"
