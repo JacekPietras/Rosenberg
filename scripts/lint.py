@@ -14,6 +14,7 @@ ROOT = Path(__file__).resolve().parent.parent
 LINTERS = Path(__file__).resolve().parent / "linters"
 TRUNCATION_MARKER = "(line truncated to 2000 chars)"
 CHECKS = (
+    "archive_delete_labels.py",
     "normalize_document_filenames.py",
     "normalize_sources.py",
     "normalize_names.py",
@@ -122,6 +123,8 @@ def main(argv=None):
                 sys.stdout.write(line)
         sys.stdout.write(result.stderr)
         failed = failed or result.returncode != 0
+        if check == "archive_delete_labels.py" and result.returncode != 0:
+            return 1  # Do not rename or normalize documents that could not be archived.
     def generate_mentions():
         result = subprocess.run(
             # Native compilation of the large recognition patterns can exhaust

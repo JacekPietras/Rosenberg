@@ -158,7 +158,9 @@ document record.
 ### Soft-deleting documents
 
 The local viewer's delete action moves a record to `data/documents/deleted/`
-and stages the move in Git.
+and stages the move in Git. The linter also moves documents labeled `delete`
+to this directory and removes all their labels, preserving their relative paths.
+It reports an error if the destination already exists.
 To restore a record, move its JSON file back to its original location under
 `data/documents/`.
 
