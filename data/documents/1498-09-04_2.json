@@ -1,9 +1,7 @@
 {
   "date": "1498-09-04",
   "place": "Freiburg",
-  "label": [
-    "Unrelated"
-  ],
+  "label": "Unrelated",
   "confidence": 0.96,
   "research": "Direct text: This Hofkammer protocol from Freiburg (RI XIV,2 n. 8819; https://www.regesta-imperii.de/id/1498-09-04_8_0_14_2_0_5169_8819) records the purchase of two diamond rings from Venetian goldsmith Christoph Schneider (in addition to jewelry bought on 3 September), one of which Queen Bianca Maria gave to the Polish envoy—editorially glossed '(Niklas Rosenberger)'—instead of the diamond-rose brooch she deemed insufficiently valuable. Inference and corroboration: This is the direct next-day sequel to 1498-09-03.json (RI XIV,2 n. 8810), which explicitly names 'Niklas Rosenberger, Gesandten des Kgs von Polen' receiving the 80 flRh diamond-rose brooch. Across the 1498–1499 imperial diplomatic sequence (1498-07-07.json, 1498-07-14.json, 1498-07.json, 1498-08-09.json, 1498-09-03.json, 1499-04-10.json), King Jan I Olbracht's envoy is authoritatively identified as Mikołaj Rozembarski h. Jastrzębiec (ca. 1447–1506/1507), Polish royal secretary and diplomat of a Lesser Polish Jastrzębiec noble family named after Rosumberk/Rozembark near Biecz (today Rożnowice): AGAD Sumariusz Ksiąg Poselstw Metryki Koronnej, vol. 1, LL 3 nos. 47, 48, 50 (https://bibliotekanauki.pl/books/2148635.pdf); M. Brudzisz, ABMK 109 (2018), pp. 19–38 (https://doi.org/10.31743/abmk.2018.109.03). Competing possibilities: Unrelated to Franken, Czechia, Prussian, and all distinct families in data/distinctFamilies.md; slight residual caution only because the envoy's name here is an editorial gloss referencing 1498-09-03.json.",
   "entries": [
@@ -16,7 +14,7 @@
   ],
   "mention": [
     {
-      "person": "Niklas Rosenberg"
+      "person": "Nicolaus von Rosenberg"
     }
   ]
 }

@@ -1,8 +1,6 @@
 {
   "date": "1431-04-14",
   "label": "Czechia",
-  "confidence": 0.99,
-  "research": "The edition of Oldřich z Rožmberk’s correspondence identifies the very 14 April reconciliation between Heinrich von Plauen and Aleš of Šternberk as RI XI no. 8465 and includes Ulrich among the assessors (https://nlp.fi.muni.cz/projekty/ahisto/portal/book/350?lpage=124, no. 181). The Wolkenstein edition also identifies that assessor as the Bohemian lord based at Krumau (https://dokumen.pub/1428-1437-nr-178-276-9783205790037-3205772741-9783205772743.html, no. 222). These independent scholarly identifications support Czechia.",
   "entries": [
     {
       "source": "RI XI,2 n. 8465",
@@ -37,7 +35,10 @@
       "person": "Konrad von Heideck"
     },
     {
-      "place": "leuchtenberg"
+      "person": "Leopold",
+      "personTitle": [
+        "Landgraf zu Leuchtenberg"
+      ]
     },
     {
       "place": "meissen"

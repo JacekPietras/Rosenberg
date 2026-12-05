@@ -1,9 +1,7 @@
 {
   "date": "1498-07",
   "place": "Freiburg",
-  "label": [
-    "Unrelated"
-  ],
+  "label": "Unrelated",
   "confidence": 0.97,
   "research": "The imperial regest summarizes the appeal for aid against the Turks and Tatars delivered at the Freiburg Imperial Diet by King Johann Albrecht of Poland’s envoy, glossed (Nikolaus Rosenberger); the Regesta Imperii Überlieferung note (https://www.regesta-imperii.de/id/1498-07-14_4_0_14_2_0_2745_6404) cites the Polish king’s credentials and instructions of 31 May 1498 from Kraków for Nikolaus Rosenberger (RTA MR 6, 657 n. 83; Freher-Struve II, 484–486). No other Rosenberg appears. Polish Crown Chancery records and scholarship unambiguously identify this envoy (also in 1498-07-07.json, 1498-07-14.json, 1498-08-09.json, 1498-09-03.json, 1498-09-04_2.json, and as Nicolaus de Rosis in 1499-04-10.json) as Mikołaj Rozembarski (ca. 1447–1506/1507), Polish royal secretary, humanist diplomat, and Bochnia salt-mine official of the Polish Jastrzębiec heraldic clan: AGAD Sumariusz Ksiąg Poselstw Metryki Koronnej, vol. 1 (2019), Libri Legationum LL 3 nos. 47, 48, 50 (https://bibliotekanauki.pl/books/2148635.pdf); Marian Brudzisz, Archiwa, Biblioteki i Muzea Kościelne 109 (2018), pp. 19–38 (https://doi.org/10.31743/abmk.2018.109.03, citing Krzysztof Baczkowski in Polski Słownik Biograficzny 32, pp. 384–388); Krzysztof Baczkowski, Zeszyty Naukowe UJ, Prace Historyczne 130 (2003), pp. 77–81 (https://ruj.uj.edu.pl/xmlui/handle/item/252713). His surname derives from the Lesser Polish village of Rosumberk/Rosenberg/Rozembark near Biecz (today Rożnowice), where his family originated as village headmen (sołtysi) ennobled into the Jastrzębiec clan by 1428/1429. Clearly unrelated to Franken, Czechia (Bohemian Rožmberks), Prussian, or any other family in distinctFamilies.md, strongly supporting Unrelated.",
   "entries": [
@@ -28,7 +26,7 @@
       ]
     },
     {
-      "person": "Nicolaus Rosenberg"
+      "person": "Nicolaus von Rosenberg"
     }
   ]
 }
