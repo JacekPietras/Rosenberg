@@ -73,7 +73,7 @@ Herbord
 Herman, Hermann, Hermannus
 Hieronymus, Jeronimus, Jheronimus
 Hiltpold
-Horneck, Hernecke
+Horneck, Hernecke, Hornek
 Hoyer
 Jakob, Jacob, Jacobus, James, Jeckel
 Joachim
