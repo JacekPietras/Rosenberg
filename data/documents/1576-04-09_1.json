@@ -1,8 +1,6 @@
 {
   "date": "1576-04-09",
   "label": "Rosenbach",
-  "confidence": 0.99,
-  "research": "The archive expressly names Dietrich von Rosenbach and wife Walpurga née von Karsbach as purchasers. 1560-11-27.json names the same couple, his parents Konrad and Anna née Büches, and their Stammheim marriage rights; 1547-06-05.json places the parents at Lindheim. The matching spouse and distinctive family properties support Rosenbach.",
   "entries": [
     {
       "source": "HStAM, Urk. 80, 533",
@@ -36,9 +34,6 @@
   "mention": [
     {
       "person": "Dietrich von Rosenberg"
-    },
-    {
-      "place": "rosenberg-town"
     }
   ]
 }

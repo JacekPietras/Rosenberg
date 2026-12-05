@@ -28,7 +28,7 @@ Christoph, Chriftoph, Christof, Christoff, Christophel, Christpoh, Gristoph
 Cornelius, Cornelis
 Derick, Darck
 Diether, Dieter, Dytheri
-Dietrich, Dicz, Diederich, Diedrich, Diethrich, Dietz, Dietze, Diez, Ditrich, Dittrich, Ditz, Dyetz, Dytz, Theoderici, Theodericus, Theodoricus, Theodricus, Diecz
+Dietrich, Dicz, Diecz, Diederich, Diedrich, Diethrich, Dietz, Dietze, Diez, Ditrich, Dittrich, Ditz, Dyetz, Dytz, Theoderici, Theodericus, Theodoricus, Theodricus
 Dietzel
 Eberhard, Eberh, Eberhardi, Eberhards, Eberhardt, Eberhardts, Eberhardum, Eberhardus, Eberhart, Eberharten, Ebert, Ebhart, Ebhrhard, Ebirbard, Ebirh, Ebirhard, Ebirhardo, Ebirhardus, Ebirhardz, Ebirhart, Ebirharten, Ebyrhard, eebhrt, erberhart, Erhart, Everard, Everhard, Everhart, Ewerhard, rebhart
 Eckhard, Eckehardus, Eckhart, Ege, Eghart, Ekhart, Ekkard, Ekkehard, Ekkehart

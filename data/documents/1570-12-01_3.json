@@ -1,8 +1,6 @@
 {
   "date": "1570-12-01",
   "label": "Rosenbach",
-  "confidence": 0.98,
-  "research": "The Fulda archival regest identifies Dietz von Rosenbach and his wife Walpurgis, daughter of Philipp von Karsbach, in the Berstadt fief. 1560-11-27.json names the same couple in their marriage agreement and identifies Dietrich as son of Konrad and Anna née Büches; 1547-06-05.json places his parents at Lindheim, while the marriage agreement documents Dietrich’s Stammheim rights. The matching spouse and distinctive family properties support the Rosenbach family.",
   "entries": [
     {
       "source": "Hessisches Staatsarchiv Marburg (HStAM) Urkunde in der Datenbank des Archivs, 532",
@@ -21,10 +19,10 @@
   ],
   "mention": [
     {
-      "place": "fulda-cathedral"
+      "person": "Dietrich von Rosenberg"
     },
     {
-      "place": "rosenberg-town"
+      "place": "fulda-cathedral"
     }
   ]
 }
