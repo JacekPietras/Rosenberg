@@ -66,7 +66,7 @@ Hartmut
 Hartnid, Hartel, Hertel, Hertneid, Härtel
 Haubt, Haupt
 Hector, Hektor
-Heinrich, Hainrich, Heinrici, Heinrico, Heinricus, Heintz, Heintze, Heinz, Heinzen, Hendrici, Henrich, Henricus, Heynrich, Jindrich
+Heinrich, Hainrich, Heinrici, Heinrico, Heinricus, Heintz, Heintze, Heinz, Heinzen, Hendrici, Henrich, Henricus, Heynrich, Jindrich, Hendricus
 Hen, Henne, Heiner // Hans or Heinrich
 Hennell, Henel, Henil // Hans or Heinrich
 Herbord
