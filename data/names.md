@@ -89,7 +89,7 @@ Kuno, Cone, Cono, Cune, Cuno, Cuone, Kono, Kuon, Kuone
 Kunz, Chunt, Chuntz, Chuntze, Chunz, Concz, Concze, Conntz, Conntzen, Contz, Contze, Conz, Conze, Cuncz, Cuncze, Cunntz, Cunt, Cuntcz, Cuntz, Cuntze, Cuntzen, Cunz, Cuoncz, Guntz, Koncze, Kontz, Konz, Konze, Kuncz, Kuncze, Kunczen, Kuntz, Kuntze, Kunze // are shortened versions of Konrad, but not used as it\! [1401 March 5]
 Kurt
 Leonhard, Lenhard, Lenhart, Leonardus, Leonhardus, Leonhart, Lienhard, Lienhart, Linhard, Linhart
-Leopold, Lupold, Luppold, Luppolt
+Leopold, Lupold, Luppold, Luppolt, Leupolt
 Lionhart
 Lorenz, Lorentz
 Ludwig, Lotz, Lucz, Ludewig, Ludovicus, Luitz, Lutz, Lutze, Lutzo, Lutzonis, Luz
