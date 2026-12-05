@@ -432,6 +432,22 @@ test('label ranges retain the source paths for each merged or undated interval',
   assert.equal(pathsByYears['1400'], undefined);
 });
 
+test('label ranges use only the beginning of document date ranges', async () => {
+  const target = 'data/documents/target.json';
+  const mention = [{ person: 'Alice Smith' }];
+  const documents = new Map([
+    [target, { date: '1300-01-01/1400-12-31', mention }],
+    ['data/documents/a.json', { date: '1290-1390', label: 'Franken', mention }],
+    ['data/documents/b.json', { date: '1300-02--1350-03', label: 'Franken', mention }],
+    ['data/documents/far.json', { date: '1400/1450', label: 'Franken', mention }],
+  ]);
+  const renderer = createDocumentRenderer({ state: { documents } });
+  const rows = await renderer.reviewNameLabelData(documents.get(target), target);
+  assert.deepEqual(rows[0].labels.map(({ years, paths }) => ({ years, paths })), [
+    { years: '1290-1300', paths: ['data/documents/a.json', 'data/documents/b.json'] },
+  ]);
+});
+
 test('classified non-review documents also show mention label propositions', () => {
   const path = 'data/documents/target.json';
   let personScanCount = 0;

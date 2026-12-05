@@ -106,15 +106,8 @@ export function createDocumentRenderer({
 
   function documentYearBounds(date) {
     const value = String(date || '');
-    const bounds = value.split(/\/|--/);
-    if (bounds.length === 2) {
-      const start = bounds[0].match(/^(\d{4})/)?.[1];
-      const end = bounds[1].match(/^(\d{4})/)?.[1];
-      return start && end ? [Number(start), Number(end)] : null;
-    }
-    const yearRange = value.match(/^(\d{4})-(\d{4})$/);
-    if (yearRange) return [Number(yearRange[1]), Number(yearRange[2])];
-    const year = value.match(/^(\d{4})(?:-\d{2}(?:-\d{2})?)?$/)?.[1];
+    const start = value.split(/\/|--/)[0].replace(/^(\d{4})-\d{4}$/, '$1');
+    const year = start.match(/^(\d{4})(?:-\d{2}(?:-\d{2})?)?$/)?.[1];
     return year ? [Number(year), Number(year)] : null;
   }
 
