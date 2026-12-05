@@ -13,6 +13,7 @@ Arnold, Arnod, Arnolden, Arnoldi, Arnoldus, Arnolt
 Balthasar
 Bartholomäus, Barthel, Barthelme, Barthelmä, Bartholomaeus, Bartholomä, Bartholomê
 Batt
+Benesch, Benisch, Benysch, Benyschzs, Beneš, Benessius
 Bernger, Berngern
 Bernhard
 Berthold, Bertholt, Bertold, Bertolt, Betzmann
