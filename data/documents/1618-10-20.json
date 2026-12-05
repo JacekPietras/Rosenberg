@@ -1,6 +1,11 @@
 {
   "date": "1618-10-20",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "research": "The deed explicitly identifies Johann Dietrich von Rosenbach as Mainz Amtmann at Amöneburg and Neustadt, concerning his inherited Lindheim estate. 1615-07-25.json identifies that same official and his sister Margarethe in the Amalie von der Hees inheritance at Lindheim; https://de.wikipedia.org/wiki/Johann_Dietrich_von_Rosenbach identifies the official as father of Würzburg bishop Johann Hartmann. The office and named estate support the Breuberg Rosenbach line.",
+  "confidence": 0.98,
   "entries": [
     {
       "source": "HStAD, B 8, 9/458",

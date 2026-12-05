@@ -1,6 +1,11 @@
 {
   "date": "1623-08-01",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "research": "The deed names deceased guardian Georg Sigmund von Rosenberg zu Haltenbergstetten and fellow guardians Martin Konrad von Eyb and Joachim Christoph von Seckendorff. 1604-11-12.json names the same guardian group appointed for Hans Christoph von Seckendorff and his widowed mother Katharina née Rosenberg; 1603-02-22.json calls her husband Gottfried Georg Sigmund’s brother-in-law. The seat and linked guardianship identify Franken.",
+  "confidence": 0.98,
   "entries": [
     {
       "source": "StAN, Adelsarchiv Seckendorff, Unternzenn, Urkunden 201",

@@ -1,6 +1,11 @@
 {
   "date": "1618",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "research": "The file expressly includes the 1693 acquisition at Lindheim by three brothers Philipp Ludwig, Johann Hartmann and Anton Philibert von Rosenbach. The 1681 Mainz archival charter https://faust.mainz.de/hzeig.FAU?dm=1&ind=3&sid=247C58741&zeig=Mainz+%3CSankt+Martinsburg%3E names their father Franz Rudolf, his brothers, and their uncle Johann Diether von Rosenbach, Oberamtmann zu Königstein. The distinctive trio and kinship connect them to the family of the earlier Johann Dietrich official documented at Lindheim in 1615-07-25.json and described at https://de.wikipedia.org/wiki/Johann_Dietrich_von_Rosenbach. Johann Hartmann here is not assumed to be the same man as the bishop who died in 1675.",
+  "confidence": 0.97,
   "entries": [
     {
       "source": "HStAD, F 1, 134/1",

@@ -1,6 +1,11 @@
 {
   "date": "1623-05-26",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.94,
+  "research": "The German Fulda abstract names brothers Johann Konrad, Adam Hektor and Johann Dietrich von Rosenbach holding the same Berstadt/Langsdorf fiefs as in 1601-07-05_2.json. The 1634 renewal 1634-02-27_2.json identifies father Dietz and predecessor Philipp von Carspach. Johann Dietrich’s biography identifies his father Dietz, mother Walburga von Karsbach, and son Bishop Johann Hartmann (https://de.wikipedia.org/wiki/Johann_Dietrich_von_Rosenbach), whom data/books/ai_2026.json places in the Breuberg house. English incorrectly says Rosenberg.",
   "entries": [
     {
       "source": "HStAM, Urk. 76, 3334",

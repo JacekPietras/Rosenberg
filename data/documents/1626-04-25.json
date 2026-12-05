@@ -1,6 +1,11 @@
 {
   "date": "1626-04-25",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.96,
+  "research": "The archive abstract expressly identifies this letter as enclosing the draft agreement in 1626-04-05.json. That draft names Johann Dietrich von Rosenbach and his wife Susanna Regina von Knöringen, a distinctive couple matching his biography (https://de.wikipedia.org/wiki/Johann_Dietrich_von_Rosenbach) and the Breuberg family. The English text incorrectly says Rosenberg.",
   "entries": [
     {
       "source": "StAWü, Urkunden (HV) Urkunden 1509",

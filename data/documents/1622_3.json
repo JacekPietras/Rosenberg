@@ -1,6 +1,11 @@
 {
   "date": "1622",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.93,
+  "research": "The German abstract names Johann Conrad von Rosenbach as Johanniter commander in correspondence about dues at Equarhofen and Pfeinach; the English says Rosenberg. A Bavarian court inventory identifies the Rothenburg/Reichardsroth commander Johann Konrad as brother of Johann Dietrich (https://www.gda.bayern.de/fileadmin/user_upload/PDFs_fuer_Publikationen/Archivinventare/13-I-J-RKG-Druck.pdf#page=178). The 1610_4.json file links these same named localities and commandery to the Order’s disputes, supporting this commander’s identity; 1634-02-27_2.json and Johann Dietrich’s biography connect the brothers to the Breuberg family.",
   "entries": [
     {
       "source": "StAN, Rentamt Rothenburg ob der Tauber (vorbayerische Provenienzen) 269",

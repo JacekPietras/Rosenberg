@@ -1,6 +1,8 @@
 {
   "date": "1621-03-13",
-  "label": "to review",
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.95,
+  "research": "The Darmstadt archive names purchaser Johann Dietrich von Rosenbach in Rodenbach; English says Rosenberg. 1621-03-20.json records a purchase by Johann Dietrich and wife Susanna Regina née von Knöringen in the same Rodenbach district one week later, matching the spouse and Lindheim/Karsbach lineage in https://de.wikipedia.org/wiki/Johann_Dietrich_von_Rosenbach. The unusual full name and specific neighboring transaction support this identity, though this first deed omits his office and wife.",
   "entries": [
     {
       "source": "HStAD, B 8, 9/461",

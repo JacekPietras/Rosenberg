@@ -1,6 +1,11 @@
 {
   "date": "1618",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "research": "The suit explicitly identifies Johann Dietrich von Rosenbach as Mainz Amtmann in Amöneburg. 1615-07-25.json names the same officeholder with his sister Margarethe and their Lindheim family estate; https://de.wikipedia.org/wiki/Johann_Dietrich_von_Rosenbach identifies the Amöneburg official as father of Würzburg bishop Johann Hartmann. The specific office supports identification with the Breuberg Rosenbach line.",
+  "confidence": 0.97,
   "entries": [
     {
       "source": "HStAM, 255, S 45",
