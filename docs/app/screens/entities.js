@@ -188,7 +188,9 @@ export function createEntityScreens({
       || findPlaceByName(getPlaces(), state.place);
     const pattern = place ? buildPlacePattern([place]) : /$a/;
     const mentions = place ? mentionsFor(place, 'place') : [];
-    const images = place ? (getDocuments().get('data/images/images.json')?.entries || []).filter((item) => item.placeId === place.id) : [];
+    const images = place ? (getDocuments().get('data/images/images.json')?.entries || [])
+      .filter((item) => item.placeId === place.id)
+      .sort((a, b) => dateSortValue(a.date || a.year) - dateSortValue(b.date || b.year)) : [];
     const factMatches = (text, fact) => {
       if (fact.type === 'estate' && fact.placeIds?.includes(place.id)) return true;
       if (!pattern) return false;

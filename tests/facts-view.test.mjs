@@ -670,8 +670,9 @@ test('place pages show every matching image and facts and guesses without source
   const places = [{ id: 'boxberg', name: 'Boxberg', variations: ['Boxberg'] }];
   const documents = new Map([
     ['data/images/images.json', { entries: [
-      { title: 'Matching effigy', label: 'effigy', placeId: 'boxberg', url: 'effigy.png' },
-      { title: 'Matching illustration', placeId: 'boxberg', url: 'illustration.png' },
+      { title: 'Matching effigy', label: 'effigy', placeId: 'boxberg', date: '1600', url: 'effigy.png' },
+      { title: 'Matching illustration', placeId: 'boxberg', date: '1400', url: 'illustration.png' },
+      { title: 'Undated image', placeId: 'boxberg', url: 'undated.png' },
       { title: 'Other illustration', placeId: 'elsewhere', url: 'other.png' },
     ] }],
     ['data/books/example.json', { entries: [{ english: 'Boxberg source fragment', guesses: [
@@ -684,11 +685,13 @@ test('place pages show every matching image and facts and guesses without source
   const screens = createEntityScreens({ state: { place: 'boxberg' }, getPeople: () => [], getPlaces: () => places,
     getDocuments: () => documents, buildPersonPattern, buildPlacePattern, escapeHtml,
     inlineMarkup: escapeHtml, markdownLinks: escapeHtml, documentNavigationUrl,
-    dateSortValue: (date) => Number.parseInt(date, 10) || 0, formatDate: String,
+    dateSortValue: (date) => Number.parseInt(date, 10) || Infinity, formatDate: String,
     documentTitle: () => 'Source', displayedLanguagesFor: () => ['english'], imageMarkup: () => '' });
   const html = screens.renderPlacePage();
   assert.match(html, /Matching effigy/);
   assert.match(html, /Matching illustration/);
+  assert.ok(html.indexOf('Matching illustration') < html.indexOf('Matching effigy'));
+  assert.ok(html.indexOf('Matching effigy') < html.indexOf('Undated image'));
   assert.doesNotMatch(html, /Other illustration/);
   assert.match(html, /held Boxberg/);
   assert.match(html, /possibly held Boxberg/);
