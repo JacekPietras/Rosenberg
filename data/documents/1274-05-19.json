@@ -1,8 +1,12 @@
 {
   "date": "1274-05-19",
   "place": "Zürich",
-  "label": "to review",
-  "research": "The regest names Otto von Roßberg among Zurich neighbors petitioning over a weir. Neither his family nor a connection to a listed Rosenberg house is established; Roßberg is not itself proof of identity. The Otto von Rosenberg in 1275-05-18.json is in a different South Tyrol context and cannot be equated on name alone. Follow-up: A historical study tentatively associates Otto von Rosseberch in 1274 with Roßberg near Kempten/Winterthur and suggests the bearers may have been castle officers, but acknowledges this is conjectural: https://www.e-rara.ch/download/pdf/29750451.pdf#page=104. Another historical place-name study notes uncertainty between that castle and Roßberg near Hittenberg: https://www.e-rara.ch/download/pdf/17972574.pdf#page=45. These are local alternatives, not proof of Otto’s origin or exclusion of all listed houses; classification remains open.",
+  "label": [
+    "to review",
+    "Proposed: delete"
+  ],
+  "confidence": 0.8,
+  "research": "The regest names Otto von Roßberg among Zurich neighbours of the Oberdorf watch petitioning King Rudolf over a weir; the source form is Roßberg, not Rosenberg (the project’s mention “Otto von Rosenberg” appears to be a normalisation error). The Otto von Rosenberg/Rosenbach of 1275-05-18.json (Triest, South Tyrol) is in an unrelated context and cannot be equated on name. Reassessment: the Roßberg family were Kyburg retainers named from Rossberg near Winterthur/Kempten (first recorded 1169; castle already destroyed by 1266), and have been attested in the city of Zurich since 1256 until the 14th century (https://www.burgenwelt.org/schweiz/rossberg/object.php; https://de.wikipedia.org/wiki/Burg_Rossberg; https://ortsnamen.ch/de/record/7069410). Direct parallel: Urkundenbuch der Stadt und Landschaft Zürich, no. 1058 (Zurich, 25 March 1259) has “R. de Rosseberg” among “cives Turicenses” (https://archive.org/stream/bub_gb_1OIoQbgr4GkC/bub_gb_1OIoQbgr4GkC_djvu.txt). Earlier scholarly notes already tied Otto von Rosseberch to the Winterthur/Kempten Rossberg (https://www.e-rara.ch/download/pdf/29750451.pdf#page=104) or alternatively Roßberg near Hittenberg (https://www.e-rara.ch/download/pdf/17972574.pdf#page=45); the Zurich-burgher family identification is the most consistent. This is distinct from the Würzburg Schenk von Roßberg (Schenk label) and from any Rosenberg house; Otto’s exact identity within the Zurich Rossberg family is not shown. Proposal: delete (direct: Roßberg spelling and Zurich-neighbourhood context; inference: he belongs to the Zurich/Winterthur Rossberg family, with no Rosenberg connection; fallback label would be Unrelated if a Rosenberg reading were preferred).",
   "entries": [
     {
       "source": "RIplus URH 3 n. 20",

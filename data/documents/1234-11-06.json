@@ -1,7 +1,11 @@
 {
   "date": "1234-11-06",
-  "label": "to review",
-  "research": "The archival abstract describes the Thuringian landgraves’ grant to the Teutonic Order, including properties around Marburg. It names no Rosenberg or identifiable family affair; the shared archival collection does not establish whether the underlying copy has relevant evidence. Classification remains unresolved. The published edition identifies the same 6 November charter and an original at Marburg (https://urkunden.codex.isgv.de/cds1a3/pdf/b0361.pdf, no. 517); the accessible page begins the charter, but its continuation and full witnesses were not established. A study associates the grant with the foundation of Griefstedt commandery (https://prussia.online/Data/Book/st/studien-zur-personengeschichte-des-deutschen-ordens-im-13-jahrhundert/Wojtecki__Studien_zur_Personengeschichte_des_Deutschen_Ordens_im_13_Jahrhundert_ocr.pdf), which is context, not evidence of a Rosenberg family interest.",
+  "label": [
+    "to review",
+    "Proposed: delete"
+  ],
+  "confidence": 0.85,
+  "research": "The archival abstract describes the Thuringian landgraves’ grant to the Teutonic Order, including properties around Marburg. It names no Rosenberg or identifiable family affair. The published edition identifies the same 6 November charter and an original at Marburg (https://urkunden.codex.isgv.de/cds1a3/pdf/b0361.pdf, no. 517), and a study associates the grant with the foundation of Griefstedt commandery (https://prussia.online/Data/Book/st/studien-zur-personengeschichte-des-deutschen-ordens-im-13-jahrhundert/Wojtecki__Studien_zur_Personengeschichte_des_Deutschen_Ordens_im_13_Jahrhundert_ocr.pdf); both are context only. Reassessment: V. F. von Gudenus, Codex diplomaticus anecdotorum IV, Diplomatarium Ordinis Equestris Teutonici (https://www.e-rara.ch/download/pdf/11947887.pdf), no. X, pp. 877–879, prints the full charter (Homburg, 6 November 1234) with the witness list: Count Heinrich von Stolberg, Rudolf pincerna de Vargula, Berthold steward of Schlotheim, Friedrich von Drifurte, Dudo de Lapide, Eckehard and Albert von Sebeche, Cunemund von Schlotheim, Johannes von Herversleiberi, Hermann von Rumrode, Albert von Ebeleiben, Master Johannes de Dorio, Heinrich scriptor of Wiesen, and the Teutonic brothers Heinrich von Hohenlohe, Ulrich von Düren, Gunther von Wilrichsleiben and Heinrich von Nürnberg. Direct evidence: all are Thuringian/Hessian officials or Order brothers; no Rosenberg person or estate appears. Inference: the Vargula cupbearer (Thuringian) is not the Würzburg Schenk von Roßberg family. Confidence is limited by the possibility of unrecognized kinship.",
   "entries": [
     {
       "source": "Staatsarchiv Ludwigsburg JL 425 Bd 40 Qu. 5",

@@ -1,7 +1,11 @@
 {
   "date": "1234-10-13",
-  "label": "to review",
-  "research": "The archival abstract concerns Heinrich Raspe’s commitment on Konrad of Thuringia entering the Teutonic Order. It names no Rosenberg or identifiable family affair. Buch is a monastery here, not evidence of the Franconian estate; the underlying copy may contain further names, so classification remains unresolved. Searches for Heinrich Raspe, Konrad, 13 October 1234 and the 300/400 mark agreement found a historical discussion of the same transaction (https://www.manfred-hiebl.de/genealogie-mittelalter/_1_a_koenige/heinrich_raspe_koenig_1247/patze_hans.html), but no complete witness list or independent identification of a Rosenberg party. The copy may preserve details omitted by the inventory.",
+  "label": [
+    "to review",
+    "Proposed: delete"
+  ],
+  "confidence": 0.85,
+  "research": "The archival abstract concerns Heinrich Raspe’s commitment on Konrad of Thuringia entering the Teutonic Order. It names no Rosenberg or identifiable family affair. Buch is a Cistercian monastery here, not the Franconian estate. A historical discussion of the same transaction (https://www.manfred-hiebl.de/genealogie-mittelalter/_1_a_koenige/heinrich_raspe_koenig_1247/patze_hans.html) identifies no Rosenberg party. Reassessment: V. F. von Gudenus, Codex diplomaticus anecdotorum IV, Diplomatarium Ordinis Equestris Teutonici (https://www.e-rara.ch/download/pdf/11947887.pdf), no. IX, pp. 876–877, prints the full text: Landgrave Heinrich of Thuringia promises, in the hands of Bishop C. of Hildesheim, Abbot B. of Buch and Provost D. of Frankenhausen, 300 marks of annual revenue for the Order and 400 marks for his brother Konrad until his debts are covered; dated at Nordhausen, October 1234, “Idus Octobris” (OCR; the archive gives 13 October); sealed by the four, with no witness list. Direct evidence: no Rosenberg person, estate or kin appears. Confidence is limited by the possibility of unrecognized kinship.",
   "entries": [
     {
       "source": "Staatsarchiv Ludwigsburg JL 425 Bd 40 Qu. 5",

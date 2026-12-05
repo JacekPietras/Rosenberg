@@ -1,9 +1,6 @@
 {
   "date": "1508",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
+  "label": "Franken",
   "confidence": 0.95,
   "research": "Although the long Hutten inheritance dispute is the principal case, its listed exhibit Q 84 is the 1508 marriage contract between Zaisolf von Rosenberg zu Haltenbergstetten and Ursula von Hutten. The named Rosenberg seat connects this actual family transaction to the Franken house; see the Haltenbergstetten fiefs and kin in 1582_2.json. The contract, not simply Hutten’s regional presence, supplies the relevance. The court litigation is collection-level context; the excerpt is the catalogue description of exhibit Q 84. Unresolved collection-level exhibit Q 206, BayHStA, Reichskammergericht 2056/I-V: undat. Beschreibung der huttischen Verwandtschaftsverhältnisse und Eheverträge bis zum Eichstätter Vertrag 1548 (Q 206). English: an undated account of Hutten kinship and marriage agreements through the 1548 Eichstätt agreement. The catalogue does not say whether this undated account mentions the 1508 marriage, and the 1548 date is the end of its coverage, not its date of creation.",
   "entries": [
@@ -15,17 +12,6 @@
       ],
       "german": "Ehevertrag zwischen Zeisolf von Rosenberg zu Haltenbergstetten und Ursula von Hutten, Schwester von Ulrich, Ludwig und Hans von Hutten, 1508 (Q 84)",
       "english": "Marriage contracts concern Zaisolph von Rosenberg zu Haltenbergstetten and Ursula von Hutten, sister of Ulrich, Ludwig, and Hans (1508)"
-    }
-  ],
-  "mention": [
-    {
-      "person": "Ursula von Hutten"
-    },
-    {
-      "person": "Zaisolph von Rosenberg",
-      "personTitle": [
-        "zu Haltenbergstetten"
-      ]
     }
   ]
 }

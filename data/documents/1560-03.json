@@ -1,9 +1,6 @@
 {
   "date": "1560-03",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
+  "label": "Franken",
   "confidence": 0.97,
   "research": "The catalogue places the Boxberg negotiations in March 1560. Albrecht and Boxberg support identification with the Franconian family (compare 1561-08-25.json). Separately, the same collection describes an undated item; its date cannot be inferred from its location in the inventory. German: Ohne Datum. Verhandlungen zwischen Bischof Friedrich und Kurfürst August von Sachsen wegen der Teilnahme Albrechts v. Rosenberg an der Grumbachschen Fehde und wegen Beleidigung des Kurfürsten. English: Undated. Negotiations between Bishop Friedrich and Elector August of Saxony concerning the participation of Albrecht von Rosenberg in the Grumbach feud and concerning the insulting of the Elector. Collection-level images, not yet assigned to individual entries: https://digitalisate-he.arcinsys.de/hstam/3/3121/hstam_3_nr_3121_0001.jpg, https://digitalisate-he.arcinsys.de/hstam/3/3121/hstam_3_nr_3121_0002.jpg, https://digitalisate-he.arcinsys.de/hstam/3/3121/hstam_3_nr_3121_0003.jpg, https://digitalisate-he.arcinsys.de/hstam/3/3121/hstam_3_nr_3121_0004.jpg, https://digitalisate-he.arcinsys.de/hstam/3/3121/hstam_3_nr_3121_0005.jpg, https://digitalisate-he.arcinsys.de/hstam/3/3121/hstam_3_nr_3121_0006.jpg, https://digitalisate-he.arcinsys.de/hstam/3/3121/hstam_3_nr_3121_0007.jpg, https://digitalisate-he.arcinsys.de/hstam/3/3121/hstam_3_nr_3121_0008.jpg, https://digitalisate-he.arcinsys.de/hstam/3/3121/hstam_3_nr_3121_0009.jpg, https://digitalisate-he.arcinsys.de/hstam/3/3121/hstam_3_nr_3121_0010.jpg.",
   "entries": [
@@ -12,20 +9,6 @@
       "url": "https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=3200272",
       "german": "März. Grumbach, Wilhelm vom Stein und Jakob v. Oßburg verhandeln mit Kurfürst Friedrich von der Pfalz zu Heidelberg wegen Rückgabe des Hauses und Amtes Boxberg an Albrecht v. Rosenberg",
       "english": "March. Grumbach, Wilhelm vom Stein and Jakob von Oßburg negotiate with Elector Friedrich of the Palatinate at Heidelberg about the return of the house and office of Boxberg to Albrecht von Rosenberg"
-    }
-  ],
-  "mention": [
-    {
-      "person": "Albrecht von Rosenberg"
-    },
-    {
-      "place": "boxberg-town"
-    },
-    {
-      "place": "grumbach"
-    },
-    {
-      "place": "heidelberg"
     }
   ]
 }

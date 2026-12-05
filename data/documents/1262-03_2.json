@@ -1,7 +1,11 @@
 {
   "date": "1262-03",
-  "label": "to review",
-  "research": "This regest was listed with other abstracts in the same archive inventory. The archival regest describes the same Wilnsdorf–Seelheim transaction as 1262-03_1.json and names no Rosenberg person. The abbreviated record does not establish whether the underlying charter contains a relevant witness or kin connection, so classification remains unresolved. Wyss I, no. 183, prints the March 1262 charter and its named witnesses, as in 1262-03_1.json (https://fileserver-az.core.ac.uk/download/14511989.pdf#page=153). A 1272 Bicken inheritance names Methildis de Willandisdorf and Sophia de Rufenberg together (Gudenus IV, no. XLVI: https://www.e-rara.ch/download/pdf/11947887.pdf#page=47); the intervening kinship and the identification of Rufenberg remain unproven, so the duplicate regest cannot yet be classified.",
+  "label": [
+    "to review",
+    "Proposed: delete"
+  ],
+  "confidence": 0.7,
+  "research": "This regest was listed with other abstracts in the same archive inventory (Sammlung Breitenbach zur Geschichte des Deutschen Ordens, JL 425). It describes the same Wilnsdorf–Seelheim transaction as 1262-03_1.json and names no Rosenberg person. Reassessment: Wyss, Urkundenbuch der Deutschordens-Ballei Hessen I, no. 183 (Marburg, 20 March 1262), prints the charter: Hermann de Wielandestorf, with his unnamed wife and children, renounces any claim to the Seelheim goods in favour of the Teutonic house at Marburg; the named witnesses (Friedrich de Kalsmunt, Hermann Dens, Ludwig de Seleheim, Ospert, Engel) are Marburg/Hessian local figures (https://publikationen.ub.uni-frankfurt.de/frontdoor/index/index/docId/12047; https://fileserver-az.core.ac.uk/download/14511989.pdf#page=153). Neither the regest nor the printed charter contains a Rosenberg, Rosenbach or similar name, place, office or kinship. The only earlier lead, Gudenus IV, no. XLVI (1272), which I read in full (https://www.e-rara.ch/download/pdf/11947887.pdf#page=47), is a division of the goods of Friedrich de Bicken: Gerda, Konrad, Adolf, Methildis de Willandisdorf and Sophia de Rufenberg renounce claims to the Habichenheim rent in favour of the Marburg Order house; Rufenberg is a different name and nothing identifies it with a Rosenberg house or links Methildis to Hermann. Proposal: delete (no relation found; the printed text was checked, so this is more than an absence-of-name inference on the abbreviated regest, but unnamed wife/children and the unidentified Rufenberg leave a small residual doubt). 1262-03_1.json abstracts the same charter and should be assessed the same way.",
   "entries": [
     {
       "source": "Staatsarchiv Ludwigsburg JL 425 Bd 31 Qu. 31",

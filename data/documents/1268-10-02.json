@@ -1,7 +1,11 @@
 {
   "date": "1268-10-02",
-  "label": "to review",
-  "research": "The archival abstract concerns a Mainz judicial dispute over property at Gau-Algesheim and names no Rosenberg person. Mainz alone does not establish the later Mainz Rosenberg family, and the abstract does not rule out a relevant witness or kin connection in the underlying document. Classification remains unresolved. Gudenus IV, no. XL, prints a detailed text identifying the former owners Volcnandus and Cornucervus and the earlier settlement between Witego and the Order; its unnamed judges, witnesses and lay assessors and several editorial omissions prevent a complete prosopographical check (https://www.e-rara.ch/download/pdf/11947887.pdf#page=47). No specific Rosenberg link is established.",
+  "label": [
+    "to review",
+    "Proposed: delete"
+  ],
+  "confidence": 0.7,
+  "research": "The archival abstract concerns an interlocutory judgment of the judges of the Mainz see between Dietrich, Komtur of the Teutonic Order house at Mainz-Kastel, and Witego, citizen of Mainz, over property at Gau-Algesheim; it names no Rosenberg person. Mainz alone does not establish the later Mainz Rosenberg patricians (attested 1444–1499 in ai_2026.json), which are two centuries later. Reassessment: Gudenus IV, no. XL (https://www.e-rara.ch/download/pdf/11947887.pdf#page=47), read in full, names Dietrich (Komtur at Kastel), the Komtur at Saxenhausen, Brother Berthold, Witego, the former owners Volcnandus and Cornucervus, and unnamed judges and Algesheim scabini; there is no witness list and no Rosenberg-like name, place, office or kinship. The text is a judicial narrative with editorial omissions (“- - -”) but those sit in the procedural parts. Proposal: delete (no relation found).",
   "entries": [
     {
       "source": "Staatsarchiv Ludwigsburg JL 425 Bd 40 Qu. 5",
