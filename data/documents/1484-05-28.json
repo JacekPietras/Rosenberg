@@ -1,9 +1,6 @@
 {
   "date": "1484-05-28",
-  "label": [
-    "to review",
-    "Proposed: Rosenbach"
-  ],
+  "label": "Rosenbach",
   "confidence": 0.95,
   "research": "Direct text: The German archival abstract (HStAD, A 2, 114/190; provenance Echter v. Mespelbrunn) explicitly names Otto von Erlenbach, Amtmann zu Fürstenau, and Brising von Rosenbach—NOT Brysing von Rosenberg, as rendered in the English translation—authenticating an inserted 1469-02-23 charter of Archbishop Adolf of Mainz for Konrad Echter. Both 1484 seals have fallen off, and the abstract supplies neither Brising's kinship nor a family estate. Inference and corroboration: Authoritative epigraphic and genealogical scholarship in Deutsche Inschriften Online, DI 63 (Odenwaldkreis), Nr. 34† (https://nbn-resolving.de/urn:nbn:de:0238-di063mz09k0003401) and Nr. 91† (https://www.inschriften.net/di063/0091/) (citing Humbracht Taf. 67, Biedermann Baunach Taf. CXXVIII, Möller AF III Taf. CXIX), proves that Brising von Rosenbach (variants Brising, Brysingk, Prysingk, Prisingk, Breising, and archival reading Beysing; d. 1504, Burgmann zu Michelstadt, m. Kunigunde von Tann) belonged to the Breuberg/Hainstadt von Rosenbach family as son of Peter von Rosenbach (Burgmann zu Michelstadt and Kurmainzer Viztum zu Aschaffenburg, 1435–1450, listed under Rosenbach in data/books/ai_2026.json) and Eva Schelm von Bergen, and brother of Reinhard (1449-10-20.json, Rosenbach). Acting alongside Otto von Erlenbach, Amtmann zu Fürstenau (immediately adjacent to Michelstadt, where Brising was Burgmann), fits Brising's Odenwald/Mainz network directly: the exact same pair authenticates another Mainz charter for Contz Echter in 1489-05-29.json and co-seals Hans Gans von Otzberg's Kirchbrombach dower in 1490-08-02.json, linking to Brising's later seals and acts in 1496-02-23.json, 1498-02-05_1.json, 1498-02-05_2.json, and 1502-05-25.json (compare also 1478-04-14_1.json and 1478-04-14_2.json). No competing Rosenberg or Rosenbach house has a Brising in this period (0.95 because the 1484 seals are missing and parentage is inferred from DI 63 and the Odenwald/Erbach-Fürstenau network).",
   "entries": [

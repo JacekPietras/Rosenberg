@@ -18,7 +18,7 @@ Bernhard
 Berthold, Bertholt, Bertold, Bertolt, Betzmann
 Bolko
 Boppe, Bopp, Boppo, Poppo
-Brysing, Brising, Brisingk, Brissig, Brysinge, Brysingk, Preising
+Brysing, Brising, Brisingk, Brissig, Brysinge, Brysingk, Preising, Breising, Beysing, Preysing, Breysinger
 Budislav, Budelaus, Budilaus, Budislaus, Budislaw, Budizlaus, Budylaus, Bvdylaus
 Burkhard, Burchard, Burchart, Burkard
 Busso
@@ -61,11 +61,11 @@ Günther, Guentherus, Guntherus
 Hank
 Hans, Hanemann, Hannes, Hanns, Hanse, Hansen, Hanss, Hanß, Iesco, Ilanns, Ioannes, Iohannes, Jan, Jann, Jeschko, Jescho, Jesco, Jesko, Jessco, Ješek, Joannes, Johan, Johann, Johannes, Johanns, Johans, Jon
 Hartlieb, Hartlibus
-Hartmann
+Hartmann, Hartman
 Hartmut
 Hartnid, Hartel, Hertel, Hertneid, Härtel
 Haubt, Haupt
-Hector
+Hector, Hektor
 Heinrich, Hainrich, Heinrici, Heinrico, Heinricus, Heintz, Heintze, Heinz, Heinzen, Hendrici, Henrich, Henricus, Heynrich, Jindrich
 Hen, Henne // Hans or Heinrich
 Hennell, Henel, Henil // Hans or Heinrich
@@ -120,8 +120,9 @@ Rüdiger, Rüdger
 Sebastian, Bastian
 Seibott
 Seman, Siman, Simon, Syman, Symon
-Senant, Synant
+Senant, Synant, Senand, Senant, Sinand, Seinand, Sigenand, Signand
 Siboto
+Sinold, Sinolt, Senold, Senolt, Synold
 Siegfried, Seifried, Seivfridt, Seyfried, Sifrid, Sifridt, Sifrit, Syfrit
 Siegmund, Siegemund, Sigismund, Sigmund
 Stephan, Stefan
@@ -141,6 +142,7 @@ Wenceslaus, Venceslaus, Václav, Waczlaw, Watzlaus, Wenzel, Wenzeslaus, Wenzezla
 Werenher
 Wernher, Werner
 Wernlein, Wirdlin
+Wigand, Wigant, Wygand, Wygant, Wiegand, Wiegant, Weigand, Weygand, Wigandus, Wigantus
 Wilhelm, Vilém, Wilhem
 Wiprecht, Weiprecht, Welprecht, Wibrecht, Wipert, Wipprecht, Wynprecht, Wyprecht
 Wirich, Weirich, Weyreich, Weyrich
