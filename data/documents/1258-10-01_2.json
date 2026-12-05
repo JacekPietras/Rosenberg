@@ -1,8 +1,11 @@
 {
   "date": "1258-10-01",
-  "label": "to review",
-  "confidence": 0.82,
-  "research": "The archival abstract describes Werner von Digele and Willeberne’s Mainz donation to the Teutonic Order. It names no Rosenberg family member or kin; Mainz alone does not establish a connection to the later Mainz Rosenbergs. The abbreviated abstract and shared source volume do not prove that a relevant connection is absent, so classification was initially unresolved. Follow-up: Gudenus vol. IV, no. XXVII (https://www.e-rara.ch/download/pdf/11947887.pdf#page=34) prints the Digele couple’s gift and their life usufruct; the named parties do not include a Rosenberg. The Mainz commandery history independently places Wernher zum Digele and Willebera in its early endowment (https://damian-hungs.de/kommende-mainz/). Neither account establishes their ancestry or kinship, so the case was initially unresolved. Reassessment: the printed charter and its transaction context support a delete proposal: the named parties, property, and surviving named witnesses or seals do not show a Rosenberg family interest. Confidence is limited by the possibility of unrecognized kinship.",
+  "label": [
+    "to review",
+    "Proposed: delete"
+  ],
+  "confidence": 0.8,
+  "research": "The archival abstract describes Werner von Digele and Willeberne’s Mainz donation to the Teutonic Order. It names no Rosenberg family member or kin. Reassessed against the printed text: Gudenus IV, no. XXVII (https://www.e-rara.ch/download/pdf/11947887.pdf#page=34) and Hennes, Urkundenbuch des Deutschen Ordens (Ballei Koblenz) no. 678 (https://www.monasterium.net/mom/SanctaeMariaeTheuto/feb7d03a-74e0-4a26-8ab8-2442e96e7cee/charter) give the full act: Chamberlain Arnold, Schultheiß Helfrich, the judges, council and citizens of Mainz attest that Wernher dictus Digele and his wife Willeberne gave the Diegel court, two mills at the Rachede, and their goods at Kastel and Weisenau, keeping the usufruct and funding a grain alms; it is sealed with the city seal and has no further named witnesses or Rosenberg. The Mainz commandery histories call Werner a Mainz patrician and say nothing of kin (https://damian-hungs.de/kommende-mainz/; https://www.klosterlexikon-rlp.de/rheinhessen/mainz-deutschorden.html). No project record links Digele to a Rosenberg; the Mainz patrician Rosenbergs in Ochs (https://www.regionalgeschichte.net/fileadmin/Superportal/Bibliothek/Autoren/Ochs/gl71_ochs_personenkataloge.pdf) are 15th-century and its catalogues do not mention Digele or Tanzfuß. Inference: no demonstrated connection to Franken or any listed family, so a delete proposal rests on the full text and identified parties, not on Mainz. Confidence is limited by the possibility of unrecognized kinship.",
   "entries": [
     {
       "source": "Staatsarchiv Ludwigsburg JL 425 Bd 40 Qu. 5",
