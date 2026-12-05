@@ -1357,6 +1357,13 @@
     "description": "The von Rosenbergs held Jagstberg as a pledge from Würzburg. Eberhard von Rosenberg resided at the castle and acquired court and market rights in 1409."
   },
   {
+    "id": "jochspurg",
+    "variations": [
+      "Jochspurg"
+    ],
+    "showOnMap": false
+  },
+  {
     "id": "jungen",
     "variations": [
       "zum Jungen"
@@ -1999,13 +2006,6 @@
     "variations": [
       "Opole",
       "Oppeln"
-    ],
-    "showOnMap": false
-  },
-  {
-    "id": "jochspurg",
-    "variations": [
-      "Jochspurg"
     ],
     "showOnMap": false
   },

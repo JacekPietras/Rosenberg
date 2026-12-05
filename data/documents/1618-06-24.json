@@ -1,7 +1,6 @@
 {
   "date": "1618-06-24",
   "label": "Franken",
-  "confidence": 0.97,
   "research": "Brigitta von Seckendorff née Rosenberg zu Jochsberg and sons Philipp Ludwig and Georg Albrecht are the borrowers. 1599-04-30.json identifies Brigitta as widow of Hans Georg von Seckendorff zu Sugenheim and mother of those same sons, with Albrecht Christoph von Rosenberg zu Waldmannshofen among their guardians. The shared mother and sons establish the identity and support Franken.",
   "entries": [
     {
@@ -16,7 +15,11 @@
   ],
   "mention": [
     {
-      "person": "Brigitta von Seckendorf"
+      "person": "Brigitta von Rosenberg",
+      "personTitle": [
+        "von Seckendorf",
+        "zu Jochspurg"
+      ]
     },
     {
       "place": "nuremberg"
@@ -26,9 +29,6 @@
       "personTitle": [
         "zu Sugenheim"
       ]
-    },
-    {
-      "place": "rosenberg-town"
     },
     {
       "person": "Rosina Stieber"
