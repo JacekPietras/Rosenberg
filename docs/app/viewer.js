@@ -1,3 +1,4 @@
+import { recordHasImages } from './screens/document-images.js';
 import { buildRelationshipGraph, resolvePerson, remapSourcePerson } from './data/relationships.js?v=14';
 import { escapeHtml, urlMarkup } from './rendering/html.js';
 import { imageLabels } from './image-labels.js';
@@ -82,6 +83,7 @@ store?.setState(state);
 const DISTINCT_FAMILIES = new Set();
 const MISSING_SOURCE_LABEL = 'missing source';
 const MISSING_URL_LABEL = 'missing url';
+const WITH_IMAGES_LABEL = 'with images';
 let leafletMap = null;
 let mapMode = '1378';
 
@@ -1167,13 +1169,7 @@ function recordLabelsForPath(path) {
 }
 
 function recordNeedsTranscription(doc) {
-  return doc?.transcribed !== true && doc?.deleted !== true && (doc?.entries || []).some((entry) => {
-    const images = Array.isArray(entry.img) ? entry.img : [entry.img];
-    return images.some((image) => {
-      if (image && typeof image === 'object' && image.deleted === true) return false;
-      return typeof image === 'string' ? Boolean(image.trim()) : Boolean(typeof image?.src === 'string' && image.src.trim());
-    });
-  });
+  return doc?.transcribed !== true && doc?.deleted !== true && recordHasImages(doc);
 }
 
 function visibleRecordPaths(paths) {
@@ -1187,6 +1183,7 @@ function visibleRecordPaths(paths) {
   if (filterPaths.some((path) => recordLabelForPath(path).some((label) => DISTINCT_FAMILIES.has(label)))) availableLabels.add('distinct');
   if (filterPaths.some(recordHasMissingSource)) availableLabels.add(MISSING_SOURCE_LABEL);
   if (filterPaths.some(recordHasMissingUrl)) availableLabels.add(MISSING_URL_LABEL);
+  if (filterPaths.some((path) => recordHasImages(state.documents.get(path)))) availableLabels.add(WITH_IMAGES_LABEL);
   const selectedBefore = state.recordLabels.length;
   const hiddenBefore = (state.hiddenRecordLabels || []).length;
   state.recordLabels = state.recordLabels.filter((label) => availableLabels.has(label));
@@ -1210,9 +1207,11 @@ function visibleRecordPaths(paths) {
     const hasDistinctFamily = labels.some((label) => DISTINCT_FAMILIES.has(label));
     if (labels.some((label) => !DISTINCT_FAMILIES.has(label) && hidden.has(label))) return false;
     if (hasDistinctFamily && hidden.has('distinct')) return false;
+    if (hidden.has(WITH_IMAGES_LABEL) && recordHasImages(state.documents.get(path))) return false;
     return !selected.size || [...selected].every((filter) => {
       if (filter === MISSING_SOURCE_LABEL) return recordHasMissingSource(path);
       if (filter === MISSING_URL_LABEL) return recordHasMissingUrl(path);
+      if (filter === WITH_IMAGES_LABEL) return recordHasImages(state.documents.get(path));
       if (filter === 'distinct') return hasDistinctFamily;
       return labels.includes(filter);
     });
@@ -1287,6 +1286,8 @@ function renderYearSidebar(paths, labelPaths = paths) {
   if (missingSourcePath) labels.set(MISSING_SOURCE_LABEL, { label: MISSING_SOURCE_LABEL, path: missingSourcePath, count: missingSourceCount });
   const missingUrlPath = labelPaths.find(recordHasMissingUrl);
   if (missingUrlPath) labels.set(MISSING_URL_LABEL, { label: MISSING_URL_LABEL, path: missingUrlPath, count: missingUrlCount });
+  const imagePaths = labelPaths.filter((path) => recordHasImages(state.documents.get(path)));
+  if (imagePaths.length) labels.set(WITH_IMAGES_LABEL, { label: WITH_IMAGES_LABEL, path: imagePaths[0], count: imagePaths.length });
   const transcriptionCount = labelPaths.filter((path) => {
     const labels = recordLabelForPath(path);
     return recordNeedsTranscription(state.documents.get(path)) && labels.includes('franken') && !labels.includes('to review');
@@ -1385,7 +1386,8 @@ function setupYearHighlight(paths) {
         ? link.textContent === year
         : currentLabels.has(link.dataset.label)
           || (link.dataset.label === MISSING_SOURCE_LABEL && recordHasMissingSource(current.path))
-          || (link.dataset.label === MISSING_URL_LABEL && recordHasMissingUrl(current.path));
+          || (link.dataset.label === MISSING_URL_LABEL && recordHasMissingUrl(current.path))
+          || (link.dataset.label === WITH_IMAGES_LABEL && recordHasImages(state.documents.get(current.path)));
       link.classList.toggle('active', active);
       if (active) link.setAttribute('aria-current', 'true');
       else link.removeAttribute('aria-current');
