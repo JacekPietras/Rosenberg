@@ -1,11 +1,10 @@
 # Men
 
-Adalbert, Adalberaht, Adalberht, Adalbertus, Adalbrecht, Adelbert, Adelbertus, Adelbrecht, Albert, Albertus, Albrecht, Edelbert
 Adam
 Adel
 Adolf
 Alban, Albanus
-Albrecht, Abbrecht, Adalbrecht, Albert, Albertus
+Albrecht, Abbrecht, Abrecht, Adalberaht, Adalberht, Adalbert, Adalbertus, Adalbrecht, Adelbert, Adelbertus, Adelbrecht, Albert, Albertus, Edelbert
 Andreas
 Anselm, Anshelm, Anßhelm
 Anton
