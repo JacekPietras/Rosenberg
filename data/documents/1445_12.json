@@ -1,10 +1,6 @@
 {
   "date": "1445",
-  "label": [
-    "Franken",
-    "to review",
-    "Proposed: Franken"
-  ],
+  "label": "Franken",
   "confidence": 0.96,
   "research": "The 1445 fief for Hans the Younger over the same shares in Burken, Bofsheim, Rosenberg castle and Esselbach is also abstracted in 1445_4.json. The combination of castle and Bofsheim holdings matches the transaction between Kunz zu Bartenstein and Kunz zu Reichelsburg in 1425-02-14.json and supports Franken; Mönch shared the region but is not indicated by these combined rights.",
   "entries": [
@@ -12,7 +8,7 @@
       "source": "Staatsarchiv Wertheim R-Lit. A Nr. 246",
       "url": "https://www.landesarchiv-bw.de/plink/?f=7-42503",
       "german": "Abschriften verschiedener Urkunden:1) Bischöflich würzburgischer Lehnbrief für Hans von Rosenberg jun., über 1/3 am Zehnten zu Burken, einen Teil an Bofsheim, einen Teil am Schloß zu Rosenberg und einen Teil an Esselbach, 1445",
-      "english": "Copies of various documents:\n1) Bishopric of Würzburg enfeoffment letter for Hans von Rosenberg Jr., concerning 1/3 of the tithe at Burken, a portion at Bofsheim, a portion at Rosenberg Castle, and a portion at Esselbach, 1445"
+      "english": "Copies of various documents:\n1) Bishopric of Würzburg enfeoffment letter for Hans von Rosenberg d.J., concerning 1/3 of the tithe at Burken, a portion at Bofsheim, a portion at Rosenberg Castle, and a portion at Esselbach, 1445"
     }
   ],
   "facts": [
