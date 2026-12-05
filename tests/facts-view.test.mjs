@@ -415,7 +415,8 @@ test('label ranges retain the source paths for each merged or undated interval',
   const mention = [{ person: 'Alice Smith' }];
   const documents = new Map([
     [target, { date: '1300', mention }],
-    ['data/documents/a.json', { date: '1290', label: 'Franken', mention }],
+    ['data/documents/a.json', { date: '1290', label: ['Franken', 'Split'], mention }],
+    ['data/documents/split.json', { date: '1295', label: 'Split', mention }],
     ['data/documents/b.json', { date: '1300', label: 'Franken', mention }],
     ['data/documents/c.json', { date: '1320', label: 'Franken', mention }],
     ['data/documents/d.json', { label: 'Franken', mention }],
@@ -423,6 +424,7 @@ test('label ranges retain the source paths for each merged or undated interval',
   ]);
   const renderer = createDocumentRenderer({ state: { documents } });
   const rows = await renderer.reviewNameLabelData(documents.get(target), target);
+  assert.ok(rows[0].labels.every(({ label }) => label !== 'Split'));
   const pathsByYears = Object.fromEntries(rows[0].labels.map(({ years, paths }) => [years, paths]));
   assert.deepEqual(pathsByYears['1290-1300'], ['data/documents/a.json', 'data/documents/b.json']);
   assert.deepEqual(pathsByYears['1320'], ['data/documents/c.json']);

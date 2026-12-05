@@ -1,10 +1,6 @@
 {
   "date": "1603-02-22",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
-  "confidence": 0.98,
+  "label": "Franken",
   "research": "The bond names Georg Sigmund von Rosenberg zu Haltenbergstetten, Gnötzheim zu Schüpf as lender and brother-in-law of Gottfried von Seckendorff. 1582_2.json names Georg Siegmund with his brothers and kin at Haltenbergstetten and Waldmannshofen, identifying the Franken house. The multiple seats and exact name distinguish him.",
   "entries": [
     {
@@ -21,20 +17,16 @@
     {
       "person": "Georg Siegmund von Rosenberg",
       "personTitle": [
-        "zu Niederstetten"
+        "zu Gnötzheim",
+        "zu Niederstetten",
+        "zu Schüpf"
       ]
-    },
-    {
-      "place": "gnoetzheim"
     },
     {
       "person": "Gotfried von Seckendorf"
     },
     {
       "person": "Hans Konrad von Wollmershausen"
-    },
-    {
-      "place": "oberschuepf"
     }
   ]
 }

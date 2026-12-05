@@ -1,9 +1,6 @@
 {
   "date": "1617-1617",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
+  "label": "Franken",
   "confidence": 0.97,
   "research": "The abstract identifies co-heirs Albrecht Christoph and Georg Sigmund von Rosenberg with Wolf von Stetten and Wolf Heinrich von Ega in a petition involving Oberschüpf. Neumaier identifies Albrecht Christoph zu Waldmannshofen and Georg Sigmund zu Haltenbergstetten as brothers of the Franconian line (https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/24829/file/BLB_Neumaier_Odenwald_Reichsritterschaft.PDF#page=34); their joint appearance and Schüpf coheirship strengthen the match.",
   "entries": [
@@ -14,12 +11,18 @@
         "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++A24A4A49-1379-4D2D-BD34-4CCE778EEEF3&parent_id="
       ],
       "german": "Gebundener Akt, das Tötungsdelikt des Vogteischultheißen Lorenz Helmlin betreffend, der bei einer Wirtshausschlägerei zu Oberschippach Hans Schmidt, Gamberger genannt, mit Todesfolge niedergeschlagen hat. (142 Bl.).\n\nEnthält-/Darin-Vermerke: Enthält: Berichte des Amtmanns zu (Tauber-)Bischofsheim und des Schultheißen zu Königshofen; Memoriale des \"Egischen\" Schultheißen Helmlin beim Erzbischof, seiner Hausfrau und Kinder; Requisition der Gemeinde Oberschüpf bei Erzbischof Johann Schweickard und der Ganerben Albrecht Christof und Georg Sigmundt v. Rosenberg, Wolf v. Stetten und Wolf Heinrich v. Ega bei der Mainzer Landesregierung; Verzeichnis der Logierkosten des zu Königshofen/Tauber inhaftierten Schultheißen.",
-      "english": "Bound file concerning the homicide committed by Vogteischultheiß Lorenz Helmlin, who struck Hans Schmidt, called Gamberger, during an inn brawl at Oberschippach, causing his death (142 folios).\n\nContents and enclosures: reports by the bailiff of Tauberbischofsheim and the Schultheiß of Königshofen; memorials from Helmlin, the Schultheiß of “Egi,” to the Archbishop, as well as from his wife and children; petition by the community of Oberschüpf to Archbishop Johann Schweickard and by the co-heirs Albrecht Christof and Georg Sigmundt von Rosenberg, Wolf von Stetten, and Wolf Heinrich von Ega to the Mainz territorial government; list of lodging expenses for the Schultheiß imprisoned at Königshofen on the Tauber."
+      "english": "Bound file concerning the homicide committed by Vogteischultheiß Lorenz Helmlin, who struck Hans Schmidt, called Gamberger, during an inn brawl at Oberschippach, causing his death (142 folios).\n\nContents and enclosures: reports by the bailiff of Tauberbischofsheim and the Schultheiß of Königshofen; memorials from Helmlin, the Schultheiß of “Egi,” to the Archbishop, as well as from his wife and children; petition by the community of Oberschüpf to Archbishop Johann Schweickard and by the co-heirs Albrecht Christof and Georg Siegmund von Rosenberg, Wolf von Stetten, and Wolf Heinrich von Ega to the Mainz territorial government; list of lodging expenses for the Schultheiß imprisoned at Königshofen on the Tauber."
     }
   ],
   "mention": [
     {
+      "person": "Albrecht Christoph von Rosenberg"
+    },
+    {
       "place": "bischofsheim"
+    },
+    {
+      "person": "Georg Siegmund von Rosenberg"
     },
     {
       "place": "koenigshofen"
@@ -29,9 +32,6 @@
     },
     {
       "place": "oberschuepf"
-    },
-    {
-      "place": "rosenberg-town"
     },
     {
       "person": "Wolf von Stetten"

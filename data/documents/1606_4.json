@@ -1,7 +1,6 @@
 {
   "date": "1606",
   "label": "Franken",
-  "confidence": 0.97,
   "research": "The archive abstract names Georg Sigmund von Rosenberg zu Haltenbergstetten in 1606 Weikersheim correspondence. Neumaier identifies the same distinctive name and seat within the Franconian house (https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/24829/file/BLB_Neumaier_Odenwald_Reichsritterschaft.PDF#page=34); the boundary instructions are part of the correspondence file.",
   "entries": [
     {
@@ -13,10 +12,10 @@
   ],
   "mention": [
     {
-      "person": "Georg Siegmund von Rosenberg"
-    },
-    {
-      "place": "niederstetten-schloss"
+      "person": "Georg Siegmund von Rosenberg",
+      "personTitle": [
+        "zu Haltenbergstetten"
+      ]
     },
     {
       "place": "rothenburg"

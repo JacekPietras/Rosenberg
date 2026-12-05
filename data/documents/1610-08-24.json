@@ -1,9 +1,6 @@
 {
   "date": "1610-08-24",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
+  "label": "Franken",
   "confidence": 0.98,
   "research": "The charter names Georg Sigmund von Rosenberg zu Haltenbergstetten acting for Hans Christoph, son of Gottfried von Seckendorff zu Niedernzenn. 1604-11-12.json gives the same guardian and ward with his mother Katharina née Rosenberg; 1603-02-22.json explicitly identifies Gottfried as Georg Sigmund’s brother-in-law. The same seat, guardian and family relationship support Franken.",
   "entries": [
@@ -25,7 +22,10 @@
       ]
     },
     {
-      "person": "Georg Siegmund von Rosenberg"
+      "person": "Georg Siegmund von Rosenberg",
+      "personTitle": [
+        "zu Haltenbergstetten"
+      ]
     }
   ]
 }

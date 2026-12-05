@@ -791,6 +791,14 @@
     "lon": 9.0988
   },
   {
+    "id": "erthal",
+    "variations": [
+      "Erthal",
+      "Ehrthal"
+    ],
+    "showOnMap": false
+  },
+  {
     "id": "erthalschloss",
     "variations": [
       "Erthalschloss"
@@ -1887,6 +1895,7 @@
       "Haldermannstetten",
       "Haltmarstetten",
       "Haldenbürgstetten",
+      "Halldenbergstetten",
       "Halmerstetten",
       "Haldennbergstetten",
       "Haldenbergstetten",
@@ -1939,6 +1948,7 @@
       "Schupf",
       "Oberschüpf",
       "Oberschupf",
+      "Obernschüpf",
       "Oberschüpff",
       "Oberschupff",
       "Schipff",
@@ -1989,6 +1999,13 @@
     "variations": [
       "Opole",
       "Oppeln"
+    ],
+    "showOnMap": false
+  },
+  {
+    "id": "jochspurg",
+    "variations": [
+      "Jochspurg"
     ],
     "showOnMap": false
   },
@@ -2537,6 +2554,8 @@
     "id": "seckendorff",
     "variations": [
       "Seckendorf",
+      "Seckindorf",
+      "Seckhendorff",
       "Seckendorff"
     ],
     "showOnMap": false

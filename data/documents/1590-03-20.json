@@ -1,7 +1,6 @@
 {
   "date": "1590-03-20",
   "label": "Franken",
-  "confidence": 0.96,
   "research": "The purchaser is Konrad von Rosenberg zu Gnötzheim zu Schüpf, matching the same named purchaser and both seats in 1589-03-19.json; 1582_10.json identifies Konrad zu Gnötzheim as brother of the heirs of Zaisolf and associates the family with the Schüpf/Boxberg property. The seats and kin establish the Franken attribution.",
   "entries": [
     {
@@ -23,11 +22,9 @@
     {
       "person": "Konrad von Rosenberg",
       "personTitle": [
-        "zu Gnötzheim"
+        "zu Gnötzheim",
+        "zu Schüpf"
       ]
-    },
-    {
-      "place": "oberschuepf"
     },
     {
       "place": "rothenburg"
