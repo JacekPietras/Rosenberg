@@ -1,8 +1,6 @@
 {
   "date": "1501",
   "label": "Franken",
-  "confidence": 0.97,
-  "research": "The archival dossier abstract (Staatsarchiv Wertheim G-Rep. 49 Nr. 150; https://www.landesarchiv-bw.de/plink/?f=7-7666) explicitly documents the 1501–1504 feud between Graf Asmus von Wertheim and Jörg von Rosenberg, including correspondence with Counts Ludwig and Michael II von Wertheim, the Teutonic Order master at Mergentheim, Archbishop Berthold of Mainz (1501), Johann Engelhardt of the Würzburg Landgericht (1501), Maximilian's 1504 Reichsacht mandate against Jörg von Rosenberg, and letters of other Rosenbergs (1501–1503). Although this abstract does not state Jörg's seat or knightly title, the identical feud and participants are directly documented across sibling project records—including 1501_1.json (labeled Franken), 1501_8.json ('Ritter Jörg von Rosenberg'), 1502_5.json (Graf Asmus's Feindbrief to the pastor of Uiffingen, a Franconian Rosenberg Schüpfergrund village), 1502_6.json, 1502-05-19.json, 1504_5.json, and 1504-10-22_1.json (labeled Franken)—and by data/books/bauer_1872.json, which identifies him as Georg von Rosenberg zu Boxberg, Ritter (husband of Osanna von Eicholzheim) in feud with Count Asmus von Wertheim (compare also 1500-04-16.json, 1501-01-20.json, and Staatsarchiv Wertheim G-Rep. 102 Nr. 4997, https://www.landesarchiv-bw.de/plink/?f=7-294618). No competing family fits; attribution to Franken is clear. Remaining correspondence is described collectively without identifying individual letters. The catalogue describes this correspondence collectively and does not identify individual letters.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 49 Nr. 150",
@@ -28,13 +26,7 @@
       "person": "Georg von Rosenberg"
     },
     {
-      "person": "Ludwig von Wertheim"
-    },
-    {
       "person": "Michael von Wertheim"
-    },
-    {
-      "place": "rosenberg-town"
     }
   ]
 }

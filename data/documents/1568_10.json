@@ -1,14 +1,17 @@
 {
   "date": "1568",
   "label": "Franken",
-  "confidence": 0.97,
-  "research": "The catalogue text is damaged or incomplete, as is its English translation. The item concerns a hunting dispute involving Rosenberg; individual documents are not identified. The reference “Desgl.” continues the dispute in item 2 concerning Rosenberg and the Creglingen bailiff.",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein Ni 10 Bd 6",
       "url": "https://www.landesarchiv-bw.de/plink/?f=3-97882",
       "german": "Jagdangelegenheiten der Herren von Rosenberg und der Grafen von Hatzfeldt.\n\nLaufzeit: 1532,1551-1569,1586-1597,1619-1662\n\nEnthält: 3. Desgl. wegen des kleinen Waidwerks auf der Markung Münster, 1568",
       "english": "Hunting matters of the lords von Rosenberg and the counts von Hatzfeldt.\n\nTerm: 1532, 1551–1569, 1586–1597, 1619–1662.\n\nContents: 3. likewise over small-game hunting in the Münster district, 1568"
+    }
+  ],
+  "mention": [
+    {
+      "place": "rosenberg-town"
     }
   ]
 }

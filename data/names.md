@@ -24,7 +24,7 @@ Burkhard, Burchard, Burchart, Burkard
 Busso
 Casimir, Kasimir, Kazmirus
 Caspar, Caſpar, Casper, Kaspar
-Christoph, Chriftoph, Christof, Christoff, Christophel, Christpoh, Gristoph
+Christoph, Chriftoph, Christof, Christoff, Christophel, Christpoh, Gristoph, Christoffel
 Cornelius, Cornelis
 Derick, Darck
 Diether, Dieter, Dytheri
@@ -200,7 +200,7 @@ Richtze, Reytza, Richenza, Richesa, Richeza, Richisa, Richza, Rixa, Rychtze
 Rosina
 Rufina, Rofina, Ruffina
 Sabina
-Selind, Selant, Selende, Sieglinde, Siglind, Sieglinde, Sieglind, Siglind, Siglinde, Selinde, Selind, Selant, Selende, Selande, Selena, Selene
+Selind, Selande, Selant, Selena, Selende, Selene, Selinde, Sieglind, Sieglinde, Siglind, Siglinde
 Septia
 Sibylla, Sibyl
 Sophia

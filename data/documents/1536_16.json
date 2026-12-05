@@ -1,8 +1,6 @@
 {
   "date": "1536",
   "label": "Franken",
-  "confidence": 0.96,
-  "research": "This composite archival file (Hauptstaatsarchiv Stuttgart H 54 Bü 58; https://www.landesarchiv-bw.de/plink/?f=1-2505181) spans 1496–1536 and collects Ellwangen chapter correspondence with the Swabian League; items 32–44 explicitly concern 'Die Fehde des Hans Thomas von Rosenberg betreffend, 1536' (followed by items 45–54 on the Swabian League assembly at Augsburg on 10 September 1536). Although the finding-aid summary does not state Hans Thomas's seat or parents, Hans Thomas von Rosenberg (son of Arnold von Rosenberg, co-lord of Boxberg) is a uniquely identifiable member of the Franconian (Franken) von Rosenberg house (data/books/ai_2026.json). His 1536 feud against the Swabian League and Teutonic Order following the 1523 destruction of Boxberg Castle—including the 1536 Augsburg League diet—is extensively corroborated across repo Franken records (1517-06-04.json, 1528-05-02.json, 1536_1.json, 1536_2.json, 1536_15.json). No competing Rosenberg family had a Hans Thomas von Rosenberg or waged a 1536 feud with the Swabian League. Confidence is 0.96 rather than higher only because this is a composite multi-item file (nos. 1–102) whose earlier items (1496, 1499, 1525–1533) concern unrelated Swabian League and Peasants' War matters. The catalogue describes nos. 32–44 as a group without identifying each document separately. All 190 images belong to the archival file as a whole; their allocation to the feud items has not been checked.",
   "entries": [
     {
       "source": "Hauptstaatsarchiv Stuttgart H 54 Bü 58",
@@ -581,6 +579,11 @@
           "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=2619&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_1%2Folf%2Fbestand_0000002619%2Ftitlaufn_0002505181%2F01_0002505181_0190_1-2505181-190.jpg"
         }
       ]
+    }
+  ],
+  "mention": [
+    {
+      "person": "Hans Thomas von Rosenberg"
     }
   ]
 }

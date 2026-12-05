@@ -1,7 +1,6 @@
 {
   "date": "1574",
   "label": "Franken",
-  "research": "The catalogue identifies these exhibits by year but groups multiple letters without individual dates or boundaries. Several English catalogue translations are incomplete and use Hans Karius where the German reads Hans Eucharius.",
   "entries": [
     {
       "source": "BayHStA, Reichskammergericht 5870",
@@ -29,6 +28,23 @@
       ],
       "german": "Hans Eucharius von Rosenberg an Bischof Julius von Würzburg 1574 wegen der von Joachim von Neydeck bzw. Zaisolf von Rosenberg (vgl. Bestellnr. 10946) am RKG eingereichten Klagen",
       "english": "Hans Karius von Rosenberg to Bishop Julius in 1574 concerning complaints brought before the Reichskammergericht by Joachim von Niedeck and Zaisolph von Rosenberg respectively (see order no."
+    }
+  ],
+  "mention": [
+    {
+      "person": "Bischof Julius",
+      "personTitle": [
+        "Bischof zu Würzburg"
+      ]
+    },
+    {
+      "person": "Hans Karius von Rosenberg"
+    },
+    {
+      "person": "Joachim von Niedeck"
+    },
+    {
+      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

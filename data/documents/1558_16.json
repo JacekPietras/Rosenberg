@@ -1,14 +1,20 @@
 {
   "date": "1558-1723",
   "label": "Franken",
-  "confidence": 0.94,
-  "research": "The 1558–1569 agreements may concern the Franconian Rosenbergs, but the catalogue also groups them with later Hatzfeld material and does not assign individual agreements to their parties.",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein Ni 5 Bü 377",
       "url": "https://www.landesarchiv-bw.de/plink/?f=3-75248",
       "german": "Beziehungen zu Hohenlohe-Weikersheim.\n\nLaufzeit: 1556-1569,1586,1660-1671,1709-1741\n\nEnthält: Enthält: 1. Verträge und Vertragsentwürfe zwischen Rosenberg bzw. Hatzfeldt einerseits und Hohenlohe-Weikersheim andererseits zu Beilegung nachbarlicher Differenzen (mit Rotulus), 1558-1569, 1568, 1660-1671, 1709-1723;",
       "english": "Relations with Hohenlohe-Weikersheim. Date range: 1556–1569, 1586, 1660–1671, 1709–1741. Contains: 1. treaties and draft treaties between Rosenberg or Hatzfeldt, on the one hand, and Hohenlohe-Weikersheim, on the other, to settle neighborly disputes (with rotulus), 1558–1569, 1568, 1660–1671, 1709–1723."
+    }
+  ],
+  "mention": [
+    {
+      "place": "hohenlohe"
+    },
+    {
+      "place": "rosenberg-town"
     }
   ]
 }

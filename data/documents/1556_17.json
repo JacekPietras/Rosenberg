@@ -1,14 +1,20 @@
 {
   "date": "1556",
   "label": "Franken",
-  "confidence": 0.97,
-  "research": "The catalogue text is damaged or incomplete, as is its English translation. The item concerns a hunting dispute involving Rosenberg; individual documents are not identified.",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein Ni 10 Bd 6",
       "url": "https://www.landesarchiv-bw.de/plink/?f=3-97882",
       "german": "Jagdangelegenheiten der Herren von Rosenberg und der Grafen von Hatzfeldt.\n\nLaufzeit: 1532,1551-1569,1586-1597,1619-1662\n\nEnthält: 2. Differenzen;\nischen Rosenberg und dem Amtmann zu Creglingen wegen der Jagd auf d;\nMarkungen Rinderfeld, Standort und Oberndorf, 1556",
       "english": "Hunting matters of the lords von Rosenberg and the counts von Hatzfeldt.\n\nTerm: 1532, 1551–1569, 1586–1597, 1619–1662.\n\nContents: 2. disputes; etween Rosenberg and the Amtmann zu Creglingen over hunting in th; Rinderfeld, Standort, and Oberndorf districts, 1556"
+    }
+  ],
+  "mention": [
+    {
+      "place": "rinderfeld"
+    },
+    {
+      "place": "rosenberg-town"
     }
   ]
 }

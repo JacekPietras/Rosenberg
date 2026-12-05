@@ -4,6 +4,7 @@
     "to review",
     "Proposed: Rosenbach"
   ],
+  "confidence": 0.96,
   "research": "The Würzburg abstract describes a fief and rent register for Maßbach knightly estate, formerly Henneberg and then Saxe-Eisenach. 1774-06-06_2.json establishes other Rosenbach holdings at Maßbach but does not identify this specific Rittergut or register; the fiefholders must be checked. Reassessment: the contemporary Sachsen-Weimar-Eisenach council records identify Mannlehen at Maßbach granted to the von Rosenbach family and specifically name Carl Joseph von Rosenbach and his Thundorf administrator (https://dokumen.pub/das-geheime-consilium-von-sachsen-weimar-eisenach-in-goethes-erstem-weimarer-jahrzehnt-1776-1786-regestausgabe-erster-halbband-1776-1780-zweiter-halbband-1781-1786-9783412217396-9783412223342.html, entries 672, 2002 and 13212). This is volume II of the same Maßbach Rittergut fief register as volumes III and IV in 1782_8.json and 1782_5.json, tying the fief and tenure to the Thundorf family. The abstract does not itself name the holder.",
   "entries": [
     {
@@ -20,6 +21,5 @@
     {
       "place": "massbach-st-bartholomaeus"
     }
-  ],
-  "confidence": 0.96
+  ]
 }

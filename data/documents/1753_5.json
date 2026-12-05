@@ -4,6 +4,8 @@
     "to review",
     "Proposed: Rosenbach"
   ],
+  "confidence": 0.97,
+  "research": "The abstract concerns a debt claim against widow Maria Anna von Aufseß zu Freienfels. The same name, widowhood and seat identify her with the explicitly named Maria Anna née von Rosenbach in 1751_3.json, 1770_4.json and 1771_1.json; 1741_3.json identifies her brothers Johann Philipp and Adalbert Friedrich, also named in the Thundorf archive in 1755-12-12_1.json. The Aufseß family biography identifies her as Maria Anna Johanna von Rosenbach, wife of Philipp Friedrich at Freienfels (https://die-aufsess.de/persoenlichkeiten/philipp-friedrich-frhr-v-aufsess/). This resolves the prior uncertainty.",
   "entries": [
     {
       "source": "StABa, Ritterkanton Gebirg, Familienakten (G 11/II) 224",
@@ -14,7 +16,5 @@
       "german": "Schuldforderung des Italieners Michael Bell gegen die verwitwetete Maria Anna von Aufseß zu Freienfels in Höhe von 120 fl. rh.",
       "english": "Debt claim by the Italian Michael Bell against the widowed Maria Anna von Aufseß zu Freienfels for 120 Rhenish florins."
     }
-  ],
-  "research": "The abstract concerns a debt claim against widow Maria Anna von Aufseß zu Freienfels. The same name, widowhood and seat identify her with the explicitly named Maria Anna née von Rosenbach in 1751_3.json, 1770_4.json and 1771_1.json; 1741_3.json identifies her brothers Johann Philipp and Adalbert Friedrich, also named in the Thundorf archive in 1755-12-12_1.json. The Aufseß family biography identifies her as Maria Anna Johanna von Rosenbach, wife of Philipp Friedrich at Freienfels (https://die-aufsess.de/persoenlichkeiten/philipp-friedrich-frhr-v-aufsess/). This resolves the prior uncertainty.",
-  "confidence": 0.97
+  ]
 }

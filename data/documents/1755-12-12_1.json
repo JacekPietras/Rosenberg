@@ -4,6 +4,8 @@
     "to review",
     "Proposed: Rosenbach"
   ],
+  "confidence": 0.99,
+  "research": "The abstract explicitly grants a Würzburg vineyard fief to brothers Johann Philipp and Adalbert Friedrich von Rosenbach, sons of Anton Philibert, Amtmann zu Grünsfeld. Their shared names and offices link the transaction to 1755-12-12_2.json and 1755-06-30.json in the Rosenbach Thundorf family archive; this concerns Rosenbach family property.",
   "entries": [
     {
       "source": "StAWü, Adelsarchiv von Rosenbach (Rittergut Thundorf) Urkunden 55",
@@ -41,7 +43,4 @@
       "place": "wurzburg"
     }
   ]
-,
-  "research": "The abstract explicitly grants a Würzburg vineyard fief to brothers Johann Philipp and Adalbert Friedrich von Rosenbach, sons of Anton Philibert, Amtmann zu Grünsfeld. Their shared names and offices link the transaction to 1755-12-12_2.json and 1755-06-30.json in the Rosenbach Thundorf family archive; this concerns Rosenbach family property.",
-  "confidence": 0.99
 }

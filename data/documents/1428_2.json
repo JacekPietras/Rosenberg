@@ -1,7 +1,6 @@
 {
   "date": "1428",
   "label": "Franken",
-  "research": "The archival abstract is the StAWü Gericht Aub 447 file, identifying Hans von Rosenberg’s wife Selande and the Neumünster office at Tauberrettersheim. 1443-07-29.json links the office farm to Hans’s brother Konrad. As discussed in 1422-04-08.json, the Bavarian archival inventory links a 1443 Konrad to the family later at Haltenbergstetten (https://www.gda.bayern.de/fileadmin/user_upload/PDFs_fuer_Publikationen/Archivinventare/11-H-Bd1-RKG-Druck.pdf#page=552); matching the two Konrads remains an inference.",
   "entries": [
     {
       "source": "StAWü, Gericht Aub 447",
@@ -10,7 +9,7 @@
         "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++B5DD6757-CBBB-4108-9E39-0000B7A680AB&parent_id="
       ],
       "german": "1.) Vidimus einer Urkunde des Domkap. Würzburg v. J. 1428 seitens des Abtes Johann zu S. Ulrich und Affra zu Augsburg, betrifft die Verleihung des Amtes Tauberrettersheim von dem Stift Neumünster zu Würzburg als ein Lehen an Hans von Rosenberg und seine Erben gegen gewisse Geld- und Naturalreichnisse an die Propstei letztgenannten Stfites, welche Reichnisse des Domkapitels Würzburg für Hans von Rosenberg auf dessen und seiner Gattin Selande (Selena) Lebenszeit zur Entrichtung (als ein Leibgeding) übernimmt;",
-      "english": "1) An authenticated copy of a charter of the Würzburg Cathedral Chapter from 1428, issued by Abbot Johann of St. Ulrich and Afra in Augsburg, concerning the granting of the office of Tauberrettersheim by the Neumünster Abbey in Würzburg as a fief to Hans von Rosenberg and his heirs, in return for certain payments in money and kind to the provostry of the aforesaid abbey. The Würzburg Cathedral Chapter undertook to make these payments on behalf of Hans von Rosenberg for the lifetimes of Hans and his wife Selande (Selena), as a life annuity."
+      "english": "1) An authenticated copy of a charter of the Würzburg Cathedral Chapter from 1428, issued by Abbot Johann of St. Ulrich and Afra in Augsburg, concerning the granting of the office of Tauberrettersheim by the Neumünster Abbey in Würzburg as a fief to Hans von Rosenberg and his heirs, in return for certain payments in money and kind to the provostry of the aforesaid abbey. The Würzburg Cathedral Chapter undertook to make these payments on behalf of Hans von Rosenberg for the lifetimes of Hans and his wife Selind, as a life annuity."
     },
     {
       "source": "StAWü, Gericht Aub 447",
@@ -31,10 +30,10 @@
     {
       "person": "Hans von Rosenberg",
       "type": "spouse",
-      "of": "Selena"
+      "of": "Selind"
     },
     {
-      "person": "Selena",
+      "person": "Selind",
       "type": "generic",
       "content": "held the life tenancy in the office revenues with her husband Hans von Rosenberg."
     }

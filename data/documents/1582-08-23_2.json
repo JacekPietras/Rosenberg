@@ -1,9 +1,6 @@
 {
   "date": "1582-08-23",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
+  "label": "Franken",
   "confidence": 0.9,
   "research": "The contract identifies Ursula née von Rosenberg by her deceased husband Hans Wolf von Lentersheim zu Altenmuhr. data/books/ai_2026.json lists Ursula, wife of Hans Wolf von Lentersheim, in the Franken family; the spouse and date distinguish her from other women of the same name. This is the same settlement described in 1582-08-23_1.json.",
   "entries": [
@@ -19,10 +16,19 @@
   ],
   "mention": [
     {
-      "place": "rosenberg-town"
+      "person": "Georg Erkinger von Lentersheim"
+    },
+    {
+      "person": "Hans Wolf von Lentersheim"
     },
     {
       "place": "uffenheim"
+    },
+    {
+      "person": "Ursula von Rosenberg",
+      "personTitle": [
+        "von Lentersheim"
+      ]
     },
     {
       "person": "Wolf Christoph Brandenburg"

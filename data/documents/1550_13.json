@@ -1,7 +1,6 @@
 {
   "date": "1550",
   "label": "Franken",
-  "research": "The catalogue identifies these exhibits by year but groups multiple letters without individual dates or boundaries. Several English catalogue translations are incomplete and use Hans Karius where the German reads Hans Eucharius.",
   "entries": [
     {
       "source": "BayHStA, Reichskammergericht 5453",
@@ -38,6 +37,29 @@
       ],
       "german": "Schreiben von Lorenz von Rosenberg an Bischof Melchior von Würzburg 1550",
       "english": "letters from Lorenz von Rosenberg to Bishop Melchior of Würzburg in 1550"
+    }
+  ],
+  "mention": [
+    {
+      "person": "Bischof Melchior",
+      "personTitle": [
+        "Bischof zu Würzburg"
+      ]
+    },
+    {
+      "person": "Joachim von Niedeck"
+    },
+    {
+      "person": "Lorenz von Rosenberg"
+    },
+    {
+      "person": "Wolf Jakob von Schwarzenberg",
+      "personTitle": [
+        "Graf von Schwarzenberg"
+      ]
+    },
+    {
+      "place": "wurzburg"
     }
   ]
 }
