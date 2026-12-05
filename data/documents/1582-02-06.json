@@ -1,6 +1,11 @@
 {
   "date": "1582-02-06",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.99,
+  "research": "The abstract names Wilhelm von Rosenberg as supreme burgrave of Bohemia. A contemporary 1581 account independently identifies Wilhelm as ruling lord of the house of Rosenberg and Oberstburggraf at Prague: https://www.rbmonline.cz/portal/book/944?lpage=582. The specific office and date identify the Bohemian Rožmberk house.",
   "entries": [
     {
       "source": "StABa, Hochstift Bamberg, Archiv",

@@ -1,0 +1,43 @@
+{
+  "date": "1561",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.97,
+  "research": "The archive describes Bishop Friedrich’s mediation of a 1561 tithe dispute between Zaisolf von Rosenberg and Ludwig Kasimir von Hohenlohe-Neuenstein at Wieset and Münster. The same named adversaries and specific tithe sites appear in 1556_4.json, which explicitly identifies Zaisolf zu Haltenbergstetten, a Franconian seat (data/books/ai_2026.json). This is a match of a particular dispute, not merely a shared regional name.",
+  "entries": [
+    {
+      "source": "Hohenlohe-Zentralarchiv Neuenstein Ni 10 Bd 48",
+      "url": "https://www.landesarchiv-bw.de/plink/?f=3-97929",
+      "german": "Differenzen zwischen Rosenberg bzw. Hatzfeldt und Hohenlohe.\n\nLaufzeit: 1535, 1665-1570, 1589-1652\n\nEnthält: 1. Fol. 1-49 Vermittlung des Bischofs Friedrich von Würzburg in Streitigkeiten zwischen Graf Ludwig Kasimir von Hohenlohe-Neuenstein und Zaisolf von Rosenberg wegen der Zehnten auf den Markungen Wieset und Münster; Einfall des Grafen Ludwig Kasimir in Rinderfeld und Streichental und Wegführung von 40 Wagen Getreide, 1561",
+      "english": "Disputes between Rosenberg or Hatzfeldt and Hohenlohe.\n\nTerm: 1535, 1665–1570, 1589–1652.\n\nContents: 1. mediation by Bishop Friedrich of Würzburg in disputes between Count Ludwig Casimir von Hohenlohe-Neuenstein and Zaisolph von Rosenberg over tithes in the Wieset and Münster districts; Count Ludwig Kasimir’s incursion into Rinderfeld and Streichental and removal of 40 wagonloads of grain, 1561"
+    }
+  ],
+  "mention": [
+    {
+      "person": "Bischof Friedrich",
+      "personTitle": [
+        "Bischof zu Würzburg"
+      ]
+    },
+    {
+      "place": "hohenlohe"
+    },
+    {
+      "person": "Ludwig Casimir von Hohenlohe",
+      "personTitle": [
+        "Graf von Hohenlohe"
+      ]
+    },
+    {
+      "place": "rinderfeld"
+    },
+    {
+      "place": "rosenberg-town"
+    },
+    {
+      "person": "Zaisolph von Rosenberg"
+    }
+  ]
+}

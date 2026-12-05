@@ -1,0 +1,31 @@
+{
+  "date": "1565-10-05",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.94,
+  "research": "The abstract identifies Albrecht von Rosenberg alongside Albrecht von Adelsheim and Konz Geyer handing over the Odenwald chest at Mergentheim. This is the chest involved in the correspondence with Odenwald captain Albrecht on 8 September 1565 (1565-09-08.json and 1565-09-08_1.json). Neumaier discusses the same three men and chest, though dates the castle handover October 1566 rather than the abstract’s 1565, so the date conflict should be checked (https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/24829/file/BLB_Neumaier_Odenwald_Reichsritterschaft.PDF#page=145).",
+  "entries": [
+    {
+      "source": "Staatsarchiv Ludwigsburg JL 425 Bd 7 Qu. 68",
+      "url": "https://www.landesarchiv-bw.de/plink/?f=2-754305",
+      "german": "Vermerk des Kanzlers Dr. Thomas [Mayerhöfer]: Übergabe der Truhe mit Geld und Urkunden des Kantons Odenwald im Schloß Mgh an Johann von Hördt, Kt-Amtsverweser zu Mgh, durch Albrecht von Rosenberg, Albrecht von Adelsheim, Amtmann zu Krautheim, und Konz Geyer, 1565 Okt. 5\n\nLaufzeit: 1543-1566",
+      "english": "note by Dr Thomas [Mayerhöfer], Kanzler: delivery of the canton’s chest containing money and documents in Mgh Castle to Johann von Hördt, acting Komtur of the Mgh commandery, by Albrecht von Rosenberg, Albrecht von Adelsheim, Amtmann zu Krautheim, and Konz Geyer, 5 October 1565\n\nPeriod: 1543–1566"
+    }
+  ],
+  "mention": [
+    {
+      "person": "Albrecht von Adelsheim",
+      "personTitle": [
+        "Amtmann zu Krautheim"
+      ]
+    },
+    {
+      "person": "Albrecht von Rosenberg"
+    },
+    {
+      "person": "Kunz Geyer"
+    }
+  ]
+}

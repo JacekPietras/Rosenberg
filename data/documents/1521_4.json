@@ -1,0 +1,46 @@
+{
+  "date": "1521",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.93,
+  "research": "The archival abstract concerns the marriage portion of Veronika née Wolffskeel and names Christoph von Rosenberg. Biedermann, data/books/bidermann_1751.json, identifies Christoph von Rosenberg zu Haltenbergstetten and his wife Veronica Wolffskeel von Reichenberg, a distinctive matching couple. The Haltenbergstetten branch belongs to the Franconian Rosenbergs (https://waldmannshofen.de/geschichtlicher_ueberblick.htm). Friedrich is a participant but the abstract does not establish his identity independently.",
+  "entries": [
+    {
+      "source": "StAWü, Archiv der Grafen Wolffskeel zu Reichenberg Bände 6",
+      "url": [
+        "https://www.gda.bayern.de/gvl/document/e5d374d2-6d4e-4270-ad1f-9cbab3bf228a",
+        "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++95c106c5-0711-4045-86b2-8db496057edf&parent_id="
+      ],
+      "german": "Kopialbuch, gefertigt durch die Notare Georg Schleenrieth und Gabriel Gallenmeyer.\n\nEnthält: Seite 100: Vertrag des Friedrich v. Rosenberg, Fritz v. Zobel, Adam v. Thüngen, Georg Fuchs zu Schweinshaupten, Landart v. Königsberg (für Christoph v. Rosenberg), und Adam Schenk v. Schenkenstein, Hans Zolner, Hans v. Seckendorf (für Weiprecht von Wolffskeel) über Heiratsgut der Veronika v. Rosenberg, geb. von Wolffskeel 1521.",
+      "english": "Copybook compiled by the notaries Georg Schleenrieth and Gabriel Gallenmeyer.\n\nContents: p. 100: Agreement by Friedrich von Rosenberg, Fritz von Zobel, Adam von Thüngen, Georg Fuchs zu Schweinshaupten, Landart von Königsberg (for Christoph von Rosenberg), Adam Schenk von Schenkenstein, Hans Zolner, and Hans von Seckendorf (for Wiprecht von Wolffskeel) concerning the marriage portion of Veronika von Rosenberg née von Wolffskeel, 1521."
+    }
+  ],
+  "mention": [
+    {
+      "person": "Adam Schenk"
+    },
+    {
+      "person": "Adam von Thüngen"
+    },
+    {
+      "person": "Christoph von Rosenberg"
+    },
+    {
+      "person": "Friedrich von Rosenberg"
+    },
+    {
+      "person": "Hans von Seckendorf"
+    },
+    {
+      "person": "Veronika von Wolffskeel",
+      "personTitle": [
+        "von Rosenberg"
+      ]
+    },
+    {
+      "person": "Wiprecht von Wolffskeel"
+    }
+  ]
+}

@@ -1,6 +1,11 @@
 {
   "date": "1581",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.96,
+  "research": "The witness file identifies the heirs of Zaisolf and their guardians von Vellberg, von Steinau called Steinrück, and Geyer von Giebelstadt. The same distinctive guardian group is named in 1582_10.json for the minor sons of Zaisolf, Albrecht Christoph and Georg Siegmund, whose inheritance there includes Unterschüpf and Boxberg rights. This combination supports the Franken family; the Dunzendorf hunting dispute alone would not.",
   "entries": [
     {
       "source": "StAWü, Würzburger Archivalien 2798",

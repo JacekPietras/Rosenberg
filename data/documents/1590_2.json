@@ -1,6 +1,11 @@
 {
   "date": "1590",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.89,
+  "research": "The file describes the acquisition, administration and sale of the Rosenbach estates at Lindheim and a Rosenbach–Carben dispute over property there. The 1517 imperial records name Konrad von Rosenbach among Lindheim co-heirs (https://www.reichstagsakten.de/text.php?id=rta1513dok775), while 1618_7.json names three von Rosenbach brothers with Lindheim rights, including the Würzburg official Johann Hartmann. This distinctive shared estate and later holders support the Rosenbach family of Breuberg/Franconia; the file abstract itself does not name the litigating family members.",
   "entries": [
     {
       "source": "HStAD, F 23 A, 700/30",

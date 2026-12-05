@@ -1,6 +1,11 @@
 {
   "date": "1583-1795",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.95,
+  "research": "Although the long Hutten inheritance dispute is the principal case, its listed exhibit Q 84 is the 1508 marriage contract between Zaisolf von Rosenberg zu Haltenbergstetten and Ursula von Hutten. The named Rosenberg seat connects this actual family transaction to the Franken house; see the Haltenbergstetten fiefs and kin in 1582_2.json. The contract, not simply Hutten’s regional presence, supplies the relevance.",
   "entries": [
     {
       "source": "BayHStA, Reichskammergericht 2056/I-V",

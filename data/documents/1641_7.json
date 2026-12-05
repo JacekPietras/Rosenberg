@@ -1,0 +1,24 @@
+{
+  "date": "1641",
+  "label": "to review",
+  "research": "The archival inventory concerns records of the Schüpfergrund, including Hans von Rosenberg’s 1543 case over the Kupprichhausen chapel, a 1560 report to Albrecht von Rosenberg, and the Rosenberg hereditary property at Unterschüpf. The contemporary estate complex is documented as Franconian in data/books/ai_2026.json; 1561-02-27.json records Albrecht zu Boxberg acquiring rights at Kupprichhausen. The collection includes later separate Hatzfeld matters; no claim is made that each item concerns a Rosenberg personally.",
+  "entries": [
+    {
+      "source": "StAWü, Mainzer Regierungsarchiv Ritterschaft 572/2117",
+      "url": [
+        "https://www.gda.bayern.de/gvl/document/86d82f3d-77f2-40a0-895a-f432c2d4ff31",
+        "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++07C51DBD-B804-440A-9EDE-2C03550D65A5&parent_id="
+      ],
+      "german": "Verschiedene Originale und Abschriften, den Schüpfergrund betreffend (beglaubigt 1795). (38 Bl.).\n\nEnthält: 5. Supplikation der Gemeinde Unterschüpf bei Graf Hermann v. Hatzfeld (1641) wegen des Verkaufs der Rosenberg'schen Erbgüter",
+      "english": "Various original documents and copies concerning the Schüpfergrund (authenticated in 1795). (38 folios).\n\nContents: 5. petition from the community of Unterschüpf to Count Hermann von Hatzfeld (1641) concerning the sale of the Rosenberg inherited estates"
+    }
+  ],
+  "mention": [
+    {
+      "place": "rosenberg-town"
+    },
+    {
+      "place": "unterschuepf"
+    }
+  ]
+}

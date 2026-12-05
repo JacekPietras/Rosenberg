@@ -10,17 +10,29 @@
       ],
       "german": "Fehde des Jörg von Rosenberg gegen Asmus Graf von Wertheim (Wiedergabe der Korrespondenz im Druck, um 1502).",
       "english": "Feud of Georg von Rosenberg against Asmus von Wertheim, Graf (reproduction of the correspondence in print, circa 1502)."
+    },
+    {
+      "source": "Staatsarchiv Wertheim G-Rep. 19 Nr. 3",
+      "url": "https://www.landesarchiv-bw.de/plink/?f=7-9387",
+      "german": "Klagen vor dem würzburgischen Landgericht und Auseinandersetzungen um das würzburgische Landgericht\n\nLaufzeit: 1425-1522\n\nEnthält: Enthält: Unterlagen zu verschiedenen Klagen vor dem würzburgischen Landgericht u.a.: Graf Asmus (Erasmus) von Wertheim gegen Graf Georg von Rosenberg, mit gedruckter Korrespondenz (1501-1502)",
+      "english": "Complaints before the Würzburg territorial court and disputes concerning the Würzburg territorial court.\n\nDate: 1425–1522.\n\nContents: documents concerning various complaints before the Würzburg territorial court, including Count Asmus von Wertheim against Count Georg von Rosenberg, with printed correspondence (1501–1502)"
     }
   ],
   "mention": [
     {
       "person": "Erasmus von Wertheim",
       "personTitle": [
-        "Graf"
+        "Graf von Wertheim"
       ]
     },
     {
-      "person": "Georg von Rosenberg"
+      "person": "Georg von Rosenberg",
+      "personTitle": [
+        "Graf von Rosenberg"
+      ]
+    },
+    {
+      "place": "wurzburg"
     }
   ]
 }

@@ -1,6 +1,11 @@
 {
   "date": "1608-10-26",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.94,
+  "research": "The German archive abstract identifies Johann Dietrich von Rosenbach as a newly elected Burgmann of Friedberg; the English incorrectly renders Rosenberg. Germania Sacra identifies Johann Dietrich von Rosenbach (1581–1656) specifically as Friedberg Burgmann and Mainz official (https://personendatenbank.germania-sacra.de/index/gsn/068-01183-001); his biography identifies him as father of Bishop Johann Hartmann (https://de.wikipedia.org/wiki/Johann_Dietrich_von_Rosenbach), a Breuberg family member in data/books/ai_2026.json.",
   "entries": [
     {
       "source": "HStAD, B 5, 333",

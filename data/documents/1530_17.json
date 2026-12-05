@@ -1,0 +1,36 @@
+{
+  "date": "1530",
+  "label": "to review",
+  "research": "The imperial-court inventory includes the 1530 sale of Jettenhofen Castle by brothers Konrad and Philipp von Rosenberg to the Hürnheim brothers, together with the Rosenberg rent book. 1530_5.json independently names the same brothers and buyers in the associated Oberried/Uttenhofen fiefs; 1491_4.json names Hieronymus von Rosenberg’s Jettenhofen and Burggriesbach revenues. The Jettenhofen history identifies the 1530 sellers as sons of Leonhard and heirs of Hieronymus (https://de.wikipedia.org/wiki/Schloss_Jettenhofen); data/books/ai_2026.json identifies the brothers Leonhard and Hieronymus with the Franconian Uttenhofen line. The specific sale and estate support Franken, even though the later lawsuit itself concerns Hürnheim taxation.",
+  "entries": [
+    {
+      "source": "BayHStA, Reichskammergericht 6728",
+      "url": [
+        "https://www.gda.bayern.de/gvl/document/a3b2be39-44a1-4fbb-a202-fa28968d883f",
+        "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++00C221D0-CB98-4DFF-94A3-0FF64167524C&parent_id="
+      ],
+      "german": "Beilagen zu - fehlender - kl. Supplik (Q A): Lehenbriefe des Markgrafen Georg von Brandenburg-Ansbach und Brandenburg-Kulmbach, Herzog Wilhelms V. von Bayern und Bischof Gabriels von Eichstätt für die Brüder Johann Sebastian, Doktor der Rechte, Walter, Rudolf, Hieronymus und Bero von Hürnheim u.a. über die Dörfer Burggriesbach und Schmellnricht, vier Höfe und zwei Sölden zu Obernricht, das Schloß Jettenhofen 1530 (Lit. A, C, D); Salbuch der Brüder Rosenberg 1530 (Lit. F)",
+      "english": "Enclosures to the missing plaintiff’s petition include: (A, C, D) 1530 fief charters from Markgraf Georg von Brandenburg-Ansbach und Brandenburg-Kulmbach, Herzog Wilhelm V von Bayern, and Bischof Gabriel von Eichstätt to the brothers Johann Sebastian, doctor of laws, Walter, Rudolf, Hieronymus, and Bero von Hürnheim, concerning Burggriesbach and Schmellnricht, four farms and two smallholdings at Obernricht, and Jettenhofen Castle; (F) the Rosenberg brothers’ rent book of 1530"
+    }
+  ],
+  "mention": [
+    {
+      "place": "brandenburg"
+    },
+    {
+      "person": "Georg",
+      "personTitle": [
+        "Marggraf von Brandenburg"
+      ]
+    },
+    {
+      "place": "hürnheim"
+    },
+    {
+      "place": "rosenberg-town"
+    },
+    {
+      "place": "uttenhofen"
+    }
+  ]
+}

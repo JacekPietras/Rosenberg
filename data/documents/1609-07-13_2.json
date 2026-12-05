@@ -1,6 +1,8 @@
 {
   "date": "1609-07-13",
-  "label": "to review",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.98,
+  "research": "The archive identifies Georg Sigmund von Rosenberg zu Haldenbergstetten as guardian of the late Gottfried von Seckendorff’s son in the Virnsberg–Obernzenn hunting and tithe settlement. 1605-01-07.json names the same guardian and ward family; 1586-08-08.json establishes the Franconian Haltenbergstetten fief.",
   "entries": [
     {
       "source": "StAN, Ritterorden, Urkunden 5975",

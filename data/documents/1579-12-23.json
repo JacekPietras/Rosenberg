@@ -1,0 +1,39 @@
+{
+  "date": "1579-12-23",
+  "label": [
+    "Franken",
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.96,
+  "research": "The abstract names deceased Hans Eucharius von Rosenberg and a 1579 feudal inheritance dispute with Wolffskeel. Neumaier identifies Hans Cargus, also Carius and Eucharius, von Rosenberg zu Rosenberg (https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/13009/file/BLB_Neumaier_Bauland.pdf#page=54); the uncommon name, date and associated Rosenberg estate link this to the Franconian line. 1579_13.json describes a related judgment.",
+  "entries": [
+    {
+      "source": "Staatsarchiv Wertheim R-Lit. A Nr. 246",
+      "url": "https://www.landesarchiv-bw.de/plink/?f=7-42503",
+      "german": "Abschriften verschiedener Urkunden:12) Urteilsbrief des würzburgischen Lehnrichters i.S. derer von Rosenberg als Lehenserben gegen die von Wolfskeel als Eigentumserben des Hans Eucharius von Rosenberg die Ausscheidung des Lehens vom Eigentum betr., 23. Dezember 1579",
+      "english": "Copies of various documents:\n12) Judgment letter of the Würzburg feudal judge on behalf of the von Rosenberg family as heirs to fiefs against the von Wolfskeel family as heirs to ownership of Hans Karius von Rosenberg, concerning the separation of the fief from the ownership, December 23, 1579"
+    }
+  ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "as heirs to fiefs litigated the separation of fiefs from allodial property against the von Wolfskeel family, heirs to Hans Eucharius von Rosenberg’s allodial property."
+    }
+  ],
+  "mention": [
+    {
+      "person": "Hans Karius von Rosenberg"
+    },
+    {
+      "place": "rosenberg-town"
+    },
+    {
+      "place": "wolffskeel"
+    },
+    {
+      "place": "wurzburg"
+    }
+  ]
+}

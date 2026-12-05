@@ -1,6 +1,11 @@
 {
   "date": "1610-04-12",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "research": "The charter names Brigitta née Rosenberg and husband Hans Joachim von Seckendorff zu Jochsberg. 1609_8.json identifies the same couple and records her prior widowhood; 1628_9.json explicitly names Hans Joachim zu Jochsberg as brother-in-law of Albrecht Christoph von und zu Rosenberg. The husband and kinship support Franken, with some uncertainty about the exact legal path of the brother-in-law relationship.",
+  "confidence": 0.89,
   "entries": [
     {
       "source": "StAN, Adelsarchiv Seckendorff, Unternzenn, Urkunden",

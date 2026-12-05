@@ -1,6 +1,11 @@
 {
   "date": "1487-10-25",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Mainz"
+  ],
+  "confidence": 0.97,
+  "research": "The charter identifies Anne Rosenberger as widow of Henchin zum Jungen and grants her the rent for life. The same named widow and husband appear in 1479-08-27.json; data/books/ai_2026.json identifies Anna Rosenberg, wife of Henne zum Jungen, with the Mainz patrician family. The spouse provides the distinguishing connection, not Mainz location alone.",
   "entries": [
     {
       "source": "ISG FFM, S1-1004-06, 19",

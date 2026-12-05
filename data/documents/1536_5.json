@@ -2,28 +2,16 @@
   "date": "1536",
   "label": [
     "to review",
-    "Proposed: Franken",
-    "Split"
+    "Proposed: Franken"
   ],
-  "confidence": 0.85,
-  "research": "The archival inventory describes a 1560 dispute between Zaisolf von Rosenberg and the Teutonic Order over dues at Reckertsfelden; it also contains later separate Hohenlohe and Hatzfeld cases. 1594_5.json records Georg Siegmund von Rosenberg and the Order complaining about common rights at Reckertsfelden against Hohenlohe subjects; the project family account identifies Georg Siegmund with Haltenbergstetten. This specific later rights dispute suggests continuity, although its connection to the 1560 case is not explicit. 1541_1.json names a younger Zeisolf among kin of the Haltenbergstetten family, but does not establish that he is the 1560 litigant. A regional family account lists an earlier Rosenberg tithe at Reckertsfelden but says the possessions passed to Hohenlohe around 1440, so that earlier holding alone cannot prove continuity (https://www.pro-region.de/de/proregion/dieregion/sehenswuerdigkeiten/Adel_Rosenberg.php). The attribution remains inferential.",
+  "confidence": 0.97,
+  "research": "Direct evidence: the abstract names Ritter Hans Thomas von Rosenberg as owner of Boxberg castle (Lkr. Tauberbischofsheim), destroyed in 1523 by Truchsess Georg III on orders of the Swabian League, followed by Hans Thomas's retaliatory abduction of the Truchsess's son. Boxberg is the core estate of the Franken family (ai_2026.json: Boxberg [1381-1561]; Hans Thomas von Rosenberg zu Boxberg [1517-1537]). Related records: 1523_1.json and 1523_2.json (Hans Thoma's feud with the Swabian League), 1523-01-14.json, 1536_15.json (same Boxberg destruction and feud, JL 425), and many Franken-labelled Hans Thomas documents (1528-05-02.json etc.). External: https://de.wikipedia.org/wiki/Boxberg_(Baden) (Boxberg destroyed 1523 by the Swabian League; Rosenberg owners). Caspar Schenk is a correspondent in 1536, not the family concerned. No competing family; confidence 0.97. The inventory groups correspondence by correspondent and year without identifying individual letters.",
   "entries": [
     {
-      "source": "Hohenlohe-Zentralarchiv Neuenstein Ni 5 Bü 489",
-      "url": "https://www.landesarchiv-bw.de/plink/?f=3-75377",
-      "german": "Differenzen mit dem Deutschen Orden und Hohenlohe-Weikersheim wegen des öden Weilers Reckertsfelden.\n\nLaufzeit: 1536,1560,1671,1692-1743,1759\n\nEnthält: Enthält: 1. Differenzen zwischen Zaisolf von Rosenberg und dem Deutschen Orden wegen Gefällverweigerung rosenbergischer Untertanen auf Deutschordensgütern zu Reckertsfelden, 1560;\n2. Streitigkeiten zwischen Hohenlohe-Weikersheim und Hatzfeldt wegen der Schatzung auf der Markung Reckertsfelden, 1654, 1671, 1696, 1704-1706, 1723-1739;\n3. Differenzen zwischen Hatzfeldt und Hohenlohe-Weikersheim wegen Reckertsfelden, 1692, 1706, 1717-1726, 1740;\n4. Differenzen zwischen Hatzfeldt und Hohenlohe-Weikersheim u.a. wegen des Wiederaufbau des öden Weilers Reckertsfelden, der Jagensgerechtsame und Straftaten hohenlohe-weikersheimischer Untertanen auf hatzfeldtischem Territorium (Conferenz-Acta), 1706-1722, 1735-1736;\n5. Differenzen zwischen dem Deutschen Orden und Hohenlohe-Weikersheim wegen der Schatzung von Deutschordens-Erblehengütern hatzfeldtischer Untertanen zu Staigerbach auf der Markung Reckertsfelden durch Hohenlohe-Weikersheim (nach Haltenbergstetten übersandte Abschriften von Akten aus der Registratur des Deutschen Ordens), (1536, 1699, 1716, 1740) 1741-1743;\n6. Gesuch des Amtmanns Johann Ludwig Krauß zu Weikersheim um Bezahlung ausstehender Steuern von hatzfeldtischen Untertanen (Reckertsfelder Schatzung), 1759.\n\nUmfang: 1 Fasz.",
-      "english": "Disputes with the Teutonic Order and Hohenlohe-Weikersheim concerning the deserted hamlet of Reckertsfelden.\n\nTerm: 1536, 1560, 1671, 1692–1743, 1759.\n\nContents: 1. disputes between Zaisolph von Rosenberg and the Teutonic Order over Rosenberg subjects’ refusal to pay dues on Teutonic Order properties at Reckertsfelden, 1560; 2. disputes between Hohenlohe-Weikersheim and Hatzfeldt over the tax assessment in the Reckertsfelden district, 1654, 1671, 1696, 1704–1706, 1723–1739; 3. disputes between Hatzfeldt and Hohenlohe-Weikersheim concerning Reckertsfelden, 1692, 1706, 1717–1726, 1740; 4. disputes between Hatzfeldt and Hohenlohe-Weikersheim over, among other matters, rebuilding the deserted hamlet, hunting rights, and crimes by Hohenlohe-Weikersheim subjects in Hatzfeldt territory, 1706–1722, 1735–1736; 5. disputes between the Teutonic Order and Hohenlohe-Weikersheim over assessment of Teutonic Order hereditary fief properties belonging to Hatzfeldt subjects at Staigerbach in the Reckertsfelden district, 1536, 1699, 1716, 1740, 1741–1743; 6. petition by Johann Ludwig Krauß, Amtmann zu Weikersheim for payment of outstanding taxes from Hatzfeldt subjects, 1759.\n\nExtent: 1 file."
-    }
-  ],
-  "mention": [
-    {
-      "place": "hohenlohe"
-    },
-    {
-      "place": "rosenberg-town"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
+      "source": "Staatsarchiv Sigmaringen Dep. 30/1 T 3 Nr. 1918",
+      "url": "https://www.landesarchiv-bw.de/plink/?f=6-26813",
+      "german": "Korrespondenz wegen der Zerstörung des dem Ritter Hans Thomas von Rosenberg gehörenden Schlosses Boxberg Lkr. Tauberbischofsheim durch Truchseß Georg III. auf Befehl des Schwäbischen Bundes und wegen der Entführung des 13jährigen Sohnes Jakob des Truchseß Georg III. durch Hans Thomas von Rosenberg als Vergeltung. Später Festsetzung eines Rechtstags zwischen den Vormündern der Kinder des Truchseß Georg III. und Ritter Hans Thomas von Rosenberg.\n\nLaufzeit: 1523-1536\n\nEnthält: Enthält: Kaspar Schenck und König Ferdinand, 1536",
+      "english": "Correspondence concerning the destruction, by Truchsess Georg III on the orders of the Swabian League, of Boxberg Castle, owned by Hans Thomas von Rosenberg, Ritter, Tauberbischofsheim district, and the abduction, in retaliation, by Hans Thomas von Rosenberg of Truchsess Georg III’s 13-year-old son Jakob. Later arrangement of a court day between the guardians of Truchsess Georg III’s children and Hans Thomas von Rosenberg, Ritter.\n\nDate range: 1523–1536\n\nContains: Kaspar Schenck and King Ferdinand, 1536"
     }
   ]
 }

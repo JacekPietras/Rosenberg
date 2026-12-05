@@ -1,0 +1,32 @@
+{
+  "date": "1594",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "research": "The inventory records Konrad von Rosenberg’s 1594 purchase of one-third of the Buch am Ahorn tithe. 1594-02-22_1.json describes the same one-third sale by Christoph Rüdt; 1595-12-20.json identifies the buyer in that transaction as Konrad zu Gnötzheim und Schüpf. The same specific tithe and buyer, with the two seats, support Franken.",
+  "confidence": 0.97,
+  "entries": [
+    {
+      "source": "Hohenlohe-Zentralarchiv Neuenstein Ni 10 Bd 5",
+      "url": "https://www.landesarchiv-bw.de/plink/?f=3-97881",
+      "german": "Eigentumsgüter der Herren von Rosenberg und ihrer Erben.\n\nLaufzeit: 1532,1577-1582,1594-1602,1629-1641\n\nEnthält: Enthält: 7. Fol.59 Kauf eines Drittels vom Zehnten zu Buch am Ahorn durch Konrad von Rosenberg (Abschr), 1594",
+      "english": "Property holdings of the Lords von Rosenberg and their heirs.\n\nTime span: 1532, 1577-1582, 1594-1602, 1629-1641\n\nContents: Contains: 7. Fol.59 Purchase of one third of the tithe at Buch am Ahorn by Konrad von Rosenberg (copy), 1594"
+    }
+  ],
+  "facts": [
+    {
+      "person": "Konrad von Rosenberg",
+      "type": "generic",
+      "content": "purchased one third of the tithe at Buch am Ahorn."
+    }
+  ],
+  "mention": [
+    {
+      "place": "buch"
+    },
+    {
+      "place": "rosenberg-town"
+    }
+  ]
+}

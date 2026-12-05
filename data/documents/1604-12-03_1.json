@@ -1,6 +1,8 @@
 {
   "date": "1604-12-03",
-  "label": "to review",
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.94,
+  "research": "The Mainz archive grants an Orb castle fief to Adam Hektor, Hans Konrad and Hans Dietrich, sons of late Dietrich von Rosenbach. 1602-07-10.json names the same brothers and the Orb fief, with 16 gulden and 8 turnos rather than the 18 turnos in this abstract; the small discrepancy requires checking the deed, but the participants and fief series match. The same trio and father receive Berstadt fiefs in 1604-11-08_1.json and 1634-02-27_2.json. Johann Dietrich’s parentage as son of Dietz and Walburga von Karsbach and his Lindheim status are documented at https://de.wikipedia.org/wiki/Johann_Dietrich_von_Rosenbach. The English calls them Rosenberg; original fields retained.",
   "entries": [
     {
       "source": "HStAD, B 8, 8/55",

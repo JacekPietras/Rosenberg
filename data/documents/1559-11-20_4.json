@@ -1,0 +1,60 @@
+{
+  "date": "1559-11-20",
+  "label": [
+    "Franken",
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.97,
+  "research": "The archival abstract names Albrecht, Philipp, Jacob and Hans Carius von Rosenberg in an agreement over sheep drives at Hohenstadt, Rosenberg and Hirschlanden. The cluster of named parties and Rosenberg/Hirschlanden estate lands accords with the Franconian family holdings in data/books/ai_2026.json. The record’s separate facts appear to interpret Karius as part of all four names, while the German does not clearly do so; no facts are changed here.",
+  "entries": [
+    {
+      "source": "Staatsarchiv Wertheim R-Lit. A Nr. 246",
+      "url": "https://www.landesarchiv-bw.de/plink/?f=7-42503",
+      "german": "Abschriften verschiedener Urkunden:7) Vertrag zwischen Albrecht, Philipp, Jacob und Hanns Carius von Rosenberg wegen des Schaftriebs zu Hohenstadt, Rosenberg und Hirschlanden, 20. November 1559",
+      "english": "Copies of various documents:\n7) Agreement between Albrecht, Philipp, Jacob and Hans Karius von Rosenberg concerning the sheep drive at Hohenstadt, Rosenberg and Hirschlanden, November 20, 1559"
+    }
+  ],
+  "facts": [
+    {
+      "person": "Albrecht Karius von Rosenberg",
+      "type": "generic",
+      "content": "was party to an agreement concerning sheep driving at Hohenstadt, Rosenberg, and Hirschlanden."
+    },
+    {
+      "person": "Philipp Karius von Rosenberg",
+      "type": "generic",
+      "content": "was party to an agreement concerning sheep driving at Hohenstadt, Rosenberg, and Hirschlanden."
+    },
+    {
+      "person": "Jakob Karius von Rosenberg",
+      "type": "generic",
+      "content": "was party to an agreement concerning sheep driving at Hohenstadt, Rosenberg, and Hirschlanden."
+    },
+    {
+      "person": "Hans Karius von Rosenberg",
+      "type": "generic",
+      "content": "was party to an agreement concerning sheep driving at Hohenstadt, Rosenberg, and Hirschlanden."
+    }
+  ],
+  "mention": [
+    {
+      "person": "Albrecht von Rosenberg"
+    },
+    {
+      "place": "hirschlanden"
+    },
+    {
+      "place": "hohenstadt"
+    },
+    {
+      "person": "Jakob von Rosenberg"
+    },
+    {
+      "person": "Philipp von Rosenberg"
+    },
+    {
+      "place": "rosenberg-town"
+    }
+  ]
+}

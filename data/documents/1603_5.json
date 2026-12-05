@@ -1,0 +1,28 @@
+{
+  "date": "1603",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.91,
+  "research": "The collected contracts include a 1603 settlement by Georg Sigmund von Rosenberg with Rothenburg and other agreements concerning Münster. The 1603-02-22.json bond names Georg Sigmund zu Haltenbergstetten, Gnötzheim and Schüpf; 1582_2.json ties the Haltenbergstetten holder to named Franken kin. Matching name, year and nearby Münster estate support this attribution, though the inventory itself omits his seat.",
+  "entries": [
+    {
+      "source": "Hohenlohe-Zentralarchiv Neuenstein Ni 10 Bd 47",
+      "url": "https://www.landesarchiv-bw.de/plink/?f=3-97928",
+      "german": "Verträge der Herren von Rosenberg und der Grafen von Hatzfeldt mit benachbarten Herrschaften, u.a. wegen des gemeinschaftlichen Orts Münster; Fol.1-258 mit Inhaltsverzeichnis;\n\nLaufzeit: 1503,1553-1640\n\nEnthält: Darin: 3. Fol. 220-227 Vergleich zwischen Georg Sigmund von Rosenberg und der Stadt Rothenburg (Ausf.), 1603",
+      "english": "Agreements between the Lords von Rosenberg and the Counts von Hatzfeldt with neighboring lordships, including concerning the jointly held village of Münster; folios 1–258, with an index.\n\nDate range: 1503, 1553–1640.\n\nContents: Included: (3) fols. 220–227, settlement between Georg Siegmund von Rosenberg and the city of Rothenburg (original), 1603"
+    }
+  ],
+  "mention": [
+    {
+      "person": "Georg Siegmund von Rosenberg"
+    },
+    {
+      "place": "rosenberg-town"
+    },
+    {
+      "place": "rothenburg"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "date": "1595-09-01",
+  "label": [
+    "Franken",
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.97,
+  "research": "The Wertheim archive’s copied 1595 receipt records Rosenberg heirs selling allodial property at Rosenberg to Albrecht Christoph von Rosenberg. 1586_4.json names the same unusually named Albrecht among brothers transferring their rights at Haltenbergstetten, and data/books/ai_2026.json identifies Albrecht Christoph of the Franconian Waldmannshofen line. The matching family parties and family seat support the assignment.",
+  "entries": [
+    {
+      "source": "Staatsarchiv Wertheim R-Lit. A Nr. 246",
+      "url": "https://www.landesarchiv-bw.de/plink/?f=7-42503",
+      "german": "Abschriften verschiedener Urkunden:15) Quittung der rosenbergischen Eigentumserben an Albrecht Christoph von Rosenberg über 3000 fl für an letzteren verkaufte Eigentumsgüter zu Rosenberg, 1. September 1595",
+      "english": "Copies of various documents:\n15) Receipt of the Rosenberg proprietary heirs to Albrecht Christoph von Rosenberg for 3,000 guilders for proprietary properties at Rosenberg sold to the latter, September 1, 1595"
+    }
+  ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "acknowledged receipt of 3,000 florins from Albrecht Christoph von Rosenberg for allodial property sold to him at Rosenberg."
+    }
+  ],
+  "mention": [
+    {
+      "person": "Albrecht Christoph von Rosenberg"
+    },
+    {
+      "place": "rosenberg-town"
+    }
+  ]
+}

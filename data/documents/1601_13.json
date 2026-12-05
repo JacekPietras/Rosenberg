@@ -1,0 +1,24 @@
+{
+  "date": "1601",
+  "label": "to review",
+  "research": "The archival inventory describes a 1579 settlement with the heirs of Albrecht von Rosenberg concerning Oberschüpf, Unterschüpf, Sachsenflur, Rosenberg and other estates. These are distinctive holdings of the Franken family as documented in data/books/ai_2026.json; the specific Albrecht inheritance and Schüpf complex support the classification. The collection also contains Dienheim matters that do not individually concern Rosenbergs.",
+  "entries": [
+    {
+      "source": "Staatsarchiv Wertheim G-Rep. 102 Nr. 2410",
+      "url": "https://www.landesarchiv-bw.de/plink/?f=7-301555",
+      "german": "Abschriften zu Lehen der von Dienheim\n\nLaufzeit: (1539-1606)\n\nEnthält: Enthält u.a.: Obligation von Albrecht von Berlichingen zu Dörzbach für den Boxberger Keller Valentin Öch über 200 Gulden (1601)",
+      "english": "Copies concerning fiefs of the von Dienheim family\n\nDate: 1539–1606\n\nContains, among other items: obligation of Albrecht von Berlichingen zu Dörzbach to Valentin Öch, cellarer of Boxberg, for 200 guilders (1601)"
+    }
+  ],
+  "mention": [
+    {
+      "person": "Albrecht von Berlichingen"
+    },
+    {
+      "place": "boxberg-town"
+    },
+    {
+      "place": "dienheim"
+    }
+  ]
+}

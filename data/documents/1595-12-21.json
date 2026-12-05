@@ -1,6 +1,11 @@
 {
   "date": "1595-12-21/1595-12-11",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.98,
+  "research": "The Bamberg archival abstract names Georg Sigmund von Rosenberg zu Haltenbergstetten among sureties seeking adjudication of a 1588 loan to Konrad von Grumbach; 1586-08-08.json records the same holder’s Haltenbergstetten enfeoffment. The castle and specific personal name establish the Franconian family. The date field is a reverse interval (1595-12-21/1595-12-11); the catalog and notarial instrument need checking before correcting it.",
   "entries": [
     {
       "source": "StABa, G 35/I 271",

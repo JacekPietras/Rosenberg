@@ -1,6 +1,11 @@
 {
   "date": "1609",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "research": "The receipt identifies Georg Sigmund von Rosenberg zu Haltenbergstetten as borrowing for the Seckendorff guardianship at Ober- and Unterzenn. 1604-11-12.json names Georg Sigmund at the same seat as guardian of the children and widow of Gottfried von Seckendorff; 1603-02-22.json identifies Gottfried as his brother-in-law. These specific seat and guardianship connections support Franken.",
+  "confidence": 0.98,
   "entries": [
     {
       "source": "Staatsarchiv Ludwigsburg B 583 Bü 340",

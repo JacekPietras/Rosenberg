@@ -1,6 +1,11 @@
 {
   "date": "1608-05-19",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.92,
+  "research": "The Fulda counterpart expressly names Johann Konrad and Adam Hektor von Rosenbach for themselves and others. The inserted fief document 1608-05-19_1.json identifies their third brother Johann Dietrich and describes inheritance from Philipp von Karsbach, linking the brothers to the distinctive father and predecessor in 1634-02-27_2.json. Johann Dietrich’s biography identifies his father Dietz and mother Walburga von Karsbach and his son Bishop Johann Hartmann (https://de.wikipedia.org/wiki/Johann_Dietrich_von_Rosenbach). English incorrectly renders Rosenberg.",
   "entries": [
     {
       "source": "HStAM, Urk. 76, 1112",

@@ -1,6 +1,11 @@
 {
   "date": "1591",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.98,
+  "research": "The rent register explicitly belongs to Georg Sigmund von Rosenberg zu Haltenbergstetten and lists Niederstetten and associated places. The 1586-08-08.json enfeoffment directly associates the same person with Haltenbergstetten, a seat of the Franconian family (data/books/ai_2026.json).",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein Ni 5 Bü 409",

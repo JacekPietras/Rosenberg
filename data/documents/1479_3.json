@@ -1,0 +1,35 @@
+{
+  "date": "1479",
+  "label": [
+    "Franken",
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.96,
+  "research": "The agreement concerns the same 1479 dispute between Hans and Konrad over the Bofsheim tavern and Bronnacker sheep rights as 1479-09-18.json, which names them as cousins and identifies other associated estates including Hirschlanden. The earlier settlement in 1478-03-11.json concerns the same named pair’s claims to Schloss Rosenberg. These connected rights and parties support Franken rather than a mere regional attribution.",
+  "entries": [
+    {
+      "source": "Staatsarchiv Wertheim R-Lit. A Nr. 246",
+      "url": "https://www.landesarchiv-bw.de/plink/?f=7-42503",
+      "german": "Abschriften verschiedener Urkunden:6) Vertrag zwischen Hans und Konrad von Rosenberg wegen der Schenke zu Bofsheim und des Schaftriebs zu Bronnacker, 1479",
+      "english": "Copies of various documents:\n6) Agreement between Hans von Rosenberg and Konrad von Rosenberg regarding the tavern at Bofsheim and the sheep drive at Bronnacker, 1479"
+    }
+  ],
+  "facts": [
+    {
+      "person": "Hans von Rosenberg",
+      "type": "generic",
+      "content": "made an agreement with Konrad von Rosenberg concerning the inn at Bofsheim and sheep driving at Bronnacker."
+    },
+    {
+      "person": "Konrad von Rosenberg",
+      "type": "generic",
+      "content": "made an agreement with Hans von Rosenberg concerning the inn at Bofsheim and sheep driving at Bronnacker."
+    }
+  ],
+  "mention": [
+    {
+      "place": "boffsheim"
+    }
+  ]
+}

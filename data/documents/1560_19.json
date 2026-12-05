@@ -1,0 +1,28 @@
+{
+  "date": "1560",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.83,
+  "research": "The Neuenstein inventory describes a 1560 dues dispute between Zaisolf von Rosenberg and the Teutonic Order concerning Rosenberg subjects at Reckertsfelden. The 1419-08-26.json charter records Kunz von Rosenberg zu Röttingen acquiring the Reckertsfelden tithe; this earlier title does not prove continuity, but 1535_17.json describes contemporary Rosenberg–Hohenlohe disputes in Reckersfeld forest, while 1556_4.json identifies Zaisolf zu Haltenbergstetten in the neighboring Hohenlohe disputes. The unusual forename and connected land-dispute context support Franconian attribution, though the abstract does not itself specify Zaisolf’s seat or the precise subjects.",
+  "entries": [
+    {
+      "source": "Hohenlohe-Zentralarchiv Neuenstein Ni 5 Bü 489",
+      "url": "https://www.landesarchiv-bw.de/plink/?f=3-75377",
+      "german": "Differenzen mit dem Deutschen Orden und Hohenlohe-Weikersheim wegen des öden Weilers Reckertsfelden.\n\nLaufzeit: 1536,1560,1671,1692-1743,1759\n\nEnthält: Enthält: 1. Differenzen zwischen Zaisolf von Rosenberg und dem Deutschen Orden wegen Gefällverweigerung rosenbergischer Untertanen auf Deutschordensgütern zu Reckertsfelden, 1560;",
+      "english": "Disputes with the Teutonic Order and Hohenlohe-Weikersheim concerning the deserted hamlet of Reckertsfelden.\n\nTerm: 1536, 1560, 1671, 1692–1743, 1759.\n\nContents: 1. disputes between Zaisolph von Rosenberg and the Teutonic Order over Rosenberg subjects’ refusal to pay dues on Teutonic Order properties at Reckertsfelden, 1560"
+    }
+  ],
+  "mention": [
+    {
+      "place": "hohenlohe"
+    },
+    {
+      "place": "rosenberg-town"
+    },
+    {
+      "person": "Zaisolph von Rosenberg"
+    }
+  ]
+}

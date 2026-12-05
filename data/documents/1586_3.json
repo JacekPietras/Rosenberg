@@ -1,6 +1,11 @@
 {
   "date": "1586-1612",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.98,
+  "research": "The imperial court inventory references a debt dispute involving Konrad von Rosenberg, Hans Sebastian von Bieberehren, Joachim von Seckendorff and Wolf Lochinger as sureties for Hessel von Grumbach. The specifically cross-referenced case 6130 is 1576_13.json, which describes that same surety claim and calls Konrad von Rosenberg zu Waldmannshofen. That distinctive transaction and Franconian seat identify the family; the rest of the present case concerns the Grumbach estate division.",
   "entries": [
     {
       "source": "BayHStA, Reichskammergericht 2500",

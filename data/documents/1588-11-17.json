@@ -1,6 +1,11 @@
 {
   "date": "1588-11-17",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.95,
+  "research": "The archive abstract identifies Balthasar von Rosenberg zu Lauterburg as former Speyer Bistumsvogt and husband of Artila von Ingelheim. The distinctive office and seat match Balthasar, Vogt zu Lauterburg, in data/books/ai_2026.json’s Franconian family account. The 1588 deed concerns inheritance after Artila’s death; it explicitly documents her marriage even though later recipients are her sisters’ descendants.",
   "entries": [
     {
       "source": "Staatsarchiv Sigmaringen FAS DS 27 T 1 U 85",

@@ -1,6 +1,8 @@
 {
   "date": "1605-01-07",
-  "label": "to review",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.98,
+  "research": "The Nuremberg archive explicitly identifies guardian and feoffee Georg Sigmund von Rosenberg zu Haltenbergstetten, alongside Martin Konrad von Eyb and Joachim Christoph von Seckendorff for Gottfried von Seckendorff’s sons. 1586-08-08.json identifies that same individual’s Haltenbergstetten fief, a Franconian seat (data/books/ai_2026.json).",
   "entries": [
     {
       "source": "StAN, Adelsarchiv Seckendorff, Unternzenn, Urkunden 183",

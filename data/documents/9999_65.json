@@ -1,0 +1,31 @@
+{
+  "date": "9999",
+  "label": [
+    "Franken",
+    "to review"
+  ],
+  "research": "The archive abstract leaves this item undated; the former collection date 1445 does not date it.",
+  "entries": [
+    {
+      "source": "Staatsarchiv Wertheim R-Lit. A Nr. 246",
+      "url": "https://www.landesarchiv-bw.de/plink/?f=7-42503",
+      "german": "Abschriften verschiedener Urkunden:10) Kaufbrief über 1/4 an dem großen Zehnt zu Sindolsheim, und die Hälfte des kleinen Zehnten, sodann über die Hälfte an einem Viertel des Zehnten zu Mattelnheim, welche Zehnten Heintz von Seckendorf dem Conrad von Rosenberg verkaufte",
+      "english": "Copies of various documents:\n10) Purchase deed concerning 1/4 of the great tithe at Sindolsheim, and half of the small tithe, then also half of a quarter of the tithe at Mattelnheim, which tithes Heinrich von Seckendorf sold to Konrad von Rosenberg"
+    }
+  ],
+  "facts": [
+    {
+      "person": "Konrad von Rosenberg",
+      "type": "generic",
+      "content": "bought Heinz von Seckendorff’s quarter share of the great tithe, half of the small tithe at Sindolsheim, and half of a quarter share of the tithe at Mattelnheim."
+    }
+  ],
+  "mention": [
+    {
+      "person": "Heinrich von Seckendorf"
+    },
+    {
+      "place": "sindolsheim"
+    }
+  ]
+}

@@ -1,6 +1,11 @@
 {
   "date": "1601-07-05",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.9,
+  "research": "The German archive abstract names brothers Adam Hektor, Johann Konrad and Johann Dietrich von Rosenbach as holders of the Berstadt and Langsdorf fiefs; the English text mistakenly says Rosenberg. The 1634 renewal 1634-02-27_2.json repeats the same three brothers and fiefs, states that their father Dietz obtained them, and names their predecessor Philipp von Carspach. A secondary biography identifies Johann Dietrich as son of Dietz and Walburga von Karsbach and father of Würzburg bishop Johann Hartmann (https://de.wikipedia.org/wiki/Johann_Dietrich_von_Rosenbach); data/books/ai_2026.json places the bishop in the Breuberg house. This distinctive parentage, predecessor and recurring fief support the identification, with allowance for the secondary genealogy. 1601-07-05_2.json and 1601-07-05_3.json describe the same charter.",
   "entries": [
     {
       "source": "HStAM, Urk. 76, 3331",

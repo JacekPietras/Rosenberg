@@ -1,6 +1,11 @@
 {
   "date": "1594-02-22",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.96,
+  "research": "The debt bond names Konrad von Rosenberg zu Gnötzheim as surety. 1582_10.json identifies Konrad zu Gnötzheim as brother of Zaisolf’s sons and an heir to property connected with Unterschüpf and Boxberg. The distinctive seat and contemporary kin provide the family identification; he is a named party to the bond.",
   "entries": [
     {
       "source": "StAN, Herrschaft Sugenheim, Urkunden 353",

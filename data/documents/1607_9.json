@@ -1,0 +1,27 @@
+{
+  "date": "1607",
+  "label": "to review",
+  "research": "The archival inventory describes a 1579 settlement with the heirs of Albrecht von Rosenberg concerning Oberschüpf, Unterschüpf, Sachsenflur, Rosenberg and other estates. These are distinctive holdings of the Franken family as documented in data/books/ai_2026.json; the specific Albrecht inheritance and Schüpf complex support the classification. The collection also contains Dienheim matters that do not individually concern Rosenbergs.",
+  "entries": [
+    {
+      "source": "Staatsarchiv Wertheim G-Rep. 102 Nr. 2410",
+      "url": "https://www.landesarchiv-bw.de/plink/?f=7-301555",
+      "german": "Abschriften zu Lehen der von Dienheim\n\nLaufzeit: (1539-1606)\n\nEnthält: Enthält u.a.: Obligation von Albrecht von Dienheim für den Boxberger Keller Valentin Öch über 240 Gulden auf sein Dorf Angeltürn (1607)",
+      "english": "Copies concerning fiefs of the von Dienheim family\n\nDate: 1539–1606\n\nContains, among other items: obligation of Albrecht von Dienheim to Valentin Öch, cellarer of Boxberg, for 240 guilders secured on his village of Angeltürn (1607)"
+    }
+  ],
+  "mention": [
+    {
+      "person": "Albrecht von Dienheim"
+    },
+    {
+      "place": "boxberg-town"
+    },
+    {
+      "place": "dienheim"
+    },
+    {
+      "place": "wehrkirche-angeltuern"
+    }
+  ]
+}

@@ -1,6 +1,11 @@
 {
   "date": "1586",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.98,
+  "research": "The Würzburg archive records the transfer by brothers Conrad and Albrecht von Rosenberg of their Haltenbergstetten shares to their brother Georg Sigmund, followed by a request for his enfeoffment. 1586-08-08.json records Georg Siegmund receiving Haltenbergstetten castle and market, identifying the Franconian property and family (data/books/ai_2026.json).",
   "entries": [
     {
       "source": "StAWü, Würzburger Archivalien 2799",

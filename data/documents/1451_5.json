@@ -1,0 +1,30 @@
+{
+  "date": "1451",
+  "label": [
+    "Franken",
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.87,
+  "research": "The copy records Erasmus holding a quarter of the Rosenberg fortress and forecourt from the Palatinate. The related settlement 1478-03-11.json names Asmus as mediator over claims to Schloss Rosenberg; the 1425 sale in 1425-02-14.json ties this estate and its Bofsheim and Sindolsheim rights to the Franken house. This is a plausible attribution to that castle and family, though the brief 1451 abstract does not itself specify the castle location or Erasmus’s kin.",
+  "entries": [
+    {
+      "source": "Staatsarchiv Wertheim R-Lit. A Nr. 246",
+      "url": "https://www.landesarchiv-bw.de/plink/?f=7-42503",
+      "german": "Abschriften verschiedener Urkunden:2) Pfalzgräflicher Lehnbrief für Erasmus von Rosenberg über 1/4 an Rosenberg, die Feste und dem Fürhof, 1451",
+      "english": "Copies of various documents:\n2) Palatinate enfeoffment letter for Erasmus von Rosenberg concerning 1/4 at Rosenberg, the fortress and the forecourt, 1451"
+    }
+  ],
+  "facts": [
+    {
+      "person": "Erasmus von Rosenberg",
+      "type": "generic",
+      "content": "received a quarter share of Rosenberg Castle and its forecourt as a Palatinate fief."
+    }
+  ],
+  "mention": [
+    {
+      "place": "rosenberg-town"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "date": "1555-1564",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.98,
+  "research": "The archival inventory explicitly connects Albrecht von Rosenberg’s claim with the seizure and withholding of Boxberg Castle. The Franconian family account in data/books/ai_2026.json describes Albrecht’s Boxberg claims and the castle’s seizure in 1523; this distinctive estate and transaction support the assignment. The catalogue describes the claim for 1555–1564 without identifying the individual documents. The surviving catalogue passage describes the relevant material collectively and does not identify individual documents.",
+  "entries": [
+    {
+      "source": "StAWü, Standbücher 896",
+      "url": [
+        "https://www.gda.bayern.de/gvl/document/3edd3a2e-2311-4bc3-91f2-c47a1ce8c765",
+        "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++C954C05D-0D57-4445-B47B-A00C71130680&parent_id="
+      ],
+      "german": "Die drei sog. Bundsbücher enthaltend Abschriften bzw. Konzepte (L. Fries) und Originale der Korrespondenzen, Instruktionen, Verhandlungen, Protokolle, Abschiede (teilweise gedruckt) betr. den Beitritt des Hochstifts Würzburg zum Schwäbischen Bund und die Anteilnahme an den Bundesverhandlungen\n\nEnthält-/Darin-Vermerke: 1555 - 1564: Forderung des Ritters Albrecht v. Rosenberg bzw. der fränkischen Reichsritterschaft wider die Stände der ehemaligen 11jährigen Einigung wegen Einnahme und Vorenthaltung des Hauses Boxberg",
+      "english": "The three so-called Bund books contain copies and drafts (L. Fries) and originals of correspondence, instructions, negotiations, minutes and resolutions (some printed) concerning the admission of the Bishopric of Würzburg to the Swabian League and its participation in the League’s negotiations.\n\nContents/inserted records: 1555–1564: the claim of Albrecht von Rosenberg, Ritter, or of the Franconian Imperial Knighthood, against the estates of the former eleven-year alliance concerning the seizure and withholding of Boxberg Castle."
+    }
+  ],
+  "mention": [
+    {
+      "person": "Albrecht von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ]
+    },
+    {
+      "place": "boxberg-town"
+    },
+    {
+      "place": "wurzburg"
+    }
+  ]
+}

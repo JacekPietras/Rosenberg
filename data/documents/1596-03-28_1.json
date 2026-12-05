@@ -1,0 +1,30 @@
+{
+  "date": "1596-03-28",
+  "label": [
+    "Franken",
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.95,
+  "research": "The Wertheim archive describes Albrecht Christoph von Rosenberg’s 1596 hunting and grazing agreement with Electoral Mainz at Hochstetten. His distinctive full name and documented Waldmannshofen and Rosenberg family property in 1586_4.json and 1595-09-01.json make the Franconian identification likely; the brief abstract does not state his seat.",
+  "entries": [
+    {
+      "source": "Staatsarchiv Wertheim R-Lit. A Nr. 246",
+      "url": "https://www.landesarchiv-bw.de/plink/?f=7-42503",
+      "german": "Abschriften verschiedener Urkunden:3) Vertrag zwischen Kurmainz und Albrecht Christoph von Rosenberg wegen der Jagd und Weide auf Hochstetter Gemarkung und in dieser Gegend, 28. März 1596",
+      "english": "Copies of various documents:\n3) Agreement between Electoral Mainz and Albrecht Christoph von Rosenberg regarding hunting and grazing on Hochstetter territory and in this region, March 28, 1596"
+    }
+  ],
+  "facts": [
+    {
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "made an agreement with the Electorate of Mainz concerning hunting and pasture rights in the Hochstetten district and surrounding area."
+    }
+  ],
+  "mention": [
+    {
+      "place": "mainz"
+    }
+  ]
+}

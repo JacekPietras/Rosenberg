@@ -1,6 +1,11 @@
 {
   "date": "1610",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "research": "The brief entry names Georg Sigmund von Rosenberg acting for Hans Christoph von Seckendorff in respect of Ober-Altenbawr. 1610-08-24.json records the same guardian, ward and tithe at Obern Alten Bauer, identifying Georg Sigmund zu Haltenbergstetten and the ward’s father Gottfried. 1604-11-12.json documents their guardianship and the widow Katharina née Rosenberg. The same parties and fief support Franken.",
+  "confidence": 0.94,
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein GA 20 U 1841",

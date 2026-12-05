@@ -1,6 +1,11 @@
 {
   "date": "1617",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.93,
+  "research": "The archive abstract names Johann Dieterich von Rosenbach as guardian of the late Lucas Forstmeister’s children and concerns their maternal inheritance. In 1608-10-26_2.json Johann Dietrich and his brother Adam Hektor are expressly brothers-in-law of Lukas Forstmeister, giving a distinctive kinship and transaction context. Their 1601 and 1634 fief records link them to Dietz and the Karsbach inheritance, and Johann Dietrich’s biography connects Dietz and Walburga von Karsbach to Bishop Johann Hartmann (https://de.wikipedia.org/wiki/Johann_Dietrich_von_Rosenbach), in the Breuberg family account.",
   "entries": [
     {
       "source": "HStAM, 94, 2227",

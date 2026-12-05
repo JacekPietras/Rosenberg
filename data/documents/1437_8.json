@@ -1,0 +1,36 @@
+{
+  "date": "1437",
+  "label": [
+    "Franken",
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.96,
+  "research": "This copy abstracts the same 1437 sale by Ulrich to Hans Rüdt von Bödigheim of Eberstadt of a quarter of the Sindolsheim tithe as 1437-11-21.json, whose more detailed archival abstract names Ulrich the Younger. The distinct estate and identical buyer and transaction, together with the Rosenberg holdings in 1425-02-14.json, support Franken.",
+  "entries": [
+    {
+      "source": "Staatsarchiv Wertheim R-Lit. A Nr. 246",
+      "url": "https://www.landesarchiv-bw.de/plink/?f=7-42503",
+      "german": "Abschriften verschiedener Urkunden:9) Kaufbrief über 1/4 am Zehnten zu Sindolsheim welchen Ulrich von Rosenberg dem Hanns Rüdt von Bödigheim zu Eberstadt verkaufte, 1437",
+      "english": "Copies of various documents:\n9) Purchase deed concerning 1/4 of the tithe at Sindolsheim which Ulrich von Rosenberg sold to Hanns Rüdt von Bödigheim at Eberstadt, 1437"
+    }
+  ],
+  "facts": [
+    {
+      "person": "Ulrich von Rosenberg",
+      "type": "generic",
+      "content": "sold Hans Rüdt von Bödigheim zu Eberstadt a quarter share of the tithe at Sindolsheim."
+    }
+  ],
+  "mention": [
+    {
+      "person": "Hans Rüd von Bödigheim",
+      "personTitle": [
+        "zu Eberstadt"
+      ]
+    },
+    {
+      "place": "sindolsheim"
+    }
+  ]
+}

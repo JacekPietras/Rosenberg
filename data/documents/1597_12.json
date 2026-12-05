@@ -1,6 +1,11 @@
 {
   "date": "1597-1613",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.98,
+  "research": "The Ansbach archive explicitly identifies Georg Siegmund von Rosenberg zu Haltenbergstetten as buyer of tithes in Unter- and Oberschüpf and Sachsenflur rents. 1586-08-08.json identifies that same individual as the lord of Haltenbergstetten; all these locations correspond to Franconian holdings in data/books/ai_2026.json.",
   "entries": [
     {
       "source": "StAN, Fürstentum Ansbach, Kammer- und Landschaftskollegium Ansbach",

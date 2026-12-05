@@ -1,6 +1,11 @@
 {
   "date": "1600",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.98,
+  "research": "Both photograph citations refer to the same Ansbach map no. 586 described in 1600_7.json. The fuller description identifies an Ebertsbronn/Wermutshausen boundary dispute and explicitly identifies the Rosenberg arms with the male line extinct in 1632, consistent with the Franconian house. The map itself supplies the stronger family evidence beyond this abbreviated catalogue title.",
   "entries": [
     {
       "source": "StAN, Fotosammlung - Planfilm (B) 679",

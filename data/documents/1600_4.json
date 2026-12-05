@@ -1,6 +1,11 @@
 {
   "date": "1600",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Mönch"
+  ],
+  "confidence": 0.97,
+  "research": "The archive record explicitly identifies the subject as the family Mönch von Rosenberg and cites a Buchen historical publication. This is the named Mönch family rather than an inference from the place or surname; the cited work would be needed for individual genealogical details.",
   "entries": [
     {
       "source": "HStAD, S 1, NACHWEIS1",

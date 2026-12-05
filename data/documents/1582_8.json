@@ -1,6 +1,11 @@
 {
   "date": "1582",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.88,
+  "research": "The archive abstract identifies Philippus von Rosenbach through the distinctive offices of commander at Arnhem, Nijmegen and Borken and receiver in Lower Germany; the same official appears in 1583_5.json. The two records establish his identity but neither links him to the Rosenbach family of Breuberg described in data/books/ai_2026.json, rather than a namesake. The office-holder’s parentage, arms or family seat is needed. Reassessment: the account at https://de.wikipedia.org/wiki/Peter_Bastard_von_Geldern (notes 70–71) identifies the Arnhem, Nijmegen and Borken commander Philipp as brother of Grand Prior Wiprecht von Rosenbach. That distinctive combination of offices matches this abstract; data/books/ai_2026.json places Grand Prior Wiprecht in the Breuberg/Franconian Rosenbach family. The sibling attribution is secondary, so confidence allows for that limitation.",
   "entries": [
     {
       "source": "Abteilung Westfalen, U 142u, Nr. 861",

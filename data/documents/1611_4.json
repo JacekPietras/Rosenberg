@@ -1,6 +1,11 @@
 {
   "date": "1611-1613",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.94,
+  "research": "The German abstract identifies Johann Konrad von Rosenbach as Johanniter commander who commissioned construction at Reichardsroth. A Bavarian court inventory specifically identifies the Rothenburg/Reichardsroth commander Johann Konrad and his brother Johann Dietrich (https://www.gda.bayern.de/fileadmin/user_upload/PDFs_fuer_Publikationen/Archivinventare/13-I-J-RKG-Druck.pdf#page=178); 1634-02-27_2.json identifies the brothers and their father Dietz, while Johann Dietrich’s biography identifies his mother Walburga von Karsbach and son Bishop Johann Hartmann (https://de.wikipedia.org/wiki/Johann_Dietrich_von_Rosenbach). The English incorrectly says Rosenberg.",
   "entries": [
     {
       "source": "StAN, Johanniterkommende Rothenburg, Akten 4",

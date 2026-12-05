@@ -1,0 +1,31 @@
+{
+  "date": "1596",
+  "label": [
+    "Franken",
+    "to review"
+  ],
+  "research": "The English excerpt calls the daughters deceased, while the German refers to the late Konrad; the translation requires correction. The named feast day remains ambiguous, so the date is kept at year precision.",
+  "entries": [
+    {
+      "source": "Staatsarchiv Wertheim R-Lit. A Nr. 246",
+      "url": "https://www.landesarchiv-bw.de/plink/?f=7-42503",
+      "german": "Abschriften verschiedener Urkunden:16) Kaufbrief, worin weiland Conrad von Rosenberg nachgelassene Töchter und Eigentumserben dem Albrecht Christoph von Rosenberg alle auf sie erblich und eigentümlich gefallene Güter und Gefälle außerhalb Rosenberg um 1200 fl verkaufen, actum an Petri Tag 1596",
+      "english": "Copies of various documents:\n16) Purchase deed wherein the deceased daughters and ownership heirs of Konrad von Rosenberg sell to Albrecht Christoph von Rosenberg all properties and revenues that had fallen to them by inheritance and ownership outside Rosenberg for 1,200 guilders, enacted on the Feast of St. Peter 1596"
+    }
+  ],
+  "facts": [
+    {
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "bought from the daughters and allodial heirs of the late Konrad von Rosenberg the inherited goods and revenues outside Rosenberg for 1,200 florins."
+    }
+  ],
+  "mention": [
+    {
+      "person": "Konrad von Rosenberg"
+    },
+    {
+      "place": "rosenberg-town"
+    }
+  ]
+}

@@ -1,6 +1,11 @@
 {
   "date": "1584-1586",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.97,
+  "research": "The abstract names Hans Christoph, Albrecht Christoph and Georg Sigmund as brothers and cousins in a dispute concerning Sindolsheim tithes. 1582_2.json documents these same named relatives jointly receiving fiefs connected with Waldmannshofen and Haltenbergstetten, supporting Franken; this is more specific than the place alone.",
   "entries": [
     {
       "source": "StAWü, Mainzer Regierungsarchiv Ritterschaft 566/1874",

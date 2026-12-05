@@ -1,0 +1,41 @@
+{
+  "date": "1582",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "research": "The copy documents Konrad, Albrecht Christoph and Georg Sigmund von Rosenberg purchasing the deceased Hans Eucharius’s allodial property. 1582_3.json identifies the same three sons of Zaisolf as co-heirs of the Rosenberg quarter of Aub, and 1582_2.json places them jointly at Haltenbergstetten as kin. The three named purchasers and family estate context support Franken.",
+  "confidence": 0.96,
+  "entries": [
+    {
+      "source": "Hohenlohe-Zentralarchiv Neuenstein Ni 10 Bd 5",
+      "url": "https://www.landesarchiv-bw.de/plink/?f=3-97881",
+      "german": "Eigentumsgüter der Herren von Rosenberg und ihrer Erben.\n\nLaufzeit: 1532,1577-1582,1594-1602,1629-1641\n\nEnthält: Enthält: 3. Fol.22 Kauf der Eigentumsgüter des verstorbenen Hans Eucharius von Rosenberg durch Konrad, Albrecht Christoph und Georg Sigmund von Rosenberg (Abschr.), 1582",
+      "english": "Property holdings of the Lords von Rosenberg and their heirs.\n\nTime span: 1532, 1577-1582, 1594-1602, 1629-1641\n\nContents: Contains: 3. Fol.22 Purchase of the property holdings of the deceased Hans Karius von Rosenberg by Konrad, Albrecht Christoph and Georg Siegmund von Rosenberg (copy), 1582"
+    }
+  ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "acquired the estate of the late Hans Eucharius von Rosenberg through Konrad, Albrecht Christoph, and Georg Sigmund von Rosenberg."
+    }
+  ],
+  "mention": [
+    {
+      "person": "Albrecht Christoph von Rosenberg"
+    },
+    {
+      "person": "Georg Siegmund von Rosenberg"
+    },
+    {
+      "person": "Hans Karius von Rosenberg"
+    },
+    {
+      "person": "Konrad von Rosenberg"
+    },
+    {
+      "place": "rosenberg-town"
+    }
+  ]
+}

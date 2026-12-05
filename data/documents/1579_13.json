@@ -1,0 +1,34 @@
+{
+  "date": "1579",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.96,
+  "research": "The abstract records a 1579 feudal court judgment over deceased Hans Eucharius von Rosenberg’s property, with Konrad von Rosenberg and several Wolffskeel named. Neumaier identifies Hans Cargus/Carius/Eucharius von Rosenberg zu Rosenberg as a member of the local house (https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/13009/file/BLB_Neumaier_Bauland.pdf#page=54). 1579-12-23.json describes a closely matching judgment.",
+  "entries": [
+    {
+      "source": "StAWü, Archiv der Grafen Wolffskeel zu Reichenberg Bände 6",
+      "url": [
+        "https://www.gda.bayern.de/gvl/document/e5d374d2-6d4e-4270-ad1f-9cbab3bf228a",
+        "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++95c106c5-0711-4045-86b2-8db496057edf&parent_id="
+      ],
+      "german": "Kopialbuch, gefertigt durch die Notare Georg Schleenrieth und Gabriel Gallenmeyer.\n\nEnthält: Seite 137: Urteil des Lehengerichts in Würzburg im Streit zwischen Wolf Bartelmes, Jakob, Hans, sämtliche von Wolffskeel, Konrad v. Rosenberg wegen Gütern des verstorbenen Hans Eucharius v. Rosenberg 1579.",
+      "english": "Copybook compiled by the notaries Georg Schleenrieth and Gabriel Gallenmeyer.\n\nContents: p. 137: Judgment of the feudal court in Würzburg in the dispute between Wolf Bartelmes, Jakob, and Hans, all von Wolffskeel, and Konrad von Rosenberg concerning the property of the late Hans Karius von Rosenberg, 1579."
+    }
+  ],
+  "mention": [
+    {
+      "person": "Hans Karius von Rosenberg"
+    },
+    {
+      "person": "Konrad von Rosenberg"
+    },
+    {
+      "place": "wolffskeel"
+    },
+    {
+      "place": "wurzburg"
+    }
+  ]
+}

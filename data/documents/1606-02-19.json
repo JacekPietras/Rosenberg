@@ -1,6 +1,11 @@
 {
   "date": "1606-02-19",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.94,
+  "research": "The archive abstract identifies Adam Hektor von Rosenbach receiving hunting rights at Hiltlingen from the Baden margrave in 1606; the English text incorrectly says Rosenberg. The history of Wasserschloss Hiltelingen identifies Adam Hektor as its purchaser in 1597 and as nephew of Johanniter Grand Prior Weiprecht von Rosenbach (https://de.wikipedia.org/wiki/Wasserschloss_Hiltelingen). The distinctive name, place and date identify the beneficiary; data/books/ai_2026.json places Grand Prior Wiprecht in the Breuberg family. The relationship is taken from a secondary historical account.",
   "entries": [
     {
       "source": "Generallandesarchiv Karlsruhe 21 Nr. 3556",

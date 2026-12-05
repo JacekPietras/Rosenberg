@@ -1,6 +1,11 @@
 {
   "date": "1610",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.97,
+  "research": "The court abstract names deceased Weipert von Rosenbach as master of the Order of St John, whose complaints preceded the 1609 witness commission. This distinctive office and name match Grand Prior Wiprecht von Rosenbach (1601–1607) in the Breuberg family account data/books/ai_2026.json. The 1610 proceedings concern the Order’s rights after his death; his prior actions are explicitly part of the litigation.",
   "entries": [
     {
       "source": "BayHStA, Reichskammergericht 14650/I-II",

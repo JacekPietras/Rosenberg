@@ -1,0 +1,28 @@
+{
+  "date": "1584-03-11",
+  "label": [
+    "Franken",
+    "to review"
+  ],
+  "research": "The copy abstracts a settlement dividing the feudal and allodial inheritance of Philipp Jakob von Rosenberg, without naming heirs, estates or family relationships. A Philipp Jakob son of Lorenz and co-heir at Aub appears in 1553_11.json, but the identical name and chronology alone do not prove this is his estate. The complete settlement or named heirs would permit a firmer family identification; the existing label is preserved.",
+  "entries": [
+    {
+      "source": "Staatsarchiv Wertheim R-Lit. A Nr. 246",
+      "url": "https://www.landesarchiv-bw.de/plink/?f=7-42503",
+      "german": "Abschriften verschiedener Urkunden:14) Vergleich zwischen den Lehenserben und dem Eigentumserben des Philipp Jacob von Rosenberg über die Ausscheidung des Lehens vom Eigentum, 11. März 1584",
+      "english": "Copies of various documents:\n14) Compromise between the feudal heirs and the ownership heir of Philipp Jakob von Rosenberg concerning the separation of the fief from the ownership, March 11, 1584"
+    }
+  ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "settled a dispute between the fief heirs and the allodial heir of Philipp Jacob von Rosenberg concerning the separation of fiefs from allodial property."
+    }
+  ],
+  "mention": [
+    {
+      "person": "Philipp Jakob von Rosenberg"
+    }
+  ]
+}

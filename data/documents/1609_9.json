@@ -1,6 +1,11 @@
 {
   "date": "1609",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "research": "The inventory explicitly concerns the library of Peter Vok von Rosenberg. The museum genealogy identifies Petr Vok, last ruler of the Bohemian Rosenbergs, and discusses his library: https://www.museum-freistadt.at/wp-content/uploads/2012/03/Rosenberger-%C3%9Cbersetzungen.pdf#page=8. His distinctive full name and collection identify the Czechia house.",
+  "confidence": 0.99,
   "entries": [
     {
       "source": "BayHStA, Pfalz-Neuburg Akten 820/2",

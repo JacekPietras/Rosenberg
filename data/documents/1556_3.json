@@ -1,32 +1,17 @@
 {
-  "date": "1556",
+  "date": "1556-1652",
   "label": [
     "to review",
-    "Proposed: Franken",
-    "Split"
+    "Proposed: Franken"
   ],
   "confidence": 0.94,
-  "research": "The archive inventory includes a 1564 letter to Zaisolf concerning cattle seized at Ebertsbronn and earlier agreements with Hohenlohe-Weikersheim. 1562_13.json explicitly names Zaisolf zu Haltenbergstetten in a dispute with the Hohenlohe officer at Ebertsbronn; 1558-07-21_2.json records the 1558 settlement between Zaisolf zu Haltenbergstetten and Hohenlohe-Neuenstein on neighboring rights. The matching parties, place and particular agreement favor the Franconian estate, although the 1564 letter is not expressly identified with the arrest dispute. Later Hatzfeld matters are separate.",
+  "research": "The archival inventory describes a group of disputes including a 1589–1594 claim against Georg Sigmund von Rosenberg and disputes involving Zaisolf over tithes in Wieset and Münster and at Streichental. The scholarly study identifies Georg Sigmund von Rosenberg zu Haltenbergstetten (https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/24829/file/BLB_Neumaier_Odenwald_Reichsritterschaft.PDF); project record 1595_7.json identifies Georg Sigmund as a co-holder in the Haltenbergstetten property complex. His unusual double name, dates and the connected Hohenlohe disputes support Franken, while the inventory also includes later Hatzfeld matters that are not individually attributed to Rosenbergs. Remaining descriptions group litigation and disputes over periods of years without enumerating their documents. This catalogue item describes a dispute or group of disputes; the individual documents are not separately identified. The later Pfitzingen material is grouped with Hatzfeldt and its exact relationship to the Rosenbergs is unresolved.",
   "entries": [
     {
-      "source": "Hohenlohe-Zentralarchiv Neuenstein Ni 5 Bü 377",
-      "url": "https://www.landesarchiv-bw.de/plink/?f=3-75248",
-      "german": "Beziehungen zu Hohenlohe-Weikersheim.\n\nLaufzeit: 1556-1569,1586,1660-1671,1709-1741\n\nEnthält: Enthält: 1. Verträge und Vertragsentwürfe zwischen Rosenberg bzw. Hatzfeldt einerseits und Hohenlohe-Weikersheim andererseits zu Beilegung nachbarlicher Differenzen (mit Rotulus), 1558-1569, 1568, 1660-1671, 1709-1723;\n2. Schreiben von Amtmann und Kastner zu Creglingen an Zaisolf von Rosenberg wegen der von Hohenlohe bei Ebertsbronn abgepfändeten Kühe, 1564;\n3. Vereinbarung von Konferenzterminen zur Beilegung nachbarlicher Differenzen, 1709-1741;\n4. Korrespondenz zwischen den Kanzleien Haltenbergstetten und Weikersheim in Angelegenheiten von gemeinschaftlichen Konferenzen, 174-1716.\n\nUmfang: 1Fasz.",
-      "english": "Relations with Hohenlohe-Weikersheim. Date range: 1556–1569, 1586, 1660–1671, 1709–1741. Contains: 1. treaties and draft treaties between Rosenberg or Hatzfeldt, on the one hand, and Hohenlohe-Weikersheim, on the other, to settle neighborly disputes (with rotulus), 1558–1569, 1568, 1660–1671, 1709–1723; 2. letters from the bailiff and rent collector at Creglingen to Zaisolph von Rosenberg concerning cows seized by Hohenlohe at Ebertsbronn, 1564; 3. arrangements of conference dates to settle neighborly disputes, 1709–1741; 4. correspondence between the Haltenbergstetten and Weikersheim chanceries concerning joint conferences, 174–1716."
-    }
-  ],
-  "mention": [
-    {
-      "place": "hohenlohe"
-    },
-    {
-      "place": "niederstetten-schloss"
-    },
-    {
-      "place": "rosenberg-town"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
+      "source": "Hohenlohe-Zentralarchiv Neuenstein Ni 10 Bd 48",
+      "url": "https://www.landesarchiv-bw.de/plink/?f=3-97929",
+      "german": "Differenzen zwischen Rosenberg bzw. Hatzfeldt und Hohenlohe.\n\nLaufzeit: 1535, 1665-1570, 1589-1652\n\nEnthält: 5. Fol.164-215 Differenzen zwischen Hohenlohe-Waldenburg und Vinsterlohe einerseits und Rosenberg andererseits wegen des Schaftriebs bei Vorbachzimmern; Differenzen zwischen Rosenberg bzw. Hatzfeldt und Hohenlohe wegen des sog. Streitzehnten zu Pfitzingen, 1556, 1567, 1590, 1600-1652",
+      "english": "Disputes between Rosenberg or Hatzfeldt and Hohenlohe.\n\nTerm: 1535, 1665–1570, 1589–1652.\n\nContents: 5. disputes between Hohenlohe-Waldenburg and Finsterlohe on one side and Rosenberg on the other over sheep driving at Vorbachzimmern, and disputes between Rosenberg or Hatzfeldt and Hohenlohe over the so-called Streit tithe at Pfitzingen, 1556, 1567, 1590, 1600–1652"
     }
   ]
 }

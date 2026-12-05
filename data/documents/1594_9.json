@@ -1,0 +1,29 @@
+{
+  "date": "1594",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "research": "The copy records Konrad von Rosenberg’s 1594 purchase of the late Konrad von Vellberg’s properties in the Schüpfer Grund. 1594-04-03.json identifies the Vellberg heirs as sellers of rights at Ober- and Unterschüpf to Konrad von Rosenberg zu Gnötzheim und Schüpf in that year. The matching seller estate, purchaser and location identify the Franken family.",
+  "confidence": 0.97,
+  "entries": [
+    {
+      "source": "Hohenlohe-Zentralarchiv Neuenstein Ni 10 Bd 5",
+      "url": "https://www.landesarchiv-bw.de/plink/?f=3-97881",
+      "german": "Eigentumsgüter der Herren von Rosenberg und ihrer Erben.\n\nLaufzeit: 1532,1577-1582,1594-1602,1629-1641\n\nEnthält: Enthält: 5. Fol.51 Kauf der Eigentumsgüter im Schüpfer Grund des verstorbenen Konrad von Vellberg durch Konrad von Rosenberg, 1594",
+      "english": "Property holdings of the Lords von Rosenberg and their heirs.\n\nTime span: 1532, 1577-1582, 1594-1602, 1629-1641\n\nContents: Contains: 5. Fol.51 Purchase of property holdings in Schüpfer Grund of the deceased Konrad von Vellberg by Konrad von Rosenberg, 1594"
+    }
+  ],
+  "facts": [
+    {
+      "person": "Konrad von Rosenberg",
+      "type": "generic",
+      "content": "acquired the late Konrad von Vellberg’s property in the Schüpfer Grund."
+    }
+  ],
+  "mention": [
+    {
+      "place": "rosenberg-town"
+    }
+  ]
+}

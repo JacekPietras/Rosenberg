@@ -1,0 +1,22 @@
+{
+  "date": "1602",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "research": "This is an inventory of Dürrhof proceeds within the volume of Rosenberg allodial property. In 1595_7.json the same volume identifies Dürrhof in the Amt Rosenberg as part of the estate bought by Konrad, Albrecht Christoph and Georg Sigmund von Rosenberg, the same brothers named in 1582_3.json. The specific farm and shared archival context support a direct Franken estate interest; the 1602 abstract itself does not name its owner.",
+  "confidence": 0.87,
+  "entries": [
+    {
+      "source": "Hohenlohe-Zentralarchiv Neuenstein Ni 10 Bd 5",
+      "url": "https://www.landesarchiv-bw.de/plink/?f=3-97881",
+      "german": "Eigentumsgüter der Herren von Rosenberg und ihrer Erben.\n\nLaufzeit: 1532,1577-1582,1594-1602,1629-1641\n\nEnthält: Enthält: 2. Fol.13 Summarisches Verzeichnis über den Ertrag des Dürrhofs, 1602",
+      "english": "Property holdings of the Lords von Rosenberg and their heirs.\n\nTime span: 1532, 1577-1582, 1594-1602, 1629-1641\n\nContents: Contains: 2. Fol.13 Summary list of Dürrhof's yields, 1602"
+    }
+  ],
+  "mention": [
+    {
+      "place": "rosenberg-town"
+    }
+  ]
+}

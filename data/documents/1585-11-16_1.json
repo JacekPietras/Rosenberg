@@ -1,0 +1,33 @@
+{
+  "date": "1585-11-16",
+  "label": [
+    "Franken",
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.85,
+  "research": "The copy concerns an agreement between the Rosenbergs and Rüdt over hunting, grazing and Sindolsheim tithe. 1584_6.json documents the named Franken kinsmen Hans Christoph, Albrecht Christoph and Georg Sigmund dealing with the Sindolsheim noval tithes in correspondence involving the Rüdt von Bödigheim. The time, specific rights and participants support the connection, though the 1585 abstract does not name individual parties.",
+  "entries": [
+    {
+      "source": "Staatsarchiv Wertheim R-Lit. A Nr. 246",
+      "url": "https://www.landesarchiv-bw.de/plink/?f=7-42503",
+      "german": "Abschriften verschiedener Urkunden:11) Vertrag zwischen denen von Rosenberg und von Rüdt, wegen der Jagd, Viehhut und des Zehntens von Sindolsheim, 16. November 1585",
+      "english": "Copies of various documents:\n11) Agreement between the von Rosenberg and von Rüdt families regarding hunting, cattle grazing and the tithe of Sindolsheim, November 16, 1585"
+    }
+  ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "made an agreement with the von Rüdt family concerning hunting, livestock pasture, and the tithe at Sindolsheim."
+    }
+  ],
+  "mention": [
+    {
+      "place": "rosenberg-town"
+    },
+    {
+      "place": "sindolsheim"
+    }
+  ]
+}

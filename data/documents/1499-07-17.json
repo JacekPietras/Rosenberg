@@ -1,9 +1,7 @@
 {
   "date": "1499-07-17",
   "place": "Konstanz",
-  "label": [
-    "to review"
-  ],
+  "label": "to review",
   "confidence": 0.88,
   "research": "Direct text: The entire one-sentence regest of RI XIV,3,1 n. 9336 (https://www.regesta-imperii.de/id/1499-07-17_1_0_14_3_1_347_9336; full text verified via RI listing at https://www.regesta-imperii.de/regesten/14-3-1-maximilian/nr/1499-03-18-2-0-14-3-1-80-9071.html) records solely that on 17 July 1499 King Maximilian I raised the imperial banner on the Anger outside Constance, mustered the troops, and drew up the companies for battle. It names no Rosenberg person, estate, right, or family affair. Inference and corroboration: The wording ('am Mitwochen nach st. Margarethen tagk auf dem Anger vor der Stadt Konstanz ... mustert das Kriegsvolk und ordnet die Haufen für eine Feldschlacht') matches almost verbatim the opening sentence of 1499-07-20.json (RI XIV,3,1 n. 9344, letter of Frankfurt mounted soldier Seifried von Rosenberg to Hans von Rain: 'KM ließ am Mitwochen nach st. Margarethen tagk (17. Juli) auf dem Anger vor der Stadt Konstanz das heüptbanner des Hl. Röm. Reiches fligen, musterte das Kriegsvolk und ordnete die Haufen für eine Feldschlacht'). Thus n. 9336 is an editorial RI itinerary/event stub excerpted from Seifried von Rosenberg's 20 July news report (already in the repository as 1499-07-20.json) and entered the dataset only through a source-reference hit rather than recording any Rosenberg transaction or individual action. Competing possibilities and remaining gap: Because regesta-imperii.de currently blocks automated retrieval of the Überlieferung/NB footnote, final review should confirm that n. 9336 cites n. 9344 solely as its narrative source and names no additional Rosenberg participant; furthermore, Seifried von Rosenberg's own family affiliation remains unresolved (see 1499-07-20.json and 1499-07-21.json).",
   "entries": [

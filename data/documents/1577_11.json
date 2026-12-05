@@ -1,0 +1,32 @@
+{
+  "date": "1577",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "research": "The inventory specifically describes the 1577 agreement between the fief and allodial heirs of the deceased Albrecht von Rosenberg. 1582_10.json explicitly lists that 1577 agreement in the litigation over his inheritance and identifies the related estates at Unterschüpf, Boxberg and Buch, with named fief heirs. The matching parties, year and inheritance distinguish this from a namesake.",
+  "confidence": 0.97,
+  "entries": [
+    {
+      "source": "Hohenlohe-Zentralarchiv Neuenstein Ni 10 Bd 5",
+      "url": "https://www.landesarchiv-bw.de/plink/?f=3-97881",
+      "german": "Eigentumsgüter der Herren von Rosenberg und ihrer Erben.\n\nLaufzeit: 1532,1577-1582,1594-1602,1629-1641\n\nEnthält: Enthält: 14. Fol.134 Vertrag zwischen den Lehens- und den Eigentumserben des verstorbenen Albrecht von Rosenberg über die Ausscheidung der Lehen- und Eigengüter (Abschr.), 1577",
+      "english": "Property holdings of the Lords von Rosenberg and their heirs.\n\nTime span: 1532, 1577-1582, 1594-1602, 1629-1641\n\nContents: Contains: 14. Folio 134: Agreement between the fief heirs and allodial-property heirs of the late Albrecht von Rosenberg dividing the fief and allodial properties (copy), 1577"
+    }
+  ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "divided the fiefs and property inherited from the late Albrecht von Rosenberg."
+    }
+  ],
+  "mention": [
+    {
+      "person": "Albrecht von Rosenberg"
+    },
+    {
+      "place": "rosenberg-town"
+    }
+  ]
+}

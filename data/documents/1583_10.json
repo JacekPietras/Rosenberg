@@ -1,6 +1,11 @@
 {
   "date": "1583",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.88,
+  "research": "The archive abstract identifies Conrad von Rosenberg zu Kuezheim as a marriage negotiator. The generated place reading Gnötzheim is plausible but the supplied abstract spells Kuezheim; Neumaier identifies a contemporary Konrad von Rosenberg zu Gnötzheim in 1577–1589 (https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/24829/file/BLB_Neumaier_Odenwald_Reichsritterschaft.PDF#page=34). The correspondence of name, date and likely seat favors the Franconian house, with uncertainty over the archival spelling.",
   "entries": [
     {
       "source": "StACo, Schlossarchiv Ahorn Urkunden 55",

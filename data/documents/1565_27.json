@@ -1,0 +1,21 @@
+{
+  "date": "1565",
+  "label": "to review",
+  "research": "Direct: The archival abstract (Hohenlohe-Zentralarchiv Neuenstein Ni 5 Bü 615; https://www.landesarchiv-bw.de/plink/?f=3-75513) describes grain-tithe matters of the lordship of Haltenbergstetten, including disputes between Zaisolph von Rosenberg and Hans von Finsterlohe over the boundary between Laudenbach and Neubronn, (1508) 1565. Inference: Haltenbergstetten is a documented Franken castle and market [1415-1621] (ai_2026 Franken estates). The same Zaisolph is called 'Zeisolf von Rosenberg, Ritter, zu Haltenbergstetten' in 1509-02-03.json (Franken, StAN Oberamt Ansbach Urkunden 123) and appears as 'Zeisolf von Rosenberg zu Haldenbergstetten' among the consenting agnates in the 1561 Boxberg cession (1561-08-25.json, Franken); Hans von Finsterlohr zu Laudenbach, his counterparty here, witnesses that same 1561 deed. Competing attributions: none; the Haltenbergstetten lordship context and the recurring Zaisolph-Finsterlohe pairing are unique to the Franken house. The parenthesized 1508 is earlier background in the catalogue; the relevant dispute is listed under 1565.",
+  "entries": [
+    {
+      "source": "Hohenlohe-Zentralarchiv Neuenstein Ni 5 Bü 615",
+      "url": "https://www.landesarchiv-bw.de/plink/?f=3-75513",
+      "german": "Fruchtzehntangelegenheiten der Herrschaft Haltenbergstetten.\n\nLaufzeit: (1508,1556),1565,1575,1667-1744\n\nEnthält: Enthält u.a.: 1. Streitigkeiten zwischen Zaisolf von Rosenberg und Hans von Finsterlohe wegen der Markung zwischen Laudenbach und Neubronn, (1508) 1565",
+      "english": "Grain-tithe matters of the lordship of Haltenbergstetten.\n\nDate range: (1508, 1556), 1565, 1575, 1667–1744\n\nContains, among other things: 1. Disputes between Zaisolph von Rosenberg and Hans von Finsterlohe over the boundary between Laudenbach and Neubronn, (1508) 1565"
+    }
+  ],
+  "mention": [
+    {
+      "place": "niederstetten-schloss"
+    },
+    {
+      "person": "Zaisolph von Rosenberg"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "date": "9999",
+  "label": [
+    "Franken",
+    "to review"
+  ],
+  "research": "The archive abstract leaves this item undated; the former collection date 1445 does not date it.",
+  "entries": [
+    {
+      "source": "Staatsarchiv Wertheim R-Lit. A Nr. 246",
+      "url": "https://www.landesarchiv-bw.de/plink/?f=7-42503",
+      "german": "Abschriften verschiedener Urkunden:8) Urkunde des Michael von Rosenberg worin er bekennt, dem Hanns Glatz 1/8 des Fruchtzehntens zu Hohenstadt und den Hof zu Rosenberg verkauft zu haben",
+      "english": "Copies of various documents:\n8) Document of Michael von Rosenberg wherein he acknowledges having sold to Hanns Glatz 1/8 of the grain tithe at Hohenstadt and the farm at Rosenberg"
+    }
+  ],
+  "facts": [
+    {
+      "person": "Michael von Rosenberg",
+      "type": "generic",
+      "content": "acknowledged that he had sold Hanns Glatz an eighth share of the fruit tithe at Hohenstadt and an estate at Rosenberg."
+    }
+  ],
+  "mention": [
+    {
+      "place": "hohenstadt"
+    },
+    {
+      "place": "rosenberg-town"
+    }
+  ]
+}
