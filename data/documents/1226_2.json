@@ -1,7 +1,11 @@
 {
   "date": "1226",
-  "label": "to review",
-  "research": "The archival abstract records a Hersfeld fief exchange involving Helmshausen and the Teutonic Order at Reichenbach. It identifies no Rosenberg person or specific family holding; the abbreviated account does not establish the absence of a connection. Classification remains unresolved. Follow-up: searched variants Hesserode, Waldenstein, Hersfeld, Helmshausen, Reichenbach and Sigewin; the archive itself notes a conflicting reading as brothers Heinrich and Sigewin. No identified Rosenberg participant or family right emerged. The copied instrument and its full witness list, not merely the abbreviated archive description, would be needed to rule out an omitted connection.",
+  "label": [
+    "to review",
+    "Proposed: delete"
+  ],
+  "confidence": 0.75,
+  "research": "The archival abstract records a Hersfeld fief exchange involving Helmshausen and the Teutonic Order at Reichenbach. It identifies no Rosenberg person or specific family holding; the abbreviated account does not establish the absence of a connection. Classification remains unresolved. Follow-up: searched variants Hesserode, Waldenstein, Hersfeld, Helmshausen, Reichenbach and Sigewin; the archive itself notes a conflicting reading as brothers Heinrich and Sigewin. No identified Rosenberg participant or family right emerged. The copied instrument and its full witness list, not merely the abbreviated archive description, would be needed to rule out an omitted connection. Reassessment: the full 1226 charter is Hessisches Urkundenbuch III (Wyss, Urkundenbuch der Deutschordens-Ballei Hessen) no. 15, 'Abt Ludwig von Hersfeld überlässt auf bitten des grafen Albert von Waldenstein 3½ hufen zu Helmshausen ... dem bruder Heinrich Sigewin von Reichenbach' (https://archive.org/stream/bub_gb_amAOAAAAYAAJ/bub_gb_amAOAAAAYAAJ_djvu.txt; HStAM Urk. 37, 44). The complete witness list is Count Albert of Waldenstein, Burgrave Heinrich, Ludwig von Ywa, Ludwig von Leunbach and Heinrich von Hemboldishusen: no Rosenberg or Franconian name, and the property is in Hesse near Hersfeld and Reichenbach. The Reichenbach is the Order house in Hesse, not a Franconian site; none of the named parties matches a person in the Rosenberg-family records (later Waldenstein/Wallenstein hits are unrelated). The same abridged Gudenus unit explains the import (see 1225_2.json). Proposed: delete. Residual uncertainty: absence of connection rests on the full text and project name searches, not on a positive finding.",
   "entries": [
     {
       "source": "Staatsarchiv Ludwigsburg JL 425 Bd 40 Qu. 5",
