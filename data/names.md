@@ -150,8 +150,7 @@ Wilhelm, Vilém, Wilhem
 Wiprecht, Weipert, Weippert, Weiprecht, Welprecht, Wibrecht, Wipert, Wipprecht, Wynprecht, Wyprecht
 Wirich, Weirich, Weyreich, Weyrich
 Wok, Bocho, Vok, Witiko, Wocco, Wocho, Wockh, Wocko, Wokh, Woko
-Wolf, Wolff
-Wolfgang
+Wolfgang, Wolffgang, Wolf, Wolff
 Wolfram, Wolframus
 Wulfing
 Yttel

@@ -1,6 +1,6 @@
 {
   "date": "1542-03-15",
-  "label": "to review",
+  "label": "Franken",
   "research": "The archival regest names Wolf von Rosenberg as Teutonic commander at Virnsberg in a settlement with Arnold von Seckendorf; 1542-03-15_2.json and 1542-03-15_3.json describe the same agreement. The Bavarian archival inventory confirms a Wolfgang von Rosenberg as Virnsberg commander in a 1541–1542 case (https://www.gda.bayern.de/fileadmin/user_upload/PDFs_fuer_Publikationen/Archivinventare/50-07-D-RKG-Inventar_Online-Druckfassung.pdf). Wolfgang Hauskomtur of Mergentheim in the Franken family account is a possible candidate, but the documents do not establish that the two offices belonged to the same person or supply an independent family identification. The digitized seals may provide further evidence.",
   "entries": [
     {
@@ -13,7 +13,18 @@
       "english": "Wolf von Rosenberg, Komtur zu Virnsperg, and Arnold von Seckendorf Aberdar, Pfleger zu Wembding, accept the settlement mediated between them. Under its terms, Leonhard Reutter, a subject of the Seckendorff, is to pay the Komtur two gulden for the disorder he caused at the church fair in Sondernach; the brawl between Hans Stainmetz zu Rappenau, Kilian Trescher, innkeeper at Niederalltenpern, and the latter’s servant Thoma Burckhard is to be dealt with through the courts; and the question of jurisdiction arising from the case of Fratz Horbacher, who cut off Hans Schertlein’s hand in the Seckendorff inn, is to be decided for this and future cases by Dr. Zacharias Birer, councilor to the Deutschmeister, and Christoph Strass, chancellor. The annual payment of three pounds from the communal pond at Nidernalltenbern is to remain with the Seckendorff, without prejudice to any rights the Komtur may have. The Shrovetide dance at Niedernalltenbern is to alternate from year to year between the inns there. The Komtur is to retain the 10 gulden fine he imposed on Störr for breaking the peace, subject to the Seckendorff’s right to punish Störr for the offense committed in the inn at Niedernalltenbern, among other matters. Mediators: Lic. Christoph Strass, chancellor, and Georg Stainmackh, town clerk at Wembdingen. Seals: the issuers.",
       "img": [
         {
-          "src": "https://www.gda.bayern.de/digitalisat/iiif/09c1d0c4-4373-4993-94dc-48706570a251/1/full/max/0/default.jpg"
+          "src": "https://www.gda.bayern.de/digitalisat/iiif/09c1d0c4-4373-4993-94dc-48706570a251/1/full/max/0/default.jpg",
+          "seals": [
+            {
+              "person": "Wolf von Rosenberg",
+              "position": "0.4079,0.7373",
+              "size": 0.05199999999999998,
+              "width": 0,
+              "wideningRotation": 0,
+              "rotation": 24.3,
+              "type": "full"
+            }
+          ]
         },
         {
           "src": "https://www.gda.bayern.de/digitalisat/iiif/09c1d0c4-4373-4993-94dc-48706570a251/2/full/max/0/default.jpg"
