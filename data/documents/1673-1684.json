@@ -1,0 +1,27 @@
+{
+  "date": "1673-1684",
+  "label": "Rosenbach",
+  "research": "The archive catalogue dates this item 1763, incompatible with the people named. Johann Hartmann von Rosenbach was bishop of Würzburg in 1673–1675, according to Germania Sacra (https://germania-sacra-datenbank.uni-goettingen.de/files/books/3.F.%204%20Romberg%20Bischoefe.pdf). Konrad Wilhelm von Wernau died in 1684 (https://wuerzburgwiki.de/wiki/Konrad_Wilhelm_von_Wernau). Assuming the catalogue describes an original confirmation by the named men, 1673–1684 is a tentative bound; the fief grant itself falls within the bishop’s tenure. The exact date and whether 1763 refers to a later copy require inspection of the document.",
+  "entries": [
+    {
+      "source": "StAWü, Würzburger Archivalien 3505",
+      "url": [
+        "https://www.gda.bayern.de/gvl/document/98698973-f81e-409e-9b54-676cb7fe0d07",
+        "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++B6BF538B-2492-4FB0-91AD-011CDFA05753&parent_id="
+      ],
+      "german": "Der Würzburger und Bamberger Domkapitular Konrad Wilhelm von Wernau und sein Bruder Maximilian Gottfried bestätigen, dass sie das Dorf Großeislingen vom Würzburger Bischof Johann Hartmann von Rosenbach zu einem Mannlehen erhalten haben",
+      "english": "Konrad Wilhelm von Wernau, canon of Würzburg and Bamberg, and his brother Maximilian Gottfried confirm that they received the village of Großeislingen from Hans Hartmann von Rosenberg, Bischof zu Würzburg, as a male fief."
+    }
+  ],
+  "mention": [
+    {
+      "person": "Hans Hartmann von Rosenberg",
+      "personTitle": [
+        "Bischof zu Würzburg"
+      ]
+    },
+    {
+      "place": "wurzburg"
+    }
+  ]
+}
