@@ -68,7 +68,7 @@ Hartnid, Hartel, Hertel, Hertneid, Härtel
 Haubt, Haupt
 Hector, Hektor
 Heinrich, Eirich, Hainrich, Heinrici, Heinrico, Heinricus, Heintz, Heintze, Heinz, Heinzen, Hendrici, Hendricus, Henrich, Henricus, Heynrich, Jindrich
-Hen, Heiner, Henne // Hans or Heinrich
+Hen, Heiner, Henne, Henn // Hans or Heinrich
 Hennell, Henel, Henil // Hans or Heinrich
 Herbord
 Herman, Hermann, Hermannus
@@ -91,7 +91,7 @@ Kuno, Cone, Cono, Cune, Cuno, Cuone, Kono, Kuon, Kuone
 Kunz, Chunt, Chuntz, Chuntze, Chunz, Concz, Concze, Conntz, Conntzen, Contz, Contze, Conz, Conze, Cuncz, Cuncze, Cunntz, Cunt, Cuntcz, Cuntz, Cuntze, Cuntzen, Cunz, Cuoncz, Guntz, Koncze, Kontz, Konz, Konze, Kuncz, Kuncze, Kunczen, Kuntz, Kuntze, Kunze // are shortened versions of Konrad, but not used as it\! [1401 March 5]
 Kurt
 Leonhard, Lenhard, Lenhart, Leonardus, Leonhardus, Leonhart, Lienhard, Lienhart, Linhard, Linhart
-Leopold, Leupolt, Lupold, Luppold, Luppolt
+Leopold, Leupolt, Lupold, Luppold, Luppolt, Leupold
 Lionhart
 Lorenz, Lorentz
 Ludwig, Lotz, Lucz, Ludewig, Ludovicus, Luitz, Lutz, Lutze, Lutzo, Lutzonis, Luz
@@ -117,7 +117,7 @@ Raban, Rabanus, Raben, Rafan, Rafen, Ras, Rasen, Raven, Rhaban, Rhabanus
 Reichard, Reichart, Richard
 Reinbot
 Reinhard, Reinhart
-Rudolf, Rudolff, Rudolph, Ruedi, Ruedolff, Ruodolf, Růdolf
+Rudolf, Rudolff, Rudolph, Ruedi, Ruedolff, Ruodolf, Růdolf, Rudolffus
 Ruprecht, Rupert, Rupertus
 Rüdiger, Rüdger
 Sebastian, Bastian

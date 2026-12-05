@@ -1,6 +1,6 @@
 {
   "date": "1426",
-  "label": "to review",
+  "label": "Franken",
   "research": "The archival abstract describes the Gailenkirchen sale by Kunz Kreß von Sachsenflur and names Thomas von Rosenberg among four sealers, without family seat or kinship. 1415-08-01.json includes a Thomas among the sureties in a Boxberg sale, but the same name and regional setting do not prove that the 1426 sealer is the same person; competing Bauland/Odenwald families must be considered. A seal comparison or more specific connection is needed.",
   "entries": [
     {
@@ -13,7 +13,18 @@
           "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=339&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000339%2Ftitlaufn_0000148680%2F03_0000148680_0001_3-148680-1.jpg"
         },
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=339&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000339%2Ftitlaufn_0000148680%2F03_0000148680_0003_3-148680-3.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=339&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000339%2Ftitlaufn_0000148680%2F03_0000148680_0003_3-148680-3.jpg",
+          "seals": [
+            {
+              "person": "Thomas von Rosenberg",
+              "position": "0.5844,0.8086",
+              "size": 0.10050000000000002,
+              "width": 0,
+              "wideningRotation": 0,
+              "rotation": 0,
+              "type": "full"
+            }
+          ]
         },
         {
           "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=339&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000339%2Ftitlaufn_0000148680%2F03_0000148680_0002_3-148680-2.jpg"

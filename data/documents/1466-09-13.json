@@ -1,6 +1,6 @@
 {
   "date": "1466-09-13",
-  "label": "to review",
+  "label": "Franken",
   "research": "The archive abstract identifies Asmus von Rosenberg’s Wertheim fief acknowledgment but refers elsewhere for the fief details. The earlier 1456-08-20.json cites the same fief No. 2 and likely the same tenant; 1456-04-27.json names a contemporary Erasmus, son of Konrad. No direct link between the two has been found, so family identification remains unresolved.",
   "entries": [
     {
@@ -13,7 +13,18 @@
           "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=637&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000000637%2Ftitlaufn_0000198247%2F07_0000198247_0001_7-198247-1.jpg"
         },
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=637&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000000637%2Ftitlaufn_0000198247%2F07_0000198247_0002_7-198247-2.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=637&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000000637%2Ftitlaufn_0000198247%2F07_0000198247_0002_7-198247-2.jpg",
+          "seals": [
+            {
+              "person": "Erasmus von Rosenberg",
+              "position": "0.4139,0.5123",
+              "size": 0.05799999999999998,
+              "width": 0,
+              "wideningRotation": 0,
+              "rotation": -36.5,
+              "type": "full"
+            }
+          ]
         }
       ]
     }

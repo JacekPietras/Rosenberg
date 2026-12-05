@@ -1,6 +1,6 @@
 {
   "date": "1450-06-22",
-  "label": "to review",
+  "label": "Franken",
   "research": "StAN Nürnberg 39 Laden 247 identifies Ulrich von Rosenberg as Palatine marshal in the settlement of the Brandenburg–Nürnberg feud, with the same mediators as 1450-06-22_7.json. His office and companions establish the shared role but do not distinguish his family; the surviving seal images may provide further evidence.",
   "entries": [
     {
@@ -13,16 +13,39 @@
       "english": "Gotfried von Würzburg, Bischof; Sylvester von Chiemsee, Bischof; Friedrich, Pfalzgraf; Hanns von Neitperg and Ulrich Riedrer, councillors of the Roman King; Jorg von Hennenberg, Graf; Jorg Fuchs zu Sweinhaupten, Hofmeister of the Bishop of Würzburg; Jobst von Vennyngen, Deutschordensmeister in the German and Wendish lands; Heß zu Leyningen, Graf; Peter von Talheim, Hofmeister; Ulrich von Rosenberg, Marschall des Pfalzgrafen; Johanns Dustier, councillor of Erzbischof Friedrich von Salzburg; Ott Pientzenawer zu Kemnaten and Jacob Püttrich zu Richartshausen, councillors of Herzog Albrecht von Bayern, acting in the name of the Roman King, settle the dispute and feud between Albrecht von Brandenburg, Markgraf, on one side, and the city of Nuremberg and Konrad von Heydegk on the other, pending a royal judgment.\n\nSealers: the fourteen arbitrators and the three parties.",
       "img": [
         {
-          "src": "https://www.gda.bayern.de/digitalisat/iiif/6a1d8c5a-df77-4d43-b4d1-ade933466832/1/full/max/0/default.jpg"
+          "src": "https://www.gda.bayern.de/digitalisat/iiif/6a1d8c5a-df77-4d43-b4d1-ade933466832/1/full/max/0/default.jpg",
+          "seals": [
+            {
+              "person": "Ulrich von Rosenberg",
+              "position": "0.6075,0.6055",
+              "size": 0.05399999999999998,
+              "width": 0.063,
+              "wideningRotation": 21.5,
+              "rotation": 9.4,
+              "type": "full"
+            }
+          ]
         },
         {
           "src": "https://www.gda.bayern.de/digitalisat/iiif/6a1d8c5a-df77-4d43-b4d1-ade933466832/2/full/max/0/default.jpg"
         },
         {
-          "src": "https://www.gda.bayern.de/digitalisat/iiif/6a1d8c5a-df77-4d43-b4d1-ade933466832/3/full/max/0/default.jpg"
+          "src": "https://www.gda.bayern.de/digitalisat/iiif/6a1d8c5a-df77-4d43-b4d1-ade933466832/3/full/max/0/default.jpg",
+          "seals": [
+            {
+              "person": "Ulrich von Rosenberg",
+              "position": "0.5957,0.5996",
+              "size": 0.05399999999999998,
+              "width": 0.156,
+              "wideningRotation": 10.7,
+              "rotation": 5.4,
+              "type": "full"
+            }
+          ]
         },
         {
-          "src": "https://www.gda.bayern.de/digitalisat/iiif/6a1d8c5a-df77-4d43-b4d1-ade933466832/4/full/max/0/default.jpg"
+          "src": "https://www.gda.bayern.de/digitalisat/iiif/6a1d8c5a-df77-4d43-b4d1-ade933466832/4/full/max/0/default.jpg",
+          "deleted": true
         }
       ]
     }

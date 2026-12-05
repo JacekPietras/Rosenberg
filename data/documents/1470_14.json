@@ -1,6 +1,6 @@
 {
   "date": "1470",
-  "label": "to review",
+  "label": "Franken",
   "research": "The archival regest names Michel Gramsbs and sealer Mertin von Ussigheim, without describing the obligation or a Rosenberg. The close arms and medieval association of Uissigheim and Franken Rosenberg in data/books/ai_2026.json do not establish this Mertin’s kinship; the charter images may clarify the matter.",
   "entries": [
     {
@@ -10,7 +10,18 @@
       "english": "Michel Gramsbs, obligation.\n\nSeal: Martin von Uissigheim.\n\nTerm: 1470.\n\nExtent: one paper charter.",
       "img": [
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000196421%2F03_0000196421_0001_3-196421-1.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000196421%2F03_0000196421_0001_3-196421-1.jpg",
+          "seals": [
+            {
+              "person": "Martin von Uissigheim",
+              "position": "0.3757,0.8969",
+              "size": 0.06499999999999999,
+              "width": 0.032,
+              "wideningRotation": 0.6,
+              "rotation": 0,
+              "type": "full"
+            }
+          ]
         },
         {
           "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000196421%2F03_0000196421_0002_3-196421-2.jpg"

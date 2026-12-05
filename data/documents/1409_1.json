@@ -1,6 +1,6 @@
 {
   "date": "1409",
-  "label": "to review",
+  "label": "Franken",
   "research": "The Hohenlohe archive entry supplies only Conrad von Rosenberg and Leistung, without a seat, relations or detailed transaction. The date-range script and nearby records such as 1408-11-11_1.json identify contemporary Franconian Konrad of Boxberg, but the name and archival setting alone do not identify this Conrad or exclude a namesake. The linked original images could supply further evidence; the catalog description does not. https://www.landesarchiv-bw.de/plink/?f=3-194342.",
   "entries": [
     {
@@ -10,7 +10,18 @@
       "english": "Konrad von Rosenberg: performance/payment.\n\nDate: 1409.\n\nExtent: 1 document.",
       "img": [
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000194342%2F03_0000194342_0001_3-194342-1.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000194342%2F03_0000194342_0001_3-194342-1.jpg",
+          "seals": [
+            {
+              "person": "Konrad von Rosenberg",
+              "position": "0.4625,0.5427",
+              "size": 0.12400000000000004,
+              "width": 0,
+              "wideningRotation": 0,
+              "rotation": 4.7,
+              "type": "swans"
+            }
+          ]
         },
         {
           "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000194342%2F03_0000194342_0002_3-194342-2.jpg"
