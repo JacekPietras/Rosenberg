@@ -3,16 +3,28 @@
   "entries": [
     {
       "title": "Boxberg in 1872",
+      "placeId": "boxberg",
       "source": "Beschreibung der Ritterburgen in Franken, von Dekan Hermann Bauer in Weinsberg, https://drive.google.com/file/d/1XUrmB-0GKQxJKthl2LXv_xhHHdMxyekp/view",
       "url": "https://drive.google.com/thumbnail?id=1XUrmB-0GKQxJKthl2LXv_xhHHdMxyekp&sz=w1600"
     },
     {
       "title": "Bauer Wappen",
+      "placeId": "boxberg",
       "source": "Beschreibung der Ritterburgen in Franken, von Dekan Hermann Bauer in Weinsberg, https://drive.google.com/file/d/1yCjv6zshkPd2l_fZb4tUBERrS9p09yIM/view",
-      "url": "https://drive.google.com/thumbnail?id=1yCjv6zshkPd2l_fZb4tUBERrS9p09yIM&sz=w1600"
+      "url": "https://drive.google.com/thumbnail?id=1yCjv6zshkPd2l_fZb4tUBERrS9p09yIM&sz=w1600",
+      "regions": [
+        {
+          "x": 0.1346,
+          "y": 0.1921,
+          "width": 0.3919,
+          "height": 0.5479,
+          "name": "Rosenberg"
+        }
+      ]
     },
     {
       "title": "Boxberg in 1872 - Anna and Jorg",
+      "placeId": "boxberg",
       "source": "Beschreibung der Ritterburgen in Franken, von Dekan Hermann Bauer in Weinsberg, https://drive.google.com/file/d/1towrdMUuKGZHo_OrVe9Y83O1OsZh4hal/view",
       "url": "https://drive.google.com/thumbnail?id=1towrdMUuKGZHo_OrVe9Y83O1OsZh4hal&sz=w1600"
     },
@@ -59,9 +71,8 @@
       ]
     },
     {
-      "label": "armorial",
-      "title": "Nieder-Saulheim epitaphs and ancestral arms in Georg Helwich's notes",
-      "page": "4",
+      "label": "effigy",
+      "title": "Dorothea von Rosenberg",
       "source": "Anton Neugebauer, Die katholische Kirche St. Bartholomäus in Saulheim, p. 4 (2013), https://bistummainz.de/export/sites/bistum/region-rheinhessen/pfarrei/rheinhessen-mitte/.galleries/dokumente/Saulheim-Kirchenfuehrer.pdf — Augustiner-Chronik, Hessisches Staatsarchiv Darmstadt, Hs. 271, fol. 45; Fragmenta Gamans, fol. 188; Möller, Stammtafeln, pl. 74",
       "description": "Reproduction of Georg Helwich's notes on the medieval epitaphs and ancestral arms at Nieder-Saulheim. The associated epitaph identifies Dorothea as the widow of Siegfried von Dienheim and gives her birth family as von Rosenberg. The inscription records her death on 24 January 1524. The cited account notes that the Cronberg arms were included among her maternal ancestors, although her paternal grandmother was a Rüd von Bödigheim.",
       "facts": [
@@ -4249,7 +4260,16 @@
       "page": "p. 82",
       "source": "https://www.e-codices.unifr.ch/de/csg/1085/82 — https://media.e-codices.ch/iip/csg/csg-1085/csg-1085_082.jp2/full/max/0/default.jpg — https://drive.google.com/file/d/1gj3bDh13njJNB-ofEyrpWSqgWhyYeEcu/view",
       "description": "Page 82, from the manuscript dated 1530–1572. e-codices lists the manuscript under CC BY-NC 4.0.",
-      "url": "https://drive.google.com/thumbnail?id=1gj3bDh13njJNB-ofEyrpWSqgWhyYeEcu&sz=w1600"
+      "url": "https://drive.google.com/thumbnail?id=1gj3bDh13njJNB-ofEyrpWSqgWhyYeEcu&sz=w1600",
+      "regions": [
+        {
+          "x": 0.6136,
+          "y": 0.1087,
+          "width": 0.3724,
+          "height": 0.3836,
+          "name": "Swans"
+        }
+      ]
     },
     {
       "label": "armorial",
@@ -4258,7 +4278,16 @@
       "page": "p. 237",
       "source": "https://www.e-codices.unifr.ch/de/csg/1085/237 — https://media.e-codices.ch/iip/csg/csg-1085/csg-1085_237.jp2/full/max/0/default.jpg — https://drive.google.com/file/d/1imAKLaGekiIF7CLnsKYihOJQmGDDRqBj/view",
       "description": "Page 237, from the manuscript dated 1530–1572. e-codices lists the manuscript under CC BY-NC 4.0.",
-      "url": "https://drive.google.com/thumbnail?id=1imAKLaGekiIF7CLnsKYihOJQmGDDRqBj&sz=w1600"
+      "url": "https://drive.google.com/thumbnail?id=1imAKLaGekiIF7CLnsKYihOJQmGDDRqBj&sz=w1600",
+      "regions": [
+        {
+          "x": 0.0119,
+          "y": 0.1241,
+          "width": 0.3587,
+          "height": 0.4046,
+          "name": "Swans"
+        }
+      ]
     },
     {
       "label": "armorial",
@@ -4267,7 +4296,16 @@
       "page": "61",
       "source": "https://commons.wikimedia.org/wiki/File:Siebmacher061.jpg — https://upload.wikimedia.org/wikipedia/commons/9/90/Siebmacher061.jpg — https://drive.google.com/file/d/1UXBAV5hYavE522eqg5xxA0eZJgLlAnIA/view",
       "description": "Page 61, Silesian section. The Commons file page marks the scan public domain.",
-      "url": "https://drive.google.com/thumbnail?id=1UXBAV5hYavE522eqg5xxA0eZJgLlAnIA&sz=w1600"
+      "url": "https://drive.google.com/thumbnail?id=1UXBAV5hYavE522eqg5xxA0eZJgLlAnIA&sz=w1600",
+      "regions": [
+        {
+          "x": 0.404,
+          "y": 0.0778,
+          "width": 0.1932,
+          "height": 0.3015,
+          "name": "Swans"
+        }
+      ]
     },
     {
       "title": "Anna Rosenberg",
