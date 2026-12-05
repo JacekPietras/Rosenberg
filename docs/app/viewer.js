@@ -1287,7 +1287,7 @@ function renderYearSidebar(paths, labelPaths = paths) {
   const missingUrlPath = labelPaths.find(recordHasMissingUrl);
   if (missingUrlPath) labels.set(MISSING_URL_LABEL, { label: MISSING_URL_LABEL, path: missingUrlPath, count: missingUrlCount });
   const imagePaths = labelPaths.filter((path) => recordHasImages(state.documents.get(path)));
-  if (imagePaths.length) labels.set(WITH_IMAGES_LABEL, { label: WITH_IMAGES_LABEL, path: imagePaths[0], count: imagePaths.length });
+  if (imagePaths.length) labels.set(WITH_IMAGES_LABEL, { label: WITH_IMAGES_LABEL, path: imagePaths[0] });
   const transcriptionCount = labelPaths.filter((path) => {
     const labels = recordLabelForPath(path);
     return recordNeedsTranscription(state.documents.get(path)) && labels.includes('franken') && !labels.includes('to review');
