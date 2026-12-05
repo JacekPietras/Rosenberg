@@ -1,0 +1,20 @@
+{
+  "date": "1605",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.92,
+  "research": "The archival abstract expressly lists the 1605 agreement between Order master Weipert von Rosenbach and Rothenburg (Q 60). A scholarly catalogue identifies the Order grand prior Weiprecht von Rosenbach, son of Konrad, and his office and dates (https://www.e-periodica.ch/cntmng?pid=zak-002%3A1937%3A39%3A%3A387#page=13). The office and chronology identify him with the Franconian/Breuberg Rosenbach family treated in ai_2026.json; the principal 1753 dispute is later but includes his agreement. The English description uses Rosenberg where the German says Rosenbach; this discrepancy is preserved. The larger litigation is collection-level context.",
+  "entries": [
+    {
+      "source": "BayHStA, Reichskammergericht 7122",
+      "url": [
+        "https://www.gda.bayern.de/gvl/document/ee5bc47e-fbe1-46bf-8949-64551ad7e835",
+        "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++8D20ECE0-7112-4ED1-994D-E8E8939122F6&parent_id="
+      ],
+      "german": "Vergleich zwischen dem Ordensmeister Weipert von Rosenbach sowie Bürgermeistern und Rat zu Rothenburg 1605 (Q 60)",
+      "english": "Agreement between the Ordensmeister Wiprecht von Rosenberg and the mayors and council of Rothenburg, 1605 (Q 60)."
+    }
+  ]
+}
