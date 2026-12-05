@@ -123,7 +123,7 @@ Seman, Siman, Simon, Syman, Symon
 Senant, Seinand, Senand, Sigenand, Signand, Sinand, Synant
 Siboto
 Siegfried, Seifried, Seivfridt, Seyfried, Sifrid, Sifridt, Sifrit, Syfrit
-Siegmund, Siegemund, Sigismund, Sigmund
+Siegmund, Siegemund, Sigismund, Sigmund, Sigmundt
 Sinold, Senold, Senolt, Sinolt, Synold
 Stephan, Stefan
 Steyn, Stein

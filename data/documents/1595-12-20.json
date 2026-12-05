@@ -1,9 +1,6 @@
 {
   "date": "1595-12-20",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
+  "label": "Franken",
   "confidence": 0.98,
   "research": "The Würzburg archive names Konrad von Rosenberg zu Gnötzheim und Schüpf as purchaser of Christoph Rüdt’s Buch am Ahorn tithe share. The multiple explicit seats and specific estate correspond to the Franconian house in data/books/ai_2026.json and to the documented Rosenberg holdings at Buch (1497-10-21.json).",
   "entries": [
@@ -14,7 +11,7 @@
         "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++F30CE427-E6A3-484E-BF9C-E4538B3FF28F&parent_id="
       ],
       "german": "Christoph Rüdt von und zu Bödigheim und Collenberg quittiert dem Konrad v. Rosenberg zu Gnotzheim und Schüpf den Erhalt von 500 fl., für welche Summe er seinen Teil am Zehnten zu Buch am Ahorn verkauft hatte",
-      "english": "Christoph Rüdt von und zu Bödigheim und Collenberg acknowledges receipt from Konrad von Rosenberg zu Gnotzheim und Schüpf of 500 fl, the sum for which he had sold his share of the tithe at Buch am Ahorn."
+      "english": "Christoph Rüdt von und zu Bödigheim und Collenberg acknowledges receipt from Konrad von Rosenberg zu Gnotzheim zu Schüpf of 500 fl, the sum for which he had sold his share of the tithe at Buch am Ahorn."
     }
   ],
   "mention": [

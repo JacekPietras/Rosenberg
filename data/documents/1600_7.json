@@ -1,9 +1,6 @@
 {
   "date": "1600",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
+  "label": "Franken",
   "confidence": 0.98,
   "research": "The two archive map descriptions identify a dispute at Ebertsbronn and Wermutshausen and explicitly describe boundary stones bearing the Rosenberg arms of the male line extinct in 1632. This extinction date and the local estates match the Franconian house, whose final representative Albrecht Christoph held Haltenbergstetten and Waldmannshofen (https://www.waldmannshofen.de/geschichte_rothenburg_u_hatzfeldt.htm). 1600_11.json cites a photograph of the second copy of this same map.",
   "entries": [
@@ -25,13 +22,16 @@
           "src": "https://www.gda.bayern.de/digitalisat/iiif/e283abc8-183c-43cd-aaf8-896f309fb3e0/1/full/max/0/default.jpg"
         },
         {
-          "src": "https://www.gda.bayern.de/digitalisat/iiif/e283abc8-183c-43cd-aaf8-896f309fb3e0/2/full/max/0/default.jpg"
+          "src": "https://www.gda.bayern.de/digitalisat/iiif/e283abc8-183c-43cd-aaf8-896f309fb3e0/2/full/max/0/default.jpg",
+          "deleted": true
         },
         {
-          "src": "https://www.gda.bayern.de/digitalisat/iiif/6cb9a9a9-6e49-4cdd-87e4-fa2c7314b359/1/full/max/0/default.jpg"
+          "src": "https://www.gda.bayern.de/digitalisat/iiif/6cb9a9a9-6e49-4cdd-87e4-fa2c7314b359/1/full/max/0/default.jpg",
+          "deleted": true
         },
         {
-          "src": "https://www.gda.bayern.de/digitalisat/iiif/6cb9a9a9-6e49-4cdd-87e4-fa2c7314b359/2/full/max/0/default.jpg"
+          "src": "https://www.gda.bayern.de/digitalisat/iiif/6cb9a9a9-6e49-4cdd-87e4-fa2c7314b359/2/full/max/0/default.jpg",
+          "deleted": true
         }
       ]
     }

@@ -1,9 +1,6 @@
 {
   "date": "1597-1613",
-  "label": [
-    "to review",
-    "Proposed: Franken"
-  ],
+  "label": "Franken",
   "confidence": 0.98,
   "research": "The Ansbach archive explicitly identifies Georg Siegmund von Rosenberg zu Haltenbergstetten as buyer of tithes in Unter- and Oberschüpf and Sachsenflur rents. 1586-08-08.json identifies that same individual as the lord of Haltenbergstetten; all these locations correspond to Franconian holdings in data/books/ai_2026.json.",
   "entries": [
@@ -14,7 +11,7 @@
         "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++5DCF4802-92F6-4BFD-B867-4C84558047E6&parent_id="
       ],
       "german": "Verkauf des Anteils am Groß- und Kleinzehnten zu Unter- und Oberschüpf und von Zinsen zu Sachsenflur an Georg Sigmund von Rosenberg zu Haltermannstetten (= Haltenbergstetten)",
-      "english": "Sale to Georg Siegmund von Rosenberg zu Haltermannstetten (= Haltenbergstetten) of a share in the major and minor tithes at Unterschüpf and Oberschüpf and of rents at Sachsenflur."
+      "english": "Sale to Georg Siegmund von Rosenberg zu Haltermannstetten of a share in the major and minor tithes at Unterschüpf and Oberschüpf and of rents at Sachsenflur."
     }
   ],
   "mention": [
