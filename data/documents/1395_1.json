@@ -1,6 +1,6 @@
 {
   "date": "1395",
-  "label": "to review",
+  "label": "Franken",
   "research": "The Hohenlohe archive abstract identifies only Arnold von Rosenberg, Edelknecht, and an indemnity, without beneficiary, estate or relationship. Arnold the younger of Boxberg is attested in 1394-01-30.json and with his brother Eberhard in 1395-01-27.json and 1395-08-23.json, making Franken plausible, but the brief abstract does not identify this Arnold as that man. Name and archive searches did not resolve the transaction; the archive supplies original images for further reading. No proposal without a distinguishing link.",
   "entries": [
     {
@@ -10,7 +10,18 @@
       "english": "Arnold von Rosenberg, Edelknecht: indemnification; attached seal.\nTerm: 1395.\nExtent: one parchment charter.",
       "img": [
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000193884%2F03_0000193884_0001_3-193884-1.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000193884%2F03_0000193884_0001_3-193884-1.jpg",
+          "seals": [
+            {
+              "person": "Arnold von Rosenberg",
+              "position": "0.3548,0.7221",
+              "size": 0.13550000000000004,
+              "width": 0.094,
+              "wideningRotation": 0.5,
+              "rotation": 12.2,
+              "type": "full"
+            }
+          ]
         },
         {
           "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000193884%2F03_0000193884_0002_3-193884-2.jpg"

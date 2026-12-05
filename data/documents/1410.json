@@ -1,6 +1,6 @@
 {
   "date": "1410",
-  "label": "to review",
+  "label": "Franken",
   "research": "The Hohenlohe archive describes only an account and seal of Conz von Rosenberg, without identifying his office, family, or transaction. The label-range script and searches for Conz/Kunz and Hohenlohe locate several contemporary Franken bearers, but do not identify this one; other houses remain possible. The images at https://www.landesarchiv-bw.de/plink/?f=3-194343 may supply further identifying details. No proposal pending examination of the account and seal.",
   "entries": [
     {
@@ -10,7 +10,18 @@
       "english": "Kunz von Rosenberg: account; attached seal: Kunz von Rosenberg.\n\nDate: 1410.\n\nExtent: 1 deed, parchment.",
       "img": [
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000194343%2F03_0000194343_0001_3-194343-1.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000194343%2F03_0000194343_0001_3-194343-1.jpg",
+          "seals": [
+            {
+              "person": "Kunz von Rosenberg",
+              "position": "0.4211,0.7833",
+              "size": 0.12950000000000003,
+              "width": 0.35,
+              "wideningRotation": 42,
+              "rotation": 22,
+              "type": "swans"
+            }
+          ]
         },
         {
           "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000194343%2F03_0000194343_0002_3-194343-2.jpg"
