@@ -1,7 +1,11 @@
 {
   "date": "1583",
-  "label": "to review",
-  "research": "The archive abstract records revenues at Steinheim and Orb formerly held by von Rosenbach, later enfeoffed to von Schlitz gen. Görtz. The 1583-04-22_1.json and 1583-04-22_2.json abstracts identify Dietrich von Rosenbach receiving castle revenues at the same two places, corroborating the family and rights involved. The file spans 1583–1731. The prior owners are named Rosenbach, but these abstracts do not show that the Dietrich of the 1583 deeds is the same person as the Stammheim holder. The prior holders must be identified before assigning the Breuberg family label.",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.92,
+  "research": "The archival title explicitly concerns Steinheim and Orb revenues formerly held by von Rosenbach, subsequently granted to von Schlitz gen. Görtz, in a 1583–1731 file. 1583-04-22_1.json and 1583-04-22_2.json describe Dietrich von Rosenbach’s grants from those exact treasuries; 1591-11-05_1.json and 1591-11-05_2.json trace the corresponding fiefs to his sons Adam Hektor, Konrad and Dietrich. 1634-02-27_2.json and https://de.wikipedia.org/wiki/Johann_Dietrich_von_Rosenbach connect the three brothers and their father to the Breuberg family. The title’s paired rights make the identification probable, though the unnamed former holders in this later file are not individually identified in the abstract.",
   "entries": [
     {
       "source": "HStAD, E 14 G, 61/1",

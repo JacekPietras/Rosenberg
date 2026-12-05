@@ -445,7 +445,7 @@
     },
     {
       "agent": "batch3",
-      "status": "assigned",
+      "status": "completed",
       "files": [
         "data/documents/1624_2.json",
         "data/documents/1624_3.json",
@@ -461,7 +461,7 @@
     },
     {
       "agent": "batch2",
-      "status": "assigned",
+      "status": "completed",
       "files": [
         "data/documents/1626-06-30_1.json",
         "data/documents/1626_1.json",
@@ -477,7 +477,7 @@
     },
     {
       "agent": "batch1",
-      "status": "assigned",
+      "status": "completed",
       "files": [
         "data/documents/1628-02-15_1.json",
         "data/documents/1628-02-15_2.json",
@@ -490,6 +490,38 @@
         "data/documents/1628_8.json",
         "data/documents/1629-05-12.json"
       ]
+    },
+    {
+      "agent": "batch3",
+      "status": "completed",
+      "files": [
+        "data/documents/1629-10-05.json",
+        "data/documents/1629_1.json",
+        "data/documents/1629_2.json",
+        "data/documents/1629_3.json",
+        "data/documents/1629_4.json",
+        "data/documents/1630-04-12.json",
+        "data/documents/1630-04_1.json",
+        "data/documents/1630-04_2.json",
+        "data/documents/1630-10-14.json",
+        "data/documents/1630_3.json"
+      ]
+    },
+    {
+      "agent": "batch2",
+      "status": "completed",
+      "files": [
+        "data/documents/1630_4.json",
+        "data/documents/1630_5.json",
+        "data/documents/1631_2.json",
+        "data/documents/1631_3.json",
+        "data/documents/1631_4.json",
+        "data/documents/1631_5.json",
+        "data/documents/1631_6.json",
+        "data/documents/1631_8.json",
+        "data/documents/1632-07-15.json",
+        "data/documents/1632-10-30.json"
+      ]
     }
   ],
   "reassessments": [
@@ -498,7 +530,11 @@
     "data/documents/1605-06-07.json",
     "data/documents/1606-02-19.json",
     "data/documents/1604-09-13.json",
-    "data/documents/1616-02-25.json"
+    "data/documents/1616-02-25.json",
+    "data/documents/1623-08-01.json",
+    "data/documents/1583-04-22_1.json",
+    "data/documents/1583-04-22_2.json",
+    "data/documents/1583_6.json"
   ],
   "baseline": {
     "data/documents/1577_11.json": {
@@ -5765,5 +5801,13 @@
         }
       ]
     }
-  }
+  },
+  "results": {
+    "reviewed": 200,
+    "proposed": 119,
+    "unresolved": 81,
+    "unreviewed": 0
+  },
+  "validation_errors": [],
+  "other_field_changes": []
 }

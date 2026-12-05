@@ -1,6 +1,11 @@
 {
   "date": "1628",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "research": "The record identifies Johann Dietrich von Rosenbach as Electoral Mainz commissioner settling disputes in Amöneburg, Neustadt and Allendorf. 1615-07-25.json identifies Johann Dietrich as Mainz Amtmann at Amöneburg and Neustadt with his sister Margarethe and their Lindheim estate; https://personendatenbank.germania-sacra.de/index/gsn/068-01183-001 identifies the officeholder and https://de.wikipedia.org/wiki/Johann_Dietrich_von_Rosenbach connects him to Würzburg bishop Johann Hartmann. The uncommon full name and specific concurrent offices support Rosenbach.",
+  "confidence": 0.96,
   "entries": [
     {
       "source": "HStAD, F 23 A, 423/4",

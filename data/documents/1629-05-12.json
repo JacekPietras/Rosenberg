@@ -1,6 +1,11 @@
 {
   "date": "1629-05-12",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "research": "The correspondence names A. and Georg Sigmund von Rosenberg jointly with other lords regarding the Gräffingen farm in Uiffingen. 1601-02_1.json explicitly identifies brothers Albrecht Christoph and Georg Sigmund von Rosenberg as holders of Waldmannshofen, Haltenbergstetten and Schüpf. The contemporary paired names and nearby specific Uiffingen rights support this attribution, though the initial A. is not expanded in the abstract. Neumaier’s study dates Georg Sigmund’s death to January 1630, compatible with the 1629 file: https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/13009/file/BLB_Neumaier_Bauland.pdf#page=94.",
+  "confidence": 0.9,
   "entries": [
     {
       "source": "StAWü, Mainzer Regierungsarchiv Kurpfalz 1487",

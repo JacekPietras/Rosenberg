@@ -1,6 +1,11 @@
 {
   "date": "1630-04",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.94,
+  "research": "The German abstract names brothers Adam Hektor and Johann Dietrich von Rosenbach receiving the Steinheim fief. The contemporary 1630-04_1.json explicitly calls the same brothers sons of deceased Dietrich, and the 1634-02-27_2.json Berstadt renewal names the same brothers and father Dietz. Johann Dietrich’s biography ties Dietz and Walburga von Karsbach to Bishop Johann Hartmann (https://de.wikipedia.org/wiki/Johann_Dietrich_von_Rosenbach). English incorrectly renders Rosenberg.",
   "entries": [
     {
       "source": "HStAD, B 8, 9/495",
