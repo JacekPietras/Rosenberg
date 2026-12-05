@@ -1,6 +1,8 @@
 {
   "date": "1659",
-  "label": "to review",
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.95,
+  "research": "The German abstract names Franz Rudolf von Rosenbach, Lindheim Ganerbschaft Amtmann, as author of marginal notes. 1648-04-03_1.json names Franz Rudolf among the co-feoffees of Berstadt and Langsdorf with Johann Dietrich; 1657-08-14_1.json names him among recipients of Johann Dietrich’s castle fief. 1578_13.json links that same Königstein officer with Lindheim, while 1659_2.json records the family’s Lindheim ancestral estates. These combined name and estate ties support identification, though the abstract does not state kinship.",
   "entries": [
     {
       "source": "HStAD, R 21 J, 3504",

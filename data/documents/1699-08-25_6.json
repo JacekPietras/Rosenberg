@@ -1,6 +1,11 @@
 {
   "date": "1699-08-25",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.98,
+  "research": "The abstract names brothers Philipp Ludwig, Johann Hartmann and Anton Konrad Philibert von Rosenbach selling Schloss Stammheim and Wetterau estates to the Görtz heirs. 1678-12-15_1.json names the same brothers as sons of Franz Rudolf in Schackau, Sassen and Gerhards fiefs; 1634-02-27_2.json and 1623-05-26_3.json link those distinctive Fulda family fiefs to the Breuberg brothers. The name and succession are direct.",
   "entries": [
     {
       "source": "HStAD, B 8, 7/76",

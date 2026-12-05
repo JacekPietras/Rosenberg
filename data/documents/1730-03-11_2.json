@@ -1,6 +1,11 @@
 {
   "date": "1730-03-11",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.98,
+  "research": "The regest names Anton Philibert von Rosenbach’s sons holding Thundorf and enumerated fiefs. 1720-09-07_1.json gives the same father, recipients and fief package; 1700-01-19.json names Anton Philibert, son of Franz Rudolf, holding Thundorf. The named family succession and Berstadt property documented in 1678-12-15_3.json and 1634-02-27_2.json support the Breuberg family.",
   "entries": [
     {
       "source": "StAWü, Adelsarchiv von Rosenbach (Rittergut Thundorf) Urkunden 44",

@@ -1,6 +1,8 @@
 {
   "date": "1686-08-29",
-  "label": "to review",
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.99,
+  "research": "The charter names sons of Franz Rudolf von Rosenbach and the Thundorf fiefs bought from the Schaumberg brothers. The 1676 handover is directly documented in 1676-06-06.json, and https://www.schweinfurter-oberland.de/wp-content/uploads/2019/12/olk-52_web.pdf#page=12 identifies the purchasers with the family of Würzburg bishop Johann Hartmann von Rosenbach. Independent contemporary evidence naming these brothers and their father is in https://faust.mainz.de/hzeig.FAU?dm=1&ind=3&sid=247C58741&zeig=Mainz+%3CSankt+Martinsburg%3E.",
   "entries": [
     {
       "source": "StAWü, Adelsarchiv von Rosenbach (Rittergut Thundorf) Urkunden 27",

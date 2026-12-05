@@ -1,6 +1,8 @@
 {
   "date": "1725-09-10",
-  "label": "to review",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.95,
+  "research": "The 1725 abstract traces the Niederndorf subfief from the Ober-Melsendorf estate through successive overlords von Rosenberg, von Dachenrod, and Arnold von Huyn. The 1720 grant 1720-09-12.json names the same Niederndorf tithe, Crailsheim recipients and succession, tying this specific subfief to the earlier estate. 1575_4.json names the brothers Konrad, Albrecht Christoph and Georg Sigmund von Rosenberg as holders of Obermelsendorf; 1593-03-25.json identifies Christoph von Dachröden at the same estate. This chain supports the Franconian family despite the 1725 abstract omitting the earlier Rosenberg holders’ given names.",
   "entries": [
     {
       "source": "StAN, Adelsarchiv Crailsheim, Herrschaft Fröhstockheim, Urkunden 129",

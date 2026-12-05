@@ -1,6 +1,8 @@
 {
   "date": "1727-12-15",
-  "label": "to review",
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.99,
+  "research": "The Würzburg fief identifies Lothar Josef Heinrich, Johann Philipp, Karl Ignaz Adolf, Adalbert Friedrich and Karl Christoph as sons of Anton Philibert von Rosenbach, Grünsfeld Amtmann, in a four-morgen vineyard. 1718-07-11_1.json names the same family and vineyard in the preceding fief, and 1684-03-23_1.json records the father and his brothers in that vineyard. Their specific succession establishes the Breuberg house.",
   "entries": [
     {
       "source": "StAWü, Adelsarchiv von Rosenbach (Rittergut Thundorf) Urkunden 40",

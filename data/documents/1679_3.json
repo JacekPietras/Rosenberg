@@ -1,6 +1,8 @@
 {
   "date": "1679",
-  "label": "to review",
+  "label": ["to review", "Proposed: delete"],
+  "confidence": 0.95,
+  "research": "The Sulzbach archival abstract describes a complaint by Hans Pickel of Hainfeld about a handlohn demand by Hans Heinrich von Kaisersberg. It identifies the complainant, opposing party, transaction and place without naming a Rosenberg person, estate or kin. On the described specific complaint there is no apparent Rosenberg-family connection; deletion is proposed, not performed.",
   "entries": [
     {
       "source": "StAAm, Fürstentum Pfalz-Sulzbach, Regierung - Sulzbacher Akten 1257",

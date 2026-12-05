@@ -1,6 +1,8 @@
 {
   "date": "1634-02-27",
-  "label": "to review",
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.97,
+  "research": "This Monasterium abstract is the same HStAM Urk. 76 no. 3335 as 1634-02-27_1.json: it names Johann Dietrich, Johann Konrad, Weiprecht and heirs of Dietz Melchior von Rosenbach and the distinctive Berstadt and Langsdorf fiefs. Compare 1601-07-05_1.json and 1634-02-27_2.json; the latter names father Dietz and the Karsbach inheritance, matching Johann Dietrich of Lindheim (https://de.wikipedia.org/wiki/Johann_Dietrich_von_Rosenbach). The English Rosenberg rendering differs from the original abstract.",
   "entries": [
     {
       "source": "Hessisches Staatsarchiv Marburg (HStAM) Urkunde in der Datenbank des Archivs, 3335",

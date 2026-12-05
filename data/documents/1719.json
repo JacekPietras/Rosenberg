@@ -1,6 +1,11 @@
 {
   "date": "1719",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.96,
+  "research": "The archive describes the von Rosenbach fief at Berstadt as a stone house, two farms, three hides and part of an unspecified revenue. 1634-02-27_2.json documents the same distinctive Berstadt house, two farms, three hides and Langendorff rent for Johann Dietrich and his brothers; 1678-12-15_3.json describes the same fief for Franz Rudolf’s sons. The archive title is truncated but its specified package identifies the Breuberg family property.",
   "entries": [
     {
       "source": "HStAM, 95, 2412/3",

@@ -1,6 +1,11 @@
 {
   "date": "1730",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.96,
+  "research": "The archive identifies Franz Albrecht von Rosenbach as commander of Basel and Rheinfelden, whose estate was administered in 1730. https://de.wikipedia.org/wiki/Johanniterkommende_Basel records Franz Albert as commander 1700–1730 and great-nephew of commander Johann Conrad von Rosenbach. 1634-02-27_2.json identifies Johann Conrad the Johanniter knight as Johann Dietrich’s brother; 1700-01-19.json names Franz Albrecht, a Maltese commander and Franz Rudolf’s son, among the same family. These distinctive office, kinship and date support the Breuberg attribution.",
   "entries": [
     {
       "source": "Generallandesarchiv Karlsruhe 89 Nr. 342",

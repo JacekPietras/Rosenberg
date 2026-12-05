@@ -1,6 +1,8 @@
 {
   "date": "1699-08-25",
-  "label": "to review",
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.99,
+  "research": "The power of attorney names brothers Philipp Ludwig, Johann Hartmann and Anton Konrad Philibert von Rosenbach in a loan for the Mosbach estate. 1684-03-23_2.json identifies these same brothers as Franz Rudolf’s sons, and 1699-08-25_1.json records their Lindheim Castle transaction. Their combined names and kinship establish the Breuberg family.",
   "entries": [
     {
       "source": "HStAD, B 8, 7/73",

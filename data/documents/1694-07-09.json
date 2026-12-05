@@ -1,6 +1,8 @@
 {
   "date": "1694-07-09",
-  "label": "to review",
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.99,
+  "research": "The deed names Maria Sophia Elisabeth von Rosenbach, wife of Johann Werner Schenk von Stauffenberg. The ancestry proof at https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails?archivalDescriptionId=5362152 lists Maria Sophia and Johann Werner as parents of Maria Anna Franzisca, then Franz Rudolph von Rosenbach and Sidonia von Hettersdorf as Maria Sophia’s parents. The 1656 marriage contract identifies Franz Rudolf’s parents and wife at https://www.rambow.de/download/Deutsche-Adelsproben-Bd-2.pdf#page=153, connecting her to the Breuberg family (also 1638_5.json).",
   "entries": [
     {
       "source": "Staatsarchiv Sigmaringen Dep. 38 T 4 Nr. 422",

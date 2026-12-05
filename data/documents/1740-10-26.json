@@ -1,6 +1,8 @@
 {
   "date": "1740-10-26",
-  "label": "to review",
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.88,
+  "research": "The Basel Johanniter settlement concerns Adam Hektor von Rosenbach’s 1597 claim against Baden-Durlach. A municipal archival finding aid records Adam Hektor and a Johanniter prior in the 1597 Hiltelingen purchase (https://www.weil-am-rhein.de/site/weil-am-rhein-2020/get/params_E1372061680/2550439/Findbuch%20Haltingen_komplett.pdf). This uncommon name, date, Baden and order context support identification with the Hiltelingen holder whose family is traced in 1701_2.json; the abstract does not explicitly connect this particular debt to the purchase.",
   "entries": [
     {
       "source": "Generallandesarchiv Karlsruhe 36 Nr. 1531",

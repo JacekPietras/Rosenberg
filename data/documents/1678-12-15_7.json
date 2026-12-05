@@ -1,6 +1,8 @@
 {
   "date": "1678-12-15",
-  "label": "to review",
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.99,
+  "research": "The charter confirms Schackau, Kleinsassen and Gerharts fiefs for sons of the late Franz Rudolf von Rosenbach. 1676-08-21_1.json records the same fief for those sons, confirmed by Johann Konrad and Franz Christoph; 1648-04-03_1.json joins those men and Franz Rudolf with Johann Dietrich in Berstadt and Langsdorf, while 1578_13.json links him to Lindheim and Staden. This chain identifies the Breuberg family.",
   "entries": [
     {
       "source": "Hessisches Staatsarchiv Marburg (HStAM) Urkunde in der Datenbank des Archivs, 3352",

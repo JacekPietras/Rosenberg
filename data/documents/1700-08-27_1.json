@@ -1,6 +1,11 @@
 {
   "date": "1700-08-27",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.97,
+  "research": "The abstract names brothers Philipp Ludwig, Johann Hartmann and Anton Konrad Philibert von Rosenbach selling a castle fief to Dorothea Christina von Schlitz gen. Görtz. 1678-12-15_1.json names those same brothers as sons of Franz Rudolf, whose Berstadt fief in 1678-12-15_3.json matches the Breuberg brothers’ property in 1634-02-27_2.json. The 16 florin 8 turno amount is described for Steinheim here but for Orb in 1657-08-14_2.json, an inconsistency requiring review; attribution rests on the named brothers, not resolving this fief discrepancy.",
   "entries": [
     {
       "source": "HStAD, B 8, 9/612",

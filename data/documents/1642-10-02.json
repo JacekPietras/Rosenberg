@@ -1,6 +1,11 @@
 {
   "date": "1642-10-02",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.94,
+  "research": "The German archival abstract names Philipp Christoph von Rosenbach as administrator of the Fulda provostry Höchst; the English renders the surname Rosenberg. https://de.wikipedia.org/wiki/Kloster_H%C3%B6chst identifies him as provost from 1642, while Germania Sacra identifies a Fulda capitular of that name (https://personendatenbank.germania-sacra.de/index/gsn/068-00442-001). https://de.wikipedia.org/wiki/Johann_Dietrich_von_Rosenbach identifies Philipp Christoph as Johann Dietrich’s son and Fulda provost, connecting him to the Breuberg family.",
   "entries": [
     {
       "source": "HStAM, Urk. 96, 306",

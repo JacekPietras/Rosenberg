@@ -1,6 +1,11 @@
 {
   "date": "1700",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.95,
+  "research": "The archive volume explicitly concerns the Odenwald knight-canton status and tax disputes of the lords von Rosenberg and their Hatzfeldt successors. Neumaier documents the Hatzfeld acquisition of the former Rosenberg estates and resulting disputes about payment to the Odenwald canton (https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/13009/file/BLB_Neumaier_Bauland.pdf#page=95). This specific estate succession and tax question identify the Franconian family despite the later date of the volume.",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein Ni 10 Bd 42",

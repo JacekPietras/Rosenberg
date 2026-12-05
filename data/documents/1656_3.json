@@ -1,6 +1,11 @@
 {
   "date": "1656-1660",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.97,
+  "research": "The archive inventory names Johann Konrad von Rosenbach, commander of Rothenburg and Kleinerdlingen, whose heir the Order of St John’s receiver was among Augsburg’s creditors. https://www.rhrdigital.de/antiqua.7.752 independently names Johann Konrad as commander at Rothenburg and Kleinerdlingen; 1634-02-27_2.json identifies Johann Conrad the Johanniter knight as brother of Johann Dietrich von Rosenbach of the Breuberg family. This inheritance claim concerns him directly despite the many other creditors; the English changes his name to Rosenberg.",
   "entries": [
     {
       "source": "BayHStA, Reichskammergericht 3345/1",

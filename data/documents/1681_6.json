@@ -1,6 +1,8 @@
 {
   "date": "1681",
-  "label": "to review",
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.98,
+  "research": "The abstract concerns the death in 1681 of the von Rosenbach provost of Blankenau. The local church history identifies Philipp Christoph von Rosenbach as provost until his death in 1681 (https://www.katholische-kirche-heiligkreuz.de/uploads/uHcva9pj/02-Kirche-Blankenau-bebildert-2023-08-16.pdf#page=2), and https://de.wikipedia.org/wiki/Johann_Dietrich_von_Rosenbach identifies the Blankenau provost Philipp Christoph as Johann Dietrich’s son.",
   "entries": [
     {
       "source": "HStAM, 94, 1302",

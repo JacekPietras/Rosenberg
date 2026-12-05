@@ -1,6 +1,11 @@
 {
   "date": "1704",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.97,
+  "research": "The abstract names Philipp Ludwig, Johann Hartmann and Anton Conrad Philibert von Rosenbach in a complaint about the Thundorf knight fief. 1700-01-19.json identifies these same brothers as sons of Franz Rudolf and lists the Thundorf fief, while 1678-12-15_3.json connects their Berstadt fief package to the Breuberg brothers’ property in 1634-02-27_2.json. The named parties and exact fief support the identification; the final term in the abstract remains uncertain.",
   "entries": [
     {
       "source": "StAWü, Lehensachen 4761",

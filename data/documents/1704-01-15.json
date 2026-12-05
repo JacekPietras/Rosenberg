@@ -1,6 +1,11 @@
 {
   "date": "1704-01-15",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.98,
+  "research": "The regest names brothers Philipp Ludwig, Johann Hartmann, Franz Albrecht and Anton Philibert von Rosenbach as sons of the late Franz Rudolf, Rothenfels Amtmann, receiving the Theinfeld tithe. 1678-12-15_1.json names the same four sons in Schackau and Gerhards fiefs; 1678-12-15_3.json and 1634-02-27_2.json connect their Berstadt fief with the Breuberg brothers. The named parentage and successive fiefs establish attribution.",
   "entries": [
     {
       "source": "StAWü, Adelsarchiv von Rosenbach (Rittergut Thundorf) Urkunden 29",

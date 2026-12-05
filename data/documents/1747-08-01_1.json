@@ -1,6 +1,8 @@
 {
   "date": "1747-08-01",
-  "label": "to review",
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.99,
+  "research": "The charter names brothers Johann Philipp, Würzburg canon, and Adalbert Friedrich, Amtmann of Arnstein, as sons of Anton Philibert von Rosenbach in their enfeoffment with a Würzburg vineyard. Same vineyard, brothers and father occur in 1734-10-22_2.json, while 1734-10-22_1.json ties them to Thundorf and 1686-08-29.json identifies Anton Philibert as son of Franz Rudolf of the Breuberg family.",
   "entries": [
     {
       "source": "StAWü, Adelsarchiv von Rosenbach (Rittergut Thundorf) Urkunden 50",

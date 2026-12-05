@@ -1,6 +1,8 @@
 {
   "date": "1750-1800",
-  "label": "to review",
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.98,
+  "research": "The Zeil tithe extract explicitly names the Freiherren von Rosenbach in Thundorf as coholders. 1750-04-29_1.json names Johann Philipp and Adalbert Friedrich von Rosenbach as Thundorf fiefholders and lists several specific Zeil tithes; 1718-07-11_2.json records their earlier family succession. The distinctive co-tenure and Thundorf seat establish the Breuberg house, although this is a later copy of a 1703 description.",
   "entries": [
     {
       "source": "StAWü, Rentamt Zeil (Bände) 37/a",

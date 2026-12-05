@@ -1,6 +1,8 @@
 {
   "date": "1680",
-  "label": "to review",
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.99,
+  "research": "The file includes a letter from Philipp Christoph von Rosenbach, Blankenau provost, in a marriage-banns complaint. 1660-05-19.json records his appointment as Blankenau provost, and 1659_2.json identifies him as Johann Hartmann’s brother with ancestral Stammheim and Lindheim estates. His full name and specific office establish the Breuberg family.",
   "entries": [
     {
       "source": "HStAD, F 27 A, 33/177",

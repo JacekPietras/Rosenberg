@@ -1,6 +1,8 @@
 {
   "date": "1722-12-17",
-  "label": "to review",
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.98,
+  "research": "The 1722 settlement, preserved here in Latin and additional copies, expressly excepts the von Rosenbach family’s patronage at Eckweisbach and Kleinsassen from a transfer of ecclesiastical jurisdiction. The earlier fief 1676-08-21_4.json names the family and these holdings; https://www.wessenberg.at/wessenbergiana/rosenbach.htm independently documents its Schackau/Kleinsassen possessions. Compare 1722-12-16.json and 1722-12-20_1.json for related versions.",
   "entries": [
     {
       "source": "HStAM, Urk. 75, 2151",

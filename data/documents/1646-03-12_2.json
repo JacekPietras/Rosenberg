@@ -1,6 +1,8 @@
 {
   "date": "1646-03-12",
-  "label": "to review",
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.99,
+  "research": "The Monasterium abstract of HStAM Urk. 76 no. 3812 duplicates 1646-03-12_1.json, naming Johann Dietrich von Rosenbach among the grantees of Staden castle, town and court. His Staden co-heirship and family are described at https://de.wikipedia.org/wiki/Johann_Dietrich_von_Rosenbach. The English rendering incorrectly says Rosenberg.",
   "entries": [
     {
       "source": "Hessisches Staatsarchiv Marburg (HStAM) Urkunde in der Datenbank des Archivs, 3812",

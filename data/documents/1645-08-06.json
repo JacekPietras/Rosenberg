@@ -1,6 +1,11 @@
 {
   "date": "1645-08-06",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.96,
+  "research": "The archive abstract names Johann Dietrich von Rosenbach as Oberamtmann at Königstein and concerns Johannes Metzler of Lindheim. 1657-08-14_1.json records the same Königstein office and full name in a fief succession, and 1634-02-27_2.json names Johann Dietrich and his brothers in the Berstadt family fief. These distinctive office and family links establish the Breuberg Rosenbach attribution; the English wrongly says Rosenberg.",
   "entries": [
     {
       "source": "HStAD, B 8, 6/364",

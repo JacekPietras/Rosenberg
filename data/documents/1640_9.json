@@ -1,6 +1,8 @@
 {
   "date": "1640",
-  "label": "to review",
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.98,
+  "research": "The abstract identifies Johann Dietrich von Rosenbach, Oberamtmann zu Königstein, and a dispute over Staden and Stammheim property. 1578_13.json records the same officeholder’s Staden and Lindheim interests, and https://schloesser.gnm.de/wiki/Florstadt-Stammheim%2C_Schloss names Johann Dietrich as successor at Stammheim. The name, office and particular estates identify the Breuberg Rosenbach house; the English erroneously renders the name Rosenberg.",
   "entries": [
     {
       "source": "HStAD, F 1, 231/6",

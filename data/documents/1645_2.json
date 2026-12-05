@@ -1,6 +1,8 @@
 {
   "date": "1645",
-  "label": "to review",
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.95,
+  "research": "The archive abstract records the von Rosenbach share in the Staden co-heir community and court. The enfeoffment in 1646-03-12_1.json names Johann Dietrich von Rosenbach as a Staden co-heir, while https://de.wikipedia.org/wiki/Johann_Dietrich_von_Rosenbach independently identifies his co-heirship there. The abstract does not name the person enfeoffed in 1645.",
   "entries": [
     {
       "source": "HStAD, E 14 G, 179/13",

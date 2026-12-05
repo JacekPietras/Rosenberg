@@ -1,6 +1,11 @@
 {
   "date": "1692",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.91,
+  "research": "The German archival title identifies von Rosenbach as von Eberstein heirs in a Fulda dispute about the Sassen Catholic pastor and teacher. 1623-05-26_3.json records the Breuberg brothers’ fiefs at Schackau and Kleinsassen, and https://de.wikipedia.org/wiki/Amt_Schackau describes the Eberstein and Rosenbach interests in Schackau. The shared specific jurisdiction and inheritance connect this dispute to their family, although the abstract names no individual; the English changes the syntactic relationship of Eberstein heirs and Rosenbach.",
   "entries": [
     {
       "source": "HStAM, 95, 1436",

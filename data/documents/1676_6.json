@@ -1,6 +1,11 @@
 {
   "date": "1676-1765",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.84,
+  "research": "The archive describes von Rosenbach and von Erthal fiefs at Schonungen, including a 1676 fief charter. The Thuringian archival inventory describes Schonungen fiefs attached to the Rosenbach castle of Thundorf (https://www.archive-in-thueringen.de/de/findbuch/view/phrase/Me%C3%9F/exactphrase/1/limit/10/submit/Suche%2Bstarten/page/6/searchphrase/Me%C3%9F/bestand/23485/systematik/27152), though that description is for a later renewal. The Franconian knightly-history register groups Thundorf with Schackau among the same Rosenbach possessions (https://www.koeblergerhard.de/HELD-HP/held820140318schoenegger_zweispaltig.pdf); 1623-05-26_3.json connects Schackau to the Breuberg brothers. The abstract does not identify a holder, and contemporaneous confirmation of the 1676 fief would strengthen the chain.",
   "entries": [
     {
       "source": "StAWü, Lehensachen 6999",

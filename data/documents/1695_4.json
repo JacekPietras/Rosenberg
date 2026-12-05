@@ -1,6 +1,8 @@
 {
   "date": "1695-1701",
-  "label": "to review",
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.99,
+  "research": "The archive directly names brothers Philipp Ludwig, Johann Hartmann and Anton Conrad Philibert von Rosenbach complaining about co-heir Christian Ludwig von Oynhausen. The earlier charter 1686-08-29.json names them as sons of Franz Rudolf in the family’s Thundorf fief; the Mainz archival charter https://faust.mainz.de/hzeig.FAU?dm=1&ind=3&sid=247C58741&zeig=Mainz+%3CSankt+Martinsburg%3E independently gives their father Franz Rudolf and their uncles Johann Konrad and Franz Christoph.",
   "entries": [
     {
       "source": "StAWü, Mainzer Regierungsarchiv Ritterschaft 559/1498",

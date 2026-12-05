@@ -1,6 +1,11 @@
 {
   "date": "1742-08-13",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.98,
+  "research": "The archive explicitly names Johann Philipp and Adalbert Friedrich as sons of Anton Philibert von Rosenbach and gives the vineyard at Stein in Würzburg and late brother Karl Christoph. 1720-09-07_2.json names the same brothers, father and vineyard fief; 1700-01-19.json identifies Anton Philibert as son of Franz Rudolf holding Thundorf. The distinct kin and fief succession links the Breuberg family.",
   "entries": [
     {
       "source": "StAWü, Adelsarchiv von Rosenbach (Rittergut Thundorf) Urkunden 48",

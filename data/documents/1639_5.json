@@ -1,6 +1,8 @@
 {
   "date": "1639-1639",
-  "label": "to review",
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.98,
+  "research": "The German abstract identifies Johann Dietrich von Rosenbach as Amtmann at Königstein. Germania Sacra independently identifies Johann Dietrich von Rosenbach (1581–1656), Oberamtmann there and Burgmann at Friedberg: https://personendatenbank.germania-sacra.de/index/gsn/068-01183-001. 1578_13.json connects the same named officeholder to the family’s Lindheim and Staden interests. The English translation incorrectly changes Rosenbach to Rosenberg.",
   "entries": [
     {
       "source": "StAWü, Mainzer Regierungsarchiv Reichsstädte 519/538",

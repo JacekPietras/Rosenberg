@@ -1,6 +1,11 @@
 {
   "date": "1700-08-27",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.97,
+  "research": "The abstract names brothers Philipp Ludwig, Johann Hartmann and Anton Konrad Philibert von Rosenbach selling an Orb castle fief to Dorothea Christina von Schlitz gen. Görtz. 1678-12-15_1.json names the same brothers as Franz Rudolf’s sons and 1678-12-15_3.json links their Berstadt succession to 1634-02-27_2.json. The amount and revenue office appear switched relative to the 1657 fief abstracts (1657-08-14_1.json and 1657-08-14_2.json); the named brothers support family attribution independently of that discrepancy.",
   "entries": [
     {
       "source": "HStAD, B 8, 9/611",

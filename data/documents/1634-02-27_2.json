@@ -1,6 +1,8 @@
 {
   "date": "1634-02-27",
-  "label": "to review",
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.97,
+  "research": "The German abstract names Johann Dieterich von Rosenbach, his brother Johann Conrad, nephew Weipprecht son of Adam Hector and heirs of Dietz Melchior; the English text incorrectly renders Rosenbach as Rosenberg. The Berstadt and Langsdorf fiefs and brothers correspond to 1601-07-05_1.json and the counterparts 1634-02-27_1.json and 1634-02-27_4.json. The father Dietz and Karsbach inheritance support the identification with Johann Dietrich of Lindheim (https://de.wikipedia.org/wiki/Johann_Dietrich_von_Rosenbach).",
   "entries": [
     {
       "source": "HStAM, Urk. 93, 403",

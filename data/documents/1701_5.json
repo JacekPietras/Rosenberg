@@ -1,6 +1,11 @@
 {
   "date": "1701",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.95,
+  "research": "The archive describes the Görtz widow’s suit against Christian Ludwig von Oeynhausen over joint-heirship rights in Wetterau estates acquired from Wallenstein and von Rosenbach. 1699-09-01.json names Dorothea Christina von Schlitz gen. Görtz taking possession of Stammheim, Altenstadt, Heegheim, Enzheim and Berstadt from the three Rosenbach brothers; 1678-12-15_1.json identifies them as Franz Rudolf’s sons. https://lagis.hessen.de/de/orte/burgen-schloesser-herrenhaeuser/alle-eintraege/14682?kontext=xsearch&okz=440001040&zeiger=3 identifies Wallenstein and Rosenbach among Lindheim co-owners. The file abstract does not enumerate its specific estates.",
   "entries": [
     {
       "source": "HStAD, F 23 A, 698/1",

@@ -1,6 +1,8 @@
 {
   "date": "1634-08-11",
-  "label": "to review",
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.98,
+  "research": "The archive abstract names Johann Dietrich von Rosenbach as a signatory among the co-heirs of Lindheim Castle. Johann Dietrich von Rosenbach is independently identified as a Lindheim co-heir (https://de.wikipedia.org/wiki/Johann_Dietrich_von_Rosenbach), matching the family seat information in data/books/ai_2026.json. The English rendering says Rosenberg, unlike the German source.",
   "entries": [
     {
       "source": "HStAD, B 8, 9/496",

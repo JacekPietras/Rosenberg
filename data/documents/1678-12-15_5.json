@@ -1,6 +1,8 @@
 {
   "date": "1678-12-15",
-  "label": "to review",
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.98,
+  "research": "The Fulda abstract records the von Rosenbach family’s sale of its shares in Schackau and Eckweisbach and the Berstadt estate. 1676-08-21_1.json names Franz Christoph and Johann Konrad von Rosenbach confirming Schackau fiefs for the sons of Franz Rudolf, while 1648-04-03_1.json names Johann Dietrich with Franz Rudolf, Franz Christoph and Johann Konrad in the specific Berstadt fief. 1578_13.json connects Johann Dietrich to the Breuberg family’s Lindheim and Staden estates. The combined estates and holders support attribution.",
   "entries": [
     {
       "source": "Hessisches Staatsarchiv Marburg (HStAM) Urkunde in der Datenbank des Archivs, 535",

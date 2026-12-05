@@ -1,6 +1,11 @@
 {
   "date": "1656",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.95,
+  "research": "The abstract names a von Rosenbach widow’s petition for a Königstein building plot from the Braunfels fief in 1656. 1656-06-17.json names Anna Maria von Rosenbach née von Kronberg, widow, buying the same Königstein Braunfelsen plot in that year. https://de.wikipedia.org/wiki/Johann_Dietrich_von_Rosenbach identifies Anna Maria as the wife of Königstein Oberamtmann Johann Dietrich, deceased 1656, linking her to the Breuberg family.",
   "entries": [
     {
       "source": "HHStAW, 121, Rosenbach 1",

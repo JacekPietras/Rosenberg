@@ -1,6 +1,11 @@
 {
   "date": "1668-02-01",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.96,
+  "research": "The German archive abstract names Philipp Christoph von Rosenbach as Fulda capitular and Blankenau provost, granting a mill fief. 1650-03-11_1.json names the same person with the same offices; https://de.wikipedia.org/wiki/Johann_Dietrich_von_Rosenbach identifies the Blankenau provost Philipp Christoph as Johann Dietrich’s son and thus a member of the Breuberg family. English incorrectly changes Rosenbach to Rosenberg.",
   "entries": [
     {
       "source": "HStAD, B 8, 8/208",

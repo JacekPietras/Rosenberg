@@ -1,6 +1,11 @@
 {
   "date": "1699",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.97,
+  "research": "The abstract names brothers Philipp Ludwig, Johann Hartmann and Anton Konrad Philibert von Rosenbach accepting Wilhelm Balthasar von Schlitz as a co-heir, provenance Lindheim. 1678-12-15_1.json names the same brothers as Franz Rudolf’s sons and 1678-12-15_3.json links their Berstadt fief package with the brothers’ family fiefs of 1634-02-27_2.json, identifying the Breuberg line. 1699-09-01.json describes the same named brothers transferring property to the Schlitz family.",
   "entries": [
     {
       "source": "HStAD, E 12, 204/14",

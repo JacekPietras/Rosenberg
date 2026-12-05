@@ -1,6 +1,8 @@
 {
   "date": "1634-02-27",
-  "label": "to review",
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.97,
+  "research": "The archive abstract explicitly names brothers Johann Konrad and Johann Dietrich and Weiprecht von Rosenbach, and their Schackau and Kleinsassen fiefs. The Rosenbach family held Schackau and Kleinsassen (https://www.wessenberg.at/wessenbergiana/rosenbach.htm); same people and date as the Berstadt grant in 1634-02-27_2.json. Monasterium duplicate: 1634-02-27_5.json. The English rendering incorrectly says Rosenberg.",
   "entries": [
     {
       "source": "HStAM, Urk. 76, 3343",

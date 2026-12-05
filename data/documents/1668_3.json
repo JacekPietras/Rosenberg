@@ -1,6 +1,11 @@
 {
   "date": "1668",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.9,
+  "research": "The archive names Lindheim bailiff Franz Rudolf von Rosenbach as author of a 1668 resolution. 1659_7.json gives the same full name and Lindheim Ganerbschaft office; 1657-08-14_1.json names Franz Rudolf among Johann Dietrich’s fief successors and 1659_2.json describes their Lindheim ancestral estates. The combination supports the Breuberg attribution, though kinship is not stated in this abstract. English changes Rosenbach to Rosenberg.",
   "entries": [
     {
       "source": "HStAD, R 21 J, 1671",

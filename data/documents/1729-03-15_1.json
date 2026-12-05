@@ -1,6 +1,11 @@
 {
   "date": "1729-03-15",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.98,
+  "research": "The abstract names sons of Anton Philibert von Rosenbach, Amtmann zu Grünsfeld, receiving four Morgen of vineyard at Stein in Würzburg. 1720-09-07_2.json names the same brothers and father receiving the identical vineyard; 1720-09-07_1.json connects them to the Thundorf fief, granted in 1700-01-19.json to Anton Philibert, son of Franz Rudolf. The family succession is linked to the Breuberg brothers by the Berstadt fiefs in 1678-12-15_3.json and 1634-02-27_2.json.",
   "entries": [
     {
       "source": "StAWü, Adelsarchiv von Rosenbach (Rittergut Thundorf) Urkunden 41",

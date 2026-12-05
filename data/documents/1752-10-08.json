@@ -1,6 +1,8 @@
 {
   "date": "1752-10-08",
-  "label": "to review",
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.98,
+  "research": "The papal transumpt repeats the 1751 Fulda–Würzburg settlement and the 1722 agreement inserted within it, including the express reservation of the von Rosenbach family’s patronage at Eckweisbach and Kleinsassen. Compare 1722-12-17_1.json and the 1676-08-21_4.json family fief; https://www.wessenberg.at/wessenbergiana/rosenbach.htm links this family with Schackau/Kleinsassen. This is a transumpt of the historical settlement, not a separate family party.",
   "entries": [
     {
       "source": "HStAM, Urk. 100, 5101",

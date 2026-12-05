@@ -1,6 +1,11 @@
 {
   "date": "1676-1677",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.94,
+  "research": "The archive explicitly calls Balthasar Dieterich a von Rosenbach subject at Poppenlauer in 1676–1677. The Haus der Bayerischen Geschichte identifies the Rosenbach acquisition of the former Schaumberg-Thundorf holdings there in 1675–1676 (https://hdbg.eu/juedisches_leben/gemeinde/poppenlauer/1179), and the knightly-history register groups Poppenlauer and Thundorf with Schackau under the same Rosenbach family (https://www.koeblergerhard.de/HELD-HP/held820140318schoenegger_zweispaltig.pdf). 1623-05-26_3.json links Schackau to Johann Dietrich and his Breuberg brothers.",
   "entries": [
     {
       "source": "StAWü, Hochstift Würzburg Weltliche Regierung Gebrechenamt III B 51",

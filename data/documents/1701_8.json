@@ -1,6 +1,11 @@
 {
   "date": "1701-1800",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.94,
+  "research": "The archival description presents an eighteenth-century view of the Kleinerdlingen Johanniter commandery, whose castle it states was built 1610–1614 by commander Johann Konrad von Rosenbach. https://www.rhrdigital.de/antiqua.7.752 independently names Johann Konrad as commander at Kleinerdlingen and Rothenburg; 1634-02-27_2.json names Johann Conrad the Johanniter knight as Johann Dietrich’s brother in the Breuberg family fief. The image documents the commander’s building; the construction attribution is catalogue context citing literature rather than the view itself.",
   "entries": [
     {
       "source": "BayHStA, PLANSAMMLUNG 21494/b",

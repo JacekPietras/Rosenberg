@@ -1,6 +1,11 @@
 {
   "date": "1668",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.9,
+  "research": "The archival abstract names Franz Rudolf von Rosenbach as the Lindheim bailiff issuing a marginal resolution. 1659_7.json names the same full name and Lindheim Ganerbschaft office in 1659; 1657-08-14_1.json names Franz Rudolf among the holders succeeding Königstein Oberamtmann Johann Dietrich, and 1659_2.json records this family’s Lindheim ancestral estates. These combined full name, office and family-estate links support identification, although the abstract does not state kinship.",
   "entries": [
     {
       "source": "HStAD, R 21 J, 3507",

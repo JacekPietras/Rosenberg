@@ -1,6 +1,11 @@
 {
   "date": "1699",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.96,
+  "research": "The archive describes a von Rosenbach Berstadt fief consisting of a stone house, two farms, three hides and part of an unspecified revenue. 1634-02-27_2.json documents the same distinctive Berstadt house, two farms and three hides with Langendorff rent for Johann Dietrich and his brothers, and 1678-12-15_3.json names Franz Rudolf’s sons as successors to that same fief package. The 1699 abstract truncates the description of the final item, but the stated property combination is distinctive.",
   "entries": [
     {
       "source": "HStAM, 95, 2412/2",

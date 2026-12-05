@@ -1,6 +1,8 @@
 {
   "date": "1632-12-03",
-  "label": "to review",
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.9,
+  "research": "The German archival abstract names Katharina and the signatory Johann Dietrich von Rosenbach; the English rendering Rosenberg is inconsistent with it. The similarly named Mainz councillor in 1578_13.json held Lindheim and Staden and belongs to the Rosenbach family; an Austrian archival case also associates Johann Dietrich with the Carben brothers in 1631: https://archivinformationssystem.at/detail.aspx?ID=4042278. This supports the Rosenbach attribution, although the abstract does not explicitly state the signatory’s relationship to Katharina.",
   "entries": [
     {
       "source": "HStAM, Urk. 72, 411",

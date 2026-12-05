@@ -1,6 +1,11 @@
 {
   "date": "1731-01-18",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.96,
+  "research": "The Fulda charter names Lothar Gottfried, Johann Philipp, Adalbert Friedrich and Karl Anton von Rosenbach as holders of Schackau, Sassen, Gerhards and other properties. 1729-03-10_1.json names the first three in the same Schackau, Kleinsassen and Gerharts fiefs; 1623-05-26_3.json documents that distinctive family fief for Johann Dietrich and his brothers. The same specific estate succession supports the Breuberg family; English incorrectly says Rosenberg.",
   "entries": [
     {
       "source": "HStAM, Urk. 146, 104",

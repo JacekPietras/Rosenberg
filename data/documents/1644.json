@@ -1,6 +1,11 @@
 {
   "date": "1644",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.9,
+  "research": "The German abstract names Dietrich von Rosenbach reporting to Mainz about Ilbenstadt monastery. 1608-10-26_1.json records Johann Dietrich von Rosenbach’s election to the Friedberg castle regiment and specific promise to protect Ilbenstadt convent, connecting the distinctive monastery to the Breuberg family’s Johann Dietrich (see 1634-02-27_2.json for his kinship). The abstract gives Dietrich without Johann, so the identification is an inference; the English says Rosenberg.",
   "entries": [
     {
       "source": "StAWü, Mainzer Regierungsarchiv Fragmente 598/396",

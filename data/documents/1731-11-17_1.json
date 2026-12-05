@@ -1,6 +1,8 @@
 {
   "date": "1731-11-17",
-  "label": "to review",
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.99,
+  "research": "Both marriage-contract abstracts name Johann Philipp and Adalbert Friedrich Gottfried von Rosenbach among the sealers. The 1734 charter 1734-10-22_1.json names the same brothers as sons of Anton Philibert and holders of Thundorf; 1686-08-29.json identifies their father among Franz Rudolf’s sons. Additionally the bride’s grandmother Maria Sophia von Rosenbach and her parents are traced in https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails?archivalDescriptionId=5362152 and 1694-07-09.json. The abstract lists the sealers but does not state their exact relationship to the bridal couple.",
   "entries": [
     {
       "source": "HHStAW, 128/1, 1103",

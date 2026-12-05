@@ -1,6 +1,11 @@
 {
   "date": "1676",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.96,
+  "research": "The archive abstract identifies the 1676 sale of an Altenstadt hide by Volprecht Ludwig von Buseck to von Rosenbach and identifies this field book as the model for the Altenstadt section of the 1679 rent book F 23 B 35/2. 1676_2.json describes that 35/2 volume as the ancestral-estate inventory for Bishop Johann Hartmann von Rosenbach; 1675-10-12.json names Volprecht Ludwig von Buseck and Franz Christoph and Johann Konrad von Rosenbach in an Altenstadt estate exchange in their capacity as Bishop Johann Hartmann’s executors and Franz Rudolf’s children’s guardians. The specific seller, estate and inventory link the Breuberg family.",
   "entries": [
     {
       "source": "HStAD, F 23 B, 35/3",
