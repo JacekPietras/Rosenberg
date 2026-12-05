@@ -42,7 +42,7 @@ export function createEntityScreens({
       const entries = Array.isArray(doc?.entries) ? doc.entries : [];
       const start = mentions.length;
       entries.forEach((entry, index) => {
-      const factMatch = [...(entry.facts || []), ...(entry.guesses || [])].some((fact) => kind === 'person' ? factPersonMatch(fact, state.person || entity.id || entity.name, getPeople()) : matchesPlace(fact));
+      const factMatch = [...(entry.facts || []), ...(entry.guesses || [])].some((fact) => kind === 'person' ? factPersonMatch(fact, state.person || entity.id || entity.name, getPeople()) : matchesPlace(fact) || patterns.some((pattern) => { pattern.lastIndex = 0; return pattern.test(factText(fact, getPeople())); }));
       if (factMatch || patterns.some((pattern) => pattern && fields.some((field) => {
         if (kind === 'person' && field === 'facts') return false;
         pattern.lastIndex = 0;
@@ -93,39 +93,10 @@ export function createEntityScreens({
     return `<section class="entity-facts" data-deferred-entity-facts><h3>Facts</h3>${items}</section>`;
   }
 
-  function excerpt(value, pattern, linkEntities = true) {
-    const text = String(value || '').replace(/\s+/g, ' ').trim();
-    if (!text) return '';
-    const sentences = text.split(/(?<=[.!?。！？])\s+/).filter((sentence) => { pattern.lastIndex = 0; return pattern.test(sentence); });
-    let result = sentences.slice(0, 2).join(' ') || text;
-    pattern.lastIndex = 0;
-    const match = pattern.exec(result);
-    if (match && result.length > 420) {
-      const limit = 360;
-      const maxStart = Math.max(0, result.length - limit);
-      let start = Math.min(Math.max(0, match.index - 170), maxStart);
-      if (match.index + match[0].length > start + limit) start = Math.min(match.index, maxStart);
-      result = `${start ? '…' : ''}${result.slice(start, start + limit)}${start + limit < result.length ? '…' : ''}`;
-    }
-    return inlineMarkup(result, linkEntities);
-  }
-
-  function languageMarkup(entry, pattern) {
-    const languages = displayedLanguagesFor(entry);
-    if (!languages.length) return '';
-    return `<div class="text-grid ${languages.length === 1 ? 'single' : ''}">${languages.map((language) => `<div class="language"><div class="text"><p>${excerpt(entry[language], pattern, language === 'english')}</p></div></div>`).join('')}</div>`;
-  }
-
   function renderPage(entity, mentions, kind, pattern, extraMarkup = () => '', leadingMarkup = '', factMatches = () => true) {
     if (!entity) return `<article class="document"><h2>${kind === 'place' ? 'Place' : 'Person'} not found</h2><p class="status">No ${kind} matching the requested name is listed in the research data.</p></article>`;
     const heading = `<article class="document ${kind}-document-heading"><div class="document-heading"><div><h2>${escapeHtml(entity.name)}</h2></div><small>${mentions.length} mention${mentions.length === 1 ? '' : 's'}</small></div></article>`;
-    if (kind === 'person') return `${heading}${leadingMarkup}${renderFacts(mentions, factMatches)}${mentions.length ? '' : '<article class="document"><p class="status">No mentions found.</p></article>'}`;
-    const sorted = [...mentions].sort((left, right) => dateSortValue(left.entry.date || left.doc.date) - dateSortValue(right.entry.date || right.doc.date) || left.index - right.index);
-    const content = sorted.map(({ doc, path, entry, index }) => {
-      const date = entry.date || doc.date || '';
-      return `<article class="document ${kind}-mention" role="link" tabindex="0" data-document-href="${escapeHtml(documentNavigationUrl(path, index))}"><p class="entry-title">${markdownLinks(entry.title || documentTitle(doc, path))}</p>${date ? `<p class="entry-date">${escapeHtml(formatDate(date))}</p>` : ''}${entry.source ? `<p class="source">${markdownLinks(entry.source)}</p>` : ''}${entry.german || entry.latin || entry.english ? languageMarkup(entry, pattern) : ''}${extraMarkup(doc, entry)}</article>`;
-    }).join('');
-    return `${heading}${leadingMarkup}${renderFacts(mentions, factMatches)}${content ? content : '<article class="document"><p class="status">No mentions found.</p></article>'}`;
+    return `${heading}${leadingMarkup}${renderFacts(mentions, factMatches)}${mentions.length ? '' : '<article class="document"><p class="status">No mentions found.</p></article>'}`;
   }
 
   function renderPersonPage() {
@@ -217,7 +188,7 @@ export function createEntityScreens({
       || findPlaceByName(getPlaces(), state.place);
     const pattern = place ? buildPlacePattern([place]) : /$a/;
     const mentions = place ? mentionsFor(place, 'place') : [];
-    const effigies = place ? (state.manifest?.collections || []).filter((item) => item.placeId === place.id) : [];
+    const images = place ? (getDocuments().get('data/images/images.json')?.entries || []).filter((item) => item.placeId === place.id) : [];
     const factMatches = (text, fact) => {
       if (fact.type === 'estate' && fact.placeIds?.includes(place.id)) return true;
       if (!pattern) return false;
@@ -226,10 +197,10 @@ export function createEntityScreens({
       pattern.lastIndex = 0;
       return matches;
     };
-    const effigyMarkup = effigies.length ? `<section class="entity-effigies"><h3>Effigies</h3><div class="models-grid">${effigies.map((item) => imageCardMarkup(item)).join('')}</div></section>` : '';
+    const imagesMarkup = images.length ? `<section class="entity-images"><h3>Images</h3><div class="models-grid">${images.map((item) => imageCardMarkup(item)).join('')}</div></section>` : '';
     const historyItems = place?.history ? String(place.history).split(/\r?\n/).map((item) => item.replace(/^\s*[-*]\s+/, '').trim()).filter(Boolean) : [];
     const historyMarkup = historyItems.length ? `<section class="entity-history"><h3>History</h3><ul>${historyItems.map((item) => `<li>${escapeHtml(item)}</li>`).join('')}</ul></section>` : '';
-    return renderPage(place, mentions, 'place', pattern, (doc) => doc.place ? `<p class="place-record">Document place: ${inlineMarkup(doc.place)}</p>` : '', `${historyMarkup}${effigyMarkup}`, factMatches);
+    return renderPage(place, mentions, 'place', pattern, () => '', `${historyMarkup}${imagesMarkup}`, factMatches);
   }
 
   function renderEntityFactsWithLinks() {

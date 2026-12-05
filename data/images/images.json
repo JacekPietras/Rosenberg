@@ -2,8 +2,30 @@
   "title": "Images",
   "entries": [
     {
-      "title": "Boxberg in 1872",
+      "title": "Boxberg castle attacked in 1523",
+      "date": "1523",
+      "source": "https://drive.google.com/file/d/1SAcwAVd5Zk7wU1puV0rSejD0Kb3P3wge/view",
+      "url": "https://drive.google.com/thumbnail?id=1SAcwAVd5Zk7wU1puV0rSejD0Kb3P3wge&sz=w1600",
+      "placeId": "boxberg"
+    },
+    {
+      "title": "Boxberg currently",
+      "source": "https://drive.google.com/file/d/1B4i8hqWp7rn6b1scWx6Xe46hpzkhGgjl/view",
+      "date": "2015",
+      "url": "https://drive.google.com/thumbnail?id=1B4i8hqWp7rn6b1scWx6Xe46hpzkhGgjl&sz=w1600",
+      "placeId": "boxberg"
+    },
+    {
+      "title": "Boxberg",
+      "date": "1630",
+      "source": "https://drive.google.com/file/d/1bCxvR-PZCfgewcB72saG8_Hs3kDgIR40/view",
+      "url": "https://drive.google.com/thumbnail?id=1bCxvR-PZCfgewcB72saG8_Hs3kDgIR40&sz=w1600",
+      "placeId": "boxberg"
+    },
+    {
+      "title": "Boxberg",
       "placeId": "boxberg",
+      "date": "1872",
       "source": "Beschreibung der Ritterburgen in Franken, von Dekan Hermann Bauer in Weinsberg, https://drive.google.com/file/d/1XUrmB-0GKQxJKthl2LXv_xhHHdMxyekp/view",
       "url": "https://drive.google.com/thumbnail?id=1XUrmB-0GKQxJKthl2LXv_xhHHdMxyekp&sz=w1600"
     },
@@ -74,6 +96,7 @@
       "label": "effigy",
       "title": "Dorothea von Rosenberg",
       "source": "Anton Neugebauer, Die katholische Kirche St. Bartholomäus in Saulheim, p. 4 (2013), https://bistummainz.de/export/sites/bistum/region-rheinhessen/pfarrei/rheinhessen-mitte/.galleries/dokumente/Saulheim-Kirchenfuehrer.pdf — Augustiner-Chronik, Hessisches Staatsarchiv Darmstadt, Hs. 271, fol. 45; Fragmenta Gamans, fol. 188; Möller, Stammtafeln, pl. 74",
+      "url": "https://drive.google.com/thumbnail?id=1G1-ON9zv91sa4FGqlGVJYncAtgdRkEmS&sz=w1600",
       "description": "Reproduction of Georg Helwich's notes on the medieval epitaphs and ancestral arms at Nieder-Saulheim. The associated epitaph identifies Dorothea as the widow of Siegfried von Dienheim and gives her birth family as von Rosenberg. The inscription records her death on 24 January 1524. The cited account notes that the Cronberg arms were included among her maternal ancestors, although her paternal grandmother was a Rüd von Bödigheim.",
       "facts": [
         {
@@ -84,6 +107,15 @@
           "type": "death",
           "diedOn": "1524-01-24",
           "date": "1524-01-24"
+        }
+      ],
+      "regions": [
+        {
+          "x": 0.362,
+          "y": 0.2955,
+          "width": 0.0735,
+          "height": 0.0886,
+          "name": "Rosenberg"
         }
       ]
     },
@@ -4326,6 +4358,7 @@
     },
     {
       "title": "Town and castle from Thesaurus Palatinus",
+      "date": "1751",
       "placeId": "boxberg",
       "source": "Landesarchiv Baden-Württemberg, Generallandesarchiv Karlsruhe 498-1 Nr. 2699: https://www2.landesarchiv-bw.de/ofs21/bild_zoom/zoom.php?bestand=22964&id=3449328",
       "url": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=455070&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_4%2Folf%2Fbestand_0000455070%2Ftitlaufn_0001080318%2F04_0001080318_0001_4-1080318-1.png"

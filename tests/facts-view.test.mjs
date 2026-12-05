@@ -665,3 +665,32 @@ test('estate facts render and appear on the exact place page by ID', () => {
   const family = renderFactsView([{ type: 'estate', subject: 'The Rosenberg family', placeIds: ['castle'], estateType: 'sold' }], { ...options, places });
   assert.match(family, /The Rosenberg family disposed of property at/);
 });
+
+test('place pages show every matching image and facts and guesses without source excerpts', () => {
+  const places = [{ id: 'boxberg', name: 'Boxberg', variations: ['Boxberg'] }];
+  const documents = new Map([
+    ['data/images/images.json', { entries: [
+      { title: 'Matching effigy', label: 'effigy', placeId: 'boxberg', url: 'effigy.png' },
+      { title: 'Matching illustration', placeId: 'boxberg', url: 'illustration.png' },
+      { title: 'Other illustration', placeId: 'elsewhere', url: 'other.png' },
+    ] }],
+    ['data/books/example.json', { entries: [{ english: 'Boxberg source fragment', guesses: [
+      { type: 'generic', subject: 'The family', content: 'possibly held Boxberg.', date: '1400' },
+    ] }] }],
+    ['data/documents/example.json', { date: '1390', facts: [
+      { type: 'generic', subject: 'The family', content: 'held Boxberg.' },
+    ], entries: [{ english: 'Boxberg document fragment' }] }],
+  ]);
+  const screens = createEntityScreens({ state: { place: 'boxberg' }, getPeople: () => [], getPlaces: () => places,
+    getDocuments: () => documents, buildPersonPattern, buildPlacePattern, escapeHtml,
+    inlineMarkup: escapeHtml, markdownLinks: escapeHtml, documentNavigationUrl,
+    dateSortValue: (date) => Number.parseInt(date, 10) || 0, formatDate: String,
+    documentTitle: () => 'Source', displayedLanguagesFor: () => ['english'], imageMarkup: () => '' });
+  const html = screens.renderPlacePage();
+  assert.match(html, /Matching effigy/);
+  assert.match(html, /Matching illustration/);
+  assert.doesNotMatch(html, /Other illustration/);
+  assert.match(html, /held Boxberg/);
+  assert.match(html, /possibly held Boxberg/);
+  assert.doesNotMatch(html, /source fragment|document fragment|place-mention/);
+});
