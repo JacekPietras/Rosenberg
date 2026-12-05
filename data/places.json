@@ -1359,7 +1359,10 @@
   {
     "id": "jochspurg",
     "variations": [
-      "Jochspurg"
+      "Jochspurg",
+      "Jochsburg",
+      "Jochsperg",
+      "Jochsberg"
     ],
     "showOnMap": false
   },
@@ -2028,6 +2031,13 @@
     "lon": 9.4585,
     "category": "village",
     "description": "The seat of the Sturmfeder family since the Middle Ages. A charter of 1391 describes Oppenweiler as a village."
+  },
+  {
+    "id": "oschelhausen",
+    "variations": [
+      "Öschelhausen"
+    ],
+    "showOnMap": false
   },
   {
     "id": "osterburken",
