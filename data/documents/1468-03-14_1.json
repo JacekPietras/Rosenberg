@@ -1,8 +1,6 @@
 {
   "date": "1468-03-14",
   "label": "Rosenbach",
-  "confidence": 0.95,
-  "research": "Direct text: Both Hessen archival abstracts (HStAD, B 9, 675 and B 10, Nachweis 212; Erbach provenance) explicitly identify the fourth sealer of widow Luckard von Erbach's (née von Eppstein) assignment of inheritance claims to her son Schenk Konrad von Erbach (Domherr zu Mainz) as Brising / Breising von Rosenbach—NOT von Rosenberg, as rendered in the first English translation. The fourth seal is damaged and unblazoned in the abstracts, and neither abstract states Brising's ancestry. Inference and corroboration: Authoritative epigraphic and genealogical scholarship in Deutsche Inschriften Online, DI 63 (Odenwaldkreis), Nr. 34† (https://nbn-resolving.de/urn:nbn:de:0238-di063mz09k0003401) and Nr. 91† (https://www.inschriften.net/di063/0091/) (citing Humbracht Taf. 67, Biedermann Baunach Taf. CXXVIII, Möller AF III Taf. CXIX), proves that Brising von Rosenbach (attested variants Brising, Brysingk, Prysingk, Prisingk, Breising, and archival reading Beysing; d. 1504, m. Kunigunde von Tann) belonged to the Breuberg/Hainstadt von Rosenbach family as son of Peter von Rosenbach (Burgmann zu Michelstadt and Kurmainzer Viztum zu Aschaffenburg, 1435–1450, listed under Rosenbach in data/books/ai_2026.json) and Eva Schelm von Bergen, and brother of Reinhard (1449-10-20.json, Rosenbach). Brising himself was Burgmann zu Michelstadt (an Erbach castle fief in the Odenwald), which directly explains his role sealing for the Odenwald Schenken von Erbach here and again in 1496-02-23.json ('der veste Preysing von Rosenbach (LK Erbach)' sealing for Jorge Schenk von Erbach; compare also 1460-08-14.json, 1468-02-26_1.json, 1468-02-26_2.json, 1498-02-05_1.json, 1498-02-05_2.json, and 1502-05-25.json). Competing Rosenberg houses (including the unrelated Würzburg Schenken von Roßberg/Rosenberg) are excluded by the explicit von Rosenbach surname, distinctive given name, Odenwald/Erbach context, and DI 63 genealogy (0.95 because the damaged fourth seal has not been visually inspected).",
   "entries": [
     {
       "source": "HStAD, B 9, 675",
@@ -14,7 +12,7 @@
       "source": "HStAD, B 10, Nachweis 212",
       "url": "https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=12093135",
       "german": "Luckard geb. v. Eppstein, Witwe v. Erbach, bekundet, dass sie ihrem Sohn Schenk Konrad v. Erbach alle Ansprüche gegen ihren Vetter Graf Kuno v. Solms wegen eines Erbanteils, das von ihrem Ahnherrn Walther v. Kronberg auf ihre Mutter Anna v. Eppstein, Tochter Walthers,vererbt wurde, abgetreten habe\n\nFormalbeschreibung: Ausfertigung, Pergament, Fragment von Sg.1, Sg. 2 leicht, Sg. 3 und 4 jeweils stark besch.\n\nSiegler: Aussteller, Hans Feysser, Ewald Schade v. Altheim und Breising v. Rosenbach\n\n(Vor-) Provenienzen: Erbach",
-      "english": "Luckard née von Eppstein, widow of Erbach, declares that she has ceded to her son Konrad Schenk von Erbach all her claims against her cousin Count Kuno von Solms concerning an inheritance share that had been inherited from her ancestor Walter von Cronberg by her mother Anna von Eppstein, Walther's daughter.\n\nFormal description: Original, parchment; seal 1 fragmentary, seal 2 slightly damaged, and seals 3 and 4 each severely damaged.\n\nSealers: issuer, Hans Feysser, Ewald Schade von Altheim, and Breising von Rosenbach.\n\n(Provenance): Erbach."
+      "english": "Luckard née von Eppstein, widow of Erbach, declares that she has ceded to her son Konrad Schenk von Erbach all her claims against her cousin Count Kuno von Solms concerning an inheritance share that had been inherited from her ancestor Walter von Cronberg by her mother Anna von Eppstein, Walther's daughter.\n\nFormal description: Original, parchment; seal 1 fragmentary, seal 2 slightly damaged, and seals 3 and 4 each severely damaged.\n\nSealers: issuer, Hans Feysser, Ewald Schade von Altheim, and Brysing von Rosenberg.\n\n(Provenance): Erbach."
     }
   ],
   "mention": [
@@ -32,9 +30,6 @@
       "personTitle": [
         "Domherr zu Mainz"
       ]
-    },
-    {
-      "place": "rosenberg-town"
     },
     {
       "person": "Walter von Cronberg"

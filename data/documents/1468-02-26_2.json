@@ -1,14 +1,12 @@
 {
   "date": "1468-02-26",
   "label": "Rosenbach",
-  "confidence": 0.95,
-  "research": "Direct text: This Monasterium regest covers the same charter as 1468-02-26_1.json (HStAM, Urk. 80, 531), recording Count Philipp the Younger of Hanau granting Beysing von Rosenbach a castle fief (Burglehen) of 16 gulden and 8 Tornosen payable annually on St Martin's Day from the Kellerei zu Orb; the issuer's seal is lost. Inference and corroboration: The earlier uncertainties regarding the name reading, amount/grantor differences from 1449-10-20.json, and Breuberg Rosenbach affiliation are now resolved. First, 'Beysing von Rosenbach' is independently attested as an archival reading/variant for Brising von Rosenbach in the same-day Wertheim pair 1498-02-05_1.json ('Brising von Rosenbach') and 1498-02-05_2.json ('Beysing von Rosenbach'). Second, 16 gulden 8 Tornosen (Turnos) equals the 16 gulden 16 shillings Orb rent granted to Brising and Reinhard von Rosenbach (sons of Peter) in 1449-10-20.json and 1460-08-14.json (1 Turnos = 2 shillings), and Hanau-Münzenberg granted it as pledge lord (Pfandherr) of Orb—confirmed by 1539-10-17.json (HStAD, B 8, 8/37, Hanau-Münzenberg guardians as Pfandherren zu Orb granting the exact 16 gulden 8 Turnos Kellerei Orb Burglehen to Konrad von Rosenbach) and later Mainz grants of the same 16 fl. 8 Turnos Orb Burglehen to documented 17th-century Breuberg/Hainstadt Rosenbach heirs (1648-09-22_1.json, 1674-02-14_1.json, 1677-04-05_2.json). Third, authoritative epigraphic scholarship in Deutsche Inschriften Online, DI 63 (Odenwaldkreis), Nr. 34† (https://nbn-resolving.de/urn:nbn:de:0238-di063mz09k0003401) and Nr. 91† (https://www.inschriften.net/di063/0091/) (citing Humbracht Taf. 67, Biedermann Baunach Taf. CXXVIII, Möller AF III Taf. CXIX), proves that Brising von Rosenbach (d. 1504, Burgmann zu Michelstadt, m. Kunigunde von Tann) was the son of Peter von Rosenbach (Burgmann zu Michelstadt and Kurmainzer Viztum zu Aschaffenburg, 1435–1450, listed under Rosenbach in data/books/ai_2026.json) and Eva Schelm von Bergen (compare 1496-02-23.json and 1502-05-25.json). No competing Rosenberg or Rosenbach house is plausible (0.95 because 'Beysing' has not been re-read directly from the attached digital images and the seal is lost).",
   "entries": [
     {
       "source": "Hessisches Staatsarchiv Marburg (HStAM) Urkunde in der Datenbank des Archivs, 531",
       "url": "https://www.monasterium.net/mom/DE-HStAMa/urk80/531/charter",
       "german": "Philipp, der Jüngere Graf zu Hanau, leiht dem Beysing von Rosenbach 16 Gulden und 8 Tornosen, die jährlich auf St. Martin aus der Kelnerei zu Orb fällig sind, zu einem rechten Burglehen. Es folgen näherer Bestimmungen.\n\nSiegler: Aussteller\n\nSiegel: Siegel ab und verloren Aussteller",
-      "english": "Philipp the Younger, Count of Hanau, lends Beysing von Rosenbach 16 gulden and 8 tornoses, payable annually on St Martin’s Day from the Orb cellar, as a proper castle fief. Further provisions follow.\n\nSealer: issuer\n\nSeal: the seal is detached and lost; issuer.",
+      "english": "Philipp the Younger, Count of Hanau, lends Brysing von Rosenberg 16 gulden and 8 tornoses, payable annually on St Martin’s Day from the Orb cellar, as a proper castle fief. Further provisions follow.\n\nSealer: issuer\n\nSeal: the seal is detached and lost; issuer.",
       "img": [
         {
           "src": "https://images.monasterium.net/img/DE-HStAMa/Urk80/Urk.%2080%20Nr.%20531%20Vorderseite%20%281468%20Februar%2026%29.jpg"
@@ -22,7 +20,7 @@
   ],
   "mention": [
     {
-      "place": "rosenberg-town"
+      "person": "Brysing von Rosenberg"
     }
   ]
 }

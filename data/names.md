@@ -18,7 +18,7 @@ Bernhard
 Berthold, Bertholt, Bertold, Bertolt, Betzmann
 Bolko
 Boppe, Bopp, Boppo, Poppo
-Brysing, Brising, Brisingk, Brissig, Brysinge, Brysingk, Preising, Breising, Beysing, Preysing, Breysinger
+Brysing, Beysing, Breising, Breysinger, Brising, Brisingk, Brissig, Brysinge, Brysingk, Preising, Preysing
 Budislav, Budelaus, Budilaus, Budislaus, Budislaw, Budizlaus, Budylaus, Bvdylaus
 Burkhard, Burchard, Burchart, Burkard
 Busso
@@ -28,7 +28,7 @@ Christoph, Chriftoph, Christof, Christoff, Christophel, Christpoh, Gristoph
 Cornelius, Cornelis
 Derick, Darck
 Diether, Dieter, Dytheri
-Dietrich, Theoderici, Theodricus
+Dietrich, Theoderici, Theodricus, Dietz, Dietrich, Diethrich, Ditrich, Dittrich, Diederich, Diedrich, Dietz, Dietze, Diez, Ditz, Dytz, Dyetz, Dicz, Theodoricus, Theodericus
 Dietzel
 Eberhard, Eberh, Eberhardi, Eberhards, Eberhardt, Eberhardts, Eberhardum, Eberhardus, Eberhart, Eberharten, Ebert, Ebhart, Ebhrhard, Ebirbard, Ebirh, Ebirhard, Ebirhardo, Ebirhardus, Ebirhardz, Ebirhart, Ebirharten, Ebyrhard, eebhrt, erberhart, Erhart, Everard, Everhard, Everhart, Ewerhard, rebhart
 Eckhard, Eckehardus, Eckhart, Ege, Eghart, Ekhart, Ekkard, Ekkehard, Ekkehart
@@ -88,7 +88,7 @@ Kraft, Craffto, Craft, Krafto, Krapfto
 Kuno, Cone, Cono, Cune, Cuno, Cuone, Kono, Kuon, Kuone
 Kunz, Chunt, Chuntz, Chuntze, Chunz, Concz, Concze, Conntz, Conntzen, Contz, Contze, Conz, Conze, Cuncz, Cuncze, Cunntz, Cunt, Cuntcz, Cuntz, Cuntze, Cuntzen, Cunz, Cuoncz, Guntz, Koncze, Kontz, Konz, Konze, Kuncz, Kuncze, Kunczen, Kuntz, Kuntze, Kunze // are shortened versions of Konrad, but not used as it\! [1401 March 5]
 Kurt
-Leonhard, Lenhart, Leonardus, Leonhardus, Leonhart, Lienhard, Lienhart, Linhard, Linhart
+Leonhard, Lenhart, Leonardus, Leonhardus, Leonhart, Lienhard, Lienhart, Linhard, Linhart, Lenhard
 Leopold, Lupold, Luppold, Luppolt
 Lionhart
 Lorenz, Lorentz
@@ -120,11 +120,11 @@ Rüdiger, Rüdger
 Sebastian, Bastian
 Seibott
 Seman, Siman, Simon, Syman, Symon
-Senant, Synant, Senand, Senant, Sinand, Seinand, Sigenand, Signand
+Senant, Seinand, Senand, Sigenand, Signand, Sinand, Synant
 Siboto
-Sinold, Sinolt, Senold, Senolt, Synold
 Siegfried, Seifried, Seivfridt, Seyfried, Sifrid, Sifridt, Sifrit, Syfrit
 Siegmund, Siegemund, Sigismund, Sigmund
+Sinold, Senold, Senolt, Sinolt, Synold
 Stephan, Stefan
 Steyn, Stein
 Swicker, Schweiker, Schwicker, Suiger, Swiger, Swigerus, Swigger, Swiggerus
@@ -142,7 +142,7 @@ Wenceslaus, Venceslaus, Václav, Waczlaw, Watzlaus, Wenzel, Wenzeslaus, Wenzezla
 Werenher
 Wernher, Werner
 Wernlein, Wirdlin
-Wigand, Wigant, Wygand, Wygant, Wiegand, Wiegant, Weigand, Weygand, Wigandus, Wigantus
+Wigand, Weigand, Weygand, Wiegand, Wiegant, Wigandus, Wigant, Wigantus, Wygand, Wygant
 Wilhelm, Vilém, Wilhem
 Wiprecht, Weiprecht, Welprecht, Wibrecht, Wipert, Wipprecht, Wynprecht, Wyprecht
 Wirich, Weirich, Weyreich, Weyrich
