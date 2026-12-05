@@ -75,6 +75,7 @@ Hieronymus, Jeronimus, Jheronimus
 Hiltpold
 Horneck, Hernecke, Hornek
 Hoyer
+Ignaz, Ignatius, Ignatz
 Jakob, Jacob, Jacobus, James, Jeckel
 Joachim
 Joseph, Ioseph, Josef, Joseff, Josephus
