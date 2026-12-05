@@ -1,19 +1,17 @@
 {
   "date": "1522",
   "label": "Franken",
-  "confidence": 0.85,
-  "research": "Basis: HStAM Findbuch abstract only (HStAM 95 Nr. 721, Arcinsys; no full text). Document statements: Margarethe 'geb. v. Rosenbach', widow of Mangolt v. Eberstein, against her brother-in-law Philipp over her Wittum at Eckweisbach, 1522-1535. The project's mention already records her as Margaretha von Rosenberg. Evidence for Rosenberg (Franken) rather than Rosenbach (inference from same parties and issue): 1526_1.json (HStAM 86 Nr. 22059: Margarethe von Rosenberg, widow of Mangold von Eberstein, sues Amtmann zu Steinau Philipp von Eberstein over Fahrhabe and Morgengabe in Fulda); 1492_1.json (HStAM 86 Nr. 22062: Margarethe née von Rosenberg, widow of Mangold von Eberstein, supported by her brother Zeisolf; its 1492 date is hard to square with Mangold being alive in 1522-23, so I rely on it only for her identity); 1522_10.json (Mangold's wife is née von Rosenberg); 1522_9.json and 1523_7.json (Zeisolf as Mangold's brother-in-law); and Kunz von Rosenberg as Mangold's brother-in-law (https://www.waldmannshofen.de/geschichte_plackerey_cuntz_v_rosenberg.htm). ai_2026.json lists Margaretha von Rosenberg, widow of Mangold von Eberstein [1526], under Franken. Conflict: the archive calls her Rosenbach. The von Rosenbach (Fulda/Breuberg) took over the Eberstein goods at Eckweisbach and Schackau only later as Eberstein heirs (1608-05-19_1.json, 1615_4.json, 1631_2.json), which probably explains the cataloguer's form (inference). Gap: abstract-only, so the spelling cannot be checked against the original. Confidence 0.85.",
   "entries": [
     {
       "source": "HStAM, 95, 721",
       "url": "https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=1549208",
       "german": "Margarethe geb. v. Rosenbach, Mangolts v. Eberstein Witwe gegen ihren Schwager Philipp wegen des Wittums zu Eckweisbach\n\nLaufzeit: 1522-1535",
-      "english": "Margarethe, née von Rosenbach, widow of Mangolt von Eberstein, against her brother-in-law Philipp concerning her widow’s endowment at Eckweisbach.\n\nDate range: 1522–1535."
+      "english": "Margarethe, née von Rosenbach, widow of Mangold von Eberstein, against her brother-in-law Philipp concerning her widow’s endowment at Eckweisbach.\n\nDate range: 1522–1535."
     }
   ],
   "mention": [
     {
-      "place": "eberstein"
+      "person": "Mangold von Eberstein"
     },
     {
       "person": "Margaretha von Rosenberg"
