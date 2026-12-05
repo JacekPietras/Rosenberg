@@ -1,8 +1,6 @@
 {
   "date": "1560-02-07",
   "label": "Rosenbach",
-  "confidence": 0.96,
-  "research": "The German archival regest names Katharina von Rosenbach, daughter of Konrad and Anna née Büches, and her brother Dietrich. 1547-06-05.json explicitly names Konrad and Anna living at Lindheim; 1560-11-27.json names the same parents for Dietrich and records his Stammheim rights. The parents and specific family estates support the Rosenbach house. The English rendition says Rosenberg, unlike the German catalogue.",
   "entries": [
     {
       "source": "HHStAW, 121, U von Waldmannshausen 1560 Februar 7",
@@ -14,6 +12,9 @@
   "mention": [
     {
       "person": "Diether von Rosenberg"
+    },
+    {
+      "person": "Dietrich von Rosenberg"
     },
     {
       "person": "Hartmann von Bellersheim"
@@ -31,7 +32,7 @@
       "place": "limpurg"
     },
     {
-      "place": "rosenberg-town"
+      "person": "Wigand von Rosenberg"
     }
   ]
 }

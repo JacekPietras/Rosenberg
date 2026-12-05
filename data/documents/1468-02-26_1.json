@@ -1,8 +1,6 @@
 {
   "date": "1468-02-26",
   "label": "Rosenbach",
-  "confidence": 0.95,
-  "research": "Direct text: The German archival abstract (HStAM, Urk. 80, 531; duplicate Monasterium entry in 1468-02-26_2.json) records Count Philipp the Younger of Hanau granting Beysing von Rosenbach a castle fief (Burglehen) of 16 gulden and 8 Tornosen payable annually on St Martin's Day from the Kellerei zu Orb; the grantor's seal is lost. Inference and corroboration: The earlier uncertainties regarding the name spelling, grantor, rent amount, and house affiliation are now resolved. First, 'Beysing von Rosenbach' is independently attested as an archival reading/variant for Brising von Rosenbach in the same-day Wertheim pair 1498-02-05_1.json ('Brising von Rosenbach') and 1498-02-05_2.json ('Beysing von Rosenbach'). Second, 16 gulden 8 Tornosen (Turnos) equals the 16 gulden 16 shillings Orb rent held by Brising and Reinhard von Rosenbach in 1449-10-20.json and 1460-08-14.json (1 Turnos = 2 shillings), and the Counts of Hanau-Münzenberg issued the grant as pledge lords (Pfandherren) of Orb—confirmed by 1539-10-17.json (HStAD, B 8, 8/37, Hanau-Münzenberg guardians as Pfandherren zu Orb granting the exact 16 gulden 8 Turnos Kellerei Orb Burglehen to Konrad von Rosenbach) and by subsequent Mainz grants of the identical 16 fl. 8 Turnos Orb Burglehen to documented 17th-century Breuberg/Hainstadt Rosenbach heirs including Prince-Bishop Johann Hartmann von Würzburg and Franz Christoph von Rosenbach (1648-09-22_1.json, 1674-02-14_1.json, 1677-04-05_2.json). Third, authoritative epigraphic scholarship in Deutsche Inschriften Online, DI 63 (Odenwaldkreis), Nr. 34† (https://nbn-resolving.de/urn:nbn:de:0238-di063mz09k0003401) and Nr. 91† (https://www.inschriften.net/di063/0091/) (citing Humbracht Taf. 67, Biedermann Baunach Taf. CXXVIII, Möller AF III Taf. CXIX), proves that Brising von Rosenbach (d. 1504, Burgmann zu Michelstadt, m. Kunigunde von Tann) was the son of Peter von Rosenbach (Burgmann zu Michelstadt and Kurmainzer Viztum zu Aschaffenburg, 1435–1450, listed under Rosenbach in data/books/ai_2026.json) and Eva Schelm von Bergen (compare 1496-02-23.json and 1502-05-25.json). No competing Rosenberg or Rosenbach house has a Brising/Beysing or held this Orb fief (0.95 because 'Beysing' has not been re-read directly from the attached digital images and the seal is lost).",
   "entries": [
     {
       "source": "HStAM, Urk. 80, 531",
@@ -21,7 +19,7 @@
   ],
   "mention": [
     {
-      "place": "rosenberg-town"
+      "person": "Brysing von Rosenberg"
     }
   ]
 }

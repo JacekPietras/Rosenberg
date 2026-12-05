@@ -1,9 +1,6 @@
 {
   "date": "1568",
-  "label": [
-    "to review",
-    "Proposed: Rosenbach"
-  ],
+  "label": "Rosenbach",
   "confidence": 0.93,
   "research": "The archival abstract names Dietz von Rosenbach and his attempt to redeem pledged property in Stammheim. 1560-11-27.json names Dietrich von Rosenbach at Stammheim with wife Walpurga von Karsbach and specifies Stammheim property, and 1547-06-05.json names his parents Konrad and Anna née Büches at Lindheim. The name and distinctive Stammheim property support the Rosenbach family, although the documents do not explicitly identify the pledged plots.",
   "entries": [
@@ -11,12 +8,12 @@
       "source": "HStAM, 106 a, 8/257",
       "url": "https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=7697032",
       "german": "Bemühung des Dietz v. Rosenbach um Auslösung verpfändeter Güter zu Stammheim anlässlich Ablegung eines Kapitals beim Schultheißen und Ordensdiener zu Friedberg\n\nLaufzeit: 1568\n\n(Vor-) Provenienzen: Landkomtur Johann v. Rehen",
-      "english": "Dietz von Rosenbach's efforts to redeem pledged properties at Stammheim after depositing a capital sum with the Schultheiß and the Order's servant at Friedberg. Dates: 1568. Former provenance: Landkomtur Johann von Rehen."
+      "english": "Dietrich von Rosenberg's efforts to redeem pledged properties at Stammheim after depositing a capital sum with the Schultheiß and the Order's servant at Friedberg. Dates: 1568. Former provenance: Landkomtur Johann von Rehen."
     }
   ],
   "mention": [
     {
-      "place": "rosenberg-town"
+      "person": "Dietrich von Rosenberg"
     }
   ]
 }

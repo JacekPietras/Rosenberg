@@ -28,7 +28,7 @@ Christoph, Chriftoph, Christof, Christoff, Christophel, Christpoh, Gristoph
 Cornelius, Cornelis
 Derick, Darck
 Diether, Dieter, Dytheri
-Dietrich, Theoderici, Theodricus, Dietz, Dietrich, Diethrich, Ditrich, Dittrich, Diederich, Diedrich, Dietz, Dietze, Diez, Ditz, Dytz, Dyetz, Dicz, Theodoricus, Theodericus
+Dietrich, Dicz, Diederich, Diedrich, Diethrich, Dietz, Dietze, Diez, Ditrich, Dittrich, Ditz, Dyetz, Dytz, Theoderici, Theodericus, Theodoricus, Theodricus, Diecz
 Dietzel
 Eberhard, Eberh, Eberhardi, Eberhards, Eberhardt, Eberhardts, Eberhardum, Eberhardus, Eberhart, Eberharten, Ebert, Ebhart, Ebhrhard, Ebirbard, Ebirh, Ebirhard, Ebirhardo, Ebirhardus, Ebirhardz, Ebirhart, Ebirharten, Ebyrhard, eebhrt, erberhart, Erhart, Everard, Everhard, Everhart, Ewerhard, rebhart
 Eckhard, Eckehardus, Eckhart, Ege, Eghart, Ekhart, Ekkard, Ekkehard, Ekkehart
@@ -88,7 +88,7 @@ Kraft, Craffto, Craft, Krafto, Krapfto
 Kuno, Cone, Cono, Cune, Cuno, Cuone, Kono, Kuon, Kuone
 Kunz, Chunt, Chuntz, Chuntze, Chunz, Concz, Concze, Conntz, Conntzen, Contz, Contze, Conz, Conze, Cuncz, Cuncze, Cunntz, Cunt, Cuntcz, Cuntz, Cuntze, Cuntzen, Cunz, Cuoncz, Guntz, Koncze, Kontz, Konz, Konze, Kuncz, Kuncze, Kunczen, Kuntz, Kuntze, Kunze // are shortened versions of Konrad, but not used as it\! [1401 March 5]
 Kurt
-Leonhard, Lenhart, Leonardus, Leonhardus, Leonhart, Lienhard, Lienhart, Linhard, Linhart, Lenhard
+Leonhard, Lenhard, Lenhart, Leonardus, Leonhardus, Leonhart, Lienhard, Lienhart, Linhard, Linhart
 Leopold, Lupold, Luppold, Luppolt
 Lionhart
 Lorenz, Lorentz
