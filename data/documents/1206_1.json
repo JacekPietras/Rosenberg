@@ -1,0 +1,29 @@
+{
+  "date": "1206",
+  "label": [
+    "to review",
+    "Isen"
+  ],
+  "research": "Collection-level context: this record is one excerpt from Johann Michael Wilhelm von Prey's c. 1740 genealogical collection (Kurrentschrift copy of 12th/13th-century Freising and Bavarian charters on the Chorb family of Burgrain near Isen); the date is that of the excerpted event as cited by Prey, not of the copy. The family is treated as context for the Burgrain/Isen district, where 1190.json places a Chounrat de Rosenberch; no connection to a Rosenberg family is established by this excerpt. The undated necrology line about Sifridus Chorb, layman, is kept here because Prey cites the Weihenstephan necrology for the same Seyfrid; the identification is Prey's, not established by the text. Date from 'actum Freysing cir: an: 1206'.",
+  "entries": [
+    {
+      "source": "Prey, Johann Michael Wilhelm von: Des Johann Michael Wilhelm von Prey, freisingischen Hofcammer-Directors, Sammlung zur Genealogie des bayrischen Adels, in alphabetischer Ordnung. Band 4 - BSB Cgm 2290(4), fol. 170v, fol. 171r",
+      "url": "https://www.digitale-sammlungen.de/en/view/bsb00034964",
+      "german": "Sigfridus Cognomine Chorb Mini-\nsterialis Dni Ludovici Ducis\nBavariae pro remedio animae suae\net fratris sui, et omnium Parentum\nsuorum tradidit praedium suum\nStarde[?], per manum eiusdem Ducis\nAdvocati Monasterij in Weihen-\nstephan in manus Eberhardi Ab-\nbatis, Sancto Stephano, et fra-\ntribus eiusdem loci. Testes Otho\net Henricus de Burcrain filij\nfratris eiusdem Sigefridi, Ul-\nricus Ju[…] de Walchenperg, Rapotto\n[171r, S. 325]\n[…]ce Gundingen, Hainricus de Chrain-\nsperch, Ulricus de Touffkürchen,\nRudbertus de Aschmundingen, Rupe-\n[r]tus de Richerspeurn[?], Henricus Jug-\ndex[=Judex] in civitate frisingensi, actum\nFreysing cir: an: 1206. Ge-\nwoldus Tom: 3. fol: 444.\nSifridus Chorb Laijcus obiit 11.\nCal: febr: aus dy Closter Weihen-\nstephan Todten Calender.",
+      "english": "Sigfridus, surnamed Chorb, ministerial of the lord Ludwig, Duke of Bavaria, for the salvation of his soul and that of his brother and of all his parents, conveyed his estate Starde[?], through the hand of the same Duke, advocate of the monastery in Weihenstephan, into the hands of Abbot Eberhard, to St Stephen and the brothers of that place. Witnesses: Otho and Henricus of Burgrain, sons of the brother of the same Sigefridus, Ulricus […] of Walchenperg, Rapotto [of?] […] Gundingen, Hainricus of Chrainsperch, Ulricus of Touffkürchen, Rudbertus of Aschmundingen, Rupertus of Richerspeurn[?], Henricus judge in the city of Freising. Done at Freising c. 1206. Gewold, vol. 3, fol. 444.\nSifridus Chorb, layman, died on 11 Kal. Feb. (from the necrology of the monastery of Weihenstephan).",
+      "img": [
+        {
+          "src": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00034964_00348/full/full/0/default.jpg"
+        },
+        {
+          "src": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00034964_00349/full/full/0/default.jpg"
+        }
+      ]
+    }
+  ],
+  "mention": [
+    {
+      "place": "freising"
+    }
+  ]
+}

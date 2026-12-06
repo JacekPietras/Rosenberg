@@ -1,0 +1,24 @@
+{
+  "date": "1200",
+  "label": [
+    "to review",
+    "Isen"
+  ],
+  "research": "Collection-level context: this record is one excerpt from Johann Michael Wilhelm von Prey's c. 1740 genealogical collection (Kurrentschrift copy of 12th/13th-century Freising and Bavarian charters on the Chorb family of Burgrain near Isen); the date is that of the excerpted event as cited by Prey, not of the copy. The family is treated as context for the Burgrain/Isen district, where 1190.json places a Chounrat de Rosenberch; no connection to a Rosenberg family is established by this excerpt. Date from 'cir: an: 1200'.",
+  "entries": [
+    {
+      "source": "Prey, Johann Michael Wilhelm von: Des Johann Michael Wilhelm von Prey, freisingischen Hofcammer-Directors, Sammlung zur Genealogie des bayrischen Adels, in alphabetischer Ordnung. Band 4 - BSB Cgm 2290(4), fol. 171v, fol. 172r",
+      "url": "https://www.digitale-sammlungen.de/en/view/bsb00034964",
+      "german": "Otto Chorb Testis in Tra-\nditions buech zu Weihenste-\nphan sub Eberhardo Abbate cir:\n[172r, S. 327]\nan: 1200 sub[?] Abbt Eberhard von\nao: 1190. bis 1219. Gewoldus Tom:\n3. fol: 445.",
+      "english": "Otto Chorb, witness in the tradition book at Weihenstephan under Abbot Eberhard, c. 1200 [under?] Abbot Eberhard from 1190 to 1219. Gewold, vol. 3, fol. 445.",
+      "img": [
+        {
+          "src": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00034964_00350/full/full/0/default.jpg"
+        },
+        {
+          "src": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00034964_00351/full/full/0/default.jpg"
+        }
+      ]
+    }
+  ]
+}

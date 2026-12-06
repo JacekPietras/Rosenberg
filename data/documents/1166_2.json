@@ -1,0 +1,29 @@
+{
+  "date": "1166",
+  "label": [
+    "to review",
+    "Isen"
+  ],
+  "research": "Collection-level context: this record is one excerpt from Johann Michael Wilhelm von Prey's c. 1740 genealogical collection (Kurrentschrift copy of 12th/13th-century Freising and Bavarian charters on the Chorb family of Burgrain near Isen); the date is that of the excerpted event as cited by Prey, not of the copy. The family is treated as context for the Burgrain/Isen district, where 1190.json places a Chounrat de Rosenberch; no connection to a Rosenberg family is established by this excerpt. Date from 'duxit eam cir: an: 1166'. The final lines (fol. 174r) are an undated, truncated entry about a son of Otto and Hailbig; its year would be on fol. 174v, not transcribed; it is kept here as the most closely related record.",
+  "entries": [
+    {
+      "source": "Prey, Johann Michael Wilhelm von: Des Johann Michael Wilhelm von Prey, freisingischen Hofcammer-Directors, Sammlung zur Genealogie des bayrischen Adels, in alphabetischer Ordnung. Band 4 - BSB Cgm 2290(4), fol. 171r, fol. 174r",
+      "url": "https://www.digitale-sammlungen.de/en/view/bsb00034964",
+      "german": "Otto Chorb zu Bürckhrain, Hain-\nrichs dy andern Sohn, hatt[?]\nCunstrau[?] Hailbig von Bürck-\nhrain, duxit eam cir: an: 1166.\nex Arch: öfters im Freysingh:\nBriefen, hatten 3 Söhn: Otten\nUlrichs, und Haimrichen\n[174r, S. 331]\nOtto Chorb zu Trugdorff[?]:\nvnnd Bürckhrain, Herzog Lud-\nwigs Bedienten, Otten: vnnd Hail-\nbigis von Bürckhrain Sohn ao",
+      "english": "Otto Chorb of Bürckhrain, Haimrich's second son, married Hailbig of Bürckhrain c. 1166, from the archive, often in Freising letters; they had three sons: Otto, Ulrich and Haimrich.\n[Added from fol. 174r, whose year is cut off:] Otto Chorb of Trugdorff[?] and Bürckhrain, servant of Duke Ludwig, son of Otto and Hailbig of Bürckhrain, in the year […] [text continues on 174v].",
+      "img": [
+        {
+          "src": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00034964_00349/full/full/0/default.jpg"
+        },
+        {
+          "src": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00034964_00355/full/full/0/default.jpg"
+        }
+      ]
+    }
+  ],
+  "mention": [
+    {
+      "place": "freising"
+    }
+  ]
+}

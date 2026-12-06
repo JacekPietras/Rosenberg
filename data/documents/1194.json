@@ -1,0 +1,26 @@
+{
+  "date": "1194",
+  "label": [
+    "to review",
+    "Isen"
+  ],
+  "research": "Collection-level context: this record is one excerpt from Johann Michael Wilhelm von Prey's c. 1740 genealogical collection (Kurrentschrift copy of 12th/13th-century Freising and Bavarian charters on the Chorb family of Burgrain near Isen); the date is that of the excerpted event as cited by Prey, not of the copy. The family is treated as context for the Burgrain/Isen district, where 1190.json places a Chounrat de Rosenberch; no connection to a Rosenberg family is established by this excerpt. Date as written ('ao 1194').",
+  "entries": [
+    {
+      "source": "Prey, Johann Michael Wilhelm von: Des Johann Michael Wilhelm von Prey, freisingischen Hofcammer-Directors, Sammlung zur Genealogie des bayrischen Adels, in alphabetischer Ordnung. Band 4 - BSB Cgm 2290(4), fol. 171r",
+      "url": "https://www.digitale-sammlungen.de/en/view/bsb00034964",
+      "german": "Cuntraud Chorbin Seyfrids\nTochter, Uxor Balwein von\nFreysing zu Cronwinckl ao\n1194. Roessing[?] ist durch Ihre\nHeurath an die Freysing kom-\nmen.",
+      "english": "Cuntraud Chorbin, Seyfrid's daughter, wife of Balwein of Freising at Cronwinckl, 1194. Roessing[?] came to the Freisings through her marriage.",
+      "img": [
+        {
+          "src": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00034964_00349/full/full/0/default.jpg"
+        }
+      ]
+    }
+  ],
+  "mention": [
+    {
+      "place": "freising"
+    }
+  ]
+}

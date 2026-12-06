@@ -1,0 +1,26 @@
+{
+  "date": "1203",
+  "label": [
+    "to review",
+    "Isen"
+  ],
+  "research": "Collection-level context: this record is one excerpt from Johann Michael Wilhelm von Prey's c. 1740 genealogical collection (Kurrentschrift copy of 12th/13th-century Freising and Bavarian charters on the Chorb family of Burgrain near Isen); the date is that of the excerpted event as cited by Prey, not of the copy. The family is treated as context for the Burgrain/Isen district, where 1190.json places a Chounrat de Rosenberch; no connection to a Rosenberg family is established by this excerpt. Date as written ('Dni 1203'); the word before it ('ad[?]') is doubtful.",
+  "entries": [
+    {
+      "source": "Prey, Johann Michael Wilhelm von: Des Johann Michael Wilhelm von Prey, freisingischen Hofcammer-Directors, Sammlung zur Genealogie des bayrischen Adels, in alphabetischer Ordnung. Band 4 - BSB Cgm 2290(4), fol. 170v",
+      "url": "https://www.digitale-sammlungen.de/en/view/bsb00034964",
+      "german": "Sigfridus Chorb Testis in den\nFreysingischen Tradition-\nbuech sub Eberardo Abbate ad[?]\nDni 1203. Gewoldus Tom: 3 fol:\n446. p.",
+      "english": "Sigfridus Chorb, witness in the Freising tradition book under Abbot Eberhard, 1203. Gewold, vol. 3, fol. 446 p.",
+      "img": [
+        {
+          "src": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00034964_00348/full/full/0/default.jpg"
+        }
+      ]
+    }
+  ],
+  "mention": [
+    {
+      "place": "freising"
+    }
+  ]
+}
