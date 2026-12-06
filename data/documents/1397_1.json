@@ -1,7 +1,11 @@
 {
   "date": "1397",
-  "label": "to review",
-  "research": "The regest concerns Arnold, imperial bailiff at Schweinfurt; 1397_2.json and 1397_3.json describe the same letter, so their labels are not independent evidence. The Schweinfurt city archive edition gives the letter dated 7 November 1397 (https://www.stadtarchiv-schweinfurt.de/allgemein/quellen-zur-stadtgeschichte/m_44963#page=115). The city chronicle distinguishes an older and a younger Arnold in the office (https://www.stadtarchiv-schweinfurt.de/media/www.stadtarchiv-schweinfurt.de/org/med_5473/45271_chronik_sw_beck.pdf#page=335). Searches for the office, Boxberg and Eberhard did not establish which Arnold held the office in 1397 or his relationship to the Boxberg family. Schweinfurt and the existing Franken label alone do not establish it; no proposal.",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.7,
+  "research": "The regest records Arnold von Rosenberg writing to Schweinfurt at King Wenzel’s direction; 1397_2.json and 1397_3.json represent the same letter. The city edition dates it 7 November 1397 and styles Arnold Reichsvogt in its heading (https://www.stadtarchiv-schweinfurt.de/allgemein/quellen-zur-stadtgeschichte/m_44963#page=115), but the reproduced letter does not itself clearly state that office. The city chronicle reports different officeholders in 1397 and Arnold the Elder from 1400 (https://www.stadtarchiv-schweinfurt.de/allgemein/quellen-zur-stadtgeschichte/m_44972#page=14); 1401-02-24_1.json directly records Arnold the Elder appointed Schweinfurt Vogt. A modern study identifies Arnold the Elder as Amtmann of Lauda and associates him with Schweinfurt tax claims in 1402 and 1409 (https://www.historischekommission-muenchen.de/fileadmin/user_upload/dateien/abteilungen/Schriftenreihe/fouquet-2022-die-geliehene-zeit-eines-koenigs.pdf#page=154), connecting the officeholder to a distinctive Franken office. The 1397 writer’s identification with this later officeholder is plausible but not demonstrated, particularly given the conflicting office chronology; 1381-05-21.json records a Franken Arnold of Boxberg, whose identity with the writer is also not expressly stated. Confidence is accordingly moderate.",
   "entries": [
     {
       "source": "RCI Schweinfurt n. 60",

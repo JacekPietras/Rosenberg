@@ -1,7 +1,11 @@
 {
   "date": "1391-06-29",
-  "label": "to review",
-  "research": "The archival abstract identifies the provost as Johann von Rosenbach, while the English entry calls him Rosenberg. A list of Höchst provosts calls the contemporary holder Johann von Rorbach, with uncertainty (https://de.wikipedia.org/wiki/Kloster_H%C3%B6chst); these readings conflict. Searches for Rosenbach, Rorbach and Höchst did not establish his family or a link to the distinct Rosenbach house. The archive scan is cited but the surname needs independent paleographic verification; neither delete nor a family label is justified from the abstract alone.",
+  "label": [
+    "to review",
+    "Proposed: delete"
+  ],
+  "confidence": 0.8,
+  "research": "The Wertheim abstract names Johann von Rosenbach, but inspection of the original archive image (https://www.landesarchiv-bw.de/plink/?f=7-234596) suggests that the first line and repeated name read Johann von Rorbach, Propst zu Höchst, not Rosenbach. The independently compiled Höchst provost list names Johann von Rorbach for 1378 and 1384–1391, with uncertainty (https://de.wikipedia.org/wiki/Kloster_H%C3%B6chst); its underlying basis and independence from this charter are not established. The seal is lost. If the paleographic reading is correct, the act concerns the provost and redemption of a tithe and identifies no Rosenbach or Rosenberg family connection. Proposed: delete is provisional because the archival abstract explicitly disagrees; expert transcription of the original should confirm the reading. Source text and translation are retained.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim R-US 1391 Juni 29",

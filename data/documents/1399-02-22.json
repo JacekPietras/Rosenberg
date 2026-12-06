@@ -1,7 +1,11 @@
 {
   "date": "1399-02-22",
-  "label": "to review",
-  "research": "The archival abstract names Sinolt von Rosenbach and his wife Else von Fechenbach, not Rosenberg. 1422-11-15.json names the same unusually named couple holding a Wertheim fief, while 1403-02-07.json names Tristram Sinolt von Rosenbach at Oberau; a connection between them is not established. Searches for Sinolt/Synolt and Rosenbach with Breuberg, Fechenbach and Erlenbach did not establish which Rosenbach house he belonged to. The Breuberg and Hainstadt setting alone cannot distinguish the Rosenbach families or rule out kinship; inspect the original and seals for further evidence. No proposal.",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.75,
+  "research": "The archival abstract names Sinolt von Rosenbach and his wife Else von Fechenbach, not Rosenberg. 1422-11-15.json names the same unusually named couple holding a Wertheim fief, while 1403-02-07.json names Tristram Sinolt von Rosenbach at Oberau; a connection between them is not established. Searches for Sinolt/Synolt and Rosenbach with Breuberg, Fechenbach and Erlenbach did not establish which Rosenbach house he belonged to. The Breuberg and Hainstadt setting alone cannot distinguish the Rosenbach families or rule out kinship; inspect the original and seals for further evidence. The original abstract directly records Sinolt and Else holding Hainstadt property used for a family anniversary at Breuberg. Hainstadt is the location of the ancestral seat of the Breuberg Rosenbach family (data/books/ai_2026.json), so the named noble, local property and family memorial together support a provisional Rosenbach assignment. The 1422-11-15.json record independently repeats the unusual couple’s names in a Wertheim fief transaction. The names and place do not by themselves establish parentage or exclude every namesake; a seal comparison would strengthen the attribution.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 14 Lade XIX Nr. 8",

@@ -1,7 +1,11 @@
 {
   "date": "1397",
-  "label": "to review",
-  "research": "This is the same letter as 1397_1.json and 1397_2.json; the fuller regest identifies Arnold as imperial bailiff of Schweinfurt. The city archive edition dates it 7 November 1397 (https://www.stadtarchiv-schweinfurt.de/allgemein/quellen-zur-stadtgeschichte/m_44963#page=115). The city chronicle distinguishes older and younger Arnolds in the office (https://www.stadtarchiv-schweinfurt.de/media/www.stadtarchiv-schweinfurt.de/org/med_5473/45271_chronik_sw_beck.pdf#page=335). Searches for the office, Boxberg and Eberhard did not establish which Arnold held it in 1397 or a relationship to the Boxberg family; the office and an existing label alone are insufficient. No proposal.",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.7,
+  "research": "This is another regest of the letter in 1397_1.json and 1397_2.json. The city edition dates the letter 7 November 1397 and calls Arnold Reichsvogt in its heading, though the reproduced letter does not clearly give that title (https://www.stadtarchiv-schweinfurt.de/allgemein/quellen-zur-stadtgeschichte/m_44963#page=115). The city chronicle gives other officeholders for 1397 and Arnold the Elder from 1400 (https://www.stadtarchiv-schweinfurt.de/allgemein/quellen-zur-stadtgeschichte/m_44972#page=14), while 1401-02-24_1.json records his appointment. A modern study names Arnold the Elder Amtmann of Lauda and connects him with Schweinfurt tax claims in 1402 and 1409 (https://www.historischekommission-muenchen.de/fileadmin/user_upload/dateien/abteilungen/Schriftenreihe/fouquet-2022-die-geliehene-zeit-eines-koenigs.pdf#page=154), supporting a Franken identification for the later officeholder. It remains an inference that he was the 1397 writer; the chronology and competing same-named men limit confidence.",
   "entries": [
     {
       "source": "[RIplus] Regg. Wenzel, Reichssachen n. 1540",
