@@ -86,7 +86,7 @@ Karius, Cargus, Carius, Charius, Ekarius, Eucharius, Eukarius, Ewkarius, Karges,
 Karl, Carl, Karll
 Kilian
 Konrad, Chonradus, Chunrad, Chunrado, Chunradus, Chunrat, Chuonrad, Chuonradus, Chuonrat, Chvnradus, Connrad, Connrat, Conrad, Conrade, Conradi, Conrado, Conrads, Conradt, Conradts, Conradus, Conrat, Conrath, Conratten, Cunrad, Cunraden, Cunradi, Cunradt, Cunradus, Cunrat, Cunrath, Cunreth, Cuonradus, Cvnrad
-Kraft, Craffto, Craft, Krafto, Krapfto
+Kraft, Craffto, Craft, Krafto, Krapfto, Crafto
 Kuno, Cone, Cono, Cune, Cuno, Cuone, Kono, Kuon, Kuone
 Kunz, Chunt, Chuntz, Chuntze, Chunz, Concz, Concze, Conntz, Conntzen, Contz, Contze, Conz, Conze, Cuncz, Cuncze, Cunntz, Cunt, Cuntcz, Cuntz, Cuntze, Cuntzen, Cunz, Cuoncz, Guntz, Koncze, Kontz, Konz, Konze, Kuncz, Kuncze, Kunczen, Kuntz, Kuntze, Kunze // are shortened versions of Konrad, but not used as it\! [1401 March 5]
 Kurt
