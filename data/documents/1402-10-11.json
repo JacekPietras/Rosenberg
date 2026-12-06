@@ -5,6 +5,7 @@
     "to review",
     "Proposed: Franken"
   ],
+  "confidence": 0.65,
   "research": "The regest explicitly identifies Katharina as wife of Wernher Winther von Alzey; 1402-10.json is another account of the same transaction, and 1413-03-14.json and 1424-04-23.json independently confirm the couple but not her parentage. Fouquet discusses the same transaction (https://www.historischekommission-muenchen.de/fileadmin/user_upload/dateien/abteilungen/Schriftenreihe/fouquet-2022-die-geliehene-zeit-eines-koenigs.pdf); Gerlich lists the 1424 charter (https://www.regionalgeschichte.net/fileadmin/Rheinhessenportal/Teilnehmer/rh-heimatforscher/Mitteilungsblatt_Alte_Folge/1955H2a.pdf). Searches for Katharina, Werner/Winther and Arnold did not establish a family relationship; a Franconian attribution is plausible but other Rosenberg houses remain possible. Fouquet gives 300 florins for the October 1402 transaction, whereas this regest gives 3,000; the discrepancy needs checking against the original and does not resolve Katharina’s family. A Geneanet tree identifies this Katharina, wife of Werner Winter von Alzey, as daughter of Eberhard von Rosenberg and Else von Erligheim and attributes the pedigree to Walther Möller (https://en.geneanet.org/fonds/individus/?go=1&nom=VON+ROSENBERG&page=1&prenom=Catharina&size=100). The 1381-09-15.json abstract names Eberhard and his wife Elisabeth without her birth name; 1389-01-18.json independently names Else von Erligheim, widow of Eberhard von Rosenberg, and her brother-in-law Arnold. Bauer 1872 discusses Elisabeth and the Boxberg family. These records support the historical couple, not the claimed parent–child relationship. This is a plausible Franken identification, supported by the distinctive husband and a documented parental couple, but the tree is a secondary lead and Möller and his underlying evidence have not been independently checked; other trees may repeat it. The 1424 attestation contradicts the tree’s reported death in 1418. Confidence is consequently modest and parentage remains unproved.",
   "entries": [
     {
@@ -27,6 +28,5 @@
     {
       "person": "Wernher Winther von Alzey"
     }
-  ],
-  "confidence": 0.65
+  ]
 }

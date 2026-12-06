@@ -45,7 +45,7 @@ Erkinger
 Ernst, Arnest, Arnestus, Ehrenfried, Erinze, Erwin
 Franz, Franziskus
 Friedmann, Fredeman, Frideman, Fridman, Friedemann
-Friedrich, Frederick, Fridereich, Friderich, Friderici, Friderico, Fridericus, Fridrich, Fritz, Fritze, Friz, Frize
+Friedrich, Frederick, Fridereich, Friderich, Friderici, Friderico, Fridericus, Fridrich, Friedericus, Fritz, Fritze, Friz, Frize
 Frizo
 Fürderer, Forderer, Furderer, Förderer
 Gabriel

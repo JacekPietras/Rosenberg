@@ -1,7 +1,11 @@
 {
   "date": "1408",
-  "label": "to review",
-  "research": "The Wertheim file contains a 1408 copy of Synold von Rosenbach’s feudal acknowledgment, alongside later evidence concerning the court at Rosenbach and castle fiefs. 1409-01-09.json specifies the court at Rosenbach, Seckmauern and a Breuberg castle fief held by Cuntz von Rosenbach from Wertheim; together these point to the distinct Breuberg Rosenbach family and its ancestral seat. The inventory does not say all later papers concern Synold, and no direct kinship with Cuntz is asserted. https://www.landesarchiv-bw.de/plink/?f=7-234680",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.72,
+  "research": "The Wertheim file contains a 1408 copy of Synold von Rosenbach’s feudal acknowledgment, alongside later evidence concerning the court at Rosenbach and castle fiefs. 1409-01-09.json specifies the court at Rosenbach, Seckmauern and a Breuberg castle fief held by Cuntz von Rosenbach from Wertheim; together these point to the distinct Breuberg Rosenbach family and its ancestral seat. The inventory does not say all later papers concern Synold, and no direct kinship with Cuntz is asserted. https://www.landesarchiv-bw.de/plink/?f=7-234680 1399-02-22.json documents Sinolt von Rosenbach and his wife Else von Fechenbach endowing a family anniversary at Breuberg from Hainstadt property, near the ancestral seat. 1422-11-15.json names Synolt and wife Else in a Wertheim fief transfer. The uncommon name, same lordship and nearby records make identification with the 1408 fiefholder plausible, supporting a provisional Rosenbach assignment; the inventory does not specify the 1408 fief, and neither identity nor relationship to Cuntz is directly proved. The three entries describe distinct transactions, not the same charter.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 24 Nr. 136",
