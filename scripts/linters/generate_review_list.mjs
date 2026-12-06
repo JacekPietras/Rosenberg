@@ -15,7 +15,6 @@ for (const [path, doc] of documents) {
   const rows = await renderer.reviewNameLabelData(doc, path);
   if (rows.some(({ name }) => /\bvon\s+(?:Rosenberg|Uissigheim)\b/iu.test(name))) paths.push(path);
 }
-const contents = '# Documents to review\n\nDocuments labeled `to review` whose label ranges include a person named von Rosenberg or von Uissigheim.\n\n'
-  + paths.map((path) => `- [${path.split('/').pop()}](${path})\n`).join('');
-await writeFile(resolve(root, 'to-review.md'), contents);
-console.log(`Updated to-review.md: ${paths.length} document(s).`);
+const contents = paths.map((path) => `${path.split('/').pop()}\n`).join('');
+await writeFile(resolve(root, 'to_review.txt'), contents);
+console.log(`Updated to_review.txt: ${paths.length} document(s).`);

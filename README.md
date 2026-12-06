@@ -417,7 +417,7 @@ Pass a place name or spelling variation to show only matching entries. Churches 
 Run `./lint` to run all data linters. Individual checks live in
 `scripts/linters/`.
 
-`./lint` also regenerates [to-review.md](to-review.md), listing active documents
+`./lint` also regenerates [to_review.txt](to_review.txt), listing active documents
 labeled `to review` whose label ranges include a person named von Rosenberg or
 von Uissigheim.
 
