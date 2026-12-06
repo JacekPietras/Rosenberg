@@ -1,8 +1,12 @@
 {
   "date": "1373",
   "place": "Prage",
-  "label": "to review",
-  "research": "The RI abstract lists Johann von Rosenberg among witnesses with Peter von Wartenberg, Bohuslav von Schwanberg and Engelhard von Weinsberg. Compare 1373_1.json and 1374-06-22.json for the contemporary Bohemian Johann with brothers Peter and Ulrich; the court circle is consistent with him but does not distinguish him securely from a Franconian namesake. Searched the RI citation and web for the Luch grant, the witnesses and name variants; the linked RI page was inaccessible and no independent identification of this witness was found. The regest cites Pelzel UB 2, 306; checking that edition or the underlying charter could clarify. No proposal.",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.8,
+  "research": "The regest places Johann von Rosenberg among witnesses at Prague when Charles IV granted the lordship of Luch to the archbishopric, with Peter von Wartenberg, the Duba brothers and Bohuslav von Schwanberg. The editor questions whether a numeral fell out of the date; 1373 is retained at the precision given in this record. 1373_1.json and 1374-06-22.json document the Bohemian Johann with his brothers in contemporary family affairs. The Bohemian brothers Peter, Jodok, Ulrich and Johann were restored to Charles IV’s favor in 1359-04-23_1.json; 1362-04-03_1.json names their Bohemian crown fief Gratzen and identifies Johann as Jesko. 1358-12-13_2.json places Johann and Jodok together among imperial witnesses. A biographical account reports Johann’s presence in imperial charters (https://de.wikipedia.org/wiki/Johann_I._von_Rosenberg). The witness’s identification is inferred from this court context and is not explicitly stated; a contemporary Franconian Hans, Ritter, is documented in 1360-10-23.json. Bohemian participants and the Prague setting support the proposal, although no parentage or seat is stated in this witness list.",
   "entries": [
     {
       "source": "RI VIII n. 5298",

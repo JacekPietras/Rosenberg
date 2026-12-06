@@ -1,7 +1,11 @@
 {
   "date": "1369-11-29",
-  "label": "to review",
-  "research": "The Mainz regest names knight Hans von Rosenberg among witnesses and sealers with Konrad Rüdt for the Neufels agreement. 1363-04-14_1.json names knight Hans von Rosenberg and Konrad Rüdt alongside Eberhard von Rosenberg, while separately naming Eberhard Schenk von Roßberg. Their shared contemporaneous Mainz service and associates make the Franconian attribution plausible, but neither proves the two Hans are the same person; Schenk and Mönch namesakes remain possible.",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.8,
+  "research": "The Mainz regest names knight Hans von Rosenberg as witness and co-sealer with Konrad Rüdt and Heinrich Pilgerim for Erkinger Hofwart and Hedwig’s Neufels agreement; the Regesta Boica entry is another account of the same act, and calls the last witness Hans Pilgerim. 1364-03-10.json names Hans von Rosenberg, Konrad Rüdt and Heinrich Pilgerin together in the archbishop’s regional surety network, separately from Ludwig Mönch; 1360-10-23.json also names a knight Hans with Konrad Rüdt in an Odenwald dispute. The recurring combination of knightly status, associates and Mainz connections supports Franken, but identity across acts and the image of Hans’s seal are not established; Mönch and Schenk remain potential competing houses.",
   "entries": [
     {
       "source": "RIplus Regg. EB Mainz 2,1 n. 2586",

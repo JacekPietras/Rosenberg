@@ -1,8 +1,12 @@
 {
   "date": "1361-01-21",
   "place": "Nürnberg",
-  "label": "to review",
-  "research": "The imperial witness list names Johann von Rosenberg without a family identifier. The Bohemian Johann served in the imperial circle (1357-05-09.json), but a contemporary Franconian knight Hans is documented in 1361-03-19.json, and the court setting and shared associates do not establish which man witnessed this act. 1361-01-21.json and 1361_6.json are two regests of the same act, not independent evidence. Classification remains unresolved.",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.75,
+  "research": "The Latin witness list names Johannes de Rosemberg next to imperial chamberlain Hasco de Zweretitz at Nuremberg. 1361_3.json is another regest of this same Sonnenfeld act, not independent evidence. The Latin grammar associates the singular office with Hasco; it does not establish that Johann was also chamberlain. The Bohemian brothers Peter, Jodok, Ulrich and Johann were restored to Charles IV’s favor in 1359-04-23_1.json; 1362-04-03_1.json names their Bohemian crown fief Gratzen and identifies Johann as Jesko. 1358-12-13_2.json places Johann and Jodok together among imperial witnesses. A biographical account reports Johann’s presence in imperial charters (https://de.wikipedia.org/wiki/Johann_I._von_Rosenberg). The witness’s identification is inferred from this court context and is not explicitly stated; a contemporary Franconian Hans, Ritter, is documented in 1360-10-23.json.",
   "entries": [
     {
       "source": "[RIplus] Regg. Karl IV. n. 5174",

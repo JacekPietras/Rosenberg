@@ -1,8 +1,12 @@
 {
   "date": "1360-09-05",
   "place": "ap. Ezzlingen",
-  "label": "to review",
-  "research": "The regest names Jesco von Rosenberg among Charles IV’s witnesses alongside Heinrich von Neuhaus and Bohemian officeholders. The Bohemian brothers Peter, Jodok, Ulrich and Johann are identified in 1363-02-19_1.json; the edition indexed at https://nlp.fi.muni.cz/projekty/ahisto/portal/fulltext.php?docid=70&search=Ulrich calls the fourth brother Jesco. Attribution of this witness to that house is an inference from name, contemporaneity and court circle; the regest notes that an alternative edition omits these witnesses. Reassessment: the shared court circle and chronology do not establish that this witness is the Bohemian brother rather than a contemporary namesake, and no diagnostic kinship, office, seal, or independent identification has been found for this act. The classification is therefore unresolved.",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.8,
+  "research": "The regest names Jesco von Rosenberg among imperial witnesses with Heinrich von Neuhaus and Bohemian officeholders. An alternative edition cited by the regest omits this witness list, so the transcription’s textual basis remains a qualification. The 1359-04-23_1.json charter explicitly identifies Peter, Jodok, Ulrich and Johann as brothers restored to imperial favor; 1362-04-03_1.json identifies their Bohemian crown fief Gratzen and calls Johann Jesko. In 1358-12-13_2.json Johann and Jodok appear together at Charles IV’s court. Scholarly context confirms the brothers’ political dealings with Charles (https://www.geschichte.hhu.de/fileadmin/redaktion/Fakultaeten/Philosophische_Fakultaet/Geschichtswissenschaften/Mittelalterliche_Geschichte/Publikationen/ausbau.pdf), and a biographical account reports that Bohemian Johann witnessed imperial charters (https://de.wikipedia.org/wiki/Johann_I._von_Rosenberg). These are independent contextual leads, not proof of identity in this particular act. A Franconian Hans, Ritter, is documented in 1360-10-23.json; neither the witness list nor a seal establishes which namesake is meant. Czechia is a probable inference from the court setting, chronology and associated Bohemian nobles, not an explicit identification.",
   "entries": [
     {
       "source": "RI VIII n. 3283",

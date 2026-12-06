@@ -1,7 +1,11 @@
 {
   "date": "1360-11-23",
-  "label": "to review",
-  "research": "The regest names Johann von Rosenberg among the court witnesses to Friedrich von Heideck’s submission to the Bohemian crown, alongside Ulrich von Neuhaus. The underlying surrender is transcribed in 1360-11-23_1.json; 1359-05-05_4.json names Johann and Jodok together at court and 1363-02-19_1.json identifies the Bohemian brothers. The attribution is an inference; a contemporary Franconian Johann also existed. Reassessment: the shared court circle and chronology do not establish that this witness is the Bohemian brother rather than a contemporary namesake, and no diagnostic kinship, office, seal, or independent identification has been found for this act. The classification is therefore unresolved.",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.8,
+  "research": "The regest names Johann von Rosenberg with Ulrich von Neuhaus and Borsso von Riesenburg among those present at Friedrich von Heideck’s surrender to the Bohemian crown. 1360-11-23_1.json transcribes that surrender; this protection promise repeats the same attendance and is not independent evidence of a separate witness event. The 1359-04-23_1.json charter explicitly identifies Peter, Jodok, Ulrich and Johann as brothers restored to imperial favor; 1362-04-03_1.json identifies their Bohemian crown fief Gratzen and calls Johann Jesko. In 1358-12-13_2.json Johann and Jodok appear together at Charles IV’s court. Scholarly context confirms the brothers’ political dealings with Charles (https://www.geschichte.hhu.de/fileadmin/redaktion/Fakultaeten/Philosophische_Fakultaet/Geschichtswissenschaften/Mittelalterliche_Geschichte/Publikationen/ausbau.pdf), and a biographical account reports that Bohemian Johann witnessed imperial charters (https://de.wikipedia.org/wiki/Johann_I._von_Rosenberg). These are independent contextual leads, not proof of identity in this particular act. A Franconian Hans, Ritter, is documented in 1360-10-23.json; neither the witness list nor a seal establishes which namesake is meant. Czechia is a probable inference from the court setting, chronology and associated Bohemian nobles, not an explicit identification.",
   "entries": [
     {
       "source": "RI VIII n. 3420",
