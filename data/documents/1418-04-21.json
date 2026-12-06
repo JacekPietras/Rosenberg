@@ -1,7 +1,8 @@
 {
   "date": "1418-04-21",
-  "label": "to review",
-  "research": "Regesta Boica states that knight Hans and his brother Kunz complained against the village of Lohr. Searches of the project and label-ranges results show several contemporary Hans and Kunz Rosenbergs, including the Boxberg group in 1415-04-28.json, but do not establish that its Hans and Kunz are these brothers. Würzburg jurisdiction and Lohr’s location alone cannot distinguish the competing Franconian families. The abbreviated regest does not identify their seat; leave unresolved pending the original or a fuller related record.",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.85,
+  "research": "Regesta Boica directly names knight Hans and his brother Kunz in a complaint against Lohr. 1422-12-14.json names knight Hans, his brother Kunz and Hans's claim to the Lohr tithe. Stocker [1896] (data/books/freiburger_dioecesan_archiv_1896_25.json; https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/22740/file/BLB_Freiburger_Dioecesan_Archiv_1896_25.pdf) identifies the Lohr brothers with Hans of the Franken family, husband of Elisabeth Marschalk von Pappenheim and later the widow of Siegfried Häuptlin. The shared brother and tithe support the connection, but the family attribution and identification with the Hilpoltstein Hans are Stocker's reconstruction, not explicit in this regest. His reconstruction contains date and transaction inconsistencies, so some uncertainty remains.",
   "entries": [
     {
       "source": "Regesta Boica 12",

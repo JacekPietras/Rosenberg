@@ -1,8 +1,9 @@
 {
   "date": "1422-03-08",
   "place": "Skalitz (in Skalicz)",
-  "label": "to review",
-  "research": "Source place descriptions: Skalitz (in Skalicz) | Skalitz",
+  "label": ["to review", "Proposed: Czechia"],
+  "confidence": 0.98,
+  "research": "Source place descriptions: Skalitz (in Skalicz) | Skalitz. The RI abstract records Sigismund's grant of minting authority to noble Ulrich von Rosenberg in the Bohemian Hussite conflict. 1422-10-18_1.json refers to the same permission and orders Budweis to accept Ulrich's coin. The charter transcribed in 1420-10-01_1.json names Ulrich as recipient of the Goldenkron monastery properties for his services against the Hussites; these specific Bohemian connections identify the South Bohemian Rožmberk lord, rather than a contemporary Franconian namesake. The identification is an inference from the combined records, with little credible uncertainty.",
   "entries": [
     {
       "source": "RI XI Neubearb., 3 n. 52",

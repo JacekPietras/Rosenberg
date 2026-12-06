@@ -1,7 +1,8 @@
 {
   "date": "1426-06-24",
-  "label": "to review",
-  "research": "The archival abstract names Anna von Rosenberg and her husband Eberhard von Angelloch selling their Kirchhausen rights to the Teutonic Order; 1426-06-24_1.json describes the same transaction. The state archive index groups Anna with a number of people named von Rosenberg (https://www.landesarchiv-bw.de/stal/findbuecher/JL425_Personenindex.pdf#page=151), but its heading does not explicitly establish her kinship to the Franken family. Anna’s ancestry and a specific link to a family remain unverified; Franken, Mönch and Helmstatt require consideration. Further evidence is needed.",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.86,
+  "research": "The archival regest records the sale of Kirchhausen tithe shares and a farm by knight Eberhard von Angelloch and his wife Anna von Rosenberg to the Teutonic Order. 1426-06-24_1.json corroborates their marriage and sale for 910 florins from the parallel charter description. Stocker, Der Schüpfergrund und seine Besitzer (1896), p. 165, records this exact couple in his account of the Franconian Rosenbergs of the Schüpfergrund (https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/22740/file/BLB_Freiburger_Dioecesan_Archiv_1896_25.pdf#page=191). The state archive index likewise files Anna under the same general heading as Konrad zu Bartenstein and Konrad zu Reichelsberg (https://www.landesarchiv-bw.de/stal/findbuecher/JL425_Personenindex.pdf#page=151). Hildebrandt’s Angelach-Braubach chart distinguishes Eberhard I’s wife Anna von Rosenberg from Peter II’s wife Agnes Münch, who appears as Peter’s widow in 1434-01-05.json (https://d-nb.info/1257139754/34#page=6). Peter Mönch’s role in a transaction concerning Eberhard’s sister in 1421-06-01.json attests an overlapping kin network. The matching spouse and Stocker’s placement favor Franken over Mönch and the Helmstatt namesakes, while the charter abstract and the genealogical chart leave Anna’s parentage undocumented.",
   "entries": [
     {
       "source": "Staatsarchiv Ludwigsburg JL 425 Bd 23 Qu. 74",
