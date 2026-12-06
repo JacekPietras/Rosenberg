@@ -159,6 +159,13 @@ def main(argv=None):
     # when enrichment rewrote something (or its outcome is unknown).
     if enriched_titles or enrichment.returncode != 0:
         failed = generate_mentions() or failed
+    review_list = subprocess.run(
+        ["node", "--regexp-interpret-all", str(LINTERS / "generate_review_list.mjs")],
+        cwd=ROOT, capture_output=True, text=True,
+    )
+    sys.stdout.write(review_list.stdout)
+    sys.stdout.write(review_list.stderr)
+    failed = failed or review_list.returncode != 0
     title_check = subprocess.run(
         ["node", str(LINTERS / "split_person_titles.mjs")],
         cwd=ROOT,

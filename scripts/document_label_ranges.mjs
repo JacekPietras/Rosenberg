@@ -2,7 +2,7 @@
 import { readFile, readdir } from 'node:fs/promises';
 import { dirname, basename, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { parsePeople, parsePlaces } from '../docs/app/data/entities.js';
+import { loadLabelRangeContext } from './label_range_context.mjs';
 import { createDocumentRenderer } from '../docs/app/screens/documents.js';
 
 process.stdout.on('error', (error) => {
@@ -22,27 +22,8 @@ try {
   const filename = basename(input);
   const byDocument = filename.endsWith('.json');
   const path = byDocument ? `data/documents/${filename}` : 'data/documents/__person_search__.json';
-  const [places, people, names, particles, ageTitles, officeTitles, connectors, seats, byNames, files] = await Promise.all([
-    read('data/places.json'), read('data/people.json'), read('data/names.md'),
-    read('data/nobiliary_particles.md'), read('data/titles-age.md'), read('data/titles-office.md'),
-    read('data/name-connectors.md'), read('data/title-seats.md'), read('data/by-names.md'),
-    readdir(join(root, 'data/documents'), { withFileTypes: true }),
-  ]);
-  const filenames = files.filter((entry) => entry.isFile() && entry.name.endsWith('.json')).map((entry) => entry.name).sort();
-  if (byDocument && !filenames.includes(filename)) throw new Error(`Document not found: ${path}`);
-  const documents = new Map();
-  for (let i = 0; i < filenames.length; i += 100) {
-    const entries = await Promise.all(filenames.slice(i, i + 100).map(async (name) => {
-      const documentPath = `data/documents/${name}`;
-      return [documentPath, JSON.parse(await read(documentPath))];
-    }));
-    for (const entry of entries) documents.set(...entry);
-  }
-  const state = {
-    documents, places: parsePlaces(places), people: parsePeople(people), personNamesText: names,
-    nobiliaryParticlesText: particles, personNameTitlesText: `${ageTitles}\n${officeTitles}`,
-    nameConnectorsText: `${connectors}\n${seats}`, byNamesText: byNames,
-  };
+  const { documents, state } = await loadLabelRangeContext(root);
+  if (byDocument && !documents.has(path)) throw new Error(`Document not found: ${path}`);
   const normalize = (value) => String(value).replace(/ß/g, 'ss').replace(/ſ/g, 's')
     .normalize('NFKD').replace(/\p{M}/gu, '').toLocaleLowerCase().replace(/[^a-z0-9]+/g, '');
   if (!byDocument) {
