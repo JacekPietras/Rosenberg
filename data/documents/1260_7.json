@@ -1,7 +1,6 @@
 {
   "date": "1260-1295",
   "label": "Franken",
-  "confidence": 0.5,
   "research": "The archival abstract describes a vidimus of three Rieneck–Mainz agreements. The first (21 July 1260) is also recorded in 1260-07-21.json, labelled Franken, whose witness list includes brothers Eberhard and Arnold von Uissigheim. New finding: the GDA record gives the vidimus date as 27 July 1295 (project date range is 1260-1295) and its person index for this record lists Uissigheim, Eberhard von; Uissigheim, Arnold von; and Bickenbach, Konrad von among the persons named in the vidimus (https://www.gda.bayern.de/gvl/document/c18aae83-31d2-4659-8e8a-ed1c844241fa), which indicates (inference from the archive index; the full text was not seen) that the vidimus carries the 1260 witness list. Scholarship treats the 1260 Uissigheim brothers as the ministerial (lower-noble) Uissigheim line from which the Rosenbergs split: Eberhard Rufus used both names in 1285 and the separation of the two lines began in this period; descent from these particular brothers is hypothetical (Württembergisch Franken 70, 'Herren von Rosenberg', https://doi.org/10.53458/wfr.v70i.8472). Proposal: Franken, on the basis of the Uissigheim witnesses, consistently with 1260-07-21.json. Confidence is low (0.5) because the record's own subject is Rieneck against Mainz, the Uissigheimers are only witnesses, and their kinship to the Rosenbergs is not established. Related lead: the indexed Konrad von Bickenbach may be Konrad II von Bickenbach of 1260-03-04.json (the Bickenbachs were later in-laws of the Rosenbergs); not established.",
   "entries": [
     {
@@ -15,6 +14,12 @@
     }
   ],
   "mention": [
+    {
+      "person": "Arnold von Uissigheim"
+    },
+    {
+      "person": "Eberhard von Uissigheim"
+    },
     {
       "person": "Gerhard von Rieneck"
     },

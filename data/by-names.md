@@ -10,6 +10,7 @@ Zobel, Zobelin, Zoblin
 Geyer, Geyern, Geyerin, Geier
 Pirchan
 Grabner
+Lesch, Leschen, Lesche
 Wirt
 Benaglio, Benagli, Benaglia, Benali
 Pahl, Pfahl, Pfal, Phal

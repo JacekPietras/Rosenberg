@@ -271,7 +271,8 @@ lists.
 - `label`: a string or array of strings, shown as badges. `important` gives a
   reddish background.
 - `confidence`: optional number from 0 to 1 expressing confidence in the
-  proposed document classification.
+  proposed document classification; retained only when a nonempty
+  `Proposed: ...` label is present.
 - `research`: optional string for analysis of the document and attempts to
   attribute it to a Rosenberg house.
 - Entries keep `source` (the citation) and `url` as either a string or an array

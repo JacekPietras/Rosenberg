@@ -21,7 +21,6 @@ from place_names import resolve_place_names
 
 ROOT = Path(__file__).resolve().parents[2]
 DOCUMENT_FIELDS = ("date", "place", "label", "confidence", "research", "transcribed", "deleted", "entries", "facts", "guesses", "mention")
-RESEARCH_LABELS = {"to review", "IDK", "Suspicious", "Unrelated"}
 ENTRY_FIELDS = ("source", "url", "subheading", "summary", "german", "latin", "english", "img", "research")
 SOURCE_SUFFIX = " (http://www.klaster.vyssibrod.cz)"
 LANDESARCHIV_BW_HTTP_PREFIX = "http://www.landesarchiv-bw.de/plink/"
@@ -147,6 +146,15 @@ def reorder_fields(value, field_order):
     return {key: value[key] for key in ordered_keys}
 
 
+def has_proposed_label(labels):
+    if isinstance(labels, str):
+        labels = [labels]
+    return isinstance(labels, list) and any(
+        isinstance(label, str) and re.match(r"^proposed:\s*\S", label, re.IGNORECASE)
+        for label in labels
+    )
+
+
 def order_document(document):
     variants = canonical_variants()
     changed = False
@@ -172,12 +180,7 @@ def order_document(document):
     if isinstance(labels, list) and len(labels) == 1:
         reordered["label"] = labels[0]
         changed = True
-    labels = reordered.get("label", [])
-    if isinstance(labels, str):
-        labels = [labels]
-    if "confidence" in reordered and not (
-        isinstance(labels, list) and RESEARCH_LABELS.intersection(labels)
-    ):
+    if "confidence" in reordered and not has_proposed_label(reordered.get("label")):
         reordered.pop("confidence")
         changed = True
     if reordered.get("deleted") == "true":
@@ -344,12 +347,9 @@ def main(argv=None):
                         document.pop("label")
                 else:
                     labels = None
-                labels_for_research = document.get("label", [])
-                if isinstance(labels_for_research, str):
-                    labels_for_research = [labels_for_research]
                 confidence_removed = (
                     "confidence" in document
-                    and not RESEARCH_LABELS.intersection(labels_for_research)
+                    and not has_proposed_label(document.get("label"))
                 )
                 if confidence_removed:
                     document.pop("confidence", None)
@@ -364,7 +364,7 @@ def main(argv=None):
                         action = (
                             "removed review label from deleted document"
                             if labels is not None
-                            else "removed confidence from document without review label"
+                            else "removed confidence from document without proposed label"
                         )
                         print(f"{display_path(path)}: {action}")
                     except (OSError, UnicodeError) as exc:
