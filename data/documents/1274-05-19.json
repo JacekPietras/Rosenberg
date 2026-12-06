@@ -1,8 +1,7 @@
 {
   "date": "1274-05-19",
   "place": "Zürich",
-  "label": ["to review", "Proposed: delete"],
-  "confidence": 0.9,
+  "label": "Unrelated",
   "research": "The regest names Otto von Roßberg among Zurich neighbours of the Oberdorf watch petitioning King Rudolf over a weir; the source form is Roßberg, not Rosenberg (the project’s mention “Otto von Rosenberg” appears to be a normalisation error). The Otto von Rosenberg/Rosenbach of 1275-05-18.json (Triest, South Tyrol) is in an unrelated context and cannot be equated on name. Reassessment: the Roßberg family were Kyburg retainers named from Rossberg near Winterthur/Kempten (first recorded 1169; castle already destroyed by 1266), and have been attested in the city of Zurich since 1256 until the 14th century (https://www.burgenwelt.org/schweiz/rossberg/object.php; https://de.wikipedia.org/wiki/Burg_Rossberg; https://ortsnamen.ch/de/record/7069410). Direct parallel: Urkundenbuch der Stadt und Landschaft Zürich, no. 1058 (Zurich, 25 March 1259) has “R. de Rosseberg” among “cives Turicenses” (https://archive.org/stream/bub_gb_1OIoQbgr4GkC/bub_gb_1OIoQbgr4GkC_djvu.txt). Earlier scholarly notes already tied Otto von Rosseberch to the Winterthur/Kempten Rossberg (https://www.e-rara.ch/download/pdf/29750451.pdf#page=104) or alternatively Roßberg near Hittenberg (https://www.e-rara.ch/download/pdf/17972574.pdf#page=45); the Zurich-burgher family identification is the most consistent. This is distinct from the Würzburg Schenk von Roßberg (Schenk label) and from any Rosenberg house; Otto’s exact identity within the Zurich Rossberg family is not shown. Proposal: delete (direct: Roßberg spelling and Zurich-neighbourhood context; inference: he belongs to the Zurich/Winterthur Rossberg family, with no Rosenberg connection; fallback label would be Unrelated if a Rosenberg reading were preferred). The archive regest itself describes Otto among the Zurich Oberdorf neighbors and spells his name Roßberg. The 1259 Zurich citizen R. de Rosseberg is a contextual parallel, not proof of Otto’s parentage. The Swiss Roßberg interpretation together with the non-Rosenberg spelling strongly supports delete (0.9); the Würzburg Schenk family shares a similar name but no office, seat or personal connection is stated here.",
   "entries": [
     {
@@ -21,9 +20,6 @@
     },
     {
       "person": "Otto von Rosenberg"
-    },
-    {
-      "place": "thanne"
     }
   ]
 }
