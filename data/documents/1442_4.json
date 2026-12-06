@@ -1,7 +1,8 @@
 {
   "date": "1442",
-  "label": "to review",
-  "research": "The original-and-copy catalogue abstracts under GA 15 nos. 2654 and 2656 report Ulrich complaining to Konrad von Weinsberg that the latter’s servant Conz von Wiesenbach, called Ratz, had stolen sheep and repeatedly extorted him. The 1442 horse dispute in 1442_3.json has independent links to the Boxberg Ulrich through Peter von Stettenberg, but neither Ratz nor this sheep complaint is tied to that dispute. The nearby draft in 1442_5.json supplies no subject. Without an estate, a family designation or a corroborating reference to Ratz’s actions, the identity remains unresolved.",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.79,
+  "research": "The two abstracts identify Conz von Wiesenbach called Ratz as Konrad von Weinsberg’s servant and Ulrich von Rosenberg as the complainant. The archive files the complaint, draft and copy together under the Ratz feud, with a fourth letter in which Ratz claims six gulden from Weinsberg (GA 15 Nr. 2657, https://www.landesarchiv-bw.de/plink/?f=3-114747). The regional gazetteer records a Conrad von Wiesenbach holding the castle at Wiesenbach near Blaufelden in 1429 (https://www.leo-bw.de/detail-gis/-/Detail/details/ORT/labw_ortslexikon/2736/Wiesenbach). An earlier Raban called Ratz von Wiesenbach is independently found in the Rothenburg records (https://d-nb.info/1352318776/34#page=2), supporting the local name and byname without proving that the 1429 Conrad and the servant were identical. The Franconian Ulrich is independently documented in the Weinsberg–Hartheim conflict in 1439-10-19.json and in another 1442 dispute concerning Peter von Stettenberg, for which a hearing at Rothenburg was set (1442_3.json). That combination favors Franken over the South Bohemian Ulrich, whose 1442 correspondence concerns a different dispute. The place of the theft and Ulrich’s precise identity remain unstated.",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein GA 15 Nr. 2654",
