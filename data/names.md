@@ -5,11 +5,11 @@ Adel
 Adolf
 Alban, Albanus
 Albrecht, Abbrecht, Abrecht, Adalberaht, Adalberht, Adalbert, Adalbertus, Adalbrecht, Adelbert, Adelbertus, Adelbrecht, Albert, Albertus, Edelbert
-Andreas
+Andreas, Endres
 Anselm, Anshelm, Anßhelm
 Anton
 Aplo
-Arnold, Arnod, Arnolden, Arnoldi, Arnoldus, Arnolt
+Arnold, Anolt, Arnod, Arnolden, Arnoldi, Arnoldus, Arnolt
 Balthasar
 Bartholomäus, Barthel, Barthelme, Barthelmä, Bartholomaeus, Bartholomä, Bartholomê
 Batt
@@ -49,7 +49,7 @@ Frizo
 Fürderer, Forderer, Furderer, Förderer
 Gabriel
 Georg, Georgs, Goerg, Gorg, Jiří, Jorg, Jorge, Jorgen, Jurgun, Jörg, Jörgen, Jürgen
-Gerhard, Gerhardus
+Gerhard, Gerhardus, Gerhart
 Gerlach
 Gero
 Gerung, Gerunch

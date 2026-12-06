@@ -1,18 +1,24 @@
 {
   "date": "1296-08-01",
-  "label": "to review",
+  "label": "Unrelated",
   "research": "The abstract describes Konrad Lesch called von Uissigheim selling Bolzhausen rents. The parallel 1296-08-01_1.json and the full regest https://www.leo-bw.de/de/web/guest/detail-gis/-/Detail/details/DOKUMENT/labw_wub/5880/ identify the same transaction and distinguish Heinrich Lesch, commander, from Hermann Lesch, knight; the present abstract appears to conflate them. Neither the Uissigheim name nor an existing Franken label establishes kinship with Eberhard Rufus von Uissigheim-Rosenberg, so classification is unresolved. Follow-up searches for Lesch, Uissigheim and Eberhard found no evidence identifying Konrad as Eberhard Rufus’s kin; the full regest cited above establishes the participants but not such a relationship. The parallel transaction does not resolve it.",
   "entries": [
     {
       "source": "Staatsarchiv Ludwigsburg JL 425 Bd 20 Qu. 163",
       "url": "https://www.landesarchiv-bw.de/plink/?f=2-755573",
       "german": "Hermann Lesch, Kt Mgh, [Zeuge des Verkaufs von Gülten in Bolzhausen an das DOH Mgh durch Konrad Lesch gen. von Uissigheim], 1296 [Aug. 1].",
-      "english": "Hermann Lesch, Komtur at Mergentheim, witness the sale of rents at Bolzhausen to the Mergentheim house by Konrad Lesch von Uissigheim, 1296 August 1."
+      "english": "Hermann Lesch, Komtur zu Mergentheim, witness the sale of rents at Bolzhausen to the Mergentheim house by Konrad Lesch von Uissigheim, 1296 August 1."
     }
   ],
   "mention": [
     {
-      "place": "uissigheim"
+      "person": "Herman Lesch",
+      "personTitle": [
+        "Komtur zu Mergentheim"
+      ]
+    },
+    {
+      "person": "Konrad Lesch von Uissigheim"
     }
   ]
 }

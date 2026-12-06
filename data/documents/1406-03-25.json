@@ -1,32 +1,42 @@
 {
   "date": "1406-03-25",
-  "label": "to review",
+  "label": "Franken",
   "research": "The Wertheim archival abstract names Kunz von Uissigheim as an arbitrator, but no Rosenberg participant. 1407-05-27.json names a Konrad von Uissigheim arbitrating for Hans and Götz von Rosenberg; the shared name and office do not establish that the arbitrators are the same person or that this separate Otterbach dispute concerns their kin. 1406-09-04.json identifies Reinhard von Uissigheim as Arnold von Rosenberg’s cousin, but does not establish this Kunz’s relationship. Searched Uissigheim and Ussiken variants and related Wertheim records; the abstract and available images may omit or disclose further connections. No proposal.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 2a Riedern 39",
       "url": "https://www.landesarchiv-bw.de/plink/?f=7-198111",
       "german": "Hans Klinkhart v. Vockenrot und Kunz von Uissigheim entscheiden in einem Streit des Endres von Riedern, Amtmann zu Wertheim, mit Dietrich Hundelin über eine Zinsleistung vom Hof Otterbach zugunsten des ersteren.\n\nLaufzeit: 1406 März 25",
-      "english": "Hans Klinkhart von Vockenrot and Kunz von Uissigheim arbitrate a dispute between Endres von Riedern, Amtmann zu Wertheim, and Dietrich Hundelin over a rent payment from the Otterbach estate, in favor of the former.\n\nTerm: 25 March 1406.",
+      "english": "Hans Klinkhart von Vockenrot and Kunz von Uissigheim arbitrate a dispute between Andreas von Riedern, Amtmann zu Wertheim, and Dietrich Hundelin over a rent payment from the Otterbach estate, in favor of the former.\n\nTerm: 25 March 1406.",
       "img": [
         {
           "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=637&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000000637%2Ftitlaufn_0000198111%2F07_0000198111_0001_7-198111-1.jpg"
         },
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=637&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000000637%2Ftitlaufn_0000198111%2F07_0000198111_0002_7-198111-2.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=637&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000000637%2Ftitlaufn_0000198111%2F07_0000198111_0002_7-198111-2.jpg",
+          "seals": [
+            {
+              "person": "Kunz von Uissigheim",
+              "position": "0.5575,0.3958",
+              "size": 0.06449999999999999,
+              "width": 0.118,
+              "wideningRotation": 22,
+              "rotation": 34.7
+            }
+          ]
         }
       ]
     }
   ],
   "mention": [
     {
+      "person": "Andreas von Riedern",
+      "personTitle": [
+        "Amtmann zu Wertheim"
+      ]
+    },
+    {
       "person": "Kunz von Uissigheim"
-    },
-    {
-      "place": "riedern"
-    },
-    {
-      "place": "wertheim-stiftskirche"
     }
   ]
 }

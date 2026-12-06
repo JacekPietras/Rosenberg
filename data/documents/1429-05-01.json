@@ -1,6 +1,6 @@
 {
   "date": "1429-05-01",
-  "label": "to review",
+  "label": "Franken",
   "research": "The RI regest concerns Wilhelm von Dürrwangen’s morning gift to wife Margaretha von Uissigheim. The Uissigheim and Franconian Rosenberg families had closely related arms and possible earlier connections (data/books/ai_2026.json), but the abstract does not give Margaretha’s parents or a specific Rosenberg relationship. 1457-02-06.json names a Margaretha of Uissigheim married to Stefan von der Thann, but identity with the earlier woman is not established. Without kinship evidence no family or deletion proposal is justified.",
   "entries": [
     {
@@ -15,7 +15,16 @@
   ],
   "mention": [
     {
+      "place": "durrwangen"
+    },
+    {
       "person": "Margaretha von Uissigheim"
+    },
+    {
+      "person": "Wilhelm von Dürrwangen",
+      "personTitle": [
+        "Ritter"
+      ]
     }
   ]
 }

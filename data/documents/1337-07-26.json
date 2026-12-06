@@ -1,6 +1,6 @@
 {
   "date": "1337-07-26",
-  "label": "to review",
+  "label": "Franken",
   "research": "The archival abstract names Heinrich von Uissigheim called von Rinnec, his wife Alheit, and guarantor Erkinger. 1332-11-24.json records Heinrich and Erkinger among Uissigheim men alongside Wiprecht and Arnold von Rosenberg; 1328-03-26.json records Erkinger sealing a Rosenberg sale. These associations do not establish that the 1337 parties are the same individuals or kin of the Rosenbergs. Uissigheim alone is insufficient for a proposal.",
   "entries": [
     {
@@ -26,7 +26,10 @@
       "person": "Heinrich of Uissigheim"
     },
     {
-      "person": "Heinrich von Uissigheim"
+      "person": "Heinrich von Uissigheim",
+      "personTitle": [
+        "genannt von Rieneck"
+      ]
     },
     {
       "place": "uissigheim"

@@ -1,13 +1,13 @@
 {
   "date": "1362-12-20",
-  "label": "to review",
+  "label": "Franken",
   "research": "The archival abstract names Cuntz von Uissigheim as recipient, without a Rosenberg name or a stated relationship. 1372-11-11.json names a Kunz son of Eberhard and wife Anne, while 1346-04-25.json names a Kunz brother of Erkinger; the present abstract supplies no identifying relationship to choose between them or establish a Rosenberg kinship. Uissigheim alone is insufficient.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim F-US 9 Nr. 208",
       "url": "https://www.landesarchiv-bw.de/plink/?f=7-129159",
       "german": "Urkunde des Gottfried von Rieneck, worin er mit Bewilligung seines Bruders, des Grafen Gerhart von Rieneck, dem Edelknecht Cuntz von Uissigheim die sämtlichen Güter verleiht, auf denen die Verbindlichkeit ruht, das ewige Licht der Pfarrkirche zu Unterwittighausen zu unterhalten.\n\nLaufzeit: 1362 Dezember 20",
-      "english": "Document of Gotfried von Rieneck, in which, with the consent of his brother Count Gerhart von Rieneck, he grants to the Edelknecht Kunz von Uissigheim all the properties burdened with the obligation to maintain the perpetual light in the parish church at Unterwittighausen.\n\nTerm: 20 December 1362.",
+      "english": "Document of Gotfried von Rieneck, in which, with the consent of his brother Count Gerhard von Rieneck, he grants to the Edelknecht Kunz von Uissigheim all the properties burdened with the obligation to maintain the perpetual light in the parish church at Unterwittighausen.\n\nTerm: 20 December 1362.",
       "img": [
         {
           "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=3627&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000003627%2Ftitlaufn_0000129159%2F07_0000129159_0001_7-129159-1.jpg"
@@ -20,6 +20,12 @@
   ],
   "mention": [
     {
+      "person": "Gerhard von Rieneck",
+      "personTitle": [
+        "Graf von Rieneck"
+      ]
+    },
+    {
       "person": "Gotfried von Rieneck"
     },
     {
@@ -27,9 +33,6 @@
       "personTitle": [
         "Edelknecht"
       ]
-    },
-    {
-      "place": "rieneck"
     }
   ]
 }
