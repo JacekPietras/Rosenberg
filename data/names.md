@@ -5,6 +5,7 @@ Adel
 Adolf
 Alban, Albanus
 Albrecht, Abbrecht, Abrecht, Adalberaht, Adalberht, Adalbert, Adalbertus, Adalbrecht, Adelbert, Adelbertus, Adelbrecht, Albert, Albertus, Edelbert
+Almerus
 Andreas, Endres
 Anselm, Anshelm, Anßhelm
 Anton
@@ -190,6 +191,7 @@ Katharina, Catharina, Catherine, Katerina, Katherina, Katherine, Kathrein, Keter
 Kunigunde, Conegundis, Cunegunda, Cunigunda, Konigunt, Kunegunde, Kunegunt, Kunegunth, Kunigunda, Kunigundis, Kunnegunt, Kunnigund
 Kunne
 Lambert, Lambertus, Lambrecht, Lampert, Lamprecht, Landebert
+Liutgard, Lucgart, Lukarde
 Magdalena
 Margaretha, Greta, Grete, Grethe, Margareta, Margarete, Margarethe, Margarethå, Margarita, Margeth, Margett, Margret, Margreth, Margretha
 Maria
