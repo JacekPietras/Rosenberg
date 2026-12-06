@@ -1,7 +1,8 @@
 {
   "date": "1433-07-12",
-  "label": "to review",
-  "research": "The Hessian archival abstract names Wiprecht von Rosenbach as buyer of property at Bleichenbach; its English text incorrectly renders the surname Rosenberg. Staatsarchiv Wertheim G-Rep. 102 Nr. 1272 (https://www.landesarchiv-bw.de/plink/?f=7-267683) lists a Wiprecht von Rosenbach as a Breuberg fiefholder in 1434, and 1445_10.json gives a Wiprecht interests in the Rosenbach farm. A study identifies a Wiprecht von Rosenbach as Ortenberg Amtmann about 1441 (https://hartmut-bock.de/CE-Uebersicht/Bock.CE-Komm-0704.pdf#page=43), a plausible lead near Bleichenbach, but these references do not establish that the buyer and Breuberg farm holder are the same person. Without a specific identity link the family remains unresolved.",
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.94,
+  "research": "The Hessian archival abstract and provenance name Wyprecht von Rosenbach as the buyer of Henne Löw's Bleichenbach holdings. The English personal name Rosenberg is misleading. In 1430-04-23.json a Wiprecht von Rosenbach buys meadows at nearby Düdelsheim in a charter issued by the Ortenberg parish priest, also from Rosenbach provenance. Bock independently records Wiprecht as Ortenberg Amtmann around 1441 (https://hartmut-bock.de/CE-Uebersicht/Bock.CE-Komm-0704.pdf#page=43). The same uncommon full name appears among Breuberg castle tenants in 1434 (https://www.landesarchiv-bw.de/plink/?f=7-267683) and in a fief reverse for the ancestral Rosenbach farm in 1445_10.json. The two purchases, Ortenberg office and near-contemporary Breuberg tenure support the Rosenbach attribution. The sale abstract gives no patronymic to establish that every attestation is the same man.",
   "entries": [
     {
       "source": "HStAD, A 3, 37/2",
