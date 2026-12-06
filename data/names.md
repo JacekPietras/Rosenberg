@@ -126,7 +126,6 @@ Seibott
 Seman, Siman, Simon, Syman, Symon
 Senant, Seinand, Senand, Sigenand, Signand, Sinand, Synant
 Siboto
-Tristram
 Siegfried, Seifried, Seivfridt, Seyfried, Sifrid, Sifridt, Sifrit, Syfrit
 Siegmund, Siegemund, Sigismund, Sigmund, Sigmundt
 Sinold, Senold, Senolt, Sinolt, Synnolt, Synold, Synolt
@@ -135,6 +134,7 @@ Steyn, Stein
 Swicker, Schweiker, Schwicker, Suiger, Swiger, Swigerus, Swigger, Swiggerus
 Thame
 Thomas, Thoma, Thoman
+Tristram
 Tönies
 Ulrich, Ullrich, Ulreich, Ulricus, Virich, Vlreich, Vlricus
 Urban

@@ -68,20 +68,27 @@ def name_pattern(given_names, surnames):
     return re.compile(
         rf'(?<!\w)(?P<given>{given})'
         rf'(?P<middle>(?:\s+(?:{given}))*)'
+        rf'(?P<byname>\s+Schenk)?'
         rf'\s+(?P<connector>von|v\.|de)\s+'
         rf'(?P<surname>{surname})(?!\w)',
         re.IGNORECASE,
     )
 
 
-def suggested_name(match, given_names, surnames):
+def suggested_name(match, given_names, surnames, labels=()):
     given = given_names[match.group('given').casefold()]
     middle = match.group('middle')
     middle = ''.join(' ' + given_names[word.casefold()] for word in middle.split())
     surname = surnames[match.group('surname').casefold()]
     if len(surname.split()) > len(match.group('surname').split()):
         return match.group(0)
-    return f'{given}{middle} von {surname}'
+    byname = match.group('byname') or ''
+    if surname.casefold() == 'rosenberg':
+        if byname or ('franken' not in labels and 'schenk' in labels and 'rosenbach' not in labels):
+            surname = 'Rossberg'
+        elif 'franken' not in labels and 'rosenbach' in labels:
+            surname = 'Rosenbach'
+    return f'{given}{middle}{byname} von {surname}'
 
 
 def collect_files(paths):
@@ -120,6 +127,10 @@ def main(argv=None):
             continue
 
         changed = False
+        raw_labels = document.get('label', []) if isinstance(document, dict) else []
+        if isinstance(raw_labels, str):
+            raw_labels = [raw_labels]
+        labels = {label.casefold() for label in raw_labels if isinstance(label, str)} if isinstance(raw_labels, list) else set()
 
         def visit(value, location):
             nonlocal findings, changed
@@ -129,7 +140,7 @@ def main(argv=None):
                     if key == 'english' and isinstance(child, str):
                         def normalize(match):
                             nonlocal findings, changed
-                            suggested = suggested_name(match, given_names, surnames)
+                            suggested = suggested_name(match, given_names, surnames, labels)
                             original = match.group(0)
                             if original != suggested:
                                 print(f'{path}#{child_location}: fixed: {original!r} -> {suggested!r}')
@@ -137,7 +148,18 @@ def main(argv=None):
                                 changed = True
                             return suggested
 
-                        value[key] = pattern.sub(normalize, child)
+                        normalized = pattern.sub(normalize, child)
+
+                        def normalize_schenk(match):
+                            nonlocal findings, changed
+                            original = match.group(0)
+                            suggested = re.sub(r'Rosenberg$', 'Rossberg', original, flags=re.IGNORECASE)
+                            print(f'{path}#{child_location}: fixed: {original!r} -> {suggested!r}')
+                            findings += 1
+                            changed = True
+                            return suggested
+
+                        value[key] = re.sub(r'(?<!\w)Schenk\s+von\s+Rosenberg(?!\w)', normalize_schenk, normalized, flags=re.IGNORECASE)
                     else:
                         visit(child, child_location)
             elif isinstance(value, list):
