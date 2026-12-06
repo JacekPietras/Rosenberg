@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-import { writeFile } from 'node:fs/promises';
+import { readFile, writeFile } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createDocumentRenderer } from '../../docs/app/screens/documents.js';
@@ -18,3 +18,16 @@ for (const [path, doc] of documents) {
 const contents = paths.map((path) => `${path.split('/').pop()}\n`).join('');
 await writeFile(resolve(root, 'to_review.txt'), contents);
 console.log(`Updated to_review.txt: ${paths.length} document(s).`);
+
+const easyPath = resolve(root, 'to_categorize_easy.txt');
+let easyContents;
+try {
+  easyContents = await readFile(easyPath, 'utf8');
+} catch (error) {
+  if (error.code !== 'ENOENT') throw error;
+}
+if (easyContents !== undefined) {
+  const reviewNames = new Set(paths.map((path) => path.split('/').pop()));
+  const filtered = easyContents.split(/(?<=\n)/u).filter((line) => reviewNames.has(line.trim())).join('');
+  if (filtered !== easyContents) await writeFile(easyPath, filtered);
+}
