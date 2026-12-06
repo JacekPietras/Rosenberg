@@ -713,3 +713,40 @@ test('place pages show every matching image and facts and guesses without source
   assert.match(html, /possibly held Boxberg/);
   assert.doesNotMatch(html, /source fragment|document fragment|place-mention/);
 });
+
+test('settlement pages include dependent place facts and images without duplicates', () => {
+  const places = [
+    { id: 'town', name: 'Town', variations: ['Town'] },
+    { id: 'castle', parent: 'town', name: 'Fortress', variations: ['Fortress'] },
+    { id: 'other', name: 'Elsewhere', variations: ['Elsewhere'] },
+  ];
+  const documents = new Map([
+    ['data/images/images.json', { entries: [
+      { title: 'Castle image', placeId: 'castle', url: 'castle.png' },
+      { title: 'Town image', placeId: 'town', url: 'town.png' },
+      { title: 'Other image', placeId: 'other', url: 'other.png' },
+    ] }],
+    ['data/documents/example.json', { facts: [
+      { type: 'estate', subject: 'The family', placeIds: ['castle'], estateType: 'acquired', description: 'Castle estate.' },
+      { type: 'generic', subject: 'The family', content: 'held Fortress.' },
+      { type: 'generic', subject: 'The family', content: 'held Town.' },
+    ], entries: [{}] }],
+  ]);
+  const state = { place: 'town' };
+  const screens = createEntityScreens({ state, getPeople: () => [], getPlaces: () => places,
+    getDocuments: () => documents, buildPersonPattern, buildPlacePattern, escapeHtml,
+    inlineMarkup: escapeHtml, markdownLinks: escapeHtml, documentNavigationUrl,
+    dateSortValue: () => 0, formatDate: String, documentTitle: () => 'Source',
+    displayedLanguagesFor: () => [], imageMarkup: () => '' });
+  const html = screens.renderPlacePage();
+  assert.match(html, /Castle image/);
+  assert.match(html, /Town image/);
+  assert.doesNotMatch(html, /Other image/);
+  assert.equal((html.match(/Castle estate\./g) || []).length, 1);
+  assert.match(html, /held Fortress/);
+  assert.match(html, /held Town/);
+  state.place = 'castle';
+  const castleHtml = screens.renderPlacePage();
+  assert.match(castleHtml, /Castle image/);
+  assert.doesNotMatch(castleHtml, /Town image|held Town/);
+});

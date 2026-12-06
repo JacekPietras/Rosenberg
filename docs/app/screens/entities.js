@@ -30,9 +30,10 @@ export function createEntityScreens({
   const findByName = (entities, name) => entities.find((entity) => entity.name.toLocaleLowerCase() === String(name).toLocaleLowerCase());
   const fieldText = (entry, field) => Array.isArray(entry[field]) ? entry[field].map((value) => field === 'facts' ? factText(value, getPeople()) : String(value)).join('\n') : String(entry[field] || '');
 
-  function mentionsFor(entity, kind) {
-    const matchesPlace = (fact) => fact?.type === 'estate' && fact.placeIds?.includes(entity.id);
-    const patterns = kind === 'person' ? buildPersonPattern([entity]).map(({ pattern }) => pattern) : [buildPlacePattern([entity])];
+  function mentionsFor(entity, kind, places = [entity]) {
+    const placeIds = new Set(places.map((place) => place.id));
+    const matchesPlace = (fact) => fact?.type === 'estate' && fact.placeIds?.some((id) => placeIds.has(id));
+    const patterns = kind === 'person' ? buildPersonPattern([entity]).map(({ pattern }) => pattern) : [buildPlacePattern(places)].filter(Boolean);
     const mentions = [];
     getDocuments().forEach((doc, path) => {
       const documentFacts = path.startsWith('data/documents/') ? [...(doc.facts || []), ...(doc.guesses || [])] : [];
@@ -186,13 +187,15 @@ export function createEntityScreens({
   function renderPlacePage() {
     const place = getPlaces().find((place) => place.id === String(state.place || ''))
       || findPlaceByName(getPlaces(), state.place);
-    const pattern = place ? buildPlacePattern([place]) : /$a/;
-    const mentions = place ? mentionsFor(place, 'place') : [];
+    const relatedPlaces = place ? [place, ...getPlaces().filter((item) => item.parent === place.id)] : [];
+    const placeIds = new Set(relatedPlaces.map((item) => item.id));
+    const pattern = place ? buildPlacePattern(relatedPlaces) : /$a/;
+    const mentions = place ? mentionsFor(place, 'place', relatedPlaces) : [];
     const images = place ? (getDocuments().get('data/images/images.json')?.entries || [])
-      .filter((item) => item.placeId === place.id)
+      .filter((item) => placeIds.has(item.placeId))
       .sort((a, b) => dateSortValue(a.date || a.year) - dateSortValue(b.date || b.year)) : [];
     const factMatches = (text, fact) => {
-      if (fact.type === 'estate' && fact.placeIds?.includes(place.id)) return true;
+      if (fact.type === 'estate' && fact.placeIds?.some((id) => placeIds.has(id))) return true;
       if (!pattern) return false;
       pattern.lastIndex = 0;
       const matches = pattern.test(String(text || ''));
