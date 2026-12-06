@@ -691,7 +691,9 @@
       "english": "Vanished castle at Schlossplatz in Rosenberg, now part of Buchen. The Mönch von Rosenberg held it in 1251, followed from the late 13th century by the Lords of Rosenberg. After the line ended in 1632, the estate passed to other noble houses; the last above-ground remains disappeared in 1926."
     },
     {
-      "img": "img/rosenberg-schloss-02.jpg"
+      "img": {
+        "src": "img/rosenberg-schloss-02.jpg"
+      }
     },
     {
       "title": "Burg Rosenbach, Hainstadt, Hesse",
