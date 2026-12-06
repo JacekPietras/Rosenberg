@@ -11,6 +11,7 @@ Geyer, Geyern, Geyerin, Geier
 Pirchan
 Grabner
 Wirt
+Benaglio, Benagli, Benaglia, Benali
 Pahl, Pfahl, Pfal, Phal
 Hund, Hundt
 Winther, Winter
