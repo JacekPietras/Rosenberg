@@ -1,7 +1,11 @@
 {
   "date": "1372-07-15",
-  "label": "to review",
-  "research": "The archival abstract names Heintz von Rosenberg zu Bockenvelt as surety with Hans von Rotenburg for Wilhelm von Rotenburg and notes two seals, but supplies no seal description. 1369-10-05_2.json mentions a Hans von Rothenburg with a Johann von Rosenberg in a Franconian legal network; neither their identities nor a connection to Heintz is established. Bockenfeld near Rothenburg is a geographical candidate (https://api.pageplace.de/preview/DT0400.9783110337310_A22326826/preview-9783110337310_A22326826.pdf#page=162), but the abstract does not securely identify the place and a regional location alone does not distinguish Franken from other houses. The preserved seal images may provide a diagnostic coat of arms if examined; no proposal.",
+  "label": [
+    "to review",
+    "Proposed: delete"
+  ],
+  "confidence": 0.85,
+  "research": "The archive abstract identifies the first issuer as Heintz von Rosenberg zu Bockenvelt, but the original charter image (https://images.monasterium.net/pics/AT-DOZA/Urkunden/DOZA-Urkunden_13720715_r.jpg) appears to read Heintz von Rotenburg, resident at Bockenvelt; compare the first surname directly with Hans von Rotenburg on the same line and Wilhelm von Rotenburg later in the text. EBIDAT independently identifies Heinrich von Rothenburg and his son Dietrich as resident at Bockenfeld in 1385 and 1394 (https://www.ms-visucom.de/cgi-bin/ebidat.pl?id=8564), providing a close personal and locational match, though it does not prove that the 1372 and later Heinrich are identical. The two seals are wrapped in the photograph, so their arms cannot be checked. On the original-image reading and the independent Rothenburg evidence, this appears to concern the Rothenburg family and Teutonic Order, with no identifiable Rosenberg connection; Proposed: delete is provisional because the archival abstract explicitly conflicts and the handwriting merits expert verification. The existing source text and translation are preserved.",
   "entries": [
     {
       "source": "Deutschordenszentralarchiv, Wien Mergentheim, 2281",
