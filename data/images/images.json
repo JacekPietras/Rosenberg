@@ -3628,20 +3628,20 @@
       ],
       "facts": [
         {
-          "person": "Wolf von Hürnheim",
+          "person": "Wolfgang von Hürnheim",
           "personDeceased": true,
           "type": "generic",
           "content": "was buried at Kenzingen parish church."
         },
         {
-          "person": "Wolf von Hürnheim",
+          "person": "Wolfgang von Hürnheim",
           "type": "death",
           "diedOn": "1533"
         },
         {
           "person": "Uta von Rosenberg",
           "type": "kin",
-          "of": "Wolf von Hürnheim",
+          "of": "Wolfgang von Hürnheim",
           "ofDeceased": true,
           "term": "paternal grandmother"
         }
