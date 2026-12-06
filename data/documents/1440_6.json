@@ -1,7 +1,8 @@
 {
   "date": "1440-1472",
-  "label": "to review",
-  "research": "The Ansbach official card names Margaretha von Rosenberg as first wife of Heinrich von Seckendorff zu Weiltingen, who died 1472. A secondary pedigree calls her from Schüpf (https://www.wgsebald.de/100/funde/seckendorff/seckendorff.html), but does not document her parents or the supporting identification. Schüpf is a shared regional lead rather than proof of Franken over Mönch or another family; the archival card does not provide a date for the first marriage or identify her family.",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.87,
+  "research": "The Ansbach official card names Margaretha von Rosenberg as the first wife of Heinrich von Seckendorff Aberdar zu Weiltingen, who died in 1472. Biedermann’s Ottenwald pedigree (data/books/bidermann_1751.json) names the same couple and assigns her to Michael the Elder of the Franconian Schüpf branch and his wife von Riedern. The online pedigree repeats this attribution (https://www.wgsebald.de/100/funde/seckendorff/seckendorff.html). 1448-03-25.json independently records Heinrich called Aberdar transferring Sindolsheim tithes to Konrad von Rosenberg and Margarethe von Seinsheim. That property connection supports the family context but does not state the first wife’s parentage or how Heinrich acquired the tithes. The family proposal is stronger than the precise pedigree.",
   "entries": [
     {
       "source": "StAN, Fürstentum Ansbach, Beamtenkartei - Magaziniertes Findmittel",

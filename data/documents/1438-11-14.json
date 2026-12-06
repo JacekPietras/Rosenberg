@@ -1,7 +1,8 @@
 {
   "date": "1438-11-14",
-  "label": "to review",
-  "research": "The Hessian archive abstract names witness and sealer Wipert von Rosenbach, an official of Ortenberg Castle; the English text instead says Rosenberg. A study identifies a same-named Ortenberg Amtmann about 1441 (https://hartmut-bock.de/CE-Uebersicht/Bock.CE-Komm-0704.pdf#page=43), and 1433-07-12.json names a Wiprecht von Rosenbach buying at Bleichenbach; those form a useful local lead. Neither establishes identity with the Wiprecht holding the Breuberg Rosenbach farm in 1445_10.json, so the precise family remains unresolved.",
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.9,
+  "research": "The Hessian archival abstract calls the witness and sealer Wipert von Rosenbach and identifies him as a castle officer at Ortenberg. The spelling Rosenberg in the English translation obscures this distinction. Hartmut Bock corroborates an Ortenberg Amtmann of that name around 1441 (https://hartmut-bock.de/CE-Uebersicht/Bock.CE-Komm-0704.pdf#page=43). In 1433-07-12.json Wiprecht von Rosenbach buys at nearby Bleichenbach, and 1455-11-19.json links the same distinctive name and both Ortenberg and Bleichenbach to Walter von Eppstein, lord of Breuberg. Together these identify the Breuberg Rosenbach family with high confidence. The records leave open the precise identity of the co-tenant in 1445_10.json and the relationship to the later Ortenberg burgmann.",
   "entries": [
     {
       "source": "HStAD, X 4, 1646",

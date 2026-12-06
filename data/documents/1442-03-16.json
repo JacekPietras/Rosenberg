@@ -1,7 +1,8 @@
 {
   "date": "1442-03-16",
-  "label": "to review",
-  "research": "The Wertheim fief abstract identifies Peter Stettenberg’s purchase from Arnold von Rosenberg of Arnold’s share of the wine tithe at Gamburg and other rights around Niklashausen. 1429-07-14.json records Anselm von Rosenberg holding a share of the Gamburg wine tithe from the same count, but these abstracts do not show that the two shares were the same or that Arnold and Anselm were kin. A direct fief chain, relationship or seal is needed to distinguish Franken from other Rosenberg families.",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.95,
+  "research": "The Wertheim fief record states that Peter Stettenberg acquired Arnold von Rosenberg’s share of the Gamburg wine tithe and his remaining local rights around Gamburg and Niklashausen. The combination of buyer, seller and estate is distinctive: 1439-09-04.json and 1439_2.json put Peter Stettenberg in a feud with the Boxberg group including Arnold, and 1415-07-07.json specifically documents Arnold zu Boxberg and his wife Christiana holding and conveying property at Niklashausen and nearby places. 1429-07-14.json records Anselm also holding a Gamburg wine-tithe share from Count Johann, but the shares are not demonstrated to be identical. The match does not require the purchase to have been a term of the feud settlement.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 2a Stettenberg 14",

@@ -1,7 +1,11 @@
 {
   "date": "1437",
-  "label": "to review",
-  "research": "The Hohenlohe archive abstract names Kunz von Rosenberg purchasing a Mainz-fief farm at Buchen from Fritz von Dürn. The town and name alone do not distinguish the Franconian and Mönch families, both associated with Buchen and the Bauland. No direct identity, kinship, or distinctively matching transaction was found; the Mainz enfeoffment or related deeds may provide stronger evidence.",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.93,
+  "research": "The Neuenstein archival abstract records Archbishop Dietrich of Mainz confirming Fritz von Dürn's sale of the Buchen farm to Kunz von Rosenberg and enfeoffing Kunz. The 1485 acknowledgment (1485-06-03.json) names Fritz von Dürn called Rieperg as the preceding holder of Hans von Rosenberg's Mainz fief at Buchen before it came to Hans's parents; Hans's son Jörg took the oath. In 1506-12-27_1.json another acknowledgment identifies the same farm, former holder and transmission to the grantor's ancestors and father. This matching predecessor, holding and overlord link Kunz to a continuing Franconian family fief and distinguish it from the wider Mönch presence around Buchen. The exact branch and degree of descent from Kunz remain uncertain.",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein Ni 5 U 26",

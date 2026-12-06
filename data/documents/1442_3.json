@@ -1,7 +1,8 @@
 {
   "date": "1442",
-  "label": "to review",
-  "research": "Hohenlohe-Zentralarchiv GA 5 U 1280 names Ulrich von Rosenberg in a dispute with Kraft von Hohenlohe about seized horses, mediated by Georg von Seckendorf zu Jagstberg. These circumstances suggest Franken but the common forename and regional associations do not establish identity against competing Rosenberg families. No proposal without more specific corroboration.",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.94,
+  "research": "The archive abstract records Georg von Seckendorf zu Jagstberg mediating between Kraft von Hohenlohe and Ulrich von Rosenberg over seized horses. The original scan adds that five horses had been taken from Peter von Stettenberg and that Ulrich nominated Jost von Venningen, Komtur at Mergentheim, to the panel. 1439-09-04.json explicitly names Ulrich with Arnold, Eberhard and Georg in the feud against Peter, and 1436-10-05.json ties Arnold and his sons Ulrich and Georg to Boxberg. 1439-05-06.json independently shows Jost acting in a matter in which Eberhard von Rosenberg sealed. The shared adversary and local network identify the Franconian family strongly, even though the 1442 charter does not say whether this was a continuation of the earlier feud.",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein GA 5 U 1280",

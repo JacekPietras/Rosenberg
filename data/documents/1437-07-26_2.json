@@ -1,8 +1,12 @@
 {
   "date": "1437-07-26",
   "place": "Eger",
-  "label": "to review",
-  "research": "This RI abstract duplicates 1437-07-26_1.json and names Konrad von Rosenberg, Hofmeister of a Count Palatine, as assessor. A Konrad held a similar Palatine office in 1434-06-26.json, and a Konrad zu Bartenstein appears in 1437-05-19_1.json, but those records do not directly tie this officeholder to the Bartenstein family. Franken and other local namesake families require further distinguishing evidence.",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.91,
+  "research": "This RI XI,2 no. 11909 regest duplicates 1437-07-26_1.json and names Konrad von Rosenberg as Palatine Hofmeister and assessor at Eger. 1434-06-26.json names Ritter Konrad as Ludwig's Hofmeister, and 1438-05-28.json records Ritter Konrad in that office under Otto during Ludwig's minority. Margrave Friedrich and Mainz Hofmeister Wiprecht von Helmstatt also appear with Konrad zu Bartenstein in the May 1437 Wertheim settlement (1437-05-19_1.json). 1436-10-05.json and 1437-04-23.json trace that knight's Boxberg quarter to Arnold von Rosenberg and tie him to Franken. Earlier Palatine service by a Mönch namesake is a competing lead from a different generation. The shared office and associates support Franken, while the July regest itself supplies no seat.",
   "entries": [
     {
       "source": "RI XI,2 n. 11909",

@@ -1,7 +1,11 @@
 {
   "date": "1436-01-06",
-  "label": "to review",
-  "research": "The RI regest describes Sigismund carrying out general proposals to the Bohemians and points to his 17 January letter to Ulrich, recorded as 1436-01-17_2.json. That later letter reports an agreement with the Bohemian envoys but the abstract does not say the 6 January instrument was addressed to Ulrich or concerned his personal affairs. A fuller text or precise role for the Rosenberg family is needed before attribution or deletion.",
+  "label": [
+    "to review",
+    "Proposed: delete"
+  ],
+  "confidence": 0.96,
+  "research": "Altmann's short regest refers to Ulrich only through the editorial cross-reference to Sigismund's 17 January letter (1436-01-17_2.json). The modern full regest, RI XI Neubearb. 3 no. 180, explicitly combines Altmann nos. 11144 and 11240 and dates the drafting to July 1435 and sealing to January 1436 (https://e-book.fwf.ac.at/api/object/o%3A900/download, printed pp. 246–249). The surviving copies describe general agreements with the Bohemian and Moravian envoys on church benefices, jurisdiction and communion. They identify no Rožmberk party, estate or specific right. Sigismund's separate correspondence with Ulrich about negotiations, including 1435-12-04_3.json, explains the context without making this instrument a record of Rožmberk affairs.",
   "entries": [
     {
       "source": "RI XI,2 n. 11240",

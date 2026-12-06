@@ -1,7 +1,11 @@
 {
   "date": "1435-03-21",
-  "label": "to review",
-  "research": "The Nuremberg archive abstract names Thomas von Rosenberg and the co-heirs of Schüpf as proposed mediators in a dispute with Eberhard von Dottenheim; it does not explicitly identify Thomas as a co-heir or name his wife or seat. 1435-10-30_2.json and 1439-12-19_1.json name a Thomas with Else Wolfskehl, while 1447-05-01.json names a Thomas mediating among Boxberg co-owners. These are chronological and regional leads, but the abstract does not establish that the Nuremberg mediator is the same man. Mönch and Franken overlap in this district; no proposal is made.",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.94,
+  "research": "The Nuremberg archive abstract names Thomas von Rosenberg and the Schüpf co-heirs as the city's chosen intermediaries with Eberhard von Dottenheim. The seal is missing. In 1428-08-23.json Thomas holds property between Ober- and Unterschüpf, a share of a vineyard behind Schüpf Castle, and grain tithes at Schweigern. Bauer's Franconian family account (bauer_1872.json, citing Jäger) records Thomas's earlier association with Eberhard the Younger von Dottenheim in the Heilbronn feud and infers that Thomas was seated at Schüpf. The Oberamt Heilbronn account also links the two in that feud (https://stadtarchiv.heilbronn.de/fileadmin/daten/stadtarchiv/online-publikationen/07-oab-heilbronn-1865.pdf#page=183). EBIDAT documents the shared Rosenberg–Dottenheim lordship and links the Schüpf holders to the Rosenbergs of Boxberg (https://www.ebidat.de/cgi-bin/ebidat.pl?id=7581). The matching person, associate and lordship strongly support Franken over Mönch. Thomas's precise standing among the co-heirs and his identification with Else Wolfskehl's husband in 1435-10-30_2.json remain inferential.",
   "entries": [
     {
       "source": "StAN, Reichsstadt Nürnberg, Losungamt, 7-farbiges Alphabet, Urkunden 945",

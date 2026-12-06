@@ -1,7 +1,11 @@
 {
   "date": "1436-11-07",
-  "label": "to review",
-  "research": "The Würzburg court abstract names Barbara von Rosenberg, wife of Reinbot Streckfuß, and their daughter Katharina in a dispute over the Hengstfeld tithe. 1419_2.json and 1429-03-24.json document the same couple, and a local study confirms their 1409 Hengstfeld arrangement (https://crailsheimer-historischer-verein.de/workspace/media/documents/wollm11_zz3_www-5bca5f1ab910d.pdf#page=249). These links establish identity but do not distinguish her parentage or the Franconian and Mönch houses; no family proposal is made.",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.82,
+  "research": "The Würzburg court abstract names Barbara von Rosenberg, Reinbot Streckfuß and their daughter Katharina in a dispute over the Hengstfeld tithe and cites the couple's earlier sale and Barbara's release. The unusual couple recurs in 1419_2.json and 1429-03-24.json. A local study documents their 1409 Hengstfeld arrangement (https://crailsheimer-historischer-verein.de/workspace/media/documents/wollm11_zz3_www-5bca5f1ab910d.pdf#page=249). Bauer explicitly places Reinbot's wife Barbara in his Franconian Rosenberg account (bauer_1872.json, https://archive.org/details/bub_gb_TJUEAAAAQAAJ/page/186/mode/2up), and Stocker repeats the attribution (freiburger_dioecesan_archiv_1896_25.json). The couple's identity is strong. The attribution rests on the historical family account, since the two authors may not be independent and the court abstract gives no parentage or other direct evidence to distinguish Franken from Mönch.",
   "entries": [
     {
       "source": "StAN, Adelsarchiv Crailsheim, Familienkonsulentie und Herrschaft Rügland, Urkunden 1320",

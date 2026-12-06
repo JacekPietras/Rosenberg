@@ -1,7 +1,8 @@
 {
   "date": "1440",
-  "label": "to review",
-  "research": "This collection of Breuberg clergy receipts runs 1440–1542, and the archive abstract includes Wiprecht von Rosenbach specifically in 1493, not 1440. The explicit Rosenbach spelling and Breuberg archive suggest the family of Breuberg, but the abstract does not explain his role, kin or transaction. A Wiprecht von Rosenbach held office at Ortenberg around 1441 (https://hartmut-bock.de/CE-Uebersicht/Bock.CE-Komm-0704.pdf#page=43); the 52-year gap does not establish that the 1493 man is the same or his kin. Further record evidence is required before attribution.",
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.93,
+  "research": "The Wertheim finding aid lists Wiprecht von Rosenbach in 1493 in a file of Breuberg receipts spanning 1440–1542. The English translation reads Rosenberg. A separate Breuberg roll names Wiprecht von Rosenbach as a castle fief holder and records his own receipt in 1498 (1498-11-11.json). 1470_13.json also documents a Wiprecht contesting dues from the ancestral Rosenbach farm in the Breuberg area. The unusual name and independent local fief evidence support Rosenbach even though the 1493 receipt’s particulars are absent from this abstract and the exact relationship to the earlier Ortenberg Amtmann is open.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 102 Nr. 1281",
