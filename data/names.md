@@ -128,7 +128,7 @@ Senant, Seinand, Senand, Sigenand, Signand, Sinand, Synant
 Siboto
 Siegfried, Seifried, Seivfridt, Seyfried, Sifrid, Sifridt, Sifrit, Syfrit
 Siegmund, Siegemund, Sigismund, Sigmund, Sigmundt
-Sinold, Senold, Senolt, Sinolt, Synold
+Sinold, Senold, Senolt, Sinolt, Synold, Synolt
 Stephan, Stefan
 Steyn, Stein
 Swicker, Schweiker, Schwicker, Suiger, Swiger, Swigerus, Swigger, Swiggerus
