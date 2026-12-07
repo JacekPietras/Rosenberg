@@ -1,7 +1,11 @@
 {
   "date": "1449",
-  "label": "to review",
-  "research": "The archive collection explicitly includes eleven letters with Ulrich von Rosenberg, Amtmann zu Möckmühl, dated 1456–1462: https://www.landesarchiv-bw.de/plink/?f=1-2379484. The year 1449 is only the beginning of the wider collection. Although historical Rosenberg interests in Möckmühl are a lead, the office and place do not yet distinguish Franken from Mönch; unresolved.",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.91,
+  "research": "The Stuttgart catalogue records eleven letters with Ulrich von Rosenberg, Amtmann zu Möckmühl, dated 1456–1462 within the larger 1449–1479 collection (https://www.landesarchiv-bw.de/plink/?f=1-2379484). The same officeholder seals Countess Margarethe’s charters in 1453-12-01.json and 1453-12-03.json and exchanges houses with the Möckmühl chapter in 1458-01-02.json (https://www.landesarchiv-bw.de/plink/?f=1-36989). H. Bauer, Die Herrn von Rosenberg (1872, data/books/bauer_1872.json), explicitly connects the Amtmann who made that exchange with Ulrich, Jörg’s brother and co-purchaser of a Boxberg quarter. The 1436 charter names both brothers and their parents in that purchase (1436-10-05.json, https://www.landesarchiv-bw.de/plink/?f=4-1723838), and 1447-05-01.json independently names the brothers as Boxberg co-holders. The link to the specific 1458 exchange supports Franken over the Mönch alternative. Bauer supplies the bridge between the office and the kinship records.\n\nMone’s edition of the 1458 exchange (Zeitschrift für die Geschichte des Oberrheins 9, pp. 439–440, no. 43) explicitly calls Ulrich Amtmann zu Möckmühl and identifies both properties, confirming the particular act cited by Bauer. The Baden regesta index connects the same Amtmann (no. 7296) with Palatine marshal Ulrich (nos. 7032 and 7135) and the Heidelberg councillor (no. 6891). His recorded service and the distinctive transaction strengthen the family attribution. His exact parentage remains uncertain. Bauer p. 187 gives a compressed account, whereas two 1460 reverses name contemporary Schüpf holders called Ulrich, one son of Eberhard and one son of Arnold (1460-11-11.json and 1460_1.json). The digitized 1456 arbitration (1456-08-05.json) names the Amtmann in the opening and preserves seal straps, but the wax impressions are absent from the digitization, so it supplies no seal match. https://archive.org/details/zeitschriftfurdi9185unse/page/439/mode/1up https://archive.org/details/regestendermark01kriegoog https://www.landesarchiv-bw.de/plink/?f=1-29686",
   "entries": [
     {
       "source": "Hauptstaatsarchiv Stuttgart G 24 Bü 9 = A 602 Nr 260 I",

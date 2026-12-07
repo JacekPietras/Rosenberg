@@ -1,7 +1,11 @@
 {
   "date": "1449-04-17",
-  "label": "to review",
-  "research": "The Nürnberg archive names knight Thomas and specifies a peace with the city over Cuntz Sprengen called Eber’s bequest: https://www.gda.bayern.de/gvl/document/b3f2067c-c595-43a3-ae93-e0818310ce4c. The project account lists a Franconian knight Thomas in 1442–1447, but neither a common name nor the Nürnberg setting independently identifies this particular man; unresolved.",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.96,
+  "research": "The Nürnberg archive abstract records Margrave Albrecht’s peace between knight Thomas von Rosenberg and Nürnberg over the bequest of Cuntz Sprengen, called Eber (https://www.gda.bayern.de/gvl/document/b3f2067c-c595-43a3-ae93-e0818310ce4c). Ben Pope traces the earlier dispute over Contz Sprenger’s property to a 1442 award by Albrecht and Wilhelm von Rechberg (https://etheses.dur.ac.uk/11492/1/Thesis_%28final_submission%29_Pope%2C_Townspeople_and_rural_nobles.pdf#page=291). The knight’s receipt for the resulting 99 florins survives in 1442-05-13.json. The same bequest, municipality, knight and mediator connect the two acts, which have different dates. The impression on Thomas’s 1442 receipt shows a shield and crest consistent with his better-preserved seal on the Boxberg transaction in 1447-05-01.json (https://www.landesarchiv-bw.de/plink/?f=4-1723839). The worn 1442 impression limits a die comparison, but the transaction and heraldic evidence together favor Franken. Albrecht’s Brandenburg title belongs to the mediator.\n\nThe original 1449 charter specifies the horse, harness, money and related claims from Sprengen’s estate and orders payment of 99 Rhenish florins to Thomas. The 1442 receipt expresses the identical sum as one florin short of a hundred. The matching amount, knight, city and mediator strongly connect the two acts, while the reason for issuing the later instrument remains unclear. The 1449 charter’s sealing clause identifies its attached seal as Albrecht’s. The heraldic comparison for Thomas therefore rests on the 1442 receipt and the 1447 Boxberg deed. https://www.gda.bayern.de/digitalisat/iiif/b3f2067c-c595-43a3-ae93-e0818310ce4c/1/full/max/0/default.jpg https://www.gda.bayern.de/digitalisat/iiif/5d68e398-399a-42f1-9db4-4ac877a7c809/1/full/max/0/default.jpg",
   "entries": [
     {
       "source": "StAN, Reichsstadt Nürnberg, Losungamt, 35 neue Laden, Urkunden 2076",

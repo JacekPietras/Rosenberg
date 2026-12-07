@@ -1,8 +1,12 @@
 {
   "date": "1449",
   "place": "–]",
-  "label": "to review",
-  "research": "Frederick writes the Austrian Hubmeister about Heinrich von Rosenberg’s outstanding wages, RI XIII H. 26 no. 487 https://www.regesta-imperii.de/id/1449-05-05_1_0_13_26_0_487_487; compare the related reply 1449-07-05_1.json. A Bohemian Heinrich son of Oldřich is a possibility, but the abstract does not establish this identity and consecutive regesta alone are insufficient; unresolved.",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.96,
+  "research": "RI XIII H. 26 no. 487 records Friedrich III writing to Sigmund von Ebersdorf, Austrian Hubmeister, about Heinrich von Rosenberg’s unpaid wages. In no. 488 (1449-07-05_1.json) Friedrich tells Heinrich that he has already written to that Austrian official over the same claim. Listář a listinář Oldřicha z Rožmberka, vol. IV, no. 88, p. 73, independently identifies the recipient of the reply as Jindřich IV z Rožmberka, Oldřich II’s son, and prints it with a note about his wages. https://nlp.fi.muni.cz/projekty/ahisto/portal/fulltext.php?docid=514&search=Jind%C5%99icha The same king, claimant, official and debt support attributing the instruction to the same Bohemian Rožmberk case. The identification in this shorter abstract is inferred through the reply.",
   "entries": [
     {
       "source": "[RI XIII] H. 26 n. 487",
