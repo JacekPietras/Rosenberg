@@ -259,7 +259,16 @@ export function createDocumentRenderer({
       return bookSections(entries).map((section, sectionIndex) => {
         const sectionTitle = section.title || (sectionIndex === 0 ? title : 'Untitled section');
         const titleImage = section.titleImage ? imageMarkup(section.titleImage, [], { title: sectionTitle, path, showRegions: false, direct: true }) : '';
-        const sectionContent = section.entries.map((entry, entryIndex) => renderEntry(entry, { title: false, image: !(entryIndex === 0 && section.titleImage), path, index: entries.indexOf(entry) })).join('');
+        const sectionContent = section.entries.map((entry, entryIndex) => {
+          const index = entries.indexOf(entry);
+          const image = !(entryIndex === 0 && section.titleImage);
+          if (!path.startsWith('data/books/')) return renderEntry(entry, { title: false, image, path, index });
+          const previous = state.deferDocumentMarkupLinks;
+          state.deferDocumentMarkupLinks = true;
+          try {
+            return renderEntry(entry, { title: false, image, path, index }).replace('<article class="entry"', `<article class="entry" data-book-entry-path="${escapeHtml(path)}" data-book-entry-index="${index}" data-book-entry-image="${image}"`);
+          } finally { state.deferDocumentMarkupLinks = previous; }
+        }).join('');
         const sectionLabels = (Array.isArray(section.label) ? section.label : [section.label])
           .map((label) => String(label || '').trim()).filter(Boolean);
         const label = sectionLabels.map((value) => `<span class="record-label">${escapeHtml(value)}</span>`).join('');

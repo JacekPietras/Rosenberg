@@ -4,9 +4,9 @@ import { escapeHtml, urlMarkup } from './rendering/html.js';
 import { imageLabels } from './image-labels.js';
 import { formatDate, dateSortValue } from './rendering/dates.js';
 import { renderPeopleTree, setupPeopleTreeZoom } from './screens/tree.js?v=126';
-import { renderActiveScreen } from './screens/router-view.js?v=29';
+import { renderActiveScreen } from './screens/router-view.js?v=30';
 import { documentAtMarker } from './components/document-navigation.js';
-import { createDocumentRenderer } from './screens/documents.js?v=50';
+import { createDocumentRenderer } from './screens/documents.js?v=51';
 import { hasProposedLabelFilter, meetsConfidenceThreshold } from './screens/document-confidence.js';
 import { setupDocumentTextEditor } from './components/document-text-editor.js?v=2';
 import { setupRecordLabelSelector } from './screens/record-label-selector.js?v=20';
@@ -1538,6 +1538,7 @@ async function renderActive() {
     renderYearSidebar,
     renderDocument: documentRenderer.renderDocument,
     renderDocumentWithPersonLinks: documentRenderer.renderDocumentWithPersonLinks,
+    renderBookEntry: documentRenderer.renderEntry,
     renderReviewNameLabels: documentRenderer.reviewNameLabels,
     setupSealAnnotations: () => setupImageSealAnnotations({ state }),
     setupSealHighlight: sealScreen.setupSealHighlight,

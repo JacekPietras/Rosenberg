@@ -25,6 +25,7 @@ export async function renderActiveScreen({
   renderYearSidebar,
   renderDocument,
   renderDocumentWithPersonLinks,
+  renderBookEntry,
   renderReviewNameLabels,
   setupSealAnnotations,
   setupSealHighlight,
@@ -218,6 +219,35 @@ export async function renderActiveScreen({
       const schedule = window.requestIdleCallback || ((callback) => setTimeout(callback, 0));
       schedule(() => hydratePersonLinks(article));
     });
+  }
+  const bookEntryTargets = content.querySelectorAll('[data-book-entry-path]');
+  const hydrateBookEntry = (article) => {
+    if (!article.isConnected) return;
+    const path = article.dataset.bookEntryPath;
+    const index = Number(article.dataset.bookEntryIndex);
+    const entry = state.documents.get(path)?.entries?.[index];
+    if (!entry) return;
+    const template = document.createElement('template');
+    template.innerHTML = renderBookEntry(entry, { title: false, image: article.dataset.bookEntryImage === 'true', path, index });
+    const replacement = template.content.firstElementChild;
+    if (!replacement) return;
+    article.replaceWith(replacement);
+    const diagrams = replacement.querySelectorAll('.mermaid');
+    if (diagrams.length && mermaid) mermaid.run({ nodes: diagrams });
+    if (replacement.querySelector('.annotated-image img, .seal-crop img, img[data-focus-x]')) setupSealAnnotations();
+  };
+  if (bookEntryTargets.length && typeof IntersectionObserver !== 'undefined') {
+    const observer = new IntersectionObserver((entries) => entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      observer.unobserve(entry.target);
+      const run = () => hydrateBookEntry(entry.target);
+      if (typeof requestIdleCallback === 'function') requestIdleCallback(run, { timeout: 1000 });
+      else setTimeout(run, 0);
+    }), { rootMargin: '250px 0px' });
+    state.documentPersonLinkObserver = observer;
+    bookEntryTargets.forEach((target) => observer.observe(target));
+  } else if (bookEntryTargets.length) {
+    bookEntryTargets.forEach((target) => setTimeout(() => hydrateBookEntry(target), 0));
   }
   const setupStart = performance.now();
   setupSealAnnotations();
