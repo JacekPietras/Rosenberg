@@ -1,7 +1,7 @@
 {
   "date": "1409-06-11",
   "place": "Heidelberg",
-  "label": "Franken",
+  "label": "Helmstatt",
   "entries": [
     {
       "source": [
@@ -34,6 +34,9 @@
       "personTitle": [
         "König"
       ]
+    },
+    {
+      "place": "mauer"
     }
   ]
 }
