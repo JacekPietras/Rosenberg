@@ -1,8 +1,12 @@
 {
   "date": "1446-09-24",
   "place": "Frankfurt",
-  "label": "to review",
-  "research": "The same dispute and its Jagst alliance are documented in the 7 January 1447 deed (https://www.leo-bw.de/fr/web/guest/detail/-/Detail/details/DOKUMENT/labw_findmittel_04/labw-3-189506/). Georg and Hans von Absberg are principals. The location and association are leads but do not by themselves distinguish Georg from other Rosenberg lineages; family remains unresolved.",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.97,
+  "research": "The Baden regest names Georg von Rosenberg and Hans von Absberg as Margrave Albrecht’s servants and principals against the Horneck. The repeated pairing in 1447-01-07.json and 1447-05-10.json, and the Ansbach feud file in 1447_3.json, identify one dispute. Bauer [1872] (data/books/bauer_1872.json) identifies the 1447 Jagst ally as the Georg later enfeoffed with a quarter of Boxberg. The 1447-05-01.json charter independently places Jörg and his brother Ulrich at Boxberg (https://www.landesarchiv-bw.de/plink/?f=4-1723839). The 1456-05-08_1.json charter names Ulrich and Jörg alongside Hans von Absberg, and 1459-05-22.json names Absberg and Ulrich as guardians of the late Jörg’s children in a dispute referred to Margrave Albrecht. The recurring associates and the Boxberg holding support Franken and distinguish this Jörg from other Rosenberg lineages. The second reference to Hans in the German is to Absberg.",
   "entries": [
     {
       "source": "RIplus Regg. Baden 3 n. 6665",

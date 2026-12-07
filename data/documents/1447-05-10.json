@@ -1,7 +1,11 @@
 {
   "date": "1447-05-10",
-  "label": "to review",
-  "research": "This truce concerns the same Absberg–Rosenberg versus Horneck feud as 1446-09-24 and the Jagst agreement https://www.leo-bw.de/fr/web/guest/detail/-/Detail/details/DOKUMENT/labw_findmittel_04/labw-3-189506/. The identity of Georg’s family is not independently established by the shared feud and associates; unresolved.",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.97,
+  "research": "The Baden regest names Georg and Hans von Absberg as principals in Jakob’s truce. The party alignment matches the earlier truce (1446-09-24.json) and the Jagst agreement (1447-01-07.json, https://www.landesarchiv-bw.de/plink/?f=3-189506). Bauer [1872] (data/books/bauer_1872.json) identifies the 1447 Jagst ally as the Georg later enfeoffed with a quarter of Boxberg. The 1447-05-01.json charter independently places Jörg and his brother Ulrich at Boxberg (https://www.landesarchiv-bw.de/plink/?f=4-1723839). The 1456-05-08_1.json charter names Ulrich and Jörg alongside Hans von Absberg, and 1459-05-22.json names Absberg and Ulrich as guardians of the late Jörg’s children in a dispute referred to Margrave Albrecht. The recurring associates and the Boxberg holding support Franken and distinguish this Jörg from other Rosenberg lineages.",
   "entries": [
     {
       "source": "RIplus Regg. Baden 3 n. 6747",

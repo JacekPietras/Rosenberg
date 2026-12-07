@@ -1,7 +1,11 @@
 {
   "date": "1447-04-26",
-  "label": "to review",
-  "research": "The German archival description identifies the co-sealer as Leonhard von Rosenbach, whereas its English translation and mention read Rosenberg: https://www.landesarchiv-bw.de/plink/?f=4-2111046. The receipt and Dude von Seckach offer geographic leads, but a specific family relationship is not established; unresolved.",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.89,
+  "research": "The Karlsruhe abstract (https://www.landesarchiv-bw.de/plink/?f=4-2111046) calls Else von Binau’s co-sealer Leonhard von Rosenbach. The English translation and mention use Rosenberg. In 1471-08-25.json, Lenhart von Rosenbach again seals a document involving Hans von Helmstatt of Grombach, a distinctive match in name, role and associate. A same-named man received the three-pound Breuberg castle-fief payment in 1465_3.json and 1466_2.json (https://www.landesarchiv-bw.de/plink/?f=7-151822). The same fief appears with Hof Rosenbach in 1409-01-09.json. The nearby 1421-07-25.json original and the 1435–1445 records (1435-10-03.json, 1444_1.json and 1445_8.json) also attest a Leonhard von Rosenbach, with tentative Breuberg heraldic support. A published 1446 deed places a Leonhard von Rosenbach in nearby Obergriesheim, selling the former Berlichingen holding to the Mosbach hospital and expressly naming his sister Anna and daughter Else (https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/22019/file/BLB_Badische_Heimat_1994_3.pdf#page=106). This adds a contemporary local namesake with identifiable kin. His identity with the 1447 sealer remains inferential. The online Karlsruhe records for the two Grombach sealings supply no seal images for comparison, and the 1447 receipt gives no byname tying Hans to the Helmstatt branch called Rosenberg.",
   "entries": [
     {
       "source": "Generallandesarchiv Karlsruhe 69 von Helmstatt U 1029",
