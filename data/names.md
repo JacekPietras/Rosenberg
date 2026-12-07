@@ -133,6 +133,7 @@ Stephan, Stefan
 Steyn, Stein
 Swicker, Schweiker, Schwicker, Suiger, Swiger, Swigerus, Swigger, Swiggerus
 Thame
+Haman, Hannman, Hanman, Hanmau, Hanmann
 Thomas, Thoma, Thoman
 Tristram
 Tönies
