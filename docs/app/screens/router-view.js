@@ -234,6 +234,13 @@ export async function renderActiveScreen({
   documentRenderTimings.postRenderMs = Math.round((performance.now() - setupStart) * 10) / 10;
   documentRenderTimings.totalMs = Math.round((performance.now() - renderPhaseStart) * 10) / 10;
   if (state.active === 'documents') state.lastDocumentRenderDiagnostics = documentRenderTimings;
+  if (state.active.startsWith('data/books/') && ['localhost', '127.0.0.1', '::1'].includes(window.location.hostname)) {
+    const report = `Book render: path=${state.active}; source-loading=${Boolean(state.sourceLoading)}; details=${JSON.stringify(documentRenderTimings)}`;
+    fetch('/api/heartbeat-diagnostics', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ message: report }), keepalive: true,
+    }).catch(() => {});
+  }
 
   function setupFamilyControls() {
     content.querySelector('[data-family-focus]')?.addEventListener('change', async (event) => {

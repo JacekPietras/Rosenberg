@@ -63,8 +63,10 @@ export function createDataLoader({
     // Books can be displayed independently of the document collection. Load them
     // first so hundreds of unrelated requests do not delay the first page.
     const bookPathsForStartup = paths.filter((path) => path.startsWith('data/books/'));
-    const showBookEarly = !familyOnly && bookPathsForStartup.length > 0;
+    const showBookEarly = !familyOnly && !state.person && !state.place
+      && (state.active === 'books' || bookPathsForStartup.includes(state.active)) && bookPathsForStartup.length > 0;
     let earlyBooks;
+    let earlyBookRendered;
     if (showBookEarly) {
       const [placesText, peopleText, namesText, particlesText, personNameTitlesText, nameConnectorsText, byNamesText, entries] = await Promise.all([
         repository.getText('data/places.json'), repository.getText('data/people.json'),
@@ -93,7 +95,10 @@ export function createDataLoader({
       state.documents = earlyBooks;
       if (state.active === 'books') state.active = ordered[0];
       renderTabs();
-      if (state.active !== 'tree' || state.person || state.place) await renderActive();
+      if (bookPathsForStartup.includes(state.active) && !state.person && !state.place) {
+        earlyBookRendered = { path: state.active, graph: state.familyGraph };
+        await renderActive();
+      }
     }
     mark('sourcesStart');
     const [placesText, calibrationCitiesText, peopleText, particlesText, namesText, personNameTitlesText, nameConnectorsText, byNamesText, distinctFamiliesText, documents] = await Promise.all([
@@ -188,7 +193,9 @@ export function createDataLoader({
     if (!familyOnly) {
       mark('prepareEnd');
       mark('renderStart');
-      if (!treeScreenRendersBelow) await renderActive();
+      const bookAlreadyRendered = earlyBookRendered && state.active === earlyBookRendered.path
+        && !state.person && !state.place && (!state.showFacts || !state.familyGraph?.valid || state.familyGraph === earlyBookRendered.graph);
+      if (!treeScreenRendersBelow && !bookAlreadyRendered) await renderActive();
       mark('renderEnd');
     }
     if (!familyOnly && state.active === 'documents' && !state.person && !state.place && typeof repository.isLocalServer === 'function' && await repository.isLocalServer()) {

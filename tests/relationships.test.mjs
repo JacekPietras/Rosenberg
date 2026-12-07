@@ -202,6 +202,7 @@ test('a book renders before unrelated source files finish loading', async () => 
   let releaseDocument;
   const documentReady = new Promise((resolve) => { releaseDocument = resolve; });
   let firstRender;
+  let bookRenders = 0;
   let tabsRendered = false;
   const rendered = new Promise((resolve) => { firstRender = resolve; });
   const state = { recordLabels: [], sealNames: [], imageRegions: [], active: 'books', familyView: 'facts' };
@@ -217,7 +218,7 @@ test('a book renders before unrelated source files finish loading', async () => 
     buildPersonPattern: () => [], buildPlacePattern: () => null,
     bookSortYear: () => 0, recordHasMissingSource: () => false, recordHasMissingUrl: () => false, distinctFamilies: new Set(),
     missingRecordLabel: 'missing', greyRecordLabels: [], savePreferences() {}, renderTabs() { tabsRendered = true; },
-    renderActive: async () => { if (state.active === book) firstRender(); } });
+    renderActive: async () => { if (state.active === book) { bookRenders++; firstRender(); } } });
   const loading = loader.loadAll();
   await rendered;
   assert.equal(tabsRendered, true);
@@ -226,6 +227,7 @@ test('a book renders before unrelated source files finish loading', async () => 
   releaseDocument({});
   await loading;
   assert.equal(state.documents.has(delayed), true);
+  assert.equal(bookRenders, 1);
 });
 
 test('the tree mode control passes an available view explicitly to viewer state', async () => {

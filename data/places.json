@@ -1211,6 +1211,14 @@
     "showOnMap": false
   },
   {
+    "id": "hassfurt",
+    "variations": ["Haßfurt", "Hassfurt"],
+    "lat": 50.031667,
+    "lon": 10.506389,
+    "category": "city",
+    "description": "Haßfurt was described as a city in 1243. Source: https://hassfurt.de/fileadmin/user_upload/Stadtbeschreibung_Hassfurt_3.2.2021.pdf"
+  },
+  {
     "id": "heideck",
     "variations": [
       "Heideck",
