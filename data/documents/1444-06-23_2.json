@@ -1,7 +1,8 @@
 {
   "date": "1444-06-23",
-  "label": "to review",
-  "research": "Regest of the same 23 June 1444 Mergentheim homage recorded at https://www.landesarchiv-bw.de/plink/?f=2-2357009 and 1443_3.json. Knight Thomas and the local witnesses are named, but a specific family identification has not been established; the Franken label of the parallel 1444-06-23_1.json is not itself proof.",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.94,
+  "research": "The 23 June 1444 Mergentheim homage is also preserved as B 289 U 58 (1444-06-23_1.json, https://www.landesarchiv-bw.de/plink/?f=2-2357009) and catalogued in 1443_3.json. Bauer (1872, bauer_1872.json) cites the Mergentheim Dominican necrology for Thomas, knight von Rosenberg, who died on 24 January 1458, and records a knight Thomas consenting to a transfer of a quarter share of Boxberg in 1452. The matching rank, chronology and Mergentheim connection make the Franken knight the strongest candidate. Thomas also acts with a Truchsess of Baldersheim in the Aub and Röttingen area in 1442-01-24_1.json and 1442-01-24_2.json. The identification is inferred from those sources and does not rely on the parallel record's label.",
   "entries": [
     {
       "source": "Staatsarchiv Ludwigsburg JL 425 Bd 19 Qu. 71",

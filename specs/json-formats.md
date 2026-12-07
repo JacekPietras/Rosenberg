@@ -149,6 +149,7 @@ Estate facts are currently specified here and are pending validator support.
 | --- | --- |
 | `german`, `latin` | Original document text when available; otherwise the German archival abstract when no full transcription is available |
 | `english` | Normalized English translation of the original text, or English translation of the German abstract when the original is not transcribed; when a transcribed entry has `summary`, that summary may inform and enrich the English rendering with relevant context |
+| `polish` | Optional Polish translation of the original text, kept aligned with `german`/`latin`; displayed as an alternative to English in books that contain Polish text |
 | `subheading` | Optional lower-level heading displayed within the current entry or book section |
 | `summary` | The abstract provided by the archive webpage, retained only when the document is transcribed (`transcribed: true`) |
 

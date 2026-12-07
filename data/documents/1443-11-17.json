@@ -1,8 +1,9 @@
 {
   "date": "1443-11-17",
   "place": "Wiener Neustadt",
-  "label": "to review",
-  "research": "Frederick asks Ulrich to assist Prokop Klaricz concerning the Budweis judgeship; the Bohemian setting is suggestive of Oldřich II of Rožmberk but no independently identifying detail was located. RI XIII H. 26 no. 53: https://www.regesta-imperii.de/id/1443-11-17_2_0_13_26_0_53_53. Family remains unresolved.",
+  "label": ["to review", "Proposed: Czechia"],
+  "confidence": 0.97,
+  "research": "RI XIII H. 26 no. 53 is Frederick's renewed request that Ulrich assist Prokop Klaricz over the Budweis judgeship after the death of his brother Christoph (https://www.regesta-imperii.de/id/1443-11-17_2_0_13_26_0_53_53). The first request survives in 1443-07-14.json. The Budweis history records the same brothers Prokop and Řehoř Klaric as holders of the judgeship in 1455 and Oldřich of Rožmberk's participation in the ensuing settlement (https://nlp.fi.muni.cz/projekty/ahisto/portal/fulltext.php?docid=119&search=Prokopem). This specific match of parties, office and town supports Oldřich II over the Franken Ulrich associated with Boxberg.",
   "entries": [
     {
       "source": "[RI XIII] H. 26 n. 53",

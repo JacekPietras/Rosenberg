@@ -1,7 +1,8 @@
 {
   "date": "1444",
-  "label": "to review",
-  "research": "Hohenlohe-Zentralarchiv GA 5 U 4533 abstracts a letter by Leonhart von Rosenberg to Count Palatine Ludwig, with no subject, estate or title. Compare the likely contemporary Leonhard von Rosenbach of 1435-10-03.json and 1445_8.json; archival surname variants and possible namesakes make identification uncertain. Inspect the letter and seal before attributing.",
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.82,
+  "research": "Inspection of the surviving recto at https://www.landesarchiv-bw.de/plink/?f=3-189972 shows the sender's name as Leonhart von Rosenbach, despite the catalog spelling Rosenberg. He discusses a captured man and a horse taken at Sindringen in his letter to the count palatine. GA 5 U 1281 (1445_8.json) records the Palatine Hofmeister Hesso von Leiningen settling a dispute between Elisabeth von Hohenlohe and the count palatine's man Leonhard von Rosenbach over a horse taken at Sindringen. The unusual match in surname, locality, incident and Palatine involvement links these two records. The contemporary Neufels official in 1435-10-03.json is the best candidate for this Leonhard, with the provisional Breuberg heraldic link described there and in 1421-07-25.json. The surname is direct manuscript evidence. The specific family branch is inferred.",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein GA 5 U 4533",

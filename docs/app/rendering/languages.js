@@ -1,11 +1,15 @@
+export function hasPolishBook(state) {
+  return state.active?.startsWith('data/books/') && (state.documents.get(state.active)?.entries || []).some((entry) => String(entry.polish || '').trim());
+}
+
 export function createLanguageRenderer({ state, markdownMarkup }) {
   function displayedLanguagesFor(entry) {
-    const available = ['english', 'german', 'latin'].filter((language) => String(entry[language] || '').trim());
+    const available = ['english', 'polish', 'german', 'latin'].filter((language) => String(entry[language] || '').trim());
     if (!available.length) return [];
+    const translation = hasPolishBook(state) && state.bookLanguage === 'polish' ? 'polish' : 'english';
+    const translated = available.includes(translation) ? translation : (available.includes('english') ? 'english' : (available.includes('polish') ? 'polish' : null));
     const original = ['german', 'latin'].find((language) => available.includes(language));
-    const languages = state.language === 'original'
-      ? ['english', original].filter(Boolean).filter((language) => available.includes(language))
-      : ['english'].filter((language) => available.includes(language));
+    const languages = state.language === 'original' ? [translated, original].filter(Boolean) : [translated].filter(Boolean);
     return languages.length ? languages : available.slice(0, 1);
   }
 

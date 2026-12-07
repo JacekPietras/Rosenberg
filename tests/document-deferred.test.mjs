@@ -32,6 +32,22 @@ test('document details are rendered only when a card is hydrated', () => {
   assert.equal(factQueries, 1);
 });
 
+test('research follows the facts visibility setting', () => {
+  const state = { active: 'documents', showFacts: true, places: [] };
+  const renderer = createDocumentRenderer({
+    state, formatDate: String, escapeHtml: String, markdownLinks: String, inlineMarkup: String,
+    urlMarkup: String, languageMarkup: String, treeMarkup: String, imageMarkup: String,
+    diagramMarkup: String, entryAnchor: () => 'entry', entryHasSource: () => true,
+    documentTitle: () => 'Title', documentYear: () => 1300, getPeople: () => [], distinctFamilies: new Set(),
+  });
+  const render = () => renderer.renderDocumentWithPersonLinks({ research: 'RESEARCH', entries: [] }, 'data/documents/example.json', 0);
+  assert.ok(render().includes('RESEARCH'));
+  state.showFacts = false;
+  assert.ok(!render().includes('RESEARCH'));
+  state.showFacts = true;
+  assert.ok(render().includes('RESEARCH'));
+});
+
 
 test('Split appears for three distinct four-digit years in English entries', () => {
   const state = { active: 'documents', canEditDocuments: true, places: [] };

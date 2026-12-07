@@ -7,7 +7,7 @@ export function setupDocumentTextEditor({ state, repository, renderText, markSav
     const { documentTextPath: path, documentTextLanguage: language } = field.dataset;
     const index = Number(field.dataset.documentTextIndex);
     const entry = state.documents.get(path)?.entries?.[index];
-    if (!entry || !['english', 'german', 'latin'].includes(language)) return;
+    if (!entry || !['english', 'polish', 'german', 'latin'].includes(language)) return;
 
     const original = field.innerHTML;
     const textarea = document.createElement('textarea');

@@ -1,8 +1,9 @@
 {
   "date": "1445-11-08",
   "place": "Wien",
-  "label": "to review",
-  "research": "RI XIII H. 26 n. 162 provides customs exemption for 12 dreilings of wine for Ulrich von Rosenberg. Austrian export could be connected to the Bohemian Oldřich, but this abstract gives no destination, relationship, or distinctive estate and does not by itself establish the family. Further transaction-specific evidence is needed.",
+  "label": ["to review", "Proposed: Czechia"],
+  "confidence": 0.99,
+  "research": "Listář III p. 388 indexes the 8 November 1445 Vienna order by Frederick for the export of wine from Austria for Oldřich of Rožmberk (https://www.rbmonline.cz/portal/book/1180?lpage=388). Date, place, issuer, beneficiary and the wine-export transaction match RI XIII H. 26 no. 162 (https://www.regesta-imperii.de/id/1445-11-08_1_0_13_26_0_162_162), identifying the beneficiary as Oldřich II of the South Bohemian family.",
   "entries": [
     {
       "source": "[RI XIII] H. 26 n. 162",

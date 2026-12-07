@@ -199,7 +199,7 @@ export function createDocumentRenderer({
     const listRenderer = treeMarkup;
     const editableText = state.active === 'documents' && state.canEditDocuments && path.startsWith('data/documents/') && index !== null
       ? (markup, language) => `<div data-document-text-path="${escapeHtml(path)}" data-document-text-index="${index}" data-document-text-language="${language}">${markup}</div>` : undefined;
-    const content = `${title && entry.title ? `<p class="entry-title">${markdownLinks(entry.title, false)}</p>` : ''}${subheading && entry.subheading ? `<h3 class="entry-subheading">${markdownLinks(entry.subheading, false)}</h3>` : ''}${entryDate}${source && entry.source ? `<p class="source">${markdownLinks(entry.source, false)}</p>` : ''}${entry.url ? urlMarkup(entry.url) : ''}${entry.german || entry.latin || entry.english ? languageMarkup(entry, editableText, listRenderer) : ''}${!deferredDetails && image && entry.img ? imageMarkup(entry.img, [], { path, index, showRegions: false }) : ''}${!deferredDetails && entry.diagram ? diagramMarkup(entry.diagram) : ''}${facts}`;
+    const content = `${title && entry.title ? `<p class="entry-title">${markdownLinks(entry.title, false)}</p>` : ''}${subheading && entry.subheading ? `<h3 class="entry-subheading">${markdownLinks(entry.subheading, false)}</h3>` : ''}${entryDate}${source && entry.source ? `<p class="source">${markdownLinks(entry.source, false)}</p>` : ''}${entry.url ? urlMarkup(entry.url) : ''}${entry.german || entry.latin || entry.english || entry.polish ? languageMarkup(entry, editableText, listRenderer) : ''}${!deferredDetails && image && entry.img ? imageMarkup(entry.img, [], { path, index, showRegions: false }) : ''}${!deferredDetails && entry.diagram ? diagramMarkup(entry.diagram) : ''}${facts}`;
     if (!content) return '';
     return `<article class="entry"${anchor}>${content}</article>`;
   }
@@ -255,6 +255,7 @@ export function createDocumentRenderer({
     const year = documentYear(doc);
     const anchor = year ? ` id="year-${year}-${index}"` : '';
     if (path.startsWith('data/books/') || path.startsWith('data/notes/')) {
+      const hasPolish = path.startsWith('data/books/') && allEntries.some((entry) => String(entry.polish || '').trim());
       return bookSections(entries).map((section, sectionIndex) => {
         const sectionTitle = section.title || (sectionIndex === 0 ? title : 'Untitled section');
         const titleImage = section.titleImage ? imageMarkup(section.titleImage, [], { title: sectionTitle, path, showRegions: false, direct: true }) : '';
@@ -262,10 +263,11 @@ export function createDocumentRenderer({
         const sectionLabels = (Array.isArray(section.label) ? section.label : [section.label])
           .map((label) => String(label || '').trim()).filter(Boolean);
         const label = sectionLabels.map((value) => `<span class="record-label">${escapeHtml(value)}</span>`).join('');
-        return `<article class="document book-document"><div class="document-heading"><div><h2>${titleImage}${escapeHtml(sectionTitle)}${label}</h2>${sectionIndex === 0 ? url : ''}</div>${sectionIndex === 0 ? date : ''}</div>${sectionContent}</article>`;
+        const languageSwitch = hasPolish && sectionIndex === 0 ? `<label class="book-language-switch"><input type="checkbox" data-book-language ${state.bookLanguage === 'polish' ? 'checked' : ''}> Polski</label>` : '';
+        return `<article class="document book-document">${languageSwitch}<div class="document-heading"><div><h2>${titleImage}${escapeHtml(sectionTitle)}${label}</h2>${sectionIndex === 0 ? url : ''}</div>${sectionIndex === 0 ? date : ''}</div>${sectionContent}</article>`;
       }).join('');
     }
-    const research = !deferredDetails && typeof doc.research === 'string' && doc.research.trim()
+    const research = state.showFacts && !deferredDetails && typeof doc.research === 'string' && doc.research.trim()
       ? `<section class="document-research" aria-label="Research"><h3>Research</h3><div class="document-research-text">${inlineMarkup(doc.research, false)}</div></section>`
       : '';
     const content = entries.map((entry) => renderEntry(entry, { path, index: allEntries.indexOf(entry), deferredDetails, documentDate: path.startsWith('data/documents/') ? doc.date || '' : '' })).join('');
