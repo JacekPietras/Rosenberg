@@ -11,10 +11,10 @@
   ],
   "mention": [
     {
-      "place": "rosenberg-town"
-    },
-    {
-      "person": "Wulfing der Rosenberg"
+      "person": "Wulfing der Rosenberg",
+      "personTitle": [
+        "zu Rosenberg"
+      ]
     }
   ]
 }
