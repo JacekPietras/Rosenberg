@@ -2,7 +2,7 @@
 Reconciled transcription of the 1778 Mannheim edition (3 Aufzüge), prepared from the page scans
 (sturm_wiki.pdf / sturm_bavarian.pdf / sturm_internet_archive.pdf) with the existing OCR files as cross-checks.
 Conventions: page headers, signatures and catchwords omitted;
-long ſ written as s; original spelling kept (incl. printing errors such as "Burgmäuner" in the cast list);
+long ſ written as s; original spelling kept, but obvious printing errors corrected (cast list: Kunz, Burgmänner);
 speakers in bold, stage directions in italics.
 -->
 
@@ -20,10 +20,10 @@ Mannheim, mit akademischen Schriften, 1778.
 - Luz Schotten, des Fauten von Heidelberg Sohn, Bräutigam der von Detten.
 - Der alte von Rosenberg, Burghauptmann zu Boxberg.
 - Von Rosenberg der Junge, dessen Sohn.
-- Von Remingen, } gemeine Burgmäuner.
+- Von Remingen, } gemeine Burgmänner.
 - Von Kolben, }
 - Breidmann, ein Laienpriester und Schulmeister am Stifte Moßbach.
-- Runz, } Reisige.
+- Kunz, } Reisige.
 - Blink, }
 - Wecker, }
 - Wierich, ein Reuterbube.
@@ -253,7 +253,7 @@ Mannheim, mit akademischen Schriften, 1778.
 
 **Breidmann.** Das Teufelsgezücht, mit Zucht zu reden, taugt auch so gar beim reisigen Wesen nichts. Es raubt, brennt, fehdet, brandschatzt, pfändet und mordet wider Gott, Ehr und Recht.
 
-**Kunz.** Sie haben dem Pfalzgrafen arme Leute und Schirmgenossen nieder geworfen, gefangen und beschädiget. Da sind sie an den rechten gekommen, der ist der Fürst, der das Reich stets fördert, gleitet und hält, was er zugesagt hat, und er und die Seinigen haben das lange Zeit hergebracht, und die in seinen Landschirm, Geleit und Stede kommen, müssen ihm aller Orten so frei und sicher gelassen werden, als wären sie in ihren eigenen Häusern. Wenn die Burg nicht bald sauber wird, bei Gott und sanct Jörgens Wunderlanze, ich ziehe mit dem jungen von Rosenberg zu den geistlichen Kreuzrittern gegen die Türkenköpfe und helfe stürmen auf ihre Roßschwänze. Da verdienen wir uns noch oben darauf Ablasse, Martirkronen und Glorien um die Köpfe. Wir sind schon lange lüstern nach ihren feisten Hälsen. Hier thun wir keine Hand an den Sattel und keinen Fus mehr in den Steigreif, wir müssen zuvor den Fehdbrief sehen, daß dem Feinde aus ehrbarer Ursache aufgesagt, und Ehr und Glimpf verwahret worden. Der junge Rosenberg ist immer den gräulichen Büberelen und Schalkstücken entgegen. Diser Ursache halber gehet es dann oft gar zu unglimpflich über mich und ihn her.
+**Kunz.** Sie haben dem Pfalzgrafen arme Leute und Schirmgenossen nieder geworfen, gefangen und beschädiget. Da sind sie an den rechten gekommen, der ist der Fürst, der das Reich stets fördert, gleitet und hält, was er zugesagt hat, und er und die Seinigen haben das lange Zeit hergebracht, und die in seinen Landschirm, Geleit und Stede kommen, müssen ihm aller Orten so frei und sicher gelassen werden, als wären sie in ihren eigenen Häusern. Wenn die Burg nicht bald sauber wird, bei Gott und sanct Jörgens Wunderlanze, ich ziehe mit dem jungen von Rosenberg zu den geistlichen Kreuzrittern gegen die Türkenköpfe und helfe stürmen auf ihre Roßschwänze. Da verdienen wir uns noch oben darauf Ablasse, Martirkronen und Glorien um die Köpfe. Wir sind schon lange lüstern nach ihren feisten Hälsen. Hier thun wir keine Hand an den Sattel und keinen Fus mehr in den Steigreif, wir müssen zuvor den Fehdbrief sehen, daß dem Feinde aus ehrbarer Ursache aufgesagt, und Ehr und Glimpf verwahret worden. Der junge Rosenberg ist immer den gräulichen Bübereien und Schalkstücken entgegen. Diser Ursache halber gehet es dann oft gar zu unglimpflich über mich und ihn her.
 
 **Breidmann.** Armer Martin Breidmann, was wird dann mit dir werden, bist von so ehrlichen, ehrbaren, lieben Eltern geboren, hast deine feine hübsche Studien nach Nothdurft, singst deinen Choral zu Gottes Lob' und Preis frisch von der Lunge weg, und mußt dem Teufel, mit Zucht zu reden, hier unter die Klauen kommen. Ich habe mich doch nicht am Blutzehenten versündiget, das weis ich, auch all' mein Lebtag an keine Ketzerei gedacht; sollte vielleicht das Hinterthürlein am Schulhause — — — Ich wollt' sie gern büssen dise Sünden, recht streng büssen, barfus wollt' ich wallen, in einer Pilgrimskutte, im härenen Bussacke, gegen die Gräber der heiligen 12 Bothen, und hängen an die heiligen Stätten Bilder von Wachs, ja von eitel Silber, wenn es Noth thät', erlösten sie mich nur aus dem argen, bösen Handel.
 
@@ -291,7 +291,7 @@ Mannheim, mit akademischen Schriften, 1778.
 
 **v. Rosenb. d. J.** O! daß sie einst Blumen streue auf mein Grab, dise feine warme Seele.
 
-**Fräul. v. Rosenb.** Sie ward blaß und matt. Komm, sagte ich, in meinen Schoos hier auf der Rasenbank, und ruhe mir am Herzen. Wir liessen uns nieder, sie nahm eine lange grose Feder vom Kopf, die steckte ich ihm einst beim Turnier zu Oppenheim auf seinen Helm, er trug sie bis er gestrecket lag auf dem Felde bei Heilbronn. Da nahm mein Bruder Feder und Rüstung und brachte sie mir zurück, und weinete, so rauh und wild auch der Ritter sonst mit ihm war. Er konnt' ihn nicht dulden an meiner Seite um der Güter Willen, die von seinem Stamme kämen, wenn ich den Ritter nähme, und wollte mich verstosen in heilige Einöde. Da mein Ritter gefallen war, that mir der Aufenthalt in unserer ganzen Gegend weh; Gedanken nach dem Kloster waren mir wie Tröstungen des Himmels.
+**Fräul. v. Rosenb.** Sie ward blaß und matt. Komm, sagte ich, in meinen Schoos hier auf der Rasenbank, und ruhe mir am Herzen. Wir liessen uns nieder, sie nahm eine lange grose Feder vom Kopf, die steckte ich ihm einst beim Turnier zu Oppenheim auf seinen Helm, er trug sie bis er gestrecket lag auf dem Felde bei Heilbronn. Da nahm mein Bruder Feder und Rüstung und brachte sie mir zurück, und weinte, so rauh und wild auch der Ritter sonst mit ihm war. Er konnt' ihn nicht dulden an meiner Seite um der Güter Willen, die von seinem Stamme kämen, wenn ich den Ritter nähme, und wollte mich verstosen in heilige Einöde. Da mein Ritter gefallen war, that mir der Aufenthalt in unserer ganzen Gegend weh; Gedanken nach dem Kloster waren mir wie Tröstungen des Himmels.
 
 **v. Rosenb. d. J.** Ich muß sie haben, Schwester, oder ich verlasse alles ritterliche Wesen, und werde ein Mönch, und vertheile all mein Gut zwischen dir und den Heiligen. Wer ist der Ritter ihrer Zähren?
 
@@ -415,7 +415,7 @@ Junge, ich sehe keinen Muth in deinen Augen glänzen, sollte dich das Fräulein 
 
 *(Beide Fräulein gehen in die Nebenstube ab.)*
 
-**v. Rosenb. d. A.** Ich lasse 200 Reisigen aufsitzen, der junge Remingen führt die Vorhuth, du den Schlacht- und Gewalthaufen, der junge Kolben die Nachhuth; ihr zieht den geheimen Berggang hinab, Remingen legt sich mit seinem Haufen in das erste Gebück hinter den Landgraben; wann die Feinde vorüber sind, dann bricht er den geheimen Pfad durch, und haut in Rücken ein. Du haltest dem Feinde näher hieher ohnweit des verbollwerkten Hügels gerade vor der Stirne, und werden sie dir übermächtig, so werf dich mit Kolben ins Bollwerk. Wir alten hüten und vertheidigen Burg und Schloß.
+**v. Rosenb. d. A.** Ich lasse 200 Reisigen aufsitzen, der junge Remingen führt die Vorhuth, du den Schlacht- und Gewalthaufen, der junge Kolben die Nachhuth; ihr zieht den geheimen Berggang hinab, Remingen legt sich mit seinem Haufen in das erste Gebück hinter den Landgraben; wann die Feinde vorüber sind, dann bricht er den geheimen Pfad durch, und hauet in Rücken ein. Du haltest dem Feinde näher hieher ohnweit des verbollwerkten Hügels gerade vor der Stirne, und werden sie dir übermächtig, so werf dich mit Kolben ins Bollwerk. Wir alten hüten und vertheidigen Burg und Schloß.
 
 **v. Rosenb. d. J.** Wenn ich aber die Feinde anderst fände, als ihr glaubt.
 
@@ -463,7 +463,7 @@ Junge, ich sehe keinen Muth in deinen Augen glänzen, sollte dich das Fräulein 
 
 **Blink.** So gar mit der ehrwürdigen Pfaffheit treiben sie ihren unehrbaren Muthwillen, sie schinden sie, und hangen ihnen eiserne Schlösser an (\*), die niemand lösen kann, denn sie, und jagen sie damit hinaus zum Schloß, und spotten ihrer, sie sollten itzt thun gegen ihre Gelübde, soviel sie könnten. So machten sie es noch kurz zween Gottesjunkern von Mainz.
 
-> (\*) Trithem. in Chron. Hirs. ad ann. 1469, T. 2, p. 470. *(Fußnote auf S. 42)*
+> (\*) Trithem. in Chron. Hirs. ad ann. 1469, T. 2, p. 470.
 
 **Breidmann.** Dafür wird ihnen der Pfalzgraf über die Ohren, und der Teufel über ihre arme Seele kommen. Die Lotterbuben, Schlösser für die Gelübde zu legen, was der leidige Satan nicht alles erfind, der Vatter alles Bösen. Wenn ich nur fort wäre aus ihrer Schlinge, sonst komm ich auch noch mit einem Schloß im Stift' an.
 
@@ -767,9 +767,9 @@ Drunten liegen sie an der Mauer, Remingens und Kolbens gewaltige Helden. Das sin
 
 **v. Rosenb. d. A.** Lebendig oder tod dem wüthenden Stürmer entgegen. *(Zu den Gewaffneten.)* Schleppt sie fort.
 
-**v. Rosenb. d. J.** *(Zieht das Schwert gegen die anrückenden Gewaffneten.)* Haltet ein gegen die kraisende Unschuld, wenn ihr fromme Söldner und keine Mordknechte seid, gehorchet ihm, wenn er wieder zu Sinnen kommt, und euch führen will gegen aufgemahnte Männer.
+**v. Rosenb. d. J.** *(Zieht das Schwerd gegen die anrückenden Gewaffneten.)* Haltet ein gegen die kraisende Unschuld, wenn ihr fromme Söldner und keine Mordknechte seid, gehorcht ihm, wenn er wieder zu Sinnen kommt, und euch führen will gegen aufgemahnte Männer.
 
-**v. Rosenb. d. A.** *(Der das Schwert zieht.)* Du mit dem Schwerd in der Hand gegen deinen Vatter? Alle Höllenflüche über den Tag, an dem ich dichs führen lehrte!
+**v. Rosenb. d. A.** *(Der das Schwerd zieht.)* Du mit dem Schwerd in der Hand gegen deinen Vatter? Alle Höllenflüche über den Tag, an dem ich dichs führen lehrte!
 
 **v. Rosenb. d. J.** Stehen will ich so am Tage des grosen Gerichts, zwischen euch und diser wehrlosen Unschuld, vor Gott, unserer lieben Frau, und seinen Heiligen all'.
 
@@ -837,7 +837,7 @@ Drunten liegen sie an der Mauer, Remingens und Kolbens gewaltige Helden. Das sin
 
 **W. v. Detten.** Ihr habt gesiegt, Ritter, liebt sie, und seid mir gut. Es ist mir getreulich leid, daß ich euerer Liebe entgegen war.
 
-**Luz Schotten.** Wie, ihr lagt hier gefangen? Seid mein Bruder, was kann ich sonst bei euerer holdseligen Schwester, als lieben und gut seyn, laßt euch helfen.
+**Luz Schotten.** Wie, ihr lagt hier gefangen? Seid mein Bruder, was kann ich sonst bei euerer holdseligen Schwester, als lieben und gut seyn, laßt euch halsen.
 
 **Breidmann.** Da steh' ich starr vor Verwunderung, wie der steinerne Altmann in der Mitte des Kores, der das Psalterbuch dem Sänger vorhält, und nicht weis warum.
 
@@ -863,7 +863,7 @@ Drunten liegen sie an der Mauer, Remingens und Kolbens gewaltige Helden. Das sin
 
 **Luz Schotten.** Unglückliche Freunde! Gott! mußte mir auch das noch werden? Er ist dazu der Burghauptmann, der für alles stehen muß; gegen solche Beschädiger haben wir von unserem gnädigen Herrn ein Regiment und Ordnung zum Kriege, die hab' ich leiblich beschworen, und gelegt meine Finger auf die Heiligen.
 
-**v. Rosenb. d. J.** Holder Ritter, frommer, weiblicher Mann! ich habe noch was, das ist mir ein wunder gros Gut, theuerer, als mein Leben, hier meine Detten, ich wollte euch kämpflich um sie begrüsen, sie ist meine Braut. Euer Recht an sie ist ab, sie war vor euch tod, ewig verloren, ich habe sie gerettet und geb' sie euch wieder für meinen Vatter.
+**v. Rosenb. d. J.** Holder Ritter, frommer, weidlicher Mann! ich habe noch was, das ist mir ein wunder gros Gut, theuerer, als mein Leben, hier meine Detten, ich wollte euch kämpflich um sie begrüsen, sie ist meine Braut. Euer Recht an sie ist ab, sie war vor euch tod, ewig verloren, ich habe sie gerettet und geb' sie euch wieder für meinen Vatter.
 
 **Luz Schotten.** Detten! du seine Braut?
 
