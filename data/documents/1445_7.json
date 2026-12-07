@@ -1,6 +1,9 @@
 {
   "date": "1445",
-  "label": ["to review", "Proposed: Franken"],
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "confidence": 0.65,
   "research": "Wertheim G-Rep. 53 Nr. 4 is a bundle of receipts for rents and interest issued by the Wertheim counts (1445-1523). The abstract associates Hans von Rosenberg with 1522, not with the 1445 receipt for Arnold von Miltenberg. The other 1522 names (Rüd von Büdigheim, Hund von Wenkheim, Philipp von Sickingen) place the bundle among Tauber/Odenwald nobles, and the Franken family held Wertheim fiefs (Hirschlanden [1317-1559] in ai_2026.json; Hans von Rosenberg's Wertheim fief at Hirschlanden in 1393-1419, per the Wertheim finding aid https://www2.landesarchiv-bw.de/ofs21/olf/struktur.php?anzeigeKlassi=051&bestand=52648&klassi=). Franken Hans von Rosenberg, Amtmann zu Röttingen [1523-1525], and Hans Thomas and Hans Melchior of Boxberg are candidates in 1522. The Mönch records of 1502-1528 concern the Palatinate, Oberstenfeld, Mönchzell and the Ortenau, not Wertheim, and no Mönch named Hans appears there. The Czechia Johann III is implausible for a Wertheim rent receipt. Compare 1522_6.json, which left an adjacent 1522 Wertheim letter of Hans von Rosenberg open. Inference from region and Wertheim fiefs; the abstract gives no seat, title or estate, so this is a plausible assignment with meaningful uncertainty.\n\nThe separate Wertheim charter 1456-08-20.json documents an Asmus von Rosenberg fief in the archive's Rosenberg series and confirms the family's dealings with the counts. It does not identify Hans or the rent in the 1522 receipt. The file-level attribution therefore remains provisional.",
   "entries": [

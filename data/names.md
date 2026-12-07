@@ -60,6 +60,7 @@ Gumpold, Cumpoldus, Gombold, Gumbald, Gumbold, Gumpoldus, Gumpolt, Gundbald, Gun
 Gutend, Gudent, Gütenden
 Götz, Gocze, Goczen, Goetz, Gotze, Gotzen, Gotzze, Göß, Götzze
 Günther, Guentherus, Guntherus
+Haman, Hanman, Hanmann, Hanmau, Hannman
 Hank
 Hans, Hanemann, Hannes, Hanns, Hanse, Hansen, Hanss, Hanß, Iesco, Ilanns, Ioannes, Iohannes, Jan, Jann, Jeschko, Jescho, Jesco, Jesko, Jessco, Ješek, Joannes, Johan, Johann, Johannes, Johanns, Johans, Jon
 Hartlieb, Hartlibus
@@ -133,7 +134,6 @@ Stephan, Stefan
 Steyn, Stein
 Swicker, Schweiker, Schwicker, Suiger, Swiger, Swigerus, Swigger, Swiggerus
 Thame
-Haman, Hannman, Hanman, Hanmau, Hanmann
 Thomas, Thoma, Thoman
 Tristram
 Tönies
