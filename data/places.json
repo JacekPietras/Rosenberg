@@ -1212,7 +1212,9 @@
   },
   {
     "id": "hassfurt",
-    "variations": ["Haßfurt", "Hassfurt"],
+    "variations": [
+      "Haßfurt"
+    ],
     "lat": 50.031667,
     "lon": 10.506389,
     "category": "city",
@@ -1279,7 +1281,6 @@
       "Hirschhorn",
       "Hirßhorn",
       "Hirczhorn",
-      "Hirsshorn",
       "Hyrzhorne"
     ],
     "lat": 49.4474,
