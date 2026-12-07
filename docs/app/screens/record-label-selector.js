@@ -120,6 +120,26 @@ export function setupRecordLabelSelector({ state, repository, rerender, escapeHt
       return;
     }
 
+    const proposition = event.target.closest('[data-proposition-name]');
+    if (proposition) {
+      const existing = proposition.parentElement.querySelector('.proposition-documents');
+      const wasOpen = proposition.getAttribute('aria-expanded') === 'true';
+      proposition.parentElement.querySelectorAll('[data-proposition-name]').forEach((button) => button.setAttribute('aria-expanded', 'false'));
+      existing?.remove();
+      if (wasOpen) return;
+      const path = proposition.closest('[data-proposition-path]')?.dataset.propositionPath;
+      if (!path || !state.propositionDocuments) return;
+      proposition.setAttribute('aria-expanded', 'true');
+      const documents = await state.propositionDocuments(path, proposition.dataset.propositionName, proposition.dataset.propositionLabel, proposition.dataset.propositionYears);
+      if (proposition.getAttribute('aria-expanded') !== 'true') return;
+      const links = documents.map(({ path: documentPath }) => {
+        const params = new URLSearchParams({ tab: 'documents', record: documentPath });
+        return `<a href="?${escapeHtml(params.toString())}">${escapeHtml(documentPath.split('/').pop())}</a>`;
+      }).join('');
+      proposition.parentElement.insertAdjacentHTML('beforeend', `<div class="proposition-documents">${links || 'No matching documents.'}</div>`);
+      return;
+    }
+
     const reviewLabelsButton = event.target.closest('[data-show-review-labels]');
     if (reviewLabelsButton) {
       const path = reviewLabelsButton.dataset.showReviewLabels;

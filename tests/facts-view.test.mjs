@@ -374,10 +374,10 @@ test('review label propositions highlight only overlapping matching place-title 
   window.setTimeout = setTimeout;
   const renderer = createDocumentRenderer({ state: { documents, people: [] }, escapeHtml });
   const html = await renderer.reviewNameLabels(documents.get(path), path);
-  assert.match(html, /record-label is-title-match">Match \[1295-1305\]/);
-  assert.match(html, /record-label">Wrong place \[1300\]/);
-  assert.match(html, /record-label">No title \[1300\]/);
-  assert.match(html, /record-label">Near \[1299\]/);
+  assert.match(html, /record-label proposition-button is-title-match">Match \[1295-1305\]/);
+  assert.match(html, /record-label proposition-button">Wrong place \[1300\]/);
+  assert.match(html, /record-label proposition-button">No title \[1300\]/);
+  assert.match(html, /record-label proposition-button">Near \[1299\]/);
 
   documents.get(path).entries[0].facts[0].personTitle = [];
   const withoutTitles = createDocumentRenderer({ state: { documents, people: [] }, escapeHtml });
@@ -425,11 +425,11 @@ test('label ranges retain the source paths for each merged or undated interval',
   const renderer = createDocumentRenderer({ state: { documents } });
   const rows = await renderer.reviewNameLabelData(documents.get(target), target);
   assert.ok(rows[0].labels.every(({ label }) => label !== 'Split'));
-  const pathsByYears = Object.fromEntries(rows[0].labels.map(({ years, paths }) => [years, paths]));
-  assert.deepEqual(pathsByYears['1290-1300'], ['data/documents/a.json', 'data/documents/b.json']);
-  assert.deepEqual(pathsByYears['1320'], ['data/documents/c.json']);
-  assert.deepEqual(pathsByYears[''], ['data/documents/d.json']);
-  assert.equal(pathsByYears['1400'], undefined);
+  const paths = async (years) => (await renderer.propositionDocuments(target, 'Alice Smith', 'Franken', years)).map(({ path }) => path);
+  assert.deepEqual(await paths('1290-1300'), ['data/documents/a.json', 'data/documents/b.json']);
+  assert.deepEqual(await paths('1320'), ['data/documents/c.json']);
+  assert.deepEqual(await paths(''), ['data/documents/d.json']);
+  assert.ok(!rows[0].labels.some(({ years }) => years === '1400'));
 });
 
 test('label ranges use only the beginning of document date ranges', async () => {
@@ -443,9 +443,8 @@ test('label ranges use only the beginning of document date ranges', async () => 
   ]);
   const renderer = createDocumentRenderer({ state: { documents } });
   const rows = await renderer.reviewNameLabelData(documents.get(target), target);
-  assert.deepEqual(rows[0].labels.map(({ years, paths }) => ({ years, paths })), [
-    { years: '1290-1300', paths: ['data/documents/a.json', 'data/documents/b.json'] },
-  ]);
+  assert.deepEqual(rows[0].labels.map(({ years }) => years), ['1290-1300']);
+  assert.deepEqual((await renderer.propositionDocuments(target, 'Alice Smith', 'Franken', '1290-1300')).map(({ path }) => path), ['data/documents/a.json', 'data/documents/b.json']);
 });
 
 test('classified non-review documents also show mention label propositions', () => {

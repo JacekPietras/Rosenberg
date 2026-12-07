@@ -122,8 +122,8 @@ export function createDocumentRenderer({
         if (otherPath === path) continue;
         const years = documentYearBounds(otherDoc.date);
         for (const label of labelsForMentionedDocument(otherDoc)) {
-          const range = labelsByName.get(key).get(label) || { intervals: [], titleIntervals: new Map(), documents: [] };
-          range.documents.push({ path: otherPath, years });
+          const range = labelsByName.get(key).get(label) || { intervals: [], titleIntervals: new Map(), hasUndated: false };
+          if (!years) range.hasUndated = true;
           if (years) {
             range.intervals.push(years);
             for (const place of people.get(key).places) {
@@ -161,11 +161,9 @@ export function createDocumentRenderer({
               : start > documentYears[1] ? start - documentYears[1] : 0;
             const titleMatch = !!documentYears && distance === 0 && titleIntervals.some(([titleStart, titleEnd]) =>
               titleStart <= end && titleEnd >= start && titleStart <= documentYears[1] && titleEnd >= documentYears[0]);
-            const paths = range.documents.filter((document) => document.years && document.years[0] <= end && document.years[1] >= start).map((document) => document.path);
-            return { label, years: start === end ? `${start}` : `${start}-${end}`, outsideDate: distance > 10, titleMatch, paths };
+            return { label, years: start === end ? `${start}` : `${start}-${end}`, outsideDate: distance > 10, titleMatch };
           });
-          const undatedPaths = range.documents.filter((document) => !document.years).map((document) => document.path);
-          if (undatedPaths.length) chips.push({ label, years: '', outsideDate: false, paths: undatedPaths });
+          if (range.hasUndated) chips.push({ label, years: '', outsideDate: false });
           return chips;
         })
         .sort((left, right) => left.label.localeCompare(right.label, undefined, { sensitivity: 'base' })
@@ -176,10 +174,22 @@ export function createDocumentRenderer({
   }
 
   async function reviewNameLabels(doc, path) {
-    const rows = (await reviewNameLabelData(doc, path)).map(({ name, labels }) => `<div class="review-name-label-row"><span class="review-name">${escapeHtml(name)}</span><span class="review-name-labels">${labels.map(({ label, years, outsideDate, titleMatch }) => {
-        return `<span class="record-label${outsideDate ? ' is-outside-document-date' : ''}${titleMatch ? ' is-title-match' : ''}">${escapeHtml(label)}${years ? ` [${years}]` : ''}</span>`;
-      }).join('')}</span></div>`);
-    return rows.length ? `<div class="review-name-mentions" tabindex="-1" aria-label="Labels in other documents where names are mentioned">${rows.join('')}</div>` : '';
+    const rows = (await reviewNameLabelData(doc, path)).map(({ name, labels }) => `<div class="review-name-label-row"><span class="review-name">${escapeHtml(name)}</span><div class="review-name-labels">${labels.map(({ label, years, outsideDate, titleMatch }) => {
+        return `<button type="button" data-proposition-name="${escapeHtml(name)}" data-proposition-label="${escapeHtml(label)}" data-proposition-years="${escapeHtml(years)}" aria-expanded="false" class="record-label proposition-button${outsideDate ? ' is-outside-document-date' : ''}${titleMatch ? ' is-title-match' : ''}">${escapeHtml(label)}${years ? ` [${years}]` : ''}</button>`;
+      }).join('')}</div></div>`);
+    return rows.length ? `<div class="review-name-mentions" data-proposition-path="${escapeHtml(path)}" tabindex="-1" aria-label="Labels in other documents where names are mentioned">${rows.join('')}</div>` : '';
+  }
+
+  async function propositionDocuments(path, name, label, years) {
+    await documentMentionIndex();
+    const key = state.searchNameKey ? state.searchNameKey(name) : name.toLocaleLowerCase();
+    const bounds = years ? years.split('-').map(Number) : null;
+    if (bounds?.length === 1) bounds.push(bounds[0]);
+    return (documentsByMention.get(key) || []).filter(({ path: otherPath, doc }) => {
+      if (otherPath === path || !labelsForMentionedDocument(doc).includes(label)) return false;
+      const date = documentYearBounds(doc.date);
+      return bounds ? date && date[0] <= bounds[1] && date[1] >= bounds[0] : !date;
+    }).map(({ path: otherPath }) => ({ path: otherPath }));
   }
 
   function renderEntry(entry, { title = true, subheading = true, date = true, source = true, image = true, deferredDetails = false, path = '', index = null, documentDate = '' } = {}) {
@@ -301,5 +311,5 @@ export function createDocumentRenderer({
     }
   }
 
-  return { renderEntry, renderDocument, renderDocumentWithPersonLinks, reviewNameLabels, reviewNameLabelData };
+  return { renderEntry, renderDocument, renderDocumentWithPersonLinks, reviewNameLabels, reviewNameLabelData, propositionDocuments };
 }

@@ -6,10 +6,10 @@ import { formatDate, dateSortValue } from './rendering/dates.js';
 import { renderPeopleTree, setupPeopleTreeZoom } from './screens/tree.js?v=126';
 import { renderActiveScreen } from './screens/router-view.js?v=30';
 import { documentAtMarker } from './components/document-navigation.js';
-import { createDocumentRenderer } from './screens/documents.js?v=51';
+import { createDocumentRenderer } from './screens/documents.js?v=52';
 import { hasProposedLabelFilter, meetsConfidenceThreshold } from './screens/document-confidence.js';
 import { setupDocumentTextEditor } from './components/document-text-editor.js?v=2';
-import { setupRecordLabelSelector } from './screens/record-label-selector.js?v=20';
+import { setupRecordLabelSelector } from './screens/record-label-selector.js?v=21';
 import { setupImageLabelSelector } from './screens/image-label-selector.js?v=3';
 import { parsePlaces, buildPlacePattern, parsePeople, buildPersonPattern } from './data/entities.js?v=90';
 import { createSealScreen } from './screens/seals.js?v=4';
@@ -1460,6 +1460,7 @@ const documentRenderer = createDocumentRenderer({
   distinctFamilies: DISTINCT_FAMILIES,
 });
 state.renderReviewNameLabels = documentRenderer.reviewNameLabels;
+state.propositionDocuments = documentRenderer.propositionDocuments;
 
 const sealScreen = createSealScreen({
   state,

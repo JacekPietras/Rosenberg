@@ -139,6 +139,9 @@ main { max-width: 1180px; margin: 0 auto; padding: 1.5rem max(1.25rem, 0px) 4rem
 .review-name-mentions { display: grid; gap: .25rem; max-width: 34rem; color: var(--muted); font-size: .72rem; }
 .review-name-label-row { display: flex; flex-direction: column; align-items: flex-end; gap: .3rem; text-align: right; }
 .review-name-labels { display: inline-flex; justify-content: flex-end; flex-wrap: wrap; gap: .2rem; }
+.proposition-button { border: 0; cursor: pointer; }
+.proposition-documents { flex-basis: 100%; display: grid; gap: .25rem; text-align: right; }
+.proposition-documents a { color: var(--ink); font-size: .75rem; overflow-wrap: anywhere; }
 .review-name-labels .record-label { background: #68727d; }
 .review-name-labels .record-label.is-title-match { background: #668578; }
 .review-name-labels .record-label.is-outside-document-date { opacity: .5; }
