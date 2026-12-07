@@ -179,6 +179,7 @@ Elichin, Elcha, Elchana, Elche, Elchina, Elchine, Elke // might be Adelheid or E
 Elisabeth, Eilse, Elisabet, Elizabet, Elizabeth, Els, Elsa, Elsbet, Elsbeth, Else, Elspet, Elspeth, Elsse, Elyzabeth
 Eva
 Felizitas, Felicitas
+Fenge
 Gertrud, Gerdrud, Gertraud
 Gisela, Getzel
 Hedwig, Hadewig, Haduwig, Hadwig, Hedewig, Hedvigis, Hedvika, Hedwich, Hedwigia, Hedwigis

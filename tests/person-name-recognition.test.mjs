@@ -212,6 +212,30 @@ test('recognizes von und zu, von u. zu, and von and zu surnames as canonical von
   assert.deepEqual(englishResult.singles[0]?.titles, ['zu Rosenberg']);
 });
 
+test('recognizes a comma-separated designation after a called name', () => {
+  const scenarioPlaces = [...places, { name: 'Helmstatt', variations: ['Helmstatt'] }];
+  const scenarioPattern = buildSourcePersonPattern(projectNames, particles, scenarioPlaces, projectTitles, connectors, byNames);
+  const result = findPersonNameMentions('Hans von Helmstatt, called von Rosenberg, zu Helmstatt, gives ',
+    projectTitles, connectors, particles, projectNames, byNames, scenarioPlaces, scenarioPattern);
+  assert.deepEqual(result.singles.map(({ text, route, titles: found }) => ({ text, route, titles: found })), [{
+    text: 'Hans von Helmstatt, called von Rosenberg, zu Helmstatt',
+    route: 'Hans von Helmstatt',
+    titles: ['genannt von Rosenberg', 'zu Helmstatt'],
+  }]);
+});
+
+test('recognizes an English residence after a called name', () => {
+  const scenarioPlaces = [...places, { name: 'Helmstatt', variations: ['Helmstatt'] }];
+  const scenarioPattern = buildSourcePersonPattern(projectNames, particles, scenarioPlaces, projectTitles, connectors, byNames);
+  const result = findPersonNameMentions('Hans von Helmstatt, called von Rosenberg, resident at Helmstatt, gives ',
+    projectTitles, connectors, particles, projectNames, byNames, scenarioPlaces, scenarioPattern);
+  assert.deepEqual(result.singles.map(({ text, route, titles: found }) => ({ text, route, titles: found })), [{
+    text: 'Hans von Helmstatt, called von Rosenberg, resident at Helmstatt',
+    route: 'Hans von Helmstatt',
+    titles: ['genannt von Rosenberg', 'zu Helmstatt'],
+  }]);
+});
+
 test('recognizes a trailing zu-place designation as a person title', () => {
   const scenarioPlaces = [...places, { name: 'Essingen', variations: ['Essingen'] }];
   const phrase = 'Hans von Rosenberg zu Essingen';

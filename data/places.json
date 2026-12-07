@@ -1749,6 +1749,16 @@
     "lon": 10.2755
   },
   {
+    "id": "mauer",
+    "variations": [
+      "Mauer",
+      "Muere",
+      "Muren",
+      "Mure"
+    ],
+    "showOnMap": false
+  },
+  {
     "id": "meeder-st-laurentius",
     "variations": [
       "Meeder",

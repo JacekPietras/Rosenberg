@@ -187,7 +187,7 @@ function buildDictionary(titleText, connectorText, particleText, namesText, byNa
     word: sticky(WORD),
     unlisted: sticky(`${stop}${WORD}${LETTER_AFTER}`),
     vonUndZu: sticky(`von\\s+(?:und|u\\.|and)\\s+zu${LETTER_AFTER}`),
-    locativeZu: sticky('(?:zu|zum|an)\\s+'),
+    locativeZu: sticky('(?:zu|zum|an|resident\\s+at)\\s+'),
     possessive: sticky("[’']s(?![\\p{L}])"),
     realmConnective: sticky('\\s+(?:of|von)\\s+'),
     plainConnective: sticky('\\s+(?:zu|zum|an|of)\\s+'),
@@ -229,7 +229,7 @@ function composeSourceSource(d) {
   const trailingTitles = hasTitles ? `(?:[\\s,;]+(?:his\\s+)?${titleTail})*` : '';
   const namingConnector = alt.connector ? `(?:\\s+(?:${alt.connector}))?` : '';
   const placeNote = '(?:\\s*\\(-?[\\p{L}\\p{N}]+-?\\))?';
-  const placeClause = `${place}(?:\\s+(?:zu|zum|an)\\s+${place})*`;
+  const placeClause = `${place}(?:[\\s,;]+(?:zu|zum|an|resident\\s+at)\\s+${place})*`;
   const designation = alt.connector
     ? `(?:[\\s,;]+(?:${alt.connector})[\\s,;]+${particle}\\s+${placeClause})?` : '';
   const birth = alt.birth
