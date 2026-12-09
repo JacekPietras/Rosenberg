@@ -1245,6 +1245,20 @@
     "lon": 8.6724
   },
   {
+    "id": "heilbronn",
+    "variations": [
+      "Heilbronn",
+      "Heilpronne",
+      "Hailpron",
+      "Heilpron",
+      "Hailbron",
+      "Heilpronn",
+      "Heilpronnen",
+      "Heilbron"
+    ],
+    "showOnMap": false
+  },
+  {
     "id": "helmstatt",
     "variations": [
       "Helmstatt",

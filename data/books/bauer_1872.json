@@ -3240,6 +3240,9 @@
           "personTitle": [
             "der Jüngere"
           ]
+        },
+        {
+          "place": "heilbronn"
         }
       ],
       "facts": [
@@ -3379,6 +3382,11 @@
     {
       "german": "1460 wird in Heilbronner Urkunden ein Junker Hans v. R. genannt, derzeit Richter und Rathsherr zu Heilbronn und nach Schannats clientela fuldensis S. 79 kaufte Johann v. Rosenberg 1460 ein Mannlehen, vulgo Reitlehen und eine Reminate zu Lengsfeld. Ob das immer derselbe Hans V. ist? Wir kennen 1445 und 56 keinen Hans senior, wenn nicht Hans IV. so lang lebte, ohne daß er uns in Urkunden begegnet wäre.",
       "english": "In 1460, a Junker Hans von Rosenberg is mentioned in Heilbronn documents as a judge and councilor in Heilbronn. According to Schannat's Clientela Fuldensis, p. 79, Hans von Rosenberg purchased a fief, commonly called a \"Reitlehen,\" and a remnant in Lengsfeld in 1460. Is this always the same Hans V.? We do not know of a Hans senior in 1445 and 1456, unless Hans IV lived that long without appearing in documents.",
+      "mention": [
+        {
+          "place": "heilbronn"
+        }
+      ],
       "facts": [
         {
           "person": "Hans von Rosenberg",
