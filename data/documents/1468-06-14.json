@@ -20,10 +20,10 @@
   ],
   "mention": [
     {
-      "person": "Hans von Rosenberg"
-    },
-    {
-      "place": "heilbronn"
+      "person": "Hans von Rosenberg",
+      "personTitle": [
+        "zu Heilbronn"
+      ]
     }
   ]
 }
