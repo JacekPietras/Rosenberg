@@ -43,6 +43,7 @@ Erasmus, Asinus, Asmus, Eraßmus
 Erhard
 Erkinger
 Ernst, Arnest, Arnestus, Ehrenfried, Erinze, Erwin
+Frank // check if that is franz or friederich
 Franz, Franziskus
 Friedmann, Fredeman, Frideman, Fridman, Friedemann
 Friedrich, Frederick, Fridereich, Friderich, Friderici, Friderico, Fridericus, Fridrich, Friedericus, Fritz, Fritze, Friz, Frize
