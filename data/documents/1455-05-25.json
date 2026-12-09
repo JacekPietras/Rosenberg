@@ -1,7 +1,8 @@
 {
   "date": "1455-05-25",
-  "label": "to review",
-  "research": "The Hessen archive abstract calls the beneficiary Wiprecht von Rosenbach and his wife Sofie, while the English translation says Rosenberg. An earlier Wiprecht von Rosenbach was Eppstein Amtmann at Ortenberg (https://hartmut-bock.de/CE-Uebersicht/Bock.CE-Komm-0704.pdf, p. 43); the 1455 debt involves Diether von Isenburg. The name and overlapping regional networks suggest the Rosenbach family, but the abstract does not establish that this Wiprecht is the Amtmann or prove his family affiliation.",
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.9,
+  "research": "The Hessian regest names Wiprecht von Rosenbach and his wife [So] Fiehe as beneficiaries of Diether von Isenburg’s pledge. The English rendering Rosenberg obscures the surname. The same uncommon name and his wife Fyhe recur six months later in 1455-11-19.json, receiving an Ortenberg rent secured partly on Bleichenbach farms from Walter von Eppstein, lord of Breuberg. 1433-07-12.json and 1438-11-14.json place a Wiprecht in the same Bleichenbach–Ortenberg network, and 1445_10.json explicitly names a Weiprecht as co-holder of the ancestral Rosenbach farm in Breuberg. The matching couple carries that family attribution to this debt, with some uncertainty about whether all the earlier mentions concern the same generation. https://www.landesarchiv-bw.de/plink/?f=7-24574",
   "entries": [
     {
       "source": "HStAD, X 4, 2189",

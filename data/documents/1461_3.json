@@ -1,8 +1,9 @@
 {
   "date": "1461",
   "place": "–",
-  "label": "to review",
-  "research": "The imperial regest identifies the recipient only as Ulrich von Rosenberg and abbreviates the communication as “the same”; it does not identify the subject or the preceding communication. Multiple contemporary Ulrichs of different families exist. The available abstract and name/date searches do not establish which family this recipient belonged to; the preceding full regest or manuscript context is needed.",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.97,
+  "research": "The local extract abbreviates the mandate to Ulrich von Rosenberg with “desgleichen.” The German short regesta in the Berlin-Brandenburg Academy's published dataset reproduce the subject explicitly. RI XIII H. 32 nos. 480–491, dated to about 19 November 1461, record parallel orders to aid Frederick III's captains against Duke Ludwig IX of Bavaria. No. 486 names Ulrich and the immediately preceding no. 485 names four men of the Seinsheim family. The same series names Heinrich Zobel, Konrad von Hutten, Dietz Truchsess von Wetzhausen and Hildebrand von Thüngen. The independent Lower Franconian league agreement of 27 August 1461 places the Franconian Ulrich alongside those four recipients (1461-08-27.json). His Schüpf fief and the Wertheim correspondence in 1460_1.json and 1463_6.json give additional context for his regional role. These overlapping named associates strongly support Franken. The short regest gives Ulrich no seat or lineage, although the Bohemian Oldřich II has no comparable link to this group. https://zenodo.org/records/14732127 (Gesamt2.xlsx, rows identified as 32-480 through 32-491).",
   "entries": [
     {
       "source": "[RI XIII] H. 32 n. 486",

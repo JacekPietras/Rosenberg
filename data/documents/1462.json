@@ -1,7 +1,8 @@
 {
   "date": "1462",
-  "label": "to review",
-  "research": "The Wertheim archive abstract names Ulrich von Rosenberg in correspondence with Count Johann about levies at Bofsheim and Hohenstadt. 1445_12.json and 1480_4.json document von Rosenberg holdings at both places, but the abstract does not establish Ulrich’s interest in those places or identify which party levied the contributions. As other Rosenberg houses operated in the area, a specific connection of this Ulrich or transaction to the Franconian estate is needed; no proposal.",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.86,
+  "research": "The Wertheim archive abstract names Ulrich von Rosenberg in correspondence with Count Johann about levies at Bofsheim and Hohenstadt. The abstract does not establish Ulrich’s property interests or identify who levied the contributions. 1445_4.json links Bofsheim to a Rosenberg Castle share, and 1480_4.json links a Hohenstadt tithe to a Rosenberg estate transaction. More importantly, the 1461 Lower Franconian league agreement names Count Johann and Ulrich together (1461-08-27.json), and contemporaneous Wertheim correspondence identifies Ulrich among the joint holders of Schüpf (1463_6.json and 1463_8.json; see also Arnold's son Ulrich's fief at Schüpf in 1460_1.json). This supports Franken. Ludwig Münch separately held a Hohenstadt tithe under Wertheim in 1443 (1443-01-29.json), so Hohenstadt alone cannot identify Ulrich or show that the levies affected the Mönch family's particular rights.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 52 Nr. 114",

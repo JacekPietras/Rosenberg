@@ -1,7 +1,8 @@
 {
   "date": "1468-12-06",
-  "label": "to review",
-  "research": "The Hessen abstract lists Wiprecht von Rosenbach among the helpers of Count Ludwig of Isenburg-Büdingen in a feud; its English translation uses Rosenberg. The contemporaneous Ortenberg rent records 1468-08-01_1.json and 1468-08-01_2.json supply possible same-name leads, but do not establish his membership in the specific Breuberg Rosenbach family. The draft or copy may provide his seal or kinship.",
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.91,
+  "research": "The German regest names Wiprecht von Rosenbach among Count Ludwig of Isenburg-Büdingen's feud helpers. Sibold Löw, Wilhelm von Cleeberg and Philipp von Büches recur with Wiprecht in Ludwig's Ortenberg case in 1466-12-22.json and his 1472 business in 1472-12-20.json. This declaration also names Johann Rucker. A Johann Rucker, priest of Sandbach, testified in 1472 about Weiprecht's rent rights at the ancestral Hof Rosenbach in 1470_13.json. The repeated group and this estate-specific association support the Breuberg house. The regest gives Rucker no title, so the identification with the priest remains an inference.",
   "entries": [
     {
       "source": "HStAD, X 4, 2874",

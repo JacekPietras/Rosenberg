@@ -1,7 +1,8 @@
 {
   "date": "1465-10-08",
-  "label": "to review",
-  "research": "The archive abstract identifies Georg von Rosenberg as a party to a feud with Simon von Stetten and his son, and names Hermann von Hornberg, Wilhelm Rüd and Renwalt von Aletzheim as his allies. The common name and Franconian setting alone do not prove he is the Boxberg Georg or exclude another house. A direct link through the feud or one of its parties is needed.",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.85,
+  "research": "The archive abstract identifies Georg von Rosenberg as a party to a feud with Simon von Stetten and his son, and names Hermann von Hornberg, Wilhelm Rüd and Renwalt von Aletzheim as his allies. A 1473 receipt places Jörg von Rosenberg and Wilhelm Rüdt von Bödigheim der Lange together as sureties under a bond of August 1466, ten months after the arbitration (1473-09-30.json). A later division of the Franconian family's estates at Boxberg, Schüpf, Schillingstadt and Rosenberg again pairs a Jörg with a Wilhelm Rüdt, there called der Kurze (1482-08-16.json). The Oberamtsbeschreibung also reports a duel between Simon von Stetten and a Georg von Rosenberg, but leaves its date open (https://de.wikisource.org/wiki/Benutzer:Rosenzweig/OCR_K%C3%BCnzelsau). These associations support Franken, while the differing Rüdt designations and the absence of a seat or kin for the Jörg of 1465 leave his precise identity open.",
   "entries": [
     {
       "source": "StAN, Ritterorden, Urkunden 6022",

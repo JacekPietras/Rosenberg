@@ -1,7 +1,8 @@
 {
   "date": "1466",
-  "label": "to review",
-  "research": "The Neuenstein archival abstract names Friedrich von Rosenberg and his people at Münster in a letter to Hohenlohe. The location may be the Münster near Haltenbergstetten, where the Franconian family held lands, but the abstract does not securely identify the settlement or connect Friedrich to the known holders. Related neighbouring inventory entries 1466_4.json and 1466_8.json supply context, not proof of identity. The linked original may resolve these details.",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.93,
+  "research": "The original and regest identify Friedrich's dispute with Hohenlohe concerning his people at Münster. The original of 1466_6.json explicitly discusses the matter at Münster with Hermann Morhardt. The letter in 1466_4.json appears to address Hermann about Friedrich's own Schultheiß at Neubronn. The 1463 charter 1463-08-14.json names Friedrich, son of Ritter Konrad, as a joint Würzburg vassal for Neubronn. The historical description of Haltenbergstetten includes a share of Münster alongside Neubronn and the other Rosenberg villages, making nearby Münster the likely location. The correspondence and named fief together support Franken. The exact Münster rights under dispute remain unclear. https://de.wikisource.org/wiki/Beschreibung_des_Oberamts_Gerabronn/Kapitel_B_20",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein GA 5 U 1228",

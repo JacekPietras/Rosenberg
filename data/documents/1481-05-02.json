@@ -1,7 +1,11 @@
 {
   "date": "1481-05-02",
-  "label": "to review",
-  "research": "The archival abstract inconsistently calls the fief-holder Jörg von Rosenberg but names its sealer Jörg von Rosenfeld. The Harthausen local history independently identifies the 1481 purchaser of that same lordship as Jörg von Rosenfeld: https://genwiki39.genealogy.net/Harthausen_%28Epfendorf%29 . This specific name and property agreement indicates a Rosenfeld record and supports proposing deletion, though comparison with the original charter would resolve the catalogue inconsistency.",
+  "label": [
+    "to review",
+    "Proposed: delete"
+  ],
+  "confidence": 0.98,
+  "research": "The Harthausen regest calls the issuer Jörg von Rosenberg in its heading but identifies the sole sealer as Jörg von Rosenfeld. The Beschreibung des Oberamts Oberndorf identifies Georg von Rosenfeld as the recipient of the castle and village fief on the exact date of the acknowledgment, 2 May 1481 (https://de.wikisource.org/wiki/Beschreibung_des_Oberamts_Oberndorf/Kapitel_B_13). LEO-BW also places the castle lordship with the Rosenfeld family around 1480 (https://www.leo-bw.de/en-GB/detail-gis/-/Detail/details/ORT/labw_ortslexikon/12292/Harthausen%2BEpfendorf%2BRW). The sealer, estate and exact date agree on Rosenfeld, making the heading a likely catalogue error. The original charter would settle its spelling.",
   "entries": [
     {
       "source": "Hauptstaatsarchiv Stuttgart A 157 U 5814",

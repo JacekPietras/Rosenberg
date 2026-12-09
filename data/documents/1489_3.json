@@ -1,7 +1,8 @@
 {
   "date": "1489",
-  "label": "to review",
-  "research": "The archive extract describes a first division of goods between Jörg and Albrecht von Rosenberg, without specifying the property, their relationship, or further identifying details. The Boxberg family had contemporary Georgs and later Albrechts, but neither a common name nor the Wertheim archive provenance proves this pair's identity. The five underlying documents may identify their estates.",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.84,
+  "research": "The archival abstract describes a first division of property between Jörg and Albrecht von Rosenberg. The Wertheim finding aid files it among the family divisions in the Rosenbergisches Archiv, Steinersches Repertorium (https://www.landesarchiv-bw.de/plink/?f=7-48258). That family-archive context supports attribution to the Franconian house. The same name pair appears in a later dispute over the tithes at Hüngheim (1533_5.json), and 1515-03-14.json already names a knight Albrecht zu Boxberg. The 1489 abstract gives no estates, relationship or personal titles, and the later records do not establish which Jörg and Albrecht made this division.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim R-Lit. St Nr. 1032",

@@ -1,7 +1,8 @@
 {
   "date": "1468",
-  "label": "to review",
-  "research": "The Hohenlohe archival abstract supplies only Jörg von Rosenberg and service, without office, estate, or associates to distinguish him. The nearby 1468_2.json names a Jörg with Wilhelm von Dottenheim, but the abstract does not establish that the same man was involved; no family proposal is supported.",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.94,
+  "research": "The original expands the terse service regest. It names Jörg von Rosenberg in the service of counts Kraft and Albrecht of Hohenlohe against the Berlichingens and records compensation for service losses. The sealed acknowledgment in 1468_2.json names the same counts, opposing family and losses in the same year, and Jörg asks Wilhelm von Dottenheim to co-seal. Wilhelm is documented as Ulrich von Rosenberg's cousin and co-holder at Schüpf in 1463_8.json. Together the matching transaction and the Franconian association support the family assignment. The record gives Jörg no seat or parentage, so his exact placement within the house remains open.",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein GA 5 U 2780",

@@ -1,7 +1,11 @@
 {
   "date": "1495-01-17",
-  "label": "to review",
-  "research": "The Teutonic Order regest names Jörg von Rosenberg freeing Kilian Bach of Ottelfingen from serfdom. 1456-05-08_3.json has an added note mentioning Ottelfingen in a document involving several Rosenbergs, including a Georg, but does not state that the later Jörg is that person or explain the note. Fuller charter or seal evidence is needed.",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.94,
+  "research": "The charter scan confirms that Jörg von Rosenberg styles himself Ritter and releases his own serf Kilian Bach of Ottelfingen for payment. The 1483 Dottenheim charter and 1528-05-02.json identify this spelling as Edelfingen on the Tauber. At that same village, 1479-06-03_1.json records the transfer of the gulden toll from Michael to his brother Arnold von Rosenberg, and 1495-02-18.json records Arnold’s consent and seal in a dispute between two Edelfingen men before the Teutonic Order commander and Wolf von Dottenheim. The Edelfingen parish also bought a rent from Arnold and his son Hans Thomas, as 1528-05-02.json records. These specific local rights and the title strongly support Franken, with no corresponding Mönch or Schenk evidence at Edelfingen. The charter gives no seat or kinship, and the worn signet impression does not securely distinguish which Franconian Jörg issued it. The Ottelfingen marginal note in 1456-05-08_3.json is a separate lead and does not establish personal identity. https://www.landesarchiv-bw.de/plink/?f=3-149273 https://www.gda.bayern.de/gvl/document/d7058b51-c0c4-4787-b8b4-a58be2db9ac5 https://www.landesarchiv-bw.de/plink/?f=2-1858416 https://www.landesarchiv-bw.de/plink/?f=2-1381989",
   "entries": [
     {
       "source": "Deutschordenszentralarchiv, Wien, 4389",

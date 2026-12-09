@@ -1,7 +1,11 @@
 {
   "date": "1485-05-26",
-  "label": "to review",
-  "research": "The abstract names Hans von Rosenberg and Hans von Stettenberg among arbiters, along with Friedrich von Rosenberg, Amtmann zu Madenburg. 1487-06-16.json names the same arbitrator pairing and calls Hans von Rosenberg zu Usingen; 1485-08-17.json records Hans von Rosenberg zu Uissigheim and Hans von Stetten at the Palatine court. Usingen and Uissigheim are distinct places, and Stetten and Stettenberg may refer to different families; these records do not securely identify the arbitrators or prove a family affiliation. The source or seal of Hans and additional evidence for Friedrich’s office may help.",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.98,
+  "research": "The Wertheim regest names Friedrich von Rosenberg as Amtmann zu Madenburg. The 1477 charter in 1477-04-29.json gives him that same office and identifies him as guardian of the Fleckenstein children. In 1470-07-24.json Friedrich, son of Hans, explains his acquisition and sale of Madenburg through his maternal inheritance dispute with Fleckenstein. This office and estate history anchor Franken. Hans appears with the same fellow arbitrator Hans von Stettenberg in 1487-06-16.json and 1488-06-13.json, where his seat is recorded as Vssingen. That spelling also appears for Hans zu Essingen in 1500-03-21.json, though 1489-08-17.json renders Vssingen as Uiffingen. The colleague supports continuity, with Hans's precise identification still open. The Rossberg at issue lies by Scharfeneck and provides no evidence for the Würzburg Schenk house.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim R-US 1485 Mai 26",

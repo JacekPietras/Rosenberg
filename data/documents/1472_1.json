@@ -1,7 +1,11 @@
 {
   "date": "1472",
-  "label": "to review",
-  "research": "The Neuenstein archive describes this single sheet simply as Jörg von Rosenberg and its year; it gives no subject, title, relative, or holding. Other men of the same name occur in Franken and other families, and neither surname nor archival setting establishes which Jörg this is.",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.91,
+  "research": "The Neuenstein catalogue gives Jörg von Rosenberg and the year. The parent series GL 5 Bü 813 identifies the document as a salary receipt. The original scan of his service contract in 1467_2.json names Counts Kraft and Albrecht of Hohenlohe, specifies six years of service and promises fifty gulden annually, so the term covers 1472. The original 1470 receipt in 1470_11.json names the same counts and acknowledges fifty gulden in pay. The 1468 Hohenlohe service and compensation papers (1468_1.json and 1468_2.json) connect Jörg with his co-sealer Wilhelm von Dottenheim, a Schüpf co-holder and kinsman of the Franconian Ulrich in 1463_8.json. Together the matching pay relationship, dates and Schüpf association strongly support Franken. The 1472 receipt itself has no published image or full text, and the evidence does not settle which Franconian Jörg this was. https://www2.landesarchiv-bw.de/ofs21/olf/struktur.php?bestand=19672&sprungId=1489325&letztesLimit=suchen https://www.landesarchiv-bw.de/plink/?f=3-196084 https://www.landesarchiv-bw.de/plink/?f=3-194348",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein GL 5 Bü 813-22",

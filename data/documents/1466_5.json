@@ -1,7 +1,8 @@
 {
   "date": "1466",
-  "label": "to review",
-  "research": "The archive abstract identifies only a letter addressed to Friedrich von Rosenberg; it gives no sender, subject, office or kinship. Similar neighbouring inventory items concern Friedrich and Hohenlohe localities, but adjacency does not establish that they refer to one person or identify his family. The digitized letter is the next lead.",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.9,
+  "research": "The regest gives only the addressee, but the verso names Friedrich von Rosenberg and the recto appears to refer to his Schultheiß at Neubronn. 1466_4.json likewise concerns Friedrich's own Schultheiß there, and 1463-08-14.json names Friedrich and Konrad, sons of Ritter Konrad von Rosenberg, as joint holders of Neubronn. The apparent reading and the reciprocal correspondence support Franken. The sender and the details of the dispute remain less clear than the identification in the 1463 charter.",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein GA 5 U 1230",

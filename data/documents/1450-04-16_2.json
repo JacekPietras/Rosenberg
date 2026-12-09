@@ -1,8 +1,9 @@
 {
   "date": "1450-04-16",
   "place": "Wiener Neustadt",
-  "label": "to review",
-  "research": "RI XIII H. 37 n. 197 grants Ulrich von Rosenberg judicial rights at Berolzheim, also recorded in 1450-04-16_1.json. The historical place lexicon identifies the grant with Berolzheim in Bauland (https://www.leo-bw.de/en/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/3976/Berolzheim%2B-%2BAltgemeinde~Teilort), but both Franken and Mönch had regional interests; neither this location nor an existing label proves his family.",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.78,
+  "research": "The RI regest records King Friedrich’s grant to Ulrich von Rosenberg of authority to establish a village court at Berolzheim, excluding capital jurisdiction. The Karlsruhe parallel abstract (1450-04-16_1.json, https://www.landesarchiv-bw.de/plink/?f=4-1721397) describes the same grant. Earlier charters name Hans von Rosenberg gen. von Neideck in a purchase and pre-emption arrangement at Berolzheim (1355-10-15.json) and in a surrender of rights in that holding to the Teutonic Order (1361-03-19.json, JL 425 Bd 2 Qu. 125). Bauer likewise places that Hans in the Franken family. LEO-BW identifies the village as Berolzheim in present-day Ahorn and records another sale of local rights by Friedrich von Rosenberg in 1501. This specific pattern of property and rights favors Franken over Mönch’s wider Bauland presence. The gap between transactions leaves the grantee’s precise identity and continuity of the rights uncertain. https://www.leo-bw.de/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/3976/Berolzheim%2BGde%2BAhorn%2BTBB",
   "entries": [
     {
       "source": "[RI XIII] H. 37 n. 197",

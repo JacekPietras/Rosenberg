@@ -1,7 +1,8 @@
 {
   "date": "1492",
-  "label": "to review",
-  "research": "The archival abstract describes Jörg von Rosenberg’s letters to Kraft von Hohenlohe and gives no subject, office, seat or family relationship. 1492_5.json is a related pair of letters in the reverse direction, but identification with a particular Jörg or house remains unsupported by the abstracts.",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.78,
+  "research": "The archival abstracts name Jörg von Rosenberg writing to Kraft von Hohenlohe. The two letters are catalogued between Kraft’s letters to Jörg represented by 1492_5.json. In the related 1493 letter Kraft addresses Jörg as Ritter and asks him to attend in connection with a Swabian League mediation (1493_8.json, https://www.landesarchiv-bw.de/plink/?f=3-190708). The Boxberg knight’s dealings with Hans von Helmstatt in 1502-06-05.json support the connection to Kraft’s request to Georg concerning Hans in 1491_8.json, and a Georg von Rosenberg sealed the agreement among Kraft’s sons in 1503_2.json. Franken is the best-supported attribution. The 1492 abstracts omit the sender’s title, seat and subject, so the link to the knight is inferred.",
   "entries": [
     {
       "source": [

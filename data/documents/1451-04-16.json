@@ -1,7 +1,8 @@
 {
   "date": "1451-04-16",
-  "label": "to review",
-  "research": "Wertheim G-Rep. 100 U 1451 April 16 names Walpurg von Rosenberg, wife of Georg von Hartheim, selling Höpfingen income: https://www.landesarchiv-bw.de/plink/?f=7-199808. The same couple appears at Hardheim in 1462-05-24.json and 1462-01-10.json; those records verify the marriage but do not independently establish her family origin. The Franken project account lists her, but without a direct source establishing her parentage this should remain unresolved.",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.87,
+  "research": "The Wertheim abstract names Walpurg von Rosenberg and her husband Georg von Hartheim selling income from the Höpfingen smith’s holding. The couple also appears in transactions involving Bretzingen and Hardheim (1462-01-10.json and 1462-05-24.json) and with their son Eberhart in 1480-07-01.json. Biedermann’s Ottenwald genealogy (1751, data/books/bidermann_1751.json) gives the distinctive same marriage, Walburga von Rosenberg to Georg von Hartheim, in the Franken pedigree of Hans, Reichsschultheiß of Nürnberg. This favors Franken over the regional Mönch alternative. The charter abstracts corroborate the marriage, while her placement within the pedigree rests on the later genealogy. https://www.digitale-sammlungen.de/en/details/bsb10328048",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 100 U 1451 April 16",

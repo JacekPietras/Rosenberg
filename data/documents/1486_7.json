@@ -1,7 +1,11 @@
 {
   "date": "1486-1501",
-  "label": "to review",
-  "research": "The finding aid groups multiple letters and gives only a shared 1486–1501 date range; it does not identify the individual date or text of Lorenz von Rosenberg’s letter, or establish that the named writers coauthored one letter. This record preserves the inseparable catalog description pending examination of the original letters. 1490-10-28.json names a Franconian Lorenz as a minor; a later letter by him is possible, but the abstract gives no family connection and cannot safely identify its writer. Collection-level context: the proceedings between Count Asmus von Wertheim and his wife Dorothea concerned Grünsfeld and Lauda and the inheritance of her son Johann von Leuchtenberg; the catalog does not specify which points were addressed in Lorenz’s letter.",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.87,
+  "research": "The finding aid groups letters to Count Asmus of Wertheim about settlement proceedings before the Electoral Palatinate. It lists Lorenz von Rosenberg among the writers and gives the group a date range of 1486–1501. The Franconian Lorenz was still a minor in 1490, when Michael represented him for a quarter of Rosenberg Castle (1490-10-28.json). His uncle represented him in the Wertheim Hirschlanden fief in 1491 (1491-05-18.json), and Lorenz himself renewed that fief to Count Michael II, another listed correspondent, in 1498 (1498-07-04.json). He also appears in Rosenberg correspondence with Michael II in 1498_2.json. His documented ties to both Wertheim and the Palatinate support Franken, particularly for a letter late in the date range. The proceedings concerned Asmus and Dorothea, Grünsfeld and Lauda, and her son Johann von Leuchtenberg's inheritance. The catalogue does not say when Lorenz wrote, which point he addressed or whether the writers acted jointly.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 51 Nr. 6",

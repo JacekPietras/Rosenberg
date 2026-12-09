@@ -1,7 +1,11 @@
 {
   "date": "1480-10-27",
-  "label": "to review",
-  "research": "The abstract directly identifies Margarethe von Rosenberg as a wife of the late Heinrich von Seckendorff Aberdar, Vogt zu Crewlßham. A genealogy gives Margaretha as of Schüpf (https://www.wgsebald.de/100/funde/seckendorff/seckendorff.html), but does not state its evidence; the name of her husband alone does not establish which Rosenberg family she belonged to. A primary genealogy, marriage record or armorial evidence is needed.",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.92,
+  "research": "The Dinkelsbühl memorial regest names both wives of the late Heinrich von Seckendorff Aberdar, Margarethe von Rosenberg and Brigitta von Eyb. The Ansbach official card (1440_6.json) gives the same two marriages for Heinrich of the Weiltingen line and dates his death to 1472. Biedermann's Ottenwald pedigree (data/books/bidermann_1751.json) matches the husband, including his Crailsheim office, and places Margaretha under Michael the Elder of the Franconian Schüpf branch and Ilse von Riedern. The online Seckendorff genealogy repeats that attribution (https://www.wgsebald.de/100/funde/seckendorff/seckendorff.html). Heinrich's sale of the Sindolsheim tithes to Konrad von Rosenberg and Margarethe von Seinsheim in 1448-03-25.json independently links him to the Franconian family's holdings. Franken is strongly supported. Her precise parentage still rests on the pedigrees.",
   "entries": [
     {
       "source": "StAN, Herrschaft Sugenheim, Urkunden 92",

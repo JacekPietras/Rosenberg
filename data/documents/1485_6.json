@@ -1,7 +1,11 @@
 {
   "date": "1485",
-  "label": "to review",
-  "research": "The twentieth-century memoranda’s title describes a duel between Count Asmus von Wertheim and knight Kunz von Rosenberg around 1485, associated with bell-ringing. The scholarly account https://hsozkult.geschichte.hu-berlin.de/beitrag/essays/grkl0500.htm instead documents a 1501–1502 honour dispute between Asmus and Jörg von Rosenberg. The differing given name and date leave the precise subject of these memoranda and the knight’s identification uncertain until their contents can be examined.",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.82,
+  "research": "The Historischer Verein Wertheim file contains two memoranda from 1920–1925. Their catalogue title gives a duel around 1485 between Count Asmus and Ritter Kunz von Rosenberg to explain the Wertheim three-o’clock bell. The 1846 poem Der Kürlesgarten bei Bischofsheim likewise names Asmus and Kunz, but adds an unusually specific parallel to the historical record: Asmus challenges the Rosenberger over an alleged slander concerning his wife (https://wikipedia.jakami.de/content/wikisource_de_all_maxi_2026-03/Der_K%C3%BCrlesgarten_bei_Bischofsheim). Baader’s prose version calls the knight Kürle and keeps the count and date unspecified, showing variation in the names while retaining the duel and bell (https://textgridrep.org/browse/kbh6.0). Veesenmeyer’s account from the contemporary printed papers records the same challenge over an accusation concerning Asmus’s wife in 1501–1502, names the knight as Jörg von Rosenberg, and places his account of learning about the dispute at Boxberg. The Palatine judgment at Amberg allowed Jörg to clear his name without fighting (https://www.digitale-sammlungen.de/en/view/bsb11032609?page=56; see also https://hsozkult.geschichte.hu-berlin.de/beitrag/essays/grkl0500.htm). The shared count, surname, challenge and marital accusation make the Boxberg dispute the likely historical basis for the tradition and support Franken. This attribution concerns the likely subject behind the story. The catalogue alone leaves the memoranda’s treatment of the historical Jörg uncertain, and the story does not identify either Kunz of Waldmannshofen (1490-10-29.json) or Kunz Münch of Rosenberg (1497-10-05.json).",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim S-V 10 Sg 471",

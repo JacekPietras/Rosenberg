@@ -1,7 +1,8 @@
 {
   "date": "1455-11-19",
-  "label": "to review",
-  "research": "The archival abstract names Wiprecht von Rosenbach and his wife Fyhe, receiving an Ortenberg rent from Walter von Eppstein, lord of Breuberg. The association with Breuberg and the matching Wiprecht and Sophie listed in ai_2026.json are leads, but that list does not independently establish his family attribution. Reassessment found no direct evidence connecting this Wiprecht with the specific Hainstadt Rosenbach family, and a wife’s name alone does not establish that link. The prior proposal is withdrawn pending documented kinship, estate, or heraldic evidence.",
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.93,
+  "research": "The regest names Wiprecht von Rosenbach and wife Fyhe, recipients of an Ortenberg annuity from Walter von Eppstein, lord of Breuberg, with two Bleichenbach farms as part of the security. 1455-05-25.json independently attests the same couple. A Wyprecht von Rosenbach purchased at Bleichenbach in 1433-07-12.json, and 1438-11-14.json identifies Wipert von Rosenbach as an officer at Ortenberg. The 1445 fief acknowledgment in 1445_10.json supplies the direct family anchor by naming Conrad and Weiprecht as co-holders of the ancestral Rosenbach farm in Breuberg. The uncommon name and repeated links to both Ortenberg and Bleichenbach favor the same family. The Eppstein charter alone leaves Wiprecht’s parentage and the precise relationship to the earlier Amtmann open. https://www.landesarchiv-bw.de/plink/?f=7-24574",
   "entries": [
     {
       "source": "HHStAW, 3002, XIII 1 fol. 171 ff",

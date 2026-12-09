@@ -1,7 +1,8 @@
 {
   "date": "1517-03-08",
-  "label": "to review",
-  "research": "The collection includes the 1517 purchase of Vorbachzimmern tithes by Zaisolf von Rosenberg, Amtmann zu Jagstberg. 1520-01-30.json documents Zaisolf inheriting and receiving back Haltenbergstetten as a Würzburg fief, a distinctive property of the Franken house. The unusual given name, chronology and nearby office support treating these as the same man, although the 1517 abstract does not itself state the Haltenbergstetten holding. The classification concerns this item within a multi-century collection.",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.98,
+  "research": "The catalogue abstract for Ni 10 Bd 63, fols. 12–14, records Hans Wilhelm Wernitzer gen. Beheim of Rothenburg selling his quarter of the Vorbachzimmern tithe to Zaisolf von Rosenberg, Amtmann zu Jagstberg (https://www.landesarchiv-bw.de/plink/?f=3-97927). Lorenz Fries links Zaisolf to the distinctive Franken estate of Haltenbergstetten in 1520 (1520-01-30.json) and independently reports the Wernitzer gen. Beheim sale to Zaisolf of a house and a half share of the tithe at Vorbachzimmern (https://www.historisches-unterfranken.uni-wuerzburg.de/fries/fries-results.php?jahr_anfang=&jahr_ende=&max_eintraege=10&name=394&sache=&stadt=). The same buyer, seller family and place establish a strong identification. The difference in the share and assets means Fries's notice may concern a different or broader purchase. The proposal applies to the 1517 item.",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein Ni 10 Bd 63",

@@ -1,7 +1,11 @@
 {
   "date": "1469-05-05",
-  "label": "to review",
-  "research": "The archival abstract names Jörg von Rosenberg as a Teutonic Order candidate and Endreis Plume and Hans von Helmstatt as his sureties. A 1469 Sachsenflur endowment (1469_2.json) names a Jörg and Andreas Blümlein, a possible but unproven match to Endreis Plume; Hans von Helmstatt is also a name borne by members of a distinct Helmstatt-Rosenberg group. The evidence does not securely identify the candidate’s family.",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.94,
+  "research": "The regest names Endreis Plume and Hans von Helmstatt as sureties for Jörg von Rosenberg. The charter image also calls the candidate Jörg the Younger and says Deutschmeister Ulrich von Lentersheim received him into the Order. The Boxberg-Schüpf settlement of 1477 (1477-08-13_2.json) expressly places a Jörg, brother of Michael, Arnold and Friedrich, in the Teutonic Order and distinguishes him from his cousin Jörg, the Boxberg co-heir. That distinction makes the Order brother the strongest candidate. The same-year Sachsenflur foundation in 1469_2.json names a Jörg and Andreas Blümlein, but the equivalence of Blümlein and Plume remains unproved. Hans seals under the Helmstatt name, and the deed supplies no branch identifier for him.",
   "entries": [
     {
       "source": "Deutschordenszentralarchiv, Wien Mergentheim, 3981",

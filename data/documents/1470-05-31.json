@@ -1,7 +1,11 @@
 {
   "date": "1470-05-31",
-  "label": "to review",
-  "research": "The archival abstract names Wiprecht von Rosenbach buying meadows at Lindheim; its English rendering gives Rosenberg. The 1455-05-25.json and 1468-12-06.json abstracts mention a Wiprecht in the Ortenberg area, but neither proves this buyer belongs to the Hainstadt Rosenbach family. Later family holdings at Lindheim in data/books/ai_2026.json are a lead, not proof of this 1470 identity.",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.89,
+  "research": "The Hessian regest names Wiprecht von Rosenbach as the buyer of redeemable meadows at Lindheim. The English uses Rosenberg. 1470_13.json documents a Weiprecht exercising rights over the ancestral Hof Rosenbach in Breuberg in 1472, with the testimony of Johann Rucker, who also appears alongside Wiprecht in the 1468 feud notice (1468-12-06.json). The rare given name, the Ortenberg–Lindheim setting, and later documented Rosenbach holdings at Lindheim support the Breuberg family attribution. The 1470 buyer cannot be equated with Sophie’s husband in 1455-05-25.json, since she is already his widow in 1465-07-25.json. The 1470 regest leaves the buyer’s exact place in the pedigree open.",
   "entries": [
     {
       "source": "HStAM, Urk. 49, 4305",

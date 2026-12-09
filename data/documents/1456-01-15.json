@@ -1,7 +1,8 @@
 {
   "date": "1456-01-15",
-  "label": "to review",
-  "research": "The archive abstract identifies Wiprecht von Rosenbach as a pledge holder in Hortshain, whereas the English rendering says Rosenberg. Earlier evidence for an Ortenberg Amtmann of that name (https://hartmut-bock.de/CE-Uebersicht/Bock.CE-Komm-0704.pdf, p. 43) and nearby Lißberg suggest the Breuberg Rosenbach family; the abstract does not establish that the persons are identical or show his ancestry, so attribution remains open.",
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.85,
+  "research": "The German archival abstract names Wiprecht von Rosenbach as a pledge holder in Hortshain. The English rendering gives Rosenberg. In 1455-06-30.json, the same priory at Hirzenhain redeems other holdings from Wiprecht von Rosenbach in and around Ortenberg. The shared redeemer, uncommon name, and transactions within a year support identifying the two pledge holders. An Ortenberg official of this name is documented in 1438-11-14.json and in Bock’s study (p. 43). In 1445_10.json Conrad and Weiprecht von Rosenbach hold the ancestral Hof Rosenbach in the lordship of Breuberg. The 1455 Ortenberg rent promised to Wiprecht and Fyhe by Walter von Eppstein, lord of Breuberg (1455-11-19.json) provides a further connection. The Hortshain abstract gives no kinship, and the same given name recurs in the Breuberg family, so the exact identification is provisional. https://hartmut-bock.de/CE-Uebersicht/Bock.CE-Komm-0704.pdf#page=43 https://www.landesarchiv-bw.de/plink/?f=7-24574",
   "entries": [
     {
       "source": "HStAD, X 4, 2210",

@@ -1,7 +1,8 @@
 {
   "date": "1515",
-  "label": "to review",
-  "research": "The archive abstract describes Philipp von Uissigheim’s correspondence about an ox seized at Prozelten; it does not name a Rosenberg party. Philipp and his brother were associated with Hans von Rosenberg (https://lamop.hypotheses.org/files/2020/06/Morsel-Lettres-de-Monsieur-L.pdf#page=81), but association alone does not establish a family connection in this particular item. The complete letter may clarify its relevance; classification remains open.",
+  "label": ["to review", "Proposed: delete"],
+  "confidence": 0.84,
+  "research": "Wertheim G-Rep. 102 Nr. 2443 identifies this specific 1515 item as a letter to the Prozelten Keller about the seizure of an ox belonging to Hans Hoffmann of Michelrieth and mentions the local Tiergarten (https://www.landesarchiv-bw.de/plink/?f=7-307615). Prozelten was a Mainz district from 1484, and Feineis lists the Tiergarten among its holdings (https://www.historisches-unterfranken.uni-wuerzburg.de/burgen/burgen-ergebnisse.php?eintrag=782 and https://www.stadt-klingenberg.de/eigene_dateien/gemeindeinfo-tourismus/geschichte/publikationen-dieter-feineis/prozelten.pdf#page=13). Philipp's separate correspondence with the Triefenstein provost shows him dealing officially with another Michelrieth dispute involving a Hoffmann household (1508_1.json). That case names Conz Hoffmann's wife, so it does not identify Hans or explain the seizure. The specified property, its owner, and the Mainz office point to an administrative matter and support a deletion proposal for the 1515 item only. Philipp's separate 1510 Rosenberg suretyship and the tentative Uissigheim marriage connection leave a residual possibility of family relevance, especially while the full letter is unavailable.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 102 Nr. 2443",

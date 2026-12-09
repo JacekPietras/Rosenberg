@@ -1,7 +1,11 @@
 {
   "date": "1493",
-  "label": "to review",
-  "research": "The archive describes a 1493 letter from Count Kraft von Hohenlohe to Jörg von Rosenberg, without its content or Jörg’s seat and family. Similar 1492 correspondence appears in 1492_5.json and 1492_6.json, but these names and shared correspondence alone do not establish attribution. The linked manuscript images may preserve more detail.",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.84,
+  "research": "The catalogue names Kraft von Hohenlohe and Jörg von Rosenberg. The original recto addresses Jörg as Ritter and asks him to come to Neuenstein and advise Kraft on business involving the captains of the Swabian League. The same Count Kraft was a party to the 1480 settlement in 1480-04-14.json that assigned outstanding claims to Georg von Rosenberg and two other arbiters. The Erthal case in 1495_3.json identifies Georg by his seat at Boxberg in the 1493 surety dispute, and in 1496-05-06_1.json the knight Georg sells his share of Widdern. The title, chronology and documented Hohenlohe connection support Franken. The 1492 letters in 1492_5.json and 1492_6.json sit within the Seldeneck loan file, but that separate transaction does not identify this recipient. The original 1493 letter gives no seat or kinship. The Schenk namesake is documented in the Würzburg context as Georg Schenk von Roßberg, and the Mönch records reviewed supply no comparable connection to Kraft. https://www.landesarchiv-bw.de/plink/?f=4-5541903 https://www.gda.bayern.de/gvl/document/c41dc8db-e982-4e7b-ad28-496959e08fa3 https://www.leo-bw.de/en/detail/-/Detail/details/DOKUMENT/labw_findmittel_04/labw-3-193467/Kraft%20von%20Hohenlohe%20an%20J%C3%B6rg%20von%20Rosenberg",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein GA 5 U 1528",

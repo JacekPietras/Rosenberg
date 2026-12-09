@@ -1,8 +1,9 @@
 {
   "date": "1460-05-04",
   "place": "Baden",
-  "label": "to review",
-  "research": "The Baden regest identifies a deceased Els von Rosenberg as former occupant of a house at Remchingen Castle, but supplies no husband, parentage or distinguishing office. Other contemporary Elisabeths occur in distinct Rosenberg families. The record does not establish kinship or exclude a relevant family; unresolved.",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.92,
+  "research": "The Baden regest names the late Els von Rosemberg as the former occupant of the gate-side house at Remchingen Castle and expressly cross-references no. 7813 (1454-12-23.json). That earlier regest describes the same house and tower rights and says the unnamed von Rosenberg held the house for life. It also names Wilferdingen and Remchingen property obtained from the elder Gumpolt von Gültlingen. In 1454-08-12_1.json Els von Rosenberg, Gumpolt’s widow and then wife of Hans von Helmstatt, appears as co-seller of neighboring Wilferdingen and Darmsbach. Her seal is annotated there with the Franconian counter-paly device, and 1459-01-26.json records the widow’s Klingenberg inheritance dispute with the heirs of Konrad von Rosenberg. These links support identifying the lifetime occupant with the Franconian Els. The 1460 regest omits her husbands, and her marriage to Hans gives no evidence that he was of the Helmstatt branch called von Rosenberg. https://www.regesta-imperii.de/id/b62e4fb0-2cbb-48e8-a758-09344f198519 https://www.landesarchiv-bw.de/plink/?f=4-1437372",
   "entries": [
     {
       "source": "RIplus Regg. Baden 4 n. 8437",

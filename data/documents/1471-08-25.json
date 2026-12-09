@@ -1,7 +1,11 @@
 {
   "date": "1471-08-25",
-  "label": "to review",
-  "research": "The archive abstract identifies Lenhart von Rosenbach as sealer for a dispute involving Hans von Helmstatt of Grombach and others at Bischofsheim. His name and local associations do not demonstrate membership in the distinct Hainstadt/Breuberg Rosenbach family; Lenhard's Breuberg fief in 1466_2.json is a possible lead but does not prove identity or ancestry.",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.87,
+  "research": "The Karlsruhe regest names Lenhart von Rosenbach as sealer of Hans Drutze’s undertaking in the dispute involving Hans von Helmstatt zu Grombach. The same uncommon name and Rosenbach spelling recur in 1465_3.json and 1466_2.json, where Lenhard seals receipts for his Breuberg castle fief. The matching three-pound castle fief is documented alongside the ancestral Hof Rosenbach in 1409-01-09.json. The nearby Neufels and Sindringen records (1435-10-03.json and 1445_8.json) also attest a Leonhard von Rosenbach, though his identity with the later fief-holder is open. The 1471 seal has not been compared. The abstract identifies Hans by Grombach, without evidence connecting him specifically to the Helmstatt gen. von Rosenberg branch.",
   "entries": [
     {
       "source": "Generallandesarchiv Karlsruhe 69 von Helmstatt U 1032",

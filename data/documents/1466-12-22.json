@@ -1,7 +1,8 @@
 {
   "date": "1466-12-22",
-  "label": "to review",
-  "research": "The Hessian archival regest names Wiprecht von Rosenbach as a witness to an Ortenberg court arbitration. 1455-06-30.json and 1455-11-19.json name Wiprecht in Ortenberg transactions, but their identity is not proven and neither establishes membership in the specific Hainstadt Rosenbach family. The seals are reported missing; the source abstract provides no family or arms, so the classification remains unresolved.",
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.88,
+  "research": "The Hessian regest names the Edelknecht Wiprecht von Rosenbach as a witness supporting Count Ludwig of Isenburg-Büdingen's claim to the Ortenberg court. Wiprecht appears in the same count's circle with Sibold Löw, Wilhelm von Cleeberg and Philipp von Büches again in 1468-12-06.json and 1472-12-20.json. The 1468 record also names Johann Rucker, likely the Sandbach priest who testified about Weiprecht's rights at the ancestral Hof Rosenbach in 1470_13.json. That overlap supports Rosenbach of Breuberg. The witness seals are lost, and older Ortenberg documents about the Wiprecht whose widow Sophie appears in 1465-07-25.json concern an earlier namesake.",
   "entries": [
     {
       "source": "HStAD, X 4, 2803",

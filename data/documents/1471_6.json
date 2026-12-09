@@ -1,7 +1,11 @@
 {
   "date": "1471",
-  "label": "to review",
-  "research": "The German catalogue extract names Hans von Rosenbach, while the English field reads Rosenberg. Neither name is accompanied by an estate, office, or kinship. The abstract does not establish whether this Hans belongs to the distinct Rosenbach family; the archival images may contain further details.",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.77,
+  "research": "The Palatine copybook image reads Hanns von Rosenbach and identifies him as a Heilbronn councillor acting for the city in receiving Neckargartach. This matches the property, office, lord and date formula of the original 1455 charter in 1455-06-21.json, copied into the register catalogued under 1471. Eugen Knupfer’s Urkundenbuch der Stadt Heilbronn I, p. 629, groups this Hans with the noble Rosenbachs, including Leonhard of the Breuberg fief receipts (1465_3.json and 1466_2.json), and indexes the Adelsheim-area Rosenbergs separately. The edition links his civic appearances and corrects one Rosenberg spelling to Rosenbach (p. 471). The Breuberg family grouping supports a provisional Rosenbach attribution. The fief was the city’s, the copybook shield is unpainted, and the surviving seal images for the 1460 Böckingen and 1466 Frankenbach charters do not supply a clear heraldic comparison. Rothenburg’s repertory identifies a further seal from 1459 without depicting or describing its device. No exact kinship is established. https://archive.org/details/UrkundenbuchDerStadtHeilbronn1/page/629/mode/1up https://www.landesarchiv-bw.de/plink/?f=2-552758 https://www.landesarchiv-bw.de/plink/?f=2-2366704 https://stadt.rothenburg.de/fileadmin/Stadt_Rothenburg/Stadt/Geschichte/Stadtarchiv/12_b_Repertorium_Urkunden.pdf#page=174",
   "entries": [
     {
       "source": "Generallandesarchiv Karlsruhe 67 Nr. 1057, 752",
