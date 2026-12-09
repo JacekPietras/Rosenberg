@@ -60,6 +60,9 @@
     },
     {
       "person": "Anna von Mauer",
+      "personTitle": [
+        "zu Helmstatt"
+      ],
       "type": "parent",
       "of": "Peter von Helmstatt",
       "ofTitle": [
@@ -73,11 +76,17 @@
     },
     {
       "person": "Anna von Mauer",
+      "personTitle": [
+        "zu Helmstatt"
+      ],
       "type": "generic",
       "content": "was resident at Helmstatt."
     },
     {
       "person": "Anna von Mauer",
+      "personTitle": [
+        "zu Helmstatt"
+      ],
       "type": "generic",
       "content": "sold, together with Diether von Gemmingen, Eberhard von Neipperg and Fenge von Mauer, an annual rent to Friedrich von Michelfeld that she had inherited from Peter von Mauer."
     },
@@ -101,12 +110,6 @@
   ],
   "mention": [
     {
-      "person": "Anna von Mauer",
-      "personTitle": [
-        "zu Helmstatt"
-      ]
-    },
-    {
       "person": "Diether von Gemmingen",
       "personTitle": [
         "Ritter"
@@ -125,9 +128,6 @@
       ]
     },
     {
-      "place": "gemmingen"
-    },
-    {
       "place": "helmstatt"
     },
     {
@@ -135,9 +135,6 @@
       "personTitle": [
         "Vogt"
       ]
-    },
-    {
-      "place": "mauer"
     },
     {
       "place": "michelfeld"

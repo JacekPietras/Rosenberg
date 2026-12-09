@@ -1,6 +1,6 @@
 {
   "date": "1453-10-14",
-  "label": ["to review", "Proposed: Rosenbach"],
+  "label": "Rosenbach",
   "confidence": 0.9,
   "research": "The Hessian regest names Wiprecht von Rosenbach and excepts his former rights at Ortenberg when defining the new Amtmann’s terms. Rosenberg in the English translation obscures the surname. 1438-11-14.json explicitly places Wipert von Rosenbach in office at Ortenberg, corroborated by Hartmut Bock’s account of the Amtmann around 1441 (https://hartmut-bock.de/CE-Uebersicht/Bock.CE-Komm-0704.pdf#page=43). 1433-07-12.json links the uncommon name to a purchase at Bleichenbach, and 1455-11-19.json links it to both Bleichenbach and Ortenberg in a charter of Walter von Eppstein, lord of Breuberg. The 1445 fief acknowledgment in 1445_10.json jointly names Conrad and Weiprecht von Rosenbach as holders of the ancestral Rosenbach farm and other Breuberg land (https://www.landesarchiv-bw.de/plink/?f=7-24574). The office, repeated local holdings and ancestral fief support Rosenbach, though the regest itself gives no patronymic to distinguish generations.",
   "entries": [
@@ -13,7 +13,10 @@
   ],
   "mention": [
     {
-      "place": "cronberg"
+      "person": "Frank von Cronberg",
+      "personTitle": [
+        "der Ältere"
+      ]
     },
     {
       "person": "Wiprecht von Rosenberg"

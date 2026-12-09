@@ -1,6 +1,9 @@
 {
   "date": "1504",
-  "label": ["to review", "Proposed: Franken"],
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
   "confidence": 0.99,
   "research": "The archival dossier abstract (Staatsarchiv Wertheim G-Rep. 49 Nr. 150; https://www.landesarchiv-bw.de/plink/?f=7-7666) explicitly documents the 1501–1504 feud between Graf Asmus von Wertheim and Jörg von Rosenberg, including correspondence with Counts Ludwig and Michael II von Wertheim, the Teutonic Order master at Mergentheim, Archbishop Berthold of Mainz (1501), Johann Engelhardt of the Würzburg Landgericht (1501), Maximilian's 1504 Reichsacht mandate against Jörg von Rosenberg, and letters of other Rosenbergs (1501–1503). Although this abstract does not state Jörg's seat or knightly title, the identical feud and participants are directly documented across sibling project records—including 1501_1.json, 1501_8.json ('Ritter Jörg von Rosenberg'), 1502_5.json (Graf Asmus's Feindbrief to the pastor of Uiffingen, a Franconian Rosenberg Schüpfergrund village), 1502_6.json, 1502-05-19.json, 1504_5.json, and 1504-10-22_1.json—and by data/books/bauer_1872.json, which identifies him as Georg von Rosenberg zu Boxberg, Ritter (husband of Osanna von Eicholzheim) in feud with Count Asmus von Wertheim (compare also 1501-01-20.json and Staatsarchiv Wertheim G-Rep. 102 Nr. 4997, https://www.landesarchiv-bw.de/plink/?f=7-294618). The 1504 item in this record is Maximilian’s mandate for the imperial ban. A separate regest dated 22 October 1504 (1504-10-22_1.json, HStAD X 4, 4061, https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=4904683) names Asmus as the count charged with enforcing that same ban against Georg. That match and Bauer’s identification of Asmus’s opponent as the knight of Boxberg support Franken.",
   "entries": [
