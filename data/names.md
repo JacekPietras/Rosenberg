@@ -212,7 +212,7 @@ Sabina
 Selind, Selande, Selant, Selena, Selende, Selene, Selinde, Sieglind, Sieglinde, Siglind, Siglinde
 Septia
 Sibylla, Sibyl
-Sophia
+Sophia, Sofia, Sophie
 Susanna, Susanne
 Ursula, Urssel
 Uta, Utha
