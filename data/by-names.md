@@ -17,8 +17,9 @@ Pahl, Pfahl, Pfal, Phal
 Hund, Hundt
 Winther, Winter
 Seman
+Langmantel, Langmantlin, Langmantelin
 Pilgrim, Pilgerim, Bilgeryn, Bilgerin, Pilgerin
-Marschalk, Marschalken, Marschalkin, Marſchalk, Marschalch, Marschall, Marschalkein
+Marschalk, Marschalken, Marschalkin, Marſchalk, Marschalch, Marschall, Marschalkein, Marschalkinn
 Rüd, Rude, Rüdt, Rüde, Ruedt
 Truchsess, truchsessen, Truchseß, Truchſeß, Truchsesen, Truchſeſſen, Truchssess, Truchsezz, Truchsezzen, Truchsessein
 Landschad, Landschade, Landschaden, Lantschad, Lantschade, Landschadt, Landtschad, Landtschadt, Landschadin, Landſchadin
