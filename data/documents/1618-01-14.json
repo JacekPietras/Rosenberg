@@ -1,7 +1,11 @@
 {
   "date": "1618-01-14",
-  "label": "to review",
-  "research": "The archive describes a recommendation by Georg Sigmund von Rosenberg to Rothenburg, but supplies no seat, relatives or particular parish. Georg Sigmund zu Haltenbergstetten is a contemporary candidate (1614_1.json), but a matching name and contact with Rothenburg alone do not prove identity. The letter’s signature or patronage information should be checked.",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.96,
+  "research": "The Rothenburg consistorial abstract identifies Georg Sigmund von Rosenberg as the author of a recommendation for Georg Sigmund Glaitter. The same full name occurs in a 1603 agreement with the city (1603_5.json), and Neumaier independently associates the Franconian Georg Sigmund zu Haltenbergstetten with Rothenburg’s Latin school and with his family’s rights in parish appointments (https://regionalia.blb-karlsruhe.de/files/21097/BLB_Neumaier_Kirchenherrschaft_Rosenberg.pdf#page=4). The 1582 fief charter in 1582_2.json explicitly places him among the Franconian Haltenbergstetten brothers. His documented personal and official contacts with this city and involvement in parish appointments support the attribution. The abstract gives neither the intended parish nor a seat for the author. The Weikersheim correspondence in 1606_4.json explicitly names Georg Sigmund zu Haltenbergstetten in negotiations with Rothenburg over Münster and Lichtel (https://www.landesarchiv-bw.de/plink/?f=3-206710). This supplies a direct seat-bearing connection to the letter’s recipient. The full catalogue of the 1618 letter provides no parish. The same Rothenburg volume contains a list of city and rural pastors up to 1629 on fols. 234–235 (https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++90c2ecb3-5a10-4d45-bfab-50d47735eeaa), a source for checking Glaitter’s eventual appointment alongside Dannheimer’s published clergy register (https://www.irg.uzh.ch/de/publikationen/weitere-publikationen/pfarrerb%C3%BCcher/deutschland.html).",
   "entries": [
     {
       "source": "StAN, Reichsstadt Rothenburg, Akten und Bände (Konsistorialakten) - Systematisches Repertorium 2084/fol. 232",

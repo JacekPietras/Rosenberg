@@ -1,7 +1,8 @@
 {
   "date": "1544-1546",
-  "label": "to review",
-  "research": "The archival inventory lists an Albrecht von Rosenberg defence letter within papers on imperial levies, but gives no subject, seat, relationship, or specific date for the letter. The 1544–45 Paumgartner incident described in 1544_12.json is a possible lead for a defence by Albrecht zu Boxberg, but nothing in this brief description establishes that connection or excludes a namesake. The letter itself is needed.",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.94,
+  "research": "The Bamberg archival inventory lists an Albrecht von Rosenberg defence letter with papers on the Worms Diet and the complaint by Bamberg, Freising, Passau, Regensburg and Salzburg about the double Turkish levy. The parallel Ludwigsburg dossier B 189 II Bü 58 records the same five prelates' fiscal complaint alongside the disputes of Albrecht von Rosenberg (1519–1572) with Nuremberg and other Swabian League estates, including the seizure of his goods and the detention of Baumgartner (https://www.landesarchiv-bw.de/plink/?f=2-2356017). The Hohenlohe file in 1544_12.json explicitly identifies Baumgartner's captor as Albrecht zu Boxberg. This unusually close archival context strongly supports Franken. The Bamberg inventory leaves the particular defence letter's date and subject unspecified.",
   "entries": [
     {
       "source": "StABa, Hochstift Bamberg, Archiv 185",

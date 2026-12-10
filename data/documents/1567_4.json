@@ -1,7 +1,11 @@
 {
   "date": "1567",
-  "label": "to review",
-  "research": "The archive abstract identifies Albrecht von Rosenberg in correspondence between Duke Christoph of Württemberg and Count Palatine Wolfgang about a requested recommendation, but does not state its subject or Albrecht’s seat. A LEO-BW catalogue identifies their earlier intercession for the Franconian Albrecht in another matter (https://www.leo-bw.de/en-GB/detail/-/Detail/details/DOKUMENT/labw_findmittel_06/labw-1-1409758/), but this does not establish that the 1567 request concerns the same man. The letter itself may clarify its purpose.",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.99,
+  "research": "The original letter (HStAS A 71 Bü 1031, fols. 57r–57v and 60r, https://www.landesarchiv-bw.de/plink/?f=1-1412034) is dated 20 September 1567. Wolfgang refers to Albrecht von Rosenberg’s release, prior intercession at the Augsburg Reichstag and a request to intercede with the emperor. The docket records receipt on 24 September. The original distinguishes that request from its French recruiting discussion. Reichshofrat case no. 4543 identifies the imprisoned Albrecht, names the envoys of both Wolfgang and Christoph in a joint petition to the emperor (K. 146, fols. 688r–691v), and records the emperor’s 24 July 1568 answer to requests for Albrecht’s release (K. 146, fols. 216r–217r, https://www.esv.info/download/media/9783503188338/978-3-503-18833-8_RHR-I-Alte-Prager-Akten-Band-5.pdf#page=32). LEO-BW also indexes the Stuttgart letter under the Franconian Albrecht, GND 132268914 (https://www.leo-bw.de/detail/-/Detail/details/PERSON/wlbblb_personen/132268914/Rosenberg%2BAlbrecht%3B%2Bvon). The Tübingen item dated 25 September 1567 is a related lead in Christoph’s correspondence, Mh 485, ff. 508r–508v (https://opendigi.ub.uni-tuebingen.de/opendigi/Mh485).",
   "entries": [
     {
       "source": "Hauptstaatsarchiv Stuttgart A 71 Bü 1031",

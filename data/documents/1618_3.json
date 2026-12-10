@@ -1,7 +1,11 @@
 {
   "date": "1618",
-  "label": "to review",
-  "research": "The Hohenlohe file names a Graf Sigmund von Rosenberg and describes neighboring disputes with the Rosenberg and Hatzfeld lordships. Georg Sigmund zu Haltenbergstetten in 1614_1.json is a possible candidate, but this abstract gives neither his full name nor a specific disputed estate, and styles the man Graf. The correspondence is needed to resolve the name and identity.",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.98,
+  "research": "The Neuenstein abstract describes disputes between Hohenlohe-Weikersheim and the Rosenberg and Hatzfeld lordships, including a 1618 opinion on the neighboring disputes between Count Georg Friedrich and a Sigmund von Rosenberg styled Graf. The overlapping Hohenlohe file 1613_6.json explicitly names Georg Sigmund in efforts to settle neighboring disputes and connects them with the Haltenbergstetten administration. The 1614 petitions (1614_1.json) explicitly identify Georg Sigmund zu Haltenbergstetten, and the 1618 fief (1618-10-26_1.json) documents his shared Neubronn and Oberndorf interests. The local parties and disputes support Franken. The title Graf in the abstract differs from his documented style. The Neuenstein finding aid places the opinion in the Weikersheim relations series alongside the 1606 correspondence with Georg Sigmund zu Haltenbergstetten (1606_4.json, https://www.landesarchiv-bw.de/plink/?f=3-206710). A separate charter uses the short form Sigmund von Rosenberg zu Haltenbergstetten (1606-01-07.json). In 1600_8.json Georg Sigmund and Count Georg Friedrich are explicitly counterparties in another local dispute, and 1613_6.json names Georg Sigmund in negotiations for a settlement of neighbouring disputes. This makes the Haltenbergstetten lord the probable individual as well as establishing the family. The full catalogue repeats Graf (https://www2.landesarchiv-bw.de/ofs21/olf/struktur.php?bestand=54399&sprungId=12330787&letztesLimit=suchen), but the opinion itself would be needed to determine where the title entered the record.",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein We 5 Bü 1691",

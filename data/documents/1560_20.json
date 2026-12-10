@@ -1,7 +1,11 @@
 {
   "date": "1560",
-  "label": "to review",
-  "research": "The archival inventory concerns records of the Schüpfergrund, including Hans von Rosenberg’s 1543 case over the Kupprichhausen chapel, a 1560 report to Albrecht von Rosenberg, and the Rosenberg hereditary property at Unterschüpf. The contemporary estate complex is documented as Franconian in data/books/ai_2026.json; 1561-02-27.json records Albrecht zu Boxberg acquiring rights at Kupprichhausen. The collection includes later separate Hatzfeld matters; no claim is made that each item concerns a Rosenberg personally.",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.99,
+  "research": "The catalogue identifies this item as the 1560 report from the community of Kupprichhausen to Albrecht von Rosenberg, preserved in copy in a larger Schüpfergrund volume. The 1543 report in 1543_4.json names Albrecht as one of the holders of interests in Kupprichhausen and the surrounding villages. The 1561 deed in 1561-02-27.json names Ritter Albrecht von Rosenberg zu Boxberg and includes Kupprichhausen in his purchase from Eberhard Rüdt von Collenberg. These records directly connect the report’s recipient and locality to the Franconian Boxberg–Schüpf house. Other material in the volume, including later Hatzfeld affairs, does not bear on this item’s attribution.",
   "entries": [
     {
       "source": "StAWü, Mainzer Regierungsarchiv Ritterschaft 572/2117",

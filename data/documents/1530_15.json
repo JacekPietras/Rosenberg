@@ -1,7 +1,11 @@
 {
   "date": "1530",
-  "label": "to review",
-  "research": "The archival description identifies Zaisolf von Rosenberg as petitioner for the 1530 and 1559 confirmations of Niederstetten’s town privilege. The collection concerns the town’s owners; research on the Rosenberg Niederstetten line places it with their Boxberg relatives (https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/26673/file/BLB_Cramer_Die_ersten_ev._Pfarrer.pdf). The 1340 date refers to the earlier privilege, while the named petitions are later; the family attribution concerns the collection as described.",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.99,
+  "research": "The archival abstract says Emperor Charles V confirmed Niederstetten’s town-law privilege at Zaisolf von Rosenberg’s request in 1530. The Austrian State Archives independently catalogues a confirmation of Emperor Louis’s privilege for Zeisolf dated 16 August 1530 (https://archivinformationsystem.at/archivplansuche.aspx?ID=7184919). Lorenz Fries records Zaisolf’s investiture with Haltenbergstetten in 1520 (https://www.historisches-unterfranken.uni-wuerzburg.de/fries/fries-results.php?jahr_anfang=&jahr_ende=&max_eintraege=10&name=394&sache=&stadt=), and 1509-03-19_2.json and 1515_2.json explicitly style him zu Niederstetten. Cramer places the Niederstetten line among the Rosenberg relatives of Boxberg-Schüpf (https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/26673/file/BLB_Cramer_Die_ersten_ev._Pfarrer.pdf#page=61). Zaisolf’s tenure at this estate and the earlier attestations support Franken. The 1340 date belongs to the underlying privilege. The 1559 confirmation in the same bundle, excerpted in 1559_3.json, has a petitioner of the same name from a later generation and is separate from the 1530 request.",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein Ni 5 Bü 297",

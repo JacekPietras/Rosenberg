@@ -1,7 +1,11 @@
 {
   "date": "1823",
-  "label": "to review",
-  "research": "The Sulzbach court archive abstract names Übelacker Konrad of Rosenberg, a soldier missing in the Russian campaign of 1812. The archive orders surnames first; Übelacker is the surname and Rosenberg is his place, despite the generated mention Konrad von Rosenberg. 1821_1.json concerns Konrad von Rosenberg of Waldmannshofen in 1565, a different chronology. No family connection or its absence is established by the missing-person abstract; inspect the soldier’s file.",
+  "label": [
+    "to review",
+    "Proposed: delete"
+  ],
+  "confidence": 0.99,
+  "research": "The Sulzbach court abstract concerns the declaration of presumed death of Konrad Übelacker of Rosenberg after he went missing as a soldier in the 1812 Russian campaign. The catalogue uses surname-first order, also seen in the same court series in 1818_3.json. Rosenberg identifies the soldier's residence. The generated Konrad von Rosenberg mention also retrieves 1821_1.json, which actually quotes a 1565 estate register for the Franken Konrad at Waldmannshofen. The full name, date and subject establish a local missing-person proceeding with no Rosenberg family affairs described.",
   "entries": [
     {
       "source": "StAAm, Landgericht ä.O. Sulzbach Justizakten 707",

@@ -1,7 +1,11 @@
 {
   "date": "1567-04-14",
-  "label": "to review",
-  "research": "The archive describes a marriage contract between Heinrich von Fleckenstein and Margareta von Rosenburg (the English entry says Rosenberg), without naming her parents or seat. 1578_2.json names a Heinrich von Fleckenstein and Hans Christoph von Rosenberg together as guardians, while genealogical leads suggest that a Margarethe married Heinrich and was daughter of Balthasar and Attala von Ingelheim (https://gw.geneanet.org/frebault?lang=fi&m=P&v=margareta). Neither the guardianship nor the unsourced genealogy proves this contract’s bride and parentage; review the original for names of relatives.",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.98,
+  "research": "The Freiburg catalogue describes the surviving item as a copy of the 14 April 1567 marriage contract between Heinrich von Fleckenstein and Margareta von Rosenburg. Biedermann, table CCCCVII, places the couple in the Franconian Rosenberg genealogy and names Anna, wife of Georg von Woellwarth, as their daughter (data/books/bidermann_1751.json, https://www.digitale-sammlungen.de/en/details/bsb10328048). Anna’s Essingen epitaph shows Fleckenstein, Franconian Rosenberg, Kämmerer von Worms called Dalberg and Cranz von Geispitzheim in her ancestry. In the arrangement of the shields, the Rosenberg and Cranz arms represent Anna’s maternal grandparents (Gokenbach, Krannich and Leidenberger, Die Epitaphe der Freiherren von Woellwarth, pp. 63–64, https://www.academia.edu/44508510/Die_Epitaphe_der_Freiherren_von_Woellwarth_eingeleitet_herausgegeben_und_kommentiert_von_Gabi_und_Wolfgang_Gokenbach_Torsten_Krannich_und_Siegfried_Leidenberger). The 1561 charter in 1561-08-25.json explicitly identifies Anna Krantz von Geispitzheim as Balthasar von Rosenberg’s widow. The 1588 Gerolsheim charter in 1588-11-17.json explicitly says his first wife Attala von Ingelheim died without descendants (https://www.landesarchiv-bw.de/plink/?f=6-3109560). This evidence strongly favors Balthasar and Anna Krantz as Margareta’s parents and rules out Attala. 1578_2.json connects Heinrich and Hans Christoph, a documented son of Balthasar, as co-guardians of Rudolf von Zeiskam’s children. The suggested parentage is inferred from the heraldry and charters, since the marriage abstract itself names neither parent.",
   "entries": [
     {
       "source": "Staatsarchiv Freiburg T 101/1 Nr. 1727",

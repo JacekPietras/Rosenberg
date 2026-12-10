@@ -1,7 +1,8 @@
 {
   "date": "1556",
-  "label": "to review",
-  "research": "The archival title records hunting incursions by knight Zaisolf von Rosenberg into a Hohenlohe preserve, without specifying the place or parties beyond Hohenlohe. 1558-07-21_2.json describes a hunting settlement between Hohenlohe-Neuenstein and Zaisolf zu Haltenbergstetten at Eichholz and Lindach; this is a substantial Franconian lead, but the brief title does not establish that the letters refer to the same preserve or particular dispute. A fuller description or letters would resolve identity.",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.95,
+  "research": "The archive describes incursions by Ritter Zaisolf von Rosenberg into Hohenlohe hunting grounds in 1556–1576 and files them under the Rosenberg disputes in Oe 1 (https://www.landesarchiv-bw.de/plink/?f=3-284535). The 1556 treaty in 1556-05-11.json names Zeisolf as a sealer and regulates Hohenlohe and Rosenberg hunting at Lindach and Eichholz. The 1558 settlement in 1558-07-21_2.json names Zaisolf of Haltenbergstetten in a dispute over hunting in those same woods. These contemporary records support the Franconian family attribution even though the archive title leaves the sites and individual incidents in this file unspecified.",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein Oe 1 Bü 8810",

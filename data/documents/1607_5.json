@@ -1,7 +1,11 @@
 {
   "date": "1607",
-  "label": "to review",
-  "research": "The abstract names Conrad von Rosenberg der Jüngere writing to Würzburg councillor Conrad Diener, but supplies no seat or family relationship. The catalogue places the letter in a dispute concerning redemption of seven villages (https://www.leo-bw.de/fr/detail/-/Detail/details/DOKUMENT/labw_findmittel_04/labw-3-193241/Schreiben%20des%20Conrad%20von%20Rosenberg%20dJ%20an%20Conrad%20Diener%20w%C3%BCrzburgischer%20Rat), a lead requiring examination of the letter and named villages before identifying the family.",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.96,
+  "research": "The abstracts name Conrad von Rosenberg der Jüngere writing to Würzburg councillor Conrad Diener. The full finding aid files the letter under Hohenlohe's dispute with Würzburg and the Rosenbergs over redemption of the seven villages (https://www.leo-bw.de/fr/detail/-/Detail/details/DOKUMENT/labw_findmittel_04/labw-3-193241/Schreiben%20des%20Conrad%20von%20Rosenberg%20dJ%20an%20Conrad%20Diener%20w%C3%BCrzburgischer%20Rat). The Reichskammergericht inventory traces five of the seven villages to Konrad von Rosenberg's purchase from Konrad von Weinsberg in 1443 (https://www.gda.bayern.de/fileadmin/user_upload/PDFs_fuer_Publikationen/Archivinventare/11-H-Bd1-RKG-Druck.pdf#page=551, 1443_8.json and 1578_11.json). This specific litigation establishes the Franconian family context. The same style Conrad der Jüngere appears with the Gnötzheim seat in 1580_4.json, but the present abstracts leave his seat and the date of the underlying letter unstated.",
   "entries": [
     {
       "source": [

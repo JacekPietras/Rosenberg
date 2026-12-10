@@ -1,7 +1,11 @@
 {
   "date": "1529-10-12",
-  "label": "to review",
-  "research": "The original German archival description identifies the seal owner as Conradt von Rosenbach, while the English and mention field say Rosenberg. The sale concerns the Ortenberg cellarer and names no other Rosenberg. Ortenberg had an earlier official Wiprecht von Rosenbach (https://de.wikipedia.org/wiki/Stammliste_der_Eisenberger), but that is not proof of this Conradt’s family. The Breuberg/Franconian Rosenbach house is a possible match, but neither kinship nor a specific family seat is given; the name conflict requires checking the seal or original record. No proposal.",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.91,
+  "research": "The German catalogue calls the seal owner Junker Conradt von Rosenbach, while the English and mention field read Rosenberg. 1528-12-09.json independently names the same Junker as sealer for the Ortenberg cellarer Dietz Reutter and his wife Anna in another meadow transaction involving Conradt Eschbach. Hartmut Bock reports a Conrad Rosenbach as a landholder adjoining Henne Eisenberger, Amtmann at Ortenberg, in nearby Ranstadt in 1512 (https://hartmut-bock.de/CE-Uebersicht/Bock.CE-Komm-0704.pdf#page=49). The historical lexicon identifies Conrad, who died in 1558, as the son and heir of Wiprecht in the noble Rosenbach family and associates Wiprecht with the Ortenberg office (https://www.e-rara.ch/download/pdf/15870243.pdf#page=73). Bock treats the late-fifteenth-century Ortenberg office attribution as uncertain (https://hartmut-bock.de/CE-Uebersicht/Bock.CE-Komm-0704.pdf#page=71). The repeated designation Junker von Rosenbach, the same parties and the contemporary local landholder strongly support the Breuberg Rosenbach house over Franken or a merely locative surname. The abstract gives no heraldic description or family seat.",
   "entries": [
     {
       "source": "HStAM, Urk. 58, 345",

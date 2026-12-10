@@ -1,7 +1,11 @@
 {
   "date": "1531-06-06",
-  "label": "to review",
-  "research": "The archival abstract names witness Konrad (v.) Rosenbach in a Nidda water dispute at Wickstadt and Florstadt; the English rendering says Rosenberg, but the German catalogue specifies Rosenbach. The range tool uses that English form and returns many unrelated Konrads. The Rosenbach family held Stammheim in Florstadt in a later period (data/books/ai_2026.json), but later ownership and the surname alone do not identify this 1531 witness as a family member rather than another bearer or a person named for a place. A fuller charter or contemporary identification is needed.",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.82,
+  "research": "The German abstract names the witness Konrad (v.) Rosenbach in the Nidda water dispute at Wickstadt and Florstadt. The English and mention field read Rosenberg. 1528-12-09.json and 1529-10-12.json call a nearby contemporary sealer Junker Conradt von Rosenbach, and Hartmut Bock documents Conrad Rosenbach holding land beside the Ortenberg Amtmann’s property in nearby Ranstadt in 1512 (https://hartmut-bock.de/CE-Uebersicht/Bock.CE-Komm-0704.pdf#page=49). The historical lexicon places a Conrad in the Breuberg Rosenbach family in this generation (https://www.e-rara.ch/download/pdf/15870243.pdf#page=73). The later account of his son Wiprecht identifies Konrad with Lindheim and Agnes von Buches zu Staden (https://de.wikipedia.org/wiki/Wiprecht_von_Rosenbach). Philipp von Büches and the Staden officials in the abstract add local context, with no stated kinship. These contemporary Wetterau links support Rosenbach more strongly than the family’s later holding in Stammheim alone. The parenthesized von and lack of title or seal for this witness leave room for a local namesake.",
   "entries": [
     {
       "source": "HStAD, B 9, 2612",

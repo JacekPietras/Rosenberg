@@ -1,7 +1,8 @@
 {
   "date": "1564-06-05",
-  "label": "to review",
-  "research": "The Wertheim archival summary identifies Ritter Albrecht von Rosenberg as one of three mediators in the Fulda–Wertheim agreement over Holzkirchen rights. Albrecht of Schüpf and Boxberg is a contemporary candidate, but this agreement names no seat, office, kin or transaction connecting its mediator to that man. The shared name and regional setting are insufficient; the original or another identification of the mediators is needed.",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.97,
+  "research": "The original Holzkirchen charter opens with Albrecht von Rosenberg, Ritter, Philipp von Thüngen, Amtmann at Homburg on the Wern, and Philipp Soldan Voit von Rieneck zu Urspringen (first page, https://www.landesarchiv-bw.de/plink/?f=7-157096). The title zu Urspringen belongs to Voit, who witnessed and sealed the Rosenberg family’s 1561 consent to Albrecht’s cession of Boxberg under that same designation (1561-08-25.json). Philipp von Thüngen and Albrecht also appear together in the Franconian knightly circle around Wilhelm von Grumbach (https://www.e-periodica.ch/cntmng?pid=bzg-002%3A1979%3A79%3A%3A447#page=10). 1562_7.json places Albrecht in the preceding Holzkirchen correspondence, and the Bavarian Imperial Chamber Court inventory lists a 1564 Fulda–Stolberg agreement concerning the same provostry (https://www.gda.bayern.de/fileadmin/user_upload/PDFs_fuer_Publikationen/Archivinventare/15-L-RKG-Druck.pdf#page=529). The two independently attested associations support Franken. The charter is dated at Tauberbischofsheim on 5 June 1564 and refers back to negotiations at Lohr in 1561.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 17 Lade XXVII Nr. 29",

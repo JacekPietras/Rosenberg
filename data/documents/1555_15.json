@@ -1,7 +1,8 @@
 {
   "date": "1555",
-  "label": "to review",
-  "research": "The catalogue title records a treaty and settlement with Albrecht von Rosenberg but says the archival item is absent. Neither opposing party, subject nor estate is identified. The 1555 Boxberg settlement in 1555-06-14_2.json is a possible lead; the short title and similar nearby Nuremberg records do not establish the identification without a fuller description or another copy.",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.9,
+  "research": "The catalogue records a 1555 treaty and settlement with Albrecht von Rosenberg and marks the archival item absent (https://www.gda.bayern.de/gvl/document/e0cc2049-fdd9-4466-a448-14581239b5d6). It belongs to A 132 – Bundesakten and repeats the date and title of 132/23 and the 1555 entry at 132/26 (1555_14.json). The same group contains Albrecht's release to the former Swabian League at 132/24 and the acknowledgement of Windsheim's payment at 132/22 (1555_17.json and 1555_12.json). The dated Boxberg settlement and Nürnberg receipt in 1555-06-14_2.json and 1555-09-25_2.json support the inference that this catalogue entry concerns Franken. The missing item prevents comparison with the extant descriptions or confirmation of the precise text.",
   "entries": [
     {
       "source": "StAN, Reichsstadt Nürnberg, Ratskanzlei, A-Laden, Akten 132/29",

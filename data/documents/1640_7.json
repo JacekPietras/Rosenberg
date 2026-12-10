@@ -1,7 +1,8 @@
 {
   "date": "1640",
-  "label": "to review",
-  "research": "The abstract calls the 1641 Königstein Oberamtmann Johann Conrad von Rosenbach. 1639_5.json names Johann Dietrich in the same office, and Germania Sacra (https://personendatenbank.germania-sacra.de/index/gsn/068-01183-001) confirms Dietrich’s tenure, suggesting but not proving an indexing error. The name discrepancy requires checking the underlying letter or another specific identification before attributing the addressee.",
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.99,
+  "research": "The Kalbach file's abstract gives Johann Conrad von Rosenbach as the Königstein Oberamtmann in Schauenburg's 1641 rent complaint. Image 0008 of that complaint addresses Johann Dietrich von Rosenbach as Electoral Mainz privy councillor and Oberamtmann of Königstein (https://digitalisate-he.arcinsys.de/hhstaw/128--2/3180/hhstaw_128--2_nr_3180_0008.jpg). Image 0007 carries a separate address panel with Johann Conrad and the same office, so both forenames occur within the file. The inventory on image 0003 also names Johann Dietrich as Oberamtmann in the Kalbach correspondence. 1639_5.json gives Johann Dietrich the same office in another Kalbach dispute, and Germania Sacra confirms the office (https://personendatenbank.germania-sacra.de/index/gsn/068-01183-001). The original 1641 address supports the Breuberg Rosenbach classification with high confidence. The original on frame 0008 is dated 15 April 1641. The Johann Conrad address panel on frame 0007 bears a separate 22 July 1640 docket (https://digitalisate-he.arcinsys.de/hhstaw/128--2/3180/hhstaw_128--2_nr_3180_0007.jpg). The dates distinguish the two items and explain how the abstract could attach the 1640 forename to the 1641 letter. The Mainz municipal archive also explicitly distinguishes the Königstein Oberamtmann Johann Diether from his nephew Johann Konrad, a Würzburg cantor, in the regest of 18 June 1681 (https://faust.mainz.de/hzeig.FAU?dm=1&ind=3&sid=247C58741&zeig=Mainz+%3CSankt+Martinsburg%3E). The reason the 1640 panel names Conrad remains unknown.",
   "entries": [
     {
       "source": "HHStAW, 128/2, 3180",

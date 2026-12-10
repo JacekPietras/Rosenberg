@@ -1,7 +1,11 @@
 {
   "date": "1660-05-04",
-  "label": "to review",
-  "research": "The 1660 abstract assigns part of Adam Hector von Rosenbach’s 1599 claim against Margrave Georg Friedrich of Baden. The Hiltelingen castle was acquired by a namesake Adam Hektor under Baden in 1597 (https://www.weil-am-rhein.de/site/weil-am-rhein-2020/get/params_E1372061680/2550439/Findbuch%20Haltingen_komplett.pdf). The unusual name and Baden context suggest a connection but do not identify the specific 1599 claim or prove identity; the debt instrument or linked estate is needed.",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.98,
+  "research": "The German Karlsruhe abstract records the cession of 1,000 florins of Adam Hector von Rosenbach's 4,000-florin claim of 1599 against Margrave Georg Friedrich of Baden. The 1661 settlement with the lordship of Rötteln repeats the amount, year, creditor, debtor and Türck's share (https://www.landesarchiv-bw.de/plink/?f=4-1326909). A separate 1,200-florin loan in 1597 names the same two men and identifies Rötteln among its securities (1597-10-27.json). The Rheinfelden abstract 1663-09-22.json likewise names Adam Hektor of Hiltlingen in connection with rents in the lordship of Rötteln. The Haltingen finding aid links that seat to Adam Hektor and later Rosenbach holders (https://www.weil-am-rhein.de/site/weil-am-rhein-2020/get/params_E1372061680/2550439/Findbuch%20Haltingen_komplett.pdf), and the Berstadt fief in 1634-02-27_2.json places Adam Hector in Johann Dieterich's family. The rare full name and repeated dealings with the same margrave and lordship strongly support the Breuberg house. The 1597 loan and 1599 claim have different dates and amounts.",
   "entries": [
     {
       "source": "Generallandesarchiv Karlsruhe 36 Nr. 1533 Verweisung 2",

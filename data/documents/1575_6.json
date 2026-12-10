@@ -1,7 +1,11 @@
 {
   "date": "1575",
-  "label": "to review",
-  "research": "The archival description identifies Dietz von Rosenbach’s lands in the Gonzenheim boundary district but gives no family seat or kin. Dietrich of Stammheim (1560-11-27.json) is a possible contemporary, yet surname and nearby regional context do not establish that he owned these specific lands. The boundary description or property history needs examination.",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.84,
+  "research": "The boundary regest identifies Dietz von Rosenbach’s property and the Mainz Carthusians in the same Gonzenheim district. 1576_9.json and 1576_10.json name Diez defending rights and fiefs there alongside the same institution, establishing a common property context. The Gonzenheim historical account connects the Carthusian estate with the Brendel and Bellersheim families. Dietrich of Stammheim’s 1560 marriage contract names Burggraf Johann Brendel von Homburg and Hartmann von Bellersheim as co-sealers, and 1569-05-18.json places Dietz with the Brendel of Homburg family again. The cluster favors the Breuberg–Stammheim Rosenbach house. The chain of title to Dietz’s specific parcels remains unverified. https://vereinsring-gonzenheim.de/historie/Geschichte_Gonzenheims.pdf#page=2 The Hessian Historical Gazetteer independently confirms that the Gonzenheim Kartäuserhof passed from the Brendel of Homburg to the Mainz Carthusians. The surviving boundary abstract places Dietz’s lands alongside the Carthusian lands. It leaves their individual parcels and prior grants open. https://lagis.hessen.de/de/orte/historisches-ortslexikon/alle-eintraege/11517",
   "entries": [
     {
       "source": "HHStAW, 310, Gonzenheim 2 Band 1 (in)",

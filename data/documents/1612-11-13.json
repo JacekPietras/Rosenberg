@@ -1,7 +1,11 @@
 {
   "date": "1612-11-13",
-  "label": "to review",
-  "research": "The Rottweil court abstract names Jörg Sigmund von Rosenberg in litigation concerning Veit Ulrich von Masbach’s guarantee for Grumbach. The contemporary Georg Sigmund zu Haltenbergstetten is plausible, but the abstract gives no seat or clear family relationship; names and regional litigation alone cannot exclude another bearer. Check the preceding charter no. 1428 or full case for identification.",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.98,
+  "research": "The Rottweil archival abstract names Jörg Sigmund von Rosenberg in proceedings against Veit Ulrich von Masbach as a Grumbach guarantor. The earlier Reichskammergericht file 1601_7.json (BayHStA 3954, https://www.gda.bayern.de/mam/typo3/user_upload/PDFs_fuer_Publikationen/Archivinventare/50-04-b-teil3-rkg-inventar-online-druckfassung.pdf#page=88) places Georg Sigmund zu Haltenbergstetten, his brother Albrecht Christoph, and Veit Ulrich von Maßbach zu Madenhausen in the litigation over the debts of Konrad and Wilhelm von Grumbach. The same Rosenberg name, opposing party and Grumbach surety context identify the Haltenbergstetten lord much more strongly than geography alone. The earlier file concerns separate proceedings. The 1582 fief charter in 1582_2.json independently ties Georg Sigmund and his seat to the Franconian family. The full catalogue for the preceding charter, Urkunden 1428 (https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++30d4eee4-0d95-4430-97fa-6b3237c98a0b), names Johann Felix zu Spaur und Valör as acting governor and concerns a separate Rotenhan ban. Urkunden 1429 refers back to it for the officer and execution note. The identification of Jörg Sigmund rests on the separate Grumbach litigation.",
   "entries": [
     {
       "source": "StAWü, Urkunden (HV) Urkunden 1429",

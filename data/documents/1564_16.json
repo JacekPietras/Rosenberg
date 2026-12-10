@@ -1,7 +1,8 @@
 {
   "date": "1564",
-  "label": "to review",
-  "research": "The Würzburg chancery inventory identifies Ritter Albrecht von Rosenberg requesting Duke Johann Friedrich the Middle of Saxony to intercede with the bishop for personal protection. Albrecht of Boxberg participated in the Grumbach affair, but this summary does not name Grumbach, the dispute or a family seat. The name and political setting alone do not prove this petition belongs to him; inspect the petition or fuller finding aid.",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.96,
+  "research": "The Würzburg chancery inventory names Ritter Albrecht von Rosenberg as the man seeking Duke Johann Friedrich the Middle’s intercession with the bishop for personal protection. 1564_2.json records Albrecht arriving at the same duke’s court at Gotha in 1564, during the Grumbach affair. The Thuringian archive also lists Grumbach’s 1563 report to Albrecht about talks with Bishop Friedrich of Würzburg’s councillors (https://www.archive-in-thueringen.de/en/findbuch/view/bestand/23474/vorwort/1/systematik/53079). Together these links to the specific duke and bishop strongly identify the Franconian Albrecht. The catalogued petition leaves the occasion for his request unstated.",
   "entries": [
     {
       "source": "StAWü, G-Akten 14059",

@@ -1,7 +1,11 @@
 {
   "date": "1567",
-  "label": "to review",
-  "research": "The archive calls Diez von Rosenbach a cavalry captain whose 1567–1568 French campaign rolls survive, but gives no family, seat or associates. 1560-11-27.json names Dietrich von Rosenbach at Stammheim with wife Walpurga von Karsbach; 1566_9.json also identifies a Diez procuring horses for Nassau. These are leads, but the matching name and military activity do not establish either identity. Inspect the muster rolls or a service biography before proposing a family.",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.92,
+  "research": "The Hanau catalogue names cavalry captain Diez von Rosenbach in the 1567–1568 French campaign rolls and accounts and lists only the original (https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=4923734). In a September 1566 letter to John of Nassau, Louis names Rosenbach alongside Adam Weisen and Meysenbuck as cavalry captains and describes discussing their engagement with the Prince of Orange (https://www.dbnl.org/tekst/groe009arch02_01/groe009arch02_01_0092.php). The contemporary recruiting records 1566-09_1.json and 1566-09_2.json give that captain’s forename as Dietz. Adam Wais von Fauerbach was an adviser and co-sealer of Dietrich’s marriage to Walpurga von Karsbach at Stammheim in 1560-11-27.json. The Stammheim portal names Diez Rosenbach and Walburga together (https://denkxweb.denkmalpflege-hessen.de/5485/). Jakob Christoph Beck’s eighteenth-century lexicon identifies Diez, son of Konrad and father of Johann Konrad and Johann Dietrich, as an Oberst and Friedberg Regimentsburgmann (https://www.e-rara.ch/download/pdf/15870243.pdf#page=73). His family is independently documented in 1560-11-27.json and 1604-11-08_2.json, and 1579-01-07.json records Dietz entering the Friedberg regiment. The 1575–1577 pay claim of Hans Schwan against Dietz is also filed under the Rosenbach family in the Hesse-Kassel records (1575_5.json, https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=95903). The period evidence for the same cavalry rank and recurring associate, together with the explicit later link between the Stammheim family and a military career, strongly supports Rosenbach and likely identifies the captain as the Stammheim landholder. The campaign catalogue alone does not establish whom he served in France.",
   "entries": [
     {
       "source": "HStAM, 86, 25998",

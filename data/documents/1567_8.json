@@ -1,7 +1,11 @@
 {
   "date": "1567",
-  "label": "to review",
-  "research": "The Wertheim inventory mentions Hans Charius receiving castle money in 1567 and a 1550 case between Joachim von Neideck zu Eubigheim and Lorenz von Rosenberg. 1550-11-27.json names Lorenz and Hans Eucharius in a dispute over Rosenberg castle; Hans Charius may be Eucharius, but the inventory does not say the two items concern the same people or identify their seats. The Bavarian imperial court inventory also records the 1550 Neideck action (https://www.gda.bayern.de/fileadmin/user_upload/PDFs_fuer_Publikationen/Archivinventare/50-10-G-RKG-Inventar_Online-Druckfassung.pdf); it does not establish Lorenz’s family identity. The case papers are needed.",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.98,
+  "research": "The quoted Wertheim archival abstract records Hans Charius von Rosenberg acknowledging receipt of his Burggeld in 1567. In 1574-12-02.json the identical name appears with the seat designation von und zu Rosenberg and with authority over a rent transaction involving Ober- and Unterschüpf. In 1559_5.json Hans Carius and Albrecht zu Boxberg are parties to an agreement about grazing rights of Rosenberg and Hirschlanden. 1550-11-27.json calls him Hans Eucharius in connection with building obligations at Rosenberg Castle, and 1543-06-09.json gives the Wertheim fief-reversal spelling Hans Karins. The distinctive name, seat and recurring Franconian estates support Franken. The Neideck action involving Lorenz is documented separately and is unnecessary to identify the issuer of this receipt.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 102 Nr. 5145",

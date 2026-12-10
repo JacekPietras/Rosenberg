@@ -1,7 +1,11 @@
 {
   "date": "1566-09",
-  "label": "to review",
-  "research": "The catalogue places this entry in September 1566. Its German text names Dietz von Rosenbach, while the existing English translation says Dietrich von Rosenberg. His identity and possible target-family connection remain unresolved. Collection-level image links are preserved with the March 1560 entry.",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.97,
+  "research": "The German archival abstract says Würzburg asked in September 1566 that Adam Wais and Dietz von Rosenbach be prohibited from recruiting for the Prince of Orange. The same pair appears in 1566-09_2.json and in Nassau’s 1566 horse procurement record, 1566_9.json. Adam Wais von Fauerbach advised and co-sealed Dietrich von Rosenbach’s marriage contract at Stammheim in 1560-11-27.json and is called a cousin of Dietrich’s sister Katharina in 1560-02-07.json. That recurring association supports the Breuberg–Stammheim Rosenbach house. The German surname is Rosenbach, despite the English rendering and the separate involvement of the Franconian Albrecht in the Grumbach feud. In a separate letter from September 1566, Louis of Nassau tells John that he and the Prince discussed the recruited cavalry and agreed to negotiate a year’s pay with three cavalry captains, naming Adam Weisen, Rosenbach and Meysenbuck. This independently confirms the military association and the Prince’s involvement in the discussions (https://www.dbnl.org/tekst/groe009arch02_01/groe009arch02_01_0092.php). Collection-level image links are preserved with the March 1560 entry.",
   "entries": [
     {
       "source": "HStAM, 3, 3121",

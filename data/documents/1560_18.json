@@ -1,7 +1,11 @@
 {
   "date": "1560",
-  "label": "to review",
-  "research": "The archive identifies a settlement between the Castell brothers, Contz Christoph von Vestenberg and Zeisolf von Rosenberg, without seats or detail of the underlying dispute. 1559_14.json describes a closely matching Castell–Vestenberg dispute involving Zaisolf, and a local account names a Conrad Christoph von Vestenberg married to Amalia von Rosenberg (https://www.steigerwaldklub.de/wp-content/uploads/2020/10/Poster_Breitenlohe02.pdf). These are useful leads, but neither establishes that this Zaisolf belongs to the Franconian family or that Contz Christoph belonged to the Rosenberg–Rügland Vestenberg branch. The referenced Gemeinbuch X fol. 74 may identify them.",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.95,
+  "research": "The Ansbach catalogue points to Gemeinbuch X fol. 74 for the settlement of the Castell brothers’ differences with Contz Christoph von Vestenberg and Zeisolf von Rosenberg. The 1559 file 1559_14.json names the same unusual pair and records Konrad Christoph’s arrest by Georg von Castell and Zaisolf’s attack on Konrad von Castell. The Reichskammergericht inventory identifies Konrad Christoph as zu Breitenlohe in the contemporary Castell hunting dispute (https://www.gda.bayern.de/fileadmin/user_upload/PDFs_fuer_Publikationen/Archivinventare/50-06-C-RKG-Inventar_Online-Druckfassung.pdf#page=75). His Breitenlohe epitaph names his wife Amalie von Rosenberg (https://www.steigerwaldklub.de/wp-content/uploads/2020/10/Poster_Breitenlohe02.pdf). Biedermann’s Haltenbergstetten pedigree in bidermann_1751.json identifies her as a sister of Friedrich Zaisolph, a Franconian Rosenberg attested at Haltenbergstetten in 1558 and 1562 (1558-07-21_2.json and 1562_15.json). The matching dispute and corroborated marriage strongly support Franken. The sibling link comes from the later pedigree. The Vestenberg participant is attested at Breitenlohe, with no demonstrated tie to the Rosenberg–Rügland branch in this affair.",
   "entries": [
     {
       "source": "StAN, Fürstentum Ansbach, Geheimes Archiv: Verträge zwischen denen von Adel bezüglich ihrer Streitigkeiten (fehlende Archivalien) Verweis 102",

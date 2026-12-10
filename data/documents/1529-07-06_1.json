@@ -1,7 +1,11 @@
 {
   "date": "1529-07-06",
-  "label": "to review",
-  "research": "The mandate is inserted verbatim in Walter von Cronberg’s sealed print of 26 July 1529; the selected mandate is dated 6 July 1529.",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.98,
+  "research": "The catalogue abstract names Hans Thoman von Rosenberg alongside Hans Thoman von Absberg and Christoph Marschalk von Pappenheim in the Swabian League’s pursuit mandate. The mandate was inserted in Walter von Cronberg’s sealed print of 26 July 1529. The Sigmaringen file abstract in 1529_5.json explicitly identifies Hans Thomas as the owner of Boxberg in his dispute with the League and Truchseß Georg von Waldburg. 1535-10-10.json records his feud letter to Cronberg over the destruction of Boxberg, and the Reichshofrat inventory independently names him as the claimant for Boxberg’s restitution (https://www.archivinformationssystem.at/detail.aspx?ID=4303968). Werner Hertle also associates Hans Thomas von Rosenberg with Absberg (https://www.aalen.de/sixcms.php/media.php/166/Hans%20Halm%2C%20der%20Stadtschreiber%20von%20Aalen%20und%20seine%20Zeit.pdf#page=14). The distinctive name, adversary and feud context converge on the Boxberg branch of Franken. The mandate abstract supplies no seat.",
   "entries": [
     {
       "source": "Staatsarchiv Ludwigsburg JL 425 Bd 6 Qu. 24",

@@ -1,7 +1,11 @@
 {
   "date": "1530",
-  "label": "to review",
-  "research": "The Nuremberg archival abstract supplies only the name Albrecht von Rosenberg and a petition, with no subject, seat, or relationships. The later Albrecht in 1530_3.json appears in a 1555 dispute; the range 1530–1592 is the bundle’s overall date and does not establish that person’s identity here. Nuremberg context and name alone are insufficient, including for the similarly named Franken noble; examine the petition for identifying details.",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.8,
+  "research": "The Nuremberg catalogue dates Akten 132/1 to 1530 and names Albrecht von Rosenberg without giving a seat, the petition’s subject or the capacity in which he acted (https://www.gda.bayern.de/gvl/document/02cdd95d-a5f7-4037-b123-ad229f7fb893). The surrounding Akten 132 series contains closely related Swabian League and Boxberg material, including Albrecht’s Urfehde at Lauingen (1536_14.json), Hans Thomas’s proceedings (1537_14.json), and the receipt Albrecht issued on Baumgartner’s release (1545_14.json). The latter identifies the documented Nuremberg connection of the Franconian Albrecht of Schüpf (https://www.leo-bw.de/detail/-/Detail/details/PERSON/wlbblb_personen/132268914/Rosenberg%2BAlbrecht%3B%2Bvon). 1529-02-23.json already records Albrecht as the late brother’s son in Hans and Georg von Rosenberg’s Unterschüpf fief transaction. Neumaier dates Albrecht’s birth to about 1519 (https://editionwortundwert.de/buecher/ritteradlige-herrschaft-im-schuepfergrund/), so a petition in 1530 would concern him while still a minor if this identification is correct. The concentration of the family’s papers in Akten 132 and the 1529 attestation support Franken at the family level. The petition itself would establish its subject and whether anyone acted on his behalf.",
   "entries": [
     {
       "source": "StAN, Reichsstadt Nürnberg, Ratskanzlei, A-Laden, Akten 132/1",

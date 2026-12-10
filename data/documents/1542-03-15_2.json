@@ -1,7 +1,8 @@
 {
   "date": "1542-03-15",
-  "label": "to review",
-  "research": "The archival abstract describes Wolf von Rosenberg, commander of Virnsberg, and Arnold von Seckendorf’s settlement; 1542-03-15_1.json and 1542-03-15_3.json describe the same agreement in greater detail. Wolf may be the Mergentheim Hauskomtur Wolfgang identified with Franken in data/books/ai_2026.json, but shared name and Order service do not establish their identity. The fuller settlement’s seals may help identify the family.",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.94,
+  "research": "The archival abstract names Wolf von Rosenberg, commander of Virnsberg, and Arnold von Seckendorf in a settlement over disputes at Niederaltenbernheim. 1542-03-15_1.json and 1542-03-15_3.json describe the same agreement in greater detail. Biedermann's 1751 genealogy, tab. CCCCXII (data/books/bidermann_1751.json, https://www.digitale-sammlungen.de/en/details/bsb10328048), explicitly identifies Wolfgang, son of Zeisolf of Haltenbergstetten, as the Teutonic commander at Virnsberg. The contemporary loan records 1538-07-15.json and 1541-02-23.json independently attest a Wolf among the Haltenbergstetten brothers, with Arnold of Seckendorf, Pfleger of Wemding, witnessing the latter. The same Arnold appears in the March settlement, and 1542-03-15_1.json preserves the charter images and seal annotation. The exact commandery and name support Franken even though the earlier Mergentheim identification remains open.",
   "entries": [
     {
       "source": "StAN, Adelsarchiv Seckendorff, Obernzenn, Blaues Schloss, Urkunden",

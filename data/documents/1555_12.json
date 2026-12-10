@@ -1,7 +1,8 @@
 {
   "date": "1555",
-  "label": "to review",
-  "research": "The Nuremberg catalogue abstract records Augsburg’s declaration concerning Windsheim’s share of a settlement with Albrecht von Rosenberg. The 1555 settlement of Albrecht zu Boxberg with the former Swabian League is a plausible lead (1555-06-14_2.json and 1555-09-25_2.json), but this abstract gives neither the purpose nor the sum and does not explicitly identify the agreement. The copy or fuller inventory is needed to establish that they are the same settlement.",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.97,
+  "research": "The catalogue abstract records Augsburg's declaration concerning the portion already paid by Windsheim under a 1555 settlement with Albrecht von Rosenberg. The finding aid places the copy in A 132 – Bundesakten, immediately before the settlement at 132/23 and Albrecht's release to the former Swabian League at 132/24 (https://www.gda.bayern.de/gvl/document/27437a33-542d-48c2-ba14-9282dde14c8d; 1555_14.json and 1555_17.json). Windsheim's own charter 1555-06-14_2.json identifies the former League's 1555 settlement with Albrecht over Boxberg. In 1555-09-25_2.json Albrecht zu Boxberg acknowledges Nürnberg's share of the 39,000-gulden award. The shared parties, year, apportionment and archival series strongly support the Franken attribution. Augsburg's abstract does not give the sum or name Boxberg.",
   "entries": [
     {
       "source": "StAN, Reichsstadt Nürnberg, Ratskanzlei, A-Laden, Akten 132/22",

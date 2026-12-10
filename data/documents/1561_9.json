@@ -1,7 +1,11 @@
 {
   "date": "1561",
-  "label": "to review",
-  "research": "The archive names Dietz von Rosenbach suing Gelnhausen for a debt from captain Jörg Mönch, but gives neither man’s seat or kin. 1560-11-27.json names Dietrich von Rosenbach and wife Walpurga at Stammheim, a plausible Rosenbach-family candidate; the shared name and date alone do not identify the claimant. Likewise Mönch alone does not establish that the captain belongs to the Mönch von Rosenberg family. The debt file or biographical evidence is needed.",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.82,
+  "research": "The German catalogue names Dietz von Rosenbach as the claimant against Gelnhausen for a debt owed by the cavalry captain Jörg Mönch. The English field and mention render the surname Rosenberg. The 1560 marriage contract at Stammheim (1560-11-27.json) identifies Dietrich, son of Konrad von Rosenbach and Anna von Büches. The same man appears as Diez with Walpurga von Karsbach in a 1563 record from the Hanau holdings (1563_11.json). The family’s later local ties include the reported marriage of their daughter Anna Maria to Lukas Forstmeister von Gelnhausen (https://de.wikipedia.org/wiki/Stammliste_der_Forstmeister_von_Gelnhausen). The original surname, chronology and regional ties support the Breuberg–Stammheim Rosenbach family. The claimant’s identity remains inferential because the debt abstract gives no seat or kin. Jörg’s surname and rank give no specific connection to the Mönch von Rosenberg house.",
   "entries": [
     {
       "source": "HStAM, 81, D 1/304",

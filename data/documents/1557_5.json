@@ -1,7 +1,8 @@
 {
   "date": "1557",
-  "label": "to review",
-  "research": "The archive describes Albrecht von Rosenberg seeking Oswald Brenner’s release from custody, but gives no subject, estate or kinship. The contemporary Albrecht of Boxberg is a possible candidate, yet his name and Hohenlohe setting alone do not identify the petitioner or establish the case. The correspondence is needed.",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.86,
+  "research": "The archival regest names Albrecht von Rosenberg as the petitioner for Oswald Brenner's release. The We 10 finding aid files the petition among Hohenlohe disputes with the Rosenberg predecessors of Hatzfeldt in shared territorial affairs (https://www.landesarchiv-bw.de/plink/?f=3-258710). The nearby treaty extracts in 1556_9.json concern the 1556 and 1558 settlements. Albrecht co-sealed the 1556 treaty, which includes judicial and imprisonment arrangements in Münster (1556-05-11.json), and the 1558 charter names him as Albrecht of Boxberg (1558-07-21_2.json). The combination supports a Franconian attribution. Brenner's place, the grounds for his detention and any connection between that detention and the Münster arrangements remain open.",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein We 10 Bü 1879",

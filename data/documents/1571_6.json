@@ -1,7 +1,8 @@
 {
   "date": "1571",
-  "label": "to review",
-  "research": "The archive describes a judicial possession claim by Count Ludwig Kasimir von Hohenlohe against Zeisolf von Rosenberg. 1562_6.json has the same named parties and legal caption, but neither inventory specifies the land or rights. 1558-07-21_2.json documents a separate settlement involving Ludwig Kasimir and Zeisolf zu Haltenbergstetten, a useful lead but not proof that this possession case involves the same parties or estate. Examine the judicial acts.",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.95,
+  "research": "The archival abstract identifies a disturbed-possession case of Count Ludwig Kasimir von Hohenlohe against Zeisolf von Rosenberg. We 10 Bü 2069 contains items 54–114 and immediately follows the same caption and parties in We 10 Bü 2067–2068 (items 19–53 with omissions, 1562_6.json). The court volume described in 1565_13.json names Ludwig Kasimir von Hohenlohe-Neuenstein and Zaisolf zu Haltenbergstetten as opposing parties in Imperial Chamber Court proceedings over local rights, and 1558-07-21_2.json records their earlier settlement. The count died in 1568 (https://www.deutsche-biographie.de/pnd123677653.html), so the 1571–1583 file span is consistent with later case papers under the original caption. These links support attribution to the Franconian house, while the specifically disputed property and the parties to the later proceedings remain uncertain.",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein We 10 Bü 2069",

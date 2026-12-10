@@ -1,7 +1,11 @@
 {
   "date": "1535",
-  "label": "to review",
-  "research": "The Nuremberg archival abstract attributes an escort violation to a servant of Hans Thomas von Rosenberg but names no seat, servant’s name, or circumstances connecting it to the Boxberg feud. Hans Thomas of Boxberg was active in that decade (https://www.archivinformationssystem.at/detail.aspx?ID=4303968), but a matching name and alleged violence alone do not prove the same person. A fuller description or case record is needed before attribution.",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.95,
+  "research": "The Nuremberg regest attributes an alleged breach of safe conduct against Mathes Niedwirth to Hans Thomas von Rosenberg's servant in Bamberg jurisdiction. The distinctive full name matches the Boxberg claimant in the Austrian State Archives Fehde and restitution dossier (https://www.archivinformationsystem.at/detail.aspx?ID=4303968). The edition of Ferdinand I's correspondence independently documents that claimant's 1535 conflict with the former Swabian League and the allegations of highway depredations (https://e-book.fwf.ac.at/api/object/o%3A772/download). The project also records Hans Thoman as seal issuer and intercessor in 1535-08-17.json. The name and chronology strongly favor Franken. The regest gives no servant's name or evidence that the Niedwirth incident formed part of the Boxberg proceedings.",
   "entries": [
     {
       "source": "StAN, Reichsstadt Nürnberg, Ratskanzlei, A-Laden, Akten 62/24",

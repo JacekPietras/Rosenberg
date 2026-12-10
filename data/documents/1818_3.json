@@ -1,7 +1,11 @@
 {
   "date": "1818-1819",
-  "label": "to review",
-  "research": "The Sulzbach court abstract describes a disputed courtyard between Konrad Kurz of Rosenberg and Erhard Aures there. Kurz and Aures are surnames and Rosenberg a place. The family connection or owner of the courtyard is not identified in the abstract; inspect the case or plan for relevant rights.",
+  "label": [
+    "to review",
+    "Proposed: delete"
+  ],
+  "confidence": 0.97,
+  "research": "The Sulzbach court abstract identifies the two parties in surname-first order as Konrad Kurz of Rosenberg and Erhard Aures of the same place (ebda.). The stated subject is a disputed courtyard, accompanied by a sketch. The Sulzbach-Rosenberg municipal history places this locality under the Palatine-Sulzbach Wittelsbachs from 1584 to 1800 (https://tourismus.suro.city/wp-content/uploads/2023/05/stadt-sulzbach-rosenberg-broschuere-rosenpfad.pdf#page=3), long after the local noble groups recorded in the project. The fuller Bavarian catalogue indexes both as residents, Konrad Kurz in Rosenberg and Erhard Aures in Rosenberg, and describes the court file with its sketch as analog (https://www.gda.bayern.de/gvl/document/29414df7-a893-4492-b56a-f5f08cd18fa6). Max Piendl's Historischer Atlas von Bayern assigns the settlement's 58 listed properties to the landesherrliche Administration Rosenberg, the Catholic and Protestant church foundations, and the municipality (p. 44, https://www.digitale-sammlungen.de/en/view/bsb00007647?page=51). He also lists Rosenberg under the regular Landgericht in the June 1818 municipal formation, alongside a separate list of patrimonial jurisdictions (p. 89, https://www.digitale-sammlungen.de/en/view/bsb00007647?page=96). These sources give positive evidence for the local civil setting and no indication of rights held by one of the project's Rosenberg families. The exact parcel and its title history still require the case file or sketch. The generated mention Konrad von Rosenberg comes from the residence phrase.",
   "entries": [
     {
       "source": "StAAm, Landgericht ä.O. Sulzbach Justizakten 82",

@@ -1,7 +1,11 @@
 {
   "date": "1561-1572",
-  "label": "to review",
-  "research": "The archival contents list specifies Albrecht von Rosenberg’s rights and disputes at Ober- and Unterschüpf, Sachsenflur and Schweigern, and his transaction with his cousin Eberhard Rüdt. The combination of Schüpfergrund estates matches the Franconian family holdings in data/books/ai_2026.json; 1561-02-27.json explicitly names Albrecht zu Boxberg and rights at Kupprichhausen. The collection contains additional documents concerning other parties. This item is undated in the archive description. Estimated period, not a date supplied by the catalogue: Albrecht acquired the Schüpfergrund rights in 1561 and reached an agreement with Mainz over the Königshofen high court on 7 February 1565; he died in 1572. This declaration may relate to those negotiations or the agreement, but its exact date and relation to that agreement are not established. See https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/13009/file/BLB_Neumaier_Bauland.pdf (p. 280).",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.98,
+  "research": "The catalogue describes an undated declaration by Ritter Albrecht von Rosenberg about the Halsgericht and Zent at Königshofen an der Tauber, filed with Schüpfergrund records. Neumaier identifies the Schüpfergrund as part of the Mainz Zent Königshofen and describes Albrecht’s negotiations with Mainz and their settlement on 7 February 1565 (https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/13009/file/BLB_Neumaier_Bauland.pdf#page=25, p. 280). The same account and 1561-02-27.json identify the knight as Albrecht zu Boxberg, purchaser of the Schüpfergrund rights. The court, title and estate context identify the Franconian house. The declaration’s exact date and its place in the negotiations remain uncertain. The record’s estimated period uses the 1561 purchase and Albrecht’s death in 1572.",
   "entries": [
     {
       "source": "StAWü, Mainzer Regierungsarchiv Ritterschaft 572/2101",

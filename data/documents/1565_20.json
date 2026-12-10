@@ -1,7 +1,11 @@
 {
   "date": "1565",
-  "label": "to review",
-  "research": "The archival inventory explicitly includes an extract of Albrecht von Rosenberg’s 1565 agreement with Archbishop Daniel about Schüpfergrund homage and service. 1565_19.json describes that agreement and identifies Oberschüpf Castle and its fiefholders. The specific transaction and estate support Franken; many later items in this mixed collection concern other parties.",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.99,
+  "research": "The archival abstract explicitly includes an extract of the 1565 agreement between Archbishop Daniel of Mainz and Albrecht von Rosenberg on homage, service and taxation in the Schüpfergrund. The matching agreement in 1565_19.json identifies Oberschüpf Castle and the associated Mainz fiefs of the Rosenberg and Dottenheim families. 1565_17.json describes a parallel extract on jurisdiction and obligations, and Neumaier’s study identifies Albrecht as knight of Schüpf in 1565 (https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/24829/file/BLB_Neumaier_Odenwald_Reichsritterschaft.PDF#page=182). The matching parties, year, obligations and estates identify the Franken house.",
   "entries": [
     {
       "source": "StAWü, Mainzer Regierungsarchiv Ritterschaft 574/2169",

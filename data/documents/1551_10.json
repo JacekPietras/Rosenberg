@@ -1,7 +1,8 @@
 {
   "date": "1551",
-  "label": "to review",
-  "research": "Other listed court inventories describe the 1550 letters, 1551 judgment, and 1574 letter together; each excerpt is retained as shared context.",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.95,
+  "research": "The court inventories describe the 1550 letters, 1551 judgment and 1574 letter together. The repeated descriptions concern the same exhibits. 1550_7.json and 1567_8.json identify the 1550 litigation as Joachim von Neideck zu Eubigheim against Lorenz von Rosenberg over the jurisdiction of the Franconian territorial court. The contemporaneous 1550-11-27.json records Lorenz and Hans Eucharius settling a dispute over the family castle at Rosenberg. Another file identifies Hans Eucharius as an heir of Albrecht zu Boxberg in litigation with Zaisolf over compensation for the invasion of Haltenbergstetten (1555_9.json), independently placing both names in the Franken family's affairs. The intertwined participants and specific estates support the family assignment. The inventories do not show that the Neideck and 1574 suits were the same case (https://www.gda.bayern.de/fileadmin/user_upload/PDFs_fuer_Publikationen/Archivinventare/15-L-RKG-Druck.pdf#page=310).",
   "entries": [
     {
       "source": "BayHStA, Reichskammergericht 5453",

@@ -1,7 +1,11 @@
 {
   "date": "1562-08-22",
-  "label": "to review",
-  "research": "The Würzburg archive names Dietrich von Rosenbach and his brothers receiving income from the Orb revenue office. 1539-10-17.json records a castle fief in Orb granted to Konrad von Rosenbach; 1560-11-27.json identifies a Dietrich son of Konrad and Anna née Büches with Stammheim rights. These are plausible Rosenbach-family leads, but the 1562 regest gives neither the income amount nor a parent, so continuity with Konrad’s fief or identity with that Dietrich is unproved. The full charter or fief series is needed.",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.98,
+  "research": "The German charter abstract names Dietrich von Rosenbach and his brothers receiving revenues from the Kellerei Orb as a male fief. The English field and mention render the surname Rosenberg. In 1539-10-17.json, Hanau guardians granted Konrad von Rosenbach a fief from the same treasury. Dietrich was a son of the late Konrad and brother of Wigand (1560-11-27.json and 1560-02-07.json). In 1569-01-11.json Mainz granted Dietrich von Rosenbach precisely the 16 gulden and 8 Turnosen from Orb attested for Konrad in 1539, and in 1591-11-05_2.json the same revenues went to Dietrich’s sons. The surname, family links and recurring Orb revenues strongly identify the Breuberg Rosenbach family. The 1562 abstract gives no amount, so the exact terms of this grant remain uncertain.",
   "entries": [
     {
       "source": "StAWü, Urkunden (HV) Urkunden 1131",

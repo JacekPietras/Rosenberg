@@ -1,7 +1,8 @@
 {
   "date": "1569",
-  "label": "to review",
-  "research": "The archive records Diez von Rosenbach seeking to purchase a Lindheim tithe formerly held by Eberhard Waise von Fauerbach, but does not state his seat or kin. Dietrich von Rosenbach’s parents are documented at Lindheim in 1547-06-05.json and his marriage in 1560-11-27.json; this is a plausible candidate, yet the shared name and attempted acquisition alone do not prove identity. The petition or associated fief records should be checked.",
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.97,
+  "research": "The German archival abstract names Diez von Rosenbach in the petition for a reverted tithe at Lindheim and a proposed acquisition of the tithe at Dorfelden. The English rendering gives Rosenberg. The same Hanau collection identifies Diez von Rosenbach zu Stammheim in a lease dispute at Niederdorfelden (1576_11.json). His parents Konrad von Rosenbach and Anna née Büches are recorded as residents of Lindheim in 1547-06-05.json. The Dietrich of the Stammheim marriage contract (1560-11-27.json) appears as Dietz with the same wife Walpurgis von Karsbach in 1570-12-01_3.json, and their 1592 portal inscription uses Diez (https://denkxweb.denkmalpflege-hessen.de/5485/). Adam Wais von Fauerbach also advised him on the marriage contract, a further connection to the former tithe holder’s family. The two local property connections and contemporary name forms strongly support the Breuberg Rosenbach house. The petition abstract gives neither Diez’s seat nor the outcome.",
   "entries": [
     {
       "source": "HStAM, 86, 5533",

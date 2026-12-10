@@ -1,7 +1,8 @@
 {
   "date": "1593",
-  "label": "to review",
-  "research": "The archival inventory includes Michael von Rosenberg’s 1544 sale of Oberschüpf Castle to Eberhard Rüdt and an agreement by Albrecht von Rosenberg about the Schüpfergrund. Schüpf is a documented Franconian family estate in data/books/ai_2026.json; 1544_16.json records the same sale. The estate-specific transaction supports Franken, although the later lawsuit includes other families and matters.",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.96,
+  "research": "The German contents list for this record identifies a 1593 excerpt of Archbishop Wolfgang of Mainz’s letter to Konrad von Rosenberg about assessment and tax in the Dottenheim fief dossier. 1565_26.json lists the same letter alongside the 1565 Mainz agreement with Albrecht von Rosenberg, and 1582_10.json independently shows Konrad of Gnötzheim among Albrecht’s heirs contesting rights in Oberschüpf and Unterschüpf, including Mainz fiefs. 1544_18.json describes the separate 1544 Oberschüpf sale preserved under the same archival reference. The dossier and the documented Mainz–Schüpf property link support Franken, although the letter abstract gives neither Konrad’s seat nor the particular property assessed.",
   "entries": [
     {
       "source": "StAWü, Mainzer Regierungsarchiv Ritterschaft 576/2342",

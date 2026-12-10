@@ -1,7 +1,8 @@
 {
   "date": "1550-1554",
-  "label": "to review",
-  "research": "The court inventory identifies Lorenz von Rosenberg as helping Isaak of Aub in an arrest dispute at Windsheim. A Lorenz and his cousins held a quarter of Aub in 1540_1.json, a plausible Franconian lead, but this inventory does not say Isaak was his subject or identify Lorenz’s seat, office or kinship. The name and location alone cannot establish identity with the Aub fiefholder; inspect the original correspondence.",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.93,
+  "research": "The court inventory records Lorenz von Rosenberg intervening with Isaak of Aub to lift Windsheim's attachment of Isaak's wool. 1540_1.json explicitly enfeoffs Lorenz and his cousins with a quarter of Aub, and a separate 1553 litigation inventory names Lorenz's sons Philipp Jakob, Konrad and Hans among Aub's co-lords alongside Zaisolf (1553_11.json; https://www.gda.bayern.de/fileadmin/user_upload/PDFs_fuer_Publikationen/Archivinventare/50-01-A-RKG-Inventar_Online-Druckfassung.pdf#page=138). Lorenz's documented interest in the precise town of Isaak's residence and the close chronology make the Franconian Aub fiefholder the strongest identification. The attachment file does not specify Isaak's relationship to Lorenz or give Lorenz a title.",
   "entries": [
     {
       "source": "BayHStA, Reichskammergericht 7203",

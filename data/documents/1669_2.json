@@ -1,7 +1,11 @@
 {
   "date": "1669-1670",
-  "label": "to review",
-  "research": "Johann Konrad von Rosenbach signs as a friend of the Zobel partitioning parties; the abstract states neither his office nor kinship. 1676-08-21_1.json names a Johann Konrad von Rosenbach together with Franz Christoph and Franz Rudolf’s sons in Schackau fiefs, but this shared name and regional setting do not independently establish that he is the Zobel witness. A fuller signature, office, or specific family connection is needed.",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.99,
+  "research": "The German partition-book abstract names Johann Konrad von Rosenbach as a friend, signer and sealer for the Zobel parties in 1669–1670. In 1678-11-11.json, the Marburg charter names Johann Konrad and his brother Franz Christoph alongside Johann Wilhelm Zobel von und zu Giebelstadt and Zobel's wife Maria Susanna née von Rosenbach as co-heirs of Johann Hartmann von Rosenbach in a sale of Berstadt and Schackau property (https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=2068792). 1676-08-21_1.json independently puts the same Rosenbach brothers in the Schackau fiefs. The co-heir transaction gives a specific link between Johann Konrad and the Giebelstadt party. In 1694-07-09.json, Johann Wilhelm Zobel again seals alongside a woman of the same Breuberg family, Maria Sophia Elisabeth née von Rosenbach, daughter of Franz Rudolf. The Bavarian catalogue describes the partition book as an analog holding at Staatsarchiv Kitzingen (https://www.gda.bayern.de/gvl/document/12cd473b-cb57-4eea-b83a-4deb25b9fa29). The partition abstract gives neither his office nor his relationship to the parties, so the identification of the signer remains an inference. The English renders Rosenbach as Rosenberg.",
   "entries": [
     {
       "source": "StAWü, Adelsarchiv Freiherren Zobel von Giebelstadt B Standbücher 24",

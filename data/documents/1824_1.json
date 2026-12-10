@@ -1,7 +1,11 @@
 {
   "date": "1824",
-  "label": "to review",
-  "research": "The Wertheim archive abstract concerns appointment of princely district forester Ostner and an investigation into his killing of Karl Vogt of Rosenberg. Vogt is a surname here and von Rosenberg a place designation, not the office title or surname in the generated mention. No family interest is established or excluded; the investigation and employer’s ownership records could clarify.",
+  "label": [
+    "to review",
+    "Proposed: delete"
+  ],
+  "confidence": 0.98,
+  "research": "The German abstract concerns the appointment and salary of district forester Ostner and the investigation into his killing of Karl Vogt of Rosenberg. The Wertheim finding aid places the file under personnel of the forestry office (https://www.landesarchiv-bw.de/plink/?f=7-211134). The municipal history identifies Bronnacker as part of Rosenberg in the Bauland (https://www.rosenberg-baden.de/gemeinde-rosenberg/die-gemeinde/historie), and LEO-BW traces the purchase from the Hatzfelds by Löwenstein-Wertheim-Rochefort in 1730 and the subsequent adoption of Rosenberg in that house's designation (https://www.leo-bw.de/en/themenmodul/juedisches-leben-im-suedwesten/orte/baden/rosenberg). Karl's surname is Vogt, and von Rosenberg indicates residence, as in the same forestry series for Friedrich Glaser (1842_4.json, R-H 24 Nr. 183). The evidence places the file in nineteenth-century Löwenstein-Wertheim forestry administration and identifies no affair of a historical Rosenberg family in the classification list.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim R-H 24 Nr. 123",

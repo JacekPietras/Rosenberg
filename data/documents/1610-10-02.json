@@ -1,7 +1,11 @@
 {
   "date": "1610-10-02",
-  "label": "to review",
-  "research": "The archive summary names testatrix Margareta von Fleckenstein née von Rosenburg, but gives no husband, ancestry, residence or estate. Neither the surname variation nor Fleckenstein association distinguishes a Rosenburg or Rosenbach family. The actual testament and probate record need examination before attribution.",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.98,
+  "research": "The Freiburg archival abstract names the testatrix Margareta von Fleckenstein née von Rosenburg. The marriage contract in the same collection (1567-04-14.json) names Heinrich von Fleckenstein and gives her maiden name in exactly that form. Their daughter Anna’s 1588 renunciation names both parents and spells it Rosenberg (1588-04-10.json). Biedermann’s Franconian genealogy, table CCCCVII (data/books/bidermann_1751.json, https://www.digitale-sammlungen.de/en/details/bsb10328048), places the couple in the Franconian house. Anna’s Essingen epitaph independently bears the Franconian Rosenberg and Cranz von Geispitzheim arms in her maternal ancestry (https://www.academia.edu/44508510/Die_Epitaphe_der_Freiherren_von_Woellwarth_eingeleitet_herausgegeben_und_kommentiert_von_Gabi_und_Wolfgang_Gokenbach_Torsten_Krannich_und_Siegfried_Leidenberger, pp. 63–64). The matched married and maiden names and the heraldry support Franken. The testament abstract itself supplies no parentage.",
   "entries": [
     {
       "source": "Staatsarchiv Freiburg T 101/1 Nr. 1761",

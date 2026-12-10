@@ -1,7 +1,8 @@
 {
   "date": "1556-02-22",
-  "label": "to review",
-  "research": "The archive describes a debt assigned by Rochius, the Grünsfeld Amtmann, to Ritter Albrecht von Rosenberg, with three named brothers as sureties. The Franconian Albrecht of Boxberg was active nearby at this time, but the abstract does not name his seat or identify the debt and its participants with him. The Landesarchiv historical atlas places the Leuchtenberg lordship of Grünsfeld near Albrecht’s Boxberg and Schüpf holdings (https://www.leo-bw.de/media/kgl_atlas/current/delivered/pdf/HABW_8_7.pdf), but proximity alone cannot identify the creditor; the indemnity or debt instrument may provide a specific link.",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.94,
+  "research": "The archival regest records a debt assigned to Ritter Albrecht von Rosenberg by Rochius, Amtmann of Grünsfeld. 1558-07-21_2.json explicitly identifies Rochius von Streitberg zu Greifenstein as the Grünsfeld Amtmann and names him alongside Albrecht von Rosenberg zu Boxberg in a Hohenlohe arbitration. Both men also appear among the sealers of the 1556 treaty in 1556-05-11.json. The shared official, office and chronology strongly support the Franconian identification. The regest leaves the Amtmann's surname incomplete and the comparison charters concern a separate transaction.",
   "entries": [
     {
       "source": "StAAm, Staatseigene Urkunden 2066",

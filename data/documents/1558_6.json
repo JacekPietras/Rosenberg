@@ -1,7 +1,8 @@
 {
   "date": "1558",
-  "label": "to review",
-  "research": "The inventory’s 1558 item concerns Georg Beyel of Oberstetten, servant of Zaisolf von Rosenberg, and a quarrel at a castle. 1558-07-21_2.json identifies a contemporaneous Zaisolf zu Haltenbergstetten; 1558_7.json concerns his likely Niederstetten tithe dispute. These are leads, but the Beyel item does not identify its castle or establish the servant’s employer as that same person, and an archive grouping primarily concerning Haltenbergstetten does not establish every item’s origin. Searches for Beyel and variants did not yield a direct identification; the original Urfehde should be checked. Later entries are separate.",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.91,
+  "research": "The 1558 item in the Haltenbergstetten-Laudenbach court files names Georg Beyel of Oberstetten as house servant of Zaisolf von Rosenberg and mentions a quarrel at a castle (https://www.landesarchiv-bw.de/plink/?f=3-75071). The contemporary 1558 settlement expressly names Zaisolf of Haltenbergstetten (1558-07-21_2.json), and Oberstetten is a neighboring locality of Niederstetten (https://www.niederstetten.de/stadtinfo-wirtschaft/daten-fakten). The distinctive name, date and local household and court context strongly support the Franconian attribution. The regest leaves the castle unnamed, and the later items concern separate matters.",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein Ni 5 Bü 226",

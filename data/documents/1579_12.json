@@ -1,7 +1,11 @@
 {
   "date": "1579",
-  "label": "to review",
-  "research": "The archival inventory describes a 1579 settlement with the heirs of Albrecht von Rosenberg concerning Oberschüpf, Unterschüpf, Sachsenflur, Rosenberg and other estates. These are distinctive holdings of the Franken family as documented in data/books/ai_2026.json; the specific Albrecht inheritance and Schüpf complex support the classification. The collection also contains Dienheim matters that do not individually concern Rosenbergs.",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.99,
+  "research": "The Wertheim inventory records a 1579 settlement between the Dienheims and Albrecht von Rosenberg’s heirs over Oberschüpf, Unterschüpf, Sachsenflur, Rosenberg and neighboring estates. 1578-01-15.json documents Albrecht von Dienheim acquiring the late Ritter Albrecht’s Schüpfergrund estate and Niederschüpf Castle, 1579_2.json records the division of fiefs and allodial property involving Dienheim and the Rosenbergs, and 1582_10.json documents the resulting dispute over many of the same properties. These transaction and estate matches establish Franken. The inventory also includes other Dienheim matters.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 102 Nr. 2410",

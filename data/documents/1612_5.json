@@ -1,7 +1,11 @@
 {
   "date": "1612-1801",
-  "label": "to review",
-  "research": "The summary names Komtur Konrad von Rosenberg in a dispute with the late Nikolaus Scheffer about grazing on Lichtenau. Johann Konrad von Rosenbach of the Rothenburg commandery, documented in 1614_12.json for a similar Lichtenau appeal involving Klaus Beck, is a lead, but the opponent and identity details differ and a common dispute cannot be assumed. Inspect the summons and name spelling before proposing a family.",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.92,
+  "research": "The catalogue describes a summons about the late Nikolaus Scheffer’s dispute with the Johanniter commander Konrad, styled von Rosenberg, over Lichtenau grazing. In 1614_12.json a corresponding Johanniter office, a Lichtenau grazing dispute, and the same first-instance imperial territorial court of the Burgraviate of Nuremberg recur, with Johann Konrad von Rosenbach explicitly named as commander at Rothenburg and Reichardsroth. That appeal names Klaus Beck, so the records may concern distinct proceedings. The Fulda fief in 1604-11-08_2.json identifies Johann Konrad as a Johanniter and son of Dietrich von Rosenbach, and the early genealogy specifically calls Dietz’s son Johann Konrad commander at Rothenburg (https://www.e-rara.ch/download/pdf/29677424.pdf#page=71). The combination of name, office, jurisdiction and grazing district supports Rosenbach despite the surname in this abstract. The dating range is for the compilation. The full Würzburg catalogue expressly qualifies Lichtenau as near Ansbach (https://www.gda.bayern.de/gvl/document/25e912fa-281d-469c-8496-fe491a583e40). The official Reichskammergericht inventory, no. 1045, instead describes a deserted hamlet and places the initial hearing at Ansbach (https://www.gda.bayern.de/fileadmin/user_upload/PDFs_fuer_Publikationen/Archivinventare/50-03-B-Teil2-RKG-Inventar_Online-Druckfassung.pdf#page=130). Klaus Beck is the shepherd of Frauental in that inventory, while the summons names Nikolaus Scheffer and addresses his widow in Auernhofen. The place qualification and the relationship of the cases remain uncertain. The contemporary Hospitaller commander’s name, office and the same court and kind of rights support the proposed Rosenbach attribution even with that geographical uncertainty.",
   "entries": [
     {
       "source": "StAWü, Manuskriptensammlung HV (Literalien) f. 1342",

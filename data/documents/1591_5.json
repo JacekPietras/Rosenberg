@@ -1,7 +1,8 @@
 {
   "date": "1591",
-  "label": "to review",
-  "research": "The Neuenstein archive describes Konrad von Rosenberg complaining to the Weikersheim revenue official about overdue Queckbronn tithes. The abstract lacks his seat and relatives. 1587_3.json separately mentions a Würzburg tithe dispute at Queckbronn and disputes with Rosenbergs without establishing that those entries concern the same rights or claimant. A name and neighboring regional administration alone do not identify the house; no proposal pending the complaint or a linked tithe record.",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.93,
+  "research": "The German regest names Konrad von Rosenberg complaining to the Weikersheim rent official about overdue Queckbronn tithe deliveries. 1558-07-21_2.json documents Zaisolf of Haltenbergstetten negotiating with Hohenlohe over newly cleared land at Queckbronn, and 1567_2.json describes Queckbronn dues in correspondence between Zaisolf and another Weikersheim rent official. 1528_1.json preserves Konrad the younger’s Stetten revenue schedule alongside a later Queckbronn schedule, and 1582_10.json identifies him as the brother of Zaisolf’s minor sons. These links support Franken. The 1587 Würzburg tithe dispute in 1587_3.json is a separate catalog item, and the abstract does not establish continuity of the specific tithe.",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein Oe 1 Bü 786",

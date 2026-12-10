@@ -1,7 +1,11 @@
 {
   "date": "1579",
-  "label": "to review",
-  "research": "The archive names Philipp von Rosenbach, Johanniter receiver in Lower Germany and commander at Arnhem, Nijmegen and Borken. 1560-11-27.json names a Philipp von Rosenbach, Johanniter commander at Rottweil, among witnesses to a Stammheim family marriage. The matching name and Order alone do not prove the officeholders identical; a biography or record linking the offices is needed.",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.99,
+  "research": "The Westphalian regest calls Philipp von Rosenbach a knight of St John, receiver in Lower Germany and commander at Arnhem, Nijmegen and Borken. The published Order visitation confirms his tenure at Arnhem and Nijmegen. The 1560 Stammheim marriage contract (1560-11-27.json) names a Johanniter knight of the same name, styled commander at Rottweil, while the Oberamtsbeschreibung lists Georg Bombast von Hohenheim for Rottweil in 1560. The Borken regest notes a seal drawing in the old finding aid. https://www.dbnl.org/tekst/_bij005192701_01/_bij005192701_01_0011.php and https://de.wikisource.org/wiki/Beschreibung_des_Oberamts_Rottweil/Kapitel_B_1 Humbracht’s 1707 Rosenbach pedigree, table 67, names Philipp as a Johanniter knight and Komtur of Arnhem and Nijmegen in the same Breuberg family that includes the Stammheim Dietz. This explicitly matches the two offices in the 1579 Borken regest and establishes the family attribution independently of the Rottweil title. The identity of the 1560 Rottweil co-sealer still depends on the contemporary regest and course of appointments. https://api.digitale-sammlungen.de/iiif/image/v2/bsb10328166_00172/full/1400,/0/default.jpg",
   "entries": [
     {
       "source": "Abteilung Westfalen, U 142u, Nr. 831",

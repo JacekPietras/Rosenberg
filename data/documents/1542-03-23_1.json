@@ -1,7 +1,8 @@
 {
   "date": "1542-03-23",
-  "label": "to review",
-  "research": "The German archival regest identifies Conrad von Rosenbach and wife Anna née von Buches; the English instead says Rosenberg. The companion 1542-03-23_2.json describes their same exchange and identifies Lindheim. In 1547-06-05.json this couple reside at Lindheim; 1560-11-27.json names their son Dietrich von Rosenbach and his Stammheim rights. Lindheim and Stammheim are estates associated with the distinct Rosenbach family in data/books/ai_2026.json. The matching spouse and later son’s estate support the family identification, although the connection is inferred and not stated directly in this abstract.",
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.96,
+  "research": "The German archival regest identifies Conrad von Rosenbach and wife Anna née von Buches; the English instead says Rosenberg. The companion 1542-03-23_2.json describes their same exchange and identifies Lindheim. In 1547-06-05.json this couple reside at Lindheim; 1560-11-27.json names their son Dietrich von Rosenbach and his Stammheim rights. Lindheim and Stammheim are estates associated with the distinct Rosenbach family in data/books/ai_2026.json. The Hessian archive's description of fonds B 8 (https://arcinsys.hessen.de/arcinsys/showFondsDetails.action?fondsId=22) confirms that it incorporates records of the von Rosenbach family and Burg Lindheim, and the companion draft expressly records von Rosenbach provenance. LAGIS identifies the family's estate at Burg Lindheim (https://lagis.hessen.de/de/orte/burgen-schloesser-herrenhaeuser/alle-eintraege/14682?kontext=xsearch&okz=440001040&zeiger=3). The spouse, documented residence and son's estate support the inferred attribution to the Breuberg Rosenbach house.",
   "entries": [
     {
       "source": "HStAM, Urk. 69, 79",

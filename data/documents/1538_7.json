@@ -1,7 +1,8 @@
 {
   "date": "1538",
-  "label": "to review",
-  "research": "The Ludwigsburg archival copy records a 400-gulden debt involving Hans von Rosenberg, Jörg and Albrecht, Anna Sickingen and her mother Margarethe née Berlichingen. 1529-02-23.json names a Franconian Hans, his brother Georg and nephew Albrecht in an Unterschüpf transaction, but common names do not establish that these are the same three. The Oberamtsbeschreibung (https://de.wikisource.org/wiki/Seite:Beschreibung_des_Oberamts_Kuenzelsau_II_741.jpg) describes the same debt but gives Margareta’s married name as Adelsheim rather than Sickingen; neither description identifies the Rosenbergs by seat or kin. Check the original and the underlying debt for identification.",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.96,
+  "research": "The archival abstract of the copy records a 400-gulden debt involving Hans von Rosenberg, Jörg as surety and Jörg and Albrecht in the discharge, alongside sureties Bastian Geyer and Wolf von Stetten of Kocherstetten. The same three Rosenberg names occur together in the 1529 Unterschüpf charter (1529-02-23.json), which calls Hans and Jörg brothers and Albrecht their nephew. The strongest corroboration is the network of sureties: Georg of Schweigern and Sebastian Geyer act together in 1534-01-18.json, Jörg calls Wolf von Stetten his Schwager in 1525-02-22_2.json, and Wolf of Kocherstetten calls Albrecht his Schwager in 1545-07-17_2.json. This combination strongly supports Franken. The Oberamtsbeschreibung summarizes the same debt but calls Margareta née Berlichingen 'von Adelsheim' and abbreviates the roles in the transaction (https://de.wikisource.org/wiki/Seite:Beschreibung_des_Oberamts_Kuenzelsau_II_741.jpg). The exact personal identities and the direction of the original loan should be checked against the copy.",
   "entries": [
     {
       "source": "Staatsarchiv Ludwigsburg B 247 I Bü 25",

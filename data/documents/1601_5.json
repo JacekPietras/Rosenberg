@@ -1,7 +1,11 @@
 {
   "date": "1601-1800",
-  "label": "to review",
-  "research": "The archive describes copies of a 9 February 1478 court deed pitting St Burkard’s foundation against Georg, Arnold and/or Michael von Rosenberg over Kirchheim rights; the wording does not make the number of named people clear. 1478-02-09.json represents the same archival item, not independent evidence. The names and Würzburg setting alone do not identify their family; a fuller deed or demonstrable linked estate transaction is needed. No proposal.",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.94,
+  "research": "The abstract describes two later copies of the 9 February 1478 court deed over St Burkard's rights at Kirchheim. Lorenz Fries names Georg, Michael and Arnold von Rosenberg together as the Boxberg party in a 1470 dispute with Würzburg (https://www.historisches-unterfranken.uni-wuerzburg.de/fries/fries-results.php?eintrag=1663). An archival inventory separately records a joint defence by Jörg, Michael and Arnold in the bishop's dispute (https://www.archive-in-thueringen.de/de/findbuch/view/bestand/23474/systematik/53076). The distinctive group in the same decade supports reading the compressed Kirchheim abstract as three names and assigning the Boxberg family. The text of the court deed would settle the punctuation and the specific rights. 1478-02-09.json describes the same archival item.",
   "entries": [
     {
       "source": "StAWü, Stift St. Burkard Würzburg 692",

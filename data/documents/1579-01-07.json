@@ -1,7 +1,11 @@
 {
   "date": "1579-01-07",
-  "label": "to review",
-  "research": "The archive names Dietz von Rosenbach as a newly elected member of the Friedberg castle government, but gives no seat or family relationship. 1560-11-27.json names Dietrich of Stammheim in a marriage contract witnessed by the Friedberg burgrave; this is a lead, but shared name and castle context do not establish that the officeholder is the same man. Further office or genealogical evidence is needed.",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.99,
+  "research": "The Friedberg regest records Dietz von Rosenbach’s election to the castle government and describes his seal as faded. 1568_5.json also links Dietz’s Stammheim property to proceedings before the Schultheiß and Order official at Friedberg. Humbracht’s pedigree, table 67, expressly identifies Dieter or Dietz von Rosenbach, husband of Walpurga von Karsbach, as an Obrist and Regiments-Burgmann zu Friedberg. The Germanisches Nationalmuseum’s account of Schloss Stammheim gives the same office and identifies the couple at Stammheim. The 1560 marriage contract provides the contemporary spouse match. This establishes the elder Dietz’s identity in the 1579 acknowledgment. https://api.digitale-sammlungen.de/iiif/image/v2/bsb10328166_00173/full/1400,/0/default.jpg https://schloesser.gnm.de/wiki/Florstadt-Stammheim%2C_Schloss",
   "entries": [
     {
       "source": "HStAD, B 5, 308",

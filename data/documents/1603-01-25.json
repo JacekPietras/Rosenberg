@@ -1,7 +1,11 @@
 {
   "date": "1603-01-25",
-  "label": "to review",
-  "research": "The Freiburg archive names Adam Hektor von Rosenbach as guardian of the children and widow of Itelleck von Schönau; the English has Rosenberg. The Swiss historical dictionary notes an Otto Rudolf von Schönau of Wegenstetten married Anna Elisabeth daughter of an Adam Hektor von Rosenbach (https://hls-dhs-dss.ch/de/articles/019711/2010-09-30/), a potentially useful regional family connection. It does not by itself establish identity with the Adam Hektor in the Fulda and Orb records, or descent from the Breuberg family, so no proposal.",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.96,
+  "research": "The German abstract names Adam Hektor von Rosenbach as guardian of the children and widow of Itelleck von Schönau over a debt from the sale of a farm at Wegenstetten. In 1616 and 1617 an Adam Hektor von Rosenbach zu Heltelingen acts in the same capacity for the Schönau family (1616-02-25.json and 1617-09-11.json). The 1631 marriage contract abstract identifies his wife as Maria Esther von Schönau and his daughter Anna Elisabeth as wife of Otto Rudolf von Schönau (Deutsche Adelsproben, no. 5322, https://www.rambow.de/download/Deutsche-Adelsproben-Bd-2.pdf#page=153). The Hiltelingen castle history connects Adam Hektor to his uncle Wiprecht, the Johanniter grand prior of the Breuberg Rosenbach family (https://de.wikipedia.org/wiki/Wasserschloss_Hiltelingen). The distinctive name, repeated Schönau guardianship and Hiltelingen seat support Rosenbach despite the English surname rendering. The 1603 abstract names the widow and children collectively and does not itemize them.",
   "entries": [
     {
       "source": "Staatsarchiv Freiburg U 105/1 Nr. 95",

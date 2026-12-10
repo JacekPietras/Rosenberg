@@ -1,7 +1,11 @@
 {
   "date": "1562",
-  "label": "to review",
-  "research": "The archive describes a Pfitzingen woodland dispute involving Hans Hailig and Rosenberg; 1569-11-18.json and 1562_5.json refer to the same named dispute, and the arbitration names Zaisolf and Count Eberhard von Hohenlohe. The historical district account places Pfitzingen in the Haltenbergstetten cent jurisdiction (https://de.wikisource.org/wiki/Beschreibung_des_Oberamts_Gerabronn/Kapitel_B_20). 1558-07-21_2.json identifies a contemporary Zeisolf zu Haltenbergstetten and 1569_8.json describes a Zeisolf seeking fiefs from Eberhard, but none explicitly links this woodland or claimant to that holder. Cross-references between descriptions of the same case do not independently establish his identity. Inspect the fief or woodland case before proposing a family.",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.96,
+  "research": "The Neuenstein inventory names Zaisolf von Rosenberg in Count Eberhard of Hohenlohe-Waldenburg’s insult suit and lists a separate Pfitzingen woodland dispute with Hans Haylig. The award in 1569-11-18.json identifies Eberhard and Zaisolf as the parties who referred the Haylig dispute and names two arbiters from Haltenbergstetten. The historical district account places Pfitzingen within the Niederstetten cent (https://de.wikisource.org/wiki/Beschreibung_des_Oberamts_Gerabronn/Kapitel_B_20). Separate acts document Zaisolf zu Haltenbergstetten settling rights with Count Ludwig Kasimir (1558-07-21_2.json), then a Zaisolf seeking renewal of his fiefs from Eberhard following Ludwig Kasimir’s death (1569_8.json) and settling nearby hunting and forest disputes with Eberhard (1569-08-02.json). The local jurisdiction and continuing relationships strongly support Franken. The precise connection between the insult proceedings and the woodland dispute is unspecified.",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein Ni 10 Bd 57",

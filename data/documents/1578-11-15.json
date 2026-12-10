@@ -1,7 +1,12 @@
 {
   "date": "1578-11-15",
-  "label": "to review",
-  "research": "The archival regest names Hans Christoph von Rosenburg among Veronika von Zeißkheim’s relatives and guardians at her marriage, without his seat or parents. 1578_2.json names Hans Christoph alongside Georg Dietrich von Bödigheim and Heinrich von Fleckenstein as guardians for children of the late Rudolf von Zeiskam. That specific shared circle is a material lead, but neither abstract identifies the guardian with Hans Christoph of Essingen or establishes the relationships to Veronika. Further kinship or seal evidence is needed.",
+  "label": [
+    "to review",
+    "Proposed: Franken",
+    "Proposed: Vestenberg"
+  ],
+  "confidence": 0.95,
+  "research": "The marriage regest names Hans Christoph von Rosenburg among Veronika von Zeißkheim’s relatives and guardians. 1578_2.json pairs him with Georg Dietrich von Bödigheim in the same year as guardians of the late Rudolf von Zeiskam’s children. Wilhelm Kranz von Geispolzheim also appears in the marriage regest and is named as guardian of Balthasar von Rosenberg’s son Hans Christoph in the Boxberg consent (1561-08-25.json). 1582_10.json styles Hans Christoph zu Rosenberg und Essingen. These links strongly support Franken, with Veronika’s exact kinship unresolved. The marriage regest independently names Hans von Vestenberg zu Fronberg as a sealer. The Bavarian court inventory expressly identifies Hans von Vestenberg zu Fronberg as the seller of Rügland and Rosenberg in 1584 (Q 41), supporting Vestenberg through his formal participation. https://www.gda.bayern.de/fileadmin/user_upload/PDFs_fuer_Publikationen/Archivinventare/50-06-C-RKG-Inventar_Online-Druckfassung.pdf#page=164 The 1587 marriage contract (1587-12-18.json) identifies Rudolf’s widow as Gertraud née von Rosenberg, and 1578_2.json describes Rudolf as the guardians’ late Schwager. This supplies a documented Rosenberg marriage connection for that guardianship. Veronika is absent from the five children listed in 1578_2.json, so her exact relationship remains unresolved. Philipp Gärtner (1875, p. 133) lists a Veronika, daughter of Heinrich von Zeiskam and Magdalena von Dalberg, as a nun at Marienkron, a competing identification that would require evidence connecting her to the marriage. https://www.dilibri.de/download/pdf/1167425.pdf#page=141",
   "entries": [
     {
       "source": "StAAm, Staatseigene Urkunden 2582",

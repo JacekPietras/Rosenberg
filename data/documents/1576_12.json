@@ -1,7 +1,11 @@
 {
   "date": "1576",
-  "label": "to review",
-  "research": "The archive names Dietz von Rosenbach requesting enforcement of death duties at Höchst but does not state his seat, family or a specific fief. Dietrich of Stammheim documented in 1560-11-27.json is a possible candidate, but the common given-name form and regional context alone do not identify him. The petition and rights require inspection.",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.9,
+  "research": "The Wertheim regest identifies Dietz von Rosenbach as the petitioner seeking payment of Besthaupt from the Höchst Schultheißen. The Breuberg context of the G-Rep. 24 series points to Höchst im Odenwald, close to the house’s ancestral seat at Rosenbach near Hainstadt. 1477-07-16.json documents Magdalena von Rosenbach’s financial ties to the Höchst convent through the Sandbach tithe, a Rosenbach interest also described by the Hessian Historical Gazetteer. This local family connection and the contemporary Dietz of Stammheim (1568_5.json) support Rosenbach. The earlier convent transaction concerns a separate right, and the source of Dietz’s Besthaupt claim remains unverified. https://www.lagis-hessen.de/de/subjects/gsrec/current/3/sn/ol?q=Breuberg The original catalogue locates the petition in the joint archive of the lordship of Breuberg, confirming the Odenwald context for Höchst. The file also contains a 1635 Besthaupt register whose date makes it a separate source for later practice. The catalogue provides no parcel, grant or relative to identify the petitioner individually. https://www2.landesarchiv-bw.de/ofs21/olf/struktur.php?bestand=52713&sprungId=8418415&letztesLimit=suchen",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 24 Nr. 79",

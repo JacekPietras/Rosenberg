@@ -1,7 +1,11 @@
 {
   "date": "1526",
-  "label": "to review",
-  "research": "The archival abstract describes disputes with Lorenz von Rosenberg over Brehmen, Pülfringen and dependent people in 1526–1532; it does not state his seat or kin. 1511-02-24_1.json names a Lorenz among kinsmen of Friedrich von Rosenberg zu Boxberg, and the Würzburg registration attests a Rosenberg holding at Brehmen in 1406 (https://www.historisches-unterfranken.uni-wuerzburg.de/fries/fries-results.php?eintrag=1772). These are plausible leads, but a century separates the Brehmen holding and the abstract does not identify this Lorenz with the 1511 surety; the Mönch family also had Bauland connections. No proposal without a more specific link.",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.96,
+  "research": "The Wertheim catalogue names Lorenz von Rosenberg in disputes over hunting, dependent people, and reciprocal holdings in Brehmen and Pülfringen from 1526 to 1532. The LEO-BW gazetteer identifies Brehmen as a Würzburg lordship fief of the Herren von Rosenberg from 1339 until the Hatzfeld succession in 1638, placing the dispute within the documented Franken tenure (https://www.leo-bw.de/en-GB/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/3792/Brehmen%2B-%2BAltgemeinde~Teilort). The 1406 Würzburg register also records Rosenberg rights there (https://www.historisches-unterfranken.uni-wuerzburg.de/fries/fries-results.php?eintrag=1772). A contemporary Lorenz was a kinsman of Friedrich of Boxberg in 1511-02-24_1.json, and 1496-11-24.json documents a Franconian Lorenz holding nearby Hirschlanden from Wertheim. The gazetteer separately records medieval Mönch nobles at Pülfringen (https://www.leo-bw.de/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/3800/P%C3%BClfringen). The specific Brehmen tenure supports Franken even though the abstract does not establish Lorenz’s exact branch.",
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 102 Nr. 7391",

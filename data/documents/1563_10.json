@@ -1,7 +1,8 @@
 {
   "date": "1563",
-  "label": "to review",
-  "research": "The Stuttgart inventory describes a threatening letter by Albrecht von Rosenberg forwarded by Count Palatine Wolfgang in September 1563, but omits Albrecht’s seat and the matter in dispute. The Franconian Albrecht zu Boxberg is a possible candidate, but shared name and Palatine context alone do not identify him. The linked digitized letter may clarify the parties or dispute.",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.94,
+  "research": "The digitized enclosure in the Stuttgart file identifies the writer as Albrecht von Rosenberg, Ritter. Wolfgang’s covering letter names the knight and forwards the dispute from Zweibrücken. The same Count Palatine Wolfgang and Duke Christoph had intervened with Elector Friedrich III about Albrecht in 1559, whom the Stuttgart finding aid identifies as the knight and military commander who died in 1572 (1559_11.json, https://www.leo-bw.de/en-GB/detail/-/Detail/details/DOKUMENT/labw_findmittel_06/labw-1-1409758/Herzog%2BChristoph%2Bvon%2BW%C3%BCrttemberg%2Bund%2BPfalzgraf%2BWolfgang%2Berlassen%2Bein%2BVorschreiben%2Bbez%C3%BCglich%2Bdes%2BAlbrechts%2Bvon%2BRosenberg%2B). The repeated connection to Wolfgang and Christoph and the title strongly support the Franconian knight associated with Boxberg and Schüpf.",
   "entries": [
     {
       "source": "Hauptstaatsarchiv Stuttgart A 71 Bü 921",

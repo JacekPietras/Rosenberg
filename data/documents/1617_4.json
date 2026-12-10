@@ -1,7 +1,11 @@
 {
   "date": "1617",
-  "label": "to review",
-  "research": "The abstract names Johann Dietrich von Rosenbach as war commissioner in 1617–1641, while the English incorrectly reads Rosenberg. Johann Dietrich of Lindheim and Amöneburg is a plausible contemporary but this abstract gives no office besides war commissioner, seat or kinship to establish identity. The file should be checked for another identifying detail.",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.98,
+  "research": "The German Darmstadt abstract identifies Johann Dietrich von Rosenbach as a war commissioner during the Thirty Years’ War. The English renders his surname as Rosenberg. The 1622–1624 Lindheim file 1622_2.json documents wartime correspondence addressed to the same-named Mainz councillor, and 1637_4.json records an award to that officeholder for his services with Tilly’s army. Germania Sacra identifies the councillor as Johann Dietrich von Rosenbach (1581–1656), Amtmann at Amöneburg and Königstein and Burgmann at Friedberg (https://personendatenbank.germania-sacra.de/index/gsn/068-01183-001). His fief and family ties are documented in 1604-11-08_2.json and 1615-07-25.json. The name, chronology and documented wartime duties support Rosenbach, although the corroborating abstracts do not independently specify the commissioner’s appointment. The surrounding HStAD F 23 A files identify the same person more precisely. The adjacent 423/4 describes Johann Dietrich as Electoral Mainz commissioner in Amöneburg, Neustadt and Allendorf (1628_6.json, https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=876080), matching his Amöneburg and Neustadt office in 1615-07-25.json. The related 423/2 concerns the inheritance of Amalie von der Hees née von Carben (1612_4.json), the same inheritance described by that officeholder in 1615. Together with the wartime records, these neighbouring files identify the war commissioner with the Lindheim Johann Dietrich. The dates 1617–1641 are the file span and do not establish the dates of an appointment.",
   "entries": [
     {
       "source": "HStAD, F 23 A, 423/3",

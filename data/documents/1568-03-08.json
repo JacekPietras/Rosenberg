@@ -1,7 +1,8 @@
 {
   "date": "1568-03-08",
-  "label": "to review",
-  "research": "The German archival abstract names Elisabeth von Rosenbach as wife of Wilhelm von Waldmannshausen; the English entry instead says Rosenberg. 1560-02-07.json names a Wilhelm von Waldmannshausen married to Katharina, daughter of Konrad von Rosenbach and Anna née Büches. Whether this is the same husband and whether Elisabeth is related to Katharina are not established by the abstracts. The original, kinship and the conflicting name should be checked before assignment.",
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.76,
+  "research": "The German archival abstract names Elisabeth von Rosenbach and Wilhelm von Waldmannshausen as spouses buying half an estate in Obersaulheim. The English rendering gives Rosenberg. In 1560-02-07.json Wilhelm the younger contracted to marry Katharina, daughter of Konrad von Rosenbach and Anna née Büches, and the contract mentions an unnamed sister of Katharina. Both Wilhelms also sealed Dietrich von Rosenbach’s marriage contract in 1560-11-27.json. The German surname and the documented ties between the same two houses support Rosenbach. The given name differs, and the 1568 abstract gives neither Elisabeth’s parentage nor Wilhelm’s seniority, leaving the exact relationship and any successive marriage uncertain.",
   "entries": [
     {
       "source": "HStAD, A 13, 123",

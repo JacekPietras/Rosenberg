@@ -1,7 +1,11 @@
 {
   "date": "1533",
-  "label": "to review",
-  "research": "The archival abstract names Georg von Rosenberg as a sealer for Wolf von Stetten’s sale, without Georg’s office, seat or kin. Georg von Rosenberg zu Schweigern is a possible contemporary Franken candidate, but Georg Schenk von Roßberg is another contemporary, and the regional context and shared name alone do not identify the sealer. The original or seal may supply a more distinctive identification.",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.95,
+  "research": "The archival regest names Georg von Rosenberg as a sealer for Wolf von Stetten of Kocherstetten. In 1525-02-22_2.json Jörg von Rosenberg calls Wolf von Stetten his Schwager in a pledge of the Schweigern wine tithe. A 1540 deed names Wolf and his wife Anna, née von Rosenberg, in connection with the same half wine tithe (1540-08-01.json). The seller's specific tie to Jörg of Schweigern strongly favors Franken over the contemporary Georg Schenk von Roßberg. The 1533 regest gives the sealer by name alone, so the identification is inferred from the relationship.",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein GL 5 U 503",

@@ -1,7 +1,11 @@
 {
   "date": "1565",
-  "label": "to review",
-  "research": "The collected archive of land deeds in Lindheim and Enzheim includes an item naming Dietz von Rosenbach and Christoph von Praunheim for Hans Eckel and Maria. Dietrich von Rosenbach is linked to Lindheim through his parents and Stammheim through his own marriage in 1547-06-05.json and 1560-11-27.json, but this abstract does not identify the location or relationship of his 1565 namesake. The collection context alone does not prove identity; inspect the item.",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.96,
+  "research": "The German archival abstract names Dietz von Rosenbach and Christoph von Praunheim acting for Hans Eckel and his wife Maria in a collection of Lindheim and Enzheim deeds. The same pair appears on the same side of Quirin von Karben’s marriage agreement in 1569-05-18.json. That agreement also names Adam Weiß von Fauerbach, an adviser and co-sealer of Dietrich von Rosenbach’s 1560 marriage contract to Walpurga von Karsbach in 1560-11-27.json. That contract identifies Dietrich’s parents as Konrad and Anna von Büches, both resident in Lindheim in 1547-06-05.json. The full Arcinsys record places the collection among the Lindheim Ganerbschaft castle court papers (https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=2625977). In 1569_5.json the Hanau councillors also consider Diez von Rosenbach’s request for the Lindheim tithe formerly held by Eberhard Waise von Fauerbach. The recurring associates, court context and documented interest in Lindheim strongly support the Breuberg–Stammheim Rosenbach house. The abstract gives neither the individual deed’s location nor Dietz’s precise role beyond acting for the Eckels. The English surname Rosenberg differs from the German.",
   "entries": [
     {
       "source": "HStAD, F 23 A, 625/2",

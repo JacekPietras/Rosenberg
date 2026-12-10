@@ -1,7 +1,11 @@
 {
   "date": "1607",
-  "label": "to review",
-  "research": "This is a 1607 copy of a letter actually dated 14 September 1579 from Conrad von Rosenberg der Jüngere, whose seat, addressee and subject are not stated in the abstract. A 1607 archival grouping over the seven villages is a lead (1607_5.json) but cannot alone prove the copied letter’s subject or identify its author. The letter should be consulted.",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.95,
+  "research": "The abstract describes a 1607 copy of a letter of 14 September 1579 from Conrad von Rosenberg der Jüngere. The full finding aid files GA 5 Bü 98-10 under the dispute between Hohenlohe, Würzburg and the Rosenbergs over redemption of the seven villages (https://www.landesarchiv-bw.de/plink/?f=3-193239). The Reichskammergericht inventory ties five of the villages to Konrad von Rosenberg's 1443 purchase from Konrad von Weinsberg (https://www.gda.bayern.de/fileadmin/user_upload/PDFs_fuer_Publikationen/Archivinventare/11-H-Bd1-RKG-Druck.pdf#page=551, 1443_8.json and 1578_11.json). A near-contemporary charter identifies a Conrad der Jüngere zu Gnötzheim in 1580 (1580_4.json). The specific estate dispute and close match in name, qualifier and date support Franken. The copy's individual subject and the writer's seat are absent from its abstract.",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein GA 5 Bü 98-10",

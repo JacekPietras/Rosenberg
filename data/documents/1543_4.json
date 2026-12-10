@@ -1,7 +1,8 @@
 {
   "date": "1543",
-  "label": "to review",
-  "research": "The archival contents list specifies Albrecht von Rosenberg’s rights and disputes at Ober- and Unterschüpf, Sachsenflur and Schweigern, and his transaction with his cousin Eberhard Rüdt. The combination of Schüpfergrund estates matches the Franconian family holdings in data/books/ai_2026.json; 1561-02-27.json explicitly names Albrecht zu Boxberg and rights at Kupprichhausen. The collection contains additional documents concerning other parties.",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.99,
+  "research": "The German archival contents list for item 4 names Albrecht von Rosenberg alongside the Archbishop of Mainz and Kunz von Dottenheim as holding respective one-third interests in the report on Uiffingen, Kupprichhausen, Ober- and Unterschüpf and Lengenrieden, especially for the Turkish levy. In 1561-02-27.json Albrecht is expressly styled zu Boxberg and buys further rights from Eberhard Rüdt in all five places. This specific combination of Schüpfergrund holdings identifies the Franconian house.",
   "entries": [
     {
       "source": "StAWü, Mainzer Regierungsarchiv Ritterschaft 572/2101",

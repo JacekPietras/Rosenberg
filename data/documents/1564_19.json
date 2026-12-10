@@ -1,7 +1,8 @@
 {
   "date": "1564",
-  "label": "to review",
-  "research": "The archive abstract identifies a 1564 hunting-rights agreement of Zaisolf von Rosenberg with Hans von Finsterlohe. The collection title discusses Münster and later Hatzfeld holdings, but does not state that this particular agreement concerns Münster or establish Zaisolf’s seat. Another contemporary Zaisolf of Haltenbergstetten is plausible; the original agreement is needed to distinguish namesakes.",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.97,
+  "research": "The catalogue names Zaisolf von Rosenberg and Hans von Finsterlohe as parties to the 1564 hunting-rights agreement. The same men agreed on sheep-driving rights in 1559-03-20.json and disputed the Laudenbach–Neubronn boundary in the Haltenbergstetten files in 1565 (1565_27.json). 1561-08-25.json explicitly names Zeisolf zu Haltenbergstetten and Hans von Finsterlohr zu Laudenbach in the same charter. The recurring pair and neighboring estate rights support Franken. The catalogue’s reference to Münster describes the collection, and the particular hunting ground is unspecified.",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein Ni 10 Bd 47",

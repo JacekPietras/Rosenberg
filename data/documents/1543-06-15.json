@@ -1,7 +1,8 @@
 {
   "date": "1543-06-15",
-  "label": "to review",
-  "research": "The German Hessen archival abstract names Konrad von Rosenbach as a sealer, while the English and mention field say Rosenberg. 1547-06-05.json names Konrad von Rosenbach and Anna née Büches at Lindheim; 1560-11-27.json names their son Dietrich and Adam Wais von Fauerbach among advisers. These are possible Rosenbach family leads, but the 1543 sealer’s wife, seat and kinship are not stated, and the seals are missing. Neither the common name nor a Wais association establishes his identity.",
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.95,
+  "research": "The German Hessen archival abstract names Konrad von Rosenbach as a sealer for the Wais von Fauerbach sisters at Konradsdorf. The English entry and generated mention give Rosenberg. In 1542-03-23_1.json and its companion draft 1542-03-23_2.json, Konrad von Rosenbach and Anna née Büches exchange meadows with this same convent, whose prior is Elisabeth Wais. The draft comes from the Rosenbach family papers. In 1547-06-05.json the couple reside at Lindheim, and in 1560-11-27.json Adam Wais von Fauerbach advises and seals for their son Dietrich. The exchange one year earlier and the recurring Wais association strongly support the Breuberg Rosenbach house. The sealer's exact identity remains inferential because the 1543 abstract gives no spouse or seat and the seals are missing.",
   "entries": [
     {
       "source": "HStAD, B 11, 193",

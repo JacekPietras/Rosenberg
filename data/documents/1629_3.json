@@ -1,7 +1,8 @@
 {
   "date": "1629-1630",
-  "label": "to review",
-  "research": "The abstract identifies Georg Sigmund von Rosenberg as lord of subjects at Lengenrieden in a dispute with Heckfeld. The contemporary Georg Sigmund zu Haltenbergstetten is plausible, and Neumaier discusses Lengenrieden in the Schüpf context (https://d-nb.info/1252384696/34#page=89), but this passage does not itself identify him as lord of these subjects. Consult the specific boundary dispute or estate register to establish identity.",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.99,
+  "research": "The Würzburg archival abstract expressly identifies the Lengenrieden subjects as those of Jörg Sigmund von Rosenberg in their boundary and tithe dispute with Heckfeld. 1610-08-28_1.json expressly documents the sale of Lengenrieden, Unterschüpf castle and mill, and a Sachsenflur meadow to the brothers Georg Sigmund and Albrecht Christoph von Rosenberg. This identifies the lord by the same estate and corroborates the Bauland connection already attested for Lengenrieden in 1561-02-27.json.",
   "entries": [
     {
       "source": "StAWü, Hochstift Würzburg Weltliche Regierung Gebrechenamt II R 03",

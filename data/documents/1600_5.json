@@ -1,7 +1,11 @@
 {
   "date": "1600",
-  "label": "to review",
-  "research": "The German archive abstract names Johann Christoph von Rosenbach, not Rosenberg as in the English translation. Neither his estate nor a relationship is given, and the Würzburg bishop’s correspondence alone does not establish membership in the Breuberg family.",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.76,
+  "research": "The Comburg finding aid names Johann Christoph von Rosenbach in a letter about his residence from Bishop Johann Philipp of Würzburg. Its date of 1600 conflicts with the episcopal succession, since Julius Echter held the see from 1573 to 1617 (https://www.deutsche-biographie.de/sfz37980.html). Johann Philipp von Schönborn, himself a former Comburg provost, held the Würzburg see from 1642 until 1673 (https://www.deutsche-biographie.de/ppn118610066.html). Germania Sacra identifies Franz Christoph von Rosenbach as a canon at Comburg in 1655 (https://personendatenbank.germania-sacra.de/index/gsn/052-02005-001), and his biography documents a direct link with Schönborn, who recommended him to the Collegium Germanicum in 1651 (https://wuerzburgwiki.de/wiki/Franz_Christoph_von_Rosenbach). The Orb fief charter of 1648 names Franz Christoph among the cousins of Johann Dietrich of the Breuberg Rosenbach house (1648-09-22_1.json). The same institution, episcopal patron and surname with the shared given name Christoph support that family. This is a provisional identification because the catalogue gives Johann Christoph and 1600, and the letter itself was unavailable for verification. The Franconian Hans Christoph in 1610-03-02.json is identifiable through Essingen, with no equivalent connection to this Comburg correspondence.",
   "entries": [
     {
       "source": "Staatsarchiv Ludwigsburg B 375 L Bü 373",

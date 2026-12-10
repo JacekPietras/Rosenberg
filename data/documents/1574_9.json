@@ -1,7 +1,11 @@
 {
   "date": "1574",
-  "label": "to review",
-  "research": "Other listed court inventories describe the 1550 letters, 1551 judgment, and 1574 letter together; each excerpt is retained as shared context.",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.99,
+  "research": "The court inventories describe Hans Eucharius von Rosenberg’s 1574 letter to Bishop Julius of Würzburg concerning Zaisolf’s Imperial Chamber Court suit, referred to as order no. 10946. Several inventories transmit the letter alongside Lorenz von Rosenberg’s 1550 correspondence and the 1551 judgment as shared context. 1550-11-27.json ties Hans Eucharius and Lorenz to building obligations at Rosenberg Castle, and 1559-11-20_1.json places Hans Eucharius in a joint estate agreement with Albrecht of Boxberg. 1555_9.json independently places Hans Eucharius among Albrecht’s heirs in another suit involving Zaisolf and the lordship of Haltenbergstetten. These estate and legal links establish the Franken attribution through the letter writer. The full inventory for RKG 5453 locates the 1574 letter as exhibit K in the extracts from the 1613 Würzburg commission roll (Q 14), compiled for the Schwarzenberg case over two annual fairs at Markt Bibart (RKG 1565). The commission extract was then used in the Ebersbrunn Zent jurisdiction dispute (RKG 5453), and another copy appears in the Seßlach jurisdiction litigation (RKG 8233). This pattern suggests that Würzburg used the letter as evidence on jurisdiction. The precise issue in Zeisolf’s RKG 10946 case remains unverified. https://www.gda.bayern.de/gvl/document/0f2c50b1-6e47-4924-8571-c9881e047c02",
   "entries": [
     {
       "source": "BayHStA, Reichskammergericht 5453",

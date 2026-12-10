@@ -1,7 +1,11 @@
 {
   "date": "1576",
-  "label": "to review",
-  "research": "The archive identifies a complaint by Diez von Rosenbach about Gonzenheim fiefs shared in dispute with the Mainz Carthusians. 1575_6.json names Dietz and the same Carthusian/Gonzenheim land context, but neither item gives his seat, spouse or kin. Dietrich at Stammheim in 1560-11-27.json is a possible candidate, not an established identification. Review the complaint or fief documents.",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.84,
+  "research": "The Marburg regest records Diez von Rosenbach’s complaint to Landgrave Ludwig about Gonzenheim fiefs taken from him and the Mainz Carthusians by the Homburg Keller. 1575_6.json identifies Dietz’s land in the same district and 1576_9.json records his protest involving the same authority and Carthusians. The local history of the Carthusian estate traces part of it to the Brendel of Homburg and Bellersheim families. Burggraf Johann Brendel von Homburg and Hartmann von Bellersheim sealed the Stammheim Dietrich’s marriage contract (1560-11-27.json). The recurring place, rights and social circle favor Rosenbach. The claimant’s precise title and the identities of the parcels remain unverified. https://vereinsring-gonzenheim.de/historie/Geschichte_Gonzenheims.pdf#page=2 The Hessian Historical Gazetteer independently documents the Brendel provenance of the Kartäuserhof. The regest attributes the seizure to the Homburg Keller and describes the property as Lehnsgüter. The original grantor and the earlier descent of Dietz’s fiefs remain unverified. https://lagis.hessen.de/de/orte/historisches-ortslexikon/alle-eintraege/11517",
   "entries": [
     {
       "source": "HStAM, 86, 30337",

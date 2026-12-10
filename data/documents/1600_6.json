@@ -1,7 +1,11 @@
 {
   "date": "1600",
-  "label": "to review",
-  "research": "The 1600 debt abstract names widow Ursula von Lentersheim née von Rosenberg. Biedermann (data/books/bidermann_1751.json) identifies Ursula von Rosenberg, wife of Hans Wolf von Lentersheim, as a Franconian family member but reports her death on 28 August 1586. That date contradicts a 1600 transaction by this widow: inspect the charter or establish a distinct namesake before classification.",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.86,
+  "research": "The 1600 archival abstract records Johann Philipp von Crailsheim zu Hornberg borrowing 2,500 florins from the widow Ursula von Lentersheim, née von Rosenberg. The 1582 marriage-property agreement identifies a widow of this exact name as the relict of Hans Wolf von Lentersheim zu Altenmuhr (1582-08-23_1.json). Her borrower's 1586 marriage contract identifies his wife Helena as Hans Wolf's daughter (Deutsche Adelsproben, no. 1181, https://upload.wikimedia.org/wikipedia/commons/4/4f/Deutsche_Adelsproben_%28IA_bub_gb_e60TAAAAYAAJ%29.pdf#page=178). The combination of the widow's name and the borrower's marriage into Hans Wolf's household strongly supports the Franconian attribution. Biedermann (data/books/bidermann_1751.json) gives Ursula's death as 28 August 1586, while an archival copy associates a woman of the same married and birth names with a dispute dated 1589 (1722_5.json). The loan's precise dating and the widow's identity remain short of certain.",
   "entries": [
     {
       "source": "StAN, Adelsarchiv Crailsheim, Urkunden (Staatlicher Teil) 46",

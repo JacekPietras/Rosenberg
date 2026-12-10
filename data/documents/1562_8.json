@@ -1,7 +1,11 @@
 {
   "date": "1562",
-  "label": "to review",
-  "research": "The archive names Bastian Fries as associate of Zaisolf von Rosenberg in criminal proceedings, but gives no seat, location of the acts, or kinship. The contemporary Zaisolf zu Haltenbergstetten in 1562_15.json is a possible Franconian candidate, but the name and date alone do not establish this associate’s lord. The criminal file may provide identifying details.",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.79,
+  "research": "The Stuttgart Oberrat finding aid (https://www.landesarchiv-bw.de/plink/?f=1-1334111) describes a 1562 opinion in the criminal case against Bastian Fries, called an associate of Zaisolf von Rosenberg. It gives no seat or location of the alleged arson and sheep-stabbing, and the online entry supplies no scans of the opinion. The Franconian Zaisolf is independently attested at Haltenbergstetten in 1562 (1562_15.json). Neuenstein files document his side's disputed sheep-grazing rights around Ebertsbronn (1556_9.json) and an overlapping arson feud waged against him and his subjects by the Dilling family and their associates (1560_15.json). Other records name Zaisolf zu Haltenbergstetten in the 1561 case concerning the seizure of the Ebertsbronn Schultheiss and shepherd (1561_11.json) and in the 1563 criminal proceedings he brought against Hans Dilling before the Deutschmeister (1563-04-30.json). The 1559 Castell dispute independently places Duke Christoph of Württemberg in a dispute involving this Zaisolf (1559_14.json and 1560_18.json), making the Stuttgart provenance compatible with the attribution. The chronology, disputes over sheep and documented arson feud favor Franken. The related abstracts do not name Fries, and a connection between his prosecution and the Dilling feud remains unproved.",
   "entries": [
     {
       "source": "Hauptstaatsarchiv Stuttgart A 237 a Bü 25",

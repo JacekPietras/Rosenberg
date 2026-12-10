@@ -1,7 +1,8 @@
 {
   "date": "1539-10-17",
-  "label": "to review",
-  "research": "The German archival regest names Konrad von Rosenbach, while the English and mention render the name Rosenberg. The Mainz city archive documents a 1699 grant to different bearers of the exact 16 gulden 8 Turnosen castle fief from Orb (https://faust.mainz.de/hzeig.FAU?dm=1&ind=3&sid=592751D71&zeig=Mainz+%3CMartinsburg%3E), a possible Rosenbach-family lead. The 160-year gap and matching fief terms do not on their own establish continuity or this Konrad’s relationship to the Breuberg family; an intermediate charter or genealogy is needed.",
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.95,
+  "research": "The German archival regest and provenance both say Rosenbach. The English translation and mention instead say Rosenberg. A 1509 charter of the same Darmstadt collection and Rosenbach provenance grants another castle fief on behalf of the minor Konrad von Rosenbach, son of the late Wiprecht (1509-10-22.json). The Mainz archive records a 1699 renewal for members of the Breuberg-Franconian Rosenbach family of a castle fief with the same exact payment, 16 gulden 8 Turnosen, from the Orb treasury (https://faust.mainz.de/hzeig.FAU?dm=1&ind=3&sid=592751D71&zeig=Mainz+%3CMartinsburg%3E). This combination strongly supports Rosenbach over Franken, although the intervening succession and identification of the 1539 grantee with Wiprecht's son remain unproved.",
   "entries": [
     {
       "source": "HStAD, B 8, 8/37",
