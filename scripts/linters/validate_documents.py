@@ -20,7 +20,7 @@ from given_names import name_groups
 from place_names import resolve_place_names
 
 ROOT = Path(__file__).resolve().parents[2]
-DOCUMENT_FIELDS = ("date", "place", "label", "confidence", "research", "transcribed", "deleted", "entries", "facts", "guesses", "mention")
+DOCUMENT_FIELDS = ("date", "place", "label", "confidence", "research", "researchCount", "transcribed", "deleted", "entries", "facts", "guesses", "mention")
 ENTRY_FIELDS = ("source", "url", "subheading", "summary", "german", "latin", "english", "img", "research")
 SOURCE_SUFFIX = " (http://www.klaster.vyssibrod.cz)"
 LANDESARCHIV_BW_HTTP_PREFIX = "http://www.landesarchiv-bw.de/plink/"
@@ -155,6 +155,10 @@ def has_proposed_label(labels):
     )
 
 
+def has_review_label(labels):
+    return labels == "to review" or isinstance(labels, list) and "to review" in labels
+
+
 def order_document(document):
     variants = canonical_variants()
     changed = False
@@ -182,6 +186,9 @@ def order_document(document):
         changed = True
     if "confidence" in reordered and not has_proposed_label(reordered.get("label")):
         reordered.pop("confidence")
+        changed = True
+    if "researchCount" in reordered and not has_review_label(reordered.get("label")):
+        reordered.pop("researchCount")
         changed = True
     if reordered.get("deleted") == "true":
         reordered["deleted"] = True
@@ -353,7 +360,9 @@ def main(argv=None):
                 )
                 if confidence_removed:
                     document.pop("confidence", None)
-                if labels is not None or confidence_removed:
+                count_removed = "researchCount" in document
+                document.pop("researchCount", None)
+                if labels is not None or confidence_removed or count_removed:
                     try:
                         original = path.read_text(encoding="utf-8")
                         trailing_newline = original.endswith("\n")
@@ -364,7 +373,7 @@ def main(argv=None):
                         action = (
                             "removed review label from deleted document"
                             if labels is not None
-                            else "removed confidence from document without proposed label"
+                            else "removed classification metadata from deleted document"
                         )
                         print(f"{display_path(path)}: {action}")
                     except (OSError, UnicodeError) as exc:
@@ -411,6 +420,10 @@ def main(argv=None):
                     warnings += 1
             if "research" in document and not isinstance(document["research"], str):
                 print(f"{display_path(path)}#/research: error: expected a string")
+                errors += 1
+            if "researchCount" in document and (type(document["researchCount"]) is not int
+                    or document["researchCount"] < 0):
+                print(f"{display_path(path)}#/researchCount: error: expected a nonnegative integer")
                 errors += 1
             if "confidence" in document and (isinstance(document["confidence"], bool)
                     or not isinstance(document["confidence"], (int, float))

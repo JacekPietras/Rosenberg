@@ -245,6 +245,7 @@ lists.
   "label": ["to review", "Proposed: Schenk"],
   "confidence": 0.85,
   "research": "Analysis of the document and its possible attribution to a Rosenberg house.",
+  "researchCount": 1,
   "date": "1399-02-01",
   "place": "Boxberg",
   "transcribed": true,
@@ -276,6 +277,12 @@ lists.
   `Proposed: ...` label is present.
 - `research`: optional string for analysis of the document and attempts to
   attribute it to a Rosenberg house.
+- `researchCount`: optional nonnegative integer counting completed document
+  classification research attempts while the document has the `to review`
+  label. An absent value means zero recorded attempts, including for older
+  documents whose prior research was not counted. Increment once per completed
+  attempt, including an unresolved reassessment; do not infer a count from
+  existing research. The linter removes it when `to review` is absent.
 - Entries keep `source` (the citation) and `url` as either a string or an array
   of strings, when there is one reference/link or several; they also keep their
   text fields. The document holds its merged `facts`, `guesses`, and generated
