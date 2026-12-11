@@ -258,10 +258,10 @@ test('document facts inherit the entry or document date while explicit fact date
 test('review label propositions merge nearby date ranges but keep distant periods separate', () => {
   const documents = new Map([
     ['data/documents/review.json', { label: 'to review', entries: [{ english: 'Alice appears.' }] }],
-    ['data/documents/a.json', { date: '1200', label: 'Franken', entries: [{ english: 'Alice appears.' }] }],
-    ['data/documents/b.json', { date: '1205-1220', label: 'Franken', entries: [{ english: 'Alice appears.' }] }],
-    ['data/documents/c.json', { date: '1150-1180', label: 'Franken', entries: [{ english: 'Alice appears.' }] }],
-    ['data/documents/d.json', { date: '1662', label: 'Franken', entries: [{ english: 'Alice appears.' }] }],
+    ['data/documents/a.json', { date: '1200', label: 'Uissigheim', entries: [{ english: 'Alice appears.' }] }],
+    ['data/documents/b.json', { date: '1205-1220', label: 'Uissigheim', entries: [{ english: 'Alice appears.' }] }],
+    ['data/documents/c.json', { date: '1150-1180', label: 'Uissigheim', entries: [{ english: 'Alice appears.' }] }],
+    ['data/documents/d.json', { date: '1662', label: 'Uissigheim', entries: [{ english: 'Alice appears.' }] }],
   ]);
   const { renderDocument } = createDocumentRenderer({
     state: { documents, sourcePersonPattern: /Alice/g, personPattern: [], personNameTitlesText: '', canEditDocuments: false },
@@ -269,9 +269,9 @@ test('review label propositions merge nearby date ranges but keep distant period
     distinctFamilies: new Set(), getPeople: () => [], entryAnchor: () => '',
   });
   const html = renderDocument(documents.get('data/documents/review.json'), 'data/documents/review.json', 0);
-  assert.match(html, /class="record-label">Franken \[1150-1180\]/);
-  assert.match(html, /class="record-label">Franken \[1200-1220\]/);
-  assert.match(html, /class="record-label">Franken \[1662\]/);
+  assert.match(html, /class="record-label">Uissigheim \[1150-1180\]/);
+  assert.match(html, /class="record-label">Uissigheim \[1200-1220\]/);
+  assert.match(html, /class="record-label">Uissigheim \[1662\]/);
 });
 
 test('review label proposition chips use the title-free canonical person route', async () => {
@@ -289,7 +289,7 @@ test('review label proposition chips use the title-free canonical person route',
   const targetPath = 'data/documents/target.json';
   const documents = new Map([
     [targetPath, { date: '1514-10-01', label: 'to review', entries: [{ english: agreement }] }],
-    ['data/documents/other.json', { date: '1514', label: 'Franken', entries: [{ english: agreement }] }],
+    ['data/documents/other.json', { date: '1514', label: 'Uissigheim', entries: [{ english: agreement }] }],
   ]);
   const state = {
     documents,
@@ -320,7 +320,7 @@ test('review label propositions do not parse a fact person reference as a second
     [targetPath, { date: '1601-07-05', label: 'to review', entries: [{
       english: 'Adam Hector, Johann Konrad and Hans Dietrich von Rosenberg received houses.', facts: [fact],
     }] }],
-    [otherPath, { date: '1602', label: 'Franken', entries: [{
+    [otherPath, { date: '1602', label: 'Uissigheim', entries: [{
       english: 'Konrad von Rosenberg is named.', facts: [fact],
     }] }],
   ]);
@@ -397,7 +397,7 @@ test('label propositions exclude people known only by given name, including titl
     .map((person) => ({ person }));
   const documents = new Map([
     [path, { date: '1300', mention: mentions }],
-    ['data/documents/other.json', { date: '1300', label: 'Franken', mention: mentions }],
+    ['data/documents/other.json', { date: '1300', label: 'Uissigheim', mention: mentions }],
   ]);
   window.setTimeout = setTimeout;
   const renderer = createDocumentRenderer({ state: {
@@ -415,17 +415,17 @@ test('label ranges retain the source paths for each merged or undated interval',
   const mention = [{ person: 'Alice Smith' }];
   const documents = new Map([
     [target, { date: '1300', mention }],
-    ['data/documents/a.json', { date: '1290', label: ['Franken', 'Split'], mention }],
+    ['data/documents/a.json', { date: '1290', label: ['Uissigheim', 'Split'], mention }],
     ['data/documents/split.json', { date: '1295', label: 'Split', mention }],
-    ['data/documents/b.json', { date: '1300', label: 'Franken', mention }],
-    ['data/documents/c.json', { date: '1320', label: 'Franken', mention }],
-    ['data/documents/d.json', { label: 'Franken', mention }],
-    ['data/documents/far.json', { date: '1400', label: 'Franken', mention }],
+    ['data/documents/b.json', { date: '1300', label: 'Uissigheim', mention }],
+    ['data/documents/c.json', { date: '1320', label: 'Uissigheim', mention }],
+    ['data/documents/d.json', { label: 'Uissigheim', mention }],
+    ['data/documents/far.json', { date: '1400', label: 'Uissigheim', mention }],
   ]);
   const renderer = createDocumentRenderer({ state: { documents } });
   const rows = await renderer.reviewNameLabelData(documents.get(target), target);
   assert.ok(rows[0].labels.every(({ label }) => label !== 'Split'));
-  const paths = async (years) => (await renderer.propositionDocuments(target, 'Alice Smith', 'Franken', years)).map(({ path }) => path);
+  const paths = async (years) => (await renderer.propositionDocuments(target, 'Alice Smith', 'Uissigheim', years)).map(({ path }) => path);
   assert.deepEqual(await paths('1290-1300'), ['data/documents/a.json', 'data/documents/b.json']);
   assert.deepEqual(await paths('1320'), ['data/documents/c.json']);
   assert.deepEqual(await paths(''), ['data/documents/d.json']);
@@ -437,14 +437,14 @@ test('label ranges use only the beginning of document date ranges', async () => 
   const mention = [{ person: 'Alice Smith' }];
   const documents = new Map([
     [target, { date: '1300-01-01/1400-12-31', mention }],
-    ['data/documents/a.json', { date: '1290-1390', label: 'Franken', mention }],
-    ['data/documents/b.json', { date: '1300-02--1350-03', label: 'Franken', mention }],
-    ['data/documents/far.json', { date: '1400/1450', label: 'Franken', mention }],
+    ['data/documents/a.json', { date: '1290-1390', label: 'Uissigheim', mention }],
+    ['data/documents/b.json', { date: '1300-02--1350-03', label: 'Uissigheim', mention }],
+    ['data/documents/far.json', { date: '1400/1450', label: 'Uissigheim', mention }],
   ]);
   const renderer = createDocumentRenderer({ state: { documents } });
   const rows = await renderer.reviewNameLabelData(documents.get(target), target);
   assert.deepEqual(rows[0].labels.map(({ years }) => years), ['1290-1300']);
-  assert.deepEqual((await renderer.propositionDocuments(target, 'Alice Smith', 'Franken', '1290-1300')).map(({ path }) => path), ['data/documents/a.json', 'data/documents/b.json']);
+  assert.deepEqual((await renderer.propositionDocuments(target, 'Alice Smith', 'Uissigheim', '1290-1300')).map(({ path }) => path), ['data/documents/a.json', 'data/documents/b.json']);
 });
 
 test('classified non-review documents also show mention label propositions', () => {
@@ -452,7 +452,7 @@ test('classified non-review documents also show mention label propositions', () 
   let personScanCount = 0;
   const documents = new Map([
     [path, { date: '1300', label: 'Czechia', entries: [{ english: 'Alice appears.' }] }],
-    ['data/documents/other.json', { date: '1305', label: 'Franken', entries: [{ english: 'Alice appears.' }] }],
+    ['data/documents/other.json', { date: '1305', label: 'Uissigheim', entries: [{ english: 'Alice appears.' }] }],
   ]);
   const state = {
     documents,
@@ -463,10 +463,10 @@ test('classified non-review documents also show mention label propositions', () 
     state, escapeHtml, inlineMarkup: escapeHtml, languageMarkup: () => '', formatDate: (date) => date,
     documentTitle: () => 'Document', documentYear: () => '', distinctFamilies: new Set(), getPeople: () => [], entryAnchor: () => '',
   });
-  assert.doesNotMatch(renderDocument(documents.get(path), path, 0), /Franken \[1305\]/);
+  assert.doesNotMatch(renderDocument(documents.get(path), path, 0), /Uissigheim \[1305\]/);
   assert.equal(personScanCount, 0, 'unclassified documents skip person mention scans');
   state.classifiedDocumentPaths.add(path);
-  assert.match(renderDocument(documents.get(path), path, 0), /Franken \[1305\]/);
+  assert.match(renderDocument(documents.get(path), path, 0), /Uissigheim \[1305\]/);
   assert.ok(personScanCount > 0, 'classified documents scan mentions to build propositions');
 });
 

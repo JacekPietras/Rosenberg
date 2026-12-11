@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Find Rosenberg name and seat attestations in active Franken documents.
+"""Find Rosenberg name and seat attestations in active Uissigheim documents.
 
 Examples:
-    python3 scripts/franken_attestations.py
-    python3 scripts/franken_attestations.py --name Eberhard --details
-    python3 scripts/franken_attestations.py --title Waldmannshofen --json
+    python3 scripts/uissigheim_attestations.py
+    python3 scripts/uissigheim_attestations.py --name Eberhard --details
+    python3 scripts/uissigheim_attestations.py --title Waldmannshofen --json
 """
 
 import argparse
@@ -58,7 +58,7 @@ def collect(root=ROOT):
         labels = document.get('label', [])
         if isinstance(labels, str):
             labels = [labels]
-        if document.get('deleted') or 'Franken' not in labels:
+        if document.get('deleted') or 'Uissigheim' not in labels:
             continue
         for field in ('facts', 'mention'):
             for index, item in enumerate(document.get(field, [])):
@@ -147,7 +147,7 @@ def main():
     if args.json:
         print(json.dumps(sections, ensure_ascii=False, indent=2))
         return
-    print('Franken document attestations. Unregistered names can cover multiple people.')
+    print('Uissigheim document attestations. Unregistered names can cover multiple people.')
     print('Dates describe the records. Fact spans can still contain retrospective references.')
     print('Seat titles are leads for property research.')
     for heading, groups in sections.items():

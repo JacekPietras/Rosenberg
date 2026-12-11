@@ -27,7 +27,7 @@ test('accepting a proposed family clears all proposals and the review label', as
 
 test('removing review preserves the other labels', async () => {
   const path = 'data/documents/example.json';
-  const original = { label: ['to review', 'Franken', 'Proposed: Other'], entries: [] };
+  const original = { label: ['to review', 'Uissigheim', 'Proposed: Other'], entries: [] };
   const state = { documents: new Map([[path, original]]), canEditDocuments: true, active: 'documents' };
   let click;
   let saved;
@@ -38,7 +38,7 @@ test('removing review preserves the other labels', async () => {
     setupRecordLabelSelector({ state, repository: { saveDocument: async (_, doc) => { saved = doc; return {}; } }, rerender: async () => {}, escapeHtml: String });
     const button = { dataset: { removeReviewLabel: path }, closest: () => null };
     await click({ target: { closest: (selector) => selector === '[data-remove-review-label]' ? button : null } });
-    assert.deepEqual(saved.label, ['Franken', 'Proposed: Other']);
+    assert.deepEqual(saved.label, ['Uissigheim', 'Proposed: Other']);
     assert.deepEqual(state.documents.get(path), saved);
   } finally {
     globalThis.document = previousDocument;

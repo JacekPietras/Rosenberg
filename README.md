@@ -48,9 +48,6 @@ The local server stops after 20 seconds without a viewer heartbeat. It appends
 shutdown reasons and UTC timestamps to `server.log` in the repository root,
 including heartbeat timeouts, viewer-requested restarts, termination signals,
 and unexpected errors. A forced kill or power loss cannot be recorded by the server.
-The document classification (`?`) action starts the local Kev server on demand
-when it is not already available. A Kev process started by the viewer server is
-stopped when that server exits, including after the heartbeat timeout.
 
 To print the label date ranges shown by the document's `?` button, run:
 
@@ -163,98 +160,6 @@ to this directory and removes all their labels, preserving their relative paths.
 It reports an error if the destination already exists.
 To restore a record, move its JSON file back to its original location under
 `data/documents/`.
-
-### Exploratory Kev label benchmark
-
-See [KEV.md](scripts/kev/KEV.md) for this Mac's setup, startup, API usage, and queue commands.
-
-`scripts/kev/kev_benchmark.py` sends source text from document JSONL cases to a
-local Kev `/v1/systemone` server. Each document is evaluated independently for
-the seven categories `franconian`, `schenk`, `monch`, `rorschach`, `czech`,
-`orsini`, and `unrelated`. The six family categories may overlap; `unrelated`
-means none of those families is substantively relevant and cannot coexist with
-a positive family category. Place or surname mentions alone do not establish
-family relevance. Cases contain
-`path` and `expected` fields, with optional `id`, `note`, and `source_quote`.
-The runner reads source text, citations, and document date/place, never
-existing labels, facts, guesses, or model decisions.
-
-```text
-python3 scripts/kev/kev_benchmark.py --cases /path/to/cases.jsonl
-python3 scripts/kev/kev_benchmark.py --cases /path/to/cases.jsonl --model kev-latest --limit 10
-```
-
-For this local pilot, start `scripts/kev/run_kev_local.sh` from a normal macOS
-Terminal so Kev can access Metal. The isolated runtime and model cache are
-under `/private/tmp/rosenberg-kev` and `/private/tmp/rosenberg-kev-models`;
-temporary directories may be cleared by the operating system. The launcher
-binds only `127.0.0.1:8009` and pins `jaredpalmer/kev-4b@v1.0`.
-
-The prepared 100-case pilot is in the ignored local directory
-`reports/kev-benchmark/cases.jsonl`, with setup provenance in `setup.json`.
-These are Luna-curated reference labels, not human-verified ground truth or
-a representative sample of ambiguous records. Run it with
-`python3 scripts/kev/kev_benchmark.py --cases reports/kev-benchmark/cases.jsonl --output reports/kev-benchmark/results.jsonl`.
-
-The default server is `http://127.0.0.1:8009`; `--output` selects the resumable
-JSONL result file (default `/tmp/rosenberg-kev-benchmark.jsonl`). A sidecar
-`.summary.json` reports accuracy and confusion at 0.5, Brier score, and
-exploratory abstention coverage/error at several thresholds. Results resume
-only when the source fingerprint, full question/reference definition, case ID,
-and actual server model configuration still match. Raw responses and model
-cards are retained with request IDs. Confidence figures
-are exploratory and not validated for this corpus. Oversized states and other
-HTTP errors are recorded; source documents are never modified.
-
-The local pilot's frozen prompt, source checks, validation assessment, and
-audit receipts live under the ignored `reports/kev-improvement/` directory.
-Once the validation gate passes, `python3 scripts/kev/kev_process_review_queue.py
---apply` scores the remaining active review documents locally and applies
-only the enabled family labels. Without `--apply`, it only scores and checks
-proposals. It checks source and frozen artifact hashes, preserves all other
-document fields, and performs no deletions. `backlog-status.json` records the
-current stage and final counts; `backlog-progress.log` records scoring progress.
-The job is resumable. Keep the local Kev server running until it completes.
-
-### Kev family classification
-
-`scripts/kev/kev_classify_documents.py` provides a reusable dry scorer for a single
-ten-way family choice: nine families (`franconian`, `schenk`, `monch`,
-`rorschach`, `czech`, `lengenfelder`, `orsini`, `brandenburg`, `kamptal`) plus `other` for
-all non-target material, including places, modern people, and other noble houses.
-The family definitions are in [KEV.md](scripts/kev/KEV.md).
-It accepts one document with `--document`, scored JSONL cases or, by default, scans only
-active `to review` documents. The model receives date, place, citations, titles,
-and complete German/Latin/summary text; English translations, labels, facts, guesses, and URLs
-are excluded. It writes resumable, append-only JSONL with source and prompt
-fingerprints, model identity, exact input hash/length, raw response, choice, and
-probabilities. Errors are recorded and retried on a later run. It never applies
-labels.
-
-```text
-python3 scripts/kev/kev_classify_documents.py --document data/documents/1397-04-29.json
-python3 scripts/kev/kev_classify_documents.py --cases reports/kev-benchmark/cases-scored.jsonl --config reports/kev-improvement/frozen-config.json --output reports/kev-improvement/results.jsonl
-python3 scripts/kev/kev_classify_documents.py --documents-dir data/documents --limit 20
-```
-
-An explicit `--config` overrides the default criteria and may retain the older
-task, including its original categories. The current task requires fresh validation
-before label application.
-The frozen prompt and development selection are documented in
-`reports/kev-improvement/selection.md`.
-
-`scripts/kev/kev_label_review_documents.py` runs the single-document classifier for
-each active document whose only label is `to review`. It adds every family label
-whose probability is strictly above 25%, retaining `to review`; `other` is not
-a document label. It applies labels by default and changes only the top-level
-`label` value. Use `--dry-run` to print proposals without changing documents,
-`--limit` to restrict the batch, or `--results PATH` to choose the classifier's
-resumable JSONL results file.
-
-`scripts/kev/kev_apply_labels.py` can consume a parent-approved validation gate
-artifact and classifier JSONL. It defaults to a dry run and writes JSONL audit
-receipts. `--apply` is required to update only eligible top-level document
-labels; source text, facts, and nested fields are checked and preserved.
 
 ### Search archives
 

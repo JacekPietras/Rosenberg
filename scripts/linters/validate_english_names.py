@@ -84,9 +84,9 @@ def suggested_name(match, given_names, surnames, labels=()):
         return match.group(0)
     byname = match.group('byname') or ''
     if surname.casefold() == 'rosenberg':
-        if byname or ('franken' not in labels and 'schenk' in labels and 'rosenbach' not in labels):
+        if byname or ('uissigheim' not in labels and 'schenk' in labels and 'rosenbach' not in labels):
             surname = 'Rossberg'
-        elif 'franken' not in labels and 'rosenbach' in labels:
+        elif 'uissigheim' not in labels and 'rosenbach' in labels:
             surname = 'Rosenbach'
     return f'{given}{middle}{byname} von {surname}'
 

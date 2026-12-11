@@ -40,7 +40,7 @@ class FamilyTreeServerTests(unittest.TestCase):
         self.write('data/matching.json', DEFAULTS)
         self.write('data/people.json', [{'id': 'a', 'name': 'Alex'}, {'id': 'b', 'name': 'Bea'}])
         self.write('data/tree.json', {'views': ['facts', 'with-guesses'], 'configuration': {'searchLimit': 37}})
-        self.write('data/documents/test.json', {'date': '1393', 'label': 'Franken', 'facts': [
+        self.write('data/documents/test.json', {'date': '1393', 'label': 'Uissigheim', 'facts': [
             {'type': 'parent', 'person': 'a', 'of': 'b'},
         ]})
         self.root_patch = patch.object(viewer, 'ROOT', self.root)

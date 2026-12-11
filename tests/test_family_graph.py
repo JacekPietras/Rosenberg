@@ -54,7 +54,7 @@ class FamilyGraphTests(unittest.TestCase):
         path = self.root / path
         path.parent.mkdir(parents=True, exist_ok=True)
         if path.as_posix().find('/data/documents/') >= 0 and isinstance(value, dict) and 'label' not in value:
-            value = {**value, 'label': 'Franken'}
+            value = {**value, 'label': 'Uissigheim'}
         path.write_text(value if isinstance(value, str) else json.dumps(value, ensure_ascii=False), encoding='utf-8')
 
     def test_document_level_assertions_and_mentions_build_and_export(self):
@@ -97,15 +97,19 @@ class FamilyGraphTests(unittest.TestCase):
                 self.assertTrue(any(f'{title} zu North' in n.get('titles', []) for n in tree['evidence']['facts']['nodes']))
                 self.assertEqual(('office', f'{title.lower()} north'), title_category(f'{title} zu North'))
 
-    def test_source_selection_requires_franken_only_for_documents(self):
-        self.write('data/people.json', [person('a', 'Alex')])
-        self.write('data/documents/included.json', {'label': ['Franken', 'Schenk'], 'date': '1393',
-                    'facts': [{'type': 'generic', 'person': 'Alex', 'content': 'included'}]})
+    def test_source_selection_requires_uissigheim_only_for_documents(self):
+        self.write('data/people.json', [person('a', 'Alex'), person('b', 'Bea')])
+        self.write('data/documents/included.json', {'label': ['Uissigheim', 'Schenk'], 'date': '1393',
+                    'facts': [{'type': 'generic', 'person': 'Alex', 'content': 'included'}, relation('a', 'b')]})
+        self.write('data/documents/case-variant.json', {'label': 'uISSIGHEIM', 'date': '1393',
+                    'facts': [{'type': 'generic', 'person': 'Alex', 'content': 'case variant'}, relation('a', 'b')]})
+        self.write('data/documents/proposed.json', {'label': 'Proposed: Uissigheim', 'date': '1393',
+                    'facts': [{'type': 'generic', 'person': 'Alex', 'content': 'excluded'}]})
         self.write('data/documents/no-label.json', {'label': [], 'date': '1393',
                     'facts': [{'type': 'generic', 'person': 'Alex', 'content': 'excluded'}]})
         self.write('data/documents/other-label.json', {'label': 'Schenk', 'date': '1393',
                     'facts': [{'type': 'generic', 'person': 'Alex', 'content': 'excluded'}]})
-        self.write('data/documents/deleted.json', {'label': 'Franken', 'deleted': True, 'date': '1393',
+        self.write('data/documents/deleted.json', {'label': 'Uissigheim', 'deleted': True, 'date': '1393',
                     'facts': [{'type': 'generic', 'person': 'Alex', 'content': 'excluded'}]})
         self.write('data/books/book.json', {'label': 'Schenk', 'entries': [{'date': '1393',
                     'facts': [{'type': 'generic', 'person': 'Alex', 'content': 'book', 'date': '1393'}]}]})
@@ -114,8 +118,12 @@ class FamilyGraphTests(unittest.TestCase):
         self.write('data/images/image.json', {'label': 'Schenk', 'entries': [{'date': '1393',
                     'facts': [{'type': 'generic', 'person': 'Alex', 'content': 'image', 'date': '1393'}]}]})
         inputs = load_inputs(self.root, validate=False)
-        self.assertEqual({'included', 'book', 'note', 'image'},
-                         {assertion.original['content'] for assertion in inputs.assertions})
+        self.assertEqual({'included', 'case variant', 'book', 'note', 'image'},
+                         {assertion.original['content'] for assertion in inputs.assertions if 'content' in assertion.original})
+        tree = serialize(inputs, [build(inputs)])
+        validate_generated(tree, inputs.people, self.root)
+        paths = {source['path'] for source in tree['evidence']['facts']['sources']}
+        self.assertEqual({'data/documents/included.json', 'data/documents/case-variant.json'}, paths)
 
     def inputs(self, people=None, facts=None, guesses=None):
         self.write('data/people.json', people or [person('a', 'Alex'), person('b', 'Bea'), person('c', 'Chris')])

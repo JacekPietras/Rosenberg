@@ -19,7 +19,7 @@ def excluded_document(document, path):
         return True
     value = document.get('label', [])
     values = [value] if isinstance(value, str) else value if isinstance(value, list) else []
-    return not any(isinstance(label, str) and label.casefold() == 'franken' for label in values)
+    return not any(isinstance(label, str) and label.casefold() == 'uissigheim' for label in values)
 
 
 def identities(people):

@@ -31,7 +31,7 @@ class EnglishNameContextTests(unittest.TestCase):
         cases = [
             ('Rosenbach', 'Eberhard von Rosenbach'),
             ('Schenk', 'Eberhard von Rossberg'),
-            (['Franken', 'Rosenbach', 'Schenk'], 'Eberhard von Rosenberg'),
+            (['Uissigheim', 'Rosenbach', 'Schenk'], 'Eberhard von Rosenberg'),
             (['Rosenbach', 'Schenk'], 'Eberhard von Rosenbach'),
             ([], 'Eberhard von Rosenberg'),
         ]
@@ -41,7 +41,7 @@ class EnglishNameContextTests(unittest.TestCase):
 
     def test_explicit_schenk_overrides_labels_and_standalone(self):
         text = 'Ebhart Schenk von Rosinberg and Schenk von Rosenberg.'
-        self.assertEqual(self.normalize(['Franken', 'Rosenbach'], text),
+        self.assertEqual(self.normalize(['Uissigheim', 'Rosenbach'], text),
                          'Eberhard Schenk von Rossberg and Schenk von Rossberg.')
 
     def test_other_surnames_are_not_changed(self):

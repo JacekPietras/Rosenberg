@@ -27,7 +27,7 @@ only merged and ambiguous comparisons; the rest go to the gitignored
 Source discovery and input fingerprints exclude `data/documents/deleted/`.
 Before validation or collection, the loader skips any legacy document marked
 `"deleted": true` and every document whose top-level `label` does not include
-`Franken` (case-insensitive). Other labels may also be present. Books, notes,
+`Uissigheim` (case-insensitive). Other labels may also be present. Books, notes,
 and images are all collected regardless of labels. Skipped documents add no
 facts, guesses, or prose observations to the reconstruction.
 

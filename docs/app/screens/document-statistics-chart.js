@@ -25,7 +25,7 @@ export function documentLabelCounts(documents) {
 export function renderDocumentLabelChart(labels) {
   const rank = (entry) => {
     const label = entry.label.toLocaleLowerCase();
-    return label === 'to review' ? 0 : label === 'franken' ? 1 : 2;
+    return label === 'to review' ? 0 : label === 'uissigheim' ? 1 : 2;
   };
   const entries = [...labels.values()].sort((a, b) => rank(a) - rank(b) || a.label.localeCompare(b.label));
   if (!entries.length) return '<p>No dated, labelled documents available.</p>';
@@ -46,11 +46,11 @@ export function renderDocumentLabelChart(labels) {
     const year = first + i * 10;
     return year % 100 === 0 ? `<text x="${left + i * blockWidth}" y="${bottom + 18}" text-anchor="middle">${year}</text>` : '';
   }).join('');
-  const otherEntries = entries.filter((entry) => !['to review', 'franken'].includes(entry.label.toLocaleLowerCase()));
+  const otherEntries = entries.filter((entry) => !['to review', 'uissigheim'].includes(entry.label.toLocaleLowerCase()));
   const color = (entry) => {
     const label = entry.label.toLocaleLowerCase();
     if (label === 'to review') return '#e33b3b';
-    if (label === 'franken') return '#3185e0';
+    if (label === 'uissigheim') return '#3185e0';
     const index = otherEntries.indexOf(entry);
     const lightness = otherEntries.length === 1 ? 55 : 30 + 50 * index / (otherEntries.length - 1);
     return `hsl(0 0% ${lightness}%)`;

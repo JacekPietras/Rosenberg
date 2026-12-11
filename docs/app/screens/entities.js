@@ -88,7 +88,7 @@ export function createEntityScreens({
       sourceHref: (fact) => fact.sourceHref,
       showSourceLabels: true,
       dimSourceLabels: distinctFamilies,
-      hideSourceLabels: new Set(['franken', 'important']),
+      hideSourceLabels: new Set(['uissigheim', 'important']),
       itemClass: (fact) => fact.personMatch === 'ambiguous' ? ' class="entity-fact-ambiguous"' : '',
     }); } finally { state.deferDocumentMarkupLinks = previousDeferredLinks; }
     return `<section class="entity-facts" data-deferred-entity-facts><h3>Facts</h3>${items}</section>`;
@@ -129,7 +129,7 @@ export function createEntityScreens({
       const previousDeferredLinks = state.deferDocumentMarkupLinks;
       state.deferDocumentMarkupLinks = true;
       let factsMarkup;
-      try { factsMarkup = renderFactsView(attestations, { people, places: getPlaces(), personNames: factPersonNames(), inlineMarkup, sourceHref: (fact) => fact.sourceHref, showSourceLabels: true, dimSourceLabels: distinctFamilies, hideSourceLabels: new Set(['franken', 'important']) }); }
+      try { factsMarkup = renderFactsView(attestations, { people, places: getPlaces(), personNames: factPersonNames(), inlineMarkup, sourceHref: (fact) => fact.sourceHref, showSourceLabels: true, dimSourceLabels: distinctFamilies, hideSourceLabels: new Set(['uissigheim', 'important']) }); }
       finally { state.deferDocumentMarkupLinks = previousDeferredLinks; }
       return `<article class="document person-document-heading"><h2>${escapeHtml(node.name)}</h2>${node.status === 'contextual' ? '<p>Inferred identity across source passages; dated titles, places, family context and weighted source evidence supply the links.</p>' : ''}</article><section class="entity-facts" data-deferred-entity-facts><h3>Facts</h3>${factsMarkup}</section>`;
     }

@@ -101,7 +101,7 @@ export function createDocumentRenderer({
     const values = Array.isArray(doc?.label) ? doc.label : [doc?.label];
     const labels = [...new Set(values.map((label) => String(label || '').trim())
       .filter((label) => label && !/^proposed:/i.test(label) && !['to review', 'important', 'split'].includes(label.toLocaleLowerCase())))];
-    return labels.length ? labels : values.some((label) => String(label || '').trim()) ? (state.searchIncludeUnclassified ? ['Unclassified'] : []) : ['Franken'];
+    return labels.length ? labels : values.some((label) => String(label || '').trim()) ? (state.searchIncludeUnclassified ? ['Unclassified'] : []) : ['Uissigheim'];
   }
 
   function documentYearBounds(date) {
