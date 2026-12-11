@@ -5,7 +5,12 @@ description: Coordinate and track large batches of Rosenberg document family cla
 
 # Categorization orchestrator
 
-Coordinate a large document-classification queue through the `family-document-classification` skill. Follow the user's scope, model preference, concurrency limits, and any instruction for the coordinator not to read document contents. Delegate only when authorized by the user or applicable instructions. Keep each agent's assignment to at most 10 documents; use smaller batches when requested or research complexity warrants it.
+Coordinate a large document-classification queue through the `family-document-classification` skill. 
+Follow the user's scope, model preference, concurrency limits, 
+and any instruction for the coordinator not to read document contents. 
+Delegate only when authorized by the user or applicable instructions. 
+Keep each agent's assignment to at most 10 documents; 
+use smaller batches when requested or research complexity warrants it.
 
 ## Set up the queue
 

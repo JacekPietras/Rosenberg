@@ -1219,14 +1219,18 @@ function visibleRecordPaths(paths) {
 }
 
 function documentStatistics(unrelated) {
-  const counts = { total: unrelated, unrelated, review: 0, franconian: 0, transcribed: 0, withImage: 0, withoutImage: 0, other: 0 };
+  const counts = { total: unrelated, unrelated, review: 0, reviewProposed: 0, reviewUnproposed: 0, franconian: 0, transcribed: 0, withImage: 0, withoutImage: 0, other: 0 };
   for (const path of state.manifest.documents) {
     const doc = state.documents.get(path);
     if (!doc) continue;
     counts.total++;
     const labels = recordLabelForPath(path);
     if (doc.deleted) { counts.total--; continue; }
-    if (labels.includes('to review') || labels.includes('new')) counts.review++;
+    if (labels.includes('to review') || labels.includes('new')) {
+      counts.review++;
+      if (labels.some((label) => /^proposed:/i.test(label))) counts.reviewProposed++;
+      else counts.reviewUnproposed++;
+    }
     else if (labels.includes('franken') || !labels.length || labels.every((label) => label === 'important')) {
       counts.franconian++;
       if (doc.transcribed === true) counts.transcribed++;
@@ -1247,7 +1251,7 @@ function documentStatistics(unrelated) {
   const number = (value) => value.toLocaleString();
   const node = (x, y, label, value) => `<g class="people-tree-node" transform="translate(${x} ${y})"><rect width="200" height="70" rx="6"/><text class="people-tree-name" x="100" y="25" text-anchor="middle">${label}</text><text class="people-tree-detail" x="100" y="52" text-anchor="middle">${number(value)}</text></g>`;
   const chartLabels = documentLabelCounts(state.manifest.documents.map((path) => state.documents.get(path)));
-  return `<section class="statistics-page people-tree-wrap"><div class="people-tree"><svg viewBox="0 0 1700 820" width="1700" height="820" role="img" aria-label="Data statistics tree"><path class="people-tree-parent" d="M750 90 V120 H525 V150 M750 120 H1050 V150 M750 120 H1300 V150 M525 220 V250 H250 V290 M525 250 H650 V290 M650 360 V390 H350 V430 M650 390 H650 V430 M650 390 H950 V430 M650 500 V530 H200 V570 M650 530 H450 V570 M650 530 H700 V570 M200 640 V670 H325 V710 M450 640 V670 H325 M1300 220 V250 H1050 V290 M1300 250 H1300 V290 M1300 250 H1550 V290"/>${node(650, 20, 'Data', counts.total + books + images.length)}${node(425, 150, 'Documents', counts.total)}${node(950, 150, 'Books', books)}${node(1200, 150, 'Images', images.length)}${node(950, 290, 'Armorial', armorial)}${node(1200, 290, 'Effigy', effigy)}${node(1450, 290, 'Other', images.length - armorial - effigy)}${node(150, 290, 'Unrelated', counts.unrelated)}${node(550, 290, 'von Rosenberg', counts.total - counts.unrelated)}${node(250, 430, 'Non-Franconian', counts.other)}${node(550, 430, 'Franconian', counts.franconian)}${node(850, 430, 'New, to review', counts.review)}${node(100, 570, 'Transcribed', counts.transcribed)}${node(350, 570, 'to transcribe', counts.withImage)}${node(600, 570, 'no image', counts.withoutImage)}${node(225, 710, 'Seals', seals)}</svg></div><div class="statistics-chart">${renderDocumentLabelChart(chartLabels)}</div></section>`;
+  return `<section class="statistics-page people-tree-wrap"><div class="people-tree"><svg viewBox="0 0 1700 820" width="1700" height="820" role="img" aria-label="Data statistics tree"><path class="people-tree-parent" d="M750 90 V120 H525 V150 M750 120 H1050 V150 M750 120 H1300 V150 M525 220 V250 H250 V290 M525 250 H650 V290 M650 360 V390 H350 V430 M650 390 H650 V430 M650 390 H950 V430 M950 500 V530 H950 V570 M950 530 H1200 V570 M650 500 V530 H200 V570 M650 530 H450 V570 M650 530 H700 V570 M200 640 V670 H325 V710 M450 640 V670 H325 M1300 220 V250 H1050 V290 M1300 250 H1300 V290 M1300 250 H1550 V290"/>${node(650, 20, 'Data', counts.total + books + images.length)}${node(425, 150, 'Documents', counts.total)}${node(950, 150, 'Books', books)}${node(1200, 150, 'Images', images.length)}${node(950, 290, 'Armorial', armorial)}${node(1200, 290, 'Effigy', effigy)}${node(1450, 290, 'Other', images.length - armorial - effigy)}${node(150, 290, 'Unrelated', counts.unrelated)}${node(550, 290, 'von Rosenberg', counts.total - counts.unrelated)}${node(250, 430, 'Non-Franconian', counts.other)}${node(550, 430, 'Franconian', counts.franconian)}${node(850, 430, 'New, to review', counts.review)}${node(850, 570, 'With proposal', counts.reviewProposed)}${node(1100, 570, 'Without proposal', counts.reviewUnproposed)}${node(100, 570, 'Transcribed', counts.transcribed)}${node(350, 570, 'to transcribe', counts.withImage)}${node(600, 570, 'no image', counts.withoutImage)}${node(225, 710, 'Seals', seals)}</svg></div><div class="statistics-chart">${renderDocumentLabelChart(chartLabels)}</div></section>`;
 }
 
 document.addEventListener('change', async (event) => {
