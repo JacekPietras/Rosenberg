@@ -277,12 +277,13 @@ lists.
   `Proposed: ...` label is present.
 - `research`: optional string for analysis of the document and attempts to
   attribute it to a Rosenberg house.
-- `researchCount`: optional nonnegative integer counting completed document
+- `researchCount`: optional nonnegative integer counting recorded document
   classification research attempts while the document has the `to review`
-  label. An absent value means zero recorded attempts, including for older
-  documents whose prior research was not counted. Increment once per completed
-  attempt, including an unresolved reassessment; do not infer a count from
-  existing research. The linter removes it when `to review` is absent.
+  label. An absent value means zero recorded attempts. For orchestrated
+  reviews, the selector increments it when returning a document for research.
+  For standalone reviews, increment it on completion, including unresolved
+  reviews. Existing research text does not establish a count. The linter
+  removes the field when `to review` is absent.
 - Entries keep `source` (the citation) and `url` as either a string or an array
   of strings, when there is one reference/link or several; they also keep their
   text fields. The document holds its merged `facts`, `guesses`, and generated
