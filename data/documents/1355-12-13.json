@@ -1,9 +1,10 @@
 {
   "date": "1355-12-13",
   "place": "Nürnberg",
-  "label": "to review",
-  "researchCount": 1,
-  "research": "The Regesta Imperii abstract records consent to incorporating the Sulzbach territory, including the place Rosenberg, into Bohemia. It names no Rosenberg family member or specific family right; a place reference alone does not establish a family connection. Whether a relevant family interest was affected remains unresolved.",
+  "label": ["to review", "Proposed: Sulzbach"],
+  "confidence": 0.76,
+  "researchCount": 2,
+  "research": "The Regesta Imperii abstract records consent to incorporating the Sulzbach territory, including the place Rosenberg, into Bohemia. It names no Rosenberg family member or specific family right; a place reference alone does not establish a family connection. Whether a relevant family interest was affected remains unresolved.\n\nReassessment: Gerlach’s electoral consent (https://www.regesta-imperii.de/id/f9c557b3-ea90-4c62-84ad-5047b5c4f28f) expressly includes the named places and their appurtenances. The original Latin and German versions (MGH Constitutiones XI, no. 390, pp. 210–211, https://www.dmgh.de/mgh_const_11/index.htm#page/211/mode/1up) name Rosenberg and expressly include vassals, fiefs, and feudal allegiance in the lands incorporated into the Crown. The 1343 Kastl deed (1343-02-21_1.json) identifies Friedrich der Frank von Rosenberg as Konrad Lengenvelder’s uncle and surety. In the 1357 sale (1357-02-05.json), Friedrich Voit, his mother the Voitinn of Rosenberg, Konrad Lengenfelder, and Jörg Voit recur as family and transaction participants. Schnelbögl’s edition of the 1366–68 Böhmisches Salbüchlein, pp. 96–97, 100, 107, records former Voit Burgfiefs, Örtel Lengenvelder’s Burgfief with a meadow at Rosenberg and Jörg Voit’s fief there (https://www.digitale-sammlungen.de/en/view/bsb00044498?page=96). The castle itself remained a territorial stronghold, as the royal garrison and farm entries show (p. 32). The family fiefs are independently documented, although the later register leaves their exact mid-century parcels and holders open. The consent covers the legal status of the appurtenant fiefs through the decree it endorses, although the regest names no individual tenants.",
   "entries": [
     {
       "source": "RIplus Regg. EB Mainz 2,1 n. 439",

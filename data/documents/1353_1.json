@@ -1,9 +1,10 @@
 {
   "date": "1353",
   "place": "Hagenowie",
-  "label": "to review",
-  "researchCount": 1,
-  "research": "The RI abstract records Ruprecht’s pledge of Rosenberg alongside Sulzbach and other Bavarian fortresses to King Charles and Bohemia; it names no Rosenberg family. Compare the confirmation in 1353_2.json. The locality alone does not establish that the transaction concerns the Sulzbach families or their rights, and the abstract does not rule out a relevant connection.",
+  "label": ["to review", "Proposed: Sulzbach"],
+  "confidence": 0.86,
+  "researchCount": 2,
+  "research": "The RI abstract records Ruprecht’s pledge of Rosenberg alongside Sulzbach and other Bavarian fortresses to King Charles and Bohemia; it names no Rosenberg family. Compare the confirmation in 1353_2.json. The locality alone does not establish that the transaction concerns the Sulzbach families or their rights, and the abstract does not rule out a relevant connection.\n\nReassessment: Hrubý, Archivum coronae regni Bohemiae II, no. 282, pp. 344–345 (https://www.rbmonline.cz/portal/book/1126?lpage=344 and https://www.rbmonline.cz/portal/book/1126?lpage=345), prints Ruprecht’s full charter, identifying the 20,000-mark Rosenberg transaction as a sale and expressly including vassals, vassalage, fiefs, and feudal goods. The 1343 Kastl deed (1343-02-21_1.json) identifies Friedrich der Frank von Rosenberg as Konrad Lengenvelder’s uncle and surety. In the 1357 sale (1357-02-05.json), Friedrich Voit, his mother the Voitinn of Rosenberg, Konrad Lengenfelder, and Jörg Voit recur as family and transaction participants. Schnelbögl’s edition of the 1366–68 Böhmisches Salbüchlein, pp. 96–97, 100, 107, records former Voit Burgfiefs, Örtel Lengenvelder’s Burgfief with a meadow at Rosenberg and Jörg Voit’s fief there (https://www.digitale-sammlungen.de/en/view/bsb00044498?page=96). The castle itself remained a territorial stronghold, as the royal garrison and farm entries show (p. 32). The family fiefs are independently documented, although the later register leaves their exact mid-century parcels and holders open. The transfer thus concerns the superior rights to which the established Sulzbach castle families’ holdings were attached.",
   "entries": [
     {
       "source": "RI VIII n. 183",

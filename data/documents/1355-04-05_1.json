@@ -1,9 +1,10 @@
 {
   "date": "1355-04-05",
   "place": "Rom",
-  "label": "to review",
-  "researchCount": 1,
-  "research": "The RI abstract records incorporation of Rosenberg and other former Bavarian territories into Bohemia. It names no Rosenberg family or family rights; compare the abbreviated version 1355-04-05_2.json and the earlier transaction in 1353_1.json. The place alone does not establish a connection to the Sulzbach families, and the abstract does not rule one out.",
+  "label": ["to review", "Proposed: Sulzbach"],
+  "confidence": 0.86,
+  "researchCount": 2,
+  "research": "The RI abstract records incorporation of Rosenberg and other former Bavarian territories into Bohemia. It names no Rosenberg family or family rights; compare the abbreviated version 1355-04-05_2.json and the earlier transaction in 1353_1.json. The place alone does not establish a connection to the Sulzbach families, and the abstract does not rule one out.\n\nReassessment: The original Latin and German versions (MGH Constitutiones XI, no. 390, pp. 210–211, https://www.dmgh.de/mgh_const_11/index.htm#page/211/mode/1up) name Rosenberg and expressly include vassals, fiefs, and feudal allegiance in the lands incorporated into the Crown. The 1343 Kastl deed (1343-02-21_1.json) identifies Friedrich der Frank von Rosenberg as Konrad Lengenvelder’s uncle and surety. In the 1357 sale (1357-02-05.json), Friedrich Voit, his mother the Voitinn of Rosenberg, Konrad Lengenfelder, and Jörg Voit recur as family and transaction participants. Schnelbögl’s edition of the 1366–68 Böhmisches Salbüchlein, pp. 96–97, 100, 107, records former Voit Burgfiefs, Örtel Lengenvelder’s Burgfief with a meadow at Rosenberg and Jörg Voit’s fief there (https://www.digitale-sammlungen.de/en/view/bsb00044498?page=96). The castle itself remained a territorial stronghold, as the royal garrison and farm entries show (p. 32). The family fiefs are independently documented, although the later register leaves their exact mid-century parcels and holders open. The decree directly governs the superior title and obligations attached to those local interests. No individual tenant is named.",
   "entries": [
     {
       "source": "[RIplus] Regg. Karl IV. n. 2887",

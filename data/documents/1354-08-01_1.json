@@ -1,9 +1,10 @@
 {
   "date": "1354-08-01",
   "place": "Sulzbach",
-  "label": "to review",
-  "researchCount": 1,
-  "research": "Both RI abstracts concern a settlement between Charles IV, John of Moravia and Ludwig of Brandenburg, including Rosenberg among former Bavarian holdings. Compare 1353_1.json and 1353_2.json for the transaction. No Rosenberg family or family rights are identified; the place alone does not establish a Sulzbach-family connection, and the abstract cannot exclude one.",
+  "label": ["to review", "Proposed: Sulzbach"],
+  "confidence": 0.78,
+  "researchCount": 2,
+  "research": "Both RI abstracts concern a settlement between Charles IV, John of Moravia and Ludwig of Brandenburg, including Rosenberg among former Bavarian holdings. Compare 1353_1.json and 1353_2.json for the transaction. No Rosenberg family or family rights are identified; the place alone does not establish a Sulzbach-family connection, and the abstract cannot exclude one.\n\nReassessment: The full settlement in Hrubý, Archivum coronae regni Bohemiae II, pp. 430–432 (https://www.rbmonline.cz/portal/book/1126?lpage=431), expressly excepts Rosenberg and its appurtenances from Charles and Johann’s renunciation of claims in Bavaria and refers to the documented purchase (1353_1.json), which expressly included vassalage and fiefs. The 1343 Kastl deed (1343-02-21_1.json) identifies Friedrich der Frank von Rosenberg as Konrad Lengenvelder’s uncle and surety. In the 1357 sale (1357-02-05.json), Friedrich Voit, his mother the Voitinn of Rosenberg, Konrad Lengenfelder, and Jörg Voit recur as family and transaction participants. Schnelbögl’s edition of the 1366–68 Böhmisches Salbüchlein, pp. 96–97, 100, 107, records former Voit Burgfiefs, Örtel Lengenvelder’s Burgfief with a meadow at Rosenberg and Jörg Voit’s fief there (https://www.digitale-sammlungen.de/en/view/bsb00044498?page=96). The castle itself remained a territorial stronghold, as the royal garrison and farm entries show (p. 32). The family fiefs are independently documented, although the later register leaves their exact mid-century parcels and holders open. This supports a Sulzbach connection through the rights preserved in the settlement. Brandenburg figures as Ludwig’s title and as a separate object of the settlement.",
   "entries": [
     {
       "source": "[RIplus] Regg. Karl IV. n. 2679",

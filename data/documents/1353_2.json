@@ -1,9 +1,10 @@
 {
   "date": "1353",
   "place": "Hagenau",
-  "label": "to review",
-  "researchCount": 1,
-  "research": "The RI abstract confirms lands and the sale of Rosenberg alongside Sulzbach and other Bavarian places; it names no Rosenberg family. Compare the related counter-letter abstract in 1353_1.json. A place reference alone does not establish a connection to a Sulzbach family, and the available abstract does not rule one out.",
+  "label": ["to review", "Proposed: Sulzbach"],
+  "confidence": 0.78,
+  "researchCount": 2,
+  "research": "The RI abstract confirms lands and the sale of Rosenberg alongside Sulzbach and other Bavarian places; it names no Rosenberg family. Compare the related counter-letter abstract in 1353_1.json. A place reference alone does not establish a connection to a Sulzbach family, and the available abstract does not rule one out.\n\nReassessment: The original confirmation printed by Hrubý, Archivum coronae regni Bohemiae II, pp. 346–347 (https://www.rbmonline.cz/portal/book/1126?lpage=347), treats Rosenberg and its appurtenances as already sold, referring expressly to the sale charters, while confirming Ruprecht in his other rights. The sale’s full terms expressly convey subordinate fiefs and vassalage (1353_1.json). The 1343 Kastl deed (1343-02-21_1.json) identifies Friedrich der Frank von Rosenberg as Konrad Lengenvelder’s uncle and surety. In the 1357 sale (1357-02-05.json), Friedrich Voit, his mother the Voitinn of Rosenberg, Konrad Lengenfelder, and Jörg Voit recur as family and transaction participants. Schnelbögl’s edition of the 1366–68 Böhmisches Salbüchlein, pp. 96–97, 100, 107, records former Voit Burgfiefs, Örtel Lengenvelder’s Burgfief with a meadow at Rosenberg and Jörg Voit’s fief there (https://www.digitale-sammlungen.de/en/view/bsb00044498?page=96). The castle itself remained a territorial stronghold, as the royal garrison and farm entries show (p. 32). The family fiefs are independently documented, although the later register leaves their exact mid-century parcels and holders open. The proposal concerns the transaction recited in Charles’s confirmation.",
   "entries": [
     {
       "source": "RI VIII n. 1640",
