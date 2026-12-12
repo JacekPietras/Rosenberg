@@ -1,8 +1,12 @@
 {
   "date": "1299-10-06",
-  "label": "to review",
-  "researchCount": 1,
-  "research": "The archival abstract gives only an incomplete witness name, [.] Rosenberc, in a Pfäfers–Ragaz dispute. Rorschach is geographically plausible, but the witness’s personal name and family are not established; place alone is insufficient. Searches for the fragment Rosenberc with Wildenberg, Hardegg and Twingenstein did not establish the witness’s identity. The two linked original images could permit a palaeographic reading, but the incomplete archival reading cannot be expanded from geography alone.",
+  "label": [
+    "to review",
+    "Proposed: Rorschach"
+  ],
+  "confidence": 0.96,
+  "researchCount": 2,
+  "research": "The archival abstract gives only an incomplete witness name, [.] Rosenberc, in a Pfäfers–Ragaz dispute. Rorschach is geographically plausible, but the witness’s personal name and family are not established; place alone is insufficient. Searches for the fragment Rosenberc with Wildenberg, Hardegg and Twingenstein did not establish the witness’s identity. The two linked original images could permit a palaeographic reading, but the incomplete archival reading cannot be expanded from geography alone.\n\nReassessment: Chartularium Sangallense IV, no. 2491, p. 545, note 4 (https://stadtarchiv.ch/inhalt/CS_Bd_04.pdf) expressly identifies the Rosenberc witness as a member of a branch of the Lords of Rorschach. The edition records H. de Rosenberg in the later Latin rendering and rejects the initial because the branch used Rudolf and Eglolf. The given name remains unestablished. The same edition identifies co-witness Rudolf von Hardegg as a Pfäfers monk of Hardegg near Rebstein, and Chartularium Sangallense V, no. 2908 (1314.json), attests Eglolf von Rosenberg receiving half the Hardegg castle site. This corroborates the family's local ties without identifying which member witnessed the arbitration.",
   "entries": [
     {
       "source": "StA St. Gallen, Pfäfers., 1299 X 06",

@@ -1,9 +1,13 @@
 {
   "date": "1332-01-09",
   "place": "Frankfurt",
-  "label": "to review",
-  "researchCount": 1,
-  "research": "The imperial abstract concerns Eberhard and Werner von Ramberg and Ramberg Castle. Neither a Rosenberg person nor a Rosenberg family interest is identified; the similar name does not establish a connection. Further evidence is needed before proposing deletion.",
+  "label": [
+    "to review",
+    "Proposed: delete"
+  ],
+  "confidence": 0.94,
+  "researchCount": 2,
+  "research": "The regest's Eberhard and the heirs of his late brother Werner are defending their family seat in the Pfälzerwald, the Ramburg at Ramberg near Annweiler. The same 1332 dispute over the castle and the villages' common land is identified by the Arbeitsgemeinschaft für geschichtliche Landeskunde am Oberrhein. The European Castle Institute traces the independently documented Ramberg ministerials and their Speyer cupbearership, which distinguishes them from the Würzburg Schenk von Roßberg. The charter's subject is the Ramberg heirs' rights against the six named local communities, with no Rosenberg bearer or interest identified in the detailed regest and the matching regional study. The original charter was not examined. https://ag-landeskunde-oberrhein.de/wp-content/uploads/2023/04/Protokoll_436.pdf#page=3 https://www.ebidat.de/cgi-bin/ebidat.pl?id=99",
   "entries": [
     {
       "source": "[RI VII] H. 1 n. 158",

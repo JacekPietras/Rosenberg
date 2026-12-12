@@ -1,8 +1,9 @@
 {
   "date": "1325-07-13",
-  "label": "to review",
-  "researchCount": 1,
-  "research": "The archival abstract describes Nikolaus von Burgheim’s appointment as cellarer and six unnamed sureties. It does not identify a Rosenberg family or the sureties; their identities and any relevant connection remain unresolved.",
+  "label": ["to review", "Proposed: Schenk"],
+  "confidence": 0.99,
+  "researchCount": 2,
+  "research": "The archival abstract describes Nikolaus von Burgheim’s appointment as cellarer and six unnamed sureties. It does not identify a Rosenberg family or the sureties; their identities and any relevant connection remain unresolved. Reassessment: The Staatsarchiv catalogue person index names Wolfram the Elder, Schenk von Rossberg, as well as the cellarer Nikolaus von Burgheim (https://www.gda.bayern.de/gvl/document/ae4a9d07-9c91-4ce5-b3c9-d57c9c76a1e2). The original calls Wolfram the Elder, pincerna de Rosseberg, and Berthold von Grumbach cathedral canons and principal debtors jointly liable with Nikolaus. It then names four further sureties in a separate clause (https://www.gda.bayern.de/digitalisat/iiif/ae4a9d07-9c91-4ce5-b3c9-d57c9c76a1e2/1/full/3000,/0/default.jpg). Compare Wolfram’s surety in 1323-02-16.json and his explicit Schenk kin in 1337-01-10.json. Wendehorst’s Germania Sacra lists Nikolaus von Burgheim I as cellarer in 1324–1325 (https://personendatenbank.germania-sacra.de/files/books/NF%2026%20Wendehorst%20Stift%20Neum%C3%BCnster%20W%C3%BCrzburg.pdf#page=142). The catalogue calls him Burgheim, whereas the project’s English and mention fields use Osterburken. This proposal rests on Wolfram’s express name and obligation.",
   "entries": [
     {
       "source": "StAWü, Stift Neumünster Würzburg Urkunden 1325 Juli 13",

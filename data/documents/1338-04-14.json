@@ -1,8 +1,12 @@
 {
   "date": "1338-04-14",
-  "label": "to review",
-  "researchCount": 1,
-  "research": "The archival abstract names Apel Truchsess von Rossberg and Kunigunde at Greußenheim. The distinct Truchsess office does not itself establish membership in the Schenk family or another Rosenberg house. In 1337-01-10.json an Apel Truchsess at Unterleinach held a pledge redeemed by the Schenk von Rossberg; that transaction does not establish his identity or kinship. Attribution remains unresolved.",
+  "label": [
+    "to review",
+    "Proposed: Schenk"
+  ],
+  "confidence": 0.86,
+  "researchCount": 2,
+  "research": "The Himmelspforten regest names Apel Truchsess von Rossberg and his wife Kunigunde as the recipients of the inheritable mill holding at Greußenheim. The University of Würzburg edition of Lorenz Fries's Hohe Registratur explicitly equates the Truchsessen and Schenken von Roßberg and records Fries's alteration from Schenk to Truchsess for the brothers Eberhard and Friedrich at Gadheim, involving a 74-pound pledge. In 1337-01-10.json Apel Truchsess of nearby Unterleinach is the pledgeholder redeemed for 74 pounds in the same village, Gadheim, by the three named Schenken von Roßberg. Fries no. 1947 independently summarizes the 1337 redemption for the same 74 pounds and attributes the existing pledge to the Truchsessen already discussed in his prior entry. The combined name, seat and identified transaction support Schenk attribution. The 1342 Himmelspforten charter no. 234 confirms Apel Truchsess as a hereditary tenant of another holding at Greußenheim. The precise kinship of Apel to the named Schenken remains unproved, and the 1338 archive describes his seal without identifying its emblem. https://www.gda.bayern.de/service/findmitteldatenbank/Archivalie/d7914769-e1ac-46b8-a00e-d408aeacb878 https://www.historisches-unterfranken.uni-wuerzburg.de/fries/fries-results.php?eintrag=1946 https://www.historisches-unterfranken.uni-wuerzburg.de/fries/fries-results.php?eintrag=1947 https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++3367E061-33F7-46CE-B75A-290D364B9166",
   "entries": [
     {
       "source": "StAWü, Kloster Himmelspforten Würzburg Urkunden 191",

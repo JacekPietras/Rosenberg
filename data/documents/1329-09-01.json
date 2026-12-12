@@ -1,8 +1,12 @@
 {
   "date": "1329-09-01",
-  "label": "to review",
-  "researchCount": 1,
-  "research": "The archival abstract describes Bishop Wolfram of Würzburg recording Gebhard von Brauneck’s waiver concerning Gaurettersheim. It names no Rosenberg participant or family right; the bishop is not identified in this record as a Rosenberg. The available abstract alone does not establish whether an indirect family connection exists, so classification remains open.",
+  "label": [
+    "to review",
+    "Proposed: Schenk"
+  ],
+  "confidence": 0.98,
+  "researchCount": 2,
+  "research": "The Latin charter's closing witness clause names Wolfram, cupbearer of Roßberg, alongside Otto called Wolfskeel as archdeacons of the church of Würzburg. The state archive's Personennamen index identifies this witness as Wolfram Schenk von Rossberg der Ältere, a cathedral canon and archdeacon. He is distinct from the issuing bishop Wolfram von Grumbach. The next day's episcopal confirmation (1329-09-02.json) separately identifies Wolfram pincerna de Rosenberg as archdeacon, and 1333-12-07.json gives the same office and designation. Gebhard von Brauneck's waiver concerned the Neumünster holdings at Gaurettersheim. The Schenk connection is Wolfram's direct participation as witness, with no Schenk property right in the waiver. https://www.gda.bayern.de/service/findmitteldatenbank/Archivalie/c637e871-c63d-439c-8b9b-e7f9d1b19642 https://www.gda.bayern.de/digitalisat/iiif/c637e871-c63d-439c-8b9b-e7f9d1b19642/1/full/max/0/default.jpg",
   "entries": [
     {
       "source": "StAWü, Stift Neumünster Würzburg Urkunden 1329 September 1",
