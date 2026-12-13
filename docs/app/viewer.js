@@ -496,7 +496,7 @@ function hrrLatLonCornersToView(corners, mode, calibrationCities) {
 // read as reference data rather than genealogy content. Uses a real L.marker (not L.circleMarker)
 // specifically so Leaflet's built-in drag support is available when MAP_CALIBRATION_EDITABLE
 // flips on — Leaflet's Path-based circle markers can't be made draggable.
-const HRR_CALIBRATION_POINT_ICON = L.divIcon({ className: 'calibration-point-icon', iconSize: [10, 10] });
+//const HRR_CALIBRATION_POINT_ICON = L.divIcon({ className: 'calibration-point-icon', iconSize: [10, 10] });
 
 const PLACE_ICONS = new Set(['castle', 'church', 'city', 'village']);
 
@@ -541,7 +541,7 @@ function renderMapLayer(container, places, calibrationCities, previousView) {
       const pointsEditable = MAP_EDITABLE && MAP_CALIBRATION_EDITABLE;
       calibrationCities.forEach((city) => {
         const { x, y } = warp.pixelForLatLon(city.lat, city.lon);
-        const marker = L.marker([mapDef.height - y, x], { icon: HRR_CALIBRATION_POINT_ICON, draggable: pointsEditable }).addTo(leafletMap);
+//        const marker = L.marker([mapDef.height - y, x], { icon: HRR_CALIBRATION_POINT_ICON, draggable: pointsEditable }).addTo(leafletMap);
         marker.bindPopup(escapeHtml(city.name));
         if (pointsEditable) {
           marker.on('dragend', () => {
