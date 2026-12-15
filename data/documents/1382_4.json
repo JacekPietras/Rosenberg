@@ -1,9 +1,10 @@
 {
   "date": "1382",
   "place": "Prag",
-  "label": "to review",
-  "researchCount": 1,
-  "research": "The short regest grants Lomnitz inhabitants customs privileges without naming a Rosenberg. The 1382 town charter in 1382_3.json and municipal history point to Lomnice nad Lužnicí, which the city reports entered Rožmberk ownership in 1435 (https://www.lomnice-nl.cz/volny-cas/historie/historie-mesta/). Later possession is not proof of involvement in this earlier royal grant; the fuller text may include omitted parties.",
+  "label": ["to review", "Proposed: delete"],
+  "confidence": 0.92,
+  "researchCount": 2,
+  "research": "The short regest grants Lomnitz inhabitants customs privileges without naming a Rosenberg. The 1382 town charter in 1382_3.json and municipal history point to Lomnice nad Lužnicí, which the city reports entered Rožmberk ownership in 1435 (https://www.lomnice-nl.cz/volny-cas/historie/historie-mesta/). Later possession is not proof of involvement in this earlier royal grant; the fuller text may include omitted parties. Reassessment: Haas, Codex juris municipalis IV/1, no. 123, prints the surviving Czech version of the 5 October 1382 Prague charter (https://www.rbmonline.cz/portal/book/120?lpage=178 and https://www.rbmonline.cz/portal/book/120?lpage=179). The two wagons and the Freistadt route identify this specific act. Wenceslas calls Lomnice his town and orders royal officers to honor an exemption granted directly to its inhabitants. Haas documents the 1381 transfer from Konrád z Krajku to Wenceslas. The 1513 charter of Petr z Rožmberka transmits the text, while the 1382 act summarized here documents the earlier royal privilege. The closely similar 1378 salt grants in 1378-05-25_1.json and 1378-05-25_2.json explicitly concern Rosenberg towns and name the lords as petitioners, with different destinations and terms.",
   "entries": [
     {
       "source": "[RIplus] Regg. Wenzel [n. 890]",
