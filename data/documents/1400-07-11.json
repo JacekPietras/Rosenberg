@@ -1,9 +1,13 @@
 {
   "date": "1400-07-11",
   "place": "ohne Ort",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: delete"
+  ],
+  "confidence": 0.89,
   "researchCount": 2,
-  "research": "The abbreviated regest describes the same pledged Upper Palatinate places as 1400-06-01.json, including Rosenberg near Sulzbach, but mentions no Rosenberg family or their rights. Voit holdings near Sulzbach are documented in https://www.heimatforschung-regensburg.de/2792/1/1306233_1306528-1306821_pp_290.pdf#page=148; this does not establish their involvement in this particular pledge. Searches of local records and variant place names did not establish what the full charter says about holders. No proposal pending examination of the underlying deed.",
+  "research": "The abbreviated regest describes the same pledged Upper Palatinate places as 1400-06-01.json, including Rosenberg near Sulzbach, but mentions no Rosenberg family or their rights. Voit holdings near Sulzbach are documented in https://www.heimatforschung-regensburg.de/2792/1/1306233_1306528-1306821_pp_290.pdf#page=148; this does not establish their involvement in this particular pledge. Searches of local records and variant place names did not establish what the full charter says about holders. No proposal pending examination of the underlying deed.\n\nReassessment. The fuller printed regest (Regesta Boica 11, p. 182, https://www.digitale-sammlungen.de/en/view/bsb11697675?page=188) and Ruprecht's reciprocal covenant (1400-06-01.json, Regesta Boica 11, p. 180, https://www.digitale-sammlungen.de/en/view/bsb11697675?page=186) identify the transaction as a transfer between territorial rulers of the king's pledged towns and fortresses, with rights of redemption. Rosenberg near Sulzbach is one of those securities. The 1398 adjudication between Friedrich Kemnater and Wernlein Wirt (1398-10-30.json) concerns distinct local fief parcels whose overlordship was itself in dispute. The defined subject of the July deed supports a deletion proposal at the document level. The original was not inspected, so an unabridged text could still clarify any effect on subordinate rights.",
   "entries": [
     {
       "source": "[Regg. Pfalzgrafen 2] n. 73",
