@@ -1,9 +1,10 @@
 {
   "date": "1342-11-12",
   "place": "Nürnberg",
-  "label": "to review",
-  "researchCount": 1,
-  "research": "The surviving regest describes an imperial agreement with Bishop Otto about Rothenfels and Gemünden. It names no Rosenberg or family connection, and this short abstract does not establish whether omitted parties or a relevant estate connect the document to a Rosenberg family. Classification remains unresolved.",
+  "label": ["to review", "Proposed: delete"],
+  "confidence": 0.95,
+  "researchCount": 2,
+  "research": "The imperial text and companion instruments are printed in Monumenta Boica 40, no. CXCV, pp. 429–438 (https://archive.org/download/monumentaboicae18wissgoog/monumentaboicae18wissgoog.pdf#page=466). The agreement settles the shares in Rothenfels and Gemünden formerly held by Ludwig von Rieneck called von Rothenfels, after his daughter Udelhilt relinquished her claims. The emperor’s sons receive two thirds in fief and Bishop Otto and the Würzburg Hochstift keep one third. The clauses on joint administration, protection, redemption and castle peace operate between those parties. The nearby Rosenberg-named estate in 1339-11-02.json is a different holding at Duttenbrunn under the Count of Wertheim, although a chaplain of Rothenfels bought it. This supports a deletion proposal based on the rights and parties in the full charter.",
   "entries": [
     {
       "source": "[RI VII] H. 1 n. 352",

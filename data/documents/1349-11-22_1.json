@@ -1,8 +1,9 @@
 {
   "date": "1349-11-22",
-  "label": "to review",
-  "researchCount": 1,
-  "research": "The transcription names witness and sealer Benysch von Rosenberch, but its seal description identifies the third seal as Benichsi de Harach with the Harach emblem. This discrepancy leaves his identity and any relationship to the South Bohemian Rožmberks uncertain. Hohenfurt and the regional context alone cannot resolve it; the two transcriptions reproduce the same charter.",
+  "label": ["to review", "Proposed: Czechia"],
+  "confidence": 0.82,
+  "researchCount": 2,
+  "research": "The charter names its witness and co-sealer Benysch von Rosenberch. His seal gives the Harach name and arms. Pangerl’s seal description in the 1357 Hohenfurt charter (1357-01-06_1.json) explicitly compares its Benichs de Harach seal with this 1349 charter, XCVI. In 1339-02-16_1.json, Wenichs is a son of Wohunk von Harach and the brothers call their co-sealer Peter von Rosenberg their lord. Naschenweng’s Harrach genealogy records Wenisch III as Burggraf zu Rosenberg (https://www.landesarchiv.steiermark.at/cms/dokumente/12799919_160291652/a7a9fa8a/NASCHENWENG%20Webseite%20Version%20Oktober%202020.pdf#page=775). Together these support reading the charter’s Rosenberch designation as an association with the Rožmberk seat and proposing Czechia on the strength of the connected co-sealer. His seal identifies him as a Harach, and the charter leaves his formal capacity in this transaction unstated.",
   "transcribed": true,
   "entries": [
     {

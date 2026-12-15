@@ -1,8 +1,9 @@
 {
   "date": "1349-02-04",
-  "label": "to review",
-  "researchCount": 1,
-  "research": "The entry contains two distinct charters: the February toll exemption by the Landstein brothers and a May sale by Nikolaus von Swietlik. The latter calls Krumau the town of the lords of Rosenberg only to specify the location of surety service; it does not document their affairs. A relationship of the Landstein brothers to a Rosenberg family is not established by this text alone. No proposal is made.",
+  "label": ["to review", "Proposed: Czechia"],
+  "confidence": 0.86,
+  "researchCount": 2,
+  "research": "The printed entry combines two separate charters, XCIV and XCV. In February the Landstein brothers exempt Hohenfurt from their own toll at Gratzen. They belonged to another Witigon branch, and that act establishes no Rožmberk toll right. In May Nikolaus von Swietlik’s sale places obligatory surety service, if needed, in the town of Krumau and expressly identifies it as the town of the lords of Rosenberg. The separate charter in 1349-05-21.json confirms the ownership wording (https://www.monasterium.net/mom/CZ-KAVB/VYBRO/1349_V_21/charter). The proposal is for the express attestation of Rožmberk lordship over Krumau in the May charter. The Oggold sale and its warranty belong to the seller and his sureties.",
   "transcribed": true,
   "entries": [
     {

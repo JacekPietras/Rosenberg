@@ -1,8 +1,9 @@
 {
   "date": "1347-11-26",
-  "label": "to review",
-  "researchCount": 1,
-  "research": "The archival regest concerns Konrad Wirsse called von Wachbach and a woodland sale to the Wachbach nuns. It names no Rosenberg and does not establish any kinship or family rights; a connection or its absence cannot be determined from this brief abstract. No proposal is made.",
+  "label": ["to review", "Proposed: delete"],
+  "confidence": 0.82,
+  "researchCount": 2,
+  "research": "The archival regest records Konrad Wirsse gen. von Wachbach selling his own woodland right to the Wachbach sisters. The Oberamtsbeschreibung also identifies this exact sale and gives the price as three pounds of Heller (https://de.wikisource.org/wiki/Beschreibung_des_Oberamts_Mergentheim/Kapitel_B_45). Its chronology places the sale among the Klause’s local acquisitions. A separate charter for the same institution attests the local designation Cunradus dictus Wirse alongside other Wachbach witnesses (https://www.leo-bw.de/en/detail/-/Detail/details/ORT/labw_ortslexikon/3662/Wachbach%2B-%2BAltgemeinde~Teilort), without establishing personal identity across the records. The documented right belongs to the specifically named seller and the transaction is with the local sisters. No family property or kinship link emerged from the Wachbach comparisons. The surviving sale text in this record is a regest, so omitted details remain possible.",
   "entries": [
     {
       "source": "Staatsarchiv Ludwigsburg JL 425 Bd 22 Qu. 107",
