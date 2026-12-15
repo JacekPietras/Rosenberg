@@ -95,7 +95,6 @@ export function createMapScreen({ state, escapeHtml, getMap, setMap, saveCalibra
   const mapEditable = !location.hostname.endsWith('github.io');
   const calibrationEditable = false;
   const mapById = new Map(HRR_MAPS.map((map) => [map.id, map]));
-  const calibrationIcon = typeof L === 'undefined' ? null : L.divIcon({ className: 'calibration-point-icon', iconSize: [10, 10] });
 
   function renderMapPage() {
     const buttons = [{ id: 'live', label: 'Current' }, ...HRR_MAPS.map((map) => ({ id: map.id, label: map.label }))]
@@ -158,6 +157,7 @@ export function createMapScreen({ state, escapeHtml, getMap, setMap, saveCalibra
         linkPlaceOnClick(L.marker([map.height - point.y, point.x], markerOptions(place)).addTo(leafletMap), place);
       });
       if (calibrationEditable) {
+        const calibrationIcon = L.divIcon({ className: 'calibration-point-icon', iconSize: [10, 10] });
         const { x: keyX, y: keyY } = hrrCalibrationKeys(map);
         calibrationCities.forEach((city) => {
           const point = warp.pixelForLatLon(city.lat, city.lon);
