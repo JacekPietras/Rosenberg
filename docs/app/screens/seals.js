@@ -80,11 +80,6 @@ export function createSealScreen({
     return first === last ? String(first) : `${first}-${last}`;
   }
 
-  function normalizeSealFilter(value) {
-    const label = String(value || '').trim();
-    return label.includes('?') ? 'unknown' : label.toLocaleLowerCase();
-  }
-
   function sealPersonLabel(value) {
     const label = String(value || '').trim();
     const reference = label.match(/^\[([^\]]+)\]$/);
@@ -240,5 +235,5 @@ export function createSealScreen({
     update();
   }
 
-  return { recordSealEntries, sealMatchesType, sealMatchesSelected, sealSortYear, renderSealsPage, setupSealHighlight, normalizeSealFilter };
+  return { recordSealEntries, sealMatchesType, sealMatchesSelected, sealSortYear, renderSealsPage, setupSealHighlight };
 }

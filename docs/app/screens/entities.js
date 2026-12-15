@@ -27,7 +27,6 @@ export function createEntityScreens({
     ...(!getPeople().some((person) => person.id === state.person) && state.person && !state.person.startsWith('@evidence/') ? [state.person] : [])];
   const fields = ['title', 'source', 'german', 'latin', 'english', 'facts'];
 
-  const findByName = (entities, name) => entities.find((entity) => entity.name.toLocaleLowerCase() === String(name).toLocaleLowerCase());
   const fieldText = (entry, field) => Array.isArray(entry[field]) ? entry[field].map((value) => field === 'facts' ? factText(value, getPeople()) : String(value)).join('\n') : String(entry[field] || '');
 
   function mentionsFor(entity, kind, places = [entity]) {
@@ -179,9 +178,7 @@ export function createEntityScreens({
       return `<article class="model-card"><div class="model-info"><h2 class="model-title">${markdownLinks(title)}${date ? ` [${escapeHtml(date)}]` : ''}</h2></div><div class="image-record-visual seal-entry-media">${imageMarkup(node, [seal], { path, index, imageIndex, title, crop, sealScreen: true })}</div></article>`;
     }).join('')}</div></section>` : '';
     const personPlacesMarkup = person ? '<section class="person-places-map"><div class="person-map-wrap"><div id="person-place-map" class="map-container person-place-map" role="application" aria-label="Places mentioned in this person’s facts"></div></div></section>' : '';
-    const graphPerson = state.familyGraph?.records[people.indexOf(person)];
-    const relationships = '';
-    return renderPage(person, mentions, 'person', pattern, () => '', `${relationships}${personPlacesMarkup}${imagesMarkup}${sealsMarkup}`);
+    return renderPage(person, mentions, 'person', pattern, () => '', `${personPlacesMarkup}${imagesMarkup}${sealsMarkup}`);
   }
 
   function renderPlacePage() {

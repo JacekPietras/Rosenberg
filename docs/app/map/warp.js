@@ -1,19 +1,19 @@
 export const HRR_MAP_NATIVE_WIDTH = 3715;
 export const HRR_MAP_NATIVE_HEIGHT = 3966;
-export const HRR_MAP_CALIBRATION_SEED = { x0: 1637.1, y0: 1961.6, lon0: 11.3322, lat0: 49.4340, pxPerDegreeLon: 182.0, pxPerDegreeLat: -302.9 };
+const HRR_MAP_CALIBRATION_SEED = { x0: 1637.1, y0: 1961.6, lon0: 11.3322, lat0: 49.4340, pxPerDegreeLon: 182.0, pxPerDegreeLat: -302.9 };
 
 export function hrrCalibrationKeys(mapDef) {
   return { x: `calibrated_x_${mapDef.id}`, y: `calibrated_y_${mapDef.id}` };
 }
 
-export function hrrGuessPixelForLatLon(lat, lon, mapDef) {
+function hrrGuessPixelForLatLon(lat, lon, mapDef) {
   const scaleX = mapDef.width / HRR_MAP_NATIVE_WIDTH;
   const scaleY = mapDef.height / HRR_MAP_NATIVE_HEIGHT;
   const { x0, y0, lon0, lat0, pxPerDegreeLon, pxPerDegreeLat } = HRR_MAP_CALIBRATION_SEED;
   return { x: (x0 + (lon - lon0) * pxPerDegreeLon) * scaleX, y: (y0 + (lat - lat0) * pxPerDegreeLat) * scaleY };
 }
 
-export function hrrGuessLatLonForPixel(x, y, mapDef) {
+function hrrGuessLatLonForPixel(x, y, mapDef) {
   const scaleX = mapDef.width / HRR_MAP_NATIVE_WIDTH;
   const scaleY = mapDef.height / HRR_MAP_NATIVE_HEIGHT;
   const { x0, y0, lon0, lat0, pxPerDegreeLon, pxPerDegreeLat } = HRR_MAP_CALIBRATION_SEED;

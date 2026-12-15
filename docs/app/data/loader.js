@@ -1,4 +1,3 @@
-import { imageLabels } from '../image-labels.js';
 import { buildSourcePersonPattern } from './person-name-recognition.js?v=29';
 import { buildRelationshipGraph, verifyFamilyGraph, remapSourcePerson } from './relationships.js?v=14';
 
@@ -90,7 +89,7 @@ export function createDataLoader({
       state.buildingPattern = buildPlacePattern(state.places.filter((place) => ['castle', 'church'].includes(place.category)));
       state.placePattern = buildPlacePattern(state.places);
       const ordered = [...bookPathsForStartup].sort((left, right) => bookSortYear(earlyBooks.get(right), right) - bookSortYear(earlyBooks.get(left), left) || left.localeCompare(right));
-      state.manifest = { books: ordered.map((path) => ({ path, label: earlyBooks.get(path)?.book || path })), documents: paths.filter((path) => path.startsWith('data/documents/')), notes: paths.includes('data/notes/notes.json'), images: paths.includes('data/images/images.json') ? 'data/images/images.json' : null, collections: [] };
+      state.manifest = { books: ordered.map((path) => ({ path, label: earlyBooks.get(path)?.book || path })), documents: paths.filter((path) => path.startsWith('data/documents/')), notes: paths.includes('data/notes/notes.json'), images: paths.includes('data/images/images.json') ? 'data/images/images.json' : null };
       state.sourceLoading = true;
       state.documents = earlyBooks;
       if (state.active === 'books') state.active = ordered[0];
@@ -150,7 +149,6 @@ export function createDataLoader({
       notes: paths.includes('data/notes/notes.json'),
       documents: recordPaths,
       images: paths.find((path) => path === 'data/images/images.json') || null,
-      collections: (documents.get('data/images/images.json')?.entries || []).filter((item) => imageLabels(item).includes('effigy')),
     };
     state.documents = documents;
     state.sourceLoading = false;

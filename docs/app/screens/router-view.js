@@ -17,7 +17,6 @@ export async function renderActiveScreen({
   setupPeopleTreeZoom,
   renderMapPage,
   setupMap,
-  render3dPage,
   renderImagesPage,
   setupImageFilters,
   visibleRecordPaths,

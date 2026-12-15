@@ -1,4 +1,4 @@
-export function hasPolishBook(state) {
+function hasPolishBook(state) {
   return state.active?.startsWith('data/books/') && (state.documents.get(state.active)?.entries || []).some((entry) => String(entry.polish || '').trim());
 }
 

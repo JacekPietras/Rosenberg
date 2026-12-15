@@ -29,7 +29,7 @@ export function relationshipPanel(graph, key = null) {
   }).join('')}</ul>`).join('')}</details></li>`).join('')}</ul></section>${identityComparisons(graph, key)}`;
 }
 
-export function identityComparisons(graph, key = null) {
+function identityComparisons(graph, key = null) {
   if (!graph?.valid || !graph.comparisons?.length) return '';
   const names = new Map(graph.records.map((person) => [person._treeKey, person.name]));
   const comparisons = graph.comparisons.filter((item) => (!key || [item.person, item.candidate].includes(key))

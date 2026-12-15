@@ -93,8 +93,21 @@ export function createMapScreen({ state, escapeHtml, getMap, setMap, saveCalibra
   let selectedTo = null;
   let yearBounds = { min: 1200, max: 1700 };
   const mapEditable = !location.hostname.endsWith('github.io');
+  // Enable calibration markers for local map alignment work.
   const calibrationEditable = false;
   const mapById = new Map(HRR_MAPS.map((map) => [map.id, map]));
+
+  function calibrationCitiesForSave() {
+    return state.calibrationCities.map((city) => {
+      const raw = { variations: city.variations, lat: city.lat, lon: city.lon };
+      for (const map of HRR_MAPS) {
+        const { x, y } = hrrCalibrationKeys(map);
+        if (Number.isFinite(city[x])) raw[x] = city[x];
+        if (Number.isFinite(city[y])) raw[y] = city[y];
+      }
+      return raw;
+    });
+  }
 
   function renderMapPage() {
     const buttons = [{ id: 'live', label: 'Current' }, ...HRR_MAPS.map((map) => ({ id: map.id, label: map.label }))]
@@ -281,5 +294,5 @@ export function createMapScreen({ state, escapeHtml, getMap, setMap, saveCalibra
     });
   }
 
-  return { renderMapPage, setupMap, setupPersonMap };
+  return { renderMapPage, setupMap, setupPersonMap, calibrationCitiesForSave };
 }
