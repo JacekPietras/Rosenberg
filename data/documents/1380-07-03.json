@@ -1,8 +1,9 @@
 {
   "date": "1380-07-03",
-  "label": "to review",
-  "researchCount": 1,
-  "research": "The inventory summary names the Wachbach hermitage, Beringer Reich and the arbitrators but no Rosenberg participant. A historical account records a later 1400 sale of Wachbach wine tithe by Beringer to Weinsberg (https://de.wikisource.org/wiki/Benutzer:Rosenzweig/Weinsberg,_vormals_freie_Reichs-,_jetzt_w%C3%BCrttemb._Oberamtsstadt._Chronik_derselben/1); it does not connect this dispute to a Rosenberg. Searches for the named parties and related records did not recover the complete arbitration. The short inventory may omit witnesses or other parties, so neither delete nor a family attribution is established.",
+  "label": ["to review", "Proposed: delete"],
+  "confidence": 0.98,
+  "researchCount": 3,
+  "research": "The surviving parchment settles the relevance question. The complete recto of Staatsarchiv Ludwigsburg B 249 U 187 names all five arbitrators, Agnes von Reinsbronn and the Wachbach community, Beringer Reich and Bishop Gerhard, whose seal alone is requested in the closing clause (https://www.landesarchiv-bw.de/plink/?f=2-1865261-3). The ruling governs the Reich family’s claimed authority over admissions and management and leaves the community free to manage its property generally. The deed introduces no Rosenberg participant, kinship or specific Rosenberg holding. Reinhard von Uissigheim appears as a named surety for Beringer in the separate 1405 meadow sale (1405-09-25_1.json, https://www.landesarchiv-bw.de/plink/?f=2-1865488). That explicit later connection concerns a different property transaction and is absent from the arbitration.",
   "entries": [
     {
       "source": "Staatsarchiv Ludwigsburg JL 425 Bd 22 Qu. 107",

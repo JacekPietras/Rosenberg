@@ -1,8 +1,9 @@
 {
   "date": "1376-09-15",
-  "label": "to review",
-  "researchCount": 1,
-  "research": "The Latin transcription names an unidentified von Rosenberg as a holder of Unter Siebeneichen next to Rot von Wart. The same boundary appears in 1376-08-31.json, but that record does not identify him either. Searches for Siebeneichen, Sibenaych, Wart and Rorschach did not establish the owner’s identity. Rorschach is geographically plausible, but neither a neighboring holding nor the earlier label proves it; no proposal.",
+  "label": ["to review", "Proposed: Rorschach"],
+  "confidence": 0.96,
+  "researchCount": 2,
+  "research": "The Latin charter identifies a von Rosenberg and Rot von Wart as holders of the neighboring Unter Siebeneichen property. Chartularium Sangallense IX, no. 5534, refers its names to the companion sale, no. 5529, whose note 3 identifies the Rosenberg designation with Rosenberg at Herisau and whose note 4 locates Watt at Roggwil (https://stadtarchiv.ch/inhalt/CS_Bd_09.pdf#page=220). The same edition indexes all three references under Herisau, including the bishop’s charter in 1376-08-31.json. The Historical Dictionary of Switzerland identifies the lords taking their name from the Herisau seat as the Rorschach house (https://hls-dhs-dss.ch/de/articles/020308/2010-11-11/). This supports the family attribution. The given name of the holder remains unknown.",
   "transcribed": true,
   "entries": [
     {

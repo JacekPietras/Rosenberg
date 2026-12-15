@@ -1,8 +1,9 @@
 {
   "date": "1378-09-29",
-  "label": "to review",
-  "researchCount": 1,
-  "research": "The 1478 Feb. 22 Bobstadt tithe-sale regest is consolidated as a separate entry in data/documents/1478-02-22.json; the other inventory regest remains here. The surviving inventory regest names Appel von Crailsheim and wife Anna as sellers, but supplies no maiden name, witnesses or Rosenberg connection. The separate 1478 Bobstadt entry formerly in this inventory is in 1478-02-22.json. Searches for Appel, Anna and Erzberg, including the 1366 sale recorded at https://d-nb.info/1352322226/34, did not establish her identity or identify omitted participants in this 1378 deed. The inventory is abbreviated; the original deed or fuller regest remains needed before proposing delete or a family label.",
+  "label": ["to review", "Proposed: delete"],
+  "confidence": 0.93,
+  "researchCount": 2,
+  "research": "The short Ludwigsburg inventory regest can be matched to the original under StAN, Ritterorden, Urkunden 5661 by the sellers, buyer, properties and its explicit St Michael’s Day 1378 dating clause. The Nürnberg catalog’s separate Laufzeit field gives 1382, while its original-date field, the Ludwigsburg regest and the published Crailsheim account agree on 1378. Nürnberg records the holdings, named tenants, guarantors and co-sealers for the sale and identifies them with the Crailsheim sellers and their associates (https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++8939C7F0-4428-4A55-954C-B45C2EF3D7DF). The Beschreibung des Oberamts Crailsheim places the sale under Apel Silberin and identifies Anna as Anna von Merkingen in a 1357 transaction by the couple involving Waldhausen and the same Mühlen–Erzberg area (https://de.wikisource.org/wiki/Beschreibung_des_Oberamts_Crailsheim/Kapitel_B_1). The detailed record and the matching earlier sale support a Crailsheim-to-Teutonic Order transaction outside the Rosenberg families. The proposal is based on the fuller archival regest and published account. The separate 1478 Bobstadt entry formerly held here is recorded in 1478-02-22.json.",
   "entries": [
     {
       "source": "Staatsarchiv Ludwigsburg JL 425 Bd 19 Qu. 55",
