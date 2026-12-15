@@ -1,8 +1,9 @@
 {
   "date": "1411-09-27",
-  "label": "to review",
-  "researchCount": 1,
-  "research": "The Nuremberg archive abstract lists Katrein Haller’s family, beneficiaries and witnesses but no Rosenberg. The label-range script found no candidate; searches for the Haller, Zollner, Treuchtlingen and Dachsbach names did not establish a specific Rosenberg kinship. The abstract might omit a beneficiary or kin connection, so the will itself needs inspection before a deletion proposal. Archive: https://www.gda.bayern.de/gvl/document/32864867-4b44-4a9f-906d-adcad40d9e00.",
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.94,
+  "researchCount": 2,
+  "research": "The Nuremberg archive abstract lists Katrein Haller’s family, beneficiaries and witnesses but no Rosenberg. The label-range script found no candidate; searches for the Haller, Zollner, Treuchtlingen and Dachsbach names did not establish a specific Rosenberg kinship. Archive: https://www.gda.bayern.de/gvl/document/32864867-4b44-4a9f-906d-adcad40d9e00.\n\nThe full Bavarian catalogue entry resolves the two dates. Its Überlieferungsart is Insert and its physical description explicitly identifies the enclosing vidimus as the one issued by Ritter Hans von Rosemberg, Schultheiß of Nürnberg, on 8 November 1413, with Weygell Graser and Cunrad Paumgartner as witnesses. The matching vidimus and fuller Regesta Boica abstract are in 1413-11-08_1.json (https://www.deutsche-digitale-bibliothek.de/item/VEIJLUM3IDTFJLKOCC6DL6H6G44E5EDP). Biedermann 1751, table CCCCIII, identifies the same knight and distinctive office in his Franconian Rosenberg genealogy. The proposal reflects Hans’s documented authentication of the surviving archival witness. A role for him in the original 1411 testament or a kinship with Katrein remains unestablished.",
   "entries": [
     {
       "source": "StAN, Reichsstadt Nürnberg, Kirchen, Urkunden (St. Sebald, St. Lorenz, Moritzkapelle, Ottmarskapelle, Marienkapelle) 8/*",
