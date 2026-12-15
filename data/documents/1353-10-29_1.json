@@ -1,9 +1,10 @@
 {
   "date": "1353-10-29",
   "place": "Hagenau",
-  "label": "to review",
-  "researchCount": 1,
-  "research": "The archival regest concerns the counts palatine, King Charles IV and rights in a group of Upper Palatinate places including Rosenberg near Sulzbach. It names no Rosenberg family member and does not establish that the transaction concerned a family’s estate or rights. The Sulzbach Voit and Lengenfelder families are associated with the locality, but that place reference alone does not establish a connection to their holdings; nor does it prove that none existed. The Bavarian archival guide describes the 1353 cession as a transfer of Palatine territories (https://www.portafontium.eu/sbguide/bayhsta/254?language=de); it does not identify a family interest. Classification remains unresolved.",
+  "label": ["to review", "Proposed: Sulzbach"],
+  "confidence": 0.79,
+  "researchCount": 2,
+  "research": "Karl confirms Ruprecht the Elder’s remaining rights and recites the cession of Rosenberg Castle and its appurtenances. The same-day conveyance to which the confirmation refers expressly includes men, vassals and fiefs, see Hrubý, Archivum Coronae Regni Bohemiae II, no. 282, pp. 344–345, 350 (https://www.rbmonline.cz/portal/book/1126?lpage=344, https://www.rbmonline.cz/portal/book/1126?lpage=345, https://www.rbmonline.cz/portal/book/1126?lpage=350) and the older regest of this confirmation in deleted/1353_2.json. The 1343 charter in 1343-04-30.json names Friedrich Vogt von Rosenberg, and the published family study places Friedrich the elder, Elspet and Ulrich at the castle in 1343–44 (https://www.heimatforschung-regensburg.de/1115/1/1306233_DTL1184.pdf#page=86). The 1357 charter in 1357-02-05.json names two Voits and Chunrat Lengenvelder of Rosenberg. In the Böhmisches Salbüchlein of 1366–68, ed. Schnelbögl, pp. 32, 96, 107 (https://www.digitale-sammlungen.de/en/view/bsb00044498?page=32, https://www.digitale-sammlungen.de/en/view/bsb00044498?page=96, https://www.digitale-sammlungen.de/en/view/bsb00044498?page=107), Jörg Voit holds a fief at Rosenberg formerly held for castle service by the Haintaler, Raydenbach has a former Jörg Voit castle-service holding, and Ortel Lengenvelder of Rosenberg holds a castle-service allotment. These specific rights support a Sulzbach connection. Their precise holders and terms in 1353 remain uncertain. Proposed: Sulzbach reflects the confirmation’s account of that transfer. The Bavarian archival guide places the cession within the transfer of Palatine territories (https://www.portafontium.eu/sbguide/bayhsta/254?language=de).",
   "entries": [
     {
       "source": "[RIplus] Regg. Karl IV. n. 2257",
