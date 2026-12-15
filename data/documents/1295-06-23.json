@@ -5,8 +5,8 @@
     "Proposed: Schenk"
   ],
   "confidence": 0.99,
-  "researchCount": 2,
   "research": "The archival abstract concerns a Neumünster house gift and Gisela’s life interest; it names no Rosenberg or identifiable kin. Würzburg and Stift Haug alone do not identify a family, and the abstract may omit witnesses; classification remains unresolved. Follow-up: the range script found no labeled date range. Searches for Lupold von Weiltingen, Dietmar, Gisela and Neumünster did not identify a Rosenberg relationship or a complete transcription. The archive provides an image, but an adequate reading of its full text and witnesses has not been established.\n\nReassessment: The full Latin charter in Monumenta Boica 38, no. LXXIV, pp. 129–130 (https://books.google.com/books?id=jeEzAAAAMAAJ&pg=PA129), resolves the abbreviated abstract: Cunrado de Rosseberg and Wolframo de Lynach appear together as cathedral canons in the witness clause. The state archive's Personennamen field for WU 5767 (https://www.gda.bayern.de/gvl/document/06710114-034e-476b-9ca2-8745a46c74dd) identifies the witness as Konrad Schenk von Rossberg, Domherr zu Würzburg. The other exemplar gives Gisela the byname de Arbore Rosarum, with no established relation to a Rosenberg house. The proposal rests on Konrad's stated role and the archive's specific identification.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "StAWü, Stift Neumünster Würzburg Urkunden 1295 Juni 23",
@@ -15,7 +15,7 @@
         "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++758F2BFF-DB08-403B-BC11-7E772E4ED674&parent_id="
       ],
       "german": "Die Aussteller schenken dem Empfänger auf Bitten des Propstes von Stift Haug Lupold von Weiltingen ein Haus hinter der Kapelle St. Gallus, das ihnen ein gewisser Dietmar geschenkt hat. Das Haus bleibt aber bis zu ihrem Tod im Besitz von Frau Gisela, die es von den Ausstellern als Leibgeding erworben hatte.\nAussteller:  Dekan und Kapitel des Stifts Neumünster\nEmpfänger:  Nikolaus, Vikar in der St. Galluskapelle in Würzburg\n\nSiegler bzw. Siegel:  S 1: Stift Neumünster, Kapitel, besch.\nS 2: Offizial, besch.\n\nBesiegelung/Beglaubigung: Siehe Feld: Äußere Beschreibung",
-      "english": "At the request of Lupold von Weiltingen, provost of Stift Haug, the issuers give the recipient a house behind the chapel of St. Gallus, which a certain Dietmar had given them. However, the house remains in Frau Gisela’s possession until her death, as she had acquired it from the issuers as a life annuity.\nIssuers: The dean and chapter of Neumünster Abbey.\nRecipient: Nikolaus, vicar at the chapel of St. Gallus in Würzburg.\nSeals: S1, chapter of Neumünster Abbey, damaged; S2, official, damaged.\nMentioned: Wolfram von Lynach, Cunrad de Rossberg, canonicus\nAuthentication: See description of the exterior.",
+      "english": "At the request of Lupold von Weiltingen, provost of Stift Haug, the issuers give the recipient a house behind the chapel of St. Gallus, which a certain Dietmar had given them. However, the house remains in Frau Gisela’s possession until her death, as she had acquired it from the issuers as a life annuity.\nIssuers: The dean and chapter of Neumünster Abbey.\nRecipient: Nikolaus, vicar at the chapel of St. Gallus in Würzburg.\nSeals: S1, chapter of Neumünster Abbey, damaged; S2, official, damaged.\nMentioned: Wolfram von Lynach, Konrad von Rosenberg, canonicus\nAuthentication: See description of the exterior.",
       "img": [
         {
           "src": "https://www.gda.bayern.de/digitalisat/iiif/06710114-034e-476b-9ca2-8745a46c74dd/1/full/max/0/default.jpg"
@@ -28,6 +28,12 @@
     }
   ],
   "mention": [
+    {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "Domherr"
+      ]
+    },
     {
       "place": "wurzburg"
     }

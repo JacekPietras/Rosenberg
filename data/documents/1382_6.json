@@ -1,10 +1,13 @@
 {
   "date": "1382",
   "place": "Prag",
-  "label": ["to review", "Proposed: delete"],
+  "label": [
+    "to review",
+    "Proposed: delete"
+  ],
   "confidence": 0.94,
-  "researchCount": 2,
   "research": "The brief regest calls the presenter Provost Mikolai von Rosenburg but does not identify a family. Searches for Mikolai/Nikolaus, Rosenburg and Breslau found Germania Sacra’s account of Nikolaus von Riesenburg, Bonn provost and Breslau administrator in 1382–83; it also documents an older erroneous Rosenburg form: https://personendatenbank.germania-sacra.de/files/books/3F_20_Arend_BischoefeKonstanz.pdf (p. 49). This is a strong possible identification, but the cited Regesta Imperii page was inaccessible and the underlying four charters have not been compared; neither deletion nor a family assignment is established. Reassessment: Grünhagen’s 27 May 1382 regest names Nikolaus von Riesenburg and Johann Brunonis as the Breslau chapter’s representatives in its acknowledgment of Wenceslas’s lordship (https://www.rbmonline.cz/portal/book/474?lpage=267). Schulte discusses the chapter’s fief obligations and quotes the Grottkau instrument naming Niclas von Risenburg (https://sbc.org.pl/Content/482532/PDF/ii953-0000-01-0001.pdf#page=163). Arend, Germania Sacra, p. 49 n. 54, documents a mistaken Rosenburg form for this Bonn provost and Breslau administrator (https://rep.adw-goe.de/bitstream/handle/11858/2524/3F_20_Arend_BischoefeKonstanz.pdf?isAllowed=y&sequence=2#page=61). The office, date, parties and precise subject favor the Riesenburg identification and thus deletion. The individual four-item submission has yet to be verified against the RI entry.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "[RIplus] Regg. Wenzel, Reichssachen n. 651",

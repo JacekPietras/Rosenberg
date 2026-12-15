@@ -1,10 +1,13 @@
 {
   "date": "1342-12-15",
   "place": "Würzburg",
-  "label": ["to review", "Proposed: delete"],
+  "label": [
+    "to review",
+    "Proposed: delete"
+  ],
   "confidence": 0.94,
-  "researchCount": 2,
   "research": "Monumenta Boica 40, no. CXCIX, pp. 442–444 (https://archive.org/download/monumentaboicae18wissgoog/monumentaboicae18wissgoog.pdf#page=479), identifies the pledged property as the imperial sons’ two thirds of Gemünden and one quarter of their share of Rothenfels. Bishop Otto advanced the redemption sum to the elder and younger Ulrich von Hanau and the elder and younger Kraft von Hohenlohe under their recent agreement, and the imperial instrument traces the underlying claim to Udelhilt von Rieneck. The full terms concern the specified shares, reimbursement, and their return after repayment. The separately attested Rosenberg manor at Duttenbrunn (1339-11-02.json) was a Wertheim fief associated with Rothenfels only through its purchaser’s chaplaincy. This supports a deletion proposal.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "[RI VII] H. 1 n. 355",

@@ -1,10 +1,13 @@
 {
   "date": "1349",
   "place": "Prag",
-  "label": ["to review", "Proposed: delete"],
+  "label": [
+    "to review",
+    "Proposed: delete"
+  ],
   "confidence": 0.98,
-  "researchCount": 2,
   "research": "RI VIII cites Dobner directly. The fuller regest in 1349-12-07.json describes the same act of 7 December 1349. Dobner, Monumenta historica Boemiae III, no. VIII, pp. 336–337 (https://www.rbmonline.cz/portal/book/311?lpage=336 and https://www.rbmonline.cz/portal/book/311?lpage=337) gives Apeczko the designation of judge in Rosperg and details his local court, tavern, lands and other rights, with annual dues to the precentor of the Prague mansionaries. Ježek and Sigl, Jaroměřsko v raném středověku (https://www.arup.cas.cz/wp-content/uploads/2010/11/2007_3-male.pdf#page=125) identifies the Rosperg of this exact charter as Jasenná in the Náchod district. The tenure context is corroborated by Dobner III, no. XIII, p. 344 (https://www.rbmonline.cz/portal/book/311?lpage=344), where Karl recalls buying Jasenná and Černilov from Hynek of Náchod and granting them to the same Prague mansionaries. The act concerns a local judge and his heirs and the Prague ecclesiastical foundation. This positive identification supports Proposed: delete with high confidence. Jost von Rosenberg’s consent to the 1353 village exchange (1353-05-07.json) is a separate act. The 1349 charter assigns the judicial holding to Apeczko and his heirs and records dues to the cantor.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "RI VIII n. 1198",

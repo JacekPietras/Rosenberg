@@ -1,9 +1,12 @@
 {
   "date": "1343-02-21",
-  "label": ["to review", "Proposed: Schenk"],
+  "label": [
+    "to review",
+    "Proposed: Schenk"
+  ],
   "confidence": 0.83,
-  "researchCount": 2,
   "research": "The Staatsarchiv Würzburg catalogue identifies Lambert Schenk, canon of Stift Haug and seller of the Mühlhausen meadow rent, as [von Rossberg]. The archive’s finding aid repeats that bracketed attribution under Urkunden 185 (https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++F6445633-6113-4175-8039-185D1DBF12C1). The designation fits the documented Schenk von Roßberg family around Würzburg and Haug (ai_2026.json). Other Schenk families also supplied Würzburg clergy, including Johann Schenk von Erbach in 1353-10-31.json. The proposal therefore rests on the specific archival attribution. The archive reports all three seals lost, and no independent spelling with the full family name was located.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "StAWü, Stift Haug Würzburg Urkunden 185",

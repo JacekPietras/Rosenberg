@@ -1,10 +1,13 @@
 {
   "date": "1409-04-25",
   "place": "Rosenberg",
-  "label": ["to review", "Proposed: Vestenberg"],
+  "label": [
+    "to review",
+    "Proposed: Vestenberg"
+  ],
   "confidence": 0.96,
-  "researchCount": 2,
   "research": "The charter calls its issuer Walpurga von Vestenberg, wife of Zurch von Stetten, and names her late son Kraft and his children; it was issued at a place called Rosenberg. The Rügland branch of the Vestenbergs held a Rosenberg seat, but the charter does not identify this place or connect these individuals to that branch. The Oberamt Künzelsau account identifies Zürch and Wallburg, mother of Kraft, and refers to their 1408 dispute with the Vestenbergs (https://de.wikisource.org/wiki/Beschreibung_des_Oberamts_K%C3%BCnzelsau/Kapitel_B_27); it does not identify their Rosenberg as the Rügland seat. Searches for Walpurga/Wallburg, Zürch, Kraft, Stetten and Rügland and comparison with 1413_2.json did not establish the branch or identify the later Kraft with her deceased son. Leave unresolved.\n\nSecond review. The independent Ansbach arbitration of 9 January 1408, printed in Monumenta Zollerana VI, pp. 434–435, names the same Walpurga and Zürch von Stetten, the late Kraft’s children, Konrad von Vestenberg resident at Rügland, and a dispute involving Rosenberg property. https://archive.org/details/10000942bsb. It links this family and its guardianship dispute to the two seats independently identified by EBIDAT. https://www.ms-visucom.de/cgi-bin/ebidat.pl?id=7792. The 1409 receipt names the same deceased son and children and is issued at Rosenberg. These combined details strongly support Vestenberg; the Kraft attested in 1413 is unnecessary to the identification.",
+  "researchCount": 2,
   "transcribed": true,
   "entries": [
     {

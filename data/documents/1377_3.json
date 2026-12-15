@@ -1,10 +1,13 @@
 {
   "date": "1377",
   "place": "Tangermunde",
-  "label": ["to review", "Proposed: Czechia"],
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
   "confidence": 0.91,
-  "researchCount": 3,
   "research": "This is Huber’s regest 5789 of the same charter transcribed in 1377-06-27.json. Huber’s printed witness index, Regesta Imperii VIII, p. 677, explicitly places Heinrich 5789 under Rosenberg near Krumau on the Moldau (https://books.google.com/books?id=nINJeaElAUAC&pg=PA677). Its separate Rosenburg entry illustrates the locality distinction. The Bohemian identification is consistent with the earlier court appearances of this Heinrich’s father Ulrich and uncle Jost in the 1355 Prague act (https://pau.krakow.pl/Antemurale/tomy/Antemurale_XI_1967.pdf#page=16) and with the securely identified Heinrich in 1374-04-06.json. Magdeburg U 1, I nos. 98a–c and the Saxon transsumpt are witnesses to the same act rather than independent family identifications (https://recherche.landesarchiv.sachsen-anhalt.de/Query/archivplansuche.aspx?ID=175826; https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=70fbb47e-8bb7-4fd4-b476-10ffad0859ee). The short regest alone leaves a Brandenburg namesake possible, but the editor’s explicit cross-reference and the family’s established court presence support Czechia.",
+  "researchCount": 3,
   "entries": [
     {
       "source": "RI VIII n. 5789",

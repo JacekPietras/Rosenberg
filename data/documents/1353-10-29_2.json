@@ -1,10 +1,13 @@
 {
   "date": "1353-10-29",
   "place": "Hagenau",
-  "label": ["to review", "Proposed: Sulzbach"],
+  "label": [
+    "to review",
+    "Proposed: Sulzbach"
+  ],
   "confidence": 0.83,
-  "researchCount": 2,
   "research": "The Pfalzgrafen regest abbreviates the conveyance in which Ruprecht the Elder granted rights to Karl IV and the Bohemian crown, as the older regest in deleted/1353_1.json and the full text in Hrubý, Archivum Coronae Regni Bohemiae II, no. 282, pp. 344–345, 350 (https://www.rbmonline.cz/portal/book/1126?lpage=344, https://www.rbmonline.cz/portal/book/1126?lpage=345, https://www.rbmonline.cz/portal/book/1126?lpage=350) show. The deed includes Rosenberg Castle with appurtenances, vassals, fiefs and enfeoffed property. The 1343 charter in 1343-04-30.json names Friedrich Vogt von Rosenberg, and the published family study places Friedrich the elder, Elspet and Ulrich at the castle in 1343–44 (https://www.heimatforschung-regensburg.de/1115/1/1306233_DTL1184.pdf#page=86). The 1357 charter in 1357-02-05.json names two Voits and Chunrat Lengenvelder of Rosenberg. In the Böhmisches Salbüchlein of 1366–68, ed. Schnelbögl, pp. 32, 96, 107 (https://www.digitale-sammlungen.de/en/view/bsb00044498?page=32, https://www.digitale-sammlungen.de/en/view/bsb00044498?page=96, https://www.digitale-sammlungen.de/en/view/bsb00044498?page=107), Jörg Voit holds a fief at Rosenberg formerly held for castle service by the Haintaler, Raydenbach has a former Jörg Voit castle-service holding, and Ortel Lengenvelder of Rosenberg holds a castle-service allotment. These specific rights support a Sulzbach connection. Their precise holders and terms in 1353 remain uncertain. Proposed: Sulzbach rests on the conveyance’s express scope and the castle-specific family evidence. The Bavarian archival guide places the cession within the transfer of Palatine territories (https://www.portafontium.eu/sbguide/bayhsta/254?language=de). The full Latin charter describes a sale for the Rosenberg tranche, despite the regest’s pledge wording (Jireček, Codex juris Bohemici II/1, no. 344, https://www.rbmonline.cz/portal/book/1101?lpage=380).",
+  "researchCount": 2,
   "entries": [
     {
       "source": "RIplus Regg. Pfalzgrafen 1 n. 2752",

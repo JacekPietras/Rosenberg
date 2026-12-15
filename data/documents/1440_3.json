@@ -1,15 +1,13 @@
 {
   "date": "1440",
   "label": "Uissigheim",
-  "confidence": 0.98,
-  "researchCount": 1,
   "research": "The catalogue abstract reduces the bond to a debt of Margrave Friedrich. The recto of the digitized original identifies the bishop of Würzburg and the chapter in connection with 3,000 Rhenish florins under Friedrich’s award and names Kraft von Hohenlohe, Konrad von Weinsberg, Wiprecht von Helmstatt and Kunz von Rosenberg as principal debtors. 1437-05-19_1.json records the same award, sum and four men, specifically identifying Kunz as Konrad von Rosenberg zu Bartenstein of the Uissigheim Rosenberg house. The 1440 charter bears Count Michael’s seal. Wiprecht is styled von Helmstatt here, and the obligation supplies no affirmative link to the Helmstatt branch called von Rosenberg.",
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein GA 5 U 2945",
       "url": "https://www.landesarchiv-bw.de/plink/?f=3-193924",
       "german": "Michel Graf von Wertheim: Schuld des Markgrafen Friedrich von Brandenburg, Bürgen Kraft von Hohenlohe, Conrad von Weinsberg, Weyprecht von Helmstadt und Conz von Rosenberg; Siegel: Michel Graf von Wertheim.\n\nLaufzeit: 1440\n\nUmfang: 1 Urkunde, Pergament",
-      "english": "Michael Graf von Wertheim: debt of Markgraf Friedrich von Brandenburg, guaranteed by Kraft von Hohenlohe, Konrad von Weinsberg, Weyprecht von Helmstadt, and Kunz von Rosenberg zu Prosselsheim. Seal: Michael Graf von Wertheim.\n\nDate: 1440.\n\nExtent: 1 charter, parchment.",
+      "english": "Michael Graf von Wertheim: debt of Markgraf Friedrich von Brandenburg, guaranteed by Kraft von Hohenlohe, Konrad von Weinsberg, Wiprecht von Helmstatt, and Kunz von Rosenberg zu Prosselsheim. Seal: Michael Graf von Wertheim.\n\nDate: 1440.\n\nExtent: 1 charter, parchment.",
       "img": [
         {
           "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000193924%2F03_0000193924_0001_3-193924-1.jpg"
@@ -28,22 +26,25 @@
       ]
     },
     {
-      "place": "helmstatt"
-    },
-    {
       "person": "Konrad von Weinsberg"
     },
     {
       "person": "Kraft von Hohenlohe"
     },
     {
-      "person": "Kunz von Rosenberg"
+      "person": "Kunz von Rosenberg",
+      "personTitle": [
+        "zu Prosselsheim"
+      ]
     },
     {
       "person": "Michael von Wertheim",
       "personTitle": [
         "Graf von Wertheim"
       ]
+    },
+    {
+      "person": "Wiprecht von Helmstatt"
     }
   ]
 }

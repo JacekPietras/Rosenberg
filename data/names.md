@@ -152,7 +152,7 @@ Wernher, Werner
 Wernlein, Wirdlin
 Wigand, Weigand, Weygand, Wiegand, Wiegant, Wigandus, Wigant, Wigantus, Wygand, Wygant
 Wilhelm, Vilém, Wilhem
-Wiprecht, Weipert, Weippert, Weiprecht, Welprecht, Wibrecht, Wipert, Wipprecht, Wynprecht, Wyprecht, Weyprecht
+Wiprecht, Weipert, Weippert, Weiprecht, Welprecht, Weyprecht, Wibrecht, Wipert, Wipprecht, Wynprecht, Wyprecht
 Wirich, Weirich, Weyreich, Weyrich
 Wok, Bocho, Vok, Witiko, Wocco, Wocho, Wockh, Wocko, Wokh, Woko
 Wolfgang, Wolf, Wolff, Wolffgang

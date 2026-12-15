@@ -1,8 +1,6 @@
 {
   "date": "1435-03-21",
   "label": "Uissigheim",
-  "confidence": 0.94,
-  "researchCount": 1,
   "research": "The Nuremberg archive abstract names Thomas von Rosenberg and the Schüpf co-heirs as the city's chosen intermediaries with Eberhard von Dottenheim. The seal is missing. In 1428-08-23.json Thomas holds property between Ober- and Unterschüpf, a share of a vineyard behind Schüpf Castle, and grain tithes at Schweigern. Bauer's Uissigheim Rosenberg family account (bauer_1872.json, citing Jäger) records Thomas's earlier association with Eberhard the Younger von Dottenheim in the Heilbronn feud and infers that Thomas was seated at Schüpf. The Oberamt Heilbronn account also links the two in that feud (https://stadtarchiv.heilbronn.de/fileadmin/daten/stadtarchiv/online-publikationen/07-oab-heilbronn-1865.pdf#page=183). EBIDAT documents the shared Rosenberg–Dottenheim lordship and links the Schüpf holders to the Rosenbergs of Boxberg (https://www.ebidat.de/cgi-bin/ebidat.pl?id=7581). The matching person, associate and lordship strongly support Uissigheim over Mönch. Thomas's precise standing among the co-heirs and his identification with Else Wolfskehl's husband in 1435-10-30_2.json remain inferential.",
   "entries": [
     {
@@ -12,7 +10,7 @@
         "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++704747DA-3AF2-4F3D-B584-F5005769CC7D&parent_id="
       ],
       "german": "Thoman von Rosennberg verspricht auf ein Ersuchen der Stadt Nürnberg an ihn und die Ganerben zu Schipff zwischen ihr und Eberhart von Tottenheimb zu vermitteln.\n\nBesiegelung/Beglaubigung: mit Verschlußsiegel (fehlt).",
-      "english": "At the request of the city of Nuremberg, Thomas von Rosenberg promises to mediate between the city and Eberhart von Tottenheimb, together with the co-heirs at Schipff.\n\nSealing/authentication: with a pendant seal (missing).",
+      "english": "At the request of the city of Nuremberg, Thomas von Rosenberg promises to mediate between the city and Eberhard von Dottenheim, together with the co-heirs at Schipff.\n\nSealing/authentication: with a pendant seal (missing).",
       "img": [
         {
           "src": "https://www.gda.bayern.de/digitalisat/iiif/86f01a5e-0ccc-4a53-bae5-78e7aed4fcce/1/full/max/0/default.jpg"
@@ -24,6 +22,9 @@
     }
   ],
   "mention": [
+    {
+      "person": "Eberhard von Dottenheim"
+    },
     {
       "place": "nuremberg"
     },
