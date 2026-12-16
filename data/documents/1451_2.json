@@ -1,8 +1,12 @@
 {
   "date": "1451",
-  "label": "to review",
-  "research": "The German abstract names Magdalena von Rosenbach as Meisterin of Höchst monastery, not Rosenberg as in the translation and mention: https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=2292418. Höchst near Breuberg is a useful lead, but this record does not establish a specific family relationship; unresolved.",
-  "researchCount": 1,
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.8,
+  "research": "The archive description identifies Magdalena von Rosenbach in the lease of the convent’s farm at Ober-Höchst. The 1453 charter gives the same surname and office in the original wording (1453-09-23_1.json, https://www.monasterium.net/mom/Wertheim/a9e959db-d8f7-4fd7-b70b-f5f866b41324/charter), and 1457-02-10.json and 1457-02-15.json attest her administering the convent’s vineyards. LAGIS documents earlier Rosenbach transactions with this same convent at Breitenbrunn in 1273 and 1282, giving the local attribution an institutional link as well as a matching surname (https://www.lagis-hessen.de/de/subjects/idrec/sn/ol/id/14036). The Breuberg Rosenbach house is the best fit. The earlier charters do not establish descent, and Magdalena’s surviving documents give no parents or identifiable seal. The English translation and mention in this record render her surname as Rosenberg, whereas the archival description and the 1453 charter read Rosenbach.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "HStAD, O 61 Koob, 83",

@@ -1,8 +1,12 @@
 {
   "date": "1445-05-25",
-  "label": "to review",
-  "research": "Wertheim R-US 1445 May 25 records Heinrich Kuche von Dornberg and wife Magdalen von Rosenbach acknowledging exemption of their Neustadt farm under Breuberg: https://www.landesarchiv-bw.de/plink/?f=7-234859. Compare the same inserted grant in 1445-05-25_2.json. Meisterin Magdalena von Rosenbach at Höchst in 1453 (1453-09-23_1.json) shares the name and locality, but neither identity nor family relationship is established; she could be a different person. Breuberg locality alone cannot identify the Mönch house.",
-  "researchCount": 1,
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.76,
+  "research": "Wertheim R-US 1445 May 25 records Heinrich Kuche von Dornberg and wife Magdalen von Rosenbach acknowledging exemption of their Neustadt farm under Breuberg: https://www.landesarchiv-bw.de/plink/?f=7-234859. Compare the same inserted grant in 1445-05-25_2.json. Meisterin Magdalena von Rosenbach at Höchst in 1453 (1453-09-23_1.json) shares the name and locality, but neither identity nor family relationship is established; she could be a different person. Breuberg locality alone cannot identify the Mönch house.\n\nThe later charter 1477-07-16.json (https://www.landesarchiv-bw.de/plink/?f=7-235104) identifies Magdalena through the same husband and places 500 gulden that reverted to him at her death against the Höchst tithe at Sandbach. The Hessian historical gazetteer identifies Prising von Rosenbach as the lender of the same sum on the same tithe before 1477 (https://www.lagis-hessen.de/de/subjects/idrec/sn/ol/id/14033). The creditor, amount and security suggest the same obligation. The shared financial interest and the couple's Wertheim tenure support the Breuberg Rosenbach attribution alongside the directly attested ancestral-seat fief in 1409-01-09.json. The path by which Magdalena acquired an interest in the loan and her precise relationship to Prising remain unknown. The proposal does not rely on identifying her with the Höchst Meisterin or on treating the matching 1445 instruments as independent.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "Staatsarchiv Wertheim R-US 1445 Mai 25",

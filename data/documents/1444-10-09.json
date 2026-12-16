@@ -1,9 +1,13 @@
 {
   "date": "1444-10-09",
   "place": "Nürnberg",
-  "label": "to review",
-  "research": "RI XIII H. 26 n. 76 addresses the Bohemian estates concerning Wilhelm von Eulenburg and Elbogen; its abstract names no Rosenberg. Although a Bohemian estates meeting could include members of that family, the abstract does not explicitly identify such participation or an interest in this transaction.",
-  "researchCount": 1,
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.96,
+  "research": "RI XIII H. 26 n. 76 addresses the Bohemian estates concerning Wilhelm von Eulenburg and Elbogen; its abstract names no Rosenberg. Although a Bohemian estates meeting could include members of that family, the abstract does not explicitly identify such participation or an interest in this transaction.\n\nThe same Elbogen dispute later prompted an explicit royal request to Ulrich II of Rožmberk to mediate between the opposing sides (1448-07-23.json, RI XIII H. 26 n. 475). Ulrich also witnessed Sigismund's 1434 pledge of Elbogen to Kaspar Schlick in the transmitted witness list (1434-09-28_1.json). Both are concrete Czechia connections to the wider dispute. The parallel 1444 regest in the Fontes rerum Austriacarum also gives the Prague estates collectively as the addressees (https://upload.wikimedia.org/wikipedia/commons/8/88/Fontes_rerum_Austriacarum_Diplomataria_et_acta._Zweite_Abtheilung_%28IA_bub_gb_bKUUAAAAYAAJ%29.pdf#page=20). The earlier pledge and later commission do not establish Ulrich's participation in the October 1444 appeal itself. An attendance record or correspondence tying him to this appeal would resolve the classification.\n\nPalacký's edition of the Czech text, Archiv český I, p. 285, no. 16, explicitly notes a German dispatch in the same terms to Oldřich of Rožmberk and six other named lords (https://www.rbmonline.cz/portal/book/792?lpage=285). The Czech text itself addresses the estates collectively. The edition's transmission note links the 1444 royal appeal directly to the Bohemian Rosenbergs through the parallel dispatch without requiring attendance at Prague. A separate letter from Kaspar Schlick to Oldřich, dated to early May 1446 in the Listář a listinář, III, no. 127, tells him that he was present when Sigismund settled the same Elbogen dispute at Regensburg (https://www.rbmonline.cz/portal/book/1180?lpage=89). That contemporary testimony corroborates Oldřich's involvement in the matter identified in the 1444 appeal. The German dispatch itself was not inspected.",
+  "researchCount": 3,
   "entries": [
     {
       "source": "[RI XIII] H. 26 n. 76",

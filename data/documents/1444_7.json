@@ -1,9 +1,13 @@
 {
   "date": "1444",
   "place": "Nürnberg",
-  "label": "to review",
-  "research": "Chmel no. 1822 records a royal enfeoffment of Hans Praittenstain with the front castle, high court and hunting rights: https://www.regesta-imperii.de/id/1444-00-00_33_0_13_0_0_1822_1822. The abstract names no Rosenberg and does not establish whether the castle, its rights, or its holder had a family or kin connection. Additional evidence is required before a delete proposal.",
-  "researchCount": 1,
+  "label": [
+    "to review",
+    "Proposed: delete"
+  ],
+  "confidence": 0.9,
+  "research": "Chmel no. 1822 records a royal enfeoffment of Hans Praittenstain with the front castle, high court and hunting rights: https://www.regesta-imperii.de/id/1444-00-00_33_0_13_0_0_1822_1822. The abstract names no Rosenberg and does not establish whether the castle, its rights, or its holder had a family or kin connection. Additional evidence is required before a delete proposal.\n\nThe Bavarian State Office for Monument Preservation identifies the Vordere Schloss as the older, northern half of Breitenstein at Königstein (https://blfd.bayern.de/mam/information_und_service/publikationen/denkmalpflege_informationen_164.pdf#page=43). The House of Bavarian History traces Breitenstein-Königstein as the Breitensteiner family lordship and confirms its status as an imperial fief from the reign of Charles IV (https://hdbg.eu/burgen/detail/burgruine-breitenstein/214). Chmel no. 1682 (1444-08-12.json) repeats the distinctive bundle of the front castle, high court and hunting rights for Hans, and separately describes the family's longstanding hunting rights. This positively identifies the grant as a renewal of Breitensteiner tenure at its own seat. The wider fief register's uncertain Wirt entry is separate from Hans's grant.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "Chmel n. 1822",

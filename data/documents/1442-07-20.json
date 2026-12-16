@@ -1,8 +1,9 @@
 {
   "date": "1442-07-20",
-  "label": "to review",
-  "research": "Reassessment: the 1442 confirmation incorporates an earlier judgment naming Hermannus Rosenberg, canon of Mainz St. Maria ad gradus (https://www.regesta-imperii.de/id/1442-07-20_1_0_13_0_1_16_ca16). A later Herman appears at the same institution in 1444-07-06.json, but the judgment is substantially earlier, and neither membership nor similar names establish Mainz patrician ancestry or distinguish a Franconian origin. The previous Mainz proposal was insufficiently supported; family unresolved.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: Mainz"],
+  "confidence": 0.96,
+  "research": "Previous reassessment: the 1442 confirmation incorporates an earlier judgment naming Hermannus Rosenberg, canon of Mainz St. Maria ad gradus (https://www.regesta-imperii.de/id/1442-07-20_1_0_13_0_1_16_ca16). A later Herman appears at the same institution in 1444-07-06.json, but the judgment is substantially earlier, and neither membership nor similar names establish Mainz patrician ancestry or distinguish a Franconian origin. The previous Mainz proposal was insufficiently supported; family unresolved.\n\nReassessment: Roth expressly identifies Hermann as a member of the Mainz patrician Rosenbergs, cites the 1425 Erfurt matriculation of Hermann and Jakob from Mainz, and documents Hermann as canon of Mariengreden in 1439 alongside Peter Echter at the election of Johannes von Lysura (Archiv für katholisches Kirchenrecht 80, 1900, pp. 189–190, https://archive.org/details/ArchivFuerKatholischesKirchenrecht1900). All three appear in the inserted judgment in their compatible offices. The 1444-07-06.json and 1444-09-01.json records and the archiepiscopal register of 1 March 1449 (https://www.ingrossaturbuecher.de/index.php?id=380&tx_hisodat_sources%5Baction%5D=show&tx_hisodat_sources%5Bcontroller%5D=Sources&tx_hisodat_sources%5Bsource%5D=22092) trace Hermann in the same chapter as scholaster. The inserted text prints 1401, but it contains Frederick's 1441 commission and subsequent proceedings, and the outer confirmation dates to 1442. The internal sequence supports a 1441 judgment and removes the apparent four-decade gap. The judgment directly names Hermann among those who sat with the archbishop. Roth's family attribution has no demonstrated link here to Jeckel's exact branch.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "Chmel, Anh. n. CA-16",

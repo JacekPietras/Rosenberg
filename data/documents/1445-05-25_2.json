@@ -1,8 +1,12 @@
 {
   "date": "1445-05-25",
-  "label": "to review",
-  "research": "Wertheim R-US 1445 May 25 Insert contains the grant to Heinrich Kuche von Dornberg and wife Magdalena von Rosenbach concerning their Neustadt farm under Breuberg: https://www.landesarchiv-bw.de/plink/?f=7-234860. This is the same transaction as 1445-05-25_1.json, not independent evidence. The 1453 Höchst abbess of the same name (1453-09-23_1.json) is a possible namesake; the region and shared name do not establish their identity or a family connection.",
-  "researchCount": 1,
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.76,
+  "research": "Wertheim R-US 1445 May 25 Insert contains the grant to Heinrich Kuche von Dornberg and wife Magdalena von Rosenbach concerning their Neustadt farm under Breuberg: https://www.landesarchiv-bw.de/plink/?f=7-234860. This is the same transaction as 1445-05-25_1.json, not independent evidence. The 1453 Höchst abbess of the same name (1453-09-23_1.json) is a possible namesake; the region and shared name do not establish their identity or a family connection.\n\nThe German regest gives Rosenbach. The later charter 1477-07-16.json (https://www.landesarchiv-bw.de/plink/?f=7-235104) identifies the couple again and records 500 gulden reverting to Heinrich at Magdalena's death, secured on the Höchst tithe at Sandbach. The historical gazetteer records Prising von Rosenbach lending the same sum on the same tithe before 1477 (https://www.lagis-hessen.de/de/subjects/idrec/sn/ol/id/14033). This likely shared obligation connects Magdalena to the Breuberg Rosenbach network, whose ancestral-seat fief is attested in 1409-01-09.json. The loan's transfer and the degree of kinship are unknown. The recommendation applies equally to this grant and its accompanying acknowledgment in 1445-05-25_1.json.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "Staatsarchiv Wertheim R-US 1445 Mai 25 Insert",

@@ -1,9 +1,10 @@
 {
   "date": "1452-09-01",
   "place": "Wiener Neustadt",
-  "label": "to review",
-  "research": "This treaty ends the Cilli coalition’s siege of Wiener Neustadt and arranges Ladislaus’s release. The related account in 1452-09-13.json names Bohemian Rosenbergs in that coalition. A scholarly regest of a copy of the 1 September settlement lists Heinrich von Rosenberg among named persons, but does not state his role in the excerpt: https://me.aau.at/~chdomeni/pdf/Domenig_Diss_Cilli.pdf#page=186. The present imperial confirmation does not name him or establish any particular Rosenberg right or participation; further comparison of the full instruments is needed before proposing a label.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: Czechia"],
+  "confidence": 0.99,
+  "research": "This treaty ends the Cilli coalition’s siege of Wiener Neustadt and arranges Ladislaus’s release. The related account in 1452-09-13.json names Bohemian Rosenbergs in that coalition. A scholarly regest of a copy of the 1 September settlement lists Heinrich von Rosenberg among named persons, but does not state his role in the excerpt: https://me.aau.at/~chdomeni/pdf/Domenig_Diss_Cilli.pdf#page=186. The present imperial confirmation does not name him or establish any particular Rosenberg right or participation; further comparison of the full instruments is needed before proposing a label.\n\nReassessment: Chmel, Materialien zur österreichischen Geschichte, vol. 2, no. XXV, prints the full agreement. Its concluding clause expressly names Heinrich von Rosenberg among those who knew and assented to the terms and attached their seals alongside the four mediators. The date, mediators, Monday handover and Martinmas conference match the imperial regest. Domenig’s no. 268 independently describes the Třeboň copy, and 1452-09-13.json identifies the Rosenbergs on Cilli’s side of this specific siege and handover. The full text establishes Heinrich IV’s participation in the settlement itself. https://www.digital.wienbibliothek.at/wbrobv/content/titleinfo/3079904 https://me.aau.at/~chdomeni/pdf/Domenig_Diss_Cilli.pdf#page=186",
+  "researchCount": 2,
   "entries": [
     {
       "source": "[RI XIII] H. 13 n. 254",

@@ -1,8 +1,9 @@
 {
   "date": "1444-03-11",
-  "label": "to review",
-  "research": "The German archive description calls the appointed Reinheim servant Caspar von Rosenbach, not Rosenberg as in the English translation and mention. Compare the detailed appointment https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=3082204 (1444-03-11_2.json). A specific family link has not been established; unresolved.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.86,
+  "research": "The German archive description calls the appointed Reinheim servant Caspar von Rosenbach, not Rosenberg as in the English translation and mention. Compare the detailed appointment https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=3082204 (1444-03-11_2.json). A specific family link has not been established; unresolved.\n\nReassessment. The companion appointment and enfeoffment HStAD B 3, 433 (1444-03-11_2.json) identifies the same servant, count, date and Reinheim setting, and specifies the house previously occupied by Sinold, beside the house of Kalb. In 1441 the same ruling family enfeoffed guardian Kunz Sinolt von Bessenbach on behalf of Philipp von Rosenbach, son of the late Sinolt, with the separate Sinoltshof at nearby Ueberau (1441-03-04.json, https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=6046308). Philipp’s 1445 renewal is to the same Count Philipp (1445-09-26.json), and LAGIS confirms local holdings of the Sinold von Rosenbach and Kalb von Reinheim (https://lagis.hessen.de/de/orte/historisches-ortslexikon/alle-eintraege/13461). A Caspar von Rosenbach also held a house at Raibach in the Breuberg lordship in 1445 (1445_9.json, https://www.landesarchiv-bw.de/plink/?f=7-8386, and https://www.lagis-hessen.de/de/subjects/idrec/sn/ol/id/14091). The prior occupant, nearby feudal network and documented Raibach namesake support Rosenbach. The record leaves Caspar’s exact relationship to Sinold and his identity with the Raibach holder open.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "HStAD, A 1, NACHWEIS",

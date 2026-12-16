@@ -1,8 +1,12 @@
 {
   "date": "1446",
-  "label": "to review",
-  "research": "The Jan. 8, 1501 arbitration regest is consolidated as a separate entry in data/documents/1501-01-08.json; the other inventory regesta were subsequently split into dated entries.",
-  "researchCount": 1,
+  "label": [
+    "to review",
+    "Proposed: delete"
+  ],
+  "confidence": 0.86,
+  "research": "The Jan. 8, 1501 arbitration regest is consolidated as a separate entry in data/documents/1501-01-08.json; the other inventory regesta were subsequently split into dated entries.\n\nThe surviving 1446 charter (Hohenlohe-Zentralarchiv GA 5 U 2130, https://www.landesarchiv-bw.de/plink/?f=3-192785) identifies Rüdiger Sützel and Barbara von Crailsheim as sellers and enumerates the Billingsbach and Herrentierbach castle sites and the other interests, including the Billingsbach patronage and specified tithes. The Billingsbach historical gazetteer separately tracks substantial local rights acquired with Bartenstein and the Billingsbach castle site, held as a Hohenlohe fief by Ulrich von Tierbach in 1409 (https://www.leo-bw.de/fr/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/2710/Billingsbach%2BBlaufelden%2BSHA). The Oberamt history identifies Sützel's Wittmersklingen tithe interest with the Bächlingen and Hertenstein inheritance (https://de.wikisource.org/wiki/Beschreibung_des_Oberamts_K%C3%BCnzelsau/Kapitel_B_19). The transaction trace concerns specific Sützel interests. The Rosenberg Bartenstein tenure and familiar Hohenlohe buyers concern separate interests, even where places overlap.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "Staatsarchiv Ludwigsburg JL 425 Bd 20 Qu. 147",

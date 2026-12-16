@@ -1,8 +1,12 @@
 {
   "date": "1448",
-  "label": "to review",
-  "research": "Wertheim G-Rep. 2b Rosenberg 10 is only a brief description of a six-pound castle fief of Cunzen von Rosenberg. It does not specify which castle, occupation, spouse, or other identifying context. The collection name and forename are insufficient to distinguish competing families.",
-  "researchCount": 1,
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.96,
+  "research": "The finding aid itself does not identify the castle (https://www.landesarchiv-bw.de/plink/?f=7-198895). In 1452 Hans von Rosenberg acknowledged to Count Georg of Wertheim half of Hirschlanden and six pounds of castle-fief income formerly held by his late father and owed for service at Wertheim (1452-03-21.json, https://www.landesarchiv-bw.de/plink/?f=7-198243). In 1457 the receipt identifies Hans’s father as the late Kunz and again gives six pounds of Burggeld paid on the count of Wertheim’s behalf (1457-11-19.json, https://www.landesarchiv-bw.de/plink/?f=7-199841). The amount, tenure, succession and Hirschlanden estate together strongly point to the Franconian family. The 1448 entry is too brief to establish Kunz’s precise branch or seat.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 2b Rosenberg 10",

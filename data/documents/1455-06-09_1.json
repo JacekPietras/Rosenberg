@@ -1,9 +1,10 @@
 {
   "date": "1455-06-09",
   "place": "Wiener Neustadt",
-  "label": "to review",
-  "research": "This regest leaves the parties opposed to Elector Friedrich of Saxony unnamed. The adjacent 1455-06-08.json and 1455-06-09_2.json name Heinrich von Rosenberg in a similar mediation by Ludwig of Bavaria, but the surviving abstract does not itself specify the addressees or establish this is the same document. Their connection is plausible but unconfirmed; no deletion or family proposal.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: Czechia"],
+  "confidence": 0.94,
+  "research": "This regest leaves the parties opposed to Elector Friedrich of Saxony unnamed. The adjacent 1455-06-08.json and 1455-06-09_2.json name Heinrich von Rosenberg in a similar mediation by Ludwig of Bavaria, but the surviving abstract does not itself specify the addressees or establish this is the same document. Their connection is plausible but unconfirmed; no deletion or family proposal.\n\nReassessment: The Deutsche Reichstagsakten edition groups the 7 June commission to Ludwig IX and several 9 June Wiener Neustadt letters under the same arbitration (no. 48b–e, pp. 728–730). Its contents name Heinrich IV von Rosenberg among the Bohemian recipients of 48c and list a further letter to Georg von Podiebrad and other Bohemian lords as 48e. The prior day’s dispatch in 1455-06-08.json and the named summons in 1455-06-09_2.json tie the same duke, elector, parties and mediation together. The cumulative evidence identifies the dispute as one directly involving Heinrich IV even though the addressees of H. 10 no. 135 are unnamed in the regest and its exact correspondence to the edition’s lettering is unconfirmed. https://d-nb.info/1034973738/04#page=11",
+  "researchCount": 2,
   "entries": [
     {
       "source": "[RI XIII] H. 10 n. 135",

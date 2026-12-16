@@ -1,9 +1,10 @@
 {
   "date": "1452-05-23",
   "place": "Venedig",
-  "label": "to review",
-  "research": "RI XIII H. 11 no. 257 concerns Hans von Kolditz and the Bautzen, Görlitz and Zittau administration, naming no Rosenberg: https://www.regesta-imperii.de/id/1452-05-23_2_0_13_11_0_257_257. The abbreviated record does not establish a relevant family connection or its absence; consult the complete source before deciding relevance.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: delete"],
+  "confidence": 0.93,
+  "research": "RI XIII H. 11 no. 257 concerns Hans von Kolditz and the Bautzen, Görlitz and Zittau administration, naming no Rosenberg: https://www.regesta-imperii.de/id/1452-05-23_2_0_13_11_0_257_257. The abbreviated record does not establish a relevant family connection or its absence; consult the complete source before deciding relevance.\n\nReassessment: Elfie-Marita Eibl, Die Lausitzen zwischen Böhmen, Brandenburg und Sachsen, pp. 327–330, discusses H. 11 no. 257 explicitly in the context of thirteen letters issued on 23 May. The accounting order was part of Friedrich III’s attempt, supported by the Saxon court, to replace Hans von Colditz with Reybnitz and Peterswald. Eibl traces the follow-up orders proposing Schreibersdorf and Haugwitz and concludes that the letters apparently never reached their addressees. Colditz continued in office. Heinrich IV von Rosenberg’s later attestation in that office belongs to a subsequent change of officeholder. The identified participants and purpose of the May 1452 transfer provide positive grounds for a deletion proposal. https://ri.bbaw.de/fileadmin/Webdateien/dateien/EiblLausitzen.pdf#page=19",
+  "researchCount": 2,
   "entries": [
     {
       "source": "[RI XIII] H. 11 n. 257",

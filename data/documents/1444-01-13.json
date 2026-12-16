@@ -1,9 +1,10 @@
 {
   "date": "1444-01-13",
   "place": "St. Veit an der Glan",
-  "label": "to review",
-  "research": "RI XIII H. 12 no. 191 records Ulrich Rosenberger and his younger brother holding inherited former Pettau fiefs at Rosenberg in Styria: https://www.regesta-imperii.de/id/1444-01-13_1_0_13_12_0_191_191. The local name and property alone do not establish descent from the separately documented Styrian noble family; family unresolved.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: Styrian"],
+  "confidence": 0.93,
+  "research": "RI XIII H. 12 no. 191 records Ulrich Rosenberger and his younger brother holding inherited former Pettau fiefs at Rosenberg in Styria: https://www.regesta-imperii.de/id/1444-01-13_1_0_13_12_0_191_191. The local name and property alone do not establish descent from the separately documented Styrian noble family; family unresolved.\n\nReassessment. Helmut-Joachim von Naschenweng, Der landständische Adel des Herzogtums Steiermark, Rosenberger entry, identifies Peter Rosenberger’s son Ulrich at Rosenberg in 1437 and expressly associates Ulrich and his unnamed brother with a 1444 royal grant of former Pettau fiefs (https://www.landesarchiv.steiermark.at/cms/dokumente/12799919_160291652/a7a9fa8a/NASCHENWENG%20Webseite%20Version%20Oktober%202020.pdf#page=1134). The named beneficiary, brother, inherited tenure and former overlord provide the link to the Styrian Rosenbergers. Naschenweng gives 8 June 1444 for the associated grant and tentatively names the brother as Jörg. This regest is dated 13 January and leaves the brother unnamed, so the relationship between the two dated notices and the brother’s personal identity remain open.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "[RI XIII] H. 12 n. 191",

@@ -1,8 +1,13 @@
 {
   "date": "1446-10-27",
-  "label": "to review",
-  "research": "RIplus Baden 3 no. 6681 https://www.regesta-imperii.de/id/f79a0a49-6c76-4f6c-ad61-7dbd93e8234a reports an invitation to a tournament, but the available description gives no addressee names or Rosenberg identification. The invitation or addressee list must be examined; unresolved.",
-  "researchCount": 1,
+  "label": [
+    "to review",
+    "Proposed: Franken",
+    "Proposed: Helmstatt"
+  ],
+  "confidence": 0.76,
+  "research": "RIplus Baden 3 no. 6681 https://www.regesta-imperii.de/id/f79a0a49-6c76-4f6c-ad61-7dbd93e8234a reports an invitation to a tournament, but the available description gives no addressee names or Rosenberg identification. The invitation or addressee list must be examined; unresolved.\n\nThe fuller printed Regesten der Markgrafen von Baden III, no. 6681, preserves the draft invitation list and explains that brackets mark deletions (https://archive.org/details/regestendermark01kriegoog). Ulrich von Rosenberg is a crossed-out draft addressee. The volume's index groups him with the Palatine councillor and marshal in nos. 6891, 7032 and 7135 and the Möckmühl Amtmann in no. 7296, and lists the Bohemian Ulrich separately. See 1448-10-24.json and 1451-11-01_1.json for the Palatine office and associates linking this Ulrich to the Franconian house. The draft also distinguishes a struck-out Herr Martin von Helmstatt from an uncancelled Martin. Clemmensen identifies Martin the elder and his son Martin as members of the Helmstatt Rosenberger branch (https://www.armorial.dk/german/SpeyerLehen.pdf#page=16). A knight Martin appears with other Helmstatts in the Esel tournament statutes in 1430-02-02.json and on the Palatine bench in 1448-10-24.json. The Martin identifications are inferential and set the confidence. The printed index also points to Else von Rosenberg, but no. 6681 describes the wife of Gumpolt the Younger, whereas nos. 5160 and 7691 identify Else as the Elder's wife and the son's stepmother. The proposals concern people named in planning the invitations, with attendance and delivery unconfirmed.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "RIplus Regg. Baden 3 n. 6681",

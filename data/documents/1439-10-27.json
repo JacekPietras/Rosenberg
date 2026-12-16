@@ -1,9 +1,10 @@
 {
   "date": "1439-10-27",
   "place": "Langendorf (Neszmély)",
-  "label": "to review",
-  "research": "RI XII no. 1178a reports the death and burial of King Albrecht without mentioning a Rosenberg: https://www.regesta-imperii.de/id/1439-10-27_1_0_12_1_0_1265_1178a. His death affected Bohemian politics and Oldřich of Rožmberk, as discussed in https://rukovet.cms.flu.cas.cz/static/Odkazy_upload/MH_7_2003.pdf, but this general political connection does not establish that the death notice concerns the family or excludes kinship. Classification remains uncertain.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: delete"],
+  "confidence": 0.93,
+  "research": "RI XII no. 1178a reports the death and burial of King Albrecht without mentioning a Rosenberg: https://www.regesta-imperii.de/id/1439-10-27_1_0_12_1_0_1265_1178a. His death affected Bohemian politics and Oldřich of Rožmberk, as discussed in https://rukovet.cms.flu.cas.cz/static/Odkazy_upload/MH_7_2003.pdf, but this general political connection does not establish that the death notice concerns the family or excludes kinship. Classification remains uncertain.\n\nReassessment: Heinrich Koller reconstructs the final journey and fatal illness from the contemporary evidence, citing RI XII nos. 1178 and 1178a (https://www.mgh-bibliothek.de/dokumente/a/a047743.pdf#page=88). Helene Kottannerin’s account gives the household circumstances of the king’s illness and death (https://api.pageplace.de/preview/DT0400.9783806245721_A46629810/preview-9783806245721_A46629810.pdf#page=16). The event recorded here is Albrecht’s fatal illness and burial, with a specific Hungarian court and burial context. The separate instrument appointing Oldřich and Meinhart as captains of Bohemia (1439-05-10_1.json) explains how the death affected Oldřich’s office, but those consequences fall outside the notice’s subject.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "RI XII n. 1178a",

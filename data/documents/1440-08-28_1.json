@@ -1,9 +1,10 @@
 {
   "date": "1440-08-28",
   "place": "Wien",
-  "label": "to review",
-  "research": "RI XIII H. 26 no. 8 concerns Frederick’s letter to Duke Albrecht III of Bavaria about Bohemian succession and Elisabeth and Ladislaus’s claims: https://www.regesta-imperii.de/id/1440-08-28_1_0_13_26_0_8_8. The abstract names no Rosenberg; Oldřich’s involvement in the contemporary succession dispute is political context, not proof this separate letter concerns him or his family. No proposal without a more specific connection.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: Czechia"],
+  "confidence": 0.98,
+  "research": "RI XIII H. 26 no. 8 concerns Frederick’s letter to Duke Albrecht III of Bavaria about Bohemian succession and Elisabeth and Ladislaus’s claims: https://www.regesta-imperii.de/id/1440-08-28_1_0_13_26_0_8_8. The abstract names no Rosenberg; Oldřich’s involvement in the contemporary succession dispute is political context, not proof this separate letter concerns him or his family. No proposal without a more specific connection.\n\nReassessment: Rynešová, Listář II, no. 97, records Duke Albrecht III forwarding copies of Frederick's and Elisabeth's letters to Oldřich of Rožmberk on 4 September so he could act on them (https://www.rbmonline.cz/portal/book/351?lpage=71). Oldřich's 13 September reply says that both rulers also wrote to him and other Bohemian lords (https://nlp.fi.muni.cz/projekty/ahisto/portal/fulltext.php?docid=351&search=kr%C3%A1lem). The August regest describes Frederick's intervention with that duke over the same candidacy and expressly mentions Elisabeth's representations and a parallel letter to the estates. This makes the link to the South Bohemian Rožmberk negotiations specific even though Oldřich is unnamed in the regest. Rynešová's note explicitly identifies the forwarded letter as Frederick's letter of 28 August, printed in Freyberg III, pp. 39–40. Albrecht asks Oldřich to act in accordance with his own prior agreement with Frederick.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "[RI XIII] H. 26 n. 8",
