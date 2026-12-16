@@ -1,8 +1,9 @@
 {
   "date": "1425",
-  "label": "to review",
-  "research": "The surviving abstract names Wilhelm von Schwihau alias von Riesenberg, distinct from Oldřich von Rožmberk. However the edition says the lost grant of testamentary rights is reconstructed from Johann II von Rosenberg’s 12 November 1463 charter (Třeboň, Cizí rody inv. 188 pp. 10–11); the latter was not examined and the reason it mentions Wilhelm is unknown. A connection to the Bohemian Rosenbergs therefore cannot be excluded, and the abstract alone supports neither deletion nor attribution. Compare the same source gap noted in 1422_5.json. https://dokumen.pub/regesten-kaiser-sigismunds-1410-1437-die-urkunden-und-briefe-aus-den-archiven-ve-bibliotheken-west-nord-ve-ostbhmens-9783205204022.html",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: delete"],
+  "confidence": 0.97,
+  "research": "The surviving abstract names Wilhelm von Schwihau alias von Riesenberg, distinct from Oldřich von Rožmberk. However the edition says the lost grant of testamentary rights is reconstructed from Johann II von Rosenberg’s 12 November 1463 charter (Třeboň, Cizí rody inv. 188 pp. 10–11); the latter was not examined and the reason it mentions Wilhelm is unknown. A connection to the Bohemian Rosenbergs therefore cannot be excluded, and the abstract alone supports neither deletion nor attribution. Compare the same source gap noted in 1422_5.json. https://dokumen.pub/regesten-kaiser-sigismunds-1410-1437-die-urkunden-und-briefe-aus-den-archiven-ve-bibliotheken-west-nord-ve-ostbhmens-9783205204022.html\n\nSecond review. Pelikán, Rožmberské dluhopisy, no. 659, pp. 233–235, prints Johann II’s 12 November 1463 receipt. Item six identifies the 1425 grant by its beneficiary Vilém Švihovský of Rýzmberk and the power to dispose of property in life or on his deathbed. The receipt says the two Viléms lodged the instruments with Oldřich and his sons by mutual agreement and that Johann returned them to Vilém the Younger of Rabí after the elder Vilém died. This establishes later custody and return as the reason for transmission through a Rožmberk document. The underlying grant concerns the elder Vilém’s disposal of his own property. https://www.rbmonline.cz/portal/book/848?lpage=233 https://www.rbmonline.cz/portal/book/848?lpage=234 https://www.rbmonline.cz/portal/book/848?lpage=235",
+  "researchCount": 2,
   "entries": [
     {
       "source": "RI XI Neubearb., 3 n. 112",
