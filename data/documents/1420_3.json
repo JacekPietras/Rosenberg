@@ -1,8 +1,9 @@
 {
   "date": "1420",
-  "label": "to review",
-  "research": "The archival regest names Wilhelm von Schwihau alias von Riesenberg and an unspecified pledge of Chotěšov property, without a Rosenberg. Related records 1421_4.json, 1421_5.json, 1425_8.json and 1433-05-31.json concern the same Schwihau/Riesenberg circle; research on Švihovští z Rýzmberka traces them to the Drslavici: https://www.academia.edu/7782043/Dr%C5%BEkrajovici_p%C3%A1ni_ze_%C5%A0vihova_a_ran%C4%9B_st%C5%99edov%C4%9Bk%C3%A1_nobilita_v_Po%C3%BAhlav%C3%AD_Bohemiae_occidentalis_historica_1_2015_s_9_23 . That distinguishes the name from Rožmberk, but the abbreviated regest does not identify the pledged estates or all parties, so a connection through rights or kin cannot yet be ruled out.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: delete"],
+  "confidence": 0.93,
+  "research": "The archival regest names Wilhelm von Schwihau alias von Riesenberg and an unspecified pledge of Chotěšov property, without a Rosenberg. Related records 1421_4.json, 1421_5.json, 1425_8.json and 1433-05-31.json concern the same Schwihau/Riesenberg circle; research on Švihovští z Rýzmberka traces them to the Drslavici: https://www.academia.edu/7782043/Dr%C5%BEkrajovici_p%C3%A1ni_ze_%C5%A0vihova_a_ran%C4%9B_st%C5%99edov%C4%9Bk%C3%A1_nobilita_v_Po%C3%BAhlav%C3%AD_Bohemiae_occidentalis_historica_1_2015_s_9_23 . That distinguishes the name from Rožmberk, but the abbreviated regest does not identify the pledged estates or all parties, so a connection through rights or kin cannot yet be ruled out.\n\nSecond recorded review. Pelikán, Rožmberské dluhopisy, no. 659, pp. 233–235, prints Johann II’s 12 November 1463 receipt. It says the two Viléms deposited the documents with Oldřich of Rožmberk and his sons by agreement, and Johann returned the papers to Vilém the Younger of Rabí after Vilém the Elder died. The third item is explicitly Sigismund’s 1420 pledge of Chotěšov property for 800 schocks to Vilém the Elder, a member of the separate Švihovský house. The 1463 text explains the Rožmberk involvement as safekeeping and return of the instrument. The beneficiary and legal interest in the original act support the deletion proposal, although the individual estates are unnamed. https://www.rbmonline.cz/portal/book/848?lpage=234",
+  "researchCount": 2,
   "entries": [
     {
       "source": "RI XI Neubearb., 3 n. 37",
