@@ -1,8 +1,12 @@
 {
   "date": "1432-02-25",
-  "label": "to review",
-  "research": "The edition reconstructs this lost instruction to Duke Albrecht from Sigismund’s 25 February letter to Ulrich of Rožmberk (https://dokumen.pub/regesten-kaiser-sigismunds-1410-1437-die-urkunden-und-briefe-aus-den-archiven-ve-bibliotheken-west-nord-ve-ostbhmens-9783205204022.html, nos. 152 and 154, 1432-02-25_7.json). Its subject is safe-conduct for Hussite delegates; the reconstruction does not establish that the request to Albrecht named a Rosenberg or concerned family rights. Its relation to the same negotiations does not establish deletion or family attribution.",
-  "researchCount": 1,
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.89,
+  "research": "The edition reconstructs this lost instruction to Duke Albrecht from Sigismund’s 25 February letter to Ulrich of Rožmberk (https://dokumen.pub/regesten-kaiser-sigismunds-1410-1437-die-urkunden-und-briefe-aus-den-archiven-ve-bibliotheken-west-nord-ve-ostbhmens-9783205204022.html, nos. 152 and 154, 1432-02-25_7.json). Its subject is safe-conduct for Hussite delegates; the reconstruction does not establish that the request to Albrecht named a Rosenberg or concerned family rights. Its relation to the same negotiations does not establish deletion or family attribution.\n\nRead alongside nos. 151 and 154 (1432-02-25_4.json and 1432-02-25_7.json), the request to Albrecht concerns the same outward journey on which Sigismund asked Ulrich and Zdeslav Tluksa to escort the Hussites. No. 154 distinguishes Prokop’s demand that Ulrich personally guarantee the delegation’s safety from the king’s conditional request that Albrecht issue letters. The surviving account does not show that the request to Albrecht covered Ulrich personally or changed his obligation. This leaves an identifiable connection to Ulrich’s assignment but an unresolved classification.\n\nOldřich’s report of 31 January, transmitted in a Basel copy (Universitätsbibliothek Basel A I 32, fols. 391r–398v; Monumenta conciliorum I, pp. 153–170; https://www.rbmonline.cz/portal/regest/da84d82999), supplies the direct link. It reports what Prokop told Oldřich in private at Třeboň: he specifically wanted safe-conduct from the Austrian duke and wanted Oldřich to escort the party to the Council and back. In the complete Czech reply (Listář I no. 204, p. 140, https://www.rbmonline.cz/portal/book/350?lpage=140), Sigismund asks Oldřich to perform the escort, assigns Zdeslav a parallel role, and explicitly says he has written to the Austrian duke about those passes. The instruction to Albrecht thus addresses a specific condition negotiated through Oldřich for the journey he was asked to escort. The proposal is based on that direct role in the safe-conduct arrangement. The wording of the lost instruction and whether Albrecht issued passes under it remain unknown.",
+  "researchCount": 3,
   "entries": [
     {
       "source": "RI XI Neubearb., 3 n. 152",
