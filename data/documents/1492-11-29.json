@@ -1,9 +1,10 @@
 {
   "date": "1492-11-29",
   "place": "Linz",
-  "label": "to review",
-  "research": "The imperial ruling resolves a trade-road dispute between Freistadt and Leonfelden and mentions a road over Roßberg, not a von Rosenberg person. The brief does not identify any family right over that route or the interests of the listed nobles. Further evidence is needed before inferring either a family connection or no such connection.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: Czechia"],
+  "confidence": 0.9,
+  "research": "The imperial ruling resolves a trade-road dispute between Freistadt and Leonfelden and mentions a road over Roßberg, not a von Rosenberg person. The brief does not identify any family right over that route or the interests of the listed nobles. Further evidence is needed before inferring either a family connection or no such connection.\n\nReassessment: The 1493 follow-up establishes a direct connection to Wok II of Rožmberk. On 7 February Friedrich ordered Freistadt to let Wok's dependants carry provisions over the same Roßberg road while he negotiated with Wok (1493-02-07_2.json). On 27 March, writing to Wok about his petition for his people and those of Hohenfurth, Friedrich described the temporary household-supply exception and required Wok to enforce the customary Freistadt route during the fair so that Friedrich's decision and Freistadt's privileges would stand (1493-03-27.json). This sequence ties the family's use of the road to the November arbitration through the express reference to the decision, the same route and authority, and the specific exception. Friedrich's November ruling names the two towns as litigants. The contemporary correspondence supports classification of the ruling's direct effect on the Rožmberk household, with some uncertainty because the family is unnamed in the ruling itself. https://www.regesta-imperii.de/id/1493-02-07_2_0_13_26_0_810_810 https://www.regesta-imperii.de/id/1493-03-27_1_0_13_26_0_813_813 https://www.ooegeschichte.at/media/migrated/bibliografiedb/mooela_20_0253-0269.pdf#page=21",
+  "researchCount": 2,
   "entries": [
     {
       "source": "[RI XIII] H. 26 n. 804",
