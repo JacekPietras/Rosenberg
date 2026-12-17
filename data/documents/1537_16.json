@@ -1,8 +1,9 @@
 {
   "date": "1537-1618",
-  "label": "to review",
-  "research": "The archival description concerns the Schaumberg freehold court and two farms at Abersfeld, including taxation and services; it identifies no Rosenberg family, kin, rights or prior owner. The family connection cannot be inferred merely from the collection title or omitted from an abbreviated inventory. Inspect the records and provenance before proposing a family or deletion.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.97,
+  "research": "The archival description concerns the Schaumberg freehold court and two farms at Abersfeld, including taxation and services; it identifies no Rosenberg family, kin, rights or prior owner. The family connection cannot be inferred merely from the collection title or omitted from an abbreviated inventory. Inspect the records and provenance before proposing a family or deletion.\n\nReassessment. StAWü, Adelsarchiv von Rosenbach, Urkunden 25 (1684-03-23_2.json) expressly lists one Freihof and two smallholdings at Abersfeld among the fiefs the sons of Franz Rudolf von Rosenbach bought from the Schaumberg brothers. The 1676 grant (1676-06-20.json) also traces the Abersfeld Freihof and smallholdings to the same purchase, although it lists three smallholdings. The earlier Abersfeld file in the Thundorf archive concerns the same distinctive property group under Schaumberg. Its classification follows the documented estate history and the exact 1684 match. The older file predates the Rosenbach tenure, and the 1676 count warrants caution about the boundaries of individual smallholdings. https://www.gda.bayern.de/gvl/document/c6c341c0-bbd0-4011-8ab2-40c4f5ab0dd7 https://www.gda.bayern.de/gvl/document/e149de0d-6b23-4e88-9d3c-fae04e24aa4b https://www.gda.bayern.de/gvl/document/c64609d0-714a-440b-a956-89dabca9f27d",
+  "researchCount": 2,
   "entries": [
     {
       "source": "StAWü, Adel 323",

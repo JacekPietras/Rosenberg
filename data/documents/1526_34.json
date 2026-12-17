@@ -1,8 +1,9 @@
 {
   "date": "1526",
-  "label": "to review",
-  "research": "The archival abstract describes Margrave Casimir sending von Rosenberg articles of instruction to Rothenburg but provides neither a first name nor the subject of the articles. Nearby archive records such as 1526_33.json concern Zeisolf’s dispute with Rothenburg, a plausible lead only; adjacency and shared court setting do not prove these articles are his or identify the family. The document or a fuller description is needed.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.96,
+  "research": "The Staatsarchiv Nürnberg catalogue dates Casimir’s forwarding of the Rosenberg Weisungsartikel to 3 March 1526. Fol. 178 ff. is explicitly catalogued as the dossier on Zeisolf von Rosenberg’s losses in the Peasants’ War (1526_3.json). Fol. 198–201 identifies Weis-articul in that same dispute, and fol. 225–228 explicitly refers back to it. On 6 March Casimir forwarded Zeisolf’s list of losses to Rothenburg (1526_9.json). These cross-references and the matching correspondence support Franken. The abstract of fol. 224 gives no forename and the enclosed articles were not inspected. The 1511 deed in 1511-02-24_1.json places Ritter Zeisolf among Friedrich von Rosenberg zu Boxberg’s kin. https://www.gda.bayern.de/gvl/document/8ec6bb93-a64b-49f8-9ad9-d502a8b00b9d",
+  "researchCount": 2,
   "entries": [
     {
       "source": "StAN, Reichsstadt Rothenburg, Akten und Bände (Bauernkriegsakten) - Systematisches Repertorium 337/fol. 224",

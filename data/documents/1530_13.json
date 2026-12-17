@@ -1,8 +1,9 @@
 {
   "date": "1530",
-  "label": "to review",
-  "research": "The archival regest records Katharina Schenkel’s sale of Bobstadt rents to the Mergentheim hospital. Neither a Rosenberg nor a family relationship is identified. Bobstadt’s regional context alone cannot demonstrate or exclude a relevant family interest; more detailed archival context is needed before proposing deletion.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.99,
+  "research": "The complete JL 425 Bd 21 Qu. 45 finding-aid entry includes the Würzburg court judgment of 24 December 1583 (1583-12-24_2.json). It expressly identifies the disputed Bobstadt rent as the one acquired for the Mergentheim hospital in 1530 from Katharina, widow of Christoph Schenckel. The opposing parties were Philipp Jakob von Rosenberg zu Gnötzheim, Konrad the Elder zu Waldmannshofen, and Konrad the Younger zu Haltenbergstetten. The matching seller, purchaser, year, and rent connect the sale directly to the later dispute over the Franken family’s rights. The sale regest itself does not name a Rosenberg, and the precise nature of their claim is unspecified in this description. https://www.landesarchiv-bw.de/plink/?f=2-755648",
+  "researchCount": 2,
   "entries": [
     {
       "source": "Staatsarchiv Ludwigsburg JL 425 Bd 21 Qu. 45",
