@@ -1,8 +1,12 @@
 {
   "date": "1526-04-09",
-  "label": "to review",
-  "research": "The Hessen archival abstract describes a sale by Kunigunde von Düdelsheim née Voit von Rieneck, with former provenance von Rosenbach; no Rosenberg party or kinship is named. The provenance indicates later custody, not necessarily the family concerned. Nor does the provenance alone establish which Rosenbach family held it; further context is required before proposing a family or deletion.",
-  "researchCount": 1,
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.76,
+  "research": "The Hessen archival abstract describes a sale by Kunigunde von Düdelsheim née Voit von Rieneck, with former provenance von Rosenbach; no Rosenberg party or kinship is named. The provenance indicates later custody, not necessarily the family concerned. Nor does the provenance alone establish which Rosenbach family held it; further context is required before proposing a family or deletion.\n\nReassessment. A nearby Rosenbach holding at Lindheim is independently corroborated by the 1608 pharmacy-debt charter, whose redemption endorsement actually names Dietrich von Rosenbach (1608-06-14.json), unlike the 1526 catalogue record. Möller’s genealogical tables, as cited by the Buseck historical association, identify a marriage between Dorothea Wais von Fauerbach and Wipert von Rosenbach (https://buseckertal.de/pn-1702/). That is a possible family route by which Wais papers could have reached Rosenbach custody, but the named purchaser Eberhard and this specific property are not tied to Wipert or Dorothea by that account. The sale or any verso endorsements would need to show a Rosenbach interest or chain of title.\n\nFurther research. The chronological B 8 finding aid gives a concrete link between the two houses and the estate (https://digitalisate-he.arcinsys.de/hstad/b_8/findbuch.pdf). In 1505 and 1509 Wilhelm Wais von Fauerbach held the Mainz Burglehen on behalf of Konrad, underage son of Wiprecht von Rosenbach (9/77 and 9/88). Johann Hartmann von Rosenbach’s 1674 disposition names family holdings at both Altenstadt and Düdelsheim (6/214, 1674_5.json). A 1681 sale describes a house next to the named Rosenbach estate in Altenstadt’s Münchgasse (7/47), and a 1699 notarial act records Altenstadt goods passing from the Rosenbach brothers to Schlitz gen. von Görtz (7/69). The 1526 original is explicitly marked as Rosenbach provenance in the same fonds. Taken together, the earlier Wais–Rosenbach relationship, the documented Rosenbach property and its transfer into the receiving archive support treating the deed as probable evidence for that house’s local property history. The 1526 regest gives no parcel names and no Rosenbach party, so the exact chain from Eberhard Wais to the later holdings remains unproved.",
+  "researchCount": 3,
   "entries": [
     {
       "source": "HStAD, B 8, 6/352",
