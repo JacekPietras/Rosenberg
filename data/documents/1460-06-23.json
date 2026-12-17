@@ -1,9 +1,10 @@
 {
   "date": "1460-06-23",
   "place": "Wien",
-  "label": "to review",
-  "research": "The Chmel regest summarizes a safe-conduct for unnamed Austrian estates attending negotiations arranged by Bohemian councillors. It does not name a Rosenberg or describe the full set of beneficiaries. Without the full text or named participants, neither a family attribution nor deletion is established.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: delete"],
+  "confidence": 0.98,
+  "research": "The Chmel regest summarizes a safe-conduct for unnamed Austrian estates attending negotiations arranged by Bohemian councillors. It does not name a Rosenberg or describe the full set of beneficiaries. Without the full text or named participants, neither a family attribution nor deletion is established.\n\nReassessment: Chapter 31 of the Österreichische Chronik describes closely related June and July 1460 mediation: Bishop Protasius of Olmütz and other Bohemian councillors helped arrange safe passage, and Ulrich Eitzinger and other Austrian estates came to Vienna on 8 July. The chronicle reports the contingent that travelled and distinguishes it from the negotiations over guarantees. Its date and reported 300 horses do not establish that its account describes the issuance or complete recipient list of Chmel’s specific 200-person safe-conduct. It clarifies the two delegations, with neither a named Rožmberk intermediary nor a named Rosenberg beneficiary established for this instrument. https://doi.org/10.7767/9783205218579\n\nFurther reassessment: The RI source reference leads to the full 23 June instrument in Chmel, Materialien zur österreichischen Geschichte II, p. 211. The beneficiaries are Ulrich and Stephan Eitzinger and ten other named men of the Austrian estates, with a combined allowance of up to 200 people and horses. King Georg is the convenor. The preceding correspondence identifies the Bohemian mission through the Bishop of Olmütz, Sternberg, Kolowrat, the chancellor and others, and reports that Rohrbach supplied the names for the safe-conduct. Johann von Rosenberg appears only in the RI index’s general cross-reference for King Georg’s councillors. The full instrument identifies the recipients and the scope of the grant, supporting deletion as a catalogue entry. https://www.digital.wienbibliothek.at/wbrobv/content/pageview/3080117 https://www.regesta-imperii.de/id/1460-06-23_1_0_13_0_0_3813_3814",
+  "researchCount": 3,
   "entries": [
     {
       "source": "Chmel n. 3814",
