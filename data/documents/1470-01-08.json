@@ -1,8 +1,9 @@
 {
   "date": "1470-01-08",
-  "label": "to review",
-  "research": "The archival regest describes a one-time tax on Teutonic Order subjects granted to the counts of Hohenlohe. It names no Rosenberg participant or right; neither its source context nor the brief abstract establishes a family connection or rules one out.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: delete"],
+  "confidence": 0.84,
+  "research": "The archival regest describes a one-time tax on Teutonic Order subjects granted to the counts of Hohenlohe. It names no Rosenberg participant or right; neither its source context nor the brief abstract establishes a family connection or rules one out.\n\nReassessment: The Hollenbach and Adolzhausen Oberamtsbeschreibungen corroborate this specific Revers and identify its scope as the one-time levy on the Order’s subjects. The Adolzhausen chronology records Albrecht’s 1455 transfer of goods, rents and tithes there to the Order. There were separate Rosenberg interests around Adolzhausen (1419-08-26.json and 1591_4.json) and separate dealings with Lentersheim, including a Mönch rent transaction in 1454_4.json and Martin von Uissigheim’s dispute over land and grazing in 1474-05-11_3.json. The transaction here is identifiable as a fiscal concession limited to the Order’s subjects, and those other records concern different rights or parties. The underlying Revers was not located. https://de.wikisource.org/wiki/Beschreibung_des_Oberamts_K%C3%BCnzelsau/Kapitel_B_23 https://de.wikisource.org/wiki/Beschreibung_des_Oberamts_Mergentheim/Kapitel_B_2",
+  "researchCount": 2,
   "entries": [
     {
       "source": "Staatsarchiv Ludwigsburg JL 425 Bd 19 Qu. 80",

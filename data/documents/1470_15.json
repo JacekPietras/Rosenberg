@@ -1,8 +1,9 @@
 {
   "date": "1470",
-  "label": "to review",
-  "research": "The 1478 Feb. 22 Bobstadt tithe-sale regest is consolidated as a separate entry in data/documents/1478-02-22.json; the other inventory regesta were subsequently split into dated entries.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: delete"],
+  "confidence": 0.76,
+  "research": "The 1478 Feb. 22 Bobstadt tithe-sale regest is consolidated as a separate entry in data/documents/1478-02-22.json; the other inventory regesta were subsequently split into dated entries.\n\nReassessment: The complete Bd 19 Qu. 80 finding aid lists the sale of the named 74-Morgen Klausenfrauen Holz separately from the Bobstadt tithe. The named tract and vendors identify a conveyance of the Neunkirchen hermitage’s woodland to the Mergentheim Order house. The Neunkirchen Oberamtsbeschreibung documents the hermitage’s separate property and transactions with the Order, including Katharina von Morstein’s earlier sale of rents in 1420 and a sale to Hans von Rosenberg of Neideck specifically at Berolzheim in 1355. That older conveyance concerns a different property. The district history dates the transfer of other hermitage property to Heidingsfeld to 1479. The original woodland deed was not located to verify the boundaries or whether the Katharina named in both records was the same person. https://www.landesarchiv-bw.de/plink/?f=2-755383 https://de.wikisource.org/wiki/Beschreibung_des_Oberamts_Mergentheim/Kapitel_B_29",
+  "researchCount": 2,
   "entries": [
     {
       "source": "Staatsarchiv Ludwigsburg JL 425 Bd 19 Qu. 80",
