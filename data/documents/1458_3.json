@@ -1,8 +1,9 @@
 {
   "date": "1458",
-  "label": "to review",
-  "research": "The archive describes copies of Würzburg bishops’ fief deeds for lords von Rosenberg and counts von Hatzfeld across 1458–1700, without naming the earlier holders or the specific fiefs. Würzburg provenance and the Hatzfeld name are leads, but the folder abstract does not establish which Rosenberg family held the documented fiefs. Inspection of the copies is needed.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.94,
+  "research": "The archive describes copies of Würzburg bishops’ fief deeds for lords von Rosenberg and counts von Hatzfeld across 1458–1700, without naming the earlier holders or the specific fiefs. Würzburg provenance and the Hatzfeld name are leads, but the folder abstract does not establish which Rosenberg family held the documented fiefs. Inspection of the copies is needed.\n\nReassessment: The full findbuch places Ni 5 Bü 149 in the Haltenbergstetten-Laudenbach fonds, under Würzburg fief affairs. The two named grantee houses and the run beginning again in 1636 match the documented succession: after the Franconian family died out in 1632, Bishop Franz von Hatzfeldt enfeoffed his brothers with the family's former Würzburg fiefs. The Neuenstein records also identify Albrecht Christoph von Rosenberg and the transfer of his estates at Rosenberg, Haltenbergstetten, Unterschüpf and Waldmannshofen, with fief dealings recorded separately (1636_2.json, 1636_3.json, 1640_10.json). This identifies the collection's Rosenberg house. The catalogue does not identify the grant or grantee of each individual copy, including the 1458 instrument. https://www2.landesarchiv-bw.de/ofs21/olf/druckansicht.php?bestand=19789&id_titlaufn=961482 https://journals.wlb-stuttgart.de/index.php/wfr/article/download/4945/4890/9198 https://www.landesarchiv-bw.de/plink/?f=3-98097",
+  "researchCount": 2,
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein Ni 5 Bü 149",
