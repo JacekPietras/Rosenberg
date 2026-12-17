@@ -1,8 +1,9 @@
 {
   "date": "1472-11-04",
-  "label": "to review",
-  "research": "The German abstract names Eva von Rosenbach, a Höchst nun, as former holder of dues on the fief estate at Rosenbach, now claimed by Philipp Synolt. The English renders her name Rosenberg. The estate at Rosenbach near Breuberg is a meaningful lead to the Hainstadt Rosenbach family, but the abstract does not explain her title to it or demonstrate kinship; a connection to the separately attested Sinolt von Rosenbach also remains unproved. Further title or family evidence is needed.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.97,
+  "research": "The German abstract names Eva von Rosenbach, a Höchst nun, as former holder of dues on the fief estate at Rosenbach, now claimed by Philipp Synolt. The English renders her name Rosenberg. The estate at Rosenbach near Breuberg is a meaningful lead to the Hainstadt Rosenbach family, but the abstract does not explain her title to it or demonstrate kinship; a connection to the separately attested Sinolt von Rosenbach also remains unproved. Further title or family evidence is needed.\n\nReassessment: Philipp Synolt is independently identified by his own 1451 instrument as Philips Synold von Rosenbach (1451-02-07.json). The 1441 wardship and the 1445 fief acknowledgment identify him as the son of the late Sinolt and tie him to the same Überau fief (1441-03-04.json, 1445-09-26.json). In the related Wertheim dispute, the same priest Johann Rucker reports a claim by Junker Philipp Synolt and Weiprecht von Rosenbach's distraint over dues from Hof Rosenbach in the Höchst jurisdiction (1470_13.json). The 1409 grant and 1445 reverse explicitly put Hof Rosenbach in the Breuberg fiefs of Cuntz, then Conrad and Weiprecht von Rosenbach (1409-01-09.json, 1445_10.json). The claimant's full name, lordship and matching estate dispute directly connect the 1472 inquiry to the Breuberg family. Eva's prior interest in the same dues supports an association, with her exact relationship still unknown. https://www.landesarchiv-bw.de/plink/?f=3-196041 https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=6046308 https://www.landesarchiv-bw.de/plink/?f=7-268371",
+  "researchCount": 2,
   "entries": [
     {
       "source": "Staatsarchiv Wertheim R-US 1472 November 4",

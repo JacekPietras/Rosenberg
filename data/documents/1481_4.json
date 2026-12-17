@@ -1,8 +1,9 @@
 {
   "date": "1481",
-  "label": "to review",
-  "research": "This collected volume concerns disputes with Rothenburg over interests in Niederstetten, Wildentierbach, Lichtel and surrounding places, with a 1571 rent claimed by a Rosenberg. 1520-01-30.json demonstrates a Rosenberg holding at Haltenbergstetten, but the collection abstract names no individual or specific Rosenberg title to the disputed properties. Regional proximity and a later holding do not by themselves establish the family behind each dispute.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.94,
+  "research": "This collected volume concerns disputes with Rothenburg over interests in Niederstetten, Wildentierbach, Lichtel and surrounding places, with a 1571 rent claimed by a Rosenberg. 1520-01-30.json demonstrates a Rosenberg holding at Haltenbergstetten, but the collection abstract names no individual or specific Rosenberg title to the disputed properties. Regional proximity and a later holding do not by themselves establish the family behind each dispute.\n\nReassessment: Ni 10 Bd 83, fols. 48–67, records the 1605–1606 boundary dispute between Lichtel and Münster. The 1606 correspondence in 1606_4.json names Georg Sigmund von Rosenberg zu Haltenbergstetten and contains instructions for negotiations with the same city, Rothenburg, over that specific boundary. In 1576_14.json, Zaisolf von Rosenberg zu Haltenbergstetten und Gnötzheim asserts related grazing and distraint rights on the Wiesener Markung for his subjects of Streichental alongside residents of Münster and Lichtel. The named lords, seats and matching boundary dispute support Franken for the volume. The catalogue still leaves the claimant in the 1571 rent dispute unnamed. https://www.landesarchiv-bw.de/plink/?f=3-206710 https://www.gda.bayern.de/gvl/document/51bbd971-ff1b-4547-9fcc-0d5e4367fd49 https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/24829/file/BLB_Neumaier_Odenwald_Reichsritterschaft.PDF#page=34",
+  "researchCount": 2,
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein Ni 10 Bd 83",

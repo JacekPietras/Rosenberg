@@ -1,9 +1,10 @@
 {
   "date": "1486-07-12",
   "place": "Aachen",
-  "label": "to review",
-  "research": "This general imperial confirmation of Würzburg’s right to take suicide estates does not itself name a Rosenberg. The same-day instrument 1486-07-12_2.json settles the emperor’s claim to Anselm von Rosenberg’s estate at Prosselsheim and preserves that episcopal custom. The Würzburg university edition of Lorenz Fries states that Anselm’s estate dispute was settled by an imperial privilege in 1486 (https://www.historisches-unterfranken.uni-wuerzburg.de/fries/fries-results.php?eintrag=1408), but does not identify this general privilege rather than the specific settlement. A connection is plausible but not established; no family classification is proposed.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.95,
+  "research": "This general imperial confirmation of Würzburg’s right to take suicide estates does not itself name a Rosenberg. The same-day instrument 1486-07-12_2.json settles the emperor’s claim to Anselm von Rosenberg’s estate at Prosselsheim and preserves that episcopal custom. The Würzburg university edition of Lorenz Fries states that Anselm’s estate dispute was settled by an imperial privilege in 1486 (https://www.historisches-unterfranken.uni-wuerzburg.de/fries/fries-results.php?eintrag=1408), but does not identify this general privilege rather than the specific settlement. A connection is plausible but not established; no family classification is proposed.\n\nReassessment: Wendehorst, Würzburger Bischöfe, pp. 26 and 34, explicitly connects the general confirmation of the diocesan inheritance right (WWU 41/29, printed by Schneidt) to the dispute over Anselm’s estate. His account also says Georg von Rosenberg answered receipt of a copy of that privilege with his feud letter of 15 October. The same-day specific settlement appears separately in 1486-07-12_2.json and in Chmel no. 7855 (1486-07-12_1.json). The general privilege’s documented role in the dispute over the Prosselsheim estate supports Franken despite the absence of a family name from its text. https://germania-sacra-datenbank.uni-goettingen.de/files/books/NF%2013%20Wendehorst%20W%C3%BCrzb.%20Bfsreihe%201455-1617.pdf#page=36 https://germania-sacra-datenbank.uni-goettingen.de/files/books/NF%2013%20Wendehorst%20W%C3%BCrzb.%20Bfsreihe%201455-1617.pdf#page=44",
+  "researchCount": 2,
   "entries": [
     {
       "source": "[RI XIII] H. 38 n. 294",

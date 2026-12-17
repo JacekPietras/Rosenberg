@@ -1,8 +1,9 @@
 {
   "date": "1483",
-  "label": "to review",
-  "research": "The abstract concerns an appeal involving Martin von Ussigheim, Karl Mertin and Simon von Adelsheim; no Rosenberg is named. The historic relationship between Uissigheim and the Rosenbergs of the Uissigheim house does not establish Martin’s kinship or the reason this individual dispute is included; the full letter may clarify.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.87,
+  "research": "The abstract concerns an appeal involving Martin von Ussigheim, Karl Mertin and Simon von Adelsheim; no Rosenberg is named. The historic relationship between Uissigheim and the Rosenbergs of the Uissigheim house does not establish Martin’s kinship or the reason this individual dispute is included; the full letter may clarify.\n\nReassessment: The tentative Herrenzimmern reading fits the Martin von Uissigheim who litigated grazing rights there in 1463-06-16.json. 1482-03-10.json independently names the same pair, Martin von Uissigheim and Simon von Adelsheim, as opposing parties over a Wachbach purchase. The 1483 letter therefore concerns the lay Uissigheim landholder, who appears as a co-obligor with Ulrich von Rosenberg in 1460-02-08_2.json and as co-sealer with Arnold von Rosenberg in 1468-06-07.json. The relationship between the Uissigheim and Boxberg Rosenberg houses is independently attested in 1406-09-04.json, which names Reinhard von Uissigheim as Arnold of Boxberg’s Vetter. These records support Franken for the Uissigheim family context. The precise degree of Martin’s kinship and the subject of the 1483 summons remain open. The later canon of the same name is attested from 1505. https://www.landesarchiv-bw.de/plink/?f=3-141792 https://www.monasterium.net/mom/DE-StALB/DOKommendeMergentheimI/B_249_U_208/charter https://personendatenbank.germania-sacra.de/index/gsn/021-01203-001",
+  "researchCount": 2,
   "entries": [
     {
       "source": "StAWü, Miscellanea 5984",

@@ -1,8 +1,9 @@
 {
   "date": "1479-07-11",
-  "label": "to review",
-  "research": "This archival abstract describes a sale by the Heidingsfeld convent to the Teutonic Order at Mergentheim; it names no Rosenberg and gives no reason for a family connection. The complete instrument and archive context need examination before proposing deletion.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: delete"],
+  "confidence": 0.87,
+  "research": "This archival abstract describes a sale by the Heidingsfeld convent to the Teutonic Order at Mergentheim; it names no Rosenberg and gives no reason for a family connection. The complete instrument and archive context need examination before proposing deletion.\n\nReassessment: The separate Ludwigsburg entry JL 425 Bd 4 Qu. 121 confirms the same date, house, yard and garden, the Giech abbess and convent as vendors, and hospital master Hans Kriech as buyer. The Mergentheim district history also describes the 1479 sale to the hospital and identifies the house and garden as formerly belonging to the Neunkirchen hermitage. The Neunkirchen chronology records the transfer of that institution's goods to Heidingsfeld. This identifies the property and its institutional chain and explains the sale separately from the Michael von Rosenberg Bobstadt tithe regest grouped under Bd 19 Qu. 80. The surviving descriptions support proposing removal as an institutional transaction unrelated to a Rosenberg house or its kin. The complete instrument was not verified. https://www.landesarchiv-bw.de/plink/?f=2-753926 https://de.wikisource.org/wiki/Beschreibung_des_Oberamts_Mergentheim/Kapitel_B_1 https://de.wikisource.org/wiki/Beschreibung_des_Oberamts_Mergentheim/Kapitel_B_29",
+  "researchCount": 2,
   "entries": [
     {
       "source": "Staatsarchiv Ludwigsburg JL 425 Bd 19 Qu. 80",
