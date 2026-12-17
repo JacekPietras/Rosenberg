@@ -1,8 +1,9 @@
 {
   "date": "1538",
-  "label": "to review",
-  "research": "The Hessian archival inventory describes litigation involving Mainz, Hesse and hunting rights in Momberg forest. It names no Rosenberg and gives no family right. Its title and dates alone do not rule out an incidental family or kin connection in the complete file, so no deletion or attribution is proposed without fuller contents.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.98,
+  "research": "The full Arcinsys case description, under Sachverhalt, names Johann Dietrich von Rosenbach, Mainz Amtmann at Neustadt, and Hans Weyrich, Schultheiß at Allendorf, as the officials who ordered the drive of hares and roe deer that led to the hunters’ detention and this suit. Hesse cited the 1583 hunting agreement in its defense (https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=1400491). The same full name and specific office appear in 1614-08-03.json and 1615-07-25.json. In the latter he names his sister Margarethe and their inherited Lindheim estate, and 1607-02-19_1.json names his brothers Adam Hektor and Johann Konrad in the Fulda family fief. These matches identify the Breuberg/Franconian Rosenbach family. Johann Dietrich’s role was official, and the disputed hunting right was asserted by Mainz and Hesse.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "HStAM, 255, M 32",

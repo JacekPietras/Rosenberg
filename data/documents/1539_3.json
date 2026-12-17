@@ -1,8 +1,9 @@
 {
   "date": "1539",
-  "label": "to review",
-  "research": "The archival inventory describes a 1579 settlement with the heirs of Albrecht von Rosenberg concerning Oberschüpf, Unterschüpf, Sachsenflur, Rosenberg and other estates. These are distinctive holdings of the Uissigheim family as documented in data/books/ai_2026.json; the specific Albrecht inheritance and Schüpf complex support the classification. The collection also contains Dienheim matters that do not individually concern Rosenbergs.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.99,
+  "research": "The archival inventory describes a 1579 settlement with the heirs of Albrecht von Rosenberg concerning Oberschüpf, Unterschüpf, Sachsenflur, Rosenberg and other estates. These are distinctive holdings of the Uissigheim family as documented in data/books/ai_2026.json; the specific Albrecht inheritance and Schüpf complex support the classification. The collection also contains Dienheim matters that do not individually concern Rosenbergs.\n\nReassessment: The full Wertheim finding aid confirms that the 1539 division and the 1579 settlement are separate items in the same file. It also lists a Rosenberg court ordinance for Lengenrieden and the 1577 Mainz agreement on Schüpfergrund male fiefs (https://www.landesarchiv-bw.de/plink/?f=7-301555). The elder Albrecht’s 1570 fief includes Oberschüpf, Unterschüpf and Sachsenflur (1570-12-22.json), and 1578-01-15.json and 1579_2.json trace the subsequent Dienheim acquisition and division involving the Rosenbergs. The combination of the named heirs, distinctive estates, and linked transactions establishes that the file concerns the Bauland/Odenwald house. The finding aid leaves the parties to the 1539 division unnamed.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 102 Nr. 2410",
