@@ -19,7 +19,7 @@ export function createDataLoader({
   onPersonReassigned = () => {},
 }) {
   let loading;
-  let loadingRecord;
+  let loadingSelection;
   async function loadFamilyInBackground(people, documents, paths, view) {
     if (typeof Worker === 'undefined') {
       const tree = typeof repository.getFamilyTree === 'function' ? await repository.getFamilyTree() : undefined;
@@ -48,18 +48,21 @@ export function createDataLoader({
     if (state.active === 'tree') await renderActive();
   }
 
-  async function loadSnapshot({ familyOnly = false, requestedRecord } = {}) {
+  async function loadSnapshot({ familyOnly = false, requestedRecord, requestedSeals } = {}) {
     const loadStarted = performance.now();
     const timings = {};
     const mark = (name) => { timings[name] = performance.now(); };
     const elapsed = (start, end) => Math.round((timings[end] - timings[start]) * 10) / 10;
     if (state.active === 'tree' && !state.person && !state.place) state.treeLoading = false;
     mark('filesStart');
-    const files = await repository.getRepositoryFiles();
+    const listing = await repository.getRepositoryFiles(requestedSeals ? { seals: true } : undefined);
+    const files = listing.files ?? listing;
     mark('filesEnd');
     const paths = files.map((file) => typeof file === 'string' ? file : file.path)
       .filter((path) => /^data\/(books|documents|notes|images)\/.*\.json$/.test(path) && !path.startsWith('data/documents/deleted/'));
-    const sourcePaths = requestedRecord ? paths.filter((path) => path === requestedRecord) : paths;
+    const sealPaths = requestedSeals && Array.isArray(listing.sealPaths) ? new Set(listing.sealPaths) : null;
+    const sourcePaths = requestedRecord ? paths.filter((path) => path === requestedRecord)
+      : sealPaths ? paths.filter((path) => sealPaths.has(path)) : paths;
     const snapshot = JSON.stringify(files);
     // Books can be displayed independently of the document collection. Load them
     // first so hundreds of unrelated requests do not delay the first page.
@@ -118,6 +121,9 @@ export function createDataLoader({
     ]);
     mark('sourcesEnd');
     mark('prepareStart');
+    const canRebuildFamilyGraph = typeof repository.rebuildFamilyGraph === 'function' && await repository.isLocalServer();
+    if (requestedRecord && (state.active !== 'documents' || state.navigationRecord !== requestedRecord || state.person || state.place)) return;
+    if (sealPaths && (state.active !== 'seals' || state.person || state.place)) return;
     distinctFamilies.clear();
     distinctFamiliesText.split(/\r?\n/).map((line) => line.replace(/#.*/, '').trim().toLocaleLowerCase()).filter(Boolean).forEach((label) => distinctFamilies.add(label));
     if (Array.isArray(state.hiddenRecordLabels)) {
@@ -154,13 +160,14 @@ export function createDataLoader({
     };
     state.documents = documents;
     state.focusedSourcesOnly = Boolean(requestedRecord);
+    state.sealSourcesOnly = Boolean(sealPaths);
     state.sourceLoading = false;
     if (state.familyGraph?.valid) lastVerifiedGraph = state.familyGraph;
     if (!state.familyGraph) {
       state.familyVerification = { valid: false, reason: 'Open the family tree to verify its saved graph.' };
       state.familyGraph = buildRelationshipGraph(state.personRecords, { tree: null, view: state.familyView, verification: state.familyVerification });
     }
-    state.canRebuildFamilyGraph = typeof repository.rebuildFamilyGraph === 'function' && await repository.isLocalServer();
+    state.canRebuildFamilyGraph = canRebuildFamilyGraph;
     state.familyGraph.canRebuild = state.canRebuildFamilyGraph;
     state.familyRepositoryRevision = repository.revision || 0;
     state.snapshot = snapshot;
@@ -173,7 +180,7 @@ export function createDataLoader({
       state.familyView = state.familyGraph.view;
       if (remapSourcePerson(state, lastVerifiedGraph)) onPersonReassigned();
     }
-    if (!requestedRecord) {
+    if (!requestedRecord && !sealPaths) {
       const hasMissingSource = recordPaths.some(recordHasMissingSource);
       const hasMissingUrl = recordPaths.some(recordHasMissingUrl);
       state.recordLabels = state.recordLabels.flatMap((label) => label === 'missing'
@@ -209,7 +216,7 @@ export function createDataLoader({
         body: JSON.stringify({ message: report }), keepalive: true,
       }).catch(() => {});
     }
-    const treeScreenVisible = state.active === 'tree' && !state.person && !state.place;
+    const treeScreenVisible = !requestedRecord && !sealPaths && state.active === 'tree' && !state.person && !state.place;
     if (treeScreenVisible) {
       // Put the saved graph on screen before fingerprint verification. The
       // verification below can then run while the user sees the current tree.
@@ -251,12 +258,14 @@ export function createDataLoader({
   }
 
   function loadAll(options = {}) {
-    const requestedRecord = !options.full && !options.familyOnly && state.active === 'documents' && !state.person && !state.place
-      ? state.navigationRecord : null;
-    if (loading && loadingRecord && !requestedRecord) return loading.then(() => loadAll(options));
+    const allowSelection = !options.full && !options.familyOnly && !state.person && !state.place;
+    const requestedRecord = allowSelection && state.active === 'documents' ? state.navigationRecord : null;
+    const requestedSeals = allowSelection && state.active === 'seals';
+    const selection = requestedRecord || (requestedSeals ? 'seals' : null);
+    if (loading && loadingSelection && loadingSelection !== selection) return loading.then(() => loadAll(options));
     if (loading) return loading;
-    loadingRecord = requestedRecord;
-    loading = loadSnapshot({ ...options, requestedRecord }).catch((error) => {
+    loadingSelection = selection;
+    loading = loadSnapshot({ ...options, requestedRecord, requestedSeals }).catch((error) => {
       state.treeLoading = false;
       throw error;
     }).finally(() => { loading = null; });

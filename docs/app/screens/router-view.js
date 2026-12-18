@@ -1,3 +1,5 @@
+import { requestPersonLinks } from '../data/person-link-worker-client.js';
+
 export async function renderActiveScreen({
   state,
   content,
@@ -9,10 +11,7 @@ export async function renderActiveScreen({
   setupPersonMap,
   renderPlacePage,
   renderSealsPage,
-  recordSealEntries,
-  sealSortYear,
-  sealMatchesSelected,
-  sealMatchesType,
+  setupSealOwnerLinks,
   renderPeopleTree,
   setupPeopleTreeZoom,
   renderMapPage,
@@ -90,11 +89,9 @@ export async function renderActiveScreen({
   state.sealHighlightCleanup = null;
   if (state.active === 'seals') {
     content.innerHTML = renderSealsPage();
-    const allEntries = recordSealEntries().sort((left, right) => sealSortYear(left) - sealSortYear(right) || left.title.localeCompare(right.title));
-    const selectedNames = new Set(state.sealNames);
-    const entries = allEntries.filter((entry) => (!selectedNames.size || sealMatchesSelected(entry.title, selectedNames)) && sealMatchesType(entry, state.sealType));
-    setupSealHighlight(entries);
+    setupSealHighlight();
     setupSealAnnotations();
+    setupSealOwnerLinks(content);
     return;
   }
   if (state.active === 'tree') {
@@ -217,14 +214,9 @@ export async function renderActiveScreen({
   function resolveFocusedPersonLinks() {
     const article = content.querySelector('.document');
     const cache = state.focusedPersonLinks;
-    const worker = new Worker(new URL('../data/document-person-links-worker.js', import.meta.url), { type: 'module' });
+    const { worker, result } = requestPersonLinks(state, [...missingPersonLinks]);
     state.documentPersonLinkWorker = worker;
-    const stop = () => {
-      worker.terminate();
-      if (state.documentPersonLinkWorker === worker) state.documentPersonLinkWorker = null;
-    };
-    worker.onmessage = ({ data }) => {
-      stop();
+    result.then((data) => {
       if (state.focusedPersonLinks !== cache) return;
       for (const [text, mentions] of data) cache.mentions.set(text, mentions);
       if (!article?.isConnected || state.documents.get(requestedRecord) !== focusedDocument || article.querySelector('.document-text-input')) return;
@@ -235,12 +227,10 @@ export async function renderActiveScreen({
       article.querySelectorAll(selector).forEach((element, index) => {
         if (linked[index] && element.innerHTML !== linked[index].innerHTML) element.innerHTML = linked[index].innerHTML;
       });
-    };
-    worker.onerror = (error) => { stop(); console.warn('Could not link document names', error.message); };
-    worker.postMessage({
-      texts: [...missingPersonLinks], places: cache.places, titles: state.personNameTitlesText, connectors: state.nameConnectorsText,
-      particles: state.nobiliaryParticlesText, names: state.personNamesText, byNames: state.byNamesText,
-      personPatterns: state.personPattern,
+    }).catch((error) => {
+      console.warn('Could not link document names', error.message);
+    }).finally(() => {
+      if (state.documentPersonLinkWorker === worker) state.documentPersonLinkWorker = null;
     });
   }
   if (missingPersonLinks.size) {

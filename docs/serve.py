@@ -41,9 +41,58 @@ page_seen = threading.Event()
 stop_watcher = threading.Event()
 family_rebuild_lock = threading.Lock()
 document_write_lock = threading.Lock()
+seal_index_lock = threading.Lock()
+seal_source_index = {}
 family_rebuild_status = {'active': False, 'stage': ''}
 family_rebuild_status_lock = threading.Lock()
 shutdown_reason = ['server stopped']
+
+
+def seal_source_metadata(path):
+    with path.open(encoding="utf-8") as source_file:
+        document = json.load(source_file)
+    citations = set()
+    seal_citations = set()
+    has_seals = False
+    for entry in document.get("entries") or []:
+        sources = entry.get("source")
+        sources = sources if isinstance(sources, list) else [sources]
+        sources = {source for source in sources if isinstance(source, str) and source}
+        citations.update(sources)
+        images = entry.get("img")
+        images = images if isinstance(images, list) else [images]
+        for index, image in enumerate(images):
+            if isinstance(image, dict):
+                seals = image.get("seals") if image.get("deleted") is not True else None
+            else:
+                seals = entry.get("seals") if image and index == 0 else None
+            if isinstance(seals, list) and seals:
+                has_seals = True
+                seal_citations.update(sources)
+                for source in sources:
+                    seal_citations.update(re.split(r"\s*;\s*", source))
+    return has_seals, citations, seal_citations
+
+
+def indexed_seal_paths(files):
+    # Include other records sharing a citation so archive links keep their existing resolution order.
+    with seal_index_lock:
+        current = {}
+        cited_by_seals = set()
+        for item in files:
+            path = item["path"]
+            if not path.startswith("data/documents/"):
+                continue
+            version = item["version"]
+            cached = seal_source_index.get(path)
+            if not cached or cached[0] != version:
+                cached = (version, *seal_source_metadata(ROOT / path))
+            current[path] = cached
+            cited_by_seals.update(cached[3])
+        seal_source_index.clear()
+        seal_source_index.update(current)
+        return [path for path, (_, has_seals, citations, _) in current.items()
+                if has_seals or not citations.isdisjoint(cited_by_seals)]
 
 
 def record_event(reason):
@@ -176,12 +225,14 @@ class ViewerHandler(SimpleHTTPRequestHandler):
                 if path.is_file()
             )
             paths.sort(key=lambda item: item["path"])
-            payload = json.dumps(paths).encode("utf-8")
-            self.send_response(200)
-            self.send_header("Content-Type", "application/json; charset=utf-8")
-            self.send_header("Content-Length", str(len(payload)))
-            self.end_headers()
-            self.wfile.write(payload)
+            if parse_qs(urlparse(self.path).query).get("seals") == ["1"]:
+                try:
+                    self.send_json(200, {"files": paths, "sealPaths": indexed_seal_paths(paths)})
+                    return
+                except (OSError, ValueError, AttributeError, TypeError):
+                    # Preserve the normal loader's behavior when a source cannot be indexed.
+                    pass
+            self.send_json(200, paths)
             return
         if self.path.split("?", 1)[0] == "/api/document-image":
             image_url = parse_qs(urlparse(self.path).query).get("url", [""])[0]

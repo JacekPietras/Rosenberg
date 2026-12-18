@@ -98,9 +98,9 @@ export function createRepository({ location = window.location, fetchFunction = w
       if (tree.truncated) throw new Error('Repository file listing is incomplete');
       return tree.tree.filter((item) => item.type === 'blob' && /^data\/documents\/deleted\/.*\.json$/.test(item.path)).length;
     },
-    async getRepositoryFiles() {
+    async getRepositoryFiles({ seals = false } = {}) {
       if (!location.hostname.endsWith('github.io')) {
-        const response = await fetchFunction(`/api/files?v=${Date.now()}`, { cache: 'no-store' });
+        const response = await fetchFunction(`/api/files?v=${Date.now()}${seals ? '&seals=1' : ''}`, { cache: 'no-store' });
         if (!response.ok) throw new Error(`Local file list: ${response.status}`);
         return response.json();
       }

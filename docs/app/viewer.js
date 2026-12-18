@@ -4,7 +4,7 @@ import { escapeHtml, urlMarkup } from './rendering/html.js';
 import { imageLabels } from './image-labels.js';
 import { formatDate, dateSortValue } from './rendering/dates.js';
 import { renderPeopleTree, setupPeopleTreeZoom } from './screens/tree.js?v=126';
-import { renderActiveScreen } from './screens/router-view.js?v=33';
+import { renderActiveScreen } from './screens/router-view.js?v=34';
 import { documentAtMarker } from './components/document-navigation.js';
 import { createDocumentRenderer } from './screens/documents.js?v=53';
 import { hasProposedLabelFilter, meetsConfidenceThreshold } from './screens/document-confidence.js';
@@ -12,13 +12,13 @@ import { setupDocumentTextEditor } from './components/document-text-editor.js?v=
 import { setupRecordLabelSelector } from './screens/record-label-selector.js?v=23';
 import { setupImageLabelSelector } from './screens/image-label-selector.js?v=3';
 import { parsePlaces, buildPlacePattern, parsePeople, buildPersonPattern } from './data/entities.js?v=90';
-import { createSealScreen } from './screens/seals.js?v=7';
+import { createSealScreen } from './screens/seals.js?v=8';
 import { createImageScreen } from './screens/images.js?v=38';
-import { createDataLoader } from './data/loader.js?v=42';
+import { createDataLoader } from './data/loader.js?v=43';
 import { createEntityScreens } from './screens/entities.js?v=124';
-import { createTabs } from './components/tabs.js?v=4';
+import { createTabs } from './components/tabs.js?v=5';
 import { setupControls } from './components/controls.js?v=61';
-import { setupSealAnnotations as setupImageSealAnnotations } from './components/seal-annotations.js?v=6';
+import { setupSealAnnotations as setupImageSealAnnotations } from './components/seal-annotations.js?v=7';
 import { createMapScreen } from './screens/map.js?v=86';
 import { setupImageLightbox as setupImageLightboxComponent } from './components/image-lightbox.js?v=131';
 import { createMarkupRenderer } from './rendering/markup.js?v=104';
@@ -27,6 +27,7 @@ import { documentLabelCounts, renderDocumentLabelChart, setupDocumentLabelChart 
 import { documentTitle, documentYear, bookSortYear } from './rendering/document-meta.js';
 import { createLanguageRenderer } from './rendering/languages.js';
 import { createCitationIndex } from './data/citations.js';
+import { requestPersonLinks } from './data/person-link-worker-client.js';
 import { entryAnchor, documentNavigationUrl } from './rendering/navigation.js';
 import { markSavedSnapshot } from './state/snapshot.js';
 import { keepEntryInView } from './components/entry-scroll.js';
@@ -206,8 +207,9 @@ const tabs = createTabs({
   clearScreenCaches,
   savePreferences,
   rerender: async () => {
-    if (state.focusedSourcesOnly || state.active === 'tree') {
-      if (state.focusedSourcesOnly) $('#content').textContent = 'Loading sources…';
+    const needsMoreSources = state.focusedSourcesOnly || (state.sealSourcesOnly && state.active !== 'seals');
+    if (needsMoreSources || state.active === 'tree') {
+      if (needsMoreSources) $('#content').textContent = 'Loading sources…';
       await dataLoader.loadAll().catch(reportLoadError);
     }
     else await renderActive();
@@ -536,6 +538,7 @@ const sealScreen = createSealScreen({
   getDocuments: () => state.documents,
   savePreferences,
   rerender: renderActive,
+  requestOwnerLinks: typeof Worker === 'function' ? (texts) => requestPersonLinks(state, texts).result : null,
 });
 const imageScreen = createImageScreen({ state, escapeHtml, formatDate, imageMarkup: imageRenderer, titleMarkup: markupRenderer.inlineMarkup, savePreferences, rerender: renderActive });
 
@@ -583,10 +586,7 @@ async function renderActive() {
     setupPersonMap: mapScreen.setupPersonMap,
     renderPlacePage: entityScreens.renderPlacePage,
     renderSealsPage: sealScreen.renderSealsPage,
-    recordSealEntries: sealScreen.recordSealEntries,
-    sealSortYear: sealScreen.sealSortYear,
-    sealMatchesSelected: sealScreen.sealMatchesSelected,
-    sealMatchesType: sealScreen.sealMatchesType,
+    setupSealOwnerLinks: sealScreen.setupSealOwnerLinks,
     renderPeopleTree: (people, documents, options) => renderPeopleTree(people, documents, { ...options, places: state.places, inlineMarkup: markupRenderer.inlineMarkup }),
     setupPeopleTreeZoom,
     renderMapPage: mapScreen.renderMapPage,

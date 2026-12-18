@@ -91,7 +91,7 @@ test('a document URL renders one record and the Documents tab renders the collec
   assert.ok(content.innerHTML.includes(`<article>${other}</article>`));
 });
 
-test('the loader fetches only the requested document until the collection is opened', async () => {
+test('the loader fetches only the sources requested by Documents and Seals', async () => {
   const record = 'data/documents/1466-02-17_1.json';
   const other = 'data/documents/1466-02-17_2.json';
   const book = 'data/books/example.json';
@@ -102,7 +102,7 @@ test('the loader fetches only the requested document until the collection is ope
   const loader = createDataLoader({
     state,
     repository: {
-      getRepositoryFiles: async () => paths,
+      getRepositoryFiles: async ({ seals } = {}) => seals ? { files: paths, sealPaths: [other] } : paths,
       getText: async () => '[]',
       getJsonBatch: async (requested) => {
         batches.push(requested);
@@ -126,4 +126,15 @@ test('the loader fetches only the requested document until the collection is ope
   assert.deepEqual(batches, [[record], paths]);
   assert.deepEqual(renders, [[record], paths]);
   assert.equal(state.focusedSourcesOnly, false);
+
+  state.active = 'seals';
+  await loader.loadAll();
+  assert.deepEqual(batches.at(-1), [other]);
+  assert.deepEqual(renders.at(-1), [other]);
+  assert.equal(state.sealSourcesOnly, true);
+
+  state.active = 'map';
+  await loader.loadAll();
+  assert.deepEqual(batches.at(-1), paths);
+  assert.equal(state.sealSourcesOnly, false);
 });

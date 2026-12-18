@@ -1,3 +1,5 @@
+import { documentAtMarker } from '../components/document-navigation.js';
+
 const SEAL_TYPES = new Set(['contrepalle', 'swans', 'helm', 'full', 'woman']);
 const sealTypeFilters = [
   ['contrepalle', 'contrepalle'],
@@ -20,7 +22,44 @@ export function createSealScreen({
   getDocuments,
   savePreferences,
   rerender,
+  requestOwnerLinks,
 }) {
+  let visibleEntries = [];
+  let ownerLinks;
+
+  function renderOwnerTitle(title, cache) {
+    const previousLookup = state.documentPersonNameLookup;
+    state.documentPersonNameLookup = (text) => {
+      if (!cache.mentions.has(text) && text) cache.pending.add(text);
+      return cache.mentions.get(text);
+    };
+    try { return titleMarkup(title); }
+    finally { state.documentPersonNameLookup = previousLookup; }
+  }
+
+  function setupSealOwnerLinks(content) {
+    const cache = ownerLinks;
+    if (!cache?.pending.size || cache.loading) return;
+    const texts = [...cache.pending];
+    cache.pending.clear();
+    for (const text of texts) cache.mentions.set(text, null);
+    cache.loading = true;
+    Promise.resolve().then(() => requestOwnerLinks(texts)).then((result) => {
+      if (ownerLinks !== cache) return;
+      for (const [text, mentions] of result) cache.mentions.set(text, mentions);
+      for (const title of cache.markup.keys()) cache.markup.set(title, renderOwnerTitle(title, cache));
+      if (state.active !== 'seals' || state.person || state.place) return;
+      content.querySelectorAll('[data-seal-owner]').forEach((heading) => {
+        const html = cache.markup.get(heading.dataset.sealOwner);
+        if (html !== undefined && heading.innerHTML !== html) heading.innerHTML = html;
+      });
+    }).catch((error) => {
+      console.warn('Could not link seal owner names', error.message);
+    }).finally(() => {
+      cache.loading = false;
+      if (ownerLinks === cache && state.active === 'seals') setupSealOwnerLinks(content);
+    });
+  }
   function sealTypeForSeal(seal) {
     return SEAL_TYPES.has(seal?.type) ? seal.type : null;
   }
@@ -176,9 +215,24 @@ export function createSealScreen({
     const allEntries = recordSealEntries().sort((left, right) => sealSortYear(left) - sealSortYear(right) || left.title.localeCompare(right.title));
     const selected = new Set(state.sealNames);
     const entries = allEntries.filter((entry) => (!selected.size || sealMatchesSelected(entry.title, selected)) && sealMatchesType(entry, state.sealType));
+    visibleEntries = entries;
+    const peopleById = new Map((state.personRecords || []).filter((person) => person?.id).map((person) => [person.id, person]));
+    const ownerId = (title) => title.replace(/^\[|\]$/g, '');
+    if (requestOwnerLinks) {
+      if (!ownerLinks || ownerLinks.places !== state.places || ownerLinks.personPattern !== state.personPattern) {
+        ownerLinks = { places: state.places, personPattern: state.personPattern, markup: new Map(), pending: new Set(), mentions: new Map() };
+      }
+      for (const { title } of allEntries) {
+        if (!peopleById.has(ownerId(title)) && !ownerLinks.markup.has(title)) {
+          ownerLinks.markup.set(title, renderOwnerTitle(title, ownerLinks));
+        }
+      }
+    }
     const content = entries.map((entry, index) => {
-      const person = (state.personRecords || []).find((item) => item?.id === entry.title.replace(/^\[|\]$/g, ''));
-      const title = entry.title ? `<h3>${person ? `<a class="person-link person-id-link" href="?person=${encodeURIComponent(person.id)}">${escapeHtml(person.name)}</a>` : titleMarkup(entry.title)}</h3>` : '';
+      const person = peopleById.get(ownerId(entry.title));
+      const title = person
+        ? `<h3><a class="person-link person-id-link" href="?person=${encodeURIComponent(person.id)}">${escapeHtml(person.name)}</a></h3>`
+        : `<h3 data-seal-owner="${escapeHtml(entry.title)}">${ownerLinks?.markup.get(entry.title) ?? titleMarkup(entry.title)}</h3>`;
       const dateMarkup = entry.date ? `<small>${escapeHtml(formatDate(entry.date))}</small>` : '';
       const sourceMarkup = entry.source ? `<p class="source">${sealSourceMarkup(entry.source, entry.sourcePath)}</p>` : '';
       const recordUrl = entry.source ? sealRecordUrlMarkup(entry.source) || urlMarkup(entry.url) : urlMarkup(entry.url);
@@ -190,12 +244,13 @@ export function createSealScreen({
     return `<div class="seals-layout">${renderSealSidebar(allEntries)}<article class="document seals-document">${content}</article></div>`;
   }
 
-  function setupSealHighlight(entries) {
+  function setupSealHighlight(entries = visibleEntries) {
     state.sealHighlightCleanup?.();
     state.sealHighlightCleanup = null;
     const links = [...document.querySelectorAll('.seal-sidebar a')];
     const nameLinks = links.filter((link) => link.dataset.sealName);
-    const targets = entries.map((_, index) => document.querySelector(`#seal-${index}`)).filter(Boolean);
+    const targets = entries.map((entry, index) => ({ entry, element: document.getElementById(`seal-${index}`) }))
+      .filter(({ element }) => element);
     if (!links.length) return;
     links.forEach((link) => link.addEventListener('click', (event) => {
       event.preventDefault();
@@ -212,14 +267,12 @@ export function createSealScreen({
       rerender();
     }));
     if (!targets.length) return;
+    let activeName;
     const update = () => {
-      const marker = window.scrollY + 160;
-      let current = 0;
-      targets.forEach((target, index) => {
-        if (target.getBoundingClientRect().top + window.scrollY <= marker) current = index;
-      });
-      const title = entries[current]?.title?.trim() || '';
+      const title = documentAtMarker(targets).entry.title.trim();
       const name = title.includes('?') ? 'unknown' : title.toLocaleLowerCase();
+      if (name === activeName) return;
+      activeName = name;
       nameLinks.forEach((link) => {
         const active = link.dataset.sealName === name;
         link.classList.toggle('active', active);
@@ -232,5 +285,5 @@ export function createSealScreen({
     update();
   }
 
-  return { recordSealEntries, sealMatchesType, sealMatchesSelected, sealSortYear, renderSealsPage, setupSealHighlight };
+  return { recordSealEntries, sealMatchesType, sealMatchesSelected, sealSortYear, renderSealsPage, setupSealHighlight, setupSealOwnerLinks };
 }

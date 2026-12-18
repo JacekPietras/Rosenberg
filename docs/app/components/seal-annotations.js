@@ -16,9 +16,13 @@ export function setupSealAnnotations({ state = {}, position = positionSealCrop }
   state.sealMarkerCleanup = null;
   const annotatedImages = [...document.querySelectorAll('.annotated-image img')];
   const cropImages = [...document.querySelectorAll('.seal-crop img')];
-  const focusedImages = [...document.querySelectorAll('img[data-focus-x]')];
+  const focusedImages = [...document.querySelectorAll('img[data-focus-x]')].filter((image) => !image.closest('.seal-crop'));
   if (!annotatedImages.length && !cropImages.length && !focusedImages.length) return;
   const cropReveals = new Map();
+  const revealsByCrop = new Map();
+  const cropObserver = typeof ResizeObserver === 'function'
+    ? new ResizeObserver((entries) => entries.forEach(({ target }) => revealsByCrop.get(target)?.()))
+    : null;
   const update = () => {
     focusedImages.forEach((image) => {
       if (!image.naturalWidth || !image.naturalHeight) return;
@@ -58,30 +62,36 @@ export function setupSealAnnotations({ state = {}, position = positionSealCrop }
         marker.style.setProperty('--seal-rotation', `${Number(marker.dataset.rotation) || 0}deg`);
       });
     });
-    cropImages.forEach((image) => {
-      if (!image.naturalWidth || !image.naturalHeight) return;
-      const crop = image.closest('.seal-crop');
-      if (!crop) return;
-      const values = ['sealX', 'sealY', 'sealSize', 'sealWidth', 'sealWideningRotation', 'sealRotation'].map((key) => Number(crop.dataset[key]));
-      const [x, y, size, width, wideningRotation, rotation] = values;
-      if (!values.every(Number.isFinite) || size <= 0 || !crop.clientWidth || !crop.clientHeight) return;
-      position(image, crop, x, y, size, width, wideningRotation, rotation);
-    });
   };
   annotatedImages.forEach((image) => image.addEventListener('load', update));
   focusedImages.forEach((image) => image.addEventListener('load', update));
   cropImages.forEach((image) => {
-    const reveal = () => { update(); image.closest('.seal-crop')?.classList.remove('is-loading'); };
+    const crop = image.closest('.seal-crop');
+    if (!crop) return;
+    const values = ['sealX', 'sealY', 'sealSize', 'sealWidth', 'sealWideningRotation', 'sealRotation'].map((key) => Number(crop.dataset[key]));
+    if (!values.every(Number.isFinite) || values[2] <= 0) return;
+    const reveal = () => {
+      if (!image.naturalWidth || !image.naturalHeight || !crop.clientWidth || !crop.clientHeight) return;
+      position(image, crop, ...values);
+      crop.classList.remove('is-loading');
+    };
     cropReveals.set(image, reveal);
+    revealsByCrop.set(crop, reveal);
+    cropObserver?.observe(crop);
     image.addEventListener('load', reveal);
-    if (image.complete && image.naturalWidth && image.naturalHeight) reveal();
+    if (image.complete) reveal();
   });
-  window.addEventListener('resize', update, { passive: true });
+  const resize = () => {
+    update();
+    if (!cropObserver) cropReveals.forEach((reveal) => reveal());
+  };
+  window.addEventListener('resize', resize, { passive: true });
   state.sealMarkerCleanup = () => {
     annotatedImages.forEach((image) => image.removeEventListener('load', update));
     focusedImages.forEach((image) => image.removeEventListener('load', update));
-    cropImages.forEach((image) => image.removeEventListener('load', cropReveals.get(image)));
-    window.removeEventListener('resize', update);
+    cropReveals.forEach((reveal, image) => image.removeEventListener('load', reveal));
+    cropObserver?.disconnect();
+    window.removeEventListener('resize', resize);
   };
   update();
 }
