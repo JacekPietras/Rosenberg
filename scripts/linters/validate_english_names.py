@@ -24,6 +24,7 @@ from document_paths import json_paths
 from place_names import GENERIC_BUILDING_NAMES, resolve_place_names
 
 ROOT = SCRIPTS_ROOT.parent
+ROSENBERG_FAMILY_LABELS = {'rosenbach', 'uissigheim', 'schenk'}
 
 
 def load_variants():
@@ -75,7 +76,7 @@ def name_pattern(given_names, surnames):
     )
 
 
-def suggested_name(match, given_names, surnames, labels=()):
+def suggested_name(match, given_names, surnames, labels, preserve_rosenberg):
     given = given_names[match.group('given').casefold()]
     middle = match.group('middle')
     middle = ''.join(' ' + given_names[word.casefold()] for word in middle.split())
@@ -84,9 +85,11 @@ def suggested_name(match, given_names, surnames, labels=()):
         return match.group(0)
     byname = match.group('byname') or ''
     if surname.casefold() == 'rosenberg':
-        if byname or ('uissigheim' not in labels and 'schenk' in labels and 'rosenbach' not in labels):
+        if preserve_rosenberg:
+            surname = match.group('surname')
+        elif byname or 'schenk' in labels:
             surname = 'Rossberg'
-        elif 'uissigheim' not in labels and 'rosenbach' in labels:
+        elif 'rosenbach' in labels:
             surname = 'Rosenbach'
     return f'{given}{middle}{byname} von {surname}'
 
@@ -131,6 +134,7 @@ def main(argv=None):
         if isinstance(raw_labels, str):
             raw_labels = [raw_labels]
         labels = {label.casefold() for label in raw_labels if isinstance(label, str)} if isinstance(raw_labels, list) else set()
+        preserve_rosenberg = 'to review' in labels or len(ROSENBERG_FAMILY_LABELS & labels) >= 2
 
         def visit(value, location):
             nonlocal findings, changed
@@ -140,7 +144,7 @@ def main(argv=None):
                     if key == 'english' and isinstance(child, str):
                         def normalize(match):
                             nonlocal findings, changed
-                            suggested = suggested_name(match, given_names, surnames, labels)
+                            suggested = suggested_name(match, given_names, surnames, labels, preserve_rosenberg)
                             original = match.group(0)
                             if original != suggested:
                                 print(f'{path}#{child_location}: fixed: {original!r} -> {suggested!r}')
@@ -159,7 +163,9 @@ def main(argv=None):
                             changed = True
                             return suggested
 
-                        value[key] = re.sub(r'(?<!\w)Schenk\s+von\s+Rosenberg(?!\w)', normalize_schenk, normalized, flags=re.IGNORECASE)
+                        if not preserve_rosenberg:
+                            normalized = re.sub(r'(?<!\w)Schenk\s+von\s+Rosenberg(?!\w)', normalize_schenk, normalized, flags=re.IGNORECASE)
+                        value[key] = normalized
                     else:
                         visit(child, child_location)
             elif isinstance(value, list):
