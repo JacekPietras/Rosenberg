@@ -43,3 +43,6 @@ __pycache__/
 
 # Full comparison detail written with data/tree.json
 .cache/tree-debug.json
+
+# Local research index and embedding model
+.cache/research/

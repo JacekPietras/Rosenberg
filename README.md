@@ -239,6 +239,42 @@ to download a selected archive image.
 
 ## Facts
 
+### Research passages
+
+Use the local research command to find cited passages or list every entry in a
+review scope. It searches active documents, books, and notes. It keeps original
+text, translations, and regests identifiable by field and returns JSON entry
+pointers and source citations. Open the full entry to verify a result.
+
+```sh
+python3 scripts/research.py search 'Boxberg sureties' --to 1449
+python3 scripts/research.py search --name 'Kunz von Rosenberg'
+python3 scripts/research.py scope --collection documents --from 1400 --to 1450
+```
+
+Name search includes known variants and similar spellings. Results are leads
+for identity review. Pair passage results with the typed fact search below
+when researching a known person. Scope dates match overlapping historical
+years, including partial years. Use `--include-undated` to include entries
+without usable dates in a date-filtered review. A scope lists entries to read
+and gives the total.
+
+Add `--semantic` to include locally embedded passages. Install the optional
+dependency in a local environment with Python 3.12 and uv, then run a search:
+
+```sh
+uv venv --python 3.12 .cache/research/venv
+uv pip install --python .cache/research/venv/bin/python 'fastembed==0.10.0'
+.cache/research/venv/bin/python scripts/research.py search \
+  'people guaranteeing a property sale' --semantic --from 1400 --to 1450
+```
+
+The first semantic search downloads a multilingual embedding model and embeds
+the passages in scope. Every invocation checks for changes to the source files
+and refreshes the local index when needed. Identical passages reuse their
+embeddings. The index lives at `.cache/research/index.sqlite` and is
+gitignored. No background service is required.
+
 ### Search facts
 
 Search every `facts` array in JSON files under `data/` by person ID, full or
