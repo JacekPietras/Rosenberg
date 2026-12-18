@@ -72,10 +72,16 @@ test('a document URL renders one record and the Documents tab renders the collec
   state.documents.get(record).deleted = false;
   const previousGlobals = { document: globalThis.document, location: globalThis.location, history: globalThis.history };
   t.after(() => Object.assign(globalThis, previousGlobals));
-  let clickDocuments, nextUrl, renderResult;
-  const button = { dataset: { path: 'documents' }, addEventListener: (_, click) => { clickDocuments = click; } };
+  let nextUrl, renderResult;
+  const tabsElement = { innerHTML: '' };
+  const links = ['books', 'documents'].map((path) => ({
+    dataset: { path },
+    href: new URL(`?tab=${path}`, url).href,
+    addEventListener(_, click) { this.click = click; },
+  }));
+  const [booksLink, documentsLink] = links;
   Object.assign(globalThis, {
-    document: { querySelector: () => ({ innerHTML: '' }), querySelectorAll: () => [button] },
+    document: { querySelector: (selector) => selector === '#tabs' ? tabsElement : { innerHTML: '' }, querySelectorAll: () => links },
     location: url,
     history: { replaceState: (_, __, path) => { nextUrl = path; } },
   });
@@ -83,9 +89,17 @@ test('a document URL renders one record and the Documents tab renders the collec
     state, escapeHtml: String, clearScreenCaches() {}, savePreferences() {},
     rerender: () => { renderResult = render(); },
   }).render();
-  clickDocuments();
+  assert.match(tabsElement.innerHTML, /<a [^>]*href="\?tab=books"[^>]*>Books<\/a>/);
+  for (const modifier of [{ metaKey: true }, { ctrlKey: true }, { shiftKey: true }, { altKey: true }, { button: 1 }]) {
+    booksLink.click({ button: 0, ...modifier, preventDefault: () => assert.fail('Let the browser follow a modified click') });
+  }
+  assert.equal(nextUrl, undefined);
+  assert.equal(state.navigationRecord, record);
+  let prevented = false;
+  documentsLink.click({ button: 0, preventDefault: () => { prevented = true; } });
   await renderResult;
-  assert.equal(nextUrl, '/docs/?tab=documents');
+  assert.equal(prevented, true);
+  assert.equal(nextUrl, 'http://localhost:8000/docs/?tab=documents');
   assert.match(content.innerHTML, /Year and label filters/);
   assert.ok(content.innerHTML.includes(`<article>${record}</article>`));
   assert.ok(content.innerHTML.includes(`<article>${other}</article>`));

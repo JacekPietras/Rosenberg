@@ -14,27 +14,30 @@ export function createTabs({ state, escapeHtml, clearScreenCaches, savePreferenc
     const imagesAreActive = !entityPageIsActive && state.active.startsWith('images/');
     const tabsElement = document.querySelector('#tabs');
     const bookTabsElement = document.querySelector('#book-tabs');
-    tabsElement.innerHTML = tabs.map((tab) => `<button class="tab ${(tab.path === 'books' ? bookIsActive : tab.path === 'images' ? imagesAreActive : !entityPageIsActive && state.active === tab.path) ? 'active' : ''}" data-path="${escapeHtml(tab.path)}">${escapeHtml(tab.label)}</button>`).join('');
+    const imagesPath = imagesAreActive ? state.active : 'images/all';
+    const renderLink = ({ path, label }, className, active) => {
+      const params = new URLSearchParams(path.startsWith('data/')
+        ? { document: path }
+        : { tab: path === 'images' ? imagesPath : path });
+      return `<a class="${className}${active ? ' active' : ''}" href="?${params}" data-path="${escapeHtml(path)}"${active ? ' aria-current="page"' : ''}>${escapeHtml(label)}</a>`;
+    };
+    tabsElement.innerHTML = tabs.map((tab) => renderLink(tab, 'tab',
+      tab.path === 'books' ? bookIsActive : tab.path === 'images' ? imagesAreActive : !entityPageIsActive && state.active === tab.path)).join('');
     bookTabsElement.innerHTML = bookIsActive
-      ? state.manifest.books.map((book) => `<button class="subtab ${state.active === book.path ? 'active' : ''}" data-path="${escapeHtml(book.path)}">${escapeHtml(book.label)}</button>`).join('')
+      ? state.manifest.books.map((book) => renderLink(book, 'subtab', state.active === book.path)).join('')
       : '';
-    document.querySelectorAll('.tab, .subtab').forEach((button) => button.addEventListener('click', () => {
-      const requestedPath = button.dataset.path;
+    document.querySelectorAll('.tab, .subtab').forEach((link) => link.addEventListener('click', (event) => {
+      if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      const requestedPath = link.dataset.path;
       const nextActive = requestedPath === 'books'
         ? (state.focusedSourcesOnly || state.sealSourcesOnly ? 'books' : state.manifest.books.some((book) => book.path === state.active) ? state.active : state.manifest.books[0]?.path || 'documents')
-        : requestedPath === 'images'
-          ? (imagesAreActive ? state.active : 'images/all')
-          : requestedPath;
+        : requestedPath === 'images' ? imagesPath : requestedPath;
       state.navigationRecord = null;
       state.navigationRecordSource = null;
       state.recordSource = null;
       if (nextActive !== state.active) clearScreenCaches();
-      const nextUrl = new URL(location.href);
-      nextUrl.search = '';
-      nextUrl.hash = '';
-      if (requestedPath === 'books' || ['documents', 'seals', 'map', 'tree'].includes(nextActive) || nextActive.startsWith('images/')) nextUrl.searchParams.set('tab', requestedPath === 'books' ? 'books' : nextActive);
-      else nextUrl.searchParams.set('document', nextActive);
-      history.replaceState(null, '', `${nextUrl.pathname}${nextUrl.search}`);
+      history.replaceState(null, '', link.href);
       state.active = nextActive;
       state.place = null;
       state.person = null;
