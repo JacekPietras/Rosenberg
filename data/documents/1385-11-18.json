@@ -1,9 +1,6 @@
 {
   "date": "1385-11-18",
-  "label": [
-    "to review",
-    "Proposed: Mönch"
-  ],
+  "label": "Mönch",
   "confidence": 0.99,
   "research": "The Baden regest records Rudolf’s loan from Lichtental abbess Adelheid von Lichtenberg and the convent, but names no Rosenberg and does not give guarantors or a full witness list. Searches of the regest and Baden/Lichtental context did not establish whether the underlying charter contains additional relevant parties. The abbreviated abstract alone cannot establish delete; an original or fuller edition is needed. Reassessment: the full Fester regest no. 1402 (https://archive.org/details/regestendermarkg01oberuoft) and Dambacher’s charter edition, Zeitschrift für die Geschichte des Oberrheins 9 (1858), pp. 106–108 (https://upload.wikimedia.org/wikipedia/commons/e/e9/Zeitschrift_f%C3%BCr_die_Geschichte_des_Oberrheins._Bd._009%2C_1858_%28IA_zeitschriftfurdi9185unse%29.pdf#page=123), explicitly name Peter Mönch von Rosenberg, Vogt, as a surety for Rudolf’s loan from Lichtenthal. The abbess, income charged to Baden and guarantor list identify the transaction. The printed edition dates it 13 November 1385, whereas this JSON filename and date field give 18 November. The printed text also gives 1,400 gulden while the regest gives 1,390. The explicit Mönch byname establishes the family regardless of those discrepancies.",
   "researchCount": 2,
@@ -11,7 +8,7 @@
     {
       "source": "RIplus Regg. Baden 1,1 n. 1402",
       "url": "https://www.regesta-imperii.de/id/c4a19ef0-97b4-4874-81b5-fd07538d1784",
-      "german": "M. Rudolf leiht von Adelheid von Lichtenberg, der äbtissin, und dem convent des klosters Lichtental (Lie-), genannt Beuren (Bure), 1390 gulden für eine jährliche gülte von 139 gulden von der bede und steuer der stadt Baden.",
+      "german": "M. Rudolf leiht von Adelheid von Lichtenberg, der äbtissin, und dem convent des klosters Lichtental (Lie-), genannt Beuren (Bure), 1390 gulden für eine jährliche gülte von 139 gulden von der bede und steuer der stadt Baden.\n\nSiegel:\nMitsiegler und bürgen: Cunz und der hofmeister Dietrich Roder, ritter; Rafen von Thalheim (Thalhein), Peter Mönich von Rosenberg, vogt zu Yburg (Iberg), Hans von Selbach, Craft von Michelbach (Micheln-), edelknechte; Konrad Brunnyng, vogt zu Baden, und die stadt Baden.",
       "english": "Margrave Rudolf borrows 1,390 gulden from Adelheid von Lichtenberg, abbess, and the convent of Lichtental Monastery (called Beuren), in return for an annual rent of 139 gulden charged on the town of Baden’s levy and tax."
     }
   ]

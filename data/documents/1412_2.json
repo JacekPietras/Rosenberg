@@ -1,6 +1,8 @@
 {
   "date": "1412",
-  "label": "Uissigheim",
+  "label": ["Uissigheim", "to review"],
+  "research": "The archival regest records that Albrecht von Hohenlohe stood surety for Konrad and Anna von Weinsberg against Konz. It gives no asset, amount or origin of the debt. The adjacent Weinsberg files GA 15 Nrn. 1603, 1607 and 1608 show Albrecht standing surety in other obligations, including claims by Eberhard von Menzingen and Bernholt von Talheim (https://www.landesarchiv-bw.de/plink/?f=3-115209). The 1410 account (1410.json) names a Cuntz, son of the late Cuntz, who settled a claim directly with Albrecht. The Weinsberg couple transacted with the younger Reigelsberg purchaser in January 1416, and the older cousin appears in the March agreement (1416-01-24.json, 1416-03-12.json). The 1418 resale of the same castle ties that younger purchaser to Röttingen (1418-02-22.json). These are concrete connections to the current house attribution, but none identifies the 1412 obligation or which Kunz was involved. The Wimpfen Rosenbach family's Weinsberg fief interest provides a separate, indirect link. The catalog lists the seal as detached, and no image of the instrument was available online. Review the full original for the underlying debt or property.",
+  "researchCount": 1,
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein GA 15 Nr. 1606",
