@@ -1,8 +1,9 @@
 {
   "date": "1596-05-03",
-  "label": "to review",
-  "research": "The Nuremberg archive describes Hans Georg von Seckendorff’s power of attorney for arbitration of his sureties for Konrad and Wilhelm von Grumbach, without naming the other guarantors. 1595-12-21.json documents Georg Sigmund von Rosenberg among guarantors for a different quantified 12,000-florin Grumbach debt, not necessarily this 21,000/10,000-florin obligation. A shared Grumbach debtor alone does not establish the Rosenberg connection; no proposal.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.92,
+  "research": "The Nuremberg regest identifies Hans Georg von Seckendorff zu Sugenheim as the surety authorizing Daniel Segerer. The 1589 marriage agreement (1589-01-14.json) and the 1599 imperial guardianship instrument (1599-04-30.json) establish that this Hans Georg of Sugenheim was the husband of Brigitta von Rosenberg, daughter of Zaisolph of Haltenbergstetten. The mandate concerns the obligations of this Franconian Rosenberg’s husband during their marriage. Two of Brigitta’s brothers also appear as sureties for Konrad von Grumbach in related records (1593_3.json and 1595-12-21.json). The latter specifies a 12,000-florin loan, whereas the mandate specifies 21,000 for Konrad and 10,000 for Wilhelm. The classification rests on Hans Georg’s documented marriage. The available regest does not establish that either brother or Brigitta personally guaranteed these particular debts.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "StAN, Adelsarchiv Seckendorff, Unternzenn, Urkunden 173",

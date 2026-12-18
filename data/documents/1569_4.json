@@ -1,8 +1,9 @@
 {
   "date": "1569",
-  "label": "to review",
-  "research": "The archive describes Hohenlohe’s complaint about services imposed on subjects during a proposed Rosenberg construction, but names neither the builder nor the building site. A connection to the Haltenbergstetten family is possible but the archive setting alone does not identify it. The correspondence is needed.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.85,
+  "research": "The archive describes Hohenlohe’s complaint about services imposed on subjects during a proposed Rosenberg construction, but names neither the builder nor the building site. A connection to the Haltenbergstetten family is possible but the archive setting alone does not identify it. The correspondence is needed.\n\nThe contemporary Haltenbergstetten rebuilding offers a concrete candidate. The published building survey attributes the castle’s major expansion to Friedrich Zeisolf von Rosenberg and identifies his arms and the date 1572 on the portal (https://ahnp.ub.uni-heidelberg.de/journals/swbhbf/article/download/33501/27184#page=6). We 10 Bü 1884 sits among Hohenlohe disputes concerning the Franconian Rosenbergs in Münster, Ebertsbronn and neighboring places, including extracts from the 1556 and 1558 contracts in Bü 1877; 1558-07-21_2.json identifies the 1558 contracting lord as Zaisolf zu Haltenbergstetten. 1536_7.json supplies an earlier parallel for Hohenlohe’s complaints about Rosenberg compulsory labor at Münster. The dossier context and contemporary construction strongly favor Franken at family level. The six items are needed to establish whether the disputed project was the Haltenbergstetten expansion.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein We 10 Bü 1884",

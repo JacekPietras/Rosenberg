@@ -1,8 +1,9 @@
 {
   "date": "1578",
-  "label": "to review",
-  "research": "The Bingenheim court list records Dietz von Rosenbach among absent estates but supplies no seat or family relationship. The Dietrich whose marriage to Walpurga von Karsbach and Stammheim rights are recorded in 1560-11-27.json is a possible candidate, but the shared name and regional judicial circle alone do not identify him. The court records or a specific office, fief or seal may resolve the identity.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.93,
+  "research": "The regest lists Dietz von Rosenbach among the absent nobles at the Bingenheim court hearing of 29 May 1579. The 1578 date refers to the appended power of attorney. In 1570-12-01_1.json Dietz holds nearby Berstadt through Walpurgis von Karsbach; 1560-11-27.json names her husband Dietrich as son of Konrad von Rosenbach and Anna von Büches. His January 1579 Friedberg Burgmann oath (1579-01-07.json) ties the same name to the court’s immediate legal network, and 1587-01-12.json puts Dietz with Hans Kaspar Weiß von Fauerbach, also in the Bingenheim record. The inherited Berstadt fief recurs with his descendants in 1634-02-27_2.json. That combination favors the Breuberg/Lindheim Rosenbach family over other similarly named houses. The court list alone supplies no seat or seal.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "HStAD, E 9, 1231",

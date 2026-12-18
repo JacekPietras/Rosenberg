@@ -1,8 +1,9 @@
 {
   "date": "1569-1595",
-  "label": "to review",
-  "research": "The archive mainly concerns Rüdt hunting claims and includes an undated report of hunting by barons Rüdt, Rosenberg and Wichsenstein in the Buchen office. The Rosenberg’s given name, seat and specific right are not supplied. The regional setting suggests Uissigheim but does not establish identity; fuller contents are needed, including any relationship to Rüdt.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.93,
+  "research": "The archive mainly concerns Rüdt hunting claims and includes an undated report of hunting by barons Rüdt, Rosenberg and Wichsenstein in the Buchen office. The Rosenberg’s given name, seat and specific right are not supplied. The regional setting suggests Uissigheim but does not establish identity; fuller contents are needed, including any relationship to Rüdt.\n\nReassessment. The agreement of 30 January 1596 (1596-01-30.json) explicitly names Albrecht Christoph von Rosenberg and Archbishop Wolfgang of Mainz and concerns hunting rights in the same Amt Buchen. The Bezirksmuseum Buchen identifies the 1593 hunting-boundary map as evidence in an Imperial Chamber Court dispute involving Kurmainz, the Rüdt of Bödigheim and the Rosenbergs. The combination of the named treaty party, the specific right and district, and the same neighboring litigants supports the Franken house. The undated report itself still does not identify the individual Rosenberg or prove that it formed part of that lawsuit. https://www.landesarchiv-bw.de/plink/?f=4-1726574 https://bezirksmuseum.de/sammlungen/wald-waidwerk-waffen.html",
+  "researchCount": 2,
   "entries": [
     {
       "source": "StAWü, Mainzer Regierungsarchiv Ritterschaft 566/1877",

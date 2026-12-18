@@ -1,8 +1,9 @@
 {
   "date": "1580-1581",
-  "label": "to review",
-  "research": "The archival title records a boundary dispute between von Rosenberg and Mainz involving Hohenstadt and Helmesheimer Hof, but does not name the Rosenberg parties or state their rights. Rosenbergs of the Uissigheim house are associated with Hohenstadt (data/books/ai_2026.json), but a place alone does not establish which family and particular holdings the file concerns. The case itself is needed.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.94,
+  "research": "The archive title names von Rosenberg and Mainz in a boundary dispute between Hohenstadt and Helmesheimer Hof, the present Helmstheimer Hof by Hohenstadt. 1565_21.json names Ritter Albrecht von Rosenberg and his Hohenstadt subjects in a related grazing dispute involving that same farm, and 1599_1.json records Hohenstadt labor obligations among the Rosenbergs’ disputes with Mainz. 1623-12-05_2.json explicitly lists a Hohenstadt farm in Albrecht Christoph’s fief with Burg and Stadt Rosenberg. The specific pair of localities, the same Mainz relationship and the named fief establish the Franconian family. The earlier grazing complaint concerns different stated proceedings. The boundary abstract leaves the participating family members unnamed. https://www.gemeindeahorn.de/site/Ahorn/get/documents_E-101376488/gemeindeahorn/Objekte/Informationen%20%26%20Vordrucke/Ortsplan_Hohenstadt-2006.pdf",
+  "researchCount": 2,
   "entries": [
     {
       "source": "StAWü, Mainzer Regierungsarchiv Hatzfeld 473/2",

@@ -1,8 +1,9 @@
 {
   "date": "1590-1761",
-  "label": "to review",
-  "research": "This Crailsheim Rügland administrative collection mentions a farmer at Rosenberg and later people described by residence there, not a Rosenberg surname. data/books/ai_2026.json dates the Vestenberg family’s Rügland–Rosenberg association to before its 1584 sale; the specific Rosenberg references in this file date to 1679 and later. Neither continued ownership nor a family connection is established by the abstract, and the large file may include other material.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: delete"],
+  "confidence": 0.87,
+  "research": "This Crailsheim Rügland administrative collection mentions a farmer at Rosenberg and later people described by residence there, not a Rosenberg surname. data/books/ai_2026.json dates the Vestenberg family’s Rügland–Rosenberg association to before its 1584 sale; the specific Rosenberg references in this file date to 1679 and later. Neither continued ownership nor a family connection is established by the abstract, and the large file may include other material.\n\nReassessment. The detailed archive inventory identifies the relevant Rosenberg items as Crailsheim jurisdiction over the farmer’s children in 1679 and cases involving servants Rödlingshöfer and Künzel in 1738–1739. Their surnames and the other settlements named in the same list make Rosenberg a residence designation. The published edition of the Rügland police regulations documents that the 1584 sale transferred lordship in Rosenberg itself from Vestenberg to Crailsheim (https://www.academia.edu/44002212/Wolfgang_W%C3%BCst_Hg_Die_gute_Policey_im_Reichskreis_Band_4_Die_lokale_Policey_Normensetzung_und_Ordnungspolitik_auf_dem_Lande_Ein_Quellenwerk). The municipality identifies the later Rügland court and Ansbach handover jurisdiction reflected in the inventory (https://www.ruegland.de/Gemeinde-Ruegland/Ortsteile/Rosenberg.html). The earliest listed case is a separate Morstein handover of offenders. The positive identification of the persons as residents and of the rights as exercised under Crailsheim administration support a deletion proposal for the catalogued collection. Confidence reflects the breadth of the underlying papers.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "StAN, Adelsarchiv Crailsheim, Familienkonsulentie und Herrschaft Rügland, Altes Archiv 89",

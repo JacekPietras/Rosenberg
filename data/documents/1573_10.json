@@ -1,8 +1,9 @@
 {
   "date": "1573-1614",
-  "label": "to review",
-  "research": "The Heilsbronn archival inventory describes a 1583 dispute by unnamed lords von Rosenberg over the entry fee on a parish fief at Sechselbach. Waldmannshofen, held by the Uissigheim Rosenberg family, is associated with Sechselbach (https://www.waldmannshofen.de/waldmannshofen_chronologie-a.htm), but neither the individual nor the contested fief is identified by the abstract. The parish document is needed to establish the family rather than relying on proximity.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.91,
+  "research": "The Heilsbronn archival inventory describes a 1583 dispute by unnamed lords von Rosenberg over the entry fee on a parish fief at Sechselbach. Waldmannshofen, held by the Uissigheim Rosenberg family, is associated with Sechselbach (https://www.waldmannshofen.de/waldmannshofen_chronologie-a.htm), but neither the individual nor the contested fief is identified by the abstract. The parish document is needed to establish the family rather than relying on proximity.\n\nReassessment. A separate Imperial Chamber Court file with material dated 1582–1590 names the heirs of Konrad von Rosenberg and Albrecht Christoph von Rosenberg in a dispute over a grain rent owed to the Waldmannshofen parish from a property at Sechselbach (1400-04-25_2.json). That gives a nearly contemporary match for the Franken family’s documented interest in a Sechselbach property owing parish dues. The 1583 abstract here concerns a Handlohn and appears in the Equarhofen inventory. Fol. 257 would be needed to identify the individual claimants and determine whether the parcel was the same. https://www.landesarchiv-bw.de/plink/?f=3-98070",
+  "researchCount": 2,
   "entries": [
     {
       "source": "StAN, Fürstentum Ansbach, Klosterverwalteramt Heilsbronn, Bände 164/6",

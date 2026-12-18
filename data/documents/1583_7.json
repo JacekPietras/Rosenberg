@@ -1,8 +1,9 @@
 {
   "date": "1583-1584",
-  "label": "to review",
-  "research": "The abstract describes reversion of the fief Rosenberg and its grant to Count Palatine Ottheinrich of Palatinate-Sulzbach-Hilpoltstein. It identifies neither the previous holder nor a Rosenberg family; the Sulzbach context suggests a location but cannot by itself establish the specific estate or historical family. The underlying file must identify the fief and previous holder.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: delete"],
+  "confidence": 0.94,
+  "research": "The abstract describes reversion of the fief Rosenberg and its grant to Count Palatine Ottheinrich of Palatinate-Sulzbach-Hilpoltstein. It identifies neither the previous holder nor a Rosenberg family; the Sulzbach context suggests a location but cannot by itself establish the specific estate or historical family. The underlying file must identify the fief and previous holder.\n\nReassessment. Staatsarchiv Amberg, Fürstentum Pfalz-Sulzbach, Lehenpropstamt 74 identifies the castle’s tenants and lands as reverting on Wolfgang Erlbeck’s death (https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++F80E5848-4FD9-4B8D-B8D9-2A005FC7B156). The municipal history traces this same reversion to Ottheinrich II (https://tourismus.suro.city/historie-rosenberg/), and Piendl, Landgericht Sulzbach, pp. 55–56, dates the palatine takeover to 1584 (https://www.digitale-sammlungen.de/de/view/bsb00007647?page=62,63). This identifies the estate in the abstract as the Upper Palatinate Hofmark and the succession as Erlbeck to Wittelsbach, well after the medieval Voit tenure described in data/books/ai_2026.json. The proposal concerns this specific transfer.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "BayHStA, Oberpfalz Literalien 199",

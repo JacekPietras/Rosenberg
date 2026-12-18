@@ -1,8 +1,9 @@
 {
   "date": "1573",
-  "label": "to review",
-  "research": "The Bamberg archival inventory describes redemption of Fürth am Berg castle and office pledged to unnamed von Rosenberg creditors. No creditor or pledge date is identified, and the castle is not independently linked here to a specific listed family. The pledge or fuller record is needed before attribution.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: delete"],
+  "confidence": 0.95,
+  "research": "The Bamberg archival inventory describes redemption of Fürth am Berg castle and office pledged to unnamed von Rosenberg creditors. No creditor or pledge date is identified, and the castle is not independently linked here to a specific listed family. The pledge or fuller record is needed before attribution.\n\nReassessment. Neustadt bei Coburg’s municipal history puts the same castle and office in the hands of the von Rosenau from 1474 until 1576. The older published Coburg inventory also names Andreas von Rosenau there in 1502. That makes Rosenau a concrete alternative to the catalogue’s Rosenberg reading. A separate or short-lived pledge remains possible. The redemption instrument or pledge deed must identify the creditors before proposing a family or deletion. https://www.neustadt-bei-coburg.de/unser-neustadt/kennenlernen/stadtteile/fuerth-am-berg https://upload.wikimedia.org/wikipedia/commons/5/50/Herzogthum_Sachsen-Coburg_und_Gotha_%28IA_herzogthumsachse00lehf_1%29.pdf#page=19\n\nFurther reassessment. The full Bamberg finding aid for this very file, old signature B 46a, Nr. 02925 b, indexes Martin von Rosenau in its Ortsnamen field alongside the Amt Fürth am Berg. Its title still reads Rosenberg. The municipal chronology independently documents Rosenau possession of the same castle and office through 1576, and the Coburg city archive documents Martin von Rosenau zu Ketschenbach holding property in the area in 1556. The same-file index and the exact property chronology strongly favor a catalogue title error and an affair of the separate Rosenau house. The physical papers are listed as analogue, so the original spelling and Martin’s precise role remain unverified. https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++FA2496DF-9234-4E9A-ACDD-FEFF541A07A9&parent_id= https://www.neustadt-bei-coburg.de/unser-neustadt/kennenlernen/stadtteile/fuerth-am-berg https://www.stadtgeschichte-coburg.de/blog/2010/02/04/das-rosensauschloesschen-am-rittersteich-teil-i/",
+  "researchCount": 3,
   "entries": [
     {
       "source": "StABa, Hochstift Bamberg, Archiv",

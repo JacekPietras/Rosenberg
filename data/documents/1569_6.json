@@ -1,8 +1,9 @@
 {
   "date": "1569-1742",
-  "label": "to review",
-  "research": "This mixed 1569–1742 archive collection concerns later hunting claims of the Teutonic Order, Hatzfeld and Löwenstein-Wertheim in the Rosenberg office, and includes excerpts of a Mainz agreement with counts von Rosenberg. The abstract does not identify the parties to that agreement or establish which family rights are involved. Later successors and place names alone cannot determine attribution or justify deletion; inspect the dated excerpts.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.89,
+  "research": "This mixed 1569–1742 archive collection concerns later hunting claims of the Teutonic Order, Hatzfeld and Löwenstein-Wertheim in the Rosenberg office, and includes excerpts of a Mainz agreement with counts von Rosenberg. The abstract does not identify the parties to that agreement or establish which family rights are involved. Later successors and place names alone cannot determine attribution or justify deletion; inspect the dated excerpts.\n\nThe extracts concern hunting claims around Berolzheim, where a royal grant had vested local jurisdiction in Ulrich von Rosenberg (1450-04-16_1.json). Independently, 1632_4.json names a Herr von Rosenberg in litigation with the Löwenstein office of Gerichtstetten over hunting in the Berolzheim woods. In the same Mainz Regierungsarchiv, the overlapping local hunting dossier 1596_10.json preserves a 1596 agreement between Archbishop Wolfgang and Christoph Albrecht von Rosenberg, plausibly the Franconian Albrecht Christoph identified by his seat at Rosenberg and Waldmannshofen in 1606_6.json. The territorial history corroborates the specific succession Rosenberg–Hatzfeld–Löwenstein (https://www.koeblergerhard.de/ZIER-HP/ZIER-HP-05-2015/AAAKoeblerGerhardStetteninderdeutschenLandesgeschichte20150831-264.htm). Together these point to Franken for the historical hunting agreement. Comparing the extracts with the 1596 copy would test whether these refer to the same agreement and clarify the catalogue’s Grafen title, which does not match the Franconian house’s usual style.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "StAWü, Mainzer Regierungsarchiv Ritterschaft 568/1968",

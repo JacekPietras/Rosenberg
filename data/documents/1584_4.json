@@ -1,8 +1,9 @@
 {
   "date": "1584",
-  "label": "to review",
-  "research": "The original German archive abstract identifies Philipp Wolf von Rosenbach, Mainz chancellor, as commissioner; the English translation renders the surname Rosenberg. The Mainz University catalogue confirms the same office from 1584: https://www.gutenberg-biographics.ub.uni-mainz.de/personen/register/eintrag/philipp-wolf-von-rosenbach.html. Neither source identifies his parentage or seat, so a connection to the Breuberg Rosenbach family remains unproven.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: Unrelated"],
+  "confidence": 0.96,
+  "research": "The original German archive abstract identifies Philipp Wolf von Rosenbach, Mainz chancellor, as commissioner; the English translation renders the surname Rosenberg. The Mainz University catalogue confirms the same office from 1584: https://www.gutenberg-biographics.ub.uni-mainz.de/personen/register/eintrag/philipp-wolf-von-rosenbach.html. Neither source identifies his parentage or seat, so a connection to the Breuberg Rosenbach family remains unproven.\n\nReassessment. The regest links the 31 October agreement and the 2 August boundary certification to the same commissioners appearing in 1584-10-31.json and 1585-08-02_1.json. The office and law degree identify the Mainz official. The Austrian State Archives files the 1581 grant of knightly nobility to Philipp, a doctor of law and Kurmainz councillor, and his cousin Albert under the hereditary surname Wolff von Rosenbach (RAA 463.18, https://archivinformationsystem.at/archivplansuche.aspx?ID=2725626). The grant’s wolf-and-roses arms, documented in 1608-01-25.json (https://www.archivinformationssystem.at/detail.aspx?ID=2725632), distinguish this line from the older Breuberg Rosenbach house. A Mainz deed names his daughter Barbara Wölfin von Rosenbach (https://www.thesaurus-personarum.de/download/24/h/467/hettinger-johann-erhard.pdf#page=7), and the edited Reichshofrat list supplies the historical variant Rosenberg (https://reichshofratsakten.de/wp-content/uploads/2016/11/Reichshofr%C3%A4tePdf_%C3%9Cberschriften.pdf#page=36). The compound surname, arms and documented kin support Unrelated. Remote kinship with the older houses remains unverified.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "HStAD, F 1, 107/1",

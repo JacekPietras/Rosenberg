@@ -1,8 +1,9 @@
 {
   "date": "1588",
-  "label": "to review",
-  "research": "The very brief archive description records the extinction of the Sützel von Mergentheim in 1588 without naming Rosenberg family members, heirs, property or kin. Rosenberg and Sützel both held rights in Balbach, but neighboring rights do not establish that this particular document concerns Rosenberg affairs. The underlying item must be checked before proposing deletion.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.85,
+  "research": "The very brief archive description records the extinction of the Sützel von Mergentheim in 1588 without naming Rosenberg family members, heirs, property or kin. Rosenberg and Sützel both held rights in Balbach, but neighboring rights do not establish that this particular document concerns Rosenberg affairs. The underlying item must be checked before proposing deletion.\n\nReassessment. The full JL 425 finding aid links the 1588 extinction notice to the end of the Sützel tenure of Unterbalbach Castle as a Wertheim fief (https://www2.landesarchiv-bw.de/ofs21/olf/struktur.php?bestand=19231&sprungId=1184953&letztesLimit=suchen). Its person index gives 1588 as the death year of Christof Sützel zu Unterbalbach (https://www.landesarchiv-bw.de/stal/findbuecher/JL425_Personenindex.pdf#page=177), whose heirs sold the estate the next year (1589-07-11.json). The 1563 Balbach mill settlement directly calls Albrecht and Philipp Jakob von Rosenberg the Vettern of Christoph and his brother Wilhelm (1563-04-07.json). This identifies the line in the notice as documented kin of the Franconian house. The abbreviated notice leaves any Rosenberg role in the succession open. The proposal follows the identification of the Unterbalbach line from the finding aid and the 1589 sale, without settling other published extinction dates for the wider Sützel family.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "Staatsarchiv Ludwigsburg JL 425 Bd 20 Qu. 150",

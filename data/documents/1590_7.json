@@ -1,8 +1,9 @@
 {
   "date": "1590-1620",
-  "label": "to review",
-  "research": "The Würzburg archive names Martin von Rosenau zu Ketschenbach as seller of Spielhof and gives later sales and fief litigation. Neither the abstract nor the name identifies a Rosenberg or Rosenbach family connection; Jopp Lochinger von Archshofen occurs in other regional records but a common associate alone does not establish one. The complete file may clarify why it was collected, so no deletion is proposed.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: delete"],
+  "confidence": 0.89,
+  "research": "The Würzburg archive names Martin von Rosenau zu Ketschenbach as seller of Spielhof and gives later sales and fief litigation. Neither the abstract nor the name identifies a Rosenberg or Rosenbach family connection; Jopp Lochinger von Archshofen occurs in other regional records but a common associate alone does not establish one. The complete file may clarify why it was collected, so no deletion is proposed.\n\nReassessment. A 1551 entry in the Würzburg episcopal register independently names Martin von Rosenau (Rosenaw) and Valentin Schott in litigation over this specific Spielhof against Würzburg and traces the competing rights through the Milz fief and von Münster interest (https://www.historisches-unterfranken.uni-wuerzburg.de/fries/fries-results.php?jahr_anfang=&jahr_ende=&max_eintraege=10&name=1499&sache=&stadt=). The Coburg city history cites a 1556 deed naming Martin with the same Ketschenbach seat (https://www.stadtgeschichte-coburg.de/blog/2010/02/04/das-rosensauschloesschen-am-rittersteich-teil-i/), and the Marisfeld archive places Martin of Ketschenbach among the Oeslau–Mitwitz Rosenau wedding negotiators (https://www.archive-in-thueringen.de/de/findbuch/view/bestand/24245/systematik/60556). The specific property history and seller’s documented Rosenau family context support a deletion proposal. The later litigation is described in outline, leaving its full roster open.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "StAWü, Administrativakten 8207",

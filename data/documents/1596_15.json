@@ -1,8 +1,9 @@
 {
   "date": "1596-1598",
-  "label": "to review",
-  "research": "The detailed archive abstract discusses diplomatic negotiations over the Dutch pacification, including Archduke Albrecht and Aachen, but names no Rosenberg participant. A relationship may occur in the full file but cannot be ruled out from the abstract alone; no deletion proposal is supported.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: Unrelated"],
+  "confidence": 0.95,
+  "research": "The detailed archive abstract discusses diplomatic negotiations over the Dutch pacification, including Archduke Albrecht and Aachen, but names no Rosenberg participant. A relationship may occur in the full file but cannot be ruled out from the abstract alone; no deletion proposal is supported.\n\nReassessment. The expanded Bavarian finding aid explicitly lists copies of correspondence between Philipp Wolf von Rosenbach and Johann Wolff in this file (https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz%20%20%20%20%20%208FC2D702-CC80-4CDC-B579-1ED1451902BD). The saved subject abstract omits that enclosure. The Mainz professor catalogue identifies Philipp as Chancellor to Wolfgang von Dalberg from 1584, consistent with the named correspondence and Mainz participation (https://www.gutenberg-biographics.ub.uni-mainz.de/personen/register/eintrag/philipp-wolf-von-rosenbach.html). The Austrian State Archives list the 1581 knightly nobility grant to the Mainz jurist Philipp and his cousin Albert as Wolff von Rosenbach (RAA 463.18, https://archivinformationsystem.at/archivplansuche.aspx?ID=2725626). The Reichshofrat list supplies the Rosenberg variant (https://reichshofratsakten.de/wp-content/uploads/2016/11/Reichshofr%C3%A4tePdf_%C3%9Cberschriften.pdf#page=36). See 1565-09-09.json and 1581-12-14_1.json for the same jurist and the evidence for the separate Wolff family. The reference to Aachen concerns the city under military pressure. The papers are catalogued as analogue.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "BayHStA, Pfalz-Neuburg Geheime Kanzlei, Jülichsche Registratur 43",

@@ -1,8 +1,9 @@
 {
   "date": "1585-1588",
-  "label": "to review",
-  "research": "This multi-century knightly collection expressly includes a dispute about the Rosenbergs’ church affairs at Kupprichhausen and a muster roll of an Odenwald knight-captain von Rosenberg. The 1561-02-27.json deed records Albrecht von Rosenberg zu Boxberg acquiring rights at Kupprichhausen and Sachsenflur, directly linking these holdings to Uissigheim. The proposal describes relevant contents of the collection, not every item in it.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.98,
+  "research": "This multi-century knightly collection expressly includes a dispute about the Rosenbergs’ church affairs at Kupprichhausen and a muster roll of an Odenwald knight-captain von Rosenberg. The 1561-02-27.json deed records Albrecht von Rosenberg zu Boxberg acquiring rights at Kupprichhausen and Sachsenflur, directly linking these holdings to Uissigheim. The proposal describes relevant contents of the collection, not every item in it.\n\nReassessment. Neumaier cites this exact volume, StAL B 583 Bü 521, fols. 186–195, for the 1585–1588 knightly contribution register compiled by Albrecht Christoph von Rosenberg as collector (Ort Odenwald der fränkischen Reichsritterschaft von den Anfängen bis zum Dreißigjährigen Krieg, p. 161 n. 40, https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/24829/file/BLB_Neumaier_Odenwald_Reichsritterschaft.PDF#page=187). Neumaier also traces the volume to Albrecht Christoph’s family archive at Waldmannshofen, and 1582_2.json names Albrecht Christoph among the Franconian Rosenbergs who received the Waldmannshofen chapel fief. The Odenwald captain chronology puts his first term in 1613 (https://www.historisches-lexikon-bayerns.de/Lexikon/Artikel_45409), so the catalogue’s title does not establish that he held the captaincy in 1585–1588. The collection’s connection to the family is secure even if the separately described muster roll needs checking. The extracted entry does not describe the Kupprichhausen church dispute mentioned in the earlier note.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "Staatsarchiv Ludwigsburg B 583 Bü 521",

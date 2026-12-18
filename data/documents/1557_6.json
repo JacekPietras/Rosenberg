@@ -1,7 +1,11 @@
 {
   "date": "1557",
-  "label": "to review",
-  "research": "The archive names Eva von Rosenberg as Christoph von Massbach’s wife and describes a life interest in his Gochsheim tithe. 1545-12-28.json documents a Lorenz von Rosenberg holding a part of a Gochsheim tithe, but the abstract does not establish that it is the same right or connect Eva with Lorenz. Christoph appears in 1533-01-30.json as an arbitrator in a Uissigheim Rosenberg family settlement, but this alone does not establish Eva’s parentage. Further evidence is needed.",
+  "label": [
+    "to review",
+    "Proposed: Franken"
+  ],
+  "confidence": 0.97,
+  "research": "The Würzburg abstract names Eva von Rosenberg as Christoph von Maßbach's wife in his request to secure lifetime use of his Gochsheim tithe share for her. Biedermann's Uttenhofen pedigree (bidermann_1751.json, tab. CCCCVIII) identifies this couple and names Eva's parents as Hieronymus von Rosenberg zu Uttenhofen and Magdalena von Frundsberg. The Friesenhausen monument of their daughter Dorothea displays the Rosenberg and Frundsberg arms, and the Bavarian Academy's inscription catalogue identifies the same couple and maternal line (no. 160, https://publikationen.badw.de/de/001004743/001004743.pdf#page=91). The 1504 Waldmannshofen investiture and 1507 record of the brothers' division (1504-11-18_1.json and 1507-11-13.json) anchor Hieronymus in the Franconian family. Biedermann's stated wedding year of 1559 conflicts with the 1557 chancery description of Eva as Christoph's wife. The matching couple and arms support the family identification despite that discrepancy. Lorenz's Gochsheim tithe share (1545-12-28.json) could be a different right. The arbitration in 1533-01-30.json supplies additional context for Christoph's dealings with this family.",
   "researchCount": 2,
   "entries": [
     {

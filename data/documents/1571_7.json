@@ -1,8 +1,9 @@
 {
   "date": "1571",
-  "label": "to review",
-  "research": "The German inventory is a miscellaneous Hohenlohe/Rosenberg collection dated mainly 1664–1677, with unnamed Rosenbergs and Vorbachzimmern, Münster and Haltenbergstetten matters. The Uissigheim Rosenberg family held Haltenbergstetten until 1632, but the inventory does not identify the particular 1571 item or establish that the later matters concern its rights rather than successors. The English entry lists different items from the German, so inspect the original file and chronology before classification or deletion.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: Franken"],
+  "confidence": 0.8,
+  "research": "The German inventory is a miscellaneous Hohenlohe/Rosenberg collection dated mainly 1664–1677, with unnamed Rosenbergs and Vorbachzimmern, Münster and Haltenbergstetten matters. The Uissigheim Rosenberg family held Haltenbergstetten until 1632, but the inventory does not identify the particular 1571 item or establish that the later matters concern its rights rather than successors. The English entry lists different items from the German, so inspect the original file and chronology before classification or deletion.\n\nReassessment. The catalogue places the file among disputes with the Rosenberg and Hatzfeld houses over boundaries, dues and similar rights. It names the Rosenbergs in the Schöntal boundary item. A related Weikersheim file explicitly names Konrad von Rosenberg in a dispute over the Turkish tax on Vorbachzimmern land (1578_1.json), the same tax and district noted here. This supports a Franken connection for the collection’s earlier material. The neighboring We 10 Bü 2264 concerns the same tax at Münster and Vorbachzimmern under Hatzfeld in 1663–1664, consistent with the succession reported by LEO-BW. The catalogue does not identify the 1571 item individually or establish which later items refer back to Rosenberg rights. https://www2.landesarchiv-bw.de/ofs21/olf/struktur.php?bestand=19918&sprungId=3303059&letztesLimit=suchen https://www.landesarchiv-bw.de/plink/?f=3-259803 https://www.leo-bw.de/de/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/3849/Vorbachzimmern",
+  "researchCount": 2,
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein We 10 Bü 2268",

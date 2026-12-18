@@ -1,8 +1,9 @@
 {
   "date": "1596-1706",
-  "label": "to review",
-  "research": "The file concerns hunting-right disputes involving unnamed von Rosenbach and others at four Franconian places. The abstract supplies no individual or identifiable estate connection to the Breuberg house; surname and region alone cannot establish that family.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.94,
+  "research": "The file concerns hunting-right disputes involving unnamed von Rosenbach and others at four Franconian places. The abstract supplies no individual or identifiable estate connection to the Breuberg house; surname and region alone cannot establish that family.\n\nReassessment. The full Bavarian finding aid lists discrete dates of 1596, 1663 and 1706 and names von Rosenbach directly as a disputant over hunting (https://www.gda.bayern.de/gvl/document/60d8862e-7df0-4f13-9454-c072e9c57ef8). The 1676 sale and fief (1676-05-29.json and 1676-06-20.json) name the family of Franz Rudolf von Rosenbach in the transfer of the Thundorf burgraviate and its rights from the Schaumbergs. The Markt Maßbach history documents that the same Thundorf house then acquired the Hatzfeld estates in Maßbach in 1699 (https://www.massbach.de/wohnenbauen/ortsteile1/20937.Massbach.html). The older Schaumberg urbar names Ebertshausen alongside Maßbach (1551_7.json), and 1793_6.json independently locates the Thundorf Rosenbach administration's subjects in Maßbach. This connects the named disputant to the Breuberg–Thundorf house through specific estates and counterparties. The catalogue does not say which of the three dates applies to the Rosenbach pleadings.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "StAWü, Forst- und Jagdsachen 566",

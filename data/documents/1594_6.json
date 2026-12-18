@@ -1,8 +1,9 @@
 {
   "date": "1594",
-  "label": "to review",
-  "research": "The archive’s mixed 1594–1678 file includes a 1669 recommendation sent to an unnamed Statthalter von Rosenbach at Würzburg. A scholarly study identifies Johann Hartmann von Rosenbach as a Würzburg cathedral dean and Statthalter (https://www.icomos.de/data/pdf/l-0421-0807-39.pdf), but the abstract gives no first name and the office’s occupant in 1669 is not independently established. The Breuberg/Franconian Rosenbach house is possible; no proposal until the recipient is identified. Other items in the file need not concern him.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.95,
+  "research": "Item c of the Ludwigsburg finding aid addresses the Würzburg Statthalter von Rosenbach on 24 May 1669 about a recommendation for Lauda. Heunoske identifies Johann Hartmann von Rosenbach by that precise title in the Würzburg heraldic program (https://ahnp.ub.uni-heidelberg.de/journals/icomoshefte/article/view/20434/14220#page=8). The Würzburg accounts (1667_3.json) document Johann Hartmann there as cathedral dean in 1667. Germania Sacra distinguishes him from his namesake born in 1665 (https://personendatenbank.germania-sacra.de/persons/view/318134 and https://personendatenbank.germania-sacra.de/persons/view/298676). The surname, office, seat and chronology strongly support the Breuberg/Franconian house. The addressee’s first name is inferred from this evidence. Item c supplies the family connection in this mixed file.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "Staatsarchiv Ludwigsburg B 273 III Bü 49",
