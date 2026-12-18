@@ -1,8 +1,9 @@
 {
   "date": "1613-1636",
-  "label": "to review",
-  "research": "The Sulzbach archive describes claims against Doles heirs, particularly Hans Heinrich von Kaisersberg, and a claim by Susanna Löneiß née Doles. No Rosenberg individual or property is identified in the abstract. A Doles family held the Rosenberg hammer in the region (https://www.heimatforschung-regensburg.de/2019/1/1293526_DTL1804.pdf), but this association does not establish that the specific claim concerns a historical Rosenberg family or that no connection exists. No proposal pending fuller records.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: delete"],
+  "confidence": 0.92,
+  "research": "The Amberg catalogue indexes the Doles heirs and Kaisersberg at Rosenberg and identifies Susanna Löneiß of Grub, née Doles, as the claimant whose estate entitlements underlie Österreicher’s demand (https://www.gda.bayern.de/gvl/document/dc018314-cef7-4d30-9ab0-b9b92f3b7e16). The related 1614_7.json independently connects Hans Heinrich von Kaisersberg at that seat with Hans Doles and his guardians through a separate debt. 1511_1.json identifies a settlement involving Kaisersberg and Wolf Doles’s estate, while 1633_3.json describes Doles heirs’ claims and Kaisersberg’s lease in the Rosenberg land and hammer estate papers. The contemporary survey identifies the Doles holdings at Rosenberg (https://www.heimatforschung-regensburg.de/582/1/605-724_Landgericht%20Sulzbach.pdf#page=82). The indexed parties and parallel debt records identify the subject as claims on the Doles family estates. The exact property behind Susanna’s claim remains unspecified in the analog file.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "StAAm, Fürstentum Pfalz-Sulzbach, Regierung - Sulzbacher Akten 1151",
