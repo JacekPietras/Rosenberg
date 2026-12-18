@@ -4,19 +4,19 @@ import { escapeHtml, urlMarkup } from './rendering/html.js';
 import { imageLabels } from './image-labels.js';
 import { formatDate, dateSortValue } from './rendering/dates.js';
 import { renderPeopleTree, setupPeopleTreeZoom } from './screens/tree.js?v=126';
-import { renderActiveScreen } from './screens/router-view.js?v=31';
+import { renderActiveScreen } from './screens/router-view.js?v=32';
 import { documentAtMarker } from './components/document-navigation.js';
 import { createDocumentRenderer } from './screens/documents.js?v=52';
 import { hasProposedLabelFilter, meetsConfidenceThreshold } from './screens/document-confidence.js';
 import { setupDocumentTextEditor } from './components/document-text-editor.js?v=2';
-import { setupRecordLabelSelector } from './screens/record-label-selector.js?v=21';
+import { setupRecordLabelSelector } from './screens/record-label-selector.js?v=22';
 import { setupImageLabelSelector } from './screens/image-label-selector.js?v=3';
 import { parsePlaces, buildPlacePattern, parsePeople, buildPersonPattern } from './data/entities.js?v=90';
-import { createSealScreen } from './screens/seals.js?v=5';
+import { createSealScreen } from './screens/seals.js?v=7';
 import { createImageScreen } from './screens/images.js?v=38';
 import { createDataLoader } from './data/loader.js?v=41';
 import { createEntityScreens } from './screens/entities.js?v=124';
-import { createTabs } from './components/tabs.js?v=2';
+import { createTabs } from './components/tabs.js?v=3';
 import { setupControls } from './components/controls.js?v=61';
 import { setupSealAnnotations as setupImageSealAnnotations } from './components/seal-annotations.js?v=6';
 import { createMapScreen } from './screens/map.js?v=86';
@@ -120,7 +120,7 @@ if (route.source) {
 }
 if (route.place) { state.place = route.place; state.person = null; }
 if (route.person) { state.person = route.person; state.place = null; }
-const requestedScreen = route.tab || route.document;
+const requestedScreen = route.tab || route.document || (route.record ? route.active : null);
 if (requestedScreen && requestedScreen !== preferences.active) clearScreenCaches();
 
 function applyTheme() {
@@ -258,7 +258,6 @@ function visibleRecordPaths(paths) {
     if (state.recordSource && !citationIndex.recordHasSource(path, state.recordSource)) return false;
     if (state.toTranscribe && !isToTranscribe(path)) return false;
     if (!meetsConfidenceThreshold(state.documents.get(path), state.recordLabels, state.confidenceThreshold)) return false;
-    if (path === state.navigationRecord) return true;
     const labels = recordLabelForPath(path);
     const hasDistinctFamily = labels.some((label) => DISTINCT_FAMILIES.has(label));
     if (labels.some((label) => !DISTINCT_FAMILIES.has(label) && hidden.has(label))) return false;
@@ -531,8 +530,6 @@ const sealScreen = createSealScreen({
   markdownLinks: markupRenderer.markdownLinks,
   imageMarkup: imageRenderer,
   recordForSource: citationIndex.recordForSource,
-  sourceCitations: citationIndex.sourceCitations,
-  entryAnchor,
   getDocuments: () => state.documents,
   savePreferences,
   rerender: renderActive,

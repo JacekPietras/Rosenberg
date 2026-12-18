@@ -3,6 +3,9 @@ import test from 'node:test';
 import { moduleUrl } from './browser-module.mjs';
 
 const { documentAtMarker } = await import(await moduleUrl(new URL('../docs/app/components/document-navigation.js', import.meta.url)));
+const { createTabs } = await import(await moduleUrl(new URL('../docs/app/components/tabs.js', import.meta.url)));
+const { parseRoute } = await import(await moduleUrl(new URL('../docs/app/state/route.js', import.meta.url)));
+const { renderActiveScreen } = await import(await moduleUrl(new URL('../docs/app/screens/router-view.js', import.meta.url)));
 
 test('finds the current document across boundaries and layout changes', () => {
   const positions = [200, 400, 800];
@@ -20,4 +23,68 @@ test('measures logarithmically many cards', () => {
   const targets = Array.from({ length: 4096 }, (_, index) => ({ element: { getBoundingClientRect: () => { measurements++; return { top: index }; } }, index }));
   assert.equal(documentAtMarker(targets, 2048).index, 2048);
   assert.ok(measurements <= 13);
+});
+
+test('a document URL renders one record and the Documents tab renders the collection', async (t) => {
+  const record = 'data/documents/1466-02-17_1.json';
+  const other = 'data/documents/1466-02-17_2.json';
+  const hash = '#entry-data-documents-1466-02-17-1-json-0';
+  const legacyUrl = new URL(`http://localhost:8000/docs/?tab=documents&record=${encodeURIComponent(record)}${hash}`);
+  assert.equal(parseRoute(legacyUrl).record, record);
+  assert.equal(parseRoute(legacyUrl).hash, hash.slice(1));
+  const url = new URL('http://localhost:8000/docs/?record=1466-02-17_1.json');
+  const route = parseRoute(url);
+  assert.equal(route.active, 'documents');
+  assert.equal(route.record, record);
+  const state = {
+    active: route.active,
+    navigationRecord: route.record,
+    record: route.record,
+    lastRenderedDocumentsYear: null,
+    manifest: { books: [], documents: [record, other] },
+    documents: new Map([[record, { year: 1466 }], [other, { year: 1466 }]]),
+  };
+  const content = { innerHTML: '', querySelectorAll: () => [] };
+  const status = { textContent: '', classList: { remove() {} } };
+  let entryHash;
+  const render = () => renderActiveScreen({
+    state, content, status,
+    visibleRecordPaths: (paths) => paths,
+    renderYearSidebar: () => '<aside>Year and label filters</aside>',
+    renderDocument: (doc, path) => `<article>${path}</article>`,
+    documentYear: (doc) => doc?.year,
+    setupSealAnnotations() {},
+    restoreRecord() {},
+    setupYearHighlight() {},
+    scrollToEntryHash: () => { entryHash = route.hash; },
+  });
+  await render();
+  assert.equal(content.innerHTML, `<article>${record}</article>`);
+  assert.equal(entryHash, '');
+
+  state.documents.get(record).deleted = true;
+  await render();
+  assert.equal(content.innerHTML, '');
+  assert.equal(status.textContent, 'Document unavailable.');
+
+  state.documents.get(record).deleted = false;
+  const previousGlobals = { document: globalThis.document, location: globalThis.location, history: globalThis.history };
+  t.after(() => Object.assign(globalThis, previousGlobals));
+  let clickDocuments, nextUrl, renderResult;
+  const button = { dataset: { path: 'documents' }, addEventListener: (_, click) => { clickDocuments = click; } };
+  Object.assign(globalThis, {
+    document: { querySelector: () => ({ innerHTML: '' }), querySelectorAll: () => [button] },
+    location: url,
+    history: { replaceState: (_, __, path) => { nextUrl = path; } },
+  });
+  createTabs({
+    state, escapeHtml: String, clearScreenCaches() {}, savePreferences() {},
+    rerender: () => { renderResult = render(); },
+  }).render();
+  clickDocuments();
+  await renderResult;
+  assert.equal(nextUrl, '/docs/?tab=documents');
+  assert.match(content.innerHTML, /Year and label filters/);
+  assert.ok(content.innerHTML.includes(`<article>${record}</article>`));
+  assert.ok(content.innerHTML.includes(`<article>${other}</article>`));
 });

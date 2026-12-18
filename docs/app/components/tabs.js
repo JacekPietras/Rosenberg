@@ -25,11 +25,10 @@ export function createTabs({ state, escapeHtml, clearScreenCaches, savePreferenc
         : requestedPath === 'images'
           ? (imagesAreActive ? state.active : 'images/all')
           : requestedPath;
+      state.navigationRecord = null;
+      state.navigationRecordSource = null;
+      state.recordSource = null;
       if (nextActive !== state.active) clearScreenCaches();
-      if (nextActive !== 'documents') {
-        state.recordSource = null;
-        state.navigationRecordSource = null;
-      }
       const nextUrl = new URL(location.href);
       nextUrl.search = '';
       nextUrl.hash = '';

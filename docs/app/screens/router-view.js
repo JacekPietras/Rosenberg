@@ -114,23 +114,36 @@ export async function renderActiveScreen({
     setupSealAnnotations();
     return;
   }
-  const allRecordPaths = state.manifest.documents.filter((path) => state.documents.get(path)?.deleted !== true);
-  const filterStart = performance.now();
-  const paths = state.active === 'documents' ? visibleRecordPaths(allRecordPaths) : [state.active];
-  documentRenderTimings.filterMs = Math.round((performance.now() - filterStart) * 10) / 10;
-  const selectedYear = documentYear(state.documents.get(state.record));
-  const shouldRestoreRecord = state.active === 'documents'
-    && selectedYear
-    && (state.lastRenderedDocumentsYear === null || selectedYear !== state.lastRenderedDocumentsYear);
+  const documentsPage = state.active === 'documents';
+  const requestedRecord = documentsPage ? state.navigationRecord : null;
+  const browsingDocuments = documentsPage && !requestedRecord;
   state.yearHighlightCleanup?.();
   state.yearHighlightCleanup = null;
+  const filterStart = performance.now();
+  if (requestedRecord) {
+    const doc = state.documents.get(requestedRecord);
+    if (!doc || doc.deleted === true || !state.manifest.documents.includes(requestedRecord)) {
+      content.innerHTML = '';
+      status.textContent = 'Document unavailable.';
+      return;
+    }
+  }
+  const allRecordPaths = browsingDocuments
+    ? state.manifest.documents.filter((path) => state.documents.get(path)?.deleted !== true)
+    : [];
+  const paths = browsingDocuments ? visibleRecordPaths(allRecordPaths) : [requestedRecord || state.active];
+  documentRenderTimings.filterMs = Math.round((performance.now() - filterStart) * 10) / 10;
+  const selectedYear = documentYear(state.documents.get(state.record));
+  const shouldRestoreRecord = browsingDocuments
+    && selectedYear
+    && (state.lastRenderedDocumentsYear === null || selectedYear !== state.lastRenderedDocumentsYear);
   const previousDeferredPersonRecognition = state.deferPersonNameRecognition;
   const previousDeferredDocumentLinks = state.deferDocumentMarkupLinks;
-  if (state.active === 'documents') state.deferPersonNameRecognition = true;
+  if (documentsPage) state.deferPersonNameRecognition = true;
   const htmlStart = performance.now();
-  if (state.active === 'documents') {
+  if (documentsPage) {
     const sidebarStart = performance.now();
-    const sidebarHtml = renderYearSidebar(paths, state.recordSource ? paths : allRecordPaths);
+    const sidebarHtml = browsingDocuments ? renderYearSidebar(paths, state.recordSource ? paths : allRecordPaths) : '';
     documentRenderTimings.sidebarMs = Math.round((performance.now() - sidebarStart) * 10) / 10;
     const documentHtmlParts = [];
     let documentHtmlLength = 0;
@@ -150,7 +163,9 @@ export async function renderActiveScreen({
     documentRenderTimings.documentHtmlChars = documentHtmlLength;
     documentRenderTimings.slowestDocuments = slowDocuments.sort((left, right) => right.ms - left.ms).slice(0, 5);
     const domStart = performance.now();
-    content.innerHTML = `<div class="documents-layout">${sidebarHtml}<div class="documents-list">${documentHtml}</div></div>`;
+    content.innerHTML = browsingDocuments
+      ? `<div class="documents-layout">${sidebarHtml}<div class="documents-list">${documentHtml}</div></div>`
+      : documentHtml;
     documentRenderTimings.domInsertMs = Math.round((performance.now() - domStart) * 10) / 10;
   } else {
     const documentHtml = paths.map((path, index) => renderDocument(state.documents.get(path), path, index)).join('');
@@ -180,7 +195,7 @@ export async function renderActiveScreen({
       });
     });
   }
-  if (state.active !== 'documents') observeReviewLabelTargets(content);
+  if (!documentsPage) observeReviewLabelTargets(content);
   const personLinkTargets = content.querySelectorAll('[data-person-links-path]');
   const hydratePersonLinks = (article) => {
     if (!article.isConnected) return;
@@ -252,7 +267,7 @@ export async function renderActiveScreen({
   setupSealAnnotations();
   const diagrams = content.querySelectorAll('.mermaid');
   if (diagrams.length && mermaid) await mermaid.run({ nodes: diagrams });
-  if (state.active === 'documents') {
+  if (browsingDocuments) {
     if (shouldRestoreRecord) restoreRecord(paths);
     const yearSetupStart = performance.now();
     setupYearHighlight(paths);
@@ -262,7 +277,7 @@ export async function renderActiveScreen({
   scrollToEntryHash();
   documentRenderTimings.postRenderMs = Math.round((performance.now() - setupStart) * 10) / 10;
   documentRenderTimings.totalMs = Math.round((performance.now() - renderPhaseStart) * 10) / 10;
-  if (state.active === 'documents') state.lastDocumentRenderDiagnostics = documentRenderTimings;
+  if (documentsPage) state.lastDocumentRenderDiagnostics = documentRenderTimings;
   if (state.active.startsWith('data/books/') && ['localhost', '127.0.0.1', '::1'].includes(window.location.hostname)) {
     const report = `Book render: path=${state.active}; source-loading=${Boolean(state.sourceLoading)}; details=${JSON.stringify(documentRenderTimings)}`;
     fetch('/api/heartbeat-diagnostics', {

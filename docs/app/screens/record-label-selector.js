@@ -199,10 +199,8 @@ export function setupRecordLabelSelector({ state, repository, rerender, escapeHt
           state.recordSource = null;
         }
         if (state.navigationRecord === path) {
-          state.navigationRecord = null;
-          state.navigationRecordSource = null;
-        }
-        deleteDocumentButton.closest('.document')?.remove();
+          await rerender();
+        } else deleteDocumentButton.closest('.document')?.remove();
       } catch (error) {
         if (status) status.textContent = `Could not delete: ${error.message}`;
         deleteDocumentButton.disabled = false;
