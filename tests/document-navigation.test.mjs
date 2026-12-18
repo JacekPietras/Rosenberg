@@ -6,6 +6,7 @@ const { documentAtMarker } = await import(await moduleUrl(new URL('../docs/app/c
 const { createTabs } = await import(await moduleUrl(new URL('../docs/app/components/tabs.js', import.meta.url)));
 const { parseRoute } = await import(await moduleUrl(new URL('../docs/app/state/route.js', import.meta.url)));
 const { renderActiveScreen } = await import(await moduleUrl(new URL('../docs/app/screens/router-view.js', import.meta.url)));
+const { createDataLoader } = await import(await moduleUrl(new URL('../docs/app/data/loader.js', import.meta.url)));
 
 test('finds the current document across boundaries and layout changes', () => {
   const positions = [200, 400, 800];
@@ -52,6 +53,7 @@ test('a document URL renders one record and the Documents tab renders the collec
     visibleRecordPaths: (paths) => paths,
     renderYearSidebar: () => '<aside>Year and label filters</aside>',
     renderDocument: (doc, path) => `<article>${path}</article>`,
+    renderDocumentWithPersonLinks: (doc, path) => `<article>${path}</article>`,
     documentYear: (doc) => doc?.year,
     setupSealAnnotations() {},
     restoreRecord() {},
@@ -87,4 +89,41 @@ test('a document URL renders one record and the Documents tab renders the collec
   assert.match(content.innerHTML, /Year and label filters/);
   assert.ok(content.innerHTML.includes(`<article>${record}</article>`));
   assert.ok(content.innerHTML.includes(`<article>${other}</article>`));
+});
+
+test('the loader fetches only the requested document until the collection is opened', async () => {
+  const record = 'data/documents/1466-02-17_1.json';
+  const other = 'data/documents/1466-02-17_2.json';
+  const book = 'data/books/example.json';
+  const paths = [record, other, book];
+  const state = { active: 'documents', navigationRecord: record, recordLabels: [], sealNames: [] };
+  const batches = [];
+  const renders = [];
+  const loader = createDataLoader({
+    state,
+    repository: {
+      getRepositoryFiles: async () => paths,
+      getText: async () => '[]',
+      getJsonBatch: async (requested) => {
+        batches.push(requested);
+        return new Map(requested.map((path) => [path, {}]));
+      },
+      isLocalServer: async () => false,
+    },
+    parsePeople: JSON.parse, parsePlaces: JSON.parse,
+    buildPersonPattern: () => [], buildPlacePattern: () => null, bookSortYear: () => 0,
+    recordHasMissingSource: () => false, recordHasMissingUrl: () => false, distinctFamilies: new Set(),
+    savePreferences() {}, renderTabs() {},
+    renderActive: () => { renders.push([...state.documents.keys()]); },
+  });
+  await loader.loadAll();
+  assert.deepEqual(batches, [[record]]);
+  assert.deepEqual(renders, [[record]]);
+  assert.equal(state.focusedSourcesOnly, true);
+
+  state.navigationRecord = null;
+  await loader.loadAll();
+  assert.deepEqual(batches, [[record], paths]);
+  assert.deepEqual(renders, [[record], paths]);
+  assert.equal(state.focusedSourcesOnly, false);
 });

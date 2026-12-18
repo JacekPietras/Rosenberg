@@ -1,7 +1,7 @@
 import { loadPreferences, savePreferences } from './state/preferences.js?v=5';
 import { createRepository } from './data/repository.js?v=10';
 import { parseRoute } from './state/route.js?v=2';
-import { startViewer } from './viewer.js?v=276';
+import { startViewer } from './viewer.js?v=277';
 
 /**
  * Composition root for the browser viewer.

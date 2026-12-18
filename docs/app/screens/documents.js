@@ -209,7 +209,10 @@ export function createDocumentRenderer({
     const listRenderer = treeMarkup;
     const editableText = state.active === 'documents' && state.canEditDocuments && path.startsWith('data/documents/') && index !== null
       ? (markup, language) => `<div data-document-text-path="${escapeHtml(path)}" data-document-text-index="${index}" data-document-text-language="${language}">${markup}</div>` : undefined;
-    const content = `${title && entry.title ? `<p class="entry-title">${markdownLinks(entry.title, false)}</p>` : ''}${subheading && entry.subheading ? `<h3 class="entry-subheading">${markdownLinks(entry.subheading, false)}</h3>` : ''}${entryDate}${source && entry.source ? `<p class="source">${markdownLinks(entry.source, false)}</p>` : ''}${entry.url ? urlMarkup(entry.url) : ''}${entry.german || entry.latin || entry.english || entry.polish ? languageMarkup(entry, editableText, listRenderer) : ''}${!deferredDetails && image && entry.img ? imageMarkup(entry.img, [], { path, index, showRegions: false }) : ''}${!deferredDetails && entry.diagram ? diagramMarkup(entry.diagram) : ''}${facts}`;
+    const images = !deferredDetails && image && entry.img
+      ? imageMarkup(entry.img, [], { path, index, showRegions: false, eager: path === state.navigationRecord })
+      : '';
+    const content = `${title && entry.title ? `<p class="entry-title">${markdownLinks(entry.title, false)}</p>` : ''}${subheading && entry.subheading ? `<h3 class="entry-subheading">${markdownLinks(entry.subheading, false)}</h3>` : ''}${entryDate}${source && entry.source ? `<p class="source">${markdownLinks(entry.source, false)}</p>` : ''}${entry.url ? urlMarkup(entry.url) : ''}${entry.german || entry.latin || entry.english || entry.polish ? languageMarkup(entry, editableText, listRenderer) : ''}${images}${!deferredDetails && entry.diagram ? diagramMarkup(entry.diagram) : ''}${facts}`;
     if (!content) return '';
     return `<article class="entry"${anchor}>${content}</article>`;
   }
@@ -245,12 +248,12 @@ export function createDocumentRenderer({
     const deleteButton = canEditLabels
       ? `<button class="record-label-edit record-delete" type="button" data-delete-document="${escapeHtml(path)}" aria-label="Delete document" title="Delete document"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M8 6V4h8v2m3 0-1 14H6L5 6m4 4v6m6-6v6"/></svg></button>`
       : '';
-    const reviewLabelButton = canEditLabels
-      ? `<button class="record-label-edit" type="button" data-show-review-labels="${escapeHtml(path)}" aria-label="Show label propositions" title="Show label propositions"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.6 9a2.5 2.5 0 1 1 4.1 1.9c-1 .8-1.7 1.2-1.7 2.6M12 17h.01"/></svg></button>`
-      : '';
     const reviewLabels = Array.isArray(doc?.label) ? doc.label : [doc?.label];
     const hasReviewLabels = reviewLabels.some((label) => String(label || '').trim().toLocaleLowerCase() === 'to review');
     const needsMentionLabels = path.startsWith('data/documents/') && hasReviewLabels;
+    const reviewLabelButton = canEditLabels || (state.focusedSourcesOnly && needsMentionLabels)
+      ? `<button class="record-label-edit" type="button" data-show-review-labels="${escapeHtml(path)}" aria-label="Show label propositions" title="Show label propositions"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.6 9a2.5 2.5 0 1 1 4.1 1.9c-1 .8-1.7 1.2-1.7 2.6M12 17h.01"/></svg></button>`
+      : '';
     const mentionLabels = needsMentionLabels ? `<div class="review-name-mentions" data-review-name-labels="${escapeHtml(path)}" aria-label="Labels in other documents where names are mentioned"></div>` : '';
     const mentionLabelTargets = needsMentionLabels ? ` data-review-label-path="${escapeHtml(path)}"` : '';
     const confidence = path.startsWith('data/documents/') ? confidencePercentage(doc) : null;
@@ -293,7 +296,7 @@ export function createDocumentRenderer({
     const documentFacts = path.startsWith('data/documents/') ? renderEntry({ facts: doc.facts, guesses: doc.guesses, mention: doc.mention }, { path, deferredDetails, documentDate: doc.date || '' }) : '';
     const important = labelKeys.includes('important') ? ' important' : '';
     const dimmed = labelKeys.some((label) => distinctFamilies.has(label)) ? ' dimmed' : '';
-    const deferredPersonLinks = state.active === 'documents' && path.startsWith('data/documents/')
+    const deferredPersonLinks = deferredDetails
       ? ` data-person-links-path="${escapeHtml(path)}" data-person-links-index="${index}"`
       : '';
     return `<article class="document${important}${dimmed}"${anchor}${mentionLabelTargets}${deferredPersonLinks}><div class="document-heading"><div><h2>${inlineMarkup(title, false)}</h2>${url}</div>${headingAside}</div>${research}${content}${documentFacts}</article>`;

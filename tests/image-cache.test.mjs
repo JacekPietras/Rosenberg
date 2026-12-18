@@ -27,3 +27,14 @@ test('document image names identify the complete URL', () => {
     assert.equal(localImageName(url, true), createHash('sha256').update(url).digest('hex') + '.jpg');
   }
 });
+
+test('eager document images keep the archive cache and full-size link', () => {
+  const imageMarkup = createImageRenderer({ location: { hostname: 'localhost', pathname: '/docs/' } });
+  const path = 'data/documents/1466-02-17_1.json';
+  const source = 'https://example.org/archive/scan.jpg';
+  const options = { path, index: 0 };
+  assert.match(imageMarkup(source, [], options), /loading="lazy"/);
+  const eager = imageMarkup(source, [], { ...options, eager: true });
+  assert.match(eager, /loading="eager"/);
+  assert.ok(eager.includes(`data-image-src="/api/document-image?url=${encodeURIComponent(source)}"`));
+});

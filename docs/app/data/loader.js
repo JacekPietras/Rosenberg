@@ -19,6 +19,7 @@ export function createDataLoader({
   onPersonReassigned = () => {},
 }) {
   let loading;
+  let loadingRecord;
   async function loadFamilyInBackground(people, documents, paths, view) {
     if (typeof Worker === 'undefined') {
       const tree = typeof repository.getFamilyTree === 'function' ? await repository.getFamilyTree() : undefined;
@@ -47,7 +48,7 @@ export function createDataLoader({
     if (state.active === 'tree') await renderActive();
   }
 
-  async function loadSnapshot({ familyOnly = false } = {}) {
+  async function loadSnapshot({ familyOnly = false, requestedRecord } = {}) {
     const loadStarted = performance.now();
     const timings = {};
     const mark = (name) => { timings[name] = performance.now(); };
@@ -58,10 +59,11 @@ export function createDataLoader({
     mark('filesEnd');
     const paths = files.map((file) => typeof file === 'string' ? file : file.path)
       .filter((path) => /^data\/(books|documents|notes|images)\/.*\.json$/.test(path) && !path.startsWith('data/documents/deleted/'));
+    const sourcePaths = requestedRecord ? paths.filter((path) => path === requestedRecord) : paths;
     const snapshot = JSON.stringify(files);
     // Books can be displayed independently of the document collection. Load them
     // first so hundreds of unrelated requests do not delay the first page.
-    const bookPathsForStartup = paths.filter((path) => path.startsWith('data/books/'));
+    const bookPathsForStartup = sourcePaths.filter((path) => path.startsWith('data/books/'));
     const showBookEarly = !familyOnly && !state.person && !state.place
       && (state.active === 'books' || bookPathsForStartup.includes(state.active)) && bookPathsForStartup.length > 0;
     let earlyBooks;
@@ -111,8 +113,8 @@ export function createDataLoader({
       repository.getText('data/by-names.md'),
       repository.getText('data/distinctFamilies.md'),
       repository.getJsonBatch
-        ? repository.getJsonBatch(paths.filter((path) => !earlyBooks?.has(path))).then((batch) => new Map([...(earlyBooks || []), ...batch]))
-        : new Map(await Promise.all(paths.map(async (path) => [path, earlyBooks?.has(path) ? earlyBooks.get(path) : await repository.getJson(path)]))),
+        ? repository.getJsonBatch(sourcePaths.filter((path) => !earlyBooks?.has(path))).then((batch) => new Map([...(earlyBooks || []), ...batch]))
+        : new Map(await Promise.all(sourcePaths.map(async (path) => [path, earlyBooks?.has(path) ? earlyBooks.get(path) : await repository.getJson(path)]))),
     ]);
     mark('sourcesEnd');
     mark('prepareStart');
@@ -151,6 +153,7 @@ export function createDataLoader({
       images: paths.find((path) => path === 'data/images/images.json') || null,
     };
     state.documents = documents;
+    state.focusedSourcesOnly = Boolean(requestedRecord);
     state.sourceLoading = false;
     if (state.familyGraph?.valid) lastVerifiedGraph = state.familyGraph;
     if (!state.familyGraph) {
@@ -170,11 +173,13 @@ export function createDataLoader({
       state.familyView = state.familyGraph.view;
       if (remapSourcePerson(state, lastVerifiedGraph)) onPersonReassigned();
     }
-    const hasMissingSource = recordPaths.some(recordHasMissingSource);
-    const hasMissingUrl = recordPaths.some(recordHasMissingUrl);
-    state.recordLabels = state.recordLabels.flatMap((label) => label === 'missing'
-      ? ['missing source', 'missing url']
-      : label === 'missing source' && !hasMissingSource || label === 'missing url' && !hasMissingUrl ? [] : [label]);
+    if (!requestedRecord) {
+      const hasMissingSource = recordPaths.some(recordHasMissingSource);
+      const hasMissingUrl = recordPaths.some(recordHasMissingUrl);
+      state.recordLabels = state.recordLabels.flatMap((label) => label === 'missing'
+        ? ['missing source', 'missing url']
+        : label === 'missing source' && !hasMissingSource || label === 'missing url' && !hasMissingUrl ? [] : [label]);
+    }
     if (!Array.isArray(state.hiddenRecordLabels)) state.hiddenRecordLabels = ['distinct'];
     state.sealNames = [...new Set(state.sealNames.map((label) => label.includes('?') ? 'unknown' : label.toLocaleLowerCase()).filter(Boolean))];
     state.imageRegions = [...new Set((state.imageRegions || []).map((name) => {
@@ -198,7 +203,7 @@ export function createDataLoader({
     }
     if (!familyOnly && state.active === 'documents' && !state.person && !state.place && typeof repository.isLocalServer === 'function' && await repository.isLocalServer()) {
       const renderDetails = JSON.stringify(state.lastDocumentRenderDiagnostics || {});
-      const report = `Documents page load: total=${Math.round(performance.now() - loadStarted)}ms; file-list=${elapsed('filesStart', 'filesEnd')}ms; sources=${elapsed('sourcesStart', 'sourcesEnd')}ms (${paths.length} files); prepare=${elapsed('prepareStart', 'prepareEnd')}ms; render=${elapsed('renderStart', 'renderEnd')}ms; render-details=${renderDetails}`;
+      const report = `Documents page load: total=${Math.round(performance.now() - loadStarted)}ms; file-list=${elapsed('filesStart', 'filesEnd')}ms; sources=${elapsed('sourcesStart', 'sourcesEnd')}ms (${sourcePaths.length} files); prepare=${elapsed('prepareStart', 'prepareEnd')}ms; render=${elapsed('renderStart', 'renderEnd')}ms; render-details=${renderDetails}`;
       fetch('/api/heartbeat-diagnostics', {
         method: 'POST', headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ message: report }), keepalive: true,
@@ -245,8 +250,13 @@ export function createDataLoader({
     }
   }
 
-  function loadAll(options) {
-    if (!loading) loading = loadSnapshot(options).catch((error) => {
+  function loadAll(options = {}) {
+    const requestedRecord = !options.full && !options.familyOnly && state.active === 'documents' && !state.person && !state.place
+      ? state.navigationRecord : null;
+    if (loading && loadingRecord && !requestedRecord) return loading.then(() => loadAll(options));
+    if (loading) return loading;
+    loadingRecord = requestedRecord;
+    loading = loadSnapshot({ ...options, requestedRecord }).catch((error) => {
       state.treeLoading = false;
       throw error;
     }).finally(() => { loading = null; });

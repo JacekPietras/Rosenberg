@@ -38,6 +38,8 @@ export async function renderActiveScreen({
   const renderPhaseStart = performance.now();
   state.documentPersonLinkObserver?.disconnect();
   state.documentReviewLabelObserver?.disconnect();
+  state.documentPersonLinkWorker?.terminate();
+  state.documentPersonLinkWorker = null;
   status.textContent = '';
   status.classList.remove('error');
   if (state.active !== 'tree' && state.sourceLoading && (state.person || state.place || !state.manifest.books.some((book) => book.path === state.active))) {
@@ -139,7 +141,23 @@ export async function renderActiveScreen({
     && (state.lastRenderedDocumentsYear === null || selectedYear !== state.lastRenderedDocumentsYear);
   const previousDeferredPersonRecognition = state.deferPersonNameRecognition;
   const previousDeferredDocumentLinks = state.deferDocumentMarkupLinks;
-  if (documentsPage) state.deferPersonNameRecognition = true;
+  if (browsingDocuments) state.deferPersonNameRecognition = true;
+  const missingPersonLinks = new Set();
+  const focusedDocument = requestedRecord && state.documents.get(requestedRecord);
+  if (requestedRecord && (!state.focusedPersonLinks || state.focusedPersonLinks.places !== state.places)) {
+    state.focusedPersonLinks = { places: state.places, mentions: new Map() };
+  }
+  const renderFocused = () => {
+    if (typeof Worker === 'undefined') return renderDocumentWithPersonLinks(focusedDocument, requestedRecord, 0);
+    const previousLookup = state.documentPersonNameLookup;
+    state.documentPersonNameLookup = (text) => {
+      if (state.focusedPersonLinks.mentions.has(text)) return state.focusedPersonLinks.mentions.get(text);
+      if (text) missingPersonLinks.add(text);
+      return null;
+    };
+    try { return renderDocumentWithPersonLinks(focusedDocument, requestedRecord, 0); }
+    finally { state.documentPersonNameLookup = previousLookup; }
+  };
   const htmlStart = performance.now();
   if (documentsPage) {
     const sidebarStart = performance.now();
@@ -150,9 +168,9 @@ export async function renderActiveScreen({
     const slowDocuments = [];
     for (let index = 0; index < paths.length; index++) {
       const path = paths[index];
-      state.deferDocumentMarkupLinks = path.startsWith('data/documents/');
+      state.deferDocumentMarkupLinks = browsingDocuments && path.startsWith('data/documents/');
       const documentStart = performance.now();
-      const html = renderDocument(state.documents.get(path), path, index);
+      const html = requestedRecord ? renderFocused() : renderDocument(state.documents.get(path), path, index);
       const duration = performance.now() - documentStart;
       documentHtmlLength += html.length;
       documentHtmlParts.push(html);
@@ -195,7 +213,44 @@ export async function renderActiveScreen({
       });
     });
   }
-  if (!documentsPage) observeReviewLabelTargets(content);
+  if (!documentsPage || (requestedRecord && !state.focusedSourcesOnly)) observeReviewLabelTargets(content);
+  function resolveFocusedPersonLinks() {
+    const article = content.querySelector('.document');
+    const cache = state.focusedPersonLinks;
+    const worker = new Worker(new URL('../data/document-person-links-worker.js', import.meta.url), { type: 'module' });
+    state.documentPersonLinkWorker = worker;
+    const stop = () => {
+      worker.terminate();
+      if (state.documentPersonLinkWorker === worker) state.documentPersonLinkWorker = null;
+    };
+    worker.onmessage = ({ data }) => {
+      stop();
+      if (state.focusedPersonLinks !== cache) return;
+      for (const [text, mentions] of data) cache.mentions.set(text, mentions);
+      if (!article?.isConnected || state.documents.get(requestedRecord) !== focusedDocument || article.querySelector('.document-text-input')) return;
+      const template = document.createElement('template');
+      template.innerHTML = renderFocused();
+      const selector = '.language .text, .document-research-text, .facts-view';
+      const linked = template.content.querySelectorAll(selector);
+      article.querySelectorAll(selector).forEach((element, index) => {
+        if (linked[index] && element.innerHTML !== linked[index].innerHTML) element.innerHTML = linked[index].innerHTML;
+      });
+    };
+    worker.onerror = (error) => { stop(); console.warn('Could not link document names', error.message); };
+    worker.postMessage({
+      texts: [...missingPersonLinks], places: cache.places, titles: state.personNameTitlesText, connectors: state.nameConnectorsText,
+      particles: state.nobiliaryParticlesText, names: state.personNamesText, byNames: state.byNamesText,
+      personPatterns: state.personPattern,
+    });
+  }
+  if (missingPersonLinks.size) {
+    try { resolveFocusedPersonLinks(); }
+    catch (error) {
+      state.documentPersonLinkWorker?.terminate();
+      state.documentPersonLinkWorker = null;
+      console.warn('Could not start linking document names', error.message);
+    }
+  }
   const personLinkTargets = content.querySelectorAll('[data-person-links-path]');
   const hydratePersonLinks = (article) => {
     if (!article.isConnected) return;

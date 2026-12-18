@@ -147,6 +147,17 @@ export function setupRecordLabelSelector({ state, repository, rerender, escapeHt
       const doc = state.documents.get(path);
       const aside = article?.querySelector('.document-heading-aside');
       if (!doc || !aside || !state.renderReviewNameLabels) return;
+      if (state.focusedSourcesOnly) {
+        reviewLabelsButton.disabled = true;
+        try {
+          await state.loadDocumentCollection();
+        } catch (error) {
+          const status = aside.querySelector('.record-delete-status');
+          if (status) status.textContent = `Could not load documents: ${error.message}`;
+          reviewLabelsButton.disabled = false;
+        }
+        return;
+      }
       const html = await state.renderReviewNameLabels(doc, path);
       const target = article.querySelector('.review-name-mentions');
       if (target) {

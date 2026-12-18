@@ -24,8 +24,9 @@ const ROSENBERG = 'rosenberg';
 
 const lower = (value) => String(value).toLocaleLowerCase();
 const escapePattern = (value) => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/\s+/g, '\\s+');
-const alternatives = (values) => [...new Set(values.filter(Boolean))]
-  .sort((left, right) => right.length - left.length).map(escapePattern).join('|');
+const literalAlternatives = (values) => [...new Set(values.filter(Boolean))]
+  .sort((left, right) => right.length - left.length).map(escapePattern);
+const alternatives = (values) => literalAlternatives(values).join('|');
 const never = '(?!)';
 
 // Historical text may use ß for a stored s or ss, and ſ for s.
@@ -148,6 +149,10 @@ function buildDictionary(titleText, connectorText, particleText, namesText, byNa
     }
   }
   const titleForms = (kinds) => titleGroups.filter((group) => kinds.includes(group.kind)).flatMap((group) => group.forms);
+  const givenAlternatives = literalAlternatives(givenNameForms(nameGroups));
+  const plainGivenAlternatives = literalAlternatives(nameGroups.flat());
+  const placeAlternatives = [...new Set(placeRecords.map(([form]) => form))]
+    .sort((left, right) => right.length - left.length).map(placePatternSource);
   const dictionary = {
     given: variantMap(nameGroups),
     byName: variantMap(byNameGroups),
@@ -157,8 +162,11 @@ function buildDictionary(titleText, connectorText, particleText, namesText, byNa
     seatForm,
     seatSet,
     particle: new Map([...particleForms, 'of', 'zum'].map((form) => [lower(form), form])),
+    givenAlternatives,
+    plainGivenAlternatives,
+    placeAlternatives,
     alt: {
-      given: alternatives(givenNameForms(nameGroups)),
+      given: givenAlternatives.join('|'),
       byName: alternatives(byNameGroups.flat()),
       particle: alternatives([...particleForms, 'of', 'zum']),
       title: alternatives(titleGroups.flatMap((group) => group.forms)),
@@ -166,7 +174,7 @@ function buildDictionary(titleText, connectorText, particleText, namesText, byNa
       wideTitle: alternatives(titleForms(['territorial', 'family', 'route'])),
       routeTitle: alternatives(titleForms(['territorial', 'route'])),
       realmTitle: alternatives(titleForms(['route'])),
-      place: [...new Set(placeRecords.map(([form]) => form))].sort((a, b) => b.length - a.length).map(placePatternSource).join('|'),
+      place: placeAlternatives.join('|'),
       connector: alternatives(connectorGroups.flat()),
       birth: alternatives(birthGroups.flat()),
     },
@@ -276,6 +284,21 @@ export function buildSourcePersonPattern(namesText, particlesText, places, title
   if (!d.alt.given || !d.alt.particle || !d.alt.place) return null;
   d.sourceSource ??= composeSourceSource(d);
   return new RegExp(d.sourceSource, 'giu');
+}
+
+export function buildDocumentPersonPatterns(texts, titleText, connectorText, particleText, namesText, byNamesText, places) {
+  const d = dictionaryFor(titleText, connectorText, particleText, namesText, byNamesText, places);
+  const text = texts.join('\n');
+  // Keep the original alternative order and full dictionary for scanning names.
+  // A span cannot use a given name or place whose pattern never matches this document.
+  const present = (patterns) => patterns.filter((pattern) => new RegExp(pattern, 'iu').test(text)).join('|') || never;
+  const given = present(/[\[(]/u.test(text) ? d.givenAlternatives : d.plainGivenAlternatives);
+  const place = present(d.placeAlternatives);
+  const spans = { ...d, alt: { ...d.alt, given, place } };
+  return {
+    source: d.alt.given && d.alt.particle && d.alt.place ? new RegExp(composeSourceSource(spans), 'giu') : null,
+    coordinated: d.alt.given && d.alt.byName && d.alt.place ? new RegExp(composeCoordinatedSource(spans), 'giu') : null,
+  };
 }
 
 // -------------------------------------------------------------- scan + resolve
@@ -738,16 +761,19 @@ function titlesBefore(text, end, d) {
   return d.leadingTitlesPattern.exec(text.slice(Math.max(0, end - 120), end))?.[0] ?? '';
 }
 
-export function coordinatedByNameMatches(text, titleText = '', connectorText = '', particleText = '', namesText = '', byNamesText = '', places = []) {
+export function coordinatedByNameMatches(text, titleText = '', connectorText = '', particleText = '', namesText = '', byNamesText = '', places = [], pattern = null) {
   const d = dictionaryFor(titleText, connectorText, particleText, namesText, byNamesText, places);
   if (!d.alt.given || !d.alt.byName || !d.alt.place) return [];
-  d.coordinatedSource ??= composeCoordinatedSource(d);
+  if (!pattern) {
+    d.coordinatedSource ??= composeCoordinatedSource(d);
+    pattern = new RegExp(d.coordinatedSource, 'giu');
+  }
   d.contextSource ??= `(?<byName>${d.alt.byName})\\s+(?<particle>${d.alt.particle})\\s+(?<place>${d.alt.place})`;
   const value = String(text);
   const contextPattern = new RegExp(d.contextSource, 'giu');
   const splitGiven = (list) => list.split(/\s*,\s*(?:(?:and|und)\s+)?|\s+(?:and|und)\s+/iu).map((name) => name.trim());
   const matches = [];
-  for (const match of value.matchAll(new RegExp(d.coordinatedSource, 'giu'))) {
+  for (const match of value.matchAll(pattern)) {
     const { givenList, sharedTitle = '' } = match.groups;
     let surnameText = match.groups.surname;
     if (match.groups.byName && !match.groups.byNameParticle) {
@@ -808,10 +834,10 @@ function fitSpan(raw, d) {
   return { text, analysis };
 }
 
-export function findPersonNameMentions(text, titleText = '', connectorText = '', particleText = '', namesText = '', byNamesText = '', places = [], sourcePattern = null, personPatterns = []) {
+export function findPersonNameMentions(text, titleText = '', connectorText = '', particleText = '', namesText = '', byNamesText = '', places = [], sourcePattern = null, personPatterns = [], coordinatedPattern = null) {
   const value = String(text);
   const d = dictionaryFor(titleText, connectorText, particleText, namesText, byNamesText, places);
-  const coordinated = coordinatedByNameMatches(value, titleText, connectorText, particleText, namesText, byNamesText, places);
+  const coordinated = coordinatedByNameMatches(value, titleText, connectorText, particleText, namesText, byNamesText, places, coordinatedPattern);
   const singles = [];
   const bracketedFamily = new RegExp(`^\\[\\s*(?:${d.alt.particle || never})\\s+(?:${d.alt.place || never})\\s*\\]$`, 'iu');
   const explicitIds = [...value.matchAll(/\[[\p{L}\p{N}_-]+\]/gu)]

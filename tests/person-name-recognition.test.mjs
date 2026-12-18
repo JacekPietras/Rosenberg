@@ -3,7 +3,7 @@ import { readFile } from 'node:fs/promises';
 import test from 'node:test';
 import { moduleUrl } from './browser-module.mjs';
 
-const { buildSourcePersonPattern, coordinatedByNameMatches, coordinatedByNameRouteNames, findPersonNameMentions, personMentionClass, personRouteName, splitPersonNameTitles } = await import(await moduleUrl(new URL('../docs/app/data/person-name-recognition.js', import.meta.url)));
+const { buildDocumentPersonPatterns, buildSourcePersonPattern, coordinatedByNameMatches, coordinatedByNameRouteNames, findPersonNameMentions, personMentionClass, personRouteName, splitPersonNameTitles } = await import(await moduleUrl(new URL('../docs/app/data/person-name-recognition.js', import.meta.url)));
 const names = '# Men\nArnold, Arnolt\nAnna\nKonrad, Conradus\nEberhard\nEbirhart\nGeorg\nHans\nHeinrich\nHartmut\nJohann\nMargaretha\nMichael\nPeter\nWilhelm\nWiprecht\n# Women\nElisabeth, Elsbeth\nJuliane';
 const particles = 'von\nvom\nv.\nvon.\nde\nan\nvan\nzu';
 const places = [{ name: 'Rosenberg', variations: ['Rosenberg'] }, { name: 'Uissigheim', variations: ['Uissigheim', 'Ussinkeim'] }, { name: 'Lauda', variations: ['Lauda'] }, { name: 'Amberg', variations: ['Amberg'] }, { name: 'Durn', variations: ['Durn', 'Dürn'] }, { name: 'Thüngen', variations: ['Thüngen'] }, { name: 'Michelsberg', variations: ['Michelsberg'] }, { name: 'Landstein', variations: ['Landstein'] }, { name: 'Helmstadt', variations: ['Helmstadt'] }, { name: 'Pappenheim', variations: ['Pappenheim'] }, { name: 'Bartenstein', variations: ['Bartenstein'] }, { name: 'Marschalk', variations: ['Marschalk'] }];
@@ -13,6 +13,22 @@ const projectNames = await readFile(new URL('../data/names.md', import.meta.url)
 const projectTitles = await readFile(new URL('../data/titles-office.md', import.meta.url), 'utf8');
 const byNames = await readFile(new URL('../data/by-names.md', import.meta.url), 'utf8');
 const pattern = buildSourcePersonPattern(names, particles, places, titles, connectors, byNames);
+
+test('document patterns preserve full recognition with historical spellings and editorial expansions', () => {
+  const paragraphs = [
+    'Hans and Heinrich von Rosenberg, Vogt zu Lauda.',
+    'Ar[nold] v. Ußinkeim and Conrad(us) von Rosenberg.',
+    'Eberhard von Rosenberg, Amtmann zu Hanau.',
+  ];
+  const settings = [titles, connectors, particles, names, byNames, places];
+  for (const texts of [paragraphs, [paragraphs[0], paragraphs[2]]]) {
+    const scoped = buildDocumentPersonPatterns(texts, ...settings);
+    for (const text of texts) {
+      const expected = findPersonNameMentions(text, ...settings, pattern);
+      assert.deepEqual(findPersonNameMentions(text, ...settings, scoped.source, [], scoped.coordinated), expected);
+    }
+  }
+});
 
 test('recognizes abbreviated age titles in a list of Rosenberg names', async () => {
   const ageTitles = await readFile(new URL('../data/titles-age.md', import.meta.url), 'utf8');

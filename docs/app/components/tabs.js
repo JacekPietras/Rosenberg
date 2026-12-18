@@ -21,7 +21,7 @@ export function createTabs({ state, escapeHtml, clearScreenCaches, savePreferenc
     document.querySelectorAll('.tab, .subtab').forEach((button) => button.addEventListener('click', () => {
       const requestedPath = button.dataset.path;
       const nextActive = requestedPath === 'books'
-        ? (state.manifest.books.some((book) => book.path === state.active) ? state.active : state.manifest.books[0]?.path || 'documents')
+        ? (state.focusedSourcesOnly ? 'books' : state.manifest.books.some((book) => book.path === state.active) ? state.active : state.manifest.books[0]?.path || 'documents')
         : requestedPath === 'images'
           ? (imagesAreActive ? state.active : 'images/all')
           : requestedPath;
