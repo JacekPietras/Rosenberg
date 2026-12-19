@@ -2,6 +2,9 @@
   "archive": "regesta_imperii",
   "delaySeconds": 15,
   "queries": {
+    "Herman Rosenberg": true,
+    "Herman Rosinberg": false,
+    "Hermann Rosenberg": true,
     "Rosemberch": false,
     "Rosemberg": true,
     "Rosenbach": true,

@@ -2,6 +2,11 @@
   "archive": "arcinsys_hessen",
   "delaySeconds": 15,
   "queries": {
+    "Herman Rosenberg": true,
+    "Herman Rosinberg": false,
+    "Herman zu Rosenberg": true,
+    "Hermann Rosenberg": true,
+    "Oberlengsfeld": true,
     "Rosemberch": false,
     "Rosemberg": true,
     "Rosenbach": true,
