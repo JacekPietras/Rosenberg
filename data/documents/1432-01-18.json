@@ -7,15 +7,26 @@
   "confidence": 0.97,
   "research": "The digitized charter spells the woman's name Margareta von Rossberg and later calls her the Rossbergerin (https://images.monasterium.net/pics/CH-StiASG/Urkunden/StiASG_14320118_QQ1-C54_r.jpg). Burkhart of Einsiedeln transfers rights over her and her children to Abbot Ulrich of St. Johann in the Thurtal in exchange for rights over another family. Her husband Heini Schmitz is from Illnau. Rossberg was a locality with a chapel in the medieval parish of Illnau (https://hls-dhs-dss.ch/articles/000119/2017-05-18/), which explains the byname in this local exchange. The English form Rosenberg is a mistranslation. The act deals with these two households and the rights of their abbeys, with no identifiable affair of the Rorschach, Schenk or other Rosenberg houses.",
   "researchCount": 1,
+  "transcribed": true,
   "entries": [
     {
       "source": "Stiftsarchiv St. Gallen, QQ1 C54",
       "url": "https://www.monasterium.net/mom/CH-StiASG/Urkunden/QQ1_C54/charter",
-      "german": "Burkhart (von Krenkingen), Abt des Gotteshauses Unserer lieben Frau zu Einsiedeln (ze den Einsidellen), gibt die Margareta von Rossberg, Ehefrau des Heini Schmitz von Illnau (Ilnow), Leibeigene seines Gotteshauses, mit ihren Kindern dem Abt Ulrich II. von\n\nSiegel: 1 S.",
-      "english": "Burkhart von Krenkingen, abbot of Our Lady’s monastery at Einsiedeln, gives Margaretha von Rosenberg, wife of Heini Schmitz of Illnau and a serf of his monastery, together with her children, to Abbot Ulrich II. Seal: 1 seal.",
+      "summary": "Burkhart (von Krenkingen), Abt des Gotteshauses Unserer lieben Frau zu Einsiedeln (ze den Einsidellen), gibt die Margareta von Rossberg, Ehefrau des Heini Schmitz von Illnau (Ilnow), Leibeigene seines Gotteshauses, mit ihren Kindern dem Abt Ulrich II. von\n\nSiegel: 1 S.",
+      "german": "Wir Burkart von gotz Ordnung apt dez Gotzhus unser lieben frowen ze den Einsidellen Sant Benedicken\nOrdens In Costentzer bystum gelegen tünd kunt menglichem mit disem brief das wir mit güter zitiger vor\nbetrachtung in eins rechten wechsels wise geben habent mit kraft disz briefs für uns und unsz nachkomen\nDem erwirdigen geistlichen herren hern Ulrichen Apt von gotz verhengnusz dez Gotzhus ze sant Johan Im\nThurtal dez selben ordens und Bystüme Margrethun von Rossberg heini Schuntz [?] von Ilnow [?] elichen\nWirtine und alle ire kint die sy jetzunt hat und in künftigen ziten jemer gewinnet die uns und un-\nserm Gotzhus zügehört hat von aigenschaft wegen dez libez umb Adelheit muglern [?] Cüni morolfs [?]\nvon Lindow elichen wirtine und umb alle iro kint die sy jetzo hat und in künftigen ziten jemer gewinnet\nDie von Eigenschaft wegen zügehört hat dem obgenanten Apt Ülrichen und sinem Gotzhus ze sant Johan\nAlso das die vorgenanten Margrethun von Rossberg und alle iro kint nu hinnanhin mit eigenschaft ires\nLibez zügehören sont dem vorgenanten apt Ülrichen und sinem gotzhus und die halten haben und nützen\nals ander sin eigen gotzhus lüt an unsz und unsz gotzhus und uns nachkomen sumen und irren [?] und\ndarumb so entzihent wir uns mit kraft [?] diss briefs für uns und uns nachkomen allez rechten\nvordrung und ansprach so wir und unser gotzhus zü der obgenanten Margrethun Rossbergin und iren\nKinden jemer gewinnen oder gehaben möchten und dez ze urkünd so habint wir apt Burkart unser\nAptig [?] insigel für uns und uns nachkomen offenlich lassen henken an disen brief der geben ist\nin dem jar do man zalt von cristi gebürt viertzenhenhundert und in dem zwey und drissigosten\njar an dem nechsten fritag vor sant Agnesen tag",
+      "english": "We, Burkart, by God's ordinance abbot of the monastery of Our Lady at Einsiedeln, of the Order of St. Benedict, situated in the diocese of Constance, declare and make known to everyone with this letter that we, after good and timely deliberation, in the manner of a proper exchange, with the force of this letter, for ourselves and our successors, have given to the worthy spiritual lord, Lord Ulrich, by God's permission abbot of the monastery of St. Johann in the Thurtal, of the same order and diocese, Margrethun von Rossberg, lawful wife of Heini Schuntz [?] von Ilnow [?], and all her children whom she has now and will have in future times, who belonged to us and our monastery by serfdom of the body, in exchange for Adelheit Muglern [?], lawful wife of Cüni Morolfs [?] von Lindow, and for all her children whom she has now and will have in future times, who belonged by serfdom to the aforementioned Abbot Ulrich and his monastery of St. Johann. So that the aforementioned Margrethun von Rossberg and all her children shall henceforth belong, with serfdom of their persons, to the aforementioned Abbot Ulrich and his monastery, and he shall hold, have and use them like his other own monastery people, without hindrance [?] from us, our monastery and our successors. Therefore we renounce, with the force of this letter, for us and our successors, all rights, demands and claims that we and our monastery might ever gain or have against the aforementioned Margrethun Rossbergin and her children. And in witness of this, we, Abbot Burkart, have had our abbatial [?] seal publicly hung on this letter, for us and our successors. It was given in the year when one counted from Christ's birth fourteen hundred and in the thirty-second year, on the Friday before St. Agnes's day.",
       "img": [
         {
-          "src": "https://images.monasterium.net/pics/CH-StiASG/Urkunden/StiASG_14320118_QQ1-C54_r.jpg"
+          "src": "https://images.monasterium.net/pics/CH-StiASG/Urkunden/StiASG_14320118_QQ1-C54_r.jpg",
+          "regions": [
+            {
+              "x": 0.1085,
+              "y": 0.1423,
+              "width": 0.5608,
+              "height": 0.3765,
+              "name": "text"
+            }
+          ]
         },
         {
           "src": "https://images.monasterium.net/pics/CH-StiASG/Urkunden/StiASG_14320118_QQ1-C54_v.jpg"
@@ -25,7 +36,7 @@
   ],
   "mention": [
     {
-      "person": "Margaretha von Rosenberg"
+      "place": "rosenberg-town"
     }
   ]
 }
