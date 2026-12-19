@@ -1,7 +1,10 @@
 {
   "date": "1441-02-10",
   "place": "Neustadt",
-  "label": ["to review", "Proposed: delete"],
+  "label": [
+    "to review",
+    "Proposed: delete"
+  ],
   "confidence": 0.94,
   "research": "Chmel no. 227 and RI XIII H.12 no. 42 describe the same extensive grant of Austrian fiefs to Jörg von Eckartsau. The original text names Rosenberg among the Mauer/Liesing-area places where he held half a wine tithe, not as a person or family. A modern Austrian government map lists Rosenberg among local cadastral areas beside Mauer and Hetzendorf (https://www.bev.gv.at/dam/jcr%3A3c52246f-daac-45f9-8208-2491efaea671/AVERM2010_1.pdf#page=3), a geographic identification lead but not proof that no family rights occur in the full grant. The mere place-name does not establish attribution or justify deletion.\n\nReassessment: the detailed parallel regest in 1441-02-10_2.json continues through the last named occupier, Veit Tanacker at Maisbirbaum, and ends with the hereditary terms for Jörg von Eckartsau and his heirs. It places the half-tithe at Rosenberg among the rights belonging to Mauer. Podingbauer's survey identifies Rosenberg and neighboring Reiterberg as Mauer field names (https://speising.info/images/zeitung/MauerZeitung/1997_6.pdf#page=7), and the City of Vienna identifies Gereut in Mauer as the castle site and cites a 1441 attestation (https://www.wien.gv.at/kultur/kulturgut-burgen-mauer). The combination identifies the apparent surname hit as a local vineyard tract yielding tithe to Eckartsau. The longer regest resolves the scope left uncertain by Chmel's ellipsis. Recommend removal from the family review collection.",
   "researchCount": 2,

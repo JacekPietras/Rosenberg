@@ -1,6 +1,9 @@
 {
   "date": "1613",
-  "label": ["to review", "Proposed: delete"],
+  "label": [
+    "to review",
+    "Proposed: delete"
+  ],
   "confidence": 0.88,
   "research": "The Amberg abstract concerns guardianship for the children of an unnamed Doles von Rosenberg and his widow Margaretha Kromacherin. The archive indexes Doles and Kromacher as the family names and Rosenberg as a locality (https://www.gda.bayern.de/gvl/document/c46f15b2-bb51-4551-b4ed-4fb4cae92865). The contemporary charter 1613_12.json documents the children and guardians of Hans Doles zu Rosenberg, and Vogel’s survey records the Doles family’s Rosenberg holding and hammer (https://www.heimatforschung-regensburg.de/582/1/605-724_Landgericht%20Sulzbach.pdf#page=82). The estate’s transfer from the Kemnathen creditors to Franz Doles is independently recorded in 1501_4.json. This identifies the guardianship setting as the Doles estate family, with Rosenberg as its seat. The analog guardianship file would be needed to confirm that the unnamed man was Hans and to verify the widow’s link to the children in the charter.",
   "researchCount": 2,

@@ -1,9 +1,7 @@
 {
   "date": "1385-11-18",
   "label": "Mönch",
-  "confidence": 0.99,
   "research": "The Baden regest records Rudolf’s loan from Lichtental abbess Adelheid von Lichtenberg and the convent, but names no Rosenberg and does not give guarantors or a full witness list. Searches of the regest and Baden/Lichtental context did not establish whether the underlying charter contains additional relevant parties. The abbreviated abstract alone cannot establish delete; an original or fuller edition is needed. Reassessment: the full Fester regest no. 1402 (https://archive.org/details/regestendermarkg01oberuoft) and Dambacher’s charter edition, Zeitschrift für die Geschichte des Oberrheins 9 (1858), pp. 106–108 (https://upload.wikimedia.org/wikipedia/commons/e/e9/Zeitschrift_f%C3%BCr_die_Geschichte_des_Oberrheins._Bd._009%2C_1858_%28IA_zeitschriftfurdi9185unse%29.pdf#page=123), explicitly name Peter Mönch von Rosenberg, Vogt, as a surety for Rudolf’s loan from Lichtenthal. The abbess, income charged to Baden and guarantor list identify the transaction. The printed edition dates it 13 November 1385, whereas this JSON filename and date field give 18 November. The printed text also gives 1,400 gulden while the regest gives 1,390. The explicit Mönch byname establishes the family regardless of those discrepancies.",
-  "researchCount": 2,
   "entries": [
     {
       "source": "RIplus Regg. Baden 1,1 n. 1402",

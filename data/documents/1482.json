@@ -1,9 +1,7 @@
 {
   "date": "1482",
   "label": "Mönch",
-  "confidence": 0.96,
   "research": "The archival collection includes a 1482 sale by Ruprecht March von Rosenberg and Georg von Massenbach at Michelfeld. March could be a misreading of Münch; an archive records a Ruprecht Münch von Rosenberg in 1494 (https://www.landesarchiv-bw.de/plink/?f=4-1842794), but neither spelling nor identity with the seller is established by these abstracts. The collection includes unrelated later transactions, and the original 1482 text or a specific identification is needed.\n\nReassessment: The 1483 petition in 1483-08-18.json names Ruprecht Münch von Rosenberg and Jörg (Georg) von Massenbach together as sureties for Reinhard von Gemmingen. The rare pairing within a year, with a further Gemmingen connection, strongly supports reading the 1482 seller catalogued as Ruprecht March von Rosenberg as a Münch. 1476-04-22_2.json, 1480-05-13.json and 1482-12-21.json also attest Ruprecht Münch in the Kraichgau context. The 1482 copy has not been checked against the catalogue spelling, and the precise identity among same-named Münch men need not be settled for the family label. https://www.landesarchiv-bw.de/plink/?f=4-1703102 https://www.landesarchiv-bw.de/plink/?f=3-205535",
-  "researchCount": 2,
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein GA 20 Bü 602",
@@ -17,19 +15,10 @@
       "place": "gemmingen"
     },
     {
-      "person": "Hans von Hirschhorn"
-    },
-    {
-      "person": "Leonhard von Gemmingen",
-      "personTitle": [
-        "Obervogt zu Michelfeld"
-      ]
-    },
-    {
       "place": "michelfeld"
     },
     {
-      "place": "rosenberg-town"
+      "person": "Ruprecht Mönch von Rosenberg"
     }
   ]
 }

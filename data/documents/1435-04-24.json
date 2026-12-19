@@ -1,15 +1,13 @@
 {
   "date": "1435-04-24",
   "label": "Rorschach",
-  "confidence": 0.9,
   "research": "The Deutschordenszentralarchiv abstract names the candidate Eglin von Rosenberg and his guarantors Conrad Bayerer and Albrecht von Landenberg. A St Gallen deed in 1433-10-15.json names Eglolf called Egli surrendering his Bernang fief, a plausible Rorschach identification; 1435_4.json cites a 1435 Order document for Eglin without text. Neither names this candidate’s parents, seat, or the same transaction, so the uncommon name and order setting do not by themselves establish identity or exclude another bearer. The 1352 Egli in https://www.e-rara.ch/download/pdf/17645571.pdf#page=83 died much too early to be the candidate.\n\nThe Prussian archive’s 1455 letters identify Eglolff von Rosemberg as a Teutonic Order brother writing from St. Gallen (OBA 13540). The abbot of St. Gallen intervened for him (OBA 13538). The next day, Albrecht and Albrecht the Younger of Breitenlandenberg, Lütfrid Muntprat and others petitioned for him (OBA 13541, https://archivdatenbank.gsta.spk-berlin.de/midosasearch-gsta/MidosaSEARCH/xx_ha_oba/xml/inhalt/GStA_xx_ha_oba_6_2_1_2.htm). Muntprat is independently named as the recipient of the Bernang share surrendered by Eglolf called Egli in 1433-10-15.json. The 1455 letters thus connect the Order member with both the Bernang transferee and the family of the 1435 guarantor. The repeated Landenberg given name prevents a firm identification of the individual guarantor, and the 1435 abstract does not name Eglin’s parents.",
-  "researchCount": 2,
   "entries": [
     {
       "source": "Deutschordenszentralarchiv, Wien Altshausen, 3351",
       "url": "https://www.monasterium.net/mom/AT-DOZA/Urkunden/3351/charter",
       "german": "Conrad Bayerer und Albrecht v. Landenberg bürgen dem Landkomtur von Elsaß Markart v. Kunigsegg für den Deutschordenskandidaten Eglin v. Rosenberg.\n\nSiegel: 2 Siegel der Aussteller an Perg.-Streifen, abgefallen.",
-      "english": "Conrad Bayerer and Albrecht von Landenberg stand surety to Markart von Kunigsegg, Landkomtur of Alsace, for the Teutonic Order candidate Eglolff von Rosenberg.\n\nSeals: Two seals of the issuers, attached to parchment strips, have fallen off.",
+      "english": "Conrad Bayerer and Albrecht von Landenberg stand surety to Markart von Kunigsegg, Landkomtur of Alsace, for the Teutonic Order candidate Egilolf von Rosenberg.\n\nSeals: Two seals of the issuers, attached to parchment strips, have fallen off.",
       "img": [
         {
           "src": "https://images.monasterium.net/pics/AT-DOZA/Urkunden/DOZA-Urkunden_14350424_r.jpg"
@@ -22,7 +20,7 @@
   ],
   "mention": [
     {
-      "place": "rosenberg-town"
+      "person": "Egilolf von Rosenberg"
     }
   ]
 }

@@ -1,7 +1,10 @@
 {
   "date": "1439",
   "place": "Breslau",
-  "label": ["to review", "Proposed: Czechia"],
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
   "confidence": 0.83,
   "research": "RI XII no. 638 grants governmental powers to Count Ulrich of Cilli, not Ulrich of Rosenberg: https://www.regesta-imperii.de/id/1439-02-10_1_0_12_1_0_703_638. A scholarly study identifies Cilli as governor and notes a separate royal letter to Oldřich concerning him: https://ffpu.unipu.hr/_download/repository/The_Uncrowned_Lion_Rank_Status_and_Ident.pdf. Their involvement in Bohemian government does not show that this specific act concerns a Rosenberg family or rule out kinship; no proposal.\n\nReassessment: RI XII no. 421 (1438-10-27_1.json) establishes that Albrecht had expressly placed Oldřich of Rožmberk under Cilli’s military command for the Silesian response in October 1438. RI XII no. 932 (1439-05-10_1.json) later gives Oldřich and Meinhart their own terms as captains. These define concrete links to Cilli’s earlier command and to later Bohemian administration, but neither shows Oldřich exercising or being specifically affected by the new diet and governing powers in no. 638. The separate Monasterium copy in 1439-02-10.json gives the same short text. The relationship of this act to the family remains unresolved.\n\nFurther reassessment: Aeneas Silvius Piccolomini, Historia Bohemica, ch. 55, pp. 94–95 (https://moodle-clone.jcu.cz/pluginfile.php/561880/mod_resource/content/4/Piccolomini_Historia_Bohemica.pdf), gives the succession directly. Albrecht left Count Ulrich of Cilli to govern Bohemia, and after Cilli’s departure entrusted the government to Meinhart of Neuhaus and Oldřich of Rožmberk. Gubo ties the expanded Breslau powers to that same tenure and identifies the May replacement (https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-ABVRIPFE/97c325e9-2d20-43b6-b37b-ac186928c91a/PDF#page=36). Albrecht’s surviving agreement of 10 May confirms the named successors and their term beginning 24 May (1439-05-10_1.json, RI XII no. 932). The February grant therefore documents the powers of the outgoing administration in the transfer of government to Oldřich and Meinhart. Its short text names Cilli alone, and no identical transfer of every individual power is established.",
   "researchCount": 3,

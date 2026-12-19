@@ -1,6 +1,9 @@
 {
   "date": "1590-1744",
-  "label": ["to review", "Proposed: Unrelated"],
+  "label": [
+    "to review",
+    "Proposed: Unrelated"
+  ],
   "confidence": 0.97,
   "research": "The file includes a 1590 charter issued by Dr Philipp Wolf von Rosenbach, Mainz chancellor; the English text renders his surname Rosenberg. The Mainz University biographical catalogue confirms both the surname and his office (https://gutenberg-biographics.ub.uni-mainz.de/personen/register/eintrag/philipp-wolf-von-rosenbach.html). The source does not establish his descent from the Breuberg/Franconian Rosenbach house in data/books/ai_2026.json, so no label is proposed. Source text retained.\n\nReassessment. The explicit chancellorship and law degree in this regest identify Philipp Wolff von Rosenbach of the Mainz professor catalogue and the 1594 Imperial Diet (https://reichstagsakten.de/text.php?id=rta1594ein4.2.3). The 1590 Stubenkatzenhof letter independently gives his office, compound surname and two sons (1590-03-15.json, https://digitalisate-he.arcinsys.de/hstad/b_20/244/b_20%23244~0013.jpg). The 1581 patent indexes Philipp and his cousin Albert as Wolff von Rosenbach (https://archivinformationsystem.at/archivplansuche.aspx?ID=2725626), and the arms discussed in 1608-01-25.json distinguish that line from the older Breuberg Rosenbach house. The edited Reichshofrat list gives the historical variant Rosenberg (https://reichshofratsakten.de/wp-content/uploads/2016/11/Reichshofr%C3%A4tePdf_%C3%9Cberschriften.pdf#page=36). The Mainz office by itself provides no link to the older Mainz patrician Rosenbergs.",
   "researchCount": 2,

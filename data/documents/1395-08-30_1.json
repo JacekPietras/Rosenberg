@@ -1,11 +1,7 @@
 {
   "date": "1395-08-30",
-  "label": [
-    "Mönch"
-  ],
-  "confidence": 0.99,
+  "label": "Mönch",
   "research": "Replace the Uissigheim classification with Mönch. This is the same Speyer arbitration and the same Koch and Wille regest no. 5631 as 1395-08-30_2.json (https://www.regesta-imperii.de/id/d2edb12a-48b0-4ea0-87bf-cdf09b2e5738). It explicitly names Contz Mönich von Rosenberg alongside Wiprecht von Helmstatt and Diether von Handschuhsheim as Palatine arbitrators between Bishop Nikolaus of Speyer and his chapter. The 1390 Steinach agreement independently names Kunz Münch and his wife Anne von Rydern dealing with the same bishop (1390-08-03.json). The regest supplies no additional Uissigheim party or interest.",
-  "researchCount": 1,
   "entries": [
     {
       "source": "Regesten der Pfalzgrafen am Rhein 1214 - 1508: Remling, Gesch. der Bisch. zu Speier 1,680 extr. (aus Lib. oblig. 2,189 des G. L. A. zu Karlsruhe).",
