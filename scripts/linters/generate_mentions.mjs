@@ -199,12 +199,15 @@ export function regenerate(value, file, counter, issuance = []) {
 
 const isMentionWorker = process.env.MENTION_WORKER === '1' && typeof process.send === 'function';
 if (isMentionWorker) {
+  const send = (message) => process.send(message, (error) => {
+    if (error && error.code !== 'ERR_IPC_CHANNEL_CLOSED' && error.code !== 'EPIPE') throw error;
+  });
   // Pull batches from the main process until none are left.
   process.on('message', async (message) => {
     if (message.done) { process.disconnect(); return; }
-    process.send({ result: await processFiles(message.files) });
+    send({ result: await processFiles(message.files) });
   });
-  process.send({ ready: true });
+  send({ ready: true });
 } else if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   await main();
 }
@@ -218,19 +221,33 @@ const count = Math.min(MAX_WORKERS, availableParallelism(), Math.ceil(files.leng
 const queue = [];
 for (let index = 0; index < files.length; index += BATCH_SIZE) queue.push(files.slice(index, index + BATCH_SIZE));
 const results = [];
-await Promise.all(Array.from({ length: count }, () => new Promise((resolve, reject) => {
-  // Separate processes: worker threads in one process contend heavily here.
-  const worker = fork(fileURLToPath(import.meta.url), process.argv.slice(2), {
-    env: { ...process.env, MENTION_WORKER: '1' },
-  });
-  worker.on('message', (message) => {
-    if (message.result) results.push(message.result);
-    const files = queue.shift();
-    worker.send(files ? { files } : { done: true });
-  });
-  worker.once('error', reject);
-  worker.once('exit', (code) => (code === 0 ? resolve() : reject(new Error(`Mention worker exited with code ${code}`))));
-})));
+const workers = [];
+try {
+  await Promise.all(Array.from({ length: count }, () => new Promise((resolve, reject) => {
+    // Separate processes: worker threads in one process contend heavily here.
+    const worker = fork(fileURLToPath(import.meta.url), process.argv.slice(2), {
+      env: { ...process.env, MENTION_WORKER: '1' },
+    });
+    workers.push(worker);
+    worker.on('message', (message) => {
+      if (message.result) results.push(message.result);
+      const files = queue.shift();
+      worker.send(files ? { files } : { done: true }, (error) => {
+        if (error) reject(error);
+      });
+    });
+    worker.on('error', reject);
+    worker.once('exit', (code, signal) => {
+      if (code === 0) resolve();
+      else reject(new Error(`Mention worker exited with ${signal ? `signal ${signal}` : `code ${code}`}`));
+    });
+  })));
+} catch (error) {
+  for (const worker of workers) {
+    if (worker.exitCode === null && worker.signalCode === null) worker.kill();
+  }
+  throw error;
+}
 const counter = results.reduce((total, result) => ({
   files: total.files + result.files, mentions: total.mentions + result.mentions,
   stale: total.stale + result.stale,
@@ -247,7 +264,14 @@ process.exitCode = check && counter.stale ? 1 : 0;
 async function processFiles(files) {
 const counter = { mentions: 0, files: 0, stale: 0, changed: [] };
 for (const file of files) {
-  const original = await readFile(file, 'utf8');
+  let original;
+  try {
+    original = await readFile(file, 'utf8');
+  } catch (error) {
+    // A document can be moved or archived after the main process lists it.
+    if (error.code === 'ENOENT') continue;
+    throw error;
+  }
   let data;
   try { data = JSON.parse(original); } catch { continue; }
   regenerate(data, file, counter);

@@ -1,6 +1,36 @@
 import assert from 'node:assert/strict';
+import { fork } from 'node:child_process';
+import { once } from 'node:events';
+import { mkdtemp, rm, writeFile } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
 import test from 'node:test';
 import { recognizeMentions, regenerate, resolveMentionPerson } from '../scripts/linters/generate_mentions.mjs';
+
+test('a mention worker keeps processing its batch after a file disappears', { timeout: 15_000 }, async (t) => {
+  const directory = await mkdtemp(join(tmpdir(), 'generate-mentions-'));
+  t.after(() => rm(directory, { recursive: true, force: true }));
+  const remaining = join(directory, 'remaining.json');
+  await writeFile(remaining, '{"mention":[{"place":"stale"}]}');
+
+  const worker = fork(new URL('../scripts/linters/generate_mentions.mjs', import.meta.url), ['--check'], {
+    env: { ...process.env, MENTION_WORKER: '1' },
+  });
+  t.after(() => {
+    if (worker.exitCode === null && worker.signalCode === null) worker.kill();
+  });
+  let result;
+  worker.on('message', (message) => {
+    if (message.ready) {
+      worker.send({ files: [join(directory, 'missing.json'), remaining] });
+    } else {
+      result = message.result;
+      worker.send({ done: true });
+    }
+  });
+  assert.deepEqual(await once(worker, 'exit'), [0, null]);
+  assert.deepEqual(result, { mentions: 0, files: 1, stale: 1, changed: [remaining] });
+});
 
 test('recognizes Commander Wolfgang von Rosenberg before and', () => {
   assert.deepEqual(recognizeMentions('Commander Wolfgang von Rosenberg and'), [
