@@ -9,7 +9,16 @@
       "english": "Hermann von Romrod and his wife Kunigunde acknowledge that they owe 220 Rhenish guilders to Albrecht [von Buchenau], elected Abbot of Hersfeld, and the Hersfeld Monastery. The abbot used the money to pay debts owed by the issuers to Heinrich von Leimbach and Herman von Rosenberg. The issuers promise to pay the debts by Michaelmas [September 29] of the following year and provide sureties for this purpose. Regulations concerning the obligations of the sureties and repayment of the debts follow. The seals of the sureties Hermann Trott, Ritter, Hermann von Reckerode, Georg von Buchenau, and Berthold von Mansbach are announced. Other places are mentioned.",
       "img": [
         {
-          "src": "https://digitalisate-he.arcinsys.de/hstam/urk._56/800/hstam_urk._56_nr_800_r.jpg"
+          "src": "https://digitalisate-he.arcinsys.de/hstam/urk._56/800/hstam_urk._56_nr_800_r.jpg",
+          "regions": [
+            {
+              "x": 0.1118,
+              "y": 0.1514,
+              "width": 0.8191,
+              "height": 0.566,
+              "name": "text"
+            }
+          ]
         },
         {
           "src": "https://digitalisate-he.arcinsys.de/hstam/urk._56/800/hstam_urk._56_nr_800_siegel_1.jpg"
