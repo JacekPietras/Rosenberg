@@ -22,7 +22,7 @@ Bolko
 Boppe, Bopp, Boppo, Poppo
 Brysing, Beysing, Breising, Breysinger, Brising, Brisingk, Brissig, Brysinge, Brysingk, Preising, Preysing
 Budislav, Budelaus, Budilaus, Budislaus, Budislaw, Budizlaus, Budylaus, Bvdylaus
-Burkhard, Burchard, Burchart, Burkard
+Burkhard, Burchard, Burchart, Burkard, Burckhart
 Busso
 Casimir, Kasimir, Kazmirus
 Caspar, Caſpar, Casper, Kaspar
