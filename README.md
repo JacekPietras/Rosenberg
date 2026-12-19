@@ -244,11 +244,13 @@ to download a selected archive image.
 Use the local research command to find cited passages or list every entry in a
 review scope. It searches active documents, books, and notes. It keeps original
 text, translations, and regests identifiable by field and returns JSON entry
-pointers and source citations. Open the full entry to verify a result.
+pointers, source citations, and any image links stored on the matching entry.
+Open the full entry or the original scan to verify a result.
 
 ```sh
 python3 scripts/research.py search 'Boxberg sureties' --to 1449
 python3 scripts/research.py search --name 'Kunz von Rosenberg'
+python3 scripts/research.py follow 'zu Klingenberg' 'zu Clingenberg'
 python3 scripts/research.py scope --collection documents --from 1400 --to 1450
 ```
 
@@ -259,8 +261,15 @@ years, including partial years. Use `--include-undated` to include entries
 without usable dates in a date-filtered review. A scope lists entries to read
 and gives the total.
 
-Add `--semantic` to include locally embedded passages. Install the optional
-dependency in a local environment with Python 3.12 and uv, then run a search:
+Use `follow` to look for a spouse, fief, or counterparty across the full date
+range. It returns all entries containing any of the supplied phrases, including
+alternative spellings, in chronological order with undated entries last. It
+accepts the same collection and year filters as `search`.
+
+Add `--semantic` to get a second shortlist in `semantic_results` alongside
+the keyword or name results in `results`. Each list honors `--limit`
+independently. Install the optional dependency in a local environment with
+Python 3.12 and uv, then run a search:
 
 ```sh
 uv venv --python 3.12 .cache/research/venv

@@ -1,12 +1,17 @@
+from contextlib import redirect_stdout
+from io import StringIO
 import json
 from pathlib import Path
 import subprocess
 import sys
 import tempfile
 import unittest
+from unittest.mock import patch
 
 
 SCRIPT = Path(__file__).resolve().parents[1] / "scripts/research.py"
+sys.path.insert(0, str(SCRIPT.parent))
+import research
 
 
 class ResearchTest(unittest.TestCase):
@@ -75,6 +80,42 @@ class ResearchTest(unittest.TestCase):
         for name in ("Boxberg", "Eberhard"):
             result, = self.query("search", "--name", name)["results"]
             self.assertIn("name", result["matches"][0]["methods"])
+
+    def test_follow_finds_alternate_phrases_across_years_and_links_active_scans(self):
+        image = "https://archive.example/original.jpg"
+        self.write("documents/1443.json", {
+            "date": "1443", "entries": [{"german": "Conrad zu Clingenberg"}],
+        })
+        self.write("documents/1442.json", {
+            "date": "1442", "entries": [
+                {"german": "Conrad zu Klingenberg", "url": "https://archive.example/record",
+                 "img": [{"src": image}, {"src": image}, {"src": "old.jpg", "deleted": True}]},
+                {"german": "Conrad war zu Wertheim. Klingenberg wurde später verkauft."},
+            ],
+        })
+        args = ("follow", "zu Klingenberg", "zu Clingenberg")
+        output = self.query(*args)
+        self.assertEqual(output["entry_count"], 2)
+        self.assertEqual([r["date"] for r in output["results"]], ["1442", "1443"])
+        first = output["results"][0]
+        self.assertEqual(first["ref"], "data/documents/1442.json#/entries/0")
+        self.assertEqual(first["images"], [image])
+        self.assertEqual(first["url"], "https://archive.example/record")
+        self.assertEqual(self.query(*args, "--from", "1443")["entry_count"], 1)
+
+    def test_semantic_results_do_not_displace_keyword_results(self):
+        self.write("documents/1408.json", {"entries": [{"english": "Sureties for Boxberg"}]})
+        self.write("documents/1409.json", {"entries": [{"english": "Guarantors for another deed"}]})
+        args = ("search", "Boxberg sureties", "--limit", "1")
+        baseline = self.query(*args)
+        report = StringIO()
+        with patch.object(research, "vector_matches", return_value=[(2, 2)]), redirect_stdout(report):
+            self.assertEqual(research.main(["--root", str(self.root), *args, "--semantic"]), 0)
+        result = json.loads(report.getvalue())
+        self.assertEqual(result["results"], baseline["results"])
+        semantic, = result["semantic_results"]
+        self.assertEqual(semantic["ref"], "data/documents/1409.json#/entries/0")
+        self.assertEqual(semantic["matches"][0]["methods"], ["semantic"])
 
 
 if __name__ == "__main__":

@@ -22,7 +22,7 @@ ROOT = Path(__file__).resolve().parents[1]
 COLLECTIONS = ("documents", "books", "notes")
 FIELDS = ("german", "latin", "english", "polish", "summary", "title", "subheading")
 MODEL = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
-INDEX_VERSION = b"2"
+INDEX_VERSION = b"3"
 
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS state (fingerprint TEXT NOT NULL);
@@ -78,6 +78,18 @@ def chunks(body):
         start = end - 12
 
 
+def image_sources(images):
+    if not isinstance(images, list):
+        images = [images]
+    sources = []
+    for image in images:
+        if isinstance(image, dict):
+            image = None if image.get("deleted") is True else image.get("src")
+        if isinstance(image, str) and image.strip():
+            sources.append(image)
+    return list(dict.fromkeys(sources))
+
+
 def references(root, path, collection, record):
     if not isinstance(record, dict):
         raise ValueError(f"{path}: expected a JSON object")
@@ -95,7 +107,7 @@ def references(root, path, collection, record):
             kind = "transcribed document"
         if path.name == "ai_2026.json" and collection == "books":
             kind = "AI research notes"
-        yield entry, {
+        reference = {
             "ref": f"{path.relative_to(root).as_posix()}#{pointer}",
             "kind": kind,
             "date": date,
@@ -104,6 +116,9 @@ def references(root, path, collection, record):
             "source": entry.get("source") or record.get("source"),
             "url": entry.get("url") or record.get("url"),
         }
+        if sources := image_sources(entry.get("img")):
+            reference["images"] = sources
+        yield entry, reference
 
 
 def refresh(db, root):
@@ -234,6 +249,7 @@ def vector_matches(db, query, scope, params, limit, cache):
         JOIN entries AS e ON e.id = p.entry_id
         LEFT JOIN vectors AS v ON v.model = ? AND v.digest = p.digest
         WHERE {scope} AND p.field NOT IN ('title', 'subheading')
+        ORDER BY p.id
     """, (MODEL, *params)).fetchall()
     if not candidates:
         return []
@@ -255,10 +271,19 @@ def vector_matches(db, query, scope, params, limit, cache):
                        for _, _, digest, _, vector in candidates])
     question = next(model.embed([query]))
     scores = (matrix @ question) / np.maximum(np.linalg.norm(matrix, axis=1), 1e-12)
-    return [candidates[i][:2] for i in np.argsort(-scores, kind="stable")[:limit]]
+    matches, seen = [], set()
+    for index in np.argsort(-scores, kind="stable"):
+        passage, entry = candidates[index][:2]
+        if entry in seen:
+            continue
+        matches.append((passage, entry))
+        seen.add(entry)
+        if len(matches) == limit:
+            break
+    return matches
 
 
-def search(db, args, scope, params):
+def keyword_streams(db, args, scope, params):
     tokens = words(args.query)
     if not tokens:
         raise ValueError("the query must contain at least one word")
@@ -269,23 +294,21 @@ def search(db, args, scope, params):
         known = expression(exact, " AND ")
         if phrases:
             known = f"({known}) OR " + expression([set(phrases)], " AND ")
-        streams = {
+        return {
             "name": text_matches(db, known, scope, params, budget),
             "similar spelling": text_matches(db, expression(fuzzy, " AND "), scope, params, budget),
         }
-    else:
-        groups = [{token} for token in tokens]
-        required = expression(groups, " AND ")
-        keywords = expression(groups, " OR ")
-        streams = {
-            "all terms": text_matches(db, required, scope, params, budget),
-            "all terms in entry": entry_matches(db, required, keywords, scope, params, budget),
-            "keywords": text_matches(db, keywords, scope, params, budget),
-        }
-    if args.semantic:
-        model_cache = args.cache.parent / "models"
-        streams["semantic"] = vector_matches(db, args.query, scope, params, budget, model_cache)
+    groups = [{token} for token in tokens]
+    required = expression(groups, " AND ")
+    keywords = expression(groups, " OR ")
+    return {
+        "all terms": text_matches(db, required, scope, params, budget),
+        "all terms in entry": entry_matches(db, required, keywords, scope, params, budget),
+        "keywords": text_matches(db, keywords, scope, params, budget),
+    }
 
+
+def ranked_results(db, streams, limit):
     matches = defaultdict(dict)
     scores = defaultdict(float)
     for method, rows in streams.items():
@@ -297,12 +320,17 @@ def search(db, args, scope, params):
             scores[entry] += 1 / (60 + len(seen))
             matches[entry].setdefault(passage, []).append(method)
 
+    ranked = sorted(scores, key=lambda identifier: (-scores[identifier], identifier))[:limit]
+    return passage_results(db, ((entry, matches[entry]) for entry in ranked))
+
+
+def passage_results(db, entries):
     results = []
-    for entry in sorted(scores, key=lambda identifier: (-scores[identifier], identifier))[:args.limit]:
+    for entry, passages in entries:
         reference, = db.execute("SELECT reference FROM entries WHERE id = ?", (entry,)).fetchone()
         result = json.loads(reference)
         result["matches"] = []
-        for passage, methods in matches[entry].items():
+        for passage, methods in passages.items():
             field, offset, text = db.execute(
                 "SELECT field, start, body FROM passages WHERE id = ?", (passage,)
             ).fetchone()
@@ -311,12 +339,27 @@ def search(db, args, scope, params):
     return results
 
 
-def main():
+def follow(db, clues, scope, params):
+    phrases = {" ".join(words(clue)) for clue in clues}
+    if "" in phrases:
+        raise ValueError("each clue must contain at least one word")
+    rows = db.execute(f"""
+        SELECT e.id, min(p.id)
+        FROM full_text JOIN passages AS p ON p.id = full_text.rowid
+        JOIN entries AS e ON e.id = p.entry_id
+        WHERE full_text MATCH ? AND {scope}
+        GROUP BY e.id
+        ORDER BY e.date_start IS NULL, e.date_start, json_extract(e.reference, '$.date'), e.id
+    """, (expression([phrases], " AND "), *params))
+    return passage_results(db, ((entry, {passage: ["phrase"]}) for entry, passage in rows))
+
+
+def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, default=ROOT, help="repository root")
     parser.add_argument("--cache", type=Path, help="SQLite cache path, relative to the repository by default")
     commands = parser.add_subparsers(dest="command", required=True)
-    for command in ("search", "scope"):
+    for command in ("search", "follow", "scope"):
         subparser = commands.add_parser(command)
         subparser.add_argument("--collection", choices=COLLECTIONS, action="append")
         subparser.add_argument("--from", dest="since", type=int, help="inclusive earliest year")
@@ -325,9 +368,12 @@ def main():
     search_parser = commands.choices["search"]
     search_parser.add_argument("query")
     search_parser.add_argument("--name", action="store_true", help="search for alternate spellings of a name")
-    search_parser.add_argument("--semantic", action="store_true", help="add local vector search")
-    search_parser.add_argument("--limit", type=int, default=10)
-    args = parser.parse_args()
+    search_parser.add_argument("--semantic", action="store_true", help="return a separate vector result list")
+    search_parser.add_argument("--limit", type=int, default=10, help="maximum results per list")
+    commands.choices["follow"].add_argument(
+        "clues", nargs="+", help="exact phrases or alternate spellings to find across the collection"
+    )
+    args = parser.parse_args(argv)
     args.root = args.root.resolve()
     args.cache = (args.cache or args.root / ".cache/research/index.sqlite").resolve()
     if args.since is not None and args.until is not None and args.since > args.until:
@@ -350,8 +396,18 @@ def main():
                     """, params)
                     entries = [json.loads(reference) for reference, in rows]
                     output = {"entry_count": len(entries), "entries": entries}
+                elif args.command == "follow":
+                    results = follow(db, args.clues, scope, params)
+                    output = {"clues": args.clues, "entry_count": len(results), "results": results}
                 else:
-                    output = {"query": args.query, "results": search(db, args, scope, params)}
+                    streams = keyword_streams(db, args, scope, params)
+                    output = {"query": args.query, "results": ranked_results(db, streams, args.limit)}
+                    if args.semantic:
+                        rows = vector_matches(db, args.query, scope, params, args.limit,
+                                              args.cache.parent / "models")
+                        output["semantic_results"] = passage_results(
+                            db, ((entry, {passage: ["semantic"]}) for passage, entry in rows)
+                        )
     except (OSError, sqlite3.Error, ValueError) as error:
         print(f"Research query failed: {error}", file=sys.stderr)
         return 1
