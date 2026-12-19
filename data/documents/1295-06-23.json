@@ -7,18 +7,33 @@
   "confidence": 0.99,
   "research": "The archival abstract concerns a Neumünster house gift and Gisela’s life interest; it names no Rosenberg or identifiable kin. Würzburg and Stift Haug alone do not identify a family, and the abstract may omit witnesses; classification remains unresolved. Follow-up: the range script found no labeled date range. Searches for Lupold von Weiltingen, Dietmar, Gisela and Neumünster did not identify a Rosenberg relationship or a complete transcription. The archive provides an image, but an adequate reading of its full text and witnesses has not been established.\n\nReassessment: The full Latin charter in Monumenta Boica 38, no. LXXIV, pp. 129–130 (https://books.google.com/books?id=jeEzAAAAMAAJ&pg=PA129), resolves the abbreviated abstract: Cunrado de Rosseberg and Wolframo de Lynach appear together as cathedral canons in the witness clause. The state archive's Personennamen field for WU 5767 (https://www.gda.bayern.de/gvl/document/06710114-034e-476b-9ca2-8745a46c74dd) identifies the witness as Konrad Schenk von Rossberg, Domherr zu Würzburg. The other exemplar gives Gisela the byname de Arbore Rosarum, with no established relation to a Rosenberg house. The proposal rests on Konrad's stated role and the archive's specific identification.",
   "researchCount": 2,
+  "transcribed": true,
   "entries": [
     {
-      "source": "StAWü, Stift Neumünster Würzburg Urkunden 1295 Juni 23",
+      "source": [
+        "StAWü, Stift Neumünster Würzburg Urkunden 1295 Juni 23",
+        "Monumenta Boica 38"
+      ],
       "url": [
         "https://www.gda.bayern.de/gvl/document/06710114-034e-476b-9ca2-8745a46c74dd",
-        "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++758F2BFF-DB08-403B-BC11-7E772E4ED674&parent_id="
+        "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++758F2BFF-DB08-403B-BC11-7E772E4ED674&parent_id=",
+        "https://books.google.pl/books?id=jeEzAAAAMAAJ"
       ],
-      "german": "Die Aussteller schenken dem Empfänger auf Bitten des Propstes von Stift Haug Lupold von Weiltingen ein Haus hinter der Kapelle St. Gallus, das ihnen ein gewisser Dietmar geschenkt hat. Das Haus bleibt aber bis zu ihrem Tod im Besitz von Frau Gisela, die es von den Ausstellern als Leibgeding erworben hatte.\nAussteller:  Dekan und Kapitel des Stifts Neumünster\nEmpfänger:  Nikolaus, Vikar in der St. Galluskapelle in Würzburg\n\nSiegler bzw. Siegel:  S 1: Stift Neumünster, Kapitel, besch.\nS 2: Offizial, besch.\n\nBesiegelung/Beglaubigung: Siehe Feld: Äußere Beschreibung",
-      "english": "At the request of Lupold von Weiltingen, provost of Stift Haug, the issuers give the recipient a house behind the chapel of St. Gallus, which a certain Dietmar had given them. However, the house remains in Frau Gisela’s possession until her death, as she had acquired it from the issuers as a life annuity.\nIssuers: The dean and chapter of Neumünster Abbey.\nRecipient: Nikolaus, vicar at the chapel of St. Gallus in Würzburg.\nSeals: S1, chapter of Neumünster Abbey, damaged; S2, official, damaged.\nMentioned: Wolfram von Lynach, Konrad von Rosenberg, canonicus\nAuthentication: See description of the exterior.",
+      "summary": "Die Aussteller schenken dem Empfänger auf Bitten des Propstes von Stift Haug Lupold von Weiltingen ein Haus hinter der Kapelle St. Gallus, das ihnen ein gewisser Dietmar geschenkt hat. Das Haus bleibt aber bis zu ihrem Tod im Besitz von Frau Gisela, die es von den Ausstellern als Leibgeding erworben hatte.\nAussteller:  Dekan und Kapitel des Stifts Neumünster\nEmpfänger:  Nikolaus, Vikar in der St. Galluskapelle in Würzburg\n\nSiegler bzw. Siegel:  S 1: Stift Neumünster, Kapitel, besch.\nS 2: Offizial, besch.\n\nBesiegelung/Beglaubigung: Siehe Feld: Äußere Beschreibung",
+      "latin": "Nos Walterus decanus totumque capitulum ecclesie noui monasterii herbipolensis constare volumus vniuersis quod\nnos domum quam nobis Dyetmarus ob anime sue remedium legauit sitam retro capellam sancti Galli ad pre-\nces sollicitas honorabilis viri domini Lupoldi prepositi sancti Johannis in Hauge ob seruicia que idem nobis et ecclesie\nnostre hactenus exhibuit ac exhibere poterit in futurum damus et conferimus domino Nycolao vicario sancti Galli ad\ntenendum possidendum et inde perpetuo faciendum quod sibi et vicarie dicte capelle visum fuerit expedire inducen-\ntes eundem in corporalem dicte domus possessionem ita tamen quod Ghysela domina que eandem domum a nobis pro\ntempore vite sue pro xii libris hallensium conduxit in habitandi ipsam domum pro tempore vite sue liberam habeat facul-\ntatem. In cuius donationis perpetuam firmitatem presentes litteras sigillo nostri capituli et sigillo officialitatis fecimus commu-\nniri presentibus domino Wolframo de Lynach et domino Cunrado de Rosseberch canonicis maioris ecclesie et magistro Bur-\nchardo scolastico et Octone custode canonicis noui monasterii et Gotfrido dicto Vbelacker seniore et Gotfrido Cyn-\ncone eiusdem ecclesie canonicis magistro Karulo canonico in Hauge et aliis quam pluribus fidedignis ad hoc vocatis\ntestibus et rogatis. Datum anno domini Mo CCo nonagesimo quinto. In vigilia beati Johannis Baptiste",
+      "english": "We, Walter, dean, and the whole chapter of the church of the New Minster of Würzburg, wish it to be known to all that we give and confer the house that Dietmar bequeathed to us for the salvation of his soul, situated behind the chapel of St. Gallus, at the earnest request of the honorable man, Lord Lupold, provost of St. John in Haug, on account of the services that he has hitherto rendered to us and our church and may render in the future, to Lord Nikolaus, vicar of St. Gallus, to hold and possess and thereafter to do with perpetually whatever shall seem expedient to him and to the vicariate of the said chapel, putting him into corporal possession of the said house, on this condition, however, that Lady Gisela, who has rented the same house from us for the term of her life for twelve pounds of Hallers, shall have free power to live in the house for the term of her life.\nIn perpetual confirmation of this donation we have had the present letter secured with the seal of our chapter and the seal of the official, in the presence of Lord Wolfram von Lynach and Lord Konrad von Rosseberch, canons of the major church, and Master Burchard, scholasticus, and Otto, custos, canons of the New Minster, and Gotfried called Vbelacker the Elder and Gotfried Cyncone, canons of the same church, Master Karl, canon in Haug, and many other trustworthy persons called and requested as witnesses for this purpose.\nGiven in the year of the Lord 1295, on the eve of St. John the Baptist.",
       "img": [
         {
-          "src": "https://www.gda.bayern.de/digitalisat/iiif/06710114-034e-476b-9ca2-8745a46c74dd/1/full/max/0/default.jpg"
+          "src": "https://www.gda.bayern.de/digitalisat/iiif/06710114-034e-476b-9ca2-8745a46c74dd/1/full/max/0/default.jpg",
+          "regions": [
+            {
+              "x": 0.0872,
+              "y": 0.0996,
+              "width": 0.6245,
+              "height": 0.3234,
+              "name": "text"
+            }
+          ]
         },
         {
           "src": "https://www.gda.bayern.de/digitalisat/iiif/06710114-034e-476b-9ca2-8745a46c74dd/2/full/max/0/default.jpg",
@@ -27,13 +42,94 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Konrad von Rosenberg",
-      "personTitle": [
-        "Domherr"
-      ]
+      "person": "Konrad von Rosseberch",
+      "type": "generic",
+      "content": "witnessed the charter as a canon of the major church (maioris ecclesie)."
     },
+    {
+      "person": "Wolfram von Lynach",
+      "type": "generic",
+      "content": "witnessed the charter as a canon of the major church (maioris ecclesie), together with Konrad von Rosseberch."
+    },
+    {
+      "person": "Walter",
+      "personTitle": [
+        "Dekan"
+      ],
+      "type": "generic",
+      "content": "and the chapter of the New Minster of Würzburg gave the house behind the chapel of St. Gallus to Nikolaus, vicar of St. Gallus."
+    },
+    {
+      "person": "Leopold",
+      "personTitle": [
+        "prepositus sancti Johannis in Hauge"
+      ],
+      "type": "generic",
+      "content": "was the honorable man at whose request the New Minster of Würzburg gave the house behind the chapel of St. Gallus to Nikolaus."
+    },
+    {
+      "person": "Nicolaus",
+      "personTitle": [
+        "vicarius sancti Galli"
+      ],
+      "type": "generic",
+      "content": "received the house behind the chapel of St. Gallus from the New Minster of Würzburg."
+    },
+    {
+      "person": "Gisela",
+      "personTitle": [
+        "domina"
+      ],
+      "type": "generic",
+      "content": "rented the house behind the chapel of St. Gallus from the New Minster of Würzburg for her lifetime and keeps the right to live in it for life."
+    },
+    {
+      "person": "Dietmar",
+      "type": "generic",
+      "content": "bequeathed the house behind the chapel of St. Gallus to the New Minster of Würzburg for the salvation of his soul."
+    },
+    {
+      "person": "Burkhard",
+      "personTitle": [
+        "magister",
+        "scolasticus"
+      ],
+      "type": "generic",
+      "content": "witnessed the charter as a canon of the New Minster."
+    },
+    {
+      "person": "Otto",
+      "personTitle": [
+        "custos"
+      ],
+      "type": "generic",
+      "content": "witnessed the charter as a canon of the New Minster."
+    },
+    {
+      "person": "Gotfried Vbelacker",
+      "personTitle": [
+        "der Ältere"
+      ],
+      "type": "generic",
+      "content": "witnessed the charter as a canon of the New Minster."
+    },
+    {
+      "person": "Gotfried Cyncone",
+      "type": "generic",
+      "content": "witnessed the charter as a canon of the New Minster."
+    },
+    {
+      "person": "Karl",
+      "personTitle": [
+        "magister"
+      ],
+      "type": "generic",
+      "content": "witnessed the charter as a canon in Haug."
+    }
+  ],
+  "mention": [
     {
       "place": "wurzburg"
     }
