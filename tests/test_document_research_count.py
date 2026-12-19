@@ -21,7 +21,7 @@ class ResearchCountTest(unittest.TestCase):
             return json.loads(path.read_text(encoding='utf-8')), result
 
     def test_counter_follows_review_label(self):
-        for label, retained in [('to review', True), (['to review', 'Proposed: Franken'], True),
+        for label, retained in [('to review', True), (['to review', 'Proposed: Uissigheim'], True),
                                 ('Franken', False), (['Schenk', 'Franken'], False), (None, True)]:
             with self.subTest(label=label):
                 document = {'date': '1399-01-01', 'label': label, 'researchCount': 2, 'entries': []}
