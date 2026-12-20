@@ -1,7 +1,11 @@
 {
   "date": "1659",
-  "label": "to review",
-  "research": "The abstract records a settlement between Fulda and unnamed von Rosenbach parties in 1659, with another date in 1708. 1657_3.json describes a 1657–1659 Fulda–Rosenbach dispute over Schackau; https://de.wikipedia.org/wiki/Amt_Schackau mentions a 1659 settlement for Schackau, a lead to the Breuberg family. This abstract does not state the subject, however, so it cannot establish that the two settlements are the same. Inspect the copy or full inventory.",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.97,
+  "research": "The abstract records a settlement between Fulda and unnamed von Rosenbach parties in 1659, with another date in 1708. 1657_3.json describes a 1657–1659 Fulda–Rosenbach dispute over Schackau; https://de.wikipedia.org/wiki/Amt_Schackau mentions a 1659 settlement for Schackau, a lead to the Breuberg family. This abstract does not state the subject, however, so it cannot establish that the two settlements are the same. Inspect the copy or full inventory.\n\nSecond review. The signed 13 May 1659 agreement in 1659-05-13.json names Abbot Joachim von Gravenegg and Johann Hartmann von Rosenbach, representing the Eberstein coheirs in the Schackau and Eckweisbach dispute. The 20 January 1708 agreement in 1708-01-20.json revisits judicial rights over those same lands. This matches both dates and the named parties of the copy inventory, reinforced by the Brückenau conference file (1657_3.json) and the earlier named Schackau investitures. The Breuberg house is strongly supported, although the wording of this particular copy remains unverified. https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=2123372 https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=851740",
   "researchCount": 2,
   "entries": [
     {

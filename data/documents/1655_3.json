@@ -1,7 +1,11 @@
 {
   "date": "1655-1658",
-  "label": "to review",
-  "research": "The archive abstract identifies Johann Heinrich von Rosenbach as Würzburg prince-bishop in 1655–1658, but Johann Philipp von Schönborn held that office then, and Johann Hartmann von Rosenbach became bishop only in 1673 (https://de.wikipedia.org/wiki/Liste_der_Bisch%C3%B6fe_von_W%C3%BCrzburg). Johann Hartmann was Würzburg cathedral dean at this date (https://de.wikipedia.org/wiki/Liste_der_W%C3%BCrzburger_Domherren); however, the conflicting name and title make it unsafe to assume the named negotiator is him without inspecting the file.",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.88,
+  "research": "The archive abstract identifies Johann Heinrich von Rosenbach as Würzburg prince-bishop in 1655–1658, but Johann Philipp von Schönborn held that office then, and Johann Hartmann von Rosenbach became bishop only in 1673 (https://de.wikipedia.org/wiki/Liste_der_Bisch%C3%B6fe_von_W%C3%BCrzburg). Johann Hartmann was Würzburg cathedral dean at this date (https://de.wikipedia.org/wiki/Liste_der_W%C3%BCrzburger_Domherren); however, the conflicting name and title make it unsafe to assume the named negotiator is him without inspecting the file.\n\nSecond review. Romberg’s Germania Sacra (pp. 433–437) establishes two contemporaneous Würzburg officeholders whose titles appear displaced in the abstract. Johann Hartmann von Rosenbach was Domdechant from 1649 and acted with extensive powers as Schönborn’s Statthalter, including documented correspondence in 1655 and 1656. Franz Ludwig Faust von Stromberg was Dompropst. The verified 1659 Schackau treaty (1659-05-13.json) gives Johann Hartmann’s deanery and full name. The combination of surname, offices and diplomatic duties makes the Breuberg Rosenbach dean the likely Rosenbach participant alongside Prince-Bishop Johann Philipp von Schönborn. Johann Heinrich as printed and the exact assignment of titles require the original correspondence to resolve. https://personendatenbank.germania-sacra.de/files/books/3.F.%204%20Romberg%20Bischoefe.pdf#page=450 https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=2123372",
   "researchCount": 2,
   "entries": [
     {

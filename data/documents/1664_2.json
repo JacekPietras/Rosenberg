@@ -1,7 +1,11 @@
 {
   "date": "1664",
-  "label": "to review",
-  "research": "The Hohenlohe abstract is a 1664 extract of feudal summonses issued to unnamed lords von Rosenberg. 1632_2.json concerns Hohenlohe fiefs of the Uissigheim Rosenberg family at Edelfingen, but this extract does not identify the fief, dates of summonses or their recipients. Hohenlohe provenance alone is insufficient to prove that these are the same vassals; the text of the extract is needed.",
+  "label": [
+    "to review",
+    "Proposed: Uissigheim"
+  ],
+  "confidence": 0.93,
+  "research": "The Hohenlohe abstract is a 1664 extract of feudal summonses issued to unnamed lords von Rosenberg. 1632_2.json concerns Hohenlohe fiefs of the Uissigheim Rosenberg family at Edelfingen, but this extract does not identify the fief, dates of summonses or their recipients. Hohenlohe provenance alone is insufficient to prove that these are the same vassals; the text of the extract is needed.\n\nSecond review. The full finding aid identifies Ni 5 as Herrschaft Haltenbergstetten-Laudenbach. It places this extract in the feudal files beside Ni 5 Bü 163, which names the Lords von Rosenberg as holders of the Brandenburg-Ansbach fief Waldmannshofen, and Bü 164, which holds the successor Hatzfeld grants of 1659–1664. Waldmannshofen and Haltenbergstetten identify the Uissigheim house independently of Hohenlohe repository provenance. Related transfer files 1632_2.json and 1640_2.json show how other fiefs of that house passed to Hatzfeld. The date 1664 applies to the extract and does not establish when the summonses were issued. Their individual addressees and fiefs remain unverified. https://www.landesarchiv-bw.de/plink/?f=3-74989 https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/13009/file/BLB_Neumaier_Bauland.pdf#page=20",
   "researchCount": 2,
   "entries": [
     {
