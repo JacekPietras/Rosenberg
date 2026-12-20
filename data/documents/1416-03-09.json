@@ -7,6 +7,7 @@
   "confidence": 0.92,
   "research": "The Nuremberg archive abstract names Reinhart von Üssigkein as Conrad von Weinsberg’s official, with no Rosenberg named. In 1415-04-28.json Reinhart von Usickeim is a surety in the Boxberg sale alongside several Rosenbergs; the name and chronology make identity plausible but do not establish kinship or that the 1416 safe-conduct concerns the family. Searches of project records and Uissigheim/Weinsberg name variants did not resolve this; the digital original is available at the archive URL. Neither deletion nor a family label is established.\n\nReassessment: the original letter specifies safe-conduct for Nuremberg citizens and merchants travelling to the Frankfurt fair and calls Reinhart von Üssigkein Weinsberg’s Amtmann (https://www.gda.bayern.de/digitalisat/iiif/6bcda033-d562-4abe-bfe5-7eafde87d266/1/full/1600,/0/default.jpg). The same distinctive full name is documented investigating Weinsberg rights in 1414 (1414-05-15.json) and sealing a purchase and a related consent charter between the same Konrad von Weinsberg and the Franconian Rosenbergs immediately before and after this letter (1416-01-24.json and 1416-03-12.json). The Weinsberg rent purchase of 1416-05-09.json identifies Reinhard as Vogt zu Weikersheim, and both Boxberg sale charters (1415-04-28.json and 1415-08-01.json) name him as a surety. The Franconian attribution follows the directly attested service of this member of the associated Uissigheim family. The safe-conduct itself is a Weinsberg commission for the merchants.",
   "researchCount": 2,
+  "transcribed": true,
   "entries": [
     {
       "source": "StAN, Reichsstadt Nürnberg, Losungamt, 35 neue Laden, Urkunden 2265",
@@ -14,11 +15,21 @@
         "https://www.gda.bayern.de/gvl/document/6bcda033-d562-4abe-bfe5-7eafde87d266",
         "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++EDE67FBB-C34B-4B64-9B3A-B5031CD1E00E&parent_id="
       ],
-      "german": "Cunrad Herr zu Winsperg, Erbkammermeister, teilt der Stadt Nürnberg mit, dass er in der Geleitssache seinen Amtmann Reinharten von Üssigkein zu Herrn Wirichen von Trütlingen, Hofmeister des Burggrafen Friedrich, geschickt habe, der ihr Kunde davon geben wird.\n\nBesiegelung/Beglaubigung: mit (abgef.) Verschlußsiegel",
-      "english": "Conrad von Winsberg and hereditary chamberlain, informs the city of Nuremberg that, in the matter of the safe-conduct, he has sent his official Reinhard von Üssigkein to Wirich von Trütlingen, Hofmeister of Burggraf Friedrich, who will inform the city about it.\n\nSealing/authentication: with a fragmentary sealing stamp.",
+      "summary": "Cunrad Herr zu Winsperg, Erbkammermeister, teilt der Stadt Nürnberg mit, dass er in der Geleitssache seinen Amtmann Reinharten von Üssigkein zu Herrn Wirichen von Trütlingen, Hofmeister des Burggrafen Friedrich, geschickt habe, der ihr Kunde davon geben wird.\n\nBesiegelung/Beglaubigung: mit (abgef.) Verschlußsiegel",
+      "german": "Cunrad herre zu Winsperg\nErb Camermeister etc.\nUnsern fruntlichen dinst zuvor Ersamen weisen lieben frunde als ir uns\nverschriben und gepeten habend uwer burger und kauffliute zu geleiten in\ndiese franckfurter messe etc. laszen wir uch wiessen daz wir Reinharten\nvon Üszigkeim[?] unserm amptman enpfolhen haben zu her Wirichen von\nTrütlingen zu reitten unsers[?] hern Burggraven Friderichs hofmeister und\nsich mit im also von dez geleites wegen zu under reden und wie sie\ndann mit einander zu rate werden da haben wir demselben unserm ampt-\nman enpfolhen daz er uch daz verschriben und wiessen sol laszen dann\nwu wir getun kunden daz uch lieb und dienst were daz wern wir willige\nDatum feria secunda post Invocavit anno etc. xvi°",
+      "english": "Konrad, Herr zu Weinsberg, Erbkammermeister, etc.\nOur friendly service beforehand, honorable, wise, dear friends. As you have written to us and asked that we escort your citizens and merchants to this Frankfurt fair etc., we let you know that we have commissioned Reinhard von Uissigheim[?], our Amtmann, to ride to Wirich von Trütlingen, Hofmeister of [our?] lord Burggraf Friedrich, and to confer with him about the safe-conduct, and when they have come to an agreement, we have commissioned our said Amtmann to write to you and let you know. Wherever we could do something that is dear to you and a service to you, we would be willing. Given on the Monday (feria secunda) after Invocavit, in the year etc. 16 [= 1416].",
       "img": [
         {
-          "src": "https://www.gda.bayern.de/digitalisat/iiif/6bcda033-d562-4abe-bfe5-7eafde87d266/1/full/max/0/default.jpg"
+          "src": "https://www.gda.bayern.de/digitalisat/iiif/6bcda033-d562-4abe-bfe5-7eafde87d266/1/full/max/0/default.jpg",
+          "regions": [
+            {
+              "x": 0.1987,
+              "y": 0.0731,
+              "width": 0.6669,
+              "height": 0.282,
+              "name": "text"
+            }
+          ]
         },
         {
           "src": "https://www.gda.bayern.de/digitalisat/iiif/6bcda033-d562-4abe-bfe5-7eafde87d266/2/full/max/0/default.jpg"
@@ -26,9 +37,37 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Reinhard von Uissigheim",
+      "personTitle": [
+        "Amtmann"
+      ],
+      "type": "generic",
+      "content": "served as Amtmann of Konrad von Weinsberg."
+    },
+    {
+      "person": "Konrad von Weinsberg",
+      "personTitle": [
+        "Erbkammermeister",
+        "Herr zu Weinsberg"
+      ],
+      "type": "generic",
+      "content": "instructed his Amtmann Reinhard von Uissigheim to ride to Wirich von Trütlingen, Hofmeister of Burggraf Friedrich."
+    },
+    {
+      "person": "Konrad von Weinsberg",
+      "personTitle": [
+        "Erbkammermeister",
+        "Herr zu Weinsberg"
+      ],
+      "type": "generic",
+      "content": "instructed Reinhard von Uissigheim to confer with Wirich von Trütlingen about the safe-conduct of citizens and merchants to the Frankfurt fair."
+    }
+  ],
   "mention": [
     {
-      "place": "nuremberg"
+      "place": "weinsberg"
     }
   ]
 }
