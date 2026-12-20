@@ -203,7 +203,7 @@ export function setupImageLightbox({ state, repository, rerender, markSaved = ()
   const isSealImage = () => context?.entry?.label === 'seal';
   const magnifierMaximumSize = () => {
     const imageHeight = annotations.clientHeight;
-    const previewHeight = previewCrop?.clientHeight;
+    const previewHeight = previewCrop && (previewCrop.clientHeight || parseFloat(getComputedStyle(previewCrop).height));
     return imageHeight && previewHeight ? Math.max(0.03, Math.min(0.5, previewHeight / imageHeight)) : MAGNIFIER_SIZE;
   };
   const setStatus = (message, error = false) => { if (saveStatus) { saveStatus.textContent = message; saveStatus.classList.toggle('error', error); } };
@@ -259,19 +259,31 @@ export function setupImageLightbox({ state, repository, rerender, markSaved = ()
   };
   const updatePreview = () => {
     if (!preview || !previewCrop || !previewImage) return;
+    if (!lightbox.open || transcriptionModeActive || !image.complete || !image.naturalWidth || !image.naturalHeight) {
+      preview.hidden = true;
+      return;
+    }
     const seal = selectedIndex === null ? null : currentSeals()[selectedIndex];
     const coords = seal ? String(seal.position || '').split(',').map(Number) : magnifierPoint ? [magnifierPoint.x, magnifierPoint.y] : [];
     const [x, y] = coords; const size = seal ? Number(seal.size) : magnifierSize;
     if (!coords.length || ![x, y, size].every(Number.isFinite) || size <= 0 || (!seal && magnifierDismissed)) { preview.hidden = true; return; }
     if (!seal && magnifierSize >= magnifierMaximumSize() - 0.0001) { preview.hidden = true; return; }
+    const source = image.currentSrc;
+    if (previewImage.src !== source) previewImage.src = source;
+    if (!previewImage.complete || !previewImage.naturalWidth || !previewImage.naturalHeight || previewImage.currentSrc !== source) {
+      preview.hidden = true;
+      return;
+    }
     preview.hidden = false; preview.classList.toggle('is-seal-preview', Boolean(seal)); preview.classList.toggle('is-magnifier', !seal);
     if (previewName) { previewName.hidden = !seal; previewName.value = seal?.person || ''; }
     if (seal) { const angle = (90 + (Number(seal.rotation) || 0) - (Number(seal.wideningRotation) || 0)) * Math.PI / 180; const radius = previewCrop.offsetWidth / 2 * (1 + (Number(seal.width) || 0)); preview.style.setProperty('--seal-handle-x', `${Math.sin(angle) * radius}px`); preview.style.setProperty('--seal-handle-y', `${-Math.cos(angle) * radius}px`); }
     if (seal) { const b = lightbox.getBoundingClientRect(); const s = stage.getBoundingClientRect(); const imageX = annotations.offsetLeft + x * annotations.clientWidth; const imageY = annotations.offsetTop + y * annotations.clientHeight; const px = s.left + stage.clientWidth / 2 + (imageX - stage.clientWidth / 2) * sealView.scale + sealView.x; const py = s.top + stage.clientHeight / 2 + (imageY - stage.clientHeight / 2) * sealView.scale + sealView.y; preview.style.left = `${px - b.left}px`; preview.style.top = `${py - b.top}px`; }
-    Object.assign(previewCrop.dataset, { sealX: x, sealY: y, sealSize: size, sealWidth: seal?.width || 0, sealWideningRotation: seal?.wideningRotation || 0, sealRotation: seal?.rotation || 0 });
-    if (previewImage.src !== image.src) previewImage.src = image.src;
-    if (previewImage.naturalWidth) positionSealCrop(previewImage, previewCrop, x, y, size, Number(seal?.width) || 0, Number(seal?.wideningRotation) || 0, Number(seal?.rotation) || 0);
+    positionSealCrop(previewImage, previewCrop, x, y, size, Number(seal?.width) || 0, Number(seal?.wideningRotation) || 0, Number(seal?.rotation) || 0);
   };
+  if (previewImage) {
+    previewImage.referrerPolicy = 'no-referrer';
+    previewImage.addEventListener('load', updatePreview);
+  }
   const updateControls = () => {
     const selected = selectedIndex === null ? null : currentSeals()[selectedIndex];
     const addSeal = $('#image-lightbox-add-seal');
@@ -400,6 +412,8 @@ export function setupImageLightbox({ state, repository, rerender, markSaved = ()
   if ($('#image-lightbox-editor')) $('#image-lightbox-editor').hidden = !editable;
   const openImageLink = (link) => {
     stopCrop();
+    magnifierPoint = null;
+    magnifierDismissed = false;
     setTranscriptionMode(false);
     if (transcriptionButton) { transcriptionButton.textContent = 'Transcription'; transcriptionButton.disabled = false; }
     const path = link.dataset.documentPath; const entryIndex = Number(link.dataset.entryIndex); const imageIndex = Number(link.dataset.imageIndex); const entry = path ? state.documents.get(path)?.entries?.[entryIndex] : null;
@@ -484,8 +498,6 @@ export function setupImageLightbox({ state, repository, rerender, markSaved = ()
     try {
       if (context && !await save()) return;
       documentLinks.index = nextIndex;
-      magnifierPoint = null;
-      magnifierDismissed = false;
       openImageLink(documentLinks.links[nextIndex]);
     } finally {
       if (previousImage) previousImage.disabled = false;

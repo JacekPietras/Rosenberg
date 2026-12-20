@@ -131,7 +131,7 @@ Senant, Seinand, Senand, Sigenand, Signand, Sinand, Synant
 Siboto
 Siegfried, Seifried, Seivfridt, Seyfried, Sifrid, Sifridt, Sifrit, Syfrit
 Siegmund, Siegemund, Sigismund, Sigmund, Sigmundt
-Sinold, Senold, Senolt, Sinolt, Synnolt, Synold, Synolt
+Sinold, Senold, Senolt, Sienolt, Sinolt, Synnolt, Synold, Synolt
 Stephan, Stefan
 Steyn, Stein
 Swicker, Schweiker, Schwicker, Suiger, Swiger, Swigerus, Swigger, Swiggerus
@@ -197,7 +197,7 @@ Kunigunde, Conegundis, Cunegunda, Cunigunda, Konigunt, Kunegunde, Kunegunt, Kune
 Kunne
 Lambert, Lambertus, Lambrecht, Lampert, Lamprecht, Landebert
 Liutgard, Lucgart, Lukarde
-Magdalena
+Magdalena, Magdalen, Magdalene, Magdalenen
 Margaretha, Greta, Grete, Grethe, Margareta, Margarete, Margarethe, Margarethå, Margarita, Margeth, Margett, Margret, Margreth, Margretha
 Maria
 Mathilde, Mathildis, Matilda, Mecela, Mechthild, Mechtild, Mechtilde, Mecze, Meczela, Mette, Metz, Metze

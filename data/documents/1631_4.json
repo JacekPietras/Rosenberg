@@ -1,8 +1,12 @@
 {
   "date": "1631",
-  "label": "to review",
-  "research": "The Darmstadt archive describes a second file in the 1631–1659 Rosenbach–Isenburg dispute over Eckertshausen rent meadows, within a collection concerning Rosenbach estates at Lindheim. 1631_3.json is the first file of this case; Johann Dietrich von Rosenbach held Lindheim (1627-03-17.json), but neither abstract identifies the case party or demonstrates that the meadows are his property. No proposal pending the papers.",
-  "researchCount": 1,
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.97,
+  "research": "The Darmstadt catalogue (F 23 A, 700/33, https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=5371760) identifies the second fascicle of the same Rosenbach–Isenburg litigation over the Eckertshausen rent meadows as 1631_3.json. Both descriptions place the litigation in the Lindheim estate series and name Schlitz genannt von Görtz as the successor. The 1615 deed records Johann Dietrich’s family interest at Lindheim (1615-07-25.json), the 1659 inventory identifies the Breuberg Rosenbach holdings there (1659_2.json), and the 1699 sale and admission deeds verify the named succession (1699-03-07.json and 1699-08-25_1.json). This is sufficient at family level even though the catalogue’s abbreviated party wording does not resolve the litigant’s given name or the precise tenure of the meadows.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "HStAD, F 23 A, 700/33",

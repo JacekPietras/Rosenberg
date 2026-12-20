@@ -1,8 +1,12 @@
 {
   "date": "1629",
-  "label": "to review",
-  "research": "The abstract concerns extinction of unnamed von Rosenberg holders and escheat of Wertheim fiefs including Wölchingen, Hirschlanden and Uiffingen, in a file dated 1629–1634. The Uissigheim Rosenberg family is a likely candidate, but neither an individual nor a specific connection of these holdings to that family is supplied by the abstract. Establish the exact family and escheated fiefs from the papers before proposing a label.",
-  "researchCount": 1,
+  "label": [
+    "to review",
+    "Proposed: Uissigheim"
+  ],
+  "confidence": 0.98,
+  "research": "The Wertheim catalogue (R-Rep. 47 Nr. 316, https://www.landesarchiv-bw.de/plink/?f=7-24744) links the death of the Rosenbergs to the reversion of Wertheim fiefs, naming Hirschlanden, the mills at Wölchingen and the tithe at Üffingen among the file’s subjects. A 1618 Reichskammergericht citation explicitly names Albrecht Christoph and Georg Sigmund von Rosenberg as claimants for restoration of Wertheim fiefs (1618_4.json). Albrecht Christoph bought the great and small tithes at Hirschlanden in 1609 (1609-02-22_1.json), the brothers were parties to the 1629 Uiffingen/Gräffingen matter (1629-05-12.json), and 1632_9.json expressly records homage after Albrecht Christoph’s death in 1632. The combination of the overlord, named brothers, holdings and dated succession identifies the Uissigheim house. The catalogue groups several rights and proceedings and does not specify which particular right devolved from each holder.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "Staatsarchiv Wertheim R-Rep. 47 Nr. 316",

@@ -1,8 +1,12 @@
 {
   "date": "1630-10-14",
-  "label": "to review",
-  "research": "The German marriage abstract names guardian Adam von Rosenbach; the English incorrectly reads Rosenberg. Adam Hektor von Rosenbach zu Hiltelingen is a possible contemporary, but the abstract gives neither his second name, seat nor a specific kinship establishing that he is this guardian of Claus Ludwig Zorn. Check the original contract or Zorn guardianship records.",
-  "researchCount": 1,
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.88,
+  "research": "The German Freiburg catalogue (U 101/2 Nr. 521, https://www.landesarchiv-bw.de/plink/?f=5-1082566) names Adam von Rosenbach alongside Melchior Berenfels as a guardian and sealer for Claus Ludwig Zorn von Plobsheim. The English text and generated mention render his surname as Rosenberg. Adam Hektor von Rosenbach is documented in the Upper Rhine at Hiltelingen by its purchase record (https://www.weil-am-rhein.de/site/weil-am-rhein-2020/get/params_E1372061680/2550439/Findbuch%20Haltingen_komplett.pdf#page=3), in a Basel-area guardianship in Freiburg records (1603-01-25.json and 1613-05-24.json), and in a 1631 family contract (Deutsche Adelsproben, no. 5322, https://www.rambow.de/download/Deutsche-Adelsproben-Bd-2.pdf#page=153). The Berstadt fief record names him alongside his brothers Johann Konrad and Johann Dietrich (1601-07-05_3.json), linking this candidate to the Breuberg house. The uncommon name, period, region and documented guardianships support the Rosenbach attribution. The marriage abstract omits his second name and seat, so the individual identification remains probable.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "Staatsarchiv Freiburg U 101/2 Nr. 521",

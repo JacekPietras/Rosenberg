@@ -1,8 +1,12 @@
 {
   "date": "1631-1639",
-  "label": "to review",
-  "research": "The Sulzbach archive describes debt claims against Johann Heinrich von Kaisersberg zu Rosenberg for money lent to the Rosenberg hammer manager Johann Ölmann. The Rosenberg designation refers to an estate or place; the summary gives no person of that surname or demonstrated noble family interest. The file may contain an unstated historical connection, so no deletion proposal is supported.",
-  "researchCount": 1,
+  "label": [
+    "to review",
+    "Proposed: Doles"
+  ],
+  "confidence": 0.83,
+  "research": "The Sulzbach catalogue (Sulzbacher Akten 1148, https://www.gda.bayern.de/gvl/document/38abeb9f-7458-42d3-8e3a-c2e093e3ad71) describes two claims against Johann Heinrich von Kaisersberg for loans to Johann Ölmann, the Rosenberg hammer manager. Rosenberg is a seat designation here. Related records explicitly place Kaisersberg in the administration and lease of the Doles hammer estate, with the Doles heirs’ claims in the same dossier (1633_3.json, https://www.gda.bayern.de/gvl/document/88dd722c-7d0f-42b3-b71a-90ae5e858a47). The neighboring 1637–1638 file names Kaisersberg as respondent over an ore debt inherited from the Doles at Rosenberg (1637_6.json), and the hammer accounts preserve his lease contract (1638_7.json). The local ironworks history independently documents Doles possession of the Rosenberger Hammer (https://www.heimatforschung-regensburg.de/1700/1/787738_DTL1923.pdf#page=18). These links make the Doles estate the likely subject through the same hammer management, while the abstract leaves open whether Ölmann’s loans were obligations of the Doles estate or arose under subsequent administration.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "StAAm, Fürstentum Pfalz-Sulzbach, Regierung - Sulzbacher Akten 1148",
