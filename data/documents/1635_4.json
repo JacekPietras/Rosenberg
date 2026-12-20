@@ -1,8 +1,12 @@
 {
   "date": "1635",
-  "label": "to review",
-  "research": "The archival volume’s 1532 item explicitly names Zaisolf von Rosenberg hunting in the Crailsheim district; 1531-12-08.json names Zaisolph as Amtmann zu Crailsheim acting through his Haltenbergstetten cellarer, and 1511-02-24_1.json places Ritter Zeisolf among Friedrich von Rosenberg zu Boxberg’s kin. The same rare name, district and contemporaneity support the identification. The volume also contains later Hatzfeld hunting matters, which should not be attributed individually to Rosenbergs.",
-  "researchCount": 1,
+  "label": [
+    "to review",
+    "Proposed: Uissigheim"
+  ],
+  "confidence": 0.99,
+  "research": "The archival volume’s 1532 item explicitly names Zaisolf von Rosenberg hunting in the Crailsheim district; 1531-12-08.json names Zaisolph as Amtmann zu Crailsheim acting through his Haltenbergstetten cellarer, and 1511-02-24_1.json places Ritter Zeisolf among Friedrich von Rosenberg zu Boxberg’s kin. The same rare name, district and contemporaneity support the identification. The volume also contains later Hatzfeld hunting matters, which should not be attributed individually to Rosenbergs.\n\nSecond review. The complete public finding aid confirms that this is a mixed Rosenberg–Hatzfeld volume, and expressly names Zaisolf in the 1532 complaint by the Crailsheim gamekeeper (https://www2.landesarchiv-bw.de/ofs21/olf/druckansicht.php?id_titlaufn=1024695&bestand=19790). The 1531 notarial instrument (1531-12-08.json) gives the same name and the office of Amtmann zu Crailsheim, acting through his cellarer of Haltenbergstetten. The aid also lists the Rosenbergs’ later hunting disputes near Creglingen and their counterparties. The name, adjacent dates, exact district and Haltenbergstetten connection establish the Uissigheim component. The 1635 item concerns a seizure of hunting nets in Rosenberg by a Bavarian commissioner at Boxberg. The proposal applies to the volume as a whole based on its explicit Rosenberg material.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein Ni 10 Bd 6",

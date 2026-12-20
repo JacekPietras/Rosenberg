@@ -1,8 +1,12 @@
 {
   "date": "1636",
-  "label": "to review",
-  "research": "The Sulzbach archival abstract records seizure of a horse belonging to the miller Wilhelm Metzner von Rosenberg: Rosenberg appears to be his place of residence, not his surname. It names no Rosenberg family or estate interest. Neither the place alone nor the absence of a connection in this brief abstract establishes deletion; inspect the file for context.",
-  "researchCount": 1,
+  "label": [
+    "to review",
+    "Proposed: delete"
+  ],
+  "confidence": 0.91,
+  "research": "The Sulzbach archival abstract records seizure of a horse belonging to the miller Wilhelm Metzner von Rosenberg: Rosenberg appears to be his place of residence, not his surname. It names no Rosenberg family or estate interest. Neither the place alone nor the absence of a connection in this brief abstract establishes deletion; inspect the file for context.\n\nSecond review. The complete public catalogue positively identifies the person as Wilhelm Metzner, miller at Rosenberg, and indexes Rosenberg under places. The municipal file is explicitly confined to the taking of Metzner’s own horse (https://www.gda.bayern.de/gvl/document/1d895957-362b-4aab-90c6-65fde4613f18). Local mill history distinguishes several flour mills on the Rosenbach from the Doles iron hammer (https://www.prosuro.de/downloads/bsb-11-2021.pdf#page=4). The affirmative subject and personal-name index support a deletion proposal for an isolated personal-property incident with a locative Rosenberg reference. The analogue file was not inspected, and the catalogue does not identify Metzner’s mill.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "StAAm, Fürstentum Pfalz-Sulzbach, Regierung - Sulzbacher Akten 417",

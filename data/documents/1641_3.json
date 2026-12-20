@@ -1,8 +1,9 @@
 {
   "date": "1641",
-  "label": "to review",
-  "research": "The Frankfurt archival abstract reports only a petition about grain by Johann Dietrich von Rosenbach. The Königstein official in 1639_5.json is a possible contemporary namesake, but the petition gives no office, estate or relationship to establish identity. The petition itself or a fuller catalog description is needed.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.93,
+  "research": "The Frankfurt archival abstract reports only a petition about grain by Johann Dietrich von Rosenbach. The Königstein official in 1639_5.json is a possible contemporary namesake, but the petition gives no office, estate or relationship to establish identity. The petition itself or a fuller catalog description is needed.\n\nReassessment. The live Arcinsys entry identifies the petition as Frankfurt council supplications, folios 68–69, and indexes the petitioner as Johann Dietrich von Rosenbach. 1639_5.json documents this full name in business with the Frankfurt council as Oberamtmann at Königstein. Germania Sacra records Johann Dietrich (1581–1656) as Mainz councillor, Königstein and Amöneburg Oberamtmann, and Friedberg Burgmann (https://personendatenbank.germania-sacra.de/index/gsn/068-01183-001). The Austrian State Archives document the same official's 1640s litigation with a commission redirected to Frankfurt (https://www.archivinformationssystem.at/detail.aspx?ID=5206327), and 1408_6.json documents Johann Dietrich in the Staden ganerbschaft. The full name and repeated contemporary Frankfurt dealings support the Breuberg/Wetterau Rosenbach attribution. The petition description leaves his office and the origin of the grain unspecified.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "ISG FFM, H.02.14, 1641-II (in)",

@@ -1,8 +1,12 @@
 {
   "date": "1632",
-  "label": "to review",
-  "research": "The Wertheim archival abstract gives only the 1632 escheat and determination of Rosenberg fiefs, without identifying their lord, location or feudal overlord. 1609_5.json is a Wertheim file on the Uissigheim Rosenberg family’s Buch and Schüpf fiefs and their escheat, but this abstract does not establish that it concerns those same fiefs. The booklet or a fuller inventory description is needed.",
-  "researchCount": 1,
+  "label": [
+    "to review",
+    "Proposed: Uissigheim"
+  ],
+  "confidence": 0.95,
+  "research": "The Wertheim archival abstract gives only the 1632 escheat and determination of Rosenberg fiefs, without identifying their lord, location or feudal overlord. 1609_5.json is a Wertheim file on the Uissigheim Rosenberg family’s Buch and Schüpf fiefs and their escheat, but this abstract does not establish that it concerns those same fiefs. The booklet or a fuller inventory description is needed.\n\nSecond review. The full finding aid identifies the feudal overlord: F-Rep. 87 places this booklet in subsection 2.7, Rosenbergische Lehen, among the active fiefs of the combined Löwenstein-Wertheim house (https://www2.landesarchiv-bw.de/ofs21/olf/druckansicht.php?id_titlaufn=10655524&bestand=53552). The same subsection files 1609_5.json, which explicitly names Schüpfergrund and Buch am Ahorn. The death and Wertheim reversion dossier (1629_2.json) names Hirschlanden and Wölchingen, and 1618_4.json names Albrecht Christoph and Georg Sigmund as claimants to Wertheim fiefs. Helmut Neumaier documents the reversion of the Bauland lords’ fiefs in 1632 (https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/13009/file/BLB_Neumaier_Bauland.pdf#page=11). This identifies the Uissigheim house through the particular overlord and reversion event. The booklet’s property list remains unverified.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "Staatsarchiv Wertheim F-Rep. 87 Nr. 103",

@@ -1,8 +1,12 @@
 {
   "date": "1637",
-  "label": "to review",
-  "research": "The German archival abstract identifies von Rosenbach fiefs at Bleichenbach, Stockheim and Heßelmühle, but names no holder, relationship or documented connection to the Breuberg Rosenbach line. 1547-06-05.json names Konrad von Rosenbach of Lindheim at Stockheim, but a shared place is not enough to establish that these are the same family’s fiefs. The detailed feudal record is needed for attribution.",
-  "researchCount": 1,
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.92,
+  "research": "The German archival abstract identifies von Rosenbach fiefs at Bleichenbach, Stockheim and Heßelmühle, but names no holder, relationship or documented connection to the Breuberg Rosenbach line. 1547-06-05.json names Konrad von Rosenbach of Lindheim at Stockheim, but a shared place is not enough to establish that these are the same family’s fiefs. The detailed feudal record is needed for attribution.\n\nSecond review. The full Hessian finding aid identifies this as a family-arranged Palatine fief record (https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=1431636). The former Bleichenbach holders provide a link beyond Stockheim: 1468-07-31.json calls Wipracht von Rosenbach and the two von Bleichenbach men brothers, while 1433-07-12.json documents Wyprecht’s earlier purchase at Bleichenbach and 1445_10.json anchors a Wiprecht and Conrad to the ancestral Rosenbach farm in Breuberg. 1547-06-05.json adds a Stockheim transaction by Konrad of Lindheim. Hessian geological mapping locates the Hesselmühle in the Nidder valley by Glauburg-Stockheim (https://www.hlnug.de/fileadmin/shop/publikationen/geologie/geologische_abhandlungen/Geol.%20Abh.%20Hessen%20Band%2084%20Das%20Rotliegende%20zwischen%20Taunus%20und%20Spessart.pdf#page=88). The documented ties to the previous holding family and to both localities favor the Breuberg–Lindheim house. The fief’s exact transmission and 1637 holder remain unverified.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "HStAD, A 13, 515",

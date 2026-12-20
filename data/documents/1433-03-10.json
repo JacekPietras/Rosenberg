@@ -1,18 +1,16 @@
 {
   "date": "1433-03-10",
-  "label": [
-    "to review",
-    "Proposed: Rosenbach"
-  ],
-  "confidence": 0.83,
+  "label": "to review",
   "research": "The German archival abstract explicitly names the sealer Bernhard von Rosenbach, whereas the English entry calls him Bernhard von Rosenberg. The source copy requires checking to resolve the naming discrepancy. The estate at Eisenbach and Wertheim context are compatible with the Breuberg Rosenbach family, but the place and surname alone do not establish Bernhard’s membership or exclude another Rosenbach line.\n\nThe original is catalogued as a paper Ausfertigung. The detailed catalogue confirms the reading Bernhard von Rosenbach (https://www2.landesarchiv-bw.de/ofs21/olf/druckansicht.php?id_titlaufn=8503724&bestand=53159). The separately issued acknowledgment by Ulrich Durste for the same farm and date identifies the co-sealer more fully as Junker Hans Bache von Neustadt the Younger (R-US 1433 März 10, https://www.landesarchiv-bw.de/plink/?f=7-234801); the duplicate also names Hans Bache von Neustadt (https://www.landesarchiv-bw.de/plink/?f=7-234799). The Bache held the Neustädter Hof beside Eisenbach from Wertheim, and Hans later served as a Wertheim Burgmann at Breuberg (https://burglandschaft.de/burg-land-schaft/bacheburg/historisches/). Henne von Rosenbach already sealed a comparable Wertheim acknowledgment near Neustadt in 1432 (1432-01-15_1.json). The catalogue’s explicit surname and the named co-sealer in the same transaction support the Breuberg Rosenbach family. Bernhard’s exact position in the family and the seal reading remain unverified.",
   "researchCount": 2,
+  "transcribed": true,
   "entries": [
     {
       "source": "Staatsarchiv Wertheim R-US 1433 März 10b",
       "url": "https://www.landesarchiv-bw.de/plink/?f=7-234798",
-      "german": "Heinrich Decker und Ulrich Rütze zu Eisenbach (Ysenbach) bekennen, dass der Hof daselbst, welchen Ulrich Durste inne hat, der Herrschaft von Wertheim gült- und zinspflichtig sei.\n\nLaufzeit: 1433 März 10 (\"Datum anno domini MCCCCXXXIII feria tercia post dominicam Renniscere\")\n\nSiegelbeschreibung: 2 Siegel, aufgedrückt\n\nVermerke: Auf der Rückseite: \"Ein Kuntschaft uber den hopf von Isenbach\"\n\nSiegler: Hans Bache des Jüngern; Bernhard von Rosenbach",
-      "english": "Heinrich Decker and Ulrich Rütze of Eisenbach swear that the farm there, held by Ulrich Durste, owes dues and rent to the lordship of Wertheim.\n\nDate: 10 March 1433 (‘Given in the year of the Lord 1433, Tuesday after Reminiscere Sunday’).\n\nSeal description: Two seals, impressed.\n\nEndorsements: On the reverse: ‘A testimony concerning the farm at Eisenbach.’\n\nSealers: Hans Bache the Younger; Bernhard von Rosenberg.",
+      "summary": "Heinrich Decker und Ulrich Rütze zu Eisenbach (Ysenbach) bekennen, dass der Hof daselbst, welchen Ulrich Durste inne hat, der Herrschaft von Wertheim gült- und zinspflichtig sei.\n\nLaufzeit: 1433 März 10 (\"Datum anno domini MCCCCXXXIII feria tercia post dominicam Renniscere\")\n\nSiegelbeschreibung: 2 Siegel, aufgedrückt\n\nVermerke: Auf der Rückseite: \"Ein Kuntschaft uber den hopf von Isenbach\"\n\nSiegler: Hans Bache des Jüngern; Bernhard von Rosenbach",
+      "german": "Wir diesze hernachgeschrebin mit namen Heintz Decker vnd Vlrich Ruͦte bede zu Ysenbach\ngesessen bekennen offenlich in diesem offen brieff vor aller menclich daz vns wyssende\nvnd kunt ist daz zu eyner zijt an eyme voln gerichte zu Ysenbach uff den eyt besale [?]\neyner genant Cuntze Hoffman eyn alt gebure zu Ysenbach wye daz der hoff den\nVlrich Durste zu der zijt ynne hette zinszt vnd gulte der herschafft von Wer-\nthein vnd were auch eyn neben teil des hoffs den Junckher Heinrich Rups [?] ynne hette\nder auch der egenanten herschafft zinszt vnd gulte da by auch der egenanten herschaffte\namptlude von Bruberg waren daz vns daz also wyssende vnd kunt sy daz\nnemen wir uff den eyt den wir alsz balde liplich zu den heiligen vnd vnbe-\ntwungen dar vmb gethan haben vnd by solch besaginge vnd eyden diese hernach\ngeschrebin gewest sint mit name die vesten Hans Bache der Junge vnd Bernhart\nvon Rosenbach vnser lieben Junckhern die wir auch gebeten haben daz sie\nvns als obgeschriben sachen besagen sollen vnd auch ir iglich sin eygen Ingesigel\nvnden an diesen brieff drucke daz wir die obgenanten Hans vnd Bernhart\nbekennen daz wir bij solcher kontschafft eyden vnd besagunge alse gewest\nsin vnd haben zu vrkunde vmb bete willen der obgenanten Heintze vnd Vlrichs\nvnser iglich sin eygen Ingesigel vnden uff diesen brieff gedruckt vnd diesze\nschrifft doch vns on schaden Datum anno domini M cccc xxxiii feria tercia post\ndominicam Reminiscere",
+      "english": "We, the undersigned, by name Heinrich Decker and Ulrich Rüte, both resident at Eisenbach, publicly acknowledge in this open letter before everyone that it is known and evident to us that at one time, at a full court at Eisenbach, Kunz Hoffman, an old farmer at Eisenbach, [testified?] on oath how the farm which Ulrich Durste then held owed Zins and Gült to the Herrschaft von Wertheim, and that there was also a secondary part of the farm, which Junker Heinrich Rups [?] held, who likewise owed Zins and Gült to the aforementioned Herrschaft, and that officials of the aforementioned Herrschaft from Breuberg were also present. That this is thus known and evident to us, we affirm upon the oath which we swore for it at once, in person, to the saints and without coercion. At such testimony and oaths the following were present, by name the Veste Hans Bache der Junge and Bernhard von Rosenbach, our dear Junker, whom we have also asked to give testimony for us in the matters written above, and each to press his own seal below on this letter.\n\nWe, the aforementioned Hans and Bernhard, acknowledge that we were present at such testimony, oaths and declaration, and in witness and at the request of the aforementioned Heinrich and Ulrich each of us has pressed his own seal below on this letter, and this document, however, [is] without harm to us. Given in the year of the Lord 1433, on Tuesday after the Sunday Reminiscere.",
       "img": [
         {
           "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=2561&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000002561%2Ftitlaufn_0000234798%2F07_0000234798_0001_7-234798-1.jpg",
@@ -32,10 +30,91 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Bernhard von Rosenberg"
+      "person": "Heinrich Decker",
+      "type": "generic",
+      "content": "was resident at Eisenbach."
     },
+    {
+      "person": "Ulrich Rüte",
+      "type": "generic",
+      "content": "was resident at Eisenbach."
+    },
+    {
+      "person": "Heinrich Decker",
+      "type": "generic",
+      "content": "issued an open letter, together with Ulrich Rüte, recording Kunz Hoffman's testimony about the farm held by Ulrich Durste."
+    },
+    {
+      "person": "Ulrich Rüte",
+      "type": "generic",
+      "content": "issued an open letter, together with Heinrich Decker, recording Kunz Hoffman's testimony about the farm held by Ulrich Durste."
+    },
+    {
+      "person": "Kunz Hoffman",
+      "type": "generic",
+      "content": "was an old farmer at Eisenbach."
+    },
+    {
+      "person": "Kunz Hoffman",
+      "type": "generic",
+      "content": "testified on oath at a full court at Eisenbach that the farm held by Ulrich Durste owed Zins and Gült to the Herrschaft von Wertheim."
+    },
+    {
+      "person": "Ulrich Durste",
+      "type": "generic",
+      "content": "held a farm that owed Zins and Gült to the Herrschaft von Wertheim."
+    },
+    {
+      "person": "Heinrich Rups",
+      "personTitle": [
+        "Junker"
+      ],
+      "type": "generic",
+      "content": "held a secondary part of the farm and also owed Zins and Gült to the Herrschaft von Wertheim."
+    },
+    {
+      "subject": "Officials of the Herrschaft von Wertheim from Breuberg",
+      "type": "generic",
+      "content": "were also present at Kunz Hoffman's testimony."
+    },
+    {
+      "person": "Hans Bache",
+      "personTitle": [
+        "Junker",
+        "der Junge"
+      ],
+      "type": "generic",
+      "content": "was present at Kunz Hoffman's testimony and the oaths sworn on it."
+    },
+    {
+      "person": "Hans Bache",
+      "personTitle": [
+        "Junker",
+        "der Junge"
+      ],
+      "type": "generic",
+      "content": "sealed the letter at the request of Heinrich Decker and Ulrich Rüte."
+    },
+    {
+      "person": "Bernhard von Rosenberg",
+      "personTitle": [
+        "Junker"
+      ],
+      "type": "generic",
+      "content": "was present at Kunz Hoffman's testimony and the oaths sworn on it."
+    },
+    {
+      "person": "Bernhard von Rosenberg",
+      "personTitle": [
+        "Junker"
+      ],
+      "type": "generic",
+      "content": "sealed the letter at the request of Heinrich Decker and Ulrich Rüte."
+    }
+  ],
+  "mention": [
     {
       "place": "wertheim-stiftskirche"
     }
