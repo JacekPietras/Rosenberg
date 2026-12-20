@@ -16,7 +16,7 @@ Bartholomäus, Barthel, Barthelme, Barthelmä, Bartholomaeus, Bartholomä, Barth
 Batt
 Benesch, Benessius, Beneš, Benisch, Benysch, Benyschzs
 Bernger, Berngern
-Bernhard, Bernhald
+Bernhard, Bernhald, Bernhart
 Berthold, Bertholt, Bertold, Bertolt, Betzmann
 Bolko
 Boppe, Bopp, Boppo, Poppo
