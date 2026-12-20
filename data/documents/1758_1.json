@@ -1,7 +1,8 @@
 {
   "date": "1758",
-  "label": "to review",
-  "research": "The brief HStAM abstract names von Rosenbach complainants and a district gamekeeper Dauber at Schwarzbach, but provides no given names, property or kinship. The Schackau and Thundorf Rosenbach family is a possibility, but neither this place name nor surname alone establishes the identification; the file or a fuller catalog description is needed.",
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.98,
+  "research": "The complete Arcinsys catalogue hierarchy files the complaint against the gamekeeper Dauber under von Rosenbach as heirs of the von Eberstein family (https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=734115). This matches 1708-01-20.json, which explicitly identifies the Eberstein heirs as the former holders and von Rosenbach as the current holders of Schackau and Eckweisbach. The related 1754 boundary file 1754_1.json names the barons von Rosenbach zu Schackau and a Schwarzbach resident, and the 1758 investiture 1758-04-06_1.json names the brothers Johann Philipp and Adalbert Friedrich as holders. This identifies the Schackau–Thundorf family as complainants. The exact individuals making the complaint and its grounds remain unstated.",
   "researchCount": 2,
   "entries": [
     {

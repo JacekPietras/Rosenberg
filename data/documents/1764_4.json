@@ -1,8 +1,9 @@
 {
   "date": "1764",
-  "label": "to review",
-  "research": "The Crailsheim family archive abstract concerns a debt for two pigs between Johann Jakob Wünnerlein of Rosenberg and Georg Rögner of Trautskirchen. Wünnerlein is the surname and Rosenberg is a place; no Rosenberg family member or right is identified. The brief abstract does not establish whether the underlying file involves a historical family right or kin; inspect the full record before proposing deletion.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: delete"],
+  "confidence": 0.88,
+  "research": "The Crailsheim family archive abstract concerns a debt for two pigs between Johann Jakob Wünnerlein of Rosenberg and Georg Rögner of Trautskirchen. Wünnerlein is the surname and Rosenberg is a place; no Rosenberg family member or right is identified. The brief abstract does not establish whether the underlying file involves a historical family right or kin; inspect the full record before proposing deletion.\n\nSecond review. The full Nürnberg catalogue places this analog file, registry reference II 7.3.51, among civil debt cases (https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++a98383c8-c5bc-4107-a86b-a2831f8bbc52). 1777_3.json names a Johann Jakob Wünnerlein ‘zu Rosenberg’ as the local innkeeper in the same manor’s papers, a likely match that supports the locative reading. Rügland’s historic account confirms Crailsheim’s lordship there (https://www.ruegland.de/Gemeinde-Ruegland/Ortsteile/Rosenberg.html). The 1764 catalogue positively identifies the two private parties and the specific sale debt. Unlike the later garnishment and extradition case, its stated subject concerns the purchase price owed by Rögner and identifies no manorial claim.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "StAN, Adelsarchiv Crailsheim, Familienkonsulentie und Herrschaft Rügland, Neues Archiv 5493",

@@ -1,8 +1,9 @@
 {
   "date": "1761",
-  "label": "to review",
-  "research": "The Wertheim archive abstract names Margarethe Gebert of Rosenberg petitioning for relief from death dues. Gebert is her surname and Rosenberg is a place, not a named Rosenberg family member; the petition gives no evidence that the dues concerned family rights. The brief abstract does not establish whether the underlying file involves a historical family right or kin; inspect the full record before proposing deletion.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: delete"],
+  "confidence": 0.86,
+  "research": "The Wertheim archive abstract names Margarethe Gebert of Rosenberg petitioning for relief from death dues. Gebert is her surname and Rosenberg is a place, not a named Rosenberg family member; the petition gives no evidence that the dues concerned family rights. The brief abstract does not establish whether the underlying file involves a historical family right or kin; inspect the full record before proposing deletion.\n\nSecond review. The full Wertheim finding aid files Gebert’s petition under Handlohn, Besthaupt und Nachsteuer for Amt Rosenberg, immediately alongside another 1761 petition for remission of a death payment and the village mill’s dues (https://www.landesarchiv-bw.de/plink/?f=7-144716). LEO-BW traces the sale of the lordship from Hatzfeld to Löwenstein-Wertheim-Rochefort in 1730 (https://www.leo-bw.de/en/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/6163/Rosenberg%2B-%2BAltgemeinde~Teilort). The series reaches back to 1611, but the specified action here is an individual application for remission under the successor administration. The catalogue does not identify the holding or the original instrument creating the dues.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "Staatsarchiv Wertheim R-Rep. 33f Nr. 27",

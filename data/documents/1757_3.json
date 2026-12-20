@@ -1,8 +1,9 @@
 {
   "date": "1757",
-  "label": "to review",
-  "research": "The archival abstract describes a petition by Thundorf’s Protestant pastor Valentin Anton Schirmer for a recommendation to the Mainstockheim parish; it does not identify a Rosenbach participant or patronage right in the petition. The Rosenbach family owned Thundorf at the time, https://www.thundorf.de/tourismus/geschichte/21814.Geschichte.html, but location alone does not establish that this individual application documents its affairs. A fuller file may resolve the connection.",
-  "researchCount": 2,
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.92,
+  "research": "The detailed archive record supplies evidence absent from the title: it gives Thundorf, Rittergut (Adelsarchiv v. Rosenbach) as the provenance and the original registry reference Lad. 7tima Lit. G Nro. 71 (https://www.gda.bayern.de/gvl/document/caaa86bd-efbc-4354-a98d-174a46ef6542). The family’s patronage of the Protestant Thundorf–Theinfeld parish is explicit in the appointment file 1695_3.json. The 1831 Thundorf parish history, chapter IX, names Valentin Anton Schirmer as pastor from 1746 and places his successor Johann Michael Schirmer in 1757 (https://www.bavarikon.de/object/bav:IFL-PFR-00000BAV80070729?p=64&lang=de). Filing in the patron’s own registry, at the end of the incumbent’s tenure, supports treating the recommendation petition as business of the Rosenbach patronage. Compare the 1754 dismissal file 1754_2.json, which uses Johann Valentin. The petition’s addressee, the patron’s response and Schirmer’s eventual destination remain unverified.",
+  "researchCount": 3,
   "entries": [
     {
       "source": "StAWü, Geistliche Sachen 1021",

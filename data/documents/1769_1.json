@@ -1,8 +1,9 @@
 {
   "date": "1769",
-  "label": "to review",
-  "research": "The archival abstract describes admission of the Jew Moses Lewi von Rosenberg. The phrase may identify his origin in a place called Rosenberg rather than a hereditary Rosenberg surname; it provides no family or identity link and does not establish a family connection or its absence. Searches did not identify this individual. Leave unresolved.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: delete"],
+  "confidence": 0.92,
+  "research": "The archival abstract describes admission of the Jew Moses Lewi von Rosenberg. The phrase may identify his origin in a place called Rosenberg rather than a hereditary Rosenberg surname; it provides no family or identity link and does not establish a family connection or its absence. Searches did not identify this individual. Leave unresolved.\n\nSecond review. The full Wertheim finding aid places the admission in Judensachen, Amt Rosenberg. In the same series, the 1761 grant of protection names ‘Mauses Lewi zu Rosenberg’ (R-Rep. 41d no. 8, https://www.landesarchiv-bw.de/plink/?f=7-23071). The unusual matching name, same district and parallel protection subject make this a likely identification and give affirmative evidence that Rosenberg was the locality. The two file titles alone do not prove the man’s identity or explain the later admission. The Landesarchiv’s local history documents the eighteenth-century Jewish community and the Löwenstein-Wertheim acquisition in 1730 (https://www.leo-bw.de/en/themenmodul/juedisches-leben-im-suedwesten/orte/baden/rosenberg). The 1769 record concerns local protection or admission of Moses Lewi under the successor administration.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "Staatsarchiv Wertheim R-Rep. 41d Nr. 14",

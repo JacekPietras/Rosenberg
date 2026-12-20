@@ -1,8 +1,9 @@
 {
   "date": "1756-1775",
-  "label": "to review",
-  "research": "The archival abstract lists individual disciplinary and criminal matters in the Crailsheim jurisdiction around Rügland and Rosenberg; Rosenberg is a place, not a named family member. The Vestenberg family sold Rügland and Rosenberg in 1584 (data/books/ai_2026.json), well before these 1756–1775 cases. The abstract does not establish a family connection or its absence throughout the underlying records, so classification and deletion remain unresolved.",
-  "researchCount": 2,
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.79,
+  "research": "The Nürnberg catalogue lists Rügland cases 39–49 in Altes Archiv 30. Case 42 records the rebuilding of the Fraischsäule beside the lordship’s garden in 1774–1775 in cooperation with the Flachslanden office. The boundary marker concerns a specific jurisdiction of the Crailsheim estate. Sarah Hadry’s study traces the 1584 transfer of Rügland and Rosenberg with their village jurisdiction from Vestenberg to Crailsheim (https://www.academia.edu/44002212/). The municipality identifies the Rügland succession through Hannibal Friedrich and Wilhelm Friedrich Gottfried and documents Albrecht Ernst Friedrich commissioning building estimates at the castle in 1761 (https://www.ruegland.de/Gemeinde-Ruegland/Geschichte-Sehenswuerdigkeiten/Wasserschloss-Ruegland.html). The Reichskammergericht inventory, no. 2080, identifies Albrecht, Julius Wilhelm and their siblings as children of Wilhelm Gottfried zu Rügland and grandchildren of Elisabeth Sidonia von der Beck, wife of Hannibal Friedrich (https://www.gda.bayern.de/mam/typo3/user_upload/PDFs_fuer_Publikationen/Archivinventare/50-06-c-rkg-inventar_online-druckfassung.pdf#page=202). Altes Archiv 285, in 1694_2.json, identifies her mother as Maria Juliana, née von Rosenbach. This supports a Rosenbach connection through the Crailsheim estate holders’ maternal descent and the specific administration of a lordship right. The abstract does not identify which Crailsheim principal took part in the boundary work, and the associated private complaints are not independently attributable.",
+  "researchCount": 3,
   "entries": [
     {
       "source": "StAN, Adelsarchiv Crailsheim, Familienkonsulentie und Herrschaft Rügland, Altes Archiv 30",
