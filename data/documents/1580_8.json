@@ -1,18 +1,13 @@
 {
   "date": "1580",
-  "label": [
-    "to review",
-    "Proposed: Rosenbach"
-  ],
-  "confidence": 0.95,
+  "label": "Rosenbach",
   "research": "The Westphalian archive notes a 1580 lime request from an unnamed von Rosenbach, commander of the Johanniter house at Borken. A Westphalian charter identifies Philippus von Rosenbach as commander of Borken, Arnhem and Nijmegen in 1583 (https://www.lwl.org/westfaelische-geschichte/portal/Internet/urkunden_datenbank/suche/saveform.php?best_id=&regestenart=Text_Digitalisat&suchbereich=regesten&sucheNeu=J&suchfeld=1583&suchspalten=quel_datumjahr%2Cquel_datum%2Cquel_titel&urlFeldauswahlSuchePerson=&urlSuchtextFunktion=&urlSuchtextPerson=). 1560-11-27.json names a Philipp von Rosenbach as Johanniter commander at Rottweil, but shared name and Order service do not establish that the different officeholders are the same person or belong to one family. Additional Order or biographical evidence is needed.\n\nReassessment. The Westphalian records 1579_7.json, 1579_8.json and 1582_8.json bracket the request and explicitly name Philipp von Rosenbach as commander of Borken alongside Arnhem and Nijmegen. Humbracht’s 1707 pedigree, table 67, places Philipp in the Breuberg Rosenbach family alongside Grand Prior Wiprecht and expressly identifies Philipp as the St John commander of Arnhem and Nijmegen (https://api.digitale-sammlungen.de/iiif/image/v2/bsb10328166_00172/full/1400,/0/default.jpg). The 1582 charter identifies Conrad Kremer as Philipp’s predecessor. The exact Borken office and the chronology identify the unnamed petitioner with high confidence. The later pedigree supplies the family attribution without depending on the identification of the Rottweil commander.",
-  "researchCount": 2,
   "entries": [
     {
       "source": "Abteilung Westfalen, U 132, Nr. 37395",
       "url": "https://www.archive.nrw.de/archivsuche?link=VERZEICHUNGSEINHEIT-Vz_14b04685-6840-400b-b608-50c87d6b6835",
       "german": "Markengenossen der Marbecker (Markoper) Mark ./. von Heiden zu Engelrading bzw. Hagenbeck wegen der Markenberechtigung (zum Prozeß vor dem Weltlichen Hofgericht), 1580 von Rosenbach, Komtur der Johanniter-Kommende zu Borken: Bitte um Kalk, 1580",
-      "english": "Members of the Marbeck (Markoper) commons versus von Heiden zu Engelrading or Hagenbeck concerning rights in the commons (for proceedings before the Secular Court). In 1580, von Rosenbach, Komtur of the Hospitaller commandery at Borken: request for lime, 1580."
+      "english": "Members of the Marbeck (Markoper) commons versus von Heiden zu Engelrading or Hagenbeck concerning rights in the commons (for proceedings before the Secular Court). In 1580, Philipp von Rosenbach, Komtur of the Hospitaller commandery at Borken: request for lime, 1580."
     }
   ],
   "mention": [

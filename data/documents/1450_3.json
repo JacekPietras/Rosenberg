@@ -1,18 +1,19 @@
 {
   "date": "1450",
-  "label": [
-    "to review",
-    "Proposed: Rosenbach"
-  ],
-  "confidence": 0.9,
+  "label": "to review",
   "research": "The short catalogue listing omits a detail present in the full item view for Staatsarchiv Wertheim G-Rep. 24 Nr. 188. Its author field expressly credits Meisterin Magdalena von Rosenbach for 1454/1455 among the authors of these accounts, and its subject index also identifies her as mistress of Höchst (https://www2.landesarchiv-bw.de/ofs21/olf/druckansicht.php?id_titlaufn=8418544&bestand=52713). The same office and surname occur in the 1453 charter (1453-09-23_1.json) and the 1455 Neustadt confraternity foundation (1455-04-10_2.json, https://www.landesarchiv-bw.de/plink/?f=7-167390). LAGIS documents earlier dealings between the local Rosenbach family and this convent at Breitenbrunn (https://www.lagis-hessen.de/de/subjects/idrec/sn/ol/id/14036). Attribution is based on Magdalena’s catalogued authorship of part of the item. The ledger leaves were unavailable online, and the sources do not establish her filiation or the contents of individual entries.",
   "researchCount": 3,
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 24 Nr. 188",
       "url": "https://www.landesarchiv-bw.de/plink/?f=7-8334",
-      "german": "Rechnungen des Klosters Höchst\n\nLaufzeit: 1450-1473",
-      "english": "Accounts of Höchst Monastery.\n\nDate range: 1450–1473."
+      "german": "Rechnungen des Klosters Höchst\n\nVerfasser  u.a. Meisterin Magdalena von Rosenbach (1454/1455)",
+      "english": "Accounts of Höchst Monastery.\nWriter:  u.a. Meisterin Magdalena von Rosenbach (1454/1455)"
+    }
+  ],
+  "mention": [
+    {
+      "person": "Magdalena von Rosenberg"
     }
   ]
 }

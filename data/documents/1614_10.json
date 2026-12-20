@@ -1,7 +1,8 @@
 {
   "date": "1614-1678",
-  "label": "to review",
-  "research": "The 1614 register concerns Schaumberg fief revenues at Schonungen and identifies the Thundorf burgraviate. The abstract names no Rosenbach, and later Rosenbach ownership of Thundorf does not itself establish that this register concerns the family. Individual entries or evidence of earlier relevant rights should be checked.",
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.87,
+  "research": "The register was renewed for the Schaumberg co-holders of Thundorf in 1614 and records their annual fief revenues at Schonungen. The Bavarian Reichskammergericht inventory identifies Schaumberg rents and tithes at Schonungen in 1671 as revenues in a case concerning those Thundorf co-holders (https://www.gda.bayern.de/fileadmin/user_upload/PDFs_fuer_Publikationen/Archivinventare/50-10-G-RKG-Inventar_Online-Druckfassung.pdf#page=76). In 1676 the Schaumbergs sold the burgraviate and all its appurtenant income and rights to the Rosenbach family (1676-05-29.json, https://www.gda.bayern.de/gvl/document/f05042f6-24d4-4523-8975-c5bcee464458). A file on Rosenbach fiefs at Schonungen preserves a copy of the 1676 fief letter (1676_6.json); the Rosenbach register renewed in 1758 expressly records the Thundorf house’s revenues and rights in Schonungen and Mainberg (1758_3.json). This sequence supports attribution as evidence for the revenue rights the Rosenbachs acquired within the archival date span. The earlier account was made for Schaumberg and item-level continuity remains unverified.",
   "researchCount": 2,
   "entries": [
     {

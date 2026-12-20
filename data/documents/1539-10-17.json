@@ -1,18 +1,13 @@
 {
   "date": "1539-10-17",
-  "label": [
-    "to review",
-    "Proposed: Rosenbach"
-  ],
-  "confidence": 0.95,
+  "label": "Rosenbach",
   "research": "The German archival regest and provenance both say Rosenbach. The English translation and mention instead say Rosenberg. A 1509 charter of the same Darmstadt collection and Rosenbach provenance grants another castle fief on behalf of the minor Konrad von Rosenbach, son of the late Wiprecht (1509-10-22.json). The Mainz archive records a 1699 renewal for members of the Breuberg-Franconian Rosenbach family of a castle fief with the same exact payment, 16 gulden 8 Turnosen, from the Orb treasury (https://faust.mainz.de/hzeig.FAU?dm=1&ind=3&sid=592751D71&zeig=Mainz+%3CMartinsburg%3E). This combination strongly supports Rosenbach over Uissigheim, although the intervening succession and identification of the 1539 grantee with Wiprecht's son remain unproved.",
-  "researchCount": 1,
   "entries": [
     {
       "source": "HStAD, B 8, 8/37",
       "url": "https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=3310707",
-      "german": "Grafen Wilhelm v. Nassau und Reinhard v. Solms als Vormünder der Kinder des verstorbenen Grafen Philipp v. Hanau-Münzenberg, als Pfandherren zu Orb: Verleihung eines Burglehens von 16 Gulden 8 Turnos aus der Kellerei zu Orb an Konrad v. Rosenbach\n\nFormalbeschreibung: Ausf., Perg., anh. Sg. besch.\n\nSiegler: Aussteller (Vormundschaftssiegel)\n\n(Vor-) Provenienzen: v. Rosenbach",
-      "english": "Counts Wilhelm von Nassau and Reinhard von Solms, guardians of the children of the late Count Philipp von Hanau-Münzenberg and pledge lords at Orb: grant of a castle fief of 16 guilders 8 Turnos from the Orb treasury to Konrad von Rosenberg\n\nFormal description: original, parchment, attached seal damaged\n\nSealers: issuer (guardianship seal)\n\nEarlier provenance: von Rosenbach"
+      "german": "Grafen Wilhelm v. Nassau und Reinhard v. Solms als Vormünder der Kinder des verstorbenen Grafen Philipp v. Hanau-Münzenberg, als Pfandherren zu Orb: Verleihung eines Burglehens von 16 Gulden 8 Turnos aus der Kellerei zu Orb an Konrad v. Rosenbach\n\nFormalbeschreibung: Ausf., Perg., anh. Sg. besch.\n\nSiegler: Aussteller (Vormundschaftssiegel)",
+      "english": "Counts Wilhelm von Nassau and Reinhard von Solms, guardians of the children of the late Count Philipp von Hanau-Münzenberg and pledge lords at Orb: grant of a castle fief of 16 guilders 8 Turnos from the Orb treasury to Konrad von Rosenbach\n\nFormal description: original, parchment, attached seal damaged\n\nSealers: issuer (guardianship seal)"
     }
   ],
   "mention": [

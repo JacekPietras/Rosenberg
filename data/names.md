@@ -92,7 +92,7 @@ Kilian
 Konrad, Chonradus, Chunrad, Chunrado, Chunradus, Chunrat, Chuonrad, Chuonradus, Chuonrat, Chvnradus, Connrad, Connrat, Conrad, Conrade, Conradi, Conrado, Conrads, Conradt, Conradts, Conradus, Conrat, Conrath, Conratten, Cunrad, Cunraden, Cunradi, Cunradt, Cunradus, Cunrat, Cunrath, Cunreth, Cuonradus, Cvnrad
 Kraft, Craffto, Craft, Crafto, Krafto, Krapfto
 Kuno, Cone, Cono, Cune, Cuno, Cuone, Kono, Kuon, Kuone
-Kunz, Chunt, Chuntz, Chuntze, Chunz, Concz, Concze, Conntz, Conntzen, Contz, Contze, Conz, Conze, Cuncz, Cuncze, Cunntz, Cunt, Cuntcz, Cuntz, Cuntze, Cuntzen, Cunz, Cuoncz, Cutze, Guntz, Koncze, Kontz, Konz, Konze, Kuncz, Kuncze, Kunczen, Kuntz, Kuntze, Kunze // are shortened versions of Konrad, but not used as it\! [1401 March 5]
+Kunz, Chunt, Chuntz, Chuntze, Chunz, Concz, Concze, Conntz, Conntzen, Contz, Contze, Contzen, Conz, Conze, Cuncz, Cuncze, Cunntz, Cunt, Cuntcz, Cuntz, Cuntze, Cuntzen, Cunz, Cuoncz, Cutze, Guntz, Koncze, Kontz, Konz, Konze, Kuncz, Kuncze, Kunczen, Kuntz, Kuntze, Kunze // are shortened versions of Konrad, but not used as it\! [1401 March 5]
 Kurt
 Leonhard, Lenhard, Lenhart, Leonardus, Leonhardus, Leonhart, Lienhard, Lienhart, Linhard, Linhart
 Leopold, Leupold, Leupolt, Lupold, Luppold, Luppolt
@@ -152,7 +152,7 @@ Wernher, Werner
 Wernlein, Wirdlin
 Wigand, Weigand, Weygand, Wiegand, Wiegant, Wigandus, Wigant, Wigantus, Wygand, Wygant
 Wilhelm, Vilém, Wilhem
-Wiprecht, Weipert, Weippert, Weiprecht, Welprecht, Weyprecht, Wibrecht, Wipert, Wipprecht, Wynprecht, Wyprecht
+Wiprecht, Weipert, Weippert, Weiprecht, Welprecht, Weyprecht, Wibrecht, Wipert, Wippracht, Wipprecht, Wynprecht, Wypracht, Wyprecht
 Wirich, Weirich, Weyreich, Weyrich
 Wok, Bocho, Vok, Witiko, Wocco, Wocho, Wockh, Wocko, Wokh, Woko
 Wolfgang, Wolf, Wolff, Wolffgang
@@ -191,7 +191,7 @@ Irmgard, Ermengard, Irmengard, Irmingard
 Irmtrud, Irmendrut, Irmentrurt, Irmtraut, Jrmtrudis
 Johanna
 Juliana, Juliane, Julianen
-Jutta, Guda, Gude, Guota, Guote, Gut, Guta, Gute, Gutta, Jeute, Juta
+Jutta, Guda, Gude, Guota, Guote, Gut, Guta, Gute, Gutta, Jeute, Judith, Juta
 Katharina, Catharina, Catherine, Katerina, Katherina, Katherine, Kathrein, Keterlin, Ketherlin, Ketlin, Ketterlin, Kettlin
 Kunigunde, Conegundis, Cunegunda, Cunigunda, Konigunt, Kunegunde, Kunegunt, Kunegunth, Kunigunda, Kunigundis, Kunnegunt, Kunnigund
 Kunne

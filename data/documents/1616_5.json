@@ -1,7 +1,8 @@
 {
   "date": "1616-1640",
-  "label": "to review",
-  "research": "The archive abstract concerns the reverted Hammergut at Rosenberg in the Sulzbach jurisdiction and names Ottheinrich and later leaseholders. The Sulzbach-Rosenberg local history confirms that the hammer estate was in that town (https://tourismus.suro.city/wp-content/uploads/2023/05/stadt-sulzbach-rosenberg-broschuere-rosenpfad.pdf#page=7), but neither source identifies its former holder with any historical Rosenberg family. Check the original fief reversion and lease for the previous owner before classifying.",
+  "label": ["to review", "Proposed: Doles"],
+  "confidence": 0.95,
+  "research": "The Sulzbach file concerns administration of the reverted Hammergut Rosenberg and specifically names its lease to Hans Heinrich von Kaisersberg. A charter records homage by the guardian of the late Hans Doles’s children for the Rosenberg Landsassengut (1613_12.json). The Sulzbach administration groups Doles guardianship and a lease of the Hammergut in 1582_12.json. The same Kaisersberg was pursued for a debt contracted by Hans Doles and the guardians (1614_7.json) and for the Doles family’s outstanding ore debt at Rosenberg (1637_6.json, https://www.gda.bayern.de/gvl/document/ae9817d2-e48a-4033-962c-01edb0636810). The companion account preserves Kaisersberg’s lease of the same Hammergut (1638_7.json). The municipal history of St Johannis independently identifies the Doles as holders of the Rosenberger Hammer into the seventeenth century (https://tourismus.suro.city/evang-johanniskirche/). This chain supports Doles attribution for administration of their former hammer estate. The date and terms of reversion are still unclear.",
   "researchCount": 2,
   "entries": [
     {
