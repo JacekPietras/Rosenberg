@@ -1,12 +1,7 @@
 {
   "date": "1590-1744",
-  "label": [
-    "to review",
-    "Proposed: Unrelated"
-  ],
-  "confidence": 0.97,
+  "label": "Rosenbach",
   "research": "The file includes a 1590 charter issued by Dr Philipp Wolf von Rosenbach, Mainz chancellor; the English text renders his surname Rosenberg. The Mainz University biographical catalogue confirms both the surname and his office (https://gutenberg-biographics.ub.uni-mainz.de/personen/register/eintrag/philipp-wolf-von-rosenbach.html). The source does not establish his descent from the Breuberg/Franconian Rosenbach house in data/books/ai_2026.json, so no label is proposed. Source text retained.\n\nReassessment. The explicit chancellorship and law degree in this regest identify Philipp Wolff von Rosenbach of the Mainz professor catalogue and the 1594 Imperial Diet (https://reichstagsakten.de/text.php?id=rta1594ein4.2.3). The 1590 Stubenkatzenhof letter independently gives his office, compound surname and two sons (1590-03-15.json, https://digitalisate-he.arcinsys.de/hstad/b_20/244/b_20%23244~0013.jpg). The 1581 patent indexes Philipp and his cousin Albert as Wolff von Rosenbach (https://archivinformationsystem.at/archivplansuche.aspx?ID=2725626), and the arms discussed in 1608-01-25.json distinguish that line from the older Breuberg Rosenbach house. The edited Reichshofrat list gives the historical variant Rosenberg (https://reichshofratsakten.de/wp-content/uploads/2016/11/Reichshofr%C3%A4tePdf_%C3%9Cberschriften.pdf#page=36). The Mainz office by itself provides no link to the older Mainz patrician Rosenbergs.",
-  "researchCount": 2,
   "entries": [
     {
       "source": "StAWü, Mainzer Regierungsarchiv Stolberg 483/137",
@@ -15,7 +10,7 @@
         "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++2EEA9DEB-AC00-44E8-AF18-A5118C634B73&parent_id="
       ],
       "german": "Untersuchungen über die Einhaltung des nämlichen Vertrages: Notizen, Aufstellungen, Anmerkungen usw., Bericht über die Stollbergische Forderung an das Erzstift Mainz, die von dem Vertrag von 1590 herrührt. Darin: Kopie einer Urkunde von 1590 (Aussteller: Dr. Philipp Wolf von Rosenbach, Mainzer Kanzler u. a.) betreffend die Auszahlung von 100 00 fl., auch die Zurückhaltung einer bestimmten Summe wegen der \"Fuchßischen\" Erben zu Straßburg",
-      "english": "Investigations into compliance with the same agreement: notes, lists, comments, etc.; report on the claim made by Stollberg against the Archbishopric of Mainz under the agreement of 1590. Enclosed: copy of a 1590 charter (issued by Dr. Philipp Wolfgang von Rosenberg, Chancellor of Mainz, and others) concerning payment of 100 00 florins and the withholding of a certain sum on account of the “Fuchs” heirs at Strasbourg."
+      "english": "Investigations into compliance with the same agreement: notes, lists, comments, etc.; report on the claim made by Stollberg against the Archbishopric of Mainz under the agreement of 1590. Enclosed: copy of a 1590 charter (issued by Dr. Philipp Wolfgang von Rosenbach, Chancellor of Mainz, and others) concerning payment of 100 00 florins and the withholding of a certain sum on account of the “Fuchs” heirs at Strasbourg."
     }
   ],
   "mention": [

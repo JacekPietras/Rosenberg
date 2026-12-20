@@ -24,3 +24,4 @@ Rüd, Rude, Rüdt, Rüde, Ruedt
 Truchsess, truchsessen, Truchseß, Truchſeß, Truchsesen, Truchſeſſen, Truchssess, Truchsezz, Truchsezzen, Truchsessein
 Landschad, Landschade, Landschaden, Lantschad, Lantschade, Landschadt, Landtschad, Landtschadt, Landschadin, Landſchadin
 Wolper, Wolber, Wollber, Wolleber
+Doles, Dolos
