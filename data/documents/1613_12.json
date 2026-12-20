@@ -1,11 +1,7 @@
 {
   "date": "1613",
-  "label": [
-    "Doles"
-  ],
-  "confidence": 0.97,
+  "label": "Doles",
   "research": "The charter abstract expressly ties the guardianship of the late Hans Doles’s children to homage and authority arising from the Landsassengut Rosenberg. Franz Doles acquired that named estate from the creditors of Leonhard von Kemnathen (1501_4.json). The near-contemporary Sulzbach survey distinguishes Doles holdings in the village from their hammer and associated properties (https://www.heimatforschung-regensburg.de/582/1/605-724_Landgericht%20Sulzbach.pdf#page=82), and Piendl traces the local estate and hammer succession (pp. 55–56, https://www.digitale-sammlungen.de/de/view/bsb00007647?page=62,63). A separate debt record also identifies Hans Doles and his guardians in Kaisersberg’s Rosenberg estate circle (1614_7.json). The subject is the Doles children’s feudal tenure under the count palatine, and zu Rosenberg identifies the estate from which the guardians’ powers arise.",
-  "researchCount": 2,
   "entries": [
     {
       "source": "BayHStA, GU Sulzbach 454",
@@ -18,6 +14,9 @@
     }
   ],
   "mention": [
+    {
+      "person": "Hans Doles von Rosenberg"
+    },
     {
       "place": "rosenberg-town"
     }
