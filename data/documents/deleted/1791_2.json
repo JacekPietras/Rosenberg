@@ -1,0 +1,20 @@
+{
+  "date": "1791",
+  "label": ["to review", "Proposed: delete"],
+  "confidence": 0.94,
+  "research": "The Wertheim archive abstract concerns a debt appeal between Andreas Baumann of Rosenberg and Löw there. Baumann and Löw are the individuals’ names and Rosenberg is a place; the abstract identifies no Rosenberg family member or family affair. The brief abstract does not establish whether the underlying file involves a historical family right or kin; inspect the full record before proposing deletion.\n\nReassessment. The detailed finding aid files this under civil cases of Amt Rosenberg, 1790–1817 (https://www2.landesarchiv-bw.de/ofs21/olf/druckansicht.php?id_titlaufn=8444216&bestand=52792). The request concerns a procedural extension in the private debt litigation of two local residents, with “von Rosenberg” for Baumann and “zu Rosenberg” for Löw in the same title. The local Jewish community and the district’s later Löwenstein-Wertheim-Rochefort tenure are independently documented (https://www.leo-bw.de/en/themenmodul/juedisches-leben-im-suedwesten/orte/baden/rosenberg). The named litigants, civil procedure and district provenance establish a local debt case. The pleadings were unavailable.",
+  "researchCount": 2,
+  "entries": [
+    {
+      "source": "Staatsarchiv Wertheim R-Rep. 12h Nr. 303",
+      "url": "https://www.landesarchiv-bw.de/plink/?f=7-15532",
+      "german": "Fristgesuch des Andreas Baumann von Rosenberg in Appellationssachen seiner gegen den Juden Löw zu Rosenberg wegen Schulden\n\nLaufzeit: 1791",
+      "english": "Request for an extension of time by Andreas Baumann von Rosenberg in his appellate proceedings against the Jew Löw zu Rosenberg concerning debts\n\nTerm: 1791"
+    }
+  ],
+  "mention": [
+    {
+      "place": "rosenberg-town"
+    }
+  ]
+}

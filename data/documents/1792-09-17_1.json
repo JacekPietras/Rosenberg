@@ -1,8 +1,9 @@
 {
   "date": "1792-09-17",
-  "label": "to review",
-  "research": "The Mainz fief charter to the Wetzel family inserts a 1704 transfer and says the Obermörlen house formerly belonged to the von Rosenbach. It does not name the earlier owners, dates of their tenure, kin or source of title. Further evidence is needed both to identify the Rosenbach family and determine whether the former family interest is directly documented.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.96,
+  "research": "The Mainz fief charter to the Wetzel family inserts a 1704 transfer and says the Obermörlen house formerly belonged to the von Rosenbach. It does not name the earlier owners, dates of their tenure, kin or source of title. Further evidence is needed both to identify the Rosenbach family and determine whether the former family interest is directly documented.\n\nReassessment. The identified 1704 charter, 1704-05-05.json (https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=4304063), explicitly says Bettendorf bought this residence from the von Rosenbach and sold it to Eugen Alexander von Wetzel. The 1659_2.json estate inventory for Johann Hartmann and Philipp Christoph von Rosenbach lists former Hees and Karspach property at Obermörlen. Peter Heckert reports Dieffenbach’s observation of the Wetzel and Hees arms dated 1704 at the Rosenbach estate on Ankergasse (https://www.peterheckert.de/ausflugsziele-hessen/wetterau-west/). The state monument inventory independently identifies a manorial seat there distinct from the present Schloss (https://denkxweb.denkmalpflege-hessen.de/7341/). The inserted deed directly attests the family’s prior ownership. The property history strongly supports the Breuberg/Wetterau Rosenbach attribution, although the individual sellers are unnamed.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "StAWü, Mainzer neuregestierte Urkunden 1372",

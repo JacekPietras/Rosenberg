@@ -1,0 +1,20 @@
+{
+  "date": "1793",
+  "label": ["to review", "Proposed: delete"],
+  "confidence": 0.95,
+  "research": "The Wertheim abstract concerns tax and release of marriage goods of Georg Thomas Kast of Rosenberg, established at Strasbourg. Kast is his surname and Rosenberg his place; no family member or family affair is identified. The brief abstract does not establish whether the underlying file involves a historical family right or kin; inspect the full record before proposing deletion.\n\nReassessment. The detailed finding aid assigns the item to the Amt Rosenberg series for transfer fees, death duties and departure taxes (https://www2.landesarchiv-bw.de/ofs21/olf/druckansicht.php?id_titlaufn=8490075&bestand=52855). A separate marriage-portion tax entry there uses Kast and Kasten as local surnames for an Amtsbote and a court smith (https://www.landesarchiv-bw.de/plink/?f=7-144757). That supports the naming pattern without establishing any kinship with Georg Thomas. The identified marriage portion, relocation to Strasbourg and fiscal provenance support a local departure-tax case of the later district administration. The underlying papers were unavailable.",
+  "researchCount": 2,
+  "entries": [
+    {
+      "source": "Staatsarchiv Wertheim R-Rep. 33f Nr. 67",
+      "url": "https://www.landesarchiv-bw.de/plink/?f=7-144771",
+      "german": "Die Nachsteuerung des Heiratsguts des zu Straßburg sich etablierten Georg Thomas Kast von Rosenberg und die Verabfolgung des Heiratsguts\n\nLaufzeit: 1793-1795",
+      "english": "The departure tax assessment on the marriage portion of Georg Thomas Kast von Rosenberg, established in Strasbourg, and the disbursement of the marriage portion\n\nTerm: 1793–1795"
+    }
+  ],
+  "mention": [
+    {
+      "place": "rosenberg-town"
+    }
+  ]
+}

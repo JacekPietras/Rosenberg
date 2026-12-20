@@ -1,0 +1,20 @@
+{
+  "date": "1793",
+  "label": ["to review", "Proposed: delete"],
+  "confidence": 0.95,
+  "research": "The Ludwigsburg abstract describes a debt claim by Philipp Traub of Rosenberg against Gottfried and Ignaz Kaifel. Traub and Kaifel are surnames and Rosenberg a place; the abstract identifies no Rosenberg family member or affair. The brief abstract does not establish whether the underlying file involves a historical family right or kin; inspect the full record before proposing deletion.\n\nReassessment. The Ludwigsburg finding aid places the file among the Ellwangen Vizedomamt/Stadtschultheißenamt’s bankruptcy and debt cases (https://www2.landesarchiv-bw.de/ofs21/olf/druckansicht.php?id_titlaufn=2191620&bestand=17268). The contemporary authorities and named debtor at Ellwangen strongly point to Rosenberg in the Ostalb, which LEO-BW identifies as an Ellwangen possession (https://www.leo-bw.de/de/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/4778/Rosenberg%2BAA). The abstract identifies Traub as creditor and the Kaifels as alternative debtors in a private collection claim. The matching jurisdiction and named parties support a place-name reference. The underlying debt file was unavailable.",
+  "researchCount": 2,
+  "entries": [
+    {
+      "source": "Staatsarchiv Ludwigsburg B 436 Bü 199",
+      "url": "https://www.landesarchiv-bw.de/plink/?f=2-1925886",
+      "german": "Schuldforderung Philipp Traubs von Rosenberg an Gottfried Kaifel zu Deiningen resp. Ignaz Kaifel, Krämer zu Ellwangen\n\nLaufzeit: 1793\n\nUmfang: 1 Bü",
+      "english": "Debt claim by Philipp Traub of Rosenberg against Gottfried Kaifel of Deiningen or, alternatively, Ignaz Kaifel, shopkeeper at Ellwangen.\n\nTerm: 1793.\n\nExtent: 1 file."
+    }
+  ],
+  "mention": [
+    {
+      "place": "rosenberg-town"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "date": "1790",
+  "label": ["to review", "Proposed: delete"],
+  "confidence": 0.88,
+  "research": "The archival abstract describes a complaint about a hand-payment on a farmstead by Christoph Albrecht “von Rosenberg.” The wording “the local district treasury” and a farmstead are compatible with Albrecht being resident at Rosenberg, but do not by themselves resolve whether Rosenberg is his surname. The project’s Uissigheim male line ended in 1632, and the later town passed to other owners (https://koeblergerhard.de/ZIER-HP/ZIER-HP-06-2016/AAAKoeblerGerhardAdelinderdeutschenLandesgeschichte20160915-302.htm). Neither place nor generated person mention proves a family identity or absence of one; inspect the file.\n\nReassessment. The same Amt Rosenberg hand-payment series records a 1790 sale by Johann Christoph Albrecht of a house in the Gebhardtshof at Rosenberg (R-Rep. 33f Nr. 62, https://www.landesarchiv-bw.de/plink/?f=7-144766). The close name, date, place and type of levy support reading Albrecht as the surname and von Rosenberg as a place designation. The two abstracts do not establish that the house and farmstead are the same property. The complaint concerns a transfer levy collected by the district office of the later Löwenstein-Wertheim-Rochefort lordship, which acquired Rosenberg in 1730 (https://www.leo-bw.de/en/themenmodul/juedisches-leben-im-suedwesten/orte/baden/rosenberg). This supports treating the entry as a local tax case.",
+  "researchCount": 2,
+  "entries": [
+    {
+      "source": "Staatsarchiv Wertheim R-Rep. 33f Nr. 59",
+      "url": "https://www.landesarchiv-bw.de/plink/?f=7-144763",
+      "german": "Beschwerde des Christoph Albrecht von Rosenberg pcto. des ihm von der dasigen Amtskellerei abgeforderten Handlohns von seiner Hofreith\n\nLaufzeit: 1790",
+      "english": "Complaint by Christoph Albrecht von Rosenberg concerning the hand money demanded from him by the local district treasury on his farmstead.\n\nTerm: 1790."
+    }
+  ],
+  "mention": [
+    {
+      "person": "Christoph Albrecht von Rosenberg"
+    }
+  ]
+}

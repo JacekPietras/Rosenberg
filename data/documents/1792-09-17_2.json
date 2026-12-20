@@ -1,8 +1,9 @@
 {
   "date": "1792-09-17",
-  "label": "to review",
-  "research": "This acknowledgment repeats the 1704 inserted Obermörlen fief history in 1792-09-17_1.json, naming the Wetzel family and an earlier von Rosenbach ownership without identifying those former holders or their kin. Further records are needed to identify the family and its role in the transaction.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.96,
+  "research": "This acknowledgment repeats the 1704 inserted Obermörlen fief history in 1792-09-17_1.json, naming the Wetzel family and an earlier von Rosenbach ownership without identifying those former holders or their kin. Further records are needed to identify the family and its role in the transaction.\n\nReassessment. This Revers and the corresponding grant, 1792-09-17_1.json, incorporate the same 1704 charter and count as evidence for one chain of title. The 1704 charter’s archival abstract explicitly records Bettendorf’s purchase of the residence from the von Rosenbach and resale to Eugen Alexander von Wetzel (1704-05-05.json, https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=4304063). The 1659_2.json inventory assigns former Hees and Karspach property in Obermörlen to the Breuberg/Wetterau family. A local account reports Wetzel and Hees arms dated 1704 at the Ankergasse Rosenbach estate (https://www.peterheckert.de/ausflugsziele-hessen/wetterau-west/), and the state monument inventory independently confirms a separate manorial seat there (https://denkxweb.denkmalpflege-hessen.de/7341/). The Revers directly preserves evidence of prior family ownership, with the identities of the sellers still open.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "StAWü, Mainzer neuregestierte Urkunden 1373",
