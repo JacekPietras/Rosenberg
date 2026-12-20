@@ -1,8 +1,9 @@
 {
   "date": "1787",
-  "label": "to review",
-  "research": "The Wertheim abstract concerns Salomon Moyses von Rosenberg and his admission to local protection. The words von Rosenberg can mean from Rosenberg, not a Rosenberg surname. The protecting lord is not named; the underlying protection file is needed to establish whether it concerns any Rosenberg-family right or kin.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: delete"],
+  "confidence": 0.94,
+  "research": "The Amt Rosenberg protection series includes a separate 1787 entry, “Juden Salom Moses zu Rosenberg Rezeption,” beside this admission. The name variant, date and identical administrative action strongly support reading von Rosenberg here as local residence. LEO-BW places the local Jewish community under the lordship sold by Hatzfeld to Löwenstein-Wertheim-Rochefort in 1730. The proceeding concerns admission to that lordship’s protection. Whether the two entries describe the same instrument remains unverified. https://www.landesarchiv-bw.de/plink/?f=7-23088 https://www.leo-bw.de/en/themenmodul/juedisches-leben-im-suedwesten/orte/baden/rosenberg",
+  "researchCount": 2,
   "entries": [
     {
       "source": "Staatsarchiv Wertheim R-Rep. 41d Nr. 35",

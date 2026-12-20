@@ -1,8 +1,9 @@
 {
   "date": "1788",
-  "label": "to review",
-  "research": "The archival abstract describes weaver Johann Georg Winter of Rosenberg operating a school at Fromberg in the Pfalz-Sulzbach jurisdiction. “Von Rosenberg” can indicate his residence or origin; the abstract does not identify him as a Rosenberg by surname or establish a family interest in the school. The generated mention Hans Georg Winther von Rosenberg is a lead only and is not sufficient to equate him with this man. The underlying file is needed to resolve relevance.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: delete"],
+  "confidence": 0.95,
+  "research": "The archive’s detailed entry indexes the man under Winter as Johann Georg, Webergeselle zu Rosenberg, and the subject under Fromberg, Schule. That explicit separation supports a residential designation and overrides the generated Winther name match as evidence for attribution. The proceeding concerns a winter school at Fromberg and the named schoolkeeper’s trade and residence. The proposal is based on the full catalog entry for the analog file. https://www.gda.bayern.de/gvl/document/94e90828-8033-4b75-bc30-a0d439867b7c https://neukirchen-bei-sulzbach-rosenberg.de/",
+  "researchCount": 2,
   "entries": [
     {
       "source": "StAAm, Fürstentum Pfalz-Sulzbach, Regierung - Sulzbacher Akten 4510",

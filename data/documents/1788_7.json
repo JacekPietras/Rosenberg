@@ -1,8 +1,9 @@
 {
   "date": "1788",
-  "label": "to review",
-  "research": "The archival abstract concerns the punishment of day labourer Georg Püllhofer of Rosenberg for cutting an oak on Lobenhof. The Bavarian archival series places this file among the Rosenberg administration records and refers to the princely administration and Lobenhof lease: https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++E144B7D5-09C2-45CA-8E01-FA1021288D36. Neither the abstract nor this administrative context establishes a named Rosenberg family’s property interest or excludes one in the underlying file. The man’s “von Rosenberg” appears to indicate residence.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: delete"],
+  "confidence": 0.9,
+  "research": "The detailed catalog indexes the person under Püllhofer, Georg, Tagelöhner zu Rosenberg, and the subject as Lobenhof, Forstfrevel. Earlier records document a Sulzbach-family right for Lobenhof residents to take wood from Großenfalz (1325-08-13.json) and Doles interests at Lobenhof followed by appointment of administrators (1582_12.json and 1636_7.json). The 1788 allegation concerns an oak felled on Lobenhof itself. The same Hofkammer series documents later leasing of Lobenhof and wood distribution by the Rosenberg administration. The offense is best read as enforcement by that administration. The analog case papers could clarify whether an older right was invoked. https://www.gda.bayern.de/gvl/document/8ee33128-016a-44e6-ac45-e9a8e5f3edd1 https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++E144B7D5-09C2-45CA-8E01-FA1021288D36",
+  "researchCount": 2,
   "entries": [
     {
       "source": "StAAm, Fürstentum Pfalz-Sulzbach, Jüngere Hofkammer Akten 3113",

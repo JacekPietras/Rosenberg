@@ -1,8 +1,9 @@
 {
   "date": "1787",
-  "label": "to review",
-  "research": "The Ludwigsburg archival abstract concerns the nighttime conduct of Josef Rathgeb von Rosenberg. Rathgeb is his surname and von Rosenberg appears to designate his place; no member or right of a historical Rosenberg family is identified. The short description does not establish whether the proceedings involved relevant family rights; inspection of the file is needed.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: delete"],
+  "confidence": 0.91,
+  "research": "The Ludwigsburg finding aid files Josef Rathgeb’s nighttime street disturbance under Ellwangen’s Ammanamt criminal cases, next to another disturbance involving Michael Müller zu Rosenberg. Rosina Rathgeb is likewise described as von Rosenberg in an Ellwangen poor-relief file (1805_4.json), without evidence that she and Josef were related. LEO-BW identifies the Ostalb Rosenberg as a locality largely under Ellwangen at the time, distinct from the Bauland seat. The case concerns Rathgeb’s conduct under Ellwangen’s jurisdiction and von Rosenberg is a locator in this context. The proposal is based on the case description and series, without the underlying papers. https://www2.landesarchiv-bw.de/ofs21/olf/druckansicht.php?id_titlaufn=1831279&bestand=17269 https://www.leo-bw.de/de/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/4758/Rosenberg",
+  "researchCount": 2,
   "entries": [
     {
       "source": "Staatsarchiv Ludwigsburg B 438 Bü 92",

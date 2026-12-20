@@ -1,8 +1,9 @@
 {
   "date": "1790",
-  "label": "to review",
-  "research": "The archival abstract describes a porter Caspar robbed near Fichtenberg by two strangers, and mentions no Rosenberg person, estate, or family connection. The abstract gives neither the porter’s surname nor the full contents of the five documents, so it cannot establish whether Caspar or an unnamed party was related to a relevant family; the reason for the catalog match remains unidentified. Full file or fuller catalog context is needed before proposing deletion.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: delete"],
+  "confidence": 0.82,
+  "research": "The complete finding aid places the 1790 robbery under ordinary street robbery in the criminal jurisdiction of Limpurg-Gaildorf-Solms-Assenheim. The index adds “Caspar, von Rosenberg, Träger” to a title that calls him simply the porter Caspar. Comparison with names in the same criminal series supports reading von Rosenberg as a locator: the Fichtenberg case at 2-16938 gives the inverted full names of two men and then their origins in Weißenstein and Ulm; 2-16941 likewise gives inverted full names followed by occupation and place. Where 2-16942 indexes noble families, it places the particle directly after the family name. The exact Landesarchiv search for Caspar von Rosenberg yielded only this case. Rosenberg near Ellwangen is a regional candidate, but which Rosenberg is meant and whether Caspar is his given name or surname remain open. The proposal is based on the positive evidence of an ordinary robbery case and the archival convention for locators. The orderable case papers have no public viewer link. https://www2.landesarchiv-bw.de/ofs21/olf/druckansicht.php?id_titlaufn=423083&bestand=16996 https://www2.landesarchiv-bw.de/ofs21/olf/druckansicht.php?id_titlaufn=423078&bestand=16996 https://www2.landesarchiv-bw.de/ofs21/olf/druckansicht.php?id_titlaufn=423081&bestand=16996 https://www2.landesarchiv-bw.de/ofs21/olf/druckansicht.php?id_titlaufn=423082&bestand=16996 https://www.leo-bw.de/de/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/2872/Fichtenberg%2BSHA https://www.leo-bw.de/de/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/4778/Rosenberg%2BAA",
+  "researchCount": 3,
   "entries": [
     {
       "source": "Staatsarchiv Ludwigsburg B 114 Bü 7572",
