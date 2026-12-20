@@ -1,8 +1,9 @@
 {
   "date": "1826-1827",
-  "label": "to review",
-  "research": "The Leutershausen court abstract concerns smith’s apprentice Johann Leonhard Wolfsgruber of Rosenbach settling in Colmberg and marrying Anna Margaretha Beckstein. Wolfsgruber is the surname and Rosenbach the place; no relevant family kinship is identified in the abstract.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: delete"],
+  "confidence": 0.95,
+  "research": "The Nürnberg catalogue gives Wolfsgruber as the surname and Rosenbach as the origin of the journeyman blacksmith Johann Leonhard, who applied to settle and practise his trade at Colmberg and marry Anna Margaretha Beckstein. In deleted/1808-11-22.json a Lukas Friedrich Wolfsgruber signs for the Rosenbach community, and deleted/1861_7.json records a same-named Johann Leonhard Wolfsgruber from Rosenbach applying to settle there as an innkeeper and farmer with a different bride. These records corroborate the local surname and toponym without establishing that the two Johann Leonhards were the same man. They support Rosenbach near Flachslanden, distinct from the noble von Rosenbach seat near Hainstadt and the Vestenberg seat of Rosenberg at Rügland. That reading accounts for the apparent Rosenberg link in the generated mention. The underlying application is catalogued as analog, so the review is based on the finding aid and related records. Sources: https://www.gda.bayern.de/gvl/document/1ee696ee-3f63-4387-a9fb-cf82a21c7e57 and https://2024.flachslanden.de/markt/ortsteile",
+  "researchCount": 2,
   "entries": [
     {
       "source": "StAN, Landgericht ä.O. Leutershausen, AVK-Akten 1081",

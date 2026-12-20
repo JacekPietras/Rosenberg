@@ -1,8 +1,9 @@
 {
   "date": "1795",
-  "label": "to review",
-  "research": "The archival abstract concerns a citizenship petition by carpenter Karl Geier from Rosenberg. Rosenberg appears to be a place of origin rather than his surname, and neither a family connection nor the absence of one is established. Leave unresolved.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: delete"],
+  "confidence": 0.92,
+  "research": "The Wertheim finding aid files Karl Geier's application under Receptiones, Amt Rosenberg. Its gloss places the carpenter in Rosenberg and says he seeks admission as a burgher and subject there (daselbst). Nearby entries use the same surname-plus-origin construction for other applicants, including Anna Maria Katharina Schellhaas from Rosenberg in no. 188. This explains the wording that the generated mention renders as Karl Geyer von Rosenberg. The district handled admission for the Löwenstein-Wertheim-Rochefort lordship, which acquired Rosenberg from Hatzfeld in 1730 after the local noble von Rosenberg line ended in 1632. The record concerns a resident's civic status under the later administration. The shared place supplies the apparent link to Uissigheim and Mönch, and the archive summary leaves Geier's wider ancestry open. Sources: https://www.landesarchiv-bw.de/plink/?f=7-28941 and https://www.leo-bw.de/en-GB/detail-gis/-/Detail/details/ORT/labw_ortslexikon/6163/Rosenberg%2B-%2BAltgemeinde~Teilort",
+  "researchCount": 2,
   "entries": [
     {
       "source": "Staatsarchiv Wertheim R-Rep. 69h Nr. 199",
