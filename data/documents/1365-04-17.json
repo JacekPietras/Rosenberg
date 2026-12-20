@@ -1,9 +1,10 @@
 {
   "date": "1365-04-17",
   "place": "Mergentheim",
-  "label": "to review",
-  "research": "The brief regest says only that Charles IV addressed Thüngen, Uissigheim and others concerning Neustadt Monastery. It provides no personal names or family relationships; Uissigheim may denote a place or a family, and alone does not establish a connection to a Rosenberg house. The linked regest could not be opened for further detail.",
-  "researchCount": 2,
+  "label": ["to review", "Proposed: Uissigheim"],
+  "confidence": 0.97,
+  "research": "The full protection mandate is printed in Johann Christian Schmidt, Diplomatische Nachrichten von dem Ursprung und Stifftung des Closters Neustatt am Mayn (1767), Beylage no. 14, fol. G2r–v (https://www.digitale-sammlungen.de/en/view/bsb10323183?page=71,72). It names Dietz von Thüngen and Johann von Uissigheim among the individual addressees. Charles IV orders them to protect Abbot Gottfried, the convent, its people and property, and uphold their privileges if anyone tries to summon, seize or otherwise harm them. The Neustadt vidimus in 1362-03-22.json names Edelknecht Heinrich von Uissigheim and his son Johann as witnesses to the abbey’s boundary and jurisdiction documents. The matching name, institution and close dates make the son a plausible identification, though the mandate gives no patronymic. Schmidt prints Prague in the date clause of no. 14, on Thursday after Easter in the 19th regnal and 11th imperial year (17 April 1365). RIplus places its regest at Mergentheim. The separate charter admitting the abbot as imperial chaplain and reserving jurisdiction to the emperor or Hofmeister is explicitly dated Mergentheim on that day in MGH Constitutiones XIV/2, p. 534, no. 506 (https://www.dmgh.de/mgh_const_14_2/index.htm#page/534/mode/1up). The shared date, subject and two distinctive addressees support matching Schmidt no. 14 to this brief regest despite the place discrepancy. Johann’s direct inclusion in the mandate supports Proposed: Uissigheim.",
+  "researchCount": 4,
   "entries": [
     {
       "source": "[RIplus] Regg. Karl IV. n. 6193",
