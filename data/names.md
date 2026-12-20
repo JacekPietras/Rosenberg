@@ -185,7 +185,7 @@ Fenge
 Gertrud, Gerdrud, Gertraud
 Gisela, Getzel
 Hedwig, Hadewig, Haduwig, Hadwig, Hedewig, Hedvigis, Hedvika, Hedwich, Hedwigia, Hedwigis
-Helena
+Helena, Helene, Helen
 Irmel, Ermel, Irmela, Yrmel, Yrmell
 Irmgard, Ermengard, Irmengard, Irmingard
 Irmtrud, Irmendrut, Irmentrurt, Irmtraut, Jrmtrudis
