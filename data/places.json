@@ -935,6 +935,17 @@
     "showOnMap": false
   },
   {
+    "id": "frankendom",
+    "variations": [
+      "Frankendom"
+    ],
+    "category": "church",
+    "lat": 49.4848212,
+    "lon": 9.6315974,
+    "description": "The Knights of St. John held the church and property at Wölchingen before it came to the von Rosenbergs in 1381.",
+    "parent": "woelchingen"
+  },
+  {
     "id": "frankenstein",
     "variations": [
       "Frankenstein"
@@ -3328,17 +3339,6 @@
     "lat": 49.485295,
     "lon": 9.630452,
     "description": "Medieval village and seat of a Hospitaller commandery, documented in 1239. The 1381 sale of Boxberg transferred church patronage to the von Rosenbergs."
-  },
-  {
-    "id": "frankendom",
-    "variations": [
-      "Frankendom"
-    ],
-    "category": "church",
-    "lat": 49.4848212,
-    "lon": 9.6315974,
-    "description": "The Knights of St. John held the church and property at Wölchingen before it came to the von Rosenbergs in 1381.",
-    "parent": "woelchingen"
   },
   {
     "id": "wolffskeel",
