@@ -1,8 +1,12 @@
 {
   "date": "1739",
-  "label": "to review",
-  "research": "The Fulda file records von Rosenbach against Fulda over fugitive young men, 1739–1799, but the abstract gives neither personal names nor the estates from which the men fled. 1727-04-21_1.json documents the Breuberg family’s Schackau fiefs under Fulda; the shared jurisdiction alone does not prove that this long dispute concerns those fiefs. A fuller inventory or the file itself is needed.",
-  "researchCount": 1,
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.96,
+  "research": "The Fulda file records von Rosenbach against Fulda over fugitive young men, 1739–1799, but the abstract gives neither personal names nor the estates from which the men fled. 1727-04-21_1.json documents the Breuberg family’s Schackau fiefs under Fulda; the shared jurisdiction alone does not prove that this long dispute concerns those fiefs. A fuller inventory or the file itself is needed.\n\nReassessment. The current finding aid places fascicle X in the v. Eberstein section of Fulda’s records on knightly families (https://arcinsys.hessen.de/arcinsys/detailAction.action?detailid=v2245476). This matches the Eberstein succession to the Schackau lordship documented for Anton Konrad Philibert von Rosenbach and his brothers in 1708-01-20.json. The 1802 settlement in 1802-07-22_1.json explicitly identifies disputes between Fulda and this family in Schackau over the same 1739–1799 span, and 1799-06-28.json specifies an October 1739 dispute involving Rosenbach subjects from Kleinsassen. Those are strong corroborating links for the family attribution. The title still leaves the men, their home villages, and the precise relationship of fascicle X to the 1799 ruling unidentified.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "HStAM, 95, 748",

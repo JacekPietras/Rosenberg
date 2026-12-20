@@ -1,8 +1,12 @@
 {
   "date": "1739",
-  "label": "to review",
-  "research": "The abstract concerns the Rosenberg district cellarer’s report on a Prussian recruiting officer and the resulting government order. It names no Rosenberg family person or particular family right. Regional succession to the lordship alone cannot establish that this recruiting incident concerns the former noble family; consult the seven leaves or an identified party.",
-  "researchCount": 1,
+  "label": [
+    "to review",
+    "Proposed: delete"
+  ],
+  "confidence": 0.95,
+  "research": "The abstract concerns the Rosenberg district cellarer’s report on a Prussian recruiting officer and the resulting government order. It names no Rosenberg family person or particular family right. Regional succession to the lordship alone cannot establish that this recruiting incident concerns the former noble family; consult the seven leaves or an identified party.\n\nReassessment. The Wertheim catalogue places the Prussian recruitment report and government order in the Rochefort line’s Kreis military files, directly after the Württemberg recruiting case in 1739_1.json (https://www.landesarchiv-bw.de/plink/?f=7-740440). The Bofsheim archive documents the Rosenberg Amtskeller acting for the Wertheim government in 1737 (https://www.archiv-ekiba.de/media/download/integration/450671/044.-bofhsheim.pdf#page=13). Hatzfeld had sold the district to Löwenstein-Wertheim-Rochefort in 1730, and the purchasers used Rosenberg in their dynastic name from 1801 (https://www.leo-bw.de/en/themenmodul/juedisches-leben-im-suedwesten/orte/baden/rosenberg). Both Rosenberg references in the title therefore identify the district or its office. The Prussian party is described by military rank alone. The seven leaves were unavailable for further corroboration.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "Staatsarchiv Wertheim R-Rep. 72 Nr. 997",

@@ -1,8 +1,12 @@
 {
   "date": "1743",
-  "label": "to review",
-  "research": "The archive records Fulda versus an unspecified von Rosenbach about wanted notices. No first name, office, property, jurisdiction or affected individual is given; neither Fulda setting nor surname alone identifies the Breuberg family. 1742-08-30_1.json shows that family held Schackau from Fulda, but does not connect it to these particular notices. Inspect the file.",
-  "researchCount": 1,
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.98,
+  "research": "The archive records Fulda versus an unspecified von Rosenbach about wanted notices. No first name, office, property, jurisdiction or affected individual is given; neither Fulda setting nor surname alone identifies the Breuberg family. 1742-08-30_1.json shows that family held Schackau from Fulda, but does not connect it to these particular notices. Inspect the file.\n\nReassessment. The finding aid places the 1743 wanted-notice dispute in the section explicitly named for the von Rosenbach heirs of the von Eberstein, immediately after the Bieberstein costs file (https://arcinsys.hessen.de/arcinsys/detailAction.action?detailid=v3163572). Their 1802 Schackau settlement with Fulda (1802-07-22_1.json, article III.6) specifically regulates the transmission of Steckbriefe from the Bieberstein cent court to the Schackau Vogt. This matches the contested function and the family’s jurisdiction. The catalogue does not identify the wanted individuals or show how this particular dispute ended.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "HStAM, 95, 1444",

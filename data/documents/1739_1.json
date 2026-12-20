@@ -1,8 +1,12 @@
 {
   "date": "1739",
-  "label": "to review",
-  "research": "The Wertheim abstract concerns recruitment by Württemberg soldiers at the Rosenberg district cellarer and a government order. The office is associated with a place, not a named member of a Rosenberg family; 1632_2.json documents earlier family fiefs, but later administration alone does not establish that the specific recruiting matter concerns a family right. The six leaves or an identified officeholder are needed.",
-  "researchCount": 1,
+  "label": [
+    "to review",
+    "Proposed: delete"
+  ],
+  "confidence": 0.94,
+  "research": "The Wertheim abstract concerns recruitment by Württemberg soldiers at the Rosenberg district cellarer and a government order. The office is associated with a place, not a named member of a Rosenberg family; 1632_2.json documents earlier family fiefs, but later administration alone does not establish that the specific recruiting matter concerns a family right. The six leaves or an identified officeholder are needed.\n\nReassessment. The Wertheim finding aid files Nr. 996 under the Rochefort line’s Kreis military administration, alongside the separate recruiting case in 1739_2.json (https://www.landesarchiv-bw.de/plink/?f=7-740439). The Bofsheim church archive’s finding aid documents the same Amtskeller implementing Wertheim government orders under Löwenstein-Wertheim in 1737 (https://www.archiv-ekiba.de/media/download/integration/450671/044.-bofhsheim.pdf#page=13). Hatzfeld had sold Rosenberg to Löwenstein-Wertheim-Rochefort in 1730, and the purchasers adopted the Rosenberg name only from 1801 (https://www.leo-bw.de/en/themenmodul/juedisches-leben-im-suedwesten/orte/baden/rosenberg). The catalogue identifies military recruitment and a current government order as the subject, and “von Rosenberg” designates the district office. The six leaves were unavailable for further corroboration.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "Staatsarchiv Wertheim R-Rep. 72 Nr. 996",

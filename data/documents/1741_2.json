@@ -1,8 +1,12 @@
 {
   "date": "1741",
-  "label": "to review",
-  "research": "The abstract describes a Fulda claim against von Rosenbach for a contribution to costs of trying offenders held at Bieberstein and executed in Fulda. 1727-04-21_1.json lists Bieberstein among fief locations of the Breuberg family, but the abstract does not specify which person, holding or jurisdiction was liable for these costs. Shared place alone does not establish the defendant; the proceedings or fuller inventory are needed.",
-  "researchCount": 1,
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.99,
+  "research": "The abstract describes a Fulda claim against von Rosenbach for a contribution to costs of trying offenders held at Bieberstein and executed in Fulda. 1727-04-21_1.json lists Bieberstein among fief locations of the Breuberg family, but the abstract does not specify which person, holding or jurisdiction was liable for these costs. Shared place alone does not establish the defendant; the proceedings or fuller inventory are needed.\n\nReassessment. The finding aid explicitly identifies this case’s branch as von Rosenbach, heirs of the von Eberstein (https://arcinsys.hessen.de/arcinsys/detailAction.action?detailid=v710038). Article 4 of their 1708 settlement with Fulda (1708-01-20.json) expressly assigned the Schackau Vogtei one sixth of Bieberstein’s criminal court costs. The 1799 judgment (1799-06-28.json) addresses the family’s disputed share of costs for offenders transferred from Bieberstein and Schackau to Fulda. The parties and specific cost obligation establish the attribution even though the catalogue does not identify the offenders or name the individual respondents.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "HStAM, 95, 1443",
