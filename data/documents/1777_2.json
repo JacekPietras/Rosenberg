@@ -1,8 +1,9 @@
 {
   "date": "1777-1790",
-  "label": "to review",
-  "research": "The archive describes a litigation involving Abraham Löw of Merchingen and his brother-in-law Moyses von Rosenberg, a cloth supplier’s debt, and the courts of Mainz and Berlichingen. The phrase von Rosenberg may indicate Moyses’s place rather than his surname; the abstract does not identify the estate rights of a Rosenberg family. The 244-folio proceedings may establish why Rosenberg appears and whether a family interest existed. The archive description is at https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++1416E83E-D4E8-4E3A-9457-869C2845DBBE.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: delete"],
+  "confidence": 0.88,
+  "research": "The archive describes a litigation involving Abraham Löw of Merchingen and his brother-in-law Moyses von Rosenberg, a cloth supplier’s debt, and the courts of Mainz and Berlichingen. The phrase von Rosenberg may indicate Moyses’s place rather than his surname; the abstract does not identify the estate rights of a Rosenberg family. The 244-folio proceedings may establish why Rosenberg appears and whether a family interest existed. The archive description is at https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++1416E83E-D4E8-4E3A-9457-869C2845DBBE.\n\nReassessment. The Kitzingen inventory of the 244-folio case identifies the jurisdictional parties as Kurmainz and the Freiherren von Berlichingen and describes the evidence, costs and correspondence as concerning Freytag’s cloth debt and the resulting perjury investigation. It lists Rosenberg among the stops in a transportation account and uses the same locative construction for Löw Abraham of Merchingen (https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++1416E83E-D4E8-4E3A-9457-869C2845DBBE). The village had a Jewish community under Löwenstein-Wertheim-Rochefort (https://www.leo-bw.de/en/themenmodul/juedisches-leben-im-suedwesten/orte/baden/rosenberg). The parallel wording and local context support reading Moyses as a trader from Rosenberg, while the detailed contents establish the commercial and jurisdictional subject. 1787_2.json offers a parallel for this naming pattern, with no established identity between Moyses and Salomon Moyses. The underlying analog volume was not inspected.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "StAWü, Mainzer Regierungsarchiv Ritterschaft 543/661",

@@ -1,8 +1,9 @@
 {
   "date": "1778",
-  "label": "to review",
-  "research": "The Ludwigsburg archival abstract describes the flour trade of Maria Anna Haberin von Rosenberg. Haberin appears to be her surname, with von Rosenberg a place designation; it does not identify her as a von Rosenberg family member. The abbreviated description does not establish whether her trade concerns a family estate or rights, so the file is needed before proposing deletion.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: delete"],
+  "confidence": 0.9,
+  "research": "The Ludwigsburg archival abstract describes the flour trade of Maria Anna Haberin von Rosenberg. Haberin appears to be her surname, with von Rosenberg a place designation; it does not identify her as a von Rosenberg family member. The abbreviated description does not establish whether her trade concerns a family estate or rights, so the file is needed before proposing deletion.\n\nReassessment. The full Ludwigsburg finding aid files the case under Gemeindesachen in Ellwangen: Ammanamt (https://www.landesarchiv-bw.de/plink/?f=2-354345). LEO-BW independently identifies Rosenberg in the Ellwanger Berge as a settlement of that same Ammanamt (https://www.leo-bw.de/de/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/4778/Rosenberg%2BAA). The archival provenance and Haberin’s named flour trade (Mehlhandel) support a local trade matter in Ellwangen’s Rosenberg, distinct from the Bauland location suggested by the mention field. The fascicle itself was not inspected.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "Staatsarchiv Ludwigsburg B 449 a Bü 39",

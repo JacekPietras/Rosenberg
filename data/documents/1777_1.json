@@ -1,8 +1,9 @@
 {
   "date": "1777",
-  "label": "to review",
-  "research": "The Wertheim archive abstract names the daughter of the Jew Gumbel von Rosenberg in an exit-tax matter. The wording is compatible with Gumbel residing at Rosenberg, rather than Rosenberg being a hereditary surname. No Rosenberg-family estate or right is identified, and the fuller file is needed to evaluate any possible connection; the place reference alone does not establish one.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: delete"],
+  "confidence": 0.87,
+  "research": "The Wertheim archive abstract names the daughter of the Jew Gumbel von Rosenberg in an exit-tax matter. The wording is compatible with Gumbel residing at Rosenberg, rather than Rosenberg being a hereditary surname. No Rosenberg-family estate or right is identified, and the fuller file is needed to evaluate any possible connection; the place reference alone does not establish one.\n\nReassessment. The full catalogue assigns this payment to the Amt Rosenberg series for transfer dues, death dues and exit taxes (https://www.landesarchiv-bw.de/plink/?f=7-144748). It specifies the daughter’s own exported assets as the tax base. Hundsnurscher and Taddey document a Jewish community in this specific village in the eighteenth century and the 1730 transfer of the territory to Löwenstein-Wertheim-Rochefort (https://www.leo-bw.de/en/themenmodul/juedisches-leben-im-suedwesten/orte/baden/rosenberg). The combination supports a locative reading and identifies the case as a routine exit-tax payment to the successor district. The daughter’s given name is unavailable from the catalogue.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "Staatsarchiv Wertheim R-Rep. 33f Nr. 76",

@@ -1,8 +1,9 @@
 {
   "date": "1777-1781",
-  "label": "to review",
-  "research": "The Nuremberg archival abstract concerns Elisabeth Braun von Rosenbach, Johann Stefan Bühler von Rosenberg, Unternzenn manor and innkeeper Johann Jakob Wünnerlein zu Rosenberg. These usages identify the people with places and not necessarily members of either noble family. The abstract does not establish Rosenberg-family rights or kinship; the fuller file is needed to determine whether a relevant connection exists.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: delete"],
+  "confidence": 0.89,
+  "research": "The Nuremberg archival abstract concerns Elisabeth Braun von Rosenbach, Johann Stefan Bühler von Rosenberg, Unternzenn manor and innkeeper Johann Jakob Wünnerlein zu Rosenberg. These usages identify the people with places and not necessarily members of either noble family. The abstract does not establish Rosenberg-family rights or kinship; the fuller file is needed to determine whether a relevant connection exists.\n\nReassessment. The full Nürnberg catalogue places the analog file among fornication proceedings and identifies Rittergut Unternzenn as the authority that carried out the seizure (https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++648c48ee-5f4f-4611-8e64-19b53b9f1375). The same Crailsheim fonds calls Johann Jakob Wünnerlein “von Rosenberg” in 1764_4.json, while this entry calls him “zu Rosenberg,” supporting a place designation. Rügland’s municipal history identifies that Rosenberg as a Crailsheim holding acquired from the Vestenbergs in 1584 (https://www.ruegland.de/Gemeinde-Ruegland/Geschichte-Sehenswuerdigkeiten/Wasserschloss-Ruegland.html). The Seckendorff Unternzenn charter in 1808-11-22.json independently documents a Gemeinde Rosenbach in that manor’s area. Together these identify the likely two places and the two contemporary manors involved in the transfer and seizure. The prosecution concerns their jurisdiction over the named individuals.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "StAN, Adelsarchiv Crailsheim, Familienkonsulentie und Herrschaft Rügland, Neues Archiv 1217",
