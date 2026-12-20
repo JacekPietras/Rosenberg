@@ -1,8 +1,12 @@
 {
   "date": "1721-1722",
-  "label": "to review",
-  "research": "The Sulzbach archival abstract concerns transfer of the Philippsburg administration to Mathias Weingärtner and names no Rosenberg family or estate interest. Its connection to a relevant family cannot be determined from the brief description, nor does the omission alone prove absence; inspect the file or import context before proposing deletion.",
-  "researchCount": 1,
+  "label": [
+    "to review",
+    "Proposed: delete"
+  ],
+  "confidence": 0.94,
+  "research": "The Sulzbach archival abstract concerns transfer of the Philippsburg administration to Mathias Weingärtner and names no Rosenberg family or estate interest. Its connection to a relevant family cannot be determined from the brief description, nor does the omission alone prove absence; inspect the file or import context before proposing deletion.\n\nReassessment: 1711_2.json places Weingärtner in the Pfalz-Sulzbach series of administrators for Rosenberg and Hammerphilippsburg, and 1709_3.json records the official handover of local records to him. The Bavarian historical place-name register identifies Philippsburg as the former Hammer Rosenberg (https://geschichte-bayerns.de/ortsnamen/artikel/Oberpfalz/Landkreis%20Amberg-Sulzbach/Hammerphilippsburg/ft2c0). Die Herren von Sauerzapf documents the end of Doles ownership in 1633 and the takeover by Franz Busen (https://www.heimatforschung-regensburg.de/2019/1/1293526_DTL1804.pdf#page=108). The 1721–1722 record describes a later court-chamber administrative transfer, more than eight decades after Doles ownership ended. This explains the place-name association and supports proposing deletion on the catalogue evidence.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "StAAm, Fürstentum Pfalz-Sulzbach, Ältere Hofkammer - Sulzbacher Akten 1907",

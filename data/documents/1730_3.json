@@ -1,8 +1,12 @@
 {
   "date": "1730-1780",
-  "label": "to review",
-  "research": "The Rügland archive inventory contains many minor criminal cases, including people described as von Rosenberg and an incident at Meierei Rosenberg. These are locatives, not established Rosenberg surnames; the inventory does not identify a Rosenberg-family interest. The Crailsheim family held Rügland and a Rosenberg property (https://koeblergerhard.de/ZIER-HP/ZIER-HP-05-2015/AAAKoeblerGerhardDasReichinderdeutschenGeschichte20150522-4469.htm), but this does not prove that no family or kin appear elsewhere in the collection. Inspect individual files before proposing deletion.",
-  "researchCount": 1,
+  "label": [
+    "to review",
+    "Proposed: delete"
+  ],
+  "confidence": 0.94,
+  "research": "The Rügland archive inventory contains many minor criminal cases, including people described as von Rosenberg and an incident at Meierei Rosenberg. These are locatives, not established Rosenberg surnames; the inventory does not identify a Rosenberg-family interest. The Crailsheim family held Rügland and a Rosenberg property (https://koeblergerhard.de/ZIER-HP/ZIER-HP-05-2015/AAAKoeblerGerhardDasReichinderdeutschenGeschichte20150522-4469.htm), but this does not prove that no family or kin appear elsewhere in the collection. Inspect individual files before proposing deletion.\n\nReassessment: The Rügland municipal chronicle records the 1584 transfer from Hans von Vestenberg to Ernst von Crailsheim, including Rosenberg castle and its appurtenances (https://www.ruegland.de/download.php?file=Chronik-Ruegland.pdf#page=1). The municipality identifies the Crailsheim estate as exercising jurisdiction at Rosenberg in the eighteenth century (https://www.ruegland.de/Gemeinde-Ruegland/Ortsteile/Rosenberg.html). In the itemized catalogue, entries 57, 62, 68 and 76 use Rosenberg as a location for a brawl, the residence or origin of men surnamed Stumpf and Heilingthaler, and the manor farm where a maid served. The named jurisdictional matters likewise concern the Crailsheim administration. The transfer and nature of the individual cases support deletion based on the inventory.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "StAN, Adelsarchiv Crailsheim, Familienkonsulentie und Herrschaft Rügland, Altes Archiv 32",

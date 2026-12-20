@@ -1,8 +1,12 @@
 {
   "date": "1730",
-  "label": "to review",
-  "research": "The archive describes free movement between Fulda and the lords von Rosenbach, concerning Bieberstein district. The lordship of Schackau was a Rosenbach enclave within Oberamt Bieberstein (https://de.wikipedia.org/wiki/Amt_Schackau); 1731-01-18_1.json names the contemporary von Rosenbach fief holders at Schackau and Bieberstein, and 1623-05-26_3.json records the same distinctive Schackau fief for the Breuberg brothers. The abstract does not explicitly name Schackau or individual contracting parties, so the exact agreement should be checked. Reassessment: the agreement could concern another holding or party within the larger Bieberstein district. The enclave and family fief establish a possible context, not that this specific free-movement agreement concerns Schackau or its holders; searches for the contract and parties found no direct match. Proposal withdrawn pending the original agreement.",
-  "researchCount": 1,
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.96,
+  "research": "The archive describes free movement between Fulda and the lords von Rosenbach, concerning Bieberstein district. The lordship of Schackau was a Rosenbach enclave within Oberamt Bieberstein (https://de.wikipedia.org/wiki/Amt_Schackau); 1731-01-18_1.json names the contemporary von Rosenbach fief holders at Schackau and Bieberstein, and 1623-05-26_3.json records the same distinctive Schackau fief for the Breuberg brothers. The abstract does not explicitly name Schackau or individual contracting parties, so the exact agreement should be checked. Reassessment: the agreement could concern another holding or party within the larger Bieberstein district. The enclave and family fief establish a possible context, not that this specific free-movement agreement concerns Schackau or its holders; searches for the contract and parties found no direct match. Proposal withdrawn pending the original agreement.\n\nReassessment: 1773_3.json (HStAM, 90, b 1859) expressly couples the same free-movement issue with the Rosenbach bailiwick of Schackau and the Fulda offices, specifically Bieberstein (https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=1733470). 1708-01-20.json identifies these same parties and overlapping jurisdictions in an earlier settlement, and 1729-03-10_1.json places the Breuberg Rosenbach family in the Schackau fief immediately before this record. The Germanisches Nationalmuseum independently traces the family’s tenure at Schackau (https://schloesser.gnm.de/wiki/Schackau%2C_ehem._Schloss). The common administrative issue and named parties support the family identification, while the 1730 catalogue entry leaves the individual signatories and scope open.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "HStAM, 97 e, 938",

@@ -1,8 +1,12 @@
 {
   "date": "1726-01-21",
-  "label": "to review",
-  "research": "The extensive archive abstract describes an imperial confirmation of Fulda’s older general privileges, including protection and rules for fiefholders and subjects. It does not name a Rosenberg or Rosenbach, a specific family estate, or family rights in any insert. These broad rules could apply to many fiefholders but do not alone establish whether a historical family interest is directly documented; inspect the original inserts or identify a specific connection.",
-  "researchCount": 1,
+  "label": [
+    "to review",
+    "Proposed: delete"
+  ],
+  "confidence": 0.88,
+  "research": "The extensive archive abstract describes an imperial confirmation of Fulda’s older general privileges, including protection and rules for fiefholders and subjects. It does not name a Rosenberg or Rosenbach, a specific family estate, or family rights in any insert. These broad rules could apply to many fiefholders but do not alone establish whether a historical family interest is directly documented; inspect the original inserts or identify a specific connection.\n\nReassessment: The Marburg regest of Rudolf II’s 1604 confirmation describes its older inserts and identifies the 1536 confirmation also included in the 1726 booklet. Its specific grants in addition to the abbey-wide privileges concern Ziegenhain and Nidda, with the princes of Hesse as subvassals (https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails?archivalDescriptionId=1327613). Johannes Merz identifies this series as periodic renewals of the abbey’s standard privileges (conference report, https://documents.icar-us.eu/documents/2012/04/minutes-conference-in-fulda-de.pdf#page=4). The Rosenbach family’s Schackau fief and rights are dealt with separately and explicitly in 1708-01-20.json and 1729-03-10_1.json. The grant’s beneficiary and identified contents support treating the 1726 confirmation as general institutional material. This assessment rests on regests and the study of the series.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "HStAM, Urk. 75, 2168",

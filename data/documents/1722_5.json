@@ -1,8 +1,12 @@
 {
   "date": "1722",
-  "label": "to review",
-  "research": "The collection includes a 1589 Ansbach building dispute involving Ursula von Lentersheim, née von Rosenberg. An archival series identifies an Ursula, widow of Hans Wolf von Lentersheim, in 1582 (https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++43c5c9a8-7c63-44e8-9ec3-e859464ece74), and an unsourced genealogical tree gives this widow’s parents as Lorenz von Rosenberg and Ursula von Auerbach (https://en.geneanet.org/fonds/individus/?go=1&nom=VON+ROSENBERG&prenom=Ursula&size=50). But the 1589 abstract does not identify her husband or parents, and the same tree reports the widow dead in 1586, potentially inconsistent with the dispute. Inspect the 1589 copy and contemporaneous genealogy.",
-  "researchCount": 1,
+  "label": [
+    "to review",
+    "Proposed: Uissigheim"
+  ],
+  "confidence": 0.96,
+  "research": "The collection includes a 1589 Ansbach building dispute involving Ursula von Lentersheim, née von Rosenberg. An archival series identifies an Ursula, widow of Hans Wolf von Lentersheim, in 1582 (https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++43c5c9a8-7c63-44e8-9ec3-e859464ece74), and an unsourced genealogical tree gives this widow’s parents as Lorenz von Rosenberg and Ursula von Auerbach (https://en.geneanet.org/fonds/individus/?go=1&nom=VON+ROSENBERG&prenom=Ursula&size=50). But the 1589 abstract does not identify her husband or parents, and the same tree reports the widow dead in 1586, potentially inconsistent with the dispute. Inspect the 1589 copy and contemporaneous genealogy.\n\nReassessment: 1582-08-23_1.json and 1582-08-23_2.json identify Ursula under the same married and birth names as the widow of Hans Wolf von Lentersheim zu Altenmuhr. 1588_4.json uses both names in a contemporary letter. Her 1598 testament in 1598-12-08.json names Helena von Crailsheim and son-in-law Hans Philipp von Crailsheim and refers to a division of her movables in Ansbach two years earlier. The 1586 marriage contract (Deutsche Adelsproben, no. 1181, cited in the testament record) identifies Helena as Hans Wolf’s daughter. Taken together with Biedermann’s pedigree of the Uissigheim Rosenbergs, the combined names, kin and Ansbach connection strongly support the attribution. The dated archival series conflicts with the pedigree’s 1586 death date. The 1589 copy does not itself name the husband.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "StAN, Fürstentum Ansbach, Archivakten 118",

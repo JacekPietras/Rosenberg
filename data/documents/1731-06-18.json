@@ -1,8 +1,12 @@
 {
   "date": "1731-06-18/1731-06-24",
-  "label": "to review",
-  "research": "The abstract concerns tenants’ objections to the Rosenbach village register and taxation, investigated by the local bailiff and reviser. The village name, proximity to Amt Neuhof, and Seckendorff archival fonds do not establish an interest of a listed Rosenbach or Rosenberg family, nor do they alone prove none. Examine the Salbuch or the underlying lordship identification.",
-  "researchCount": 1,
+  "label": [
+    "to review",
+    "Proposed: delete"
+  ],
+  "confidence": 0.93,
+  "research": "The abstract concerns tenants’ objections to the Rosenbach village register and taxation, investigated by the local bailiff and reviser. The village name, proximity to Amt Neuhof, and Seckendorff archival fonds do not establish an interest of a listed Rosenbach or Rosenberg family, nor do they alone prove none. Examine the Salbuch or the underlying lordship identification.\n\nReassessment: The charter’s combination of Unternzenn provenance, the Rosenbach village register and the adjoining Neuhof administration identifies the Flachslanden village. The Seckendorff charter of 1756 published by Max Freudenthal explicitly includes Rosenbach and Unternzenn among the same lords’ holdings (https://www.alemannia-judaica.de/images/Images%20456/Sugenheim%20Die%20Verfassungsurkunde%20einer%20reichsritterlichen%20Judenschaft.pdf#page=15). The Bavarian state archive also lists a Rosenbach property file under the Unternzenn patrimonial court (https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++8b08972b-49a9-408e-91d3-7aa14c4c0fe6), and the Flachslanden municipality traces the village name to the local brook (https://2024.flachslanden.de/markt/ortsteile). The complaints concern tenants’ dues and the local register under that documented lordship, supporting deletion as a place-name match.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "StAN, Adelsarchiv Seckendorff, Unternzenn, Urkunden",
