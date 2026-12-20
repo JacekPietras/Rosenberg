@@ -1,0 +1,25 @@
+{
+  "date": "1723",
+  "label": [
+    "Rosenbach"
+  ],
+  "confidence": 0.82,
+  "research": "This is the decree within catalogue item 23. The 1698–1723 span belongs to the catalogue grouping.\n\nCollection-level context from the original classification review. The Crailsheim inventory includes a 1723 decree concerning deceased Maria Franziska Juliana von der Beck née von Rosenbach, within a much larger family file. Her distinctive full name is given, but no parents, estate, or evidence tying her to the specific Breuberg Rosenbach line appears in the abstract. Rosenberg also appears separately as a place for hereditary homage, which does not establish family ownership. No proposal pending a genealogical or property link.\n\nSecond review. The same Crailsheim archive identifies Maria Franziska Juliana as Hannibal Friedrich’s mother-in-law and names her children in her correspondence (1694_2.json). A draft pedigree names her and Melchior Leopold von der Beck together (1701_11.json). Alexander Tittmann’s Haßfurt research, cited in the annotated Leuven matriculation, confirms the exact marriage and the family’s Wonfurt connection (https://www.thesaurus-personarum.de/download/6/universitaetsmatrikeln/2090/loewen-studenten-aus-suedwest-und-sueddeutschland.pdf#page=31). Another scholarly matriculation lists a Würzburg-born son of Melchior and a Baronin von Rosenbach, giving her forenames differently (https://elib.uni-stuttgart.de/server/api/core/bitstreams/696824bb-78e4-4377-a4ee-846a1513afd6/content#page=159). The full maiden name, titled marriage and Würzburg-Wonfurt kin network support the Breuberg-Franconian Rosenbach attribution. The available scholarly and archival descriptions do not establish her parents, and the draft pedigree remains unchecked.",
+  "researchCount": 2,
+  "entries": [
+    {
+      "source": "StAN, Adelsarchiv Crailsheim, Familienkonsulentie und Herrschaft Rügland, Altes Archiv 22",
+      "url": [
+        "https://www.gda.bayern.de/gvl/document/0f837c2b-8b24-4b9f-83fd-89a6a480e1c9",
+        "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++04120945-7e0f-47a9-909a-f984b8417d32&parent_id="
+      ],
+      "german": "Dekret an Morstein wegen der verstorbenen Maria Franziska Juliana von der Beck, geb. v. Rosenbach",
+      "english": "Decree to Morstein concerning the late Maria Franziska Juliana von der Beck, née von Rosenbach"
+    }
+  ],
+  "mention": [
+    {
+      "place": "rosenberg-town"
+    }
+  ]
+}

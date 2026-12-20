@@ -1,0 +1,31 @@
+{
+  "date": "1669-05-24",
+  "label": [
+    "to review"
+  ],
+  "confidence": 0.95,
+  "research": "Item c of the Ludwigsburg finding aid addresses the Würzburg Statthalter von Rosenbach on 24 May 1669 about a recommendation for Lauda. Heunoske identifies Johann Hartmann von Rosenbach by that precise title in the Würzburg heraldic program (https://ahnp.ub.uni-heidelberg.de/journals/icomoshefte/article/view/20434/14220#page=8). The Würzburg accounts (1667_3.json) document Johann Hartmann there as cathedral dean in 1667. Germania Sacra distinguishes him from his namesake born in 1665 (https://personendatenbank.germania-sacra.de/persons/view/318134 and https://personendatenbank.germania-sacra.de/persons/view/298676). The surname, office, seat and chronology strongly support the Breuberg/Franconian house. The addressee’s first name is inferred from this evidence. Item c supplies the family connection in this mixed file.",
+  "researchCount": 2,
+  "entries": [
+    {
+      "source": "Staatsarchiv Ludwigsburg B 273 III Bü 49",
+      "url": "https://www.landesarchiv-bw.de/plink/?f=2-530415",
+      "german": "Postskript des Kanzlers zu Mergentheim (?) an den Statthalter von Rosenbach zu Würzburg betreffend Empfehlung des Herrn von Bernhausen zu Oberschüpf als Amtmann zu Lauda",
+      "english": "postscript from the chancellor at Mergentheim (?) to Governor von Rosenbach at Würzburg recommending the Lord von Bernhausen zu Oberschüpf for appointment as Amtmann zu Lauda"
+    }
+  ],
+  "mention": [
+    {
+      "place": "lauda"
+    },
+    {
+      "place": "oberschuepf"
+    },
+    {
+      "place": "rosenberg-town"
+    },
+    {
+      "place": "wurzburg"
+    }
+  ]
+}
