@@ -1,8 +1,12 @@
 {
   "date": "1687-1749",
-  "label": "to review",
-  "research": "The archive abstract concerns the Thundorf Catholic priest’s remuneration, especially wine and grain from Wechterswinkel Abbey, and contains a 1687 church foundation extract. The family of von Rosenbach owned the Thundorf estate (1686-08-29.json), but ownership of the locality alone does not establish the family’s participation or patronage rights in this specific account. Examine the founding instrument and file.",
-  "researchCount": 1,
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.78,
+  "research": "The archive abstract concerns the Thundorf Catholic priest’s remuneration, especially wine and grain from Wechterswinkel Abbey, and contains a 1687 church foundation extract. The family of von Rosenbach owned the Thundorf estate (1686-08-29.json), but ownership of the locality alone does not establish the family’s participation or patronage rights in this specific account. Examine the founding instrument and file.\n\nSecond review. The full catalogue entry identifies the file as originating with the von Rosenbach Rittergut Thundorf and gives the old estate shelfmark Lad. 7tima Lit. G Nro. 57 (https://www.gda.bayern.de/gvl/document/37ee5457-d38f-41e3-9fc8-068304b79030). It distinguishes the 1687 foundation extract from the main dates 1718 and 1745–1749. 1686_1.json connects the same Catholic foundation to parish reorganization affecting the family’s documented Protestant patronage in 1695_3.json. The foundation extract, salary dossier and estate provenance together support treating it as estate church administration. Johann Konrad was provost of Wechterswinkel in 1673 (1673-11-11.json), but that early office does not establish who owed or administered the later wine and grain payments.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "StAWü, Geistliche Sachen 1019",

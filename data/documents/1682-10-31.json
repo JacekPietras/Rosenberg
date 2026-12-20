@@ -1,7 +1,11 @@
 {
   "date": "1682-10-31",
-  "label": "to review",
-  "research": "Johann Burkhard von Karben’s receipt concerns payment by unnamed von Rosenbach persons under an agreement of 29 October 1682. Though von Karben and Johann Dietrich von Rosenbach appear together in the Staden fief 1646-03-12_1.json, this association decades earlier does not establish which family made this payment. Inspect HStAD B 8 no. 9/584 and the receipt for named parties or the property involved.",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.99,
+  "research": "Johann Burkhard von Karben’s receipt concerns payment by unnamed von Rosenbach persons under an agreement of 29 October 1682. Though von Karben and Johann Dietrich von Rosenbach appear together in the Staden fief 1646-03-12_1.json, this association decades earlier does not establish which family made this payment. Inspect HStAD B 8 no. 9/584 and the receipt for named parties or the property involved.\n\nReassessment: The receipt explicitly cites the surviving settlement of 29 October, HStAD B 8, 9/584 (1682-10-29.json, https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=3784207). It names Franz Christoph von Rosenbach acting for the four sons of the late Franz Rudolf, with Johann Burkhard von Karben as the other party. Franz Christoph and the same four sons appear in the Thundorf purchase (1676-05-29.json), identifying the Breuberg and Franconian house through the parties to the very settlement under which the payment was made.",
   "researchCount": 2,
   "entries": [
     {

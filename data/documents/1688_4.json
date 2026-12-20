@@ -1,8 +1,12 @@
 {
   "date": "1688",
-  "label": "to review",
-  "research": "The abstract concerns review and countersignature of the church accounts of Thundorf, Theinfeld and Rothhausen. The Rosenbach family held these estates in this period, documented by 1686-08-29.json, but the abstract does not identify any family action, revenue or patronage in these particular accounts. Inspect the accounts before classifying.",
-  "researchCount": 1,
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.84,
+  "research": "The abstract concerns review and countersignature of the church accounts of Thundorf, Theinfeld and Rothhausen. The Rosenbach family held these estates in this period, documented by 1686-08-29.json, but the abstract does not identify any family action, revenue or patronage in these particular accounts. Inspect the accounts before classifying.\n\nSecond review. The full catalogue entry gives the von Rosenbach Rittergut Thundorf as the file’s provenance and identifies its old estate shelfmark, Lad. 7tima Lit. G Nro. 13 (https://www.gda.bayern.de/gvl/document/fd33eb9f-6de6-46bc-afc1-378a496bae41). This is an estate-origin file on auditing the church accounts of all three places covered by the same 1686 Rosenbach fief (1686-08-29.json), including a dispute over the priest’s participation. 1686_1.json also records a Thundorf church account among papers on the contemporary church reorganization. The combination supports attribution to the family’s estate administration. The regest leaves the auditors, confessional allocation of the accounts, and outcome unspecified.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "StAWü, Geistliche Sachen 1050",

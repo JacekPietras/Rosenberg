@@ -1,7 +1,11 @@
 {
   "date": "1679-06-20",
-  "label": "to review",
-  "research": "The Ebrach charter is a description of four Willanzheim holdings, their appurtenances, owners and charges, issued by the Schwarzenberg administration. The abstract does not enumerate the owners, so it neither identifies a Rosenberg family interest nor rules one out. The full description or list of owners is needed before a classification or deletion proposal.",
+  "label": [
+    "to review",
+    "Proposed: Uissigheim"
+  ],
+  "confidence": 0.89,
+  "research": "The Ebrach charter is a description of four Willanzheim holdings, their appurtenances, owners and charges, issued by the Schwarzenberg administration. The abstract does not enumerate the owners, so it neither identifies a Rosenberg family interest nor rules one out. The full description or list of owners is needed before a classification or deletion proposal.\n\nReassessment: The full Bavarian catalogue supplements the abridged text with a personal index that names Konrad von Rosenberg zu Gnötzheim and a place index that also links the Rosenbergs to Gnötzheim (https://www.gda.bayern.de/gvl/document/f44dd430-5d95-4d29-a827-b65f07cace53). 1577_2.json and the imperial court inventory (https://www.gda.bayern.de/fileadmin/user_upload/PDFs_fuer_Publikationen/Archivinventare/50-07-D-RKG-Inventar_Online-Druckfassung.pdf#page=320) identify Konrad zu Gnötzheim through his father Zaisolf and his brothers. 1652_2.json records the renunciation of the related Rosenberg manor of Gnötzheim in favor of the Schwarzenbergs. The combination supports Uissigheim. The index leaves Konrad’s role and the nature and date of his interest in any of the four Willanzheim holdings unclear.",
   "researchCount": 2,
   "entries": [
     {

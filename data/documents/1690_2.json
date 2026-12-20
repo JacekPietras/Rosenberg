@@ -1,8 +1,12 @@
 {
   "date": "1690",
-  "label": "to review",
-  "research": "The abstract describes an altar for the Catholic mountain church at Thundorf, but names no patron, donor or commissioning authority. 1695_3.json identifies the family as patron of the Protestant Thundorf–Theinfeld parish, which does not establish patronage of the Catholic mountain church. Although 1689_3.json identifies Rosenbach as lord of Thundorf, local lordship alone does not establish family involvement in this altar. The account or specific Catholic patronage evidence is needed.",
-  "researchCount": 1,
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.76,
+  "research": "The abstract describes an altar for the Catholic mountain church at Thundorf, but names no patron, donor or commissioning authority. 1695_3.json identifies the family as patron of the Protestant Thundorf–Theinfeld parish, which does not establish patronage of the Catholic mountain church. Although 1689_3.json identifies Rosenbach as lord of Thundorf, local lordship alone does not establish family involvement in this altar. The account or specific Catholic patronage evidence is needed.\n\nSecond review. The full catalogue assigns this altar file to the von Rosenbach Rittergut Thundorf, with old estate shelfmark Lad. 7tima Lit. G Nro. 15 (https://www.gda.bayern.de/gvl/document/a0754d39-7fb7-49d6-ac5f-bc8de21bb8ed). The estate’s related dossier 1676_10.json concerns Catholic use of this very Bergkirche, and 1684_4.json documents the family administrator intervening in religious practice during the same local reorganization. This provenance and the specific church connect the 1690 file to Rosenbach estate affairs. The abstract still leaves the commissioner and payer unidentified, so it cannot establish that the family financed the altar or held a Catholic patronage right.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "StAWü, Geistliche Sachen 1051",

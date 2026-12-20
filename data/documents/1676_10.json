@@ -1,7 +1,11 @@
 {
   "date": "1676-1686",
-  "label": "to review",
-  "research": "The abstract concerns church and religious affairs at Thundorf from 1676 to 1686, including reintroduction of Catholic worship and use of the church. The 1676 handover to the Rosenbach family is established in 1676-06-06.json and https://www.schweinfurter-oberland.de/wp-content/uploads/2019/12/olk-52_web.pdf#page=12, but the abstract does not attribute the church actions or rights to the family. Ownership of the locality at that time alone does not establish direct family involvement; inspect the file for patronage or orders. Reassessment: https://de.wikipedia.org/wiki/Evangelische_Kirche_%28Thundorf%29 places the transition to Catholic Rosenbach lordship in 1676, but does not show who ordered the particular acts in this file. The contemporaneous lordship is a useful context, not direct evidence of family involvement.",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.9,
+  "research": "The abstract concerns church and religious affairs at Thundorf from 1676 to 1686, including reintroduction of Catholic worship and use of the church. The 1676 handover to the Rosenbach family is established in 1676-06-06.json and https://www.schweinfurter-oberland.de/wp-content/uploads/2019/12/olk-52_web.pdf#page=12, but the abstract does not attribute the church actions or rights to the family. Ownership of the locality at that time alone does not establish direct family involvement; inspect the file for patronage or orders. Reassessment: https://de.wikipedia.org/wiki/Evangelische_Kirche_%28Thundorf%29 places the transition to Catholic Rosenbach lordship in 1676, but does not show who ordered the particular acts in this file. The contemporaneous lordship is a useful context, not direct evidence of family involvement.\n\nReassessment: The same Geistliche Sachen series directly names the Rosenbach administrator at Thundorf as issuing a 1684 preaching ban in neighboring Rothhausen (1684_4.json), within this dossier’s 1676–1686 period. The Lauertal parish history connects the change of lordship with concrete changes in worship and parish organization that culminated in the new Catholic parish in 1687 (https://www.lauertal-evangelisch.de/poppenlauer/geschichte/geschichte.html). A later appointment file explicitly records the family’s Protestant parish patronage at Thundorf-Theinfeld (1695_3.json). Together with the grant of Thundorf and its rights in 1676 (1676-06-20.json), this supports Rosenbach involvement in the church reorganization documented here. The abstract leaves the actors for individual measures unspecified.",
   "researchCount": 2,
   "entries": [
     {

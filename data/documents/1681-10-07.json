@@ -1,8 +1,12 @@
 {
   "date": "1681-10-07",
-  "label": "to review",
-  "research": "The sale concerns the Hoeßwinckel house at Altenstadt, described as adjacent to a von Rosenbach estate; provenance is likewise von Rosenbach. The abstract does not show that the adjoining family estate or rights were part of the transfer, and proximity or archival provenance alone is insufficient to identify a house or establish its direct involvement. Consult the deed for easements or other family rights.",
-  "researchCount": 2,
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.88,
+  "research": "The sale concerns the Hoeßwinckel house at Altenstadt, described as adjacent to a von Rosenbach estate; provenance is likewise von Rosenbach. The abstract does not show that the adjoining family estate or rights were part of the transfer, and proximity or archival provenance alone is insufficient to identify a house or establish its direct involvement. Consult the deed for easements or other family rights.\n\nReassessment: The 1676 register drawn up for Bishop Johann Hartmann identifies ancestral Rosenbach holdings at Altenstadt (1676_2.json), and the estate valuation around 1650 includes Altenstadt too (1650_2.json). These strengthen identification of the neighboring estate with the Breuberg house. The full Arcinsys abstract (https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=4658615) still uses that property to locate the Hoeßwinckel residence and records Rosenbach provenance. Neither record identifies the adjacent parcel or shows that a Rosenbach interest formed part of the transfer.\n\nFollow-up reassessment: The 1676 Altenstadt survey (1676_5.json, HStAD F 23 B, 35/3) identifies the Breuberg family’s holdings there, including a Hufe acquired from Buseck in a deed naming Franz Christoph and Johann Konrad (1676-03-24.json). Engelthal’s own resale in 1697 (1697-02-16.json, HStAD B 8, 9/603) again places its Altenstadt freigut beside Rosenbach property and names Robert of Arnsburg as visitator. The 1699 instrument of possession (1699-09-01.json, HStAD B 8, 7/69) separately names Philipp Ludwig, Johann Hartmann and Anton Konrad Philibert as vendors of Rosenbach property in Altenstadt to the same Görtz household. The 1681 deed and the related title records document the location and ownership of the family’s estate within this property cluster and explain the Rosenbach provenance. The family estate serves as a boundary reference in the 1681 deed, and the residence conveyed to Engelthal belonged to Hoeßwinckel. The abstracts leave the precise parcel boundaries open. See the Darmstadt finding aid (https://digitalisate-he.arcinsys.de/hstad/b_8/findbuch.pdf#page=199).",
+  "researchCount": 3,
   "entries": [
     {
       "source": "HStAD, B 8, 7/47",
