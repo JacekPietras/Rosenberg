@@ -7,15 +7,26 @@
   "confidence": 0.93,
   "research": "The archive abstract identifies Friedrich of Brandenburg, Albrecht von Hohenlohe and a debt involving Conrad von Rosenberg, but does not state Conrad’s seat, family or the circumstances. The Geheimes Staatsarchiv catalogue records Friedrich I and Konrad von Rosenberg zum Bartenstein in a separate pledge matter in 1427 (https://archivdatenbank.gsta.spk-berlin.de/midosasearch-gsta/MidosaSEARCH/bph_urkunden/xml/inhalt/GStA_bph_urkunden_1.htm, BPH Urkunden I A Nr. 95); 1421_2.json documents a Conrad at Bartenstein in this year. These are useful leads but do not establish that the debt concerns the same Conrad, especially given contemporary namesakes. The abstract alone does not support a family proposal. Inspection of the linked original letter adds a distinction absent from the abstract: it appears to address a 4,000-gulden debt to “Conrat von Rosenberg dem Alten” and asks Albrecht to join as surety. The reading of the age designation and sum should be checked against the scan. The same-year Bartenstein transaction with Albrecht is a stronger chronological and personal lead, but does not itself identify this creditor or prove that both instruments concern the same transaction.\n\nSecond recorded review. The linked original confirms that Friedrich asks Albrecht to add his seal as surety to the bond for four thousand Rhenish gulden owed to Konrad von Rosenberg the Elder (the manuscript reads “dem Eltern”). In 1425-05-01.json, the Ansbach archive records a receipt by Konrad von Rosenberg der Ältere for the same amount, secured on the Amt Colmberg, a Hohenzollern possession (https://www.gda.bayern.de/gvl/document/8d922467-1cc2-4377-b623-b9ef78c46eea and https://www.historisches-unterfranken.uni-wuerzburg.de/burgen/burgen-ergebnisse.php?eintrag=4220). The distinct designation, amount and Brandenburg financial context strongly support the Franconian creditor. The elder Konrad of Reichelsburg and the younger Konrad of Bartenstein are explicitly distinguished in 1424-04-25_1.json. The 1421 letter does not name Colmberg, so the relationship between the bond and the 1425 receipt remains an inference.",
   "researchCount": 2,
+  "transcribed": true,
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein GA 5 U 3091",
       "url": "https://www.landesarchiv-bw.de/plink/?f=3-194908",
-      "german": "Markgraf Friedrich von Brandenburg an Albrecht von Hohenlohe: Schuld gegen Conrad von Rosenberg.\n\nLaufzeit: 1421\n\nUmfang: 1 Urkunde, Papier",
-      "english": "Margrave Friedrich of Brandenburg to Albrecht von Hohenlohe: debt owed to Konrad von Rosenberg.\n\nTerm: 1421\n\nExtent: 1 charter, paper",
+      "summary": "Markgraf Friedrich von Brandenburg an Albrecht von Hohenlohe: Schuld gegen Conrad von Rosenberg.\n\nLaufzeit: 1421\n\nUmfang: 1 Urkunde, Papier",
+      "german": "Fridrich von gotes genaden Marggraue zu\nBrandenburg etc. vnd Burggraue zu Nuremberg\nVnsern freuntlichen grus zuvor Albrecht herre zu Hohenloch Oheim vnd lieber\ngetrewer wir biten dich mit allem fleisse das du von unsern wegen Geysell\ngen Conrat von Rosenberg dem Eltern für viertausent guldein Reinisch werdest\nund dein Insigel zu dem unsern an diesen seinen schultbrieff henckest von solcher\nGeyselschafft wir unser Erben und nachkomen dich und dein Erben gütlichen\nund on ewrn schaden ledigen und gerne losen wöllen Geben des donerstags\nvor dem Suntage Invocavit Anno Domini millesimo etc. vicesimo primo",
+      "english": "Friedrich, by the grace of God Marggraf zu Brandenburg etc. and Burggraf zu Nürnberg.\nOur friendly greeting beforehand, Albrecht, Herr zu Hohenlohe, Oheim and dear faithful one. We ask you with all diligence that on our behalf you become Geysell (hostage-surety) toward Konrad von Rosenberg der Ältere for four thousand Rhenish gulden, and hang your seal together with ours on this his bond (Schuldbrief). From such Geysell-ship we, our heirs and successors will amicably release you and your heirs, without damage to you, and willingly free you. Given on the Thursday before the Sunday Invocavit, in the year of the Lord one thousand etc. twenty-one.",
       "img": [
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000194908%2F03_0000194908_0001_3-194908-1.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000194908%2F03_0000194908_0001_3-194908-1.jpg",
+          "regions": [
+            {
+              "x": 0.1442,
+              "y": 0.0912,
+              "width": 0.5304,
+              "height": 0.3234,
+              "name": "text"
+            }
+          ]
         },
         {
           "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000194908%2F03_0000194908_0002_3-194908-2.jpg"
@@ -23,18 +34,56 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Hohenlohe"
+      "person": "Friedrich",
+      "personTitle": [
+        "Burggraf zu Nürnberg",
+        "Marggraf zu Brandenburg"
+      ],
+      "type": "generic",
+      "content": "asked Albrecht von Hohenlohe to become Geysell (hostage-surety) toward Konrad von Rosenberg der Ältere and to hang his seal with Friedrich's on the bond."
     },
     {
       "person": "Friedrich",
       "personTitle": [
+        "Burggraf zu Nürnberg",
         "Marggraf zu Brandenburg"
-      ]
+      ],
+      "type": "generic",
+      "content": "promised for himself, his heirs and successors to release Albrecht von Hohenlohe and his heirs from the Geysell-ship amicably and without damage to them."
     },
     {
-      "person": "Konrad von Rosenberg"
+      "person": "Albrecht von Hohenlohe",
+      "personTitle": [
+        "Herr zu Hohenlohe"
+      ],
+      "type": "kin",
+      "of": "Friedrich",
+      "ofTitle": [
+        "Burggraf zu Nürnberg",
+        "Marggraf zu Brandenburg"
+      ],
+      "term": "Oheim"
+    },
+    {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "der Ältere"
+      ],
+      "type": "generic",
+      "content": "was named as the party toward whom Friedrich, Marggraf zu Brandenburg, asked Albrecht von Hohenlohe to become Geysell."
+    }
+  ],
+  "mention": [
+    {
+      "place": "brandenburg"
+    },
+    {
+      "place": "hohenlohe"
+    },
+    {
+      "place": "nuremberg"
     }
   ]
 }

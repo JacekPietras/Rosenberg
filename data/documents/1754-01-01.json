@@ -1,8 +1,12 @@
 {
   "date": "1754-01-01",
-  "label": "to review",
-  "research": "The archival abstract concerns the executioners Johann Michael Schmidt and Thomas Schwarz and a sale of the knacker establishment; Schwarz is described as from Uissigheim. Neither a Rosenberg nor a family estate or right is identified. Uissigheim alone does not prove a connection or disprove kinship; leave unresolved pending fuller records.",
-  "researchCount": 1,
+  "label": [
+    "to review",
+    "Proposed: delete"
+  ],
+  "confidence": 0.96,
+  "research": "Initial review. The archival abstract concerns the executioners Johann Michael Schmidt and Thomas Schwarz and a sale of the knacker establishment; Schwarz is described as from Uissigheim. Neither a Rosenberg nor a family estate or right is identified. Uissigheim alone does not prove a connection or disprove kinship; leave unresolved pending fuller records.\n\nReassessment. The same Wertheim justice fonds later records Thomas Schwarz as executioner at Kreuzwertheim, in a 1768 hide contract (F-Rep. 155 S 464, https://www.landesarchiv-bw.de/plink/?f=7-226419). The Langguth register separately covers Johann Michael Schmidt and Thomas Schwarz in the local executioner succession (https://oelangguth-stiftung.de/index.php/forschung/rezesion-und-register). This supports reading the named parties and sale as a local executioner’s business and dispute, with Uissigheim identifying Schwarz’s earlier location.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "Staatsarchiv Wertheim F-Rep. 155 S 477",

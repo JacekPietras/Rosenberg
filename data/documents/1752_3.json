@@ -1,8 +1,12 @@
 {
   "date": "1752-1850",
-  "label": "to review",
-  "research": "The abstract describes a 1752 Poppenlauer register of fiefs and revenues held jointly with Würzburg and an introduction on local lordships. 1752_4.json separately describes fiefs there held exclusively by the Freiherren von Rosenbach, while the family’s 1747-08-01_2.json fief includes Poppenlauer holdings. The joint register does not name its other holder, however, so shared locality and a separate register cannot establish that its specific rights are the family’s. Consult the introductory history and entries.",
-  "researchCount": 1,
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.98,
+  "research": "Initial review. The abstract describes a 1752 Poppenlauer register of fiefs and revenues held jointly with Würzburg and an introduction on local lordships. 1752_4.json separately describes fiefs there held exclusively by the Freiherren von Rosenbach, while the family’s 1747-08-01_2.json fief includes Poppenlauer holdings. The joint register does not name its other holder, however, so shared locality and a separate register cannot establish that its specific rights are the family’s. Consult the introductory history and entries.\n\nReassessment. The Bavarian catalogue lists the Thundorf Rittergut, Adelsarchiv v. Rosenbach, as provenance for parts I–II (https://www.gda.bayern.de/gvl/document/ac38d1fa-6233-4d14-aff7-66128b10963a). Part III (1752_4.json), by the same revisers in the same year, separately lists the family’s exclusive holdings. The 1747 grant explicitly includes half of the Poppenlauer Vogtei and the Zentgericht, and the Haus der Bayerischen Geschichte identifies Würzburg and Rosenbach as the two contemporary lords and documents revenue payable to both (https://hdbg.eu/juedisches_leben/gemeinde/poppenlauer/1179). The combined evidence identifies the shared lordship. Individual register entries were not examined.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "StAWü, Rentamt Münnerstadt (Bände) 26/a",

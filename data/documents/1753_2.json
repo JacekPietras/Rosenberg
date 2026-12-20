@@ -1,8 +1,12 @@
 {
   "date": "1753",
-  "label": "to review",
-  "research": "The abstract describes studies of the fiefs of Lords von Rosenberg and von Biberehren without identifying persons, individual fiefs or dates. The archive collection and surname alone cannot distinguish the Rosenberg house or establish whether the two families’ fiefs are related. Inspect the two studies for holders, title history and properties.",
-  "researchCount": 1,
+  "label": [
+    "to review",
+    "Proposed: Uissigheim"
+  ],
+  "confidence": 0.89,
+  "research": "Initial review. The abstract describes studies of the fiefs of Lords von Rosenberg and von Biberehren without identifying persons, individual fiefs or dates. The archive collection and surname alone cannot distinguish the Rosenberg house or establish whether the two families’ fiefs are related. Inspect the two studies for holders, title history and properties.\n\nReassessment. The Landesarchiv places these papers under feudal materials in the papers of Hohenlohe archivist Christian Ernst Hansselmann, alongside a register of Hohenlohe vassals (https://www.landesarchiv-bw.de/plink/?f=3-177507). Neumaier documents the Franconian Rosenbergs’ Hohenlohe fiefs (https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/24829/file/BLB_Neumaier_Odenwald_Reichsritterschaft.PDF#page=92). The published survey records Hansselmann’s completion of the Hohenlohe fief inventory in 1752, a year before these drafts. In its list of fiefs granted by Hohenlohe, the survey places Biberehren at Aufstetten and Oberschüpf and Rosenberg at Bartenstein, Niederstetten and Oberschüpf in separate entries (https://journals.wlb-stuttgart.de/index.php/wfr/article/download/6065/5968/11254#page=17, printed pp. 17 and 19). That combination of a documented feudal relationship, both named houses and a shared identifiable holding strongly favors the Franconian house. The drafts are needed to identify the individual fiefs discussed.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein GA 45 Bü 158",

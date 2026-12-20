@@ -64,7 +64,7 @@ Götz, Gocze, Goczen, Goetz, Gotze, Gotzen, Gotzze, Göß, Götzze
 Günther, Guentherus, Guntherus
 Haman, Hanman, Hanmann, Hanmau, Hannman
 Hank
-Hans, Hanemann, Hannes, Hanns, Hanse, Hansen, Hanss, Hanß, Iesco, Ilanns, Ioannes, Iohannes, Jan, Jann, Jeschko, Jescho, Jesco, Jesko, Jessco, Ješek, Joannes, Johan, Johann, Johannes, Johanns, Johans, Jon
+Hans, Hanemann, Hannes, Hanns, Hanse, Hansen, Hanss, Hanß, Iesco, Ilanns, Ioannes, Iohannes, Jan, Jann, Jeschko, Jescho, Jesco, Jesko, Jessco, Ješek, Joannes, Johan, Johann, Johannes, Johanns, Johans, Johanse, Jon
 Hartlieb, Hartlibus
 Hartmann, Hartman, Harttmann
 Hartmut
@@ -95,7 +95,7 @@ Kuno, Cone, Cono, Cune, Cuno, Cuone, Kono, Kuon, Kuone
 Kunz, Chunt, Chuntz, Chuntze, Chunz, Concz, Concze, Conntz, Conntzen, Contz, Contze, Contzen, Conz, Conze, Cuncz, Cuncze, Cunntz, Cunt, Cuntcz, Cuntz, Cuntze, Cuntzen, Cunz, Cuoncz, Cutze, Guntz, Koncze, Kontz, Konz, Konze, Kuncz, Kuncze, Kunczen, Kuntz, Kuntze, Kunze // are shortened versions of Konrad, but not used as it\! [1401 March 5]
 Kurt
 Leonhard, Lenhard, Lenhart, Leonardus, Leonhardus, Leonhart, Lienhard, Lienhart, Linhard, Linhart
-Leopold, Leupold, Leupolt, Lupold, Luppold, Luppolt
+Leopold, Leupold, Leupolt, Lupold, Lupolt, Luppold, Luppolt
 Lionhart
 Lorenz, Lorentz
 Ludwig, Lotz, Lucz, Ludewig, Ludovicus, Luitz, Lutz, Lutze, Lutzo, Lutzonis, Luz
@@ -194,7 +194,7 @@ Juliana, Juliane, Julianen
 Jutta, Guda, Gude, Guota, Guote, Gut, Guta, Gute, Gutta, Jeute, Jude, Judith, Juta
 Katharina, Catharina, Catherine, Katerina, Katherina, Katherine, Kathrein, Keterlin, Ketherlin, Ketlin, Ketterlin, Kettlin
 Kunigunde, Conegundis, Cunegunda, Cunigunda, Konigunt, Kunegunde, Kunegunt, Kunegunth, Kunigunda, Kunigundis, Kunnegunt, Kunnigund
-Kunne
+Kunne, Kun
 Lambert, Lambertus, Lambrecht, Lampert, Lamprecht, Landebert
 Liutgard, Lucgart, Lukarde
 Magdalena, Magdalen, Magdalene, Magdalenen
