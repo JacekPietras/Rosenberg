@@ -1,8 +1,9 @@
 {
   "date": "1667-08-31",
-  "label": "to review",
-  "research": "Two authenticated copies of instruments of 3 October 1650 are described in B 8 7/17. https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails?archivalDescriptionId=3784197 identifies the corresponding B 8 9/522 consent by Katharina Salome Wolff von Todenwarth to a pledge; 1650-10-16.json describes a related Friedberg confirmation of a Todenwarth loan. Neither description establishes a Rosenbach family interest in the transaction, and archival provenance alone is insufficient. Inspect the copy or linked 1667 settlement.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: delete"],
+  "confidence": 0.96,
+  "research": "Two authenticated copies of instruments of 3 October 1650 are described in B 8 7/17. https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails?archivalDescriptionId=3784197 identifies the corresponding B 8 9/522 consent by Katharina Salome Wolff von Todenwarth to a pledge; 1650-10-16.json describes a related Friedberg confirmation of a Todenwarth loan. Neither description establishes a Rosenbach family interest in the transaction, and archival provenance alone is insufficient. Inspect the copy or linked 1667 settlement.\n\nReassessment. The original B 8 9/522 has separate regests with matching folios. Fols. 40–43v authenticate Salome’s further 400-florin loan from Johann Baptist von Hoeßwinckel, secured on Altenstadt property to finance Anton Christian’s planned marriage. Fols. 44–46 authenticate Katharina Salome’s consent to that pledge. The March 1667 recess identifies the 1650 loan among those enforced against the Todenwarth side for the Hoeßwinckel and Gloxin claimants. Katharina Salome’s later dealings with the Rosenbach heirs are separate from this pledge and consent. https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=14519 https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=3784197 https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=4850779",
+  "researchCount": 2,
   "entries": [
     {
       "source": "HStAD, B 8, 7/17, Bl. 40-43v",
