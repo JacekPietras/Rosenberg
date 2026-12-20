@@ -1,8 +1,12 @@
 {
   "date": "1620-1630",
-  "label": "to review",
-  "research": "The Bamberg archive inventory describes a mixed chronological collection of feudal petitions, including Schaumberg, Seckendorff and other families, without naming a Rosenberg in the stored contents. The full archival index lists Georg Sigmund von Rosenberg as an indexed person (https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++C5166E47-0E07-4217-A2FD-2FB09B9D90D5), but the index gives no transaction or identity detail linking that name to this family. Inspect the specific file item before classification; no proposal.",
-  "researchCount": 2,
+  "label": [
+    "to review",
+    "Proposed: Uissigheim"
+  ],
+  "confidence": 0.97,
+  "research": "The Bamberg archive inventory describes a mixed chronological collection of feudal petitions, including Schaumberg, Seckendorff and other families, without naming a Rosenberg in the stored contents. The full archival index lists Georg Sigmund von Rosenberg as an indexed person (https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++C5166E47-0E07-4217-A2FD-2FB09B9D90D5), but the index gives no transaction or identity detail linking that name to this family. Inspect the specific file item before classification; no proposal.\n\nSecond recorded review. The archive indexes Georg Sigmund von Rosenberg explicitly for Lehenhof 979. The matching Haltenbergstetten lord is named in the 1586 enfeoffment (1586-08-08.json) and lived until 1630. Neumaier documents his dealings with Johann Gottfried, bishop of both Würzburg and Bamberg, during the same period and names him as guardian of Hans Christoph von Seckendorff in a separate feudal record. Several members of that family appear in the Bamberg collection. The full name, chronology and feudal network support Franken. The catalogue does not say which item names Georg Sigmund or in what capacity. https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/13009/file/BLB_Neumaier_Bauland.pdf#page=86 https://d-nb.info/1269121669/34#page=17\n\nFollow-up review. The same Bamberg Lehenhof index lists Wolf Joseph von Wirsberg, Reinhard Gottfried von Wirsberg and Georg Sigmund von Rosenberg together in sequence. The separately catalogued Lehenhof 3972 names all three in one 1619 petition: Georg Sigmund asks that his Vetter Reinhard Gottfried succeed to the circulating Wirsberg fiefs after Wolf Joseph’s death (1619_5.json). The exact combination in the same archive makes the identity of the indexed Haltenbergstetten lord highly secure and points to Wirsberg succession papers in the 1620–1630 file. The 1619 record is a separate file. The folio, date and precise role of Georg Sigmund within Lehenhof 979 await inspection of that analog file. https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++245761FE-57FC-40D5-9449-B2B0944862A4",
+  "researchCount": 3,
   "entries": [
     {
       "source": "StABa, Hochstift Bamberg, Lehenhof 979",

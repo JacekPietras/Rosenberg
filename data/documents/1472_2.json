@@ -1,21 +1,19 @@
 {
   "date": "1472",
-  "label": [
-    "to review",
-    "Proposed: Rosenbach"
-  ],
-  "confidence": 0.98,
+  "label": "Rosenbach",
   "research": "The Wertheim file concerns Philipp Synold’s claim against Count Wilhelm and includes testimony by Ruprecht von Rosenbach, rendered Rosenberg in English. His specific family affiliation and relationship, if any, to Philipp Synold are not established by this abstract. The parallel 1472-11-04.json concerns a different claim by Philipp Synolt to an estate at Rosenbach but does not establish their kinship.\n\nReassessment: The related Wertheim feud file (1470_13.json) supplies the distinctive bridge: its September 1472 settlement between the same Count Wilhelm and Philipp Synolt compensates Philipp for knocking down the servant and restores his Burglehen, while naming Palatine Friedrich as mediator. Philipp's 1451 deed gives his full name, Philips Synold von Rosenbach (1451-02-07.json), and 1441-03-04.json and 1445-09-26.json establish his parentage and the same Überau fief across his minority and majority. This litigation thus concerns a member of the Breuberg Rosenbach family even without identifying the deponent. The feud file calls another participant Weiprecht and 1468-08-01_1.json and 1468-08-01_2.json show Ruprecht and Wippracht used in parallel copies for an Ortenberg transaction. The 1472 deposition itself would be needed to resolve that variant here. https://www.landesarchiv-bw.de/plink/?f=7-268371 https://www.landesarchiv-bw.de/plink/?f=3-196041 https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=6046474",
-  "researchCount": 2,
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 24 Nr. 221",
       "url": "https://www.landesarchiv-bw.de/plink/?f=7-8371",
       "german": "Philipp Synold klagt vor dem kurpfälzischen Hofgericht gegen Graf Wilhelm von Wertheim. Er fordert Schadensersatz für den Verlust eines Hengstes, eines Knechts und eines Harnisch sowie die Zahlung des ausstehenden Burglehens.\n\nLaufzeit: 1472\n\nEnthält: Enthält: Kundschaften von Ruprecht von Rosenbach, Graf Ludwig von Isenburg-Büdingen und anderen zu den Vorwürfen; Schreiben von Philipp Synold; Schreiben von Pfalzgraf Friedrich bei Rhein;\nEnthält auch: Schreiben von Graf Wilhelm von Wertheim an Herrn von Heldersheim wegen der Gefangennahme des breubergischen Amtmanns Ulner von Dieburg und einer Ladung vor das pfalzgräfliche Hofgericht (Konzept); Quittungen Synolds über den Erhalt des Burglehens; Urteil des Hofgerichts (Kopien)\n\nUmfang: 22 Blätter",
-      "english": "Philipp Synold sues Count Wilhelm von Wertheim before the Electoral Palatine Court, seeking compensation for the loss of a stallion, a servant, and armor, as well as payment of the outstanding castle fief.\n\nDate range: 1472.\n\nContents: Depositions by Ruprecht von Rosenberg, Count Ludwig von Isenburg-Büdingen, and others concerning the allegations; letters from Philipp Synold and from Palatine Count Friedrich by the Rhine. Also includes a letter (draft) from Count Wilhelm von Wertheim to the lord of Heldersheim concerning the capture of Ulner von Dieburg, Amtmann zu Breuberg, and a summons before the Palatine court; Synold's receipts for the castle fief; and copies of the court's judgment.\n\nExtent: 22 leaves."
+      "english": "Philipp Sinold von Rosenbach sues Count Wilhelm von Wertheim before the Electoral Palatine Court, seeking compensation for the loss of a stallion, a servant, and armor, as well as payment of the outstanding castle fief.\n\nDate range: 1472.\n\nContents: Depositions by Ruprecht von Rosenbach, Count Ludwig von Isenburg-Büdingen, and others concerning the allegations; letters from Philipp Sinold von Rosenbach and from Palatine Count Friedrich by the Rhine. Also includes a letter (draft) from Count Wilhelm von Wertheim to the lord of Heldersheim concerning the capture of Ulner von Dieburg, Amtmann zu Breuberg, and a summons before the Palatine court; Synold's receipts for the castle fief; and copies of the court's judgment.\n\nExtent: 22 leaves."
     }
   ],
   "mention": [
+    {
+      "person": "Philipp Sinold von Rosenberg"
+    },
     {
       "person": "Ruprecht von Rosenberg"
     },

@@ -1,8 +1,12 @@
 {
   "date": "1621",
-  "label": "to review",
-  "research": "The archive abstract describes Hohenlohe’s dispute with unnamed von Rosenberg claimants over four tithe sheaves at Sichertshausen. It gives no individual, seat or title establishing the historical house holding the right. The original items or a contemporary tithe register are needed; regional overlap alone is insufficient.",
-  "researchCount": 2,
+  "label": [
+    "to review",
+    "Proposed: Uissigheim"
+  ],
+  "confidence": 0.95,
+  "research": "The archive abstract describes Hohenlohe’s dispute with unnamed von Rosenberg claimants over four tithe sheaves at Sichertshausen. It gives no individual, seat or title establishing the historical house holding the right. The original items or a contemporary tithe register are needed; regional overlap alone is insufficient.\n\nSecond recorded review. The 1554 Sichertshausen dispute names Zeisolf von Rosenberg in a claim to the noval tithe at the same village (1554_7.json). The 1591 rent and dues register of Georg Sigmund von Rosenberg zu Haltenbergstetten also covers Sichertshausen (1591_4.json), and the Weikersheim finding aid groups the current case with disputes against the Rosenbergs and their Hatzfeld successors. These links support the Haltenbergstetten branch of Franken. The archival abstract leaves the individual claimants and the legal basis of the four sheaves unspecified. https://www.landesarchiv-bw.de/plink/?f=3-37563 https://www.landesarchiv-bw.de/plink/?f=3-75290\n\nFollow-up review. The Weikersheim finding aid puts this file alongside We 10 Bü 1987, another Hohenlohe–Rosenberg case over tithe taken from named Sichertshausen fields, and a separate file about Haltenbergstetten land occupied by named Hohenlohe subjects from Sichertshausen. The 1847 Oberamtsbeschreibung describes Sichertshausen’s tithes as attached to the Weikersheim office and traces its acquisition from Comburg in 1483. This explains why Hohenlohe challenged collection there even though Georg Sigmund’s Haltenbergstetten rent book includes the village. The cases concern different named holders and fields, so they cannot identify Martin Bach’s exact parcel or tell whether Georg Sigmund directed the taking. https://www2.landesarchiv-bw.de/ofs21/olf/struktur.php?bestand=19918&sprungId=3302774&letztesLimit=suchen https://de.wikisource.org/wiki/Beschreibung_des_Oberamts_Gerabronn/Kapitel_B_20",
+  "researchCount": 3,
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein We 10 Bü 2013",

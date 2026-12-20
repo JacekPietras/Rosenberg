@@ -1,23 +1,21 @@
 {
   "date": "1560",
-  "label": [
-    "to review",
-    "Proposed: Rosenbach"
-  ],
-  "confidence": 0.99,
+  "label": "Rosenbach",
   "research": "The Marburg catalogue names sisters Anna and Jude von Rosenbach on admission to Marienhausen (https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=4401052). Marienhausen supplied nuns to Niederilbenstadt in 1566 (https://www.praemonstratenser.de/74.html). Judith von Rosenbach is documented as head of the Ilbenstadt nunnery in 1587 (1587-03-26.json), and a 1609 order names J. von Rosenbach for readmission to Marienhausen after transfer to Niederilbenstadt (1609_11.json). These convent links support a possible identification of Jude with Judith but the notices give no parentage. The 1560 Lindheim-family marriage settlement (1560-02-07.json) mentions Katharina's unnamed sister and does not establish a relationship to Anna or Jude.\n\nReassessment. Wolf's Germania Sacra explicitly identifies the Aulhausen sisters as members of the noble Rosenbach house of the lordship of Breuberg. The entries for Elisabeth, Anna and Jutta name Konrad von Rosenbach, co-holder of Lindheim, and Anna von Büches of Staden as their parents, and identify Jude with Jutta, also called Judith, Guda and other variants (pp. 1181, 1183–1188, https://personendatenbank.germania-sacra.de/files/books/3.F._16_Wolf_Ilbenstadt.pdf#page=1201). Dietz's 1566 statement names two professed sisters at Aulhausen, and Humbracht table 67 identifies the pair as Anna and Judith at Marienhausen in 1560. Their respective rings bear the same demi-lion in a divided shield. Germania Sacra also links Judith's 1587 transaction and the 1609 readmission order to Jutta, confirming the prior leads in 1587-03-26.json and 1609_11.json. This supports Rosenbach for both women.",
-  "researchCount": 3,
   "entries": [
     {
       "source": "HStAM, 86, 25997",
       "url": "https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=4401052",
       "german": "Aufnahme der Schwestern Anna und Jude von Rosenbach in das Kloster Marienhausen\n\nLaufzeit: 1560",
-      "english": "Admission of the sisters Anna and Jude von Rosenbach to Marienhausen Convent."
+      "english": "Admission of the sisters Anna and Jutta von Rosenbach to Marienhausen Convent."
     }
   ],
   "mention": [
     {
-      "place": "rosenberg-town"
+      "person": "Anna von Rosenberg"
+    },
+    {
+      "person": "Jutta von Rosenberg"
     }
   ]
 }

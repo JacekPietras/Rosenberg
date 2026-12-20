@@ -1,8 +1,9 @@
 {
   "date": "1626-1711",
-  "label": "to review",
-  "research": "The Nuremberg archive describes Kehlmünz debt records, including a 1707 matter involving Martin Schwarzen and Bartel Wagner von Rosenberg. The latter wording may be a locative rather than his surname, and the abstract identifies no Rosenberg family interest. Neither unrelated nor delete is established without the underlying case and identities; no proposal.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: delete"],
+  "confidence": 0.86,
+  "research": "The Nuremberg archive describes Kehlmünz debt records, including a 1707 matter involving Martin Schwarzen and Bartel Wagner von Rosenberg. The latter wording may be a locative rather than his surname, and the abstract identifies no Rosenberg family interest. Neither unrelated nor delete is established without the underlying case and identities; no proposal.\n\nSecond review. Folio 144 is one of five local debt matters listed by the Heilsbronn office. The catalogue’s genitive Bartel Wagners von Rosenberg places the established surname Wagner before a place designation, paralleling Leonhard Ott zu Kleinhaslach in the same list. Kehlmünz was a local Heilsbronn holding (https://www.dietenhofen.de/unsere-gemeinde/ortsteile) and the nearby Rosenberg is independently documented as a Rügland settlement under the Crailsheim lordship after the Vestenberg transfer (https://www.ruegland.de/Gemeinde-Ruegland/Ortsteile/Rosenberg.html). The listed matter is a private debt involving Wagner and Schwarzen. The wording and administrative context support a place-name reference and a deletion proposal. The actual folio was unavailable for verification, so the exact residence remains an inference.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "StAN, Fürstentum Ansbach, Klosterverwalteramt Heilsbronn, Bände 467/6",

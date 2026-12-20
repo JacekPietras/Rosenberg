@@ -21,15 +21,15 @@ Compare people, chronology, places, roles, and relationships. A shared surname o
 
 ### Shared regions and overlapping place evidence
 
-Regional presence narrows candidates but does not identify a family. `Franken` and Mönch both have Bauland/Odenwald associations; distinguish Schenk using Roßberg/Schenkenschloss and office or service evidence. Lengenfelder, Raydenbach, Voit, and Wirt are associated with Rosenberg near Sulzbach, but `Franken` can also appear in Sulzbach records.
+Regional presence narrows candidates but does not identify a family. `Uissigheim` and Mönch both have Bauland/Odenwald associations; distinguish Schenk using Roßberg/Schenkenschloss and office or service evidence. Lengenfelder, Raydenbach, Voit, and Wirt are associated with Rosenberg near Sulzbach, but `Franken` can also appear in Sulzbach records.
 
 Brandenburg includes distinct Rosenburg, Querfurt, Barby, and Bredow-associated groups; a place reference does not establish continuity. The South Bohemian Rožmberks (`Czechia`) held lands in the Austrian Mühlviertel, while the Orsini-Rosenberg and Kamptal families are separate Austrian houses. Use the specific evidence in `ai_2026.json` to distinguish them.
 
 Choose the applicable labels:
 
-- `Franken` for the Bauland/Odenwald von Rosenberg family.
+- `Uissigheim` for the Bauland/Odenwald von Rosenberg family.
 - For another family, use the corresponding label from `data/distinctFamilies.md`, with readable capitalization. Some labels cover multiple families: `Sulzbach` covers the Lengenfelder, Raydenbach, Voit, and Wirt groups. Identify the specific group when possible but use the shared label.
-- `Unrelated` when the document mentions a person with the Rosenberg surname who is clearly outside `Franken` and the families in `data/distinctFamilies.md`, such as a villager named for a place called Rosenberg or someone born there. A place association alone does not establish that the person is unrelated.
+- `Unrelated` when the document mentions a person with the Rosenberg surname who is clearly outside `Uissigheim` and the families in `data/distinctFamilies.md`, such as a villager named for a place called Rosenberg or someone born there. A place association alone does not establish that the person is unrelated.
 - `delete` when the document has no relation to a historical Rosenberg family or its kin and does not qualify for `Unrelated`. Propose `Proposed: delete`; do not delete or move the document.
 
 `delete` and `Unrelated` are alternatives to family labels, not additional labels for a document classified to a family.

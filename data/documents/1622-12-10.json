@@ -1,8 +1,12 @@
 {
   "date": "1622-12-10",
-  "label": "to review",
-  "research": "The German abstract grants safe conduct to Johann Dietrich Christoph von Rosenbach; the English misrenders Rosenberg. Johann Dietrich von Rosenbach of Lindheim is a possible contemporary but the additional Christoph and absence of an office, place or relationship prevent a reliable identity match. Inspect the original safe-conduct and genealogy.",
-  "researchCount": 2,
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.85,
+  "research": "The German abstract grants safe conduct to Johann Dietrich Christoph von Rosenbach; the English misrenders Rosenberg. Johann Dietrich von Rosenbach of Lindheim is a possible contemporary but the additional Christoph and absence of an office, place or relationship prevent a reliable identity match. Inspect the original safe-conduct and genealogy.\n\nSecond recorded review. Contemporary correspondence identifies the Lindheim co-heir Johann Dietrich von Rosenbach as a Mainz councillor receiving wartime reports in 1622–1624 (1622_2.json), and 1617_4.json names him as a war commissioner. The safe-conduct survives in the Schlitz-Görtz charter collection. The Germanisches Nationalmuseum records that Johann Dietrich succeeded his father at Stammheim and that the estate later passed to Schlitz-Görtz in 1699, giving a concrete provenance link. The ordinary name and setting support family attribution. The regest’s additional Christoph remains unexplained, so the exact identification with the Lindheim co-heir is provisional. The father Johann Dietrich and the separately documented son Philipp Christoph should remain distinct. https://schloesser.gnm.de/wiki/Florstadt-Stammheim%2C_Schloss https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=3105983\n\nFollow-up review. Humbracht, table 67, gives the relevant Stammheim and Lindheim branch in detail. It names Johann Dieterich, the Mainz councillor, and separately names his son Philipp Christoph, born in 1613. The near-contemporary Fulda charter of 26 May 1623 (1623-05-26_1.json) also names the adult as Johann (Hans) Dietrich von Rosenbach and identifies him as a sealer. The additional name Christoph still occurs only in the safe-conduct regest among these records. The pedigree and charter narrow the leading candidate but leave it open whether Christoph was in the original, a catalogue expansion, or part of another person’s name. The Arcinsys record describes the original printed form and has no public scan link. https://digital.blb-karlsruhe.de/blbihd/content/pageview/4149878 https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=3818154",
+  "researchCount": 3,
   "entries": [
     {
       "source": "HStAD, B 8, 6/143",

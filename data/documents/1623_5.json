@@ -1,8 +1,12 @@
 {
   "date": "1623",
-  "label": "to review",
-  "research": "The file describes an unnamed Rosenberg family contesting Teutonic Order hunting rights in the Spitalwald and Üttingshof district. 1534-06-18.json records Uissigheim Georg von Rosenberg zu Schweigern as arbitrator in a dispute over different tithe rights at Üttingshof, but mediation and the shared place do not establish which family possessed the contested hunting rights nearly a century later. The RKG commission or settlement should name the claimants.",
-  "researchCount": 2,
+  "label": [
+    "to review",
+    "Proposed: Uissigheim"
+  ],
+  "confidence": 0.94,
+  "research": "The file describes an unnamed Rosenberg family contesting Teutonic Order hunting rights in the Spitalwald and Üttingshof district. 1534-06-18.json records Uissigheim Georg von Rosenberg zu Schweigern as arbitrator in a dispute over different tithe rights at Üttingshof, but mediation and the shared place do not establish which family possessed the contested hunting rights nearly a century later. The RKG commission or settlement should name the claimants.\n\nSecond recorded review. In 1517 Hans Thoman von Rosenberg zu Boxberg sold jurisdiction over this exact Üttingshof estate to the Teutonic Order and its Mergentheim hospital (1517-06-04_2.json). The 1537 transfer to the hospital records that his father Arnold had obtained those rights by a judgment of the Imperial Chamber Court against the Order (1537-06-25.json). The same hunting inventory also records a dispute between Albrecht von Rosenberg zu Boxberg and the Order over hunting-related matters on Mergentheim territory in 1560 (B 321 Bü 16). The earlier Üttingshof sale concerns jurisdiction. The later lawsuit concerns hunting, and the regest neither names the litigants nor states the legal basis of the claim. The estate, parties and earlier disputes together support Franken. https://www.monasterium.net/mom/DE-StALB/DOKommendeMergentheimII/fond?block=14 https://www.landesarchiv-bw.de/plink/?f=2-5867959\n\nFollow-up review. Bavarian Reichskammergericht inventory D 988 (Bestellnr. 4534) names Albrecht Christoph and Georg Sigmund among Albrecht von Rosenberg’s male fief heirs in litigation over woods and feudal rights at Dainbach and Sachsenflur, including a separate reference to disputed hunting rights in neighbouring Unterschüpf. Both brothers are again named together in the Sachsenflur bond of 1626 (1626-02-22_3.json). The same Teutonic Order also disputed nearby Edelfingen with the Rosenbergs and Adelsheims in a separate imperial commission of 1623–1628 (1623_4.json), the exact span of this hunting dossier. This places the two brothers in the strongest candidate branch during the lawsuit. The inventories do not equate any of these proceedings or name the signatories of B 321 Bü 37. https://www.gda.bayern.de/fileadmin/user_upload/PDFs_fuer_Publikationen/Archivinventare/50-07-D-RKG-Inventar_Online-Druckfassung.pdf#page=320 https://www.landesarchiv-bw.de/plink/?f=2-1014790",
+  "researchCount": 3,
   "entries": [
     {
       "source": "Staatsarchiv Ludwigsburg B 321 Bü 37",
