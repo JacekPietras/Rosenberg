@@ -1,7 +1,11 @@
 {
   "date": "1665",
-  "label": "to review",
-  "research": "The catalogue identifies an exchange involving Uissigheim in 1665. Its participants and the corresponding images within the bundle are not identified in the abstract. The images cover the entire bundle; their individual allocation has not been established. The remaining bundle description is retained in 1157_1.json.",
+  "label": [
+    "to review",
+    "Proposed: Uissigheim"
+  ],
+  "confidence": 0.96,
+  "research": "The catalogue identifies an exchange involving Uissigheim in 1665. Its participants and the corresponding images within the bundle are not identified in the abstract. The images cover the entire bundle; their individual allocation has not been established. The remaining bundle description is retained in 1157_1.json.\n\nReassessment. Helmut Neumaier identifies the Uissigheim parish patronage as a right that the Hatzfeldt counts took over from the Rosenbergs and subsequently exchanged with Kloster Bronnbach for the Kupprichhausen patronage. LEO-BW identifies the same exchange and places the Uissigheim right in Rosenberg hands from 1545. The record thus follows the disposition of a specific former right of the Bauland house through its successors. Neumaier and the Uissigheim gazetteer entry date the exchange to 1664, while the Kupprichhausen entry agrees with the archive’s 1665 date. The exact date and corresponding images in the bundle remain unverified. https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/21015/file/BLB_Neumaier_Ganerbschaft_Schuepf_Altes_Reich.pdf#page=20 https://www.leo-bw.de/en/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/3818/Uissigheim https://www.leo-bw.de/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/3680/Kupprichhausen",
   "researchCount": 2,
   "entries": [
     {
