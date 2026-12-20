@@ -1,7 +1,11 @@
 {
   "date": "1701-1800",
-  "label": "to review",
-  "research": "The Würzburg abstract describes an undated eighteenth-century extract from the Thundorf rent book concerning bailiwick rights and the village court of Poppenlauer. 1684-03-23_2.json identifies Franz Rudolf von Rosenbach’s sons as holders of Thundorf and Poppenlauer property, but this abstract does not date the underlying rent book or identify whose particular bailiwick is being described. The extract is needed before attributing these rights.",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.94,
+  "research": "The Würzburg abstract describes an undated eighteenth-century extract from the Thundorf rent book concerning bailiwick rights and the village court of Poppenlauer. 1684-03-23_2.json identifies Franz Rudolf von Rosenbach’s sons as holders of Thundorf and Poppenlauer property, but this abstract does not date the underlying rent book or identify whose particular bailiwick is being described. The extract is needed before attributing these rights.\n\nReassessment. The full catalogue identifies the extract as an analogue record from the Thundorf Rittergut, Adelsarchiv von Rosenbach (https://www.gda.bayern.de/gvl/document/865b4c53-fc05-4141-9c07-86880889a18d). The 1718 and 1720 Thundorf investitures (1718-07-11_2.json and 1720-09-07_1.json) explicitly grant the sons of Anton Philibert von Rosenbach half of the Poppenlauer Vogtei. The parish history also records the 1676 purchase of half of the Poppenlauer Dorfgericht by the Rosenbach family (https://www.lauertal-evangelisch.de/poppenlauer/geschichte/geschichte.html). These are the specific local rights studied in the extract, supporting attribution to the Breuberg house. The regest does not date the underlying Salbuch or establish the precise terms of presiding over the village court.",
   "researchCount": 2,
   "entries": [
     {

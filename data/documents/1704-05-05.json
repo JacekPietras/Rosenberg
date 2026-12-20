@@ -1,7 +1,11 @@
 {
   "date": "1704-05-05",
-  "label": "to review",
-  "research": "The abstract states that Adolph Karl von Bettendorf acquired an Ober-Mörlen residence from unnamed von Rosenbach sellers and then sold it to Eugen Alexander von Wetzel. 1659_2.json describes the Breuberg family’s former von Hees and von Karsbach Obermörlen estates, but neither abstract identifies this particular residence with those properties. Obtain the previous sale or chain of title; shared surname and place alone are insufficient.",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.95,
+  "research": "The abstract states that Adolph Karl von Bettendorf acquired an Ober-Mörlen residence from unnamed von Rosenbach sellers and then sold it to Eugen Alexander von Wetzel. 1659_2.json describes the Breuberg family’s former von Hees and von Karsbach Obermörlen estates, but neither abstract identifies this particular residence with those properties. Obtain the previous sale or chain of title; shared surname and place alone are insufficient.\n\nReassessment. The 1792 fief reversal (1792-09-17_2.json) expressly incorporates the charter of 5 May 1704 and confirms the same residence, intermediaries and Rosenbach prior ownership. Peter Heckert's local account identifies the separate Rosenbach estate at Ankergasse and reports Dieffenbach's 1845 description of Wetzel and Hees arms dated 1704 at its entrance (https://www.peterheckert.de/ausflugsziele-hessen/wetterau-west/). This matches the date, buyer and former Hees holdings in the Breuberg family's 1659 inventory (1659_2.json). The state monument inventory confirms a separate manorial seat at Ankergasse and dates Wetzel possession of the present Schloss to 1683 (https://denkxweb.denkmalpflege-hessen.de/7341/ and https://denkxweb.denkmalpflege-hessen.de/7358/). The converging property history supports Rosenbach. The earlier sale deed and the sellers' given names remain unverified.",
   "researchCount": 2,
   "entries": [
     {

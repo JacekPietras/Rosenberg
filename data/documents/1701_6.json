@@ -1,7 +1,11 @@
 {
   "date": "1701-1800",
-  "label": "to review",
-  "research": "The archive inventory includes a von Rosenbach pedigree or attestation among numerous canonry-eligible families, but gives no Rosenbach names, arms or places within that item. The Fulda provenance and surname are leads to the Breuberg family, not a proof of identity. The actual pedigree needs examination; the first ten digitized images listed in the record do not identify which leaf contains it.",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.99,
+  "research": "The archive inventory includes a von Rosenbach pedigree or attestation among numerous canonry-eligible families, but gives no Rosenbach names, arms or places within that item. The Fulda provenance and surname are leads to the Breuberg family, not a proof of identity. The actual pedigree needs examination; the first ten digitized images listed in the record do not identify which leaf contains it.\n\nReassessment. The digitized dossier includes a handwritten list of pedigrees. Scan 2, item 2, names Philipp Christoph von Rosenbach (https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=6669061&selectId=164148939). The 1659 family rent book (1659_2.json) identifies him as the brother of Johann Hartmann and co-commissioner of the inventory of the Stammheim and Lindheim ancestral estates. Germania Sacra independently identifies Philipp Christoph as a Fulda capitular (https://personendatenbank.germania-sacra.de/index/gsn/068-00442-001), and the Fulda charter HStAM, Urk. 75, 1887 records his appointment as provost of Blankenau (https://arcinsys.hessen.de/arcinsys/list.action?nodeid=g44026&page=1). The named pedigree and these offices and estates identify the Breuberg house. The list identifies the subject of the pedigree, without establishing every relationship on the pedigree itself.",
   "researchCount": 2,
   "entries": [
     {

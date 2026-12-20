@@ -26,7 +26,7 @@ Burkhard, Burchard, Burchart, Burckhart, Burkard
 Busso
 Casimir, Kasimir, Kazmirus
 Caspar, Caſpar, Casper, Kaspar
-Christoph, Chriftoph, Christof, Christoff, Christoffel, Christophel, Christpoh, Gristoph
+Christoph, Chriftoph, Christof, Christoff, Christoffel, Christophel, Christopherus, Christpoh, Gristoph
 Cornelius, Cornelis
 Derick, Darck
 Diether, Dieter, Dytheri
@@ -45,7 +45,7 @@ Erhard
 Erkinger
 Ernst, Arnest, Arnestus, Ehrenfried, Erinze, Erwin
 Frank // check if that is franz or friederich
-Franz, Franziskus
+Franz, Franciscus, Franziskus
 Friedmann, Fredeman, Frideman, Fridman, Friedemann
 Friedrich, Frederick, Fridereich, Friderich, Friderici, Friderico, Fridericus, Fridrich, Friedericus, Fritz, Fritze, Friz, Frize
 Frizo

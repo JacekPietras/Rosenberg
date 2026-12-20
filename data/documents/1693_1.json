@@ -1,12 +1,7 @@
 {
   "date": "1693",
-  "label": [
-    "to review",
-    "Proposed: Rosenbach"
-  ],
-  "confidence": 0.97,
+  "label": "Rosenbach",
   "research": "The abstract lists accounts of Rosenbach revenues in Lindheim and environs, later Görtz and then Schrautenbach, but no named owner or specific holding. 1659_2.json records Breuberg family ancestral properties at Lindheim; https://de.wikipedia.org/wiki/Burg_Lindheim describes Rosenbach/Görtz involvement and later Schrautenbach possession. These are leads but the abbreviated accounts do not identify their precise property or establish title continuity to those individual estates. Inspect the accounts.\n\nSecond review. The connection is stronger than the shared locality. 1660_3.json and 1631_3.json describe Rosenbach properties at Lindheim with the same subsequent Görtz ownership, while 1659_2.json inventories the ancestral Wetterau holdings for Johann Hartmann and Philipp Christoph. The corresponding Schlitz charter fonds explicitly includes Lindheim and Rosenbach family records as prior provenance (https://arcinsys.hessen.de/arcinsys/showFondsDetails.action?fondsId=22), and the target entry sits among the Schlitz accounts for outside holdings at Lindheim (https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=4147897). The named succession and earlier family records establish the house; the precise parcels represented by the revenue lines remain unspecified.",
-  "researchCount": 2,
   "entries": [
     {
       "source": "HStAD, F 23 B, 208 B",
