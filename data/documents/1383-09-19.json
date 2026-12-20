@@ -1,10 +1,6 @@
 {
-  "researchCount": 1,
   "date": "1383-09-19",
-  "label": [
-    "Schenk"
-  ],
-  "confidence": 0.99,
+  "label": "Schenk",
   "research": "The 1458 vidimus transcribes a 1383 charter naming Ritter Eberhart Schenck von Rosenberg and his wife Agnes as sellers of their Eigenleute to Bishop Gerhard of Würzburg. They expressly reserve their own people in castle and village Rosenberg. JL 425 Bd 2 Qu. 217 (1385-02-19_1.json) describes the same distinctive sale for 300 pounds Heller, with the same wife, buyer and exception, and spells the name Roßberg. Agnes is independently named as the knight’s widow in 1384-03-03.json. The reference to Boxberg concerns recovery of the bishop’s people and does not identify a right or participant of the Bauland Rosenbergs. The Rötelsee summary matches the separate 1385-02-19_2.json transaction, so the transcription controls the classification. https://www.historisches-unterfranken.uni-wuerzburg.de/burgen/burgen-einzeln.php?burg=231",
   "transcribed": true,
   "entries": [
@@ -36,7 +32,7 @@
   ],
   "facts": [
     {
-      "person": "Eberhard Schenk von Roßberg",
+      "person": "Eberhard Schenk von Rosenberg",
       "personTitle": [
         "Ritter"
       ],
@@ -44,7 +40,7 @@
       "of": "Agnes"
     },
     {
-      "person": "Eberhard Schenk von Roßberg",
+      "person": "Eberhard Schenk von Rosenberg",
       "personTitle": [
         "Ritter"
       ],
@@ -52,17 +48,17 @@
       "content": "sold, together with his wife Agnes, all their Eigenleute (women, men and children) living in the offices, courts, Zenten and fortified villages of Gerhard, Bishop of Würzburg, to the bishop, his successors and the Hochstift Würzburg."
     },
     {
-      "person": "Eberhard Schenk von Roßberg",
+      "person": "Eberhard Schenk von Rosenberg",
       "type": "generic",
       "content": "excepted from the sale the Armleute living in the castle and village of Roßberg."
     },
     {
-      "person": "Eberhard Schenk von Roßberg",
+      "person": "Eberhard Schenk von Rosenberg",
       "type": "generic",
       "content": "agreed that Armleute of his who moved from Roßberg into the bishop's offices, courts, Zenten or fortified villages could be reclaimed by him or his heirs within a year and would then be returned to him."
     },
     {
-      "person": "Eberhard Schenk von Roßberg",
+      "person": "Eberhard Schenk von Rosenberg",
       "type": "generic",
       "content": "agreed that Armleute of the bishop or the Hochstift who moved to Roßberg [?] could be reclaimed by the bishop or his representative within a year and would then be returned to him."
     }
@@ -73,9 +69,6 @@
       "personTitle": [
         "Bischof zu Würzburg"
       ]
-    },
-    {
-      "place": "boxberg-town"
     },
     {
       "place": "rosenberg-town"
