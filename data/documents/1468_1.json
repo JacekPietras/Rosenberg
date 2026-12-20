@@ -7,11 +7,14 @@
   "confidence": 0.94,
   "research": "The original expands the terse service regest. It names Jörg von Rosenberg in the service of counts Kraft and Albrecht of Hohenlohe against the Berlichingens and records compensation for service losses. The sealed acknowledgment in 1468_2.json names the same counts, opposing family and losses in the same year, and Jörg asks Wilhelm von Dottenheim to co-seal. Wilhelm is documented as Ulrich von Rosenberg's cousin and co-holder at Schüpf in 1463_8.json. Together the matching transaction and the Franconian association support the family assignment. The record gives Jörg no seat or parentage, so his exact placement within the house remains open.",
   "researchCount": 1,
+  "transcribed": true,
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein GA 5 U 2780",
       "url": "https://www.landesarchiv-bw.de/plink/?f=3-194345",
       "summary": "Jörg von Rosenberg: Dienstleistung.\n\nLaufzeit: 1468\n\nUmfang: 1 Schr.",
+      "german": "zu mercken alls Jorg von Rosenberg iczo in der wolgeborne herren hern Craffts und hern\nAlbrechts Grauen von Hohenlo und zu Ziegenhain hilff gegen den von Berlichingen\nund andern gewesen ist / und in solicher hilff / etliche pfferde harnasch und anders vor\nloren und ouch sust schaden genomen hat des sind die Grauen von Hohenlo mit\nJorgen von Rosenberg mit ir aller willen und wissen gutlichen vertragen also das\ndie Grauen von Hohenlo Jorgen geben sollen umb seinen hengst den Schymel [?] so\ner verlorn hat hundert guldin / umb das pfferdt so Durheintz sin knecht geritten\nund verlorn hat sechtzig guldin / fur Burcken [?] verlorn pfferdt funff und viertzig guldin\nfur Leupolts Jorgen knecht verlorn pfferdt vierund zwentzig guldin und dann fur\nein pfferdt do derselbe Lupolt zu tode geritten hat funff und vierczig guldin und so\nhat Jorge geantwort Joslins [?] pfferdt sins knechts / das haben die Grauen von Hohenlo\nJorgen wider und darzu umb den schaden den dasselbe pfferdt gelitten hat daruff gebe\nfunff und dreytzig guldin und hat aber ein pfferdt geantwort ist Philipps von Calbach\ngewesen das haben die Grauen von Hohenlo im auch wider und daruff fur den\nschaden desselben pfferdes gelitten geben acht guldin Item des Thrumeters verlorn pfferdt\nzehen guldin / und dann umb vierundzwentzig guldin umb zwei verlorn Harnosch\ndas macht alles In ein Summe vierdhalbhundert und eine guldin gebirt iglichem\nherren zum halbteil hundert und sechsthalben und siebentzig guldin und do hat\nJorge gelihen umb habern siebentzehen guldin und dann dem Hanns Becken\nhat Jorg vier guldin gelihen und an der vorgeschrieben Summe aller habe die Grauen\nvon Hohenlo Jorgen bezalt siebentzig guldin dieselben im an der vorgenanten Summe\nabgezogen werden und uber dieselben bezalten Summe sollen die Grauen von Hohenlo\nJorgen von Rosenberg die andern auszstenden Summe guldin geben und bezalen uff\nSand Mertins tag nehstkompt und wann Jorg also bezalet und uszgericht ist\nSo sol er alsbalde In der bezalung den obgenanten Grauen geben ein quittantzie fur\nalle scheden bisz uff den tag gelitten und sust nach notdurfft lutende alles ongeverde\nund des alles zu bekenntnusse und dieser zetel zwen glich lutende ausz einander\ngeschnitten der die Grauen von Hohenlo eine und Jorg den andern hat Geschehen\nzu Orengaw [?] Am Montag vor Sand Michels tag Anno domini m cccc lxviii",
+      "english": "Note that Georg von Rosenberg was in the aid of the well-born lords, Lord Kraft and Lord Albrecht, Counts of Hohenlohe and of Ziegenhain, against those von Berlichingen and others, and in that aid lost several horses, harness and other things, and also otherwise suffered damage. Therefore the Counts of Hohenlohe have amicably come to an agreement with Georg von Rosenberg, with the will and knowledge of them all, that the Counts of Hohenlohe shall give Jörg for his service: for his stallion Schymel [?], which he lost, one hundred gulden; for the horse that Durheintz, his servant, rode and lost, sixty gulden; for the horse lost by Burcken [?], forty-five gulden; for the horse lost by Leupolt, Jörg's servant, twenty-four gulden; and then for a horse that the same Lupolt rode to death, forty-five gulden. And Jörg has handed over the horse of Joslin [?], his servant. The Counts of Hohenlohe have this back from Jörg, and in addition give thirty-five gulden for the damage that horse suffered. And he has also handed over a horse that belonged to Philipp von Calbach. This too the Counts of Hohenlohe have back from him, and for the damage that same horse suffered they give eight gulden. Item, for the trumpeter's lost horse, ten gulden, and then twenty-four gulden for two lost harnesses. That makes altogether one sum of three and a half hundred and one gulden, which comes to each lord, as his half, one hundred and five and a half and seventy gulden. And Jörg lent seventeen gulden for oats, and Jörg lent four gulden to Hanns Becken. And of the aforewritten whole sum the Counts of Hohenlohe have paid Jörg seventy gulden, which are to be deducted for him from the aforementioned sum. And beyond that paid sum, the Counts of Hohenlohe shall give and pay Georg von Rosenberg the other outstanding sum of gulden on next St. Martin's day. And when Jörg has been thus paid and satisfied, he shall then, at the payment, give the aforementioned Counts a quittance free of all damages suffered up to that day, and otherwise as needed, without deceit. And in testimony of all this, this slip has been made in two identically worded copies cut apart from one another, of which the Counts of Hohenlohe have one and Jörg the other. Done at Orengau [?] on the Monday before St. Michael's day, in the year of the Lord 1468.",
       "img": [
         {
           "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000194345%2F03_0000194345_0001_3-194345-1.jpg",
@@ -31,9 +34,65 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Kraft von Hohenlohe",
+      "personTitle": [
+        "Graf von Hohenlohe",
+        "Graf zu Ziegenhain"
+      ],
+      "type": "title"
+    },
+    {
+      "person": "Albrecht von Hohenlohe",
+      "personTitle": [
+        "Graf von Hohenlohe",
+        "Graf zu Ziegenhain"
+      ],
+      "type": "title"
+    },
+    {
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "gave aid to Kraft von Hohenlohe and Albrecht von Hohenlohe, Counts of Hohenlohe and Ziegenhain, against those von Berlichingen and others."
+    },
+    {
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "lost horses, harness and other goods and suffered further damage while giving that aid."
+    },
+    {
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "reached an amicable settlement with Kraft von Hohenlohe and Albrecht von Hohenlohe, Counts of Hohenlohe, under which they were to compensate him for his service and losses."
+    },
+    {
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "handed over to the Counts of Hohenlohe a horse that had belonged to Philipp von Calbach."
+    },
+    {
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "was to receive the outstanding balance of the compensation from the Counts of Hohenlohe on the next St. Martin's day."
+    },
+    {
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "was to give the Counts of Hohenlohe a quittance for all damages suffered up to that day once he had been paid in full."
+    },
+    {
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "kept one of two identically worded slips cut apart from each other, of which the Counts of Hohenlohe kept the other."
+    }
+  ],
   "mention": [
     {
-      "person": "Georg von Rosenberg"
+      "place": "berlichingen"
+    },
+    {
+      "place": "hohenlohe"
     }
   ]
 }
