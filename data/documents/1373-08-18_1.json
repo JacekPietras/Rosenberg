@@ -1,9 +1,10 @@
 {
   "date": "1373-08-18",
   "place": "Fürstenwalde",
-  "label": "to review",
-  "research": "One source record gives the place spelling “für Furstenwalde.” The two abbreviated regests describe Charles IV’s assignment of Upper Palatinate lands including Rosenberg to Otto. Compare 1373-08-15.json: Rosenberg near Sulzbach was associated with several distinct families, but these abstracts do not identify their rights or participation in the sovereign transfer. A fuller charter may clarify the relationship, so the classification remains unresolved.",
-  "researchCount": 2,
+  "label": ["to review", "Proposed: Sulzbach"],
+  "confidence": 0.91,
+  "research": "One source record gives the place spelling “für Furstenwalde.” The full text of Karl IV’s August 18 charter in Conferenz-Protocolle (Vienna, 1805), annex III, pp. 5–6, expressly grants Rosenberg and the other named lands with their lordships, vassalage and appurtenances (https://archive.org/details/10332164bsb/page/n216/mode/1up). This list is separate from the additional castles subject to Bohemian feudal or opening rights. The Wittelsbach acknowledgment of 16 October 1374 restates the transfer and explicitly includes fiefs and vassals (https://archive.org/details/10332164bsb/page/n218/mode/1up, annex IV, pp. 6–8). Schnelbögl’s edition of the crown’s 1366–68 Böhmisches Salbüchlein, p. 107, identifies Niklas von Raydenbach’s residence, smithy and three smallholdings at Rosenberg as fiefs. It also lists Jörg Voit’s Rosenberg holding, formerly held by the Haintaler for castle service, with a qualification that it had become alienated from the lordship (https://www.digitale-sammlungen.de/en/view/bsb00044498?page=107). Page 96 separately lists a former Voit castle-service holding held by Raydenbach and a castle-service allotment held by Ortel Lengenvelder under Sulzbach (https://www.digitale-sammlungen.de/en/view/bsb00044498?page=96). In October 1373 Niklas and Ortel are both described as seated at Rosenberg and as brothers-in-law (1373-10-19.json). The explicit scope of the grant and the documented crown fiefs and service holdings support Sulzbach. The sources do not identify each holder who rendered homage or received a fresh investiture, and the 1372 Bamberg fief sale (1372-05-22_2.json) concerns a separate title.",
+  "researchCount": 4,
   "entries": [
     {
       "source": "[RIplus] Regg. Karl IV. n. 8017",
