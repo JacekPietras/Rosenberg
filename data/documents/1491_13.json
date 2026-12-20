@@ -1,0 +1,28 @@
+{
+  "date": "1491",
+  "label": [
+    "to review",
+    "Proposed: Uissigheim"
+  ],
+  "confidence": 0.94,
+  "research": "The catalogue names Jörg von Rosenberg and Count Albrecht von Hohenlohe. The research in 1491_11.json gives the evidence linking the 1491 surety requests to Georg (Jörg) von Rosenberg zu Boxberg. The catalogue excerpt gives no seat or seal.",
+  "entries": [
+    {
+      "source": "Hohenlohe-Zentralarchiv Neuenstein GL 5 Bü 298",
+      "url": "https://www.landesarchiv-bw.de/plink/?f=3-597250",
+      "german": "24. Jörg von Rosenberg bittet Graf Albrecht von Hohenlohe Bürge gegenüber Jörg Pfalzgraf bei Rhein zu werden, 1491;",
+      "english": "24. Georg von Rosenberg asks Albrecht von Hohenlohe, Graf to become surety for Jörg, Count Palatine of the Rhine, 1491."
+    }
+  ],
+  "mention": [
+    {
+      "person": "Albrecht von Hohenlohe",
+      "personTitle": [
+        "Graf"
+      ]
+    },
+    {
+      "person": "Georg von Rosenberg"
+    }
+  ]
+}

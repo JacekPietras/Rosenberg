@@ -1,0 +1,25 @@
+{
+  "date": "1565",
+  "label": [
+    "to review",
+    "Proposed: Uissigheim"
+  ],
+  "confidence": 0.93,
+  "research": "This record represents the judgment in Q 14. The catalogue describes both documents jointly and gives a shared folio reference. The full text and individual folio boundaries are unavailable in the catalogue. The defendant city in the enclosing case is Rothenburg ob der Tauber. https://www.gda.bayern.de/fileadmin/user_upload/PDFs_fuer_Publikationen/Archivinventare/50-07-D-RKG-Inventar_Online-Druckfassung.pdf#page=260\n\nSee 1565_31.json for the family attribution and the unresolved subject of the 1565 litigation.",
+  "entries": [
+    {
+      "source": "BayHStA, Reichskammergericht 1277",
+      "url": [
+        "https://www.gda.bayern.de/gvl/document/cbb19031-7bbc-4981-8d43-394f17841b3e",
+        "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++23614645-C6D4-400B-A247-F67E9F21958F&parent_id="
+      ],
+      "german": "Causales und Urteil von 1565 im Rechtsstreit der bekl. Reichsstadt mit Zaisolf von Rosenberg (fol. 101v ff.)",
+      "english": "pleadings and judgment of 1565 in the defendant imperial city's legal dispute with Zaisolph von Rosenberg (fol. 101v ff.)"
+    }
+  ],
+  "mention": [
+    {
+      "person": "Zaisolph von Rosenberg"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "date": "1565",
+  "label": [
+    "to review",
+    "Proposed: Uissigheim"
+  ],
+  "confidence": 0.93,
+  "research": "This record represents the pleadings in Q 14. The catalogue describes both documents jointly and gives a shared folio reference. The full text and individual folio boundaries are unavailable in the catalogue. The defendant city in the enclosing case is Rothenburg ob der Tauber. https://www.gda.bayern.de/fileadmin/user_upload/PDFs_fuer_Publikationen/Archivinventare/50-07-D-RKG-Inventar_Online-Druckfassung.pdf#page=260\n\nThe later Rothenburg–Teutonic Order hunting case preserves pleadings and judgment from Rothenburg’s 1565 litigation with Zaisolf von Rosenberg (Q 14, fol. 101v ff.). 1565_12.json independently records a dispute between the same parties in 1565 over the Rothenburg Schultheiß of Oberstetten arresting Valentin Seytz on Rosenberg territory. 1558_7.json places Zaisolf and Rothenburg in a dispute over the Niederstetten tithe, and 1558-07-21_2.json names Zaisolf zu Haltenbergstetten in nearby dealings over hunting rights. These links favor Uissigheim for the embedded litigation. Whether the 1565 judgment concerns the Seytz arrest and how it bears on the later hunting case remain open. Rothenburg’s own inventory identifies A 250 as a hunting dispute with Rosenberg spanning 1533–1568 and A 252 as a dispute with that family over hunting in the Landwehr. A 249 and A 251 separately concern two detained citizens and distraint, with the latter proceedings independently documented by the 1572 imperial instrument in 1572-12-17.json. These holdings establish that more than one dispute could be cited. A 250 is the closest subject and date match for the 1565 exhibit, while the judgment in RKG 1277, Q 14, fol. 101v ff. is the direct source for its exact subject. https://stadt.rothenburg.de/fileadmin/Stadt_Rothenburg/Stadt/Geschichte/Stadtarchiv/12_a_Hauptrepertorium_Alter_Bestand.pdf#page=12",
+  "researchCount": 1,
+  "entries": [
+    {
+      "source": "BayHStA, Reichskammergericht 1277",
+      "url": [
+        "https://www.gda.bayern.de/gvl/document/cbb19031-7bbc-4981-8d43-394f17841b3e",
+        "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++23614645-C6D4-400B-A247-F67E9F21958F&parent_id="
+      ],
+      "german": "Causales und Urteil von 1565 im Rechtsstreit der bekl. Reichsstadt mit Zaisolf von Rosenberg (fol. 101v ff.)",
+      "english": "pleadings and judgment of 1565 in the defendant imperial city's legal dispute with Zaisolph von Rosenberg (fol. 101v ff.)"
+    }
+  ],
+  "mention": [
+    {
+      "person": "Zaisolph von Rosenberg"
+    }
+  ]
+}
