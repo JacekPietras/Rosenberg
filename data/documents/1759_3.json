@@ -1,12 +1,7 @@
 {
   "date": "1759",
-  "label": [
-    "to review",
-    "Proposed: Rosenbach"
-  ],
-  "confidence": 0.93,
+  "label": "Rosenbach",
   "research": "BayHStA Gesandtschaft Paris 141 is catalogued undated and before 1759 (https://www.gda.bayern.de/gvl/document/a7b25ebc-5966-418d-8eeb-2b6d3adf9447). The French manuscript names Jean Christophe Rodolphe, Baron de Rosenbach. It also names Hugo Wolfgang von Kesselstatt as provost and Karl Emmerich Franz von Breidbach-Bürresheim as dean, offices they simultaneously held in 1724–1738, and lists Philipp Karl von Eltz among the capitular canons before his elevation as archbishop in 1732 (https://www.deutsche-biographie.de/sfz15016.html). Its last domicellar, Friedrich Karl Joseph von Erthal, was sworn in 1731 according to the printed 1759 Mainz calendar, p. 4 (https://www.dilibri.de/stbmz/periodical/pageview/1425882). Taken together the names and ranks point to about 1731–1732. WIAG’s Mainz roster search returns one Rosenbach, Lothar Gotfried Rudolph Heinrich Joseph, a Mainz canon from 1702 until 1733 according to Hersche, no. MZ162 (https://wiag-vocab.adw-goe.de/id/WIAG-Pers-CANON-24936-001). The identical surname, Rudolf name element, office and reconstructed chronology favor him despite the two differing given names in the Paris list. Biedermann, Baunach, table CXXXI, and 1718-07-11_2.json identify that canon as Anton Philibert’s son of the Thundorf family. The 1731–1732 window dates the personnel represented and may precede the surviving copy.",
-  "researchCount": 3,
   "entries": [
     {
       "source": "BayHStA, Gesandtschaft Paris 141",
@@ -15,13 +10,15 @@
         "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++4026394A-880A-4F95-9E14-F42F2DEF21E0&parent_id="
       ],
       "german": "Liste der Domherren in Mainz, darin an Einzelfällen:\nKesselstatt, Hugo Wolfgang Baron von, Hoheneck, Wildrich Marsilius Baron von, Eltz, Philipp Karl Baron von, Waldenburg, Johann Adolf Baron von, Guimnich, Friedrich Wilhelm Baron von, Warsberg, Anselm Franz Ernst Baron von, Ingelheim, Anselm Franz Baron von, Hoheneck, Johann Franz Jakob Anton Baron von, Sickingen, Kasimir Anton Baron von, Sickingen, Heinrich Oswald Baron von, Walderdorff, Johann Hugo Baron von, Greiffenklau, Philipp Karl Heinrich Baron von, Rosenbach, Johann Christoph Rudolf Baron von, Knebel, Franz Anton Gottfried Baron von, Bettendorf, Anselm Friedrich Baron von, Kesselstatt, Joseph Franz Baron von, Groschlag, Franz Rudolf Baron von, Eltz, Hugo Franz Karl Baron von, Erthal, Johann Ludwig Christian von, Bubenheim, Lothar Franz Ignaz von, Sickingen, Johann Philipp Baron von, Stadion, Lothar Georg Joseph Graf von, Breidenbach, Emrich Joseph Baron von, Wolffskehl, Johann Philipp Otto Friedrich von, Metternich, Lothar Ferdinand Graf von, Bettendorf, Lothar Franz Baron von, Breidenbach, Karl Wilhelm Joseph Adam Baron von, Schönborn, Melchior Friedrich Graf von, Schenck von Schmidberg, Karl Joseph, Eltz-Utingen, Philipp Anton von, Waldbott von Bassenheim, Franz Karl Graf von, Dalberg, Franz Karl Anton Eberhard Baron von, Greiffenklau, Johann Philipp Baron von, Galen, Franz Arnold Baron von, Schenk Graf zu Castel, Franz Joseph, Hatzfeld, Karl Friedrich Anton Graf von, Waldenburg, Karl Joseph Baron von, Dalberg, Karl Joseph Baron von und Erthal, Friedrich Karl Joseph Baron von",
-      "english": "List of the canons of Mainz, including in individual cases: Kesselstatt, Hugo Wolfgang Baron von; Hoheneck, Wildrich Marsilius Baron von; Eltz, Philipp Karl Baron von; Waldenburg, Johann Adolf Baron von; Guimnich, Friedrich Wilhelm Baron von; Warsberg, Anselm Franz Ernst Baron von; Ingelheim, Anselm Franz Baron von; Hoheneck, Johann Franz Jakob Anton Baron von; Sickingen, Kasimir Anton Baron von; Sickingen, Heinrich Oswald Baron von; Walderdorff, Johann Hugo Baron von; Greiffenklau, Philipp Karl Heinrich Baron von; Rosenbach, Johann Christoph Rudolf Baron von; Knebel, Franz Anton Gottfried Baron von; Bettendorf, Anselm Friedrich Baron von; Kesselstatt, Joseph Franz Baron von; Groschlag, Franz Rudolf Baron von; Eltz, Hugo Franz Karl Baron von; Erthal, Johann Ludwig Christian von; Bubenheim, Lothar Franz Ignaz von; Sickingen, Johann Philipp Baron von; Stadion, Lothar Georg Joseph Graf von; Breidenbach, Emrich Joseph Baron von; Wolffskehl, Johann Philipp Otto Friedrich von; Metternich, Lothar Ferdinand Graf von; Bettendorf, Lothar Franz Baron von; Breidenbach, Karl Wilhelm Joseph Adam Baron von; Schönborn, Melchior Friedrich Graf von; Schenck von Schmidberg, Karl Joseph; Eltz-Utingen, Philipp Anton von; Waldbott von Bassenheim, Franz Karl Graf von; Dalberg, Franz Karl Anton Eberhard Baron von; Greiffenklau, Johann Philipp Baron von; Galen, Franz Arnold Baron von; Schenk Graf zu Castel, Franz Joseph; Hatzfeld, Karl Friedrich Anton Graf von; Waldenburg, Karl Joseph Baron von; Dalberg, Karl Joseph Baron von; and Erthal, Friedrich Karl Joseph Baron von.",
+      "english": "List of the canons of Mainz, including in individual cases: Kesselstatt, Hugo Wolfgang Baron von; Hoheneck, Wildrich Marsilius Baron von; Eltz, Philipp Karl Baron von; Waldenburg, Johann Adolf Baron von; Guimnich, Friedrich Wilhelm Baron von; Warsberg, Anselm Franz Ernst Baron von; Ingelheim, Anselm Franz Baron von; Hoheneck, Johann Franz Jakob Anton Baron von; Sickingen, Kasimir Anton Baron von; Sickingen, Heinrich Oswald Baron von; Walderdorff, Johann Hugo Baron von; Greiffenklau, Philipp Karl Heinrich Baron von; Johann Christoph Rudolf Baron von Rosenbach; Knebel, Franz Anton Gottfried Baron von; Bettendorf, Anselm Friedrich Baron von; Kesselstatt, Joseph Franz Baron von; Groschlag, Franz Rudolf Baron von; Eltz, Hugo Franz Karl Baron von; Erthal, Johann Ludwig Christian von; Bubenheim, Lothar Franz Ignaz von; Sickingen, Johann Philipp Baron von; Stadion, Lothar Georg Joseph Graf von; Breidenbach, Emrich Joseph Baron von; Wolffskehl, Johann Philipp Otto Friedrich von; Metternich, Lothar Ferdinand Graf von; Bettendorf, Lothar Franz Baron von; Breidenbach, Karl Wilhelm Joseph Adam Baron von; Schönborn, Melchior Friedrich Graf von; Schenck von Schmidberg, Karl Joseph; Eltz-Utingen, Philipp Anton von; Waldbott von Bassenheim, Franz Karl Graf von; Dalberg, Franz Karl Anton Eberhard Baron von; Greiffenklau, Johann Philipp Baron von; Galen, Franz Arnold Baron von; Schenk Graf zu Castel, Franz Joseph; Hatzfeld, Karl Friedrich Anton Graf von; Waldenburg, Karl Joseph Baron von; Dalberg, Karl Joseph Baron von; and Erthal, Friedrich Karl Joseph Baron von.",
       "img": [
         {
-          "src": "https://www.gda.bayern.de/digitalisat/iiif/a7b25ebc-5966-418d-8eeb-2b6d3adf9447/1/full/max/0/default.jpg"
+          "src": "https://www.gda.bayern.de/digitalisat/iiif/a7b25ebc-5966-418d-8eeb-2b6d3adf9447/1/full/max/0/default.jpg",
+          "deleted": true
         },
         {
-          "src": "https://www.gda.bayern.de/digitalisat/iiif/a7b25ebc-5966-418d-8eeb-2b6d3adf9447/2/full/max/0/default.jpg"
+          "src": "https://www.gda.bayern.de/digitalisat/iiif/a7b25ebc-5966-418d-8eeb-2b6d3adf9447/2/full/max/0/default.jpg",
+          "deleted": true
         },
         {
           "src": "https://www.gda.bayern.de/digitalisat/iiif/a7b25ebc-5966-418d-8eeb-2b6d3adf9447/3/full/max/0/default.jpg"
@@ -37,13 +34,16 @@
       "place": "erthal"
     },
     {
+      "person": "Hans Christoph Rudolf von Rosenberg",
+      "personTitle": [
+        "Baron"
+      ]
+    },
+    {
       "place": "ingelheim"
     },
     {
       "place": "mainz"
-    },
-    {
-      "place": "rosenberg-town"
     },
     {
       "place": "sickingen"

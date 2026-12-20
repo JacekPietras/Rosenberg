@@ -1,9 +1,7 @@
 {
   "date": "1773",
   "label": "Rosenbach",
-  "confidence": 0.95,
   "research": "The Würzburg archive names the widowed baroness Amalia von Rosenbach purchasing a house at Gaukönigshofen; the English incorrectly reads Rosenberg. 1774_1.json names an Amalia von Rosenbach intending a foundation at Thundorf, but a common given name and approximate date do not establish that she is the same widow. Her spouse, kin or the original petition are needed to identify the family.\n\nSecond review. The full catalogue indexes the purchaser as Amalia Freifrau von Rosenbach (https://www.gda.bayern.de/gvl/document/1f82ef61-6352-45a2-89ca-dbc497fc2ab7). This is a property petition at a documented 18th-century holding of the baronial family. Gaukönigshofen’s municipal history dates the acquisition of its Freihof with knightly rights to 1716, and the Haus der Bayerischen Geschichte documents the family’s Freihof in 1769 (https://gaukoenigshofen.de/storage/app/media/2024-03-04-abschlussbereicht-isek-gaukoenigshofen.pdf#page=17 and https://hdbg.eu/juedisches_leben/gemeinde/gaukoenigshofen/1056). The same name and title occur in the family’s Thundorf estate archive one year later (1774_1.json), strengthening the family attribution without settling personal identity. Romberg, Germania Sacra, p. 451, records both Sidonia Maria Amalia Rosina Groß zu Trockau and a second wife for the Arnstein Amtmann Adelbert von Rosenbach, so the first wife’s name alone does not establish the widow’s identity (https://personendatenbank.germania-sacra.de/files/books/3.F.%204%20Romberg%20Bischoefe.pdf#page=465). The petition summary does not identify the deceased spouse or the house as the Freihof.",
-  "researchCount": 2,
   "entries": [
     {
       "source": "StAWü, Hochstift Würzburg Weltliche Regierung Gebrechenamt VII R 022",
@@ -12,7 +10,7 @@
         "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++268FB2F1-FFF1-4717-BC1C-DA8EE8EF0DFF&parent_id="
       ],
       "german": "Röttingen\nGesuch der verwitweten Freifrau Amalia von Rosenbach um Bestätigung des Kaufs eines Wohnhauses in Gaukönigshofen (LK Ochsenfurt)",
-      "english": "Röttingen\nPetition by the widowed Baroness Amalie von Rosenberg for confirmation of the purchase of a residence in Gaukönigshofen (Ochsenfurt district)"
+      "english": "Röttingen\nPetition by the widowed Baroness Amalie von Rosenbach for confirmation of the purchase of a residence in Gaukönigshofen (Ochsenfurt district)"
     }
   ],
   "mention": [

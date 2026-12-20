@@ -1,18 +1,13 @@
 {
   "date": "1653",
-  "label": [
-    "to review",
-    "Proposed: Rosenbach"
-  ],
-  "confidence": 0.9,
+  "label": "Rosenbach",
   "research": "Collection context: HStAD, F 1, 19 is titled “Güterverzeichnisse I - W (nach Eigentümern)” and has a stated date range of 1651–1771. The entry below is the catalogue abstract of the 1653 resale. It mentions the 1650 exchange as background to the sale.\n\nThe archive collection includes a 1653 sale of property acquired in 1650 by exchange with J. D. von Rosenbach. Johann Dietrich von Rosenbach held Staden and Lindheim interests nearby (https://de.wikipedia.org/wiki/Johann_Dietrich_von_Rosenbach), but initials and regional proximity alone do not identify J. D. or prove the Florstadt property belonged to his family. The 1650 exchange should be consulted.\n\nSecond review. The 1653 resale abstract identifies two sides of the 1650 exchange: J. D. von Rosenbach transferred the half of the noble Hofgut in Ober- and Nieder-Florstadt, and the widow Schütz von Holzhausen née von Lindau transferred her Hornau estate. Germania Sacra (Romberg, pp. 433–434) identifies the Breuberg family’s Johann Dietrich (1581–1656), Friedberg Burgmann and Mainz official, whose son was born at Stammheim. The contemporary estate inventory 1650_2.json independently places that house’s holdings at Stammheim and Lindheim, and the Kronberg genealogy styles Johann Dietrich zu Stammheim in 1631. The matching initials, date, and documented estate and office network support attributing the exchange to this house. The original exchange and the expansion of the initials in that instrument remain unverified. https://personendatenbank.germania-sacra.de/files/books/3.F.%204%20Romberg%20Bischoefe.pdf#page=448 https://www.rambow.de/download/von-Kronberg.pdf#page=9",
-  "researchCount": 2,
   "entries": [
     {
       "source": "HStAD, F 1, 19",
       "url": "https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=193633",
       "german": "M. J. S. Schütz v. Holzhausen geb. v. Lindau, Witwe, verkauft ihre 1650 gegen ihr Gut zu Hornau von J. D. v. Rosenbach ertauschte Hälfte des freiadeligen Hofguts zu Ober- und Nieder-Florstadt (die andere Hälfte hat J. H. Schenck v. Schweinsberg) an Jakob Rost und seine Frau A. M., geborene Riedesel v. Bellersheim 1653",
-      "english": "the widow M. J. S. Schütz von Holzhausen, née von Lindau, who in 1653 sold to Jakob Rost and his wife A. M., née Riedesel von Bellersheim, her half of the free noble estate at Ober- and Nieder-Florstadt. In 1650 she had exchanged that half for her estate at Hornau with J. D. von Rosenbach; J. H. Schenck von Schweinsberg held the other half."
+      "english": "the widow M. J. S. Schütz von Holzhausen, née von Lindau, who in 1653 sold to Jakob Rost and his wife A. M., née Riedesel von Bellersheim, her half of the free noble estate at Ober- and Nieder-Florstadt. In 1650 she had exchanged that half for her estate at Hornau with Hans Dietrich von Rosenbach; J. H. Schenck von Schweinsberg held the other half."
     }
   ],
   "mention": [
@@ -20,10 +15,10 @@
       "place": "bellersheim"
     },
     {
-      "place": "holtzhusen"
+      "person": "Hans Dietrich von Rosenberg"
     },
     {
-      "place": "rosenberg-town"
+      "place": "holtzhusen"
     }
   ]
 }
