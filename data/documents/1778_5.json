@@ -1,8 +1,9 @@
 {
   "date": "1778",
-  "label": "to review",
-  "research": "The Wertheim abstract describes the admission of Matthes Rast of Rosenberg as citizen and master tailor and the guild’s objection. Rast is the surname and Rosenberg the place; no family right or member is named. The brief abstract does not establish whether the underlying file involves a historical family right or kin; inspect the full record before proposing deletion.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: delete"],
+  "confidence": 0.95,
+  "research": "The Wertheim abstract describes the admission of Matthes Rast of Rosenberg as citizen and master tailor and the guild’s objection. Rast is the surname and Rosenberg the place; no family right or member is named.\n\nReassessment. The detailed catalogue files the admission and objection under the tailors’ guild in Zunftsachen: Stadt und Grafschaft Wertheim, locating the abstract’s hiesigen citizenship in Wertheim (https://www2.landesarchiv-bw.de/ofs21/olf/druckansicht.php?id_titlaufn=8469334&bestand=53063). Rosenberg identifies the tailor’s origin. The same year, occupation and origin make court tailor Johann Matthias Kast in 1778_4.json a possible comparison, but the catalogue gives Rast here and Kast there, and the files concern distinct decisions. The citizenship and guild dispute supports deletion independently of whether the two names identify one man.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "Staatsarchiv Wertheim R-Rep. 100f Nr. 276",

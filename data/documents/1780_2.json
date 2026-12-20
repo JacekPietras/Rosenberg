@@ -1,8 +1,9 @@
 {
   "date": "1780",
-  "label": "to review",
-  "research": "The Crailsheim archive concerns Katharina Barbara Krämer and possible fathers Simon Böllot of Rosenberg and shepherd Lohr. Böllot is a surname and Rosenberg a place; the abstract identifies no Rosenberg family member or family affair. The brief abstract does not establish whether the underlying file involves a historical family right or kin; inspect the full record before proposing deletion.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: delete"],
+  "confidence": 0.96,
+  "research": "The Crailsheim archive concerns Katharina Barbara Krämer and possible fathers Simon Böllot of Rosenberg and shepherd Lohr. Böllot is a surname and Rosenberg a place; the abstract identifies no Rosenberg family member or family affair.\n\nReassessment. The Nuremberg catalogue places the analog file in the Crailsheim lordship archive for Rügland (https://www.gda.bayern.de/gvl/document/c2a32ab4-25a3-4f7d-a82b-b54de86c7801). Its abstract calls Simon Böllot a man from Rosenberg and identifies Lohr as the lordship’s shepherd’s servant. The municipality records that the Crailsheim Rittergut Rügland exercised local jurisdiction and held the properties of Rosenberg by the late eighteenth century, after the Vestenberg branch ended (https://www.ruegland.de/Gemeinde-Ruegland/Ortsteile/Rosenberg.html). This identifies a local paternity case under the later lordship. The abstract leaves the father’s identity open.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "StAN, Adelsarchiv Crailsheim, Familienkonsulentie und Herrschaft Rügland, Neues Archiv 1219",

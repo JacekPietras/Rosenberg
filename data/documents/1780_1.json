@@ -1,8 +1,9 @@
 {
   "date": "1780",
-  "label": "to review",
-  "research": "The Wertheim abstract concerns admission of Lorenz Häfner of Sindolsheim and a dispensation for his close kinship with Katharina Häfner of Rosenberg. Häfner is their surname and Rosenberg her place; no Rosenberg family member or affair is named. The brief abstract does not establish whether the underlying file involves a historical family right or kin; inspect the full record before proposing deletion.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: delete"],
+  "confidence": 0.94,
+  "research": "The Wertheim abstract concerns admission of Lorenz Häfner of Sindolsheim and a dispensation for his close kinship with Katharina Häfner of Rosenberg. Häfner is their surname and Rosenberg her place; no Rosenberg family member or affair is named.\n\nReassessment. The Wertheim catalogue files this under Receptiones: Amt Rosenberg, 1774–1782, alongside admissions of subjects, including Johann Mathes Häfner in a separate case (https://www2.landesarchiv-bw.de/ofs21/olf/druckansicht.php?id_titlaufn=8457526&bestand=52971). The abstract identifies Lorenz and Katharina as Häfners from Sindolsheim and Rosenberg respectively. Their stated close kinship is the ground for the dispensation. The catalogue context and Löwenstein-Wertheim-Rochefort’s purchase of Rosenberg in 1730 (https://www.leo-bw.de/en/themenmodul/juedisches-leben-im-suedwesten/orte/baden/rosenberg) support attribution to later subject admission and marriage administration. The degree of kinship is unspecified.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "Staatsarchiv Wertheim R-Rep. 69h Nr. 100",

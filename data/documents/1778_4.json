@@ -1,8 +1,9 @@
 {
   "date": "1778",
-  "label": "to review",
-  "research": "The archive records Johann Matthias Kast of Rosenberg’s appointment as court tailor in Wertheim; Kast is his surname and Rosenberg his place. 1778_3.json records the same appointment. No family affair is identified. The brief abstract does not establish whether the underlying file involves a historical family right or kin; inspect the full record before proposing deletion.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: delete"],
+  "confidence": 0.98,
+  "research": "The detailed catalogue places this Wertheim court-tailor appointment under Dienersachen, letter K, with Regierung provenance and the earlier filing heading Dienerschaft (https://www2.landesarchiv-bw.de/ofs21/olf/druckansicht.php?id_titlaufn=8540030&bestand=52808). The neighbouring 1778 appointment file, deleted/1778_3.json, names the same Johann Matthias Kast as the appointee (https://www.landesarchiv-bw.de/plink/?f=7-389804). Kast is his surname and Rosenberg is his origin. The appointment belongs to the Wertheim court of the period when Löwenstein-Wertheim-Rochefort held Rosenberg, acquired in 1730 (https://www.leo-bw.de/en/themenmodul/juedisches-leben-im-suedwesten/orte/baden/rosenberg). Both descriptions identify a personnel appointment and supply no indication of an older family right.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "Staatsarchiv Wertheim R-Rep. 18 Nr. 657",

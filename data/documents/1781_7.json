@@ -1,8 +1,9 @@
 {
   "date": "1781-1851",
-  "label": "to review",
-  "research": "The Würzburg archive describes the Jägerhof at Maßbach as a Saxe-Eisenach fief. 1774-06-06_2.json records Rosenbach holdings at Maßbach but does not identify this particular estate; a fiefholder or succession chain for the Jägerhof is needed.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.83,
+  "research": "The Würzburg archive describes the Jägerhof at Maßbach as a Saxe-Eisenach fief. 1774-06-06_2.json records Rosenbach holdings at Maßbach but does not identify this particular estate; a fiefholder or succession chain for the Jägerhof is needed.\n\nReassessment. The full Bavarian catalogue explicitly gives the provenance of the Jägerhof survey as Thundorf, Rittergut (Adelsarchiv v. Rosenbach), and describes the analog volume as Part VII, Huberth’s 1781 survey of the named fief and its parcels (https://www.gda.bayern.de/gvl/document/7b9bf4ca-8ae9-4e7d-9dae-e91b71e101d9). It sits beside Huberth’s 72/a–c volumes of the former Henneberg, then Saxe-Eisenach, Rittergut Maßbach register (1782_10.json, 1782_8.json and 1782_5.json). The Saxe-Weimar-Eisenach council regesta explicitly name Rosenbach holders of Maßbach male fiefs and record the Thundorf lord commissioning a local survey (entries 672 and 1103, https://dokumen.pub/das-geheime-consilium-von-sachsen-weimar-eisenach-in-goethes-erstem-weimarer-jahrzehnt-1776-1786-regestausgabe-erster-halbband-1776-1780-zweiter-halbband-1781-1786-9783412217396-9783412223342.html). This converging provenance and survey-series evidence supports treating the Jägerhof volume as documenting the Rosenbach estate administration. The Jägerhof could descend through sons and daughters, so the council’s male-fief entry does not identify its individual holder.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "StAWü, Rentamt Münnerstadt (Bände) 72/d",

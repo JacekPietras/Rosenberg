@@ -1,8 +1,9 @@
 {
   "date": "1778",
-  "label": "to review",
-  "research": "The archive describes marriage of executioner Johann Adam Vogt of Buch am Ahorn and Maria Eva Baumann of Rosenberg and the tax on her marriage goods. Baumann is her surname and Rosenberg her place; no Rosenberg family member or family affair is identified. The brief abstract does not establish whether the underlying file involves a historical family right or kin; inspect the full record before proposing deletion.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: delete"],
+  "confidence": 0.95,
+  "research": "The archive describes marriage of executioner Johann Adam Vogt of Buch am Ahorn and Maria Eva Baumann of Rosenberg and the tax on her marriage goods. Baumann is her surname and Rosenberg her place; no Rosenberg family member or family affair is identified.\n\nReassessment. The detailed Wertheim catalogue places the Vogt–Baumann marriage dispensation, permission for a private wedding and tax on the bride’s marriage goods under Nachsteuer, with Regierung provenance (https://www2.landesarchiv-bw.de/ofs21/olf/druckansicht.php?id_titlaufn=8534654&bestand=53072). LEO-BW identifies Löwenstein-Wertheim as holding Buch am Ahorn by about 1730 (https://www.leo-bw.de/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/3977/Buch%2B-%2BAltgemeinde~Teilort) and dates its Rochefort line’s purchase of Rosenberg to 1730 (https://www.leo-bw.de/en/themenmodul/juedisches-leben-im-suedwesten/orte/baden/rosenberg). The file concerns the successor administration’s marriage and departure-tax procedure. Vogt and Baumann are the parties’ surnames, and Rosenberg identifies Baumann’s origin.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "Staatsarchiv Wertheim R-Lit. B Nr. 3157",
