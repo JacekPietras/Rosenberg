@@ -1,8 +1,9 @@
 {
   "date": "1781-1849",
-  "label": "to review",
-  "research": "The archive describes the Wüste Hof and Zensen Gut fiefs at Maßbach, surveyed by Rosenbach inspector Anton Ignaz Huberth. His office and the family’s other Maßbach holdings do not alone establish the holder of these specific fiefs; inspect the copied charters or fief register.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.94,
+  "research": "The archive describes the Wüste Hof and Zensen Gut fiefs at Maßbach, surveyed by Rosenbach inspector Anton Ignaz Huberth. His office and the family’s other Maßbach holdings do not alone establish the holder of these specific fiefs; inspect the copied charters or fief register.\n\nReassessment. The full Bavarian catalogue identifies the provenance of this specific volume as Thundorf, Rittergut (Adelsarchiv v. Rosenbach) and describes its contents as a notarized survey of the Wüste Hof and Zensen Gut with copied fief instruments (https://www.gda.bayern.de/gvl/document/f2abf229-0674-4582-a33e-c6b70d55d278). The preceding Part VII (1781_7.json) is another survey by Gärtner and Huberth from the same estate archive. The named Rosenbach inspector, controlled survey series and estate provenance together support classification as Rosenbach estate administration. The copied charters in the analog volume are still needed to identify the individual holders of the two Coburg fiefs and their succession.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "StAWü, Rentamt Münnerstadt (Bände) 15",

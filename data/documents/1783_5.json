@@ -1,8 +1,9 @@
 {
   "date": "1783",
-  "label": "to review",
-  "research": "The Amberg archive abstract concerns Christoph Sigmund Panzer of Rosenberg and his request for reduced fees and an appointment decree as Protestant pastor at Eschenfelden. Panzer is his surname; the phrase von Rosenberg indicates a place. The brief description does not identify any family kinship or historical Rosenberg interest, and the underlying papers are needed before concluding that there is no relevant connection.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: delete"],
+  "confidence": 0.88,
+  "research": "The Amberg archive abstract concerns Christoph Sigmund Panzer of Rosenberg and his request for reduced fees and an appointment decree as Protestant pastor at Eschenfelden. Panzer is his surname; the phrase von Rosenberg indicates a place. The brief description does not identify any family kinship or historical Rosenberg interest, and the underlying papers are needed before concluding that there is no relevant connection.\n\nReassessment. The full Amberg catalogue expressly limits this item to Panzer’s personal petition to reduce the chancery fee and send his appointment decree (https://www.gda.bayern.de/gvl/document/ce759cae-c186-44ce-a9d0-2bf3b9da5bd6). The contemporary Eschenfelden tithe dispute is a separate catalogue item, Sulzbacher Akten 2487. An earlier tax-remission record in this locality concerns Johann Sigmund Pantzer, already Protestant pastor of Eschenfelden in 1771–1776 (https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++FDFE334C-B173-4630-8751-3E76E03F9727). His differing forename and earlier tenure leave his relationship to Christoph uncertain. The bounded contents support treating the 1783 item as a Pfalz-Sulzbach clerical appointment fee and paperwork matter with Rosenberg as the petitioner’s place of origin. Confidence reflects the catalogue’s explicit statement of scope, with the original petition available as an analog record.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "StAAm, Fürstentum Pfalz-Sulzbach, Regierung - Sulzbacher Akten 2488",

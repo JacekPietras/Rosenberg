@@ -1,8 +1,9 @@
 {
   "date": "1782",
-  "label": "to review",
-  "research": "The archival abstract describes the admission to citizenship and the smiths’ guild of Johann Adam Kast, described as von Rosenberg. That phrase is a place of origin, not his surname; the short abstract provides neither a family connection nor evidence to exclude one. Leave unresolved.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: delete"],
+  "confidence": 0.94,
+  "research": "The archival abstract describes the admission to citizenship and the smiths’ guild of Johann Adam Kast, described as von Rosenberg. That phrase is a place of origin, not his surname; the short abstract provides neither a family connection nor evidence to exclude one. Leave unresolved.\n\nReassessment. The full finding aid identifies the destination as Stadt und Grafschaft Wertheim (https://www.landesarchiv-bw.de/plink/?f=7-29561). The paired admission of his bride in 1782 (1782_3.json) and the 1783 Nachsteuer file naming the Wertheim court smith Adam Kast and his father, the Amtsbote Kast (https://www.landesarchiv-bw.de/plink/?f=7-144757), together support the reading of Kast as the hereditary surname and Rosenberg as his place of origin. The tax file describes his wife’s marriage portion and a separate promise from his father. The full admission papers or an identifiable family register would be needed to settle any connection through the couple’s relatives or property.\n\nThird review. Wertheim R-Rep. 12h Nr. 130 identifies Adam Kast as the son of Ernst Kast, the Rosenberg district messenger, in 1767 (https://www.landesarchiv-bw.de/plink/?f=7-15355). The 1783 marriage-portion tax file independently identifies the Wertheim court smith Adam Kast’s father as the Amtsbote Kast. It bridges the earlier file and the 1782 guild admission through the same father’s occupation and the smith’s move. The 1794 tax remission and 1804–1805 veterinary training petition again identify Johann Adam Kast as a Wertheim smith (https://www.landesarchiv-bw.de/plink/?f=7-144773 and https://www.landesarchiv-bw.de/plink/?f=7-27108). This evidence identifies the applicant through a continuous family and trade record and supports treating his civic and guild admission as a Wertheim municipal matter.",
+  "researchCount": 3,
   "entries": [
     {
       "source": "Staatsarchiv Wertheim R-Rep. 69k Nr. 430",
