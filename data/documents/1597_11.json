@@ -1,11 +1,7 @@
 {
   "date": "1597-1599",
-  "label": [
-    "Doles"
-  ],
-  "confidence": 0.93,
+  "label": "Doles",
   "research": "The Amberg archive calls the petitioner Balthasar Doles von Rosenberg, hammer master at Bruck an der Vils. Scholarship describes a Doles family holding the Rosenberg hammer near Sulzbach (https://www.heimatforschung-regensburg.de/2019/1/1293526_DTL1804.pdf), making a locative Doles designation plausible, but its earlier Balthasar is not automatically this 1597 petitioner. The abstract does not establish a connection to one of the recorded Rosenberg families or prove its absence; no proposal.\n\nReassessment. The adjacent Amberg catalogue record, Regierung Amtsbücher und Akten 1276, names Balthasar Doles as hammer master at Bruck and puts his 1581 complaint in the context of hammerworks upstream of Amberg on the Vils (https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz%20%20%20%20%20%20EE7321FF-9698-4BD4-8726-148FE7B4480F). The 1597–1599 petition at Bruck an der Vils adds von Rosenberg. This repeated unusual name, office and seat distinguish the petitioner from the earlier Balthasar who held the Rosenberg hammer. The designation also alternates for the Doles family in other records: 1613_10.json calls the unnamed deceased Doles von Rosenberg, and 1613_12.json calls Hans Doles zu Rosenberg and expressly identifies the estate. The Doles family's separate tenure of the hammer is documented in 1633_3.json and in the Sauerzapf study (https://www.heimatforschung-regensburg.de/2019/1/1293526_DTL1804.pdf#page=108). Taken together the evidence supports a Doles hammer-master family designation derived from the Sulzbach-area estate. The petitioner's exact place in the Doles pedigree remains open.",
-  "researchCount": 2,
   "entries": [
     {
       "source": "StAAm, Fürstentum Obere Pfalz, Regierung Amtsbücher und Akten 1277",
@@ -19,7 +15,7 @@
   ],
   "mention": [
     {
-      "place": "rosenberg-town"
+      "person": "Balthasar Doles von Rosenberg"
     }
   ]
 }
