@@ -1,8 +1,9 @@
 {
   "date": "1649-11-28",
-  "label": "to review",
-  "research": "The charter abstract identifies former von Rosenbach hereditary fiefs at Michelstadt and Mümling-Grumbach without naming their holders or giving dates. The Breuberg family is associated with a Michelstadt castle fief in data/books/ai_2026.json, but a shared town and surname do not establish that these particular former fiefs belonged to that family. Earlier feoffments or named heirs are needed.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.9,
+  "research": "The charter abstract identifies former von Rosenbach hereditary fiefs at Michelstadt and Mümling-Grumbach without naming their holders or giving dates. The Breuberg family is associated with a Michelstadt castle fief in data/books/ai_2026.json, but a shared town and surname do not establish that these particular former fiefs belonged to that family. Earlier feoffments or named heirs are needed.\n\nSecond review. The full Kitzingen catalogue confirms that both specified assets were previously held by the von Rosenbach under Erbach: the Martinmas payment at Michelstadt and the hereditary lease land at Mümling-Grumbach. The published Erbach regesta independently list Konrad von Rosenbach among Erbach’s fiefholders in 1399. The account of the Breuberg house also identifies Erbach fiefs specifically in Mümling-Grumbach, in addition to the house’s Michelstadt holdings. This combination of lord and holdings supports attribution to the Breuberg house. The earlier charters for these particular assets and the last holders remain unverified. https://www.gda.bayern.de/gvl/document/6bfea561-e44f-4a6f-9741-230ac77fd8ea https://www.heppenheim.de/pdf/leben-in-heppenheim/regesten-hp.pdf?cid=r4#page=188 https://de.wikipedia.org/wiki/Rosenbach_%28Adelsgeschlecht%29",
+  "researchCount": 2,
   "entries": [
     {
       "source": "StAWü, Archiv Freiherren von Fechenbach zu Laudenbach 349",

@@ -1,8 +1,9 @@
 {
   "date": "1650",
-  "label": "to review",
-  "research": "The Darmstadt abstract says only affairs of the lords von Rosenbach, 1650–1689, with no named individual, property or transaction. The nearby archival unit 1651_3.json describes Ober-Mörlen holdings, but archival proximity alone does not establish that the same family is meant here. A fuller finding aid or the original file is needed.",
-  "researchCount": 1,
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.94,
+  "research": "The Darmstadt abstract says only affairs of the lords von Rosenbach, 1650–1689, with no named individual, property or transaction. The nearby archival unit 1651_3.json describes Ober-Mörlen holdings, but archival proximity alone does not establish that the same family is meant here. A fuller finding aid or the original file is needed.\n\nSecond review. Arcinsys confirms that 422/1 and 422/2 share the same archival base number, the same general subject and overlapping dates. The description of the companion part 422/2 expressly identifies the family’s Wetterau properties (1630_4.json). 1659_2.json independently identifies those ancestral Wetterau estates at Stammheim and Lindheim as belonging to the family of Johann Hartmann and Philipp Christoph von Rosenbach. The companion part therefore identifies the family behind the general heading with strong confidence. The specific papers and parties in 422/1 are still unknown. https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=194748 https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=5024621",
+  "researchCount": 2,
   "entries": [
     {
       "source": "HStAD, F 23 A, 422/1",
