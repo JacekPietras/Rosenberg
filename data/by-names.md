@@ -12,7 +12,7 @@ Pirchan
 Grabner
 Lesch, Leschen, Lesche
 Wirt
-Benaglio, Benagli, Benaglia, Benali
+Benaglio, Benagli, Benaglia, Benali, Benaglin
 Pahl, Pfahl, Pfal, Phal
 Hund, Hundt
 Winther, Winter
