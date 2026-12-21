@@ -65,6 +65,7 @@ def select(limit, max_count, scope):
     try:
         fcntl.flock(lock, fcntl.LOCK_EX)
         selected = []
+        next_count = None
         for path in paths:
             if len(selected) == limit:
                 break
@@ -78,6 +79,8 @@ def select(limit, max_count, scope):
                 labels = [labels]
             if (not isinstance(labels, list) or "to review" not in labels
                     or "delete" in labels or document.get("deleted") in (True, "true")
+                    or any(isinstance(label, str) and label.casefold().startswith("proposed:")
+                           for label in labels)
                     or (scope is None and labels != ["to review"])):
                 continue
             count = document.get("researchCount", 0)
@@ -86,6 +89,12 @@ def select(limit, max_count, scope):
             if count <= max_count:
                 updated = update_count(source, count + 1)
                 selected.append((path, original, updated, count + 1))
+            elif next_count is None or count < next_count:
+                next_count = count
+
+        if not selected and next_count is not None:
+            print(f"No eligible documents at MAX_RESEARCH_COUNT={max_count}. "
+                  f"Try MAX_RESEARCH_COUNT={next_count}.", file=sys.stderr)
 
         for path, original, updated, count in selected:
             write_document(path, original, updated)
