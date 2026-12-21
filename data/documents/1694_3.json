@@ -1,8 +1,9 @@
 {
   "date": "1694-1695",
-  "label": "to review",
-  "research": "The abstract concerns a Rothhausen village ordinance and draft of a general ordinance. While the 1686 charter 1686-08-29.json documents Rothhausen as a von Rosenbach family fief, the abstract does not name its issuer or say whose authority or rights the ordinance concerned. The draft must be inspected to establish direct family involvement.",
-  "researchCount": 2,
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.94,
+  "research": "The abstract concerns a Rothhausen village ordinance and draft of a general ordinance. While the 1686 charter 1686-08-29.json documents Rothhausen as a von Rosenbach family fief, the abstract does not name its issuer or say whose authority or rights the ordinance concerned. The draft must be inspected to establish direct family involvement.\n\nThird review. The Bavarian finding aid gives the drafts’ provenance as Thundorf, Rittergut (Adelsarchiv v. Rosenbach). The 1686 and 1700 grants, 1686-08-29.json and 1700-01-19.json, bracket the drafts and grant the family Rothhausen with its rights and revenues. The 1681 tax book in the same archival series, 1681_8.json, explicitly lists the family’s subjects and tenants there. The drafts concern the administration of a documented Rosenbach village and come from the family’s estate archive. Neither the issuer nor adoption of the drafts has been verified. https://www.gda.bayern.de/gvl/document/816447c1-fba1-4b76-8dfd-efe82b3a1d78 https://www.thundorf.de/wohnenbauen/ortsteile/21839.Rothhausen.html",
+  "researchCount": 3,
   "entries": [
     {
       "source": "StAWü, Gericht Münnerstadt 232",

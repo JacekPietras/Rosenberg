@@ -1,8 +1,9 @@
 {
   "date": "1695-02",
-  "label": "to review",
-  "research": "Relevance unresolved: this protest concerns possession of the same Wallenstein share of Lindheim that the Rosenbach brothers purchased in 1693, but the catalogue description does not name them in the protest or establish their role in it. Collection-level catalogue note: a 1695 legal opinion disguised the names Wallenstein, Schlitz, Oynhausen, and Rosenbach in various documents as Suetonius, Tacitus, Tranquillus, and Schwartz, and left the property unidentified; the catalogue does not assign individual pseudonyms.",
-  "researchCount": 2,
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.9,
+  "research": "Relevance unresolved: this protest concerns possession of the same Wallenstein share of Lindheim that the Rosenbach brothers purchased in 1693, but the catalogue description does not name them in the protest or establish their role in it. Collection-level catalogue note: a 1695 legal opinion disguised the names Wallenstein, Schlitz, Oynhausen, and Rosenbach in various documents as Suetonius, Tacitus, Tranquillus, and Schwartz, and left the property unidentified; the catalogue does not assign individual pseudonyms.\n\nThird review. The complete Arcinsys description titles the litigation specifically as redemption of the Wallenstein share of Lindheim. In the same file, fol. 35 (1693-09-04.json) records the Rosenbach brothers’ purchase of that share, effective when the Oynhausen term expired. Fol. 40 is the protest about Oynhausen’s refusal to vacate. The catalogue also places the 1693 and 1695 instruments in the group anonymized for the legal opinion. This links the protest to the brothers’ purchased interest in the same share. The abstract names Schlitz and Wallenstein as principals in the protest, and does not establish that the brothers participated in it. https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=3814345 https://lagis.hessen.de/de/orte/burgen-schloesser-herrenhaeuser/alle-eintraege/14682?kontext=xsearch&okz=440001040&zeiger=3",
+  "researchCount": 3,
   "entries": [
     {
       "source": "HStAD, F 1, 134/1",

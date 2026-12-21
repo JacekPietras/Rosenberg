@@ -1,8 +1,9 @@
 {
   "date": "1609-1609",
-  "label": "to review",
-  "research": "Jürgen Rainer Wolf’s Germania Sacra 3F 16 cites this exact instruction, StAWü MRA K 732/2498, issued at Aschaffenburg on 9 May 1609, and expands J. to Jutta von Rosenbach, also called Judith (p. 259 n. 31 and pp. 1182–1188, https://doi.org/10.26015/adwdocs-1475). Wolf traces her move from Marienhausen (Aulhausen) to Nieder-Ilbenstadt, where she became Meisterin, and the order for her return. He places her and her sisters in the Breuberg Rosenbach family and identifies their nephew Johann Dietrich. His biography also cites the 1587 rent sale in 1587-03-26.json. The exact archival reference and documented kinship establish the Rosenbach attribution.",
-  "researchCount": 2,
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.99,
+  "research": "Jürgen Rainer Wolf’s Germania Sacra 3F 16 cites this exact instruction, StAWü MRA K 732/2498, issued at Aschaffenburg on 9 May 1609, and expands J. to Jutta von Rosenbach, also called Judith (p. 259 n. 31 and pp. 1182–1188, https://doi.org/10.26015/adwdocs-1475). Wolf traces her move from Marienhausen (Aulhausen) to Nieder-Ilbenstadt, where she became Meisterin, and the order for her return. He places her and her sisters in the Breuberg Rosenbach family and identifies their nephew Johann Dietrich. His biography also cites the 1587 rent sale in 1587-03-26.json. The exact archival reference and documented kinship establish the Rosenbach attribution.\n\nThird review. Checked Wolf’s printed text at p. 259 n. 31 and p. 1188 n. 195. Both cite K 732/2498 for the 9 May 1609 order to readmit Jutta at Marienhausen. Her biography at p. 1185 names Dietz, Elisabeth, Anna and Dorothea Maria as her siblings. That exact reference and documented family group support the Breuberg Rosenbach proposal. https://personendatenbank.germania-sacra.de/files/books/3.F._16_Wolf_Ilbenstadt.pdf",
+  "researchCount": 3,
   "entries": [
     {
       "source": "StAWü, Mainzer Regierungsarchiv Stifte u. Klöster 732/2498",
