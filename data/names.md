@@ -182,6 +182,7 @@ Elisabeth, Eilse, Elisabet, Elizabet, Elizabeth, Els, Elsa, Elsbet, Elsbeth, Els
 Eva
 Felizitas, Felicitas
 Fenge
+Franziska
 Gertrud, Gerdrud, Gertraud
 Gisela, Getzel
 Hedwig, Hadewig, Haduwig, Hadwig, Hedewig, Hedvigis, Hedvika, Hedwich, Hedwigia, Hedwigis
