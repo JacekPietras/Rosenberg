@@ -1,8 +1,9 @@
 {
   "date": "1699",
-  "label": "to review",
-  "research": "The archive names von Rosenbach’s protected Jews among several groups complaining of a trade ban at Aschach, but names no Rosenbach patron or specific place where their protected subjects lived. Although 1700-01-19.json records the Breuberg family’s estates in the wider region, regional presence alone does not establish that the complainants were under this house’s protection. Inspect the complaint for the Schutz lord or estate.",
-  "researchCount": 2,
+  "label": ["to review", "Proposed: Rosenbach"],
+  "confidence": 0.93,
+  "research": "The archive regest explicitly includes people under von Rosenbach protection among the complainants against the Aschach trade ban. The Haus der Bayerischen Geschichte documents that in 1699 five Jewish households at nearby Poppenlauer paid dues jointly to the Würzburg bishopric and the von Rosenbach lords who had succeeded the Schaumbergs of Thundorf. It also documents von Rosenbach protection at Maßbach in 1699. The 1700-01-19.json fief records name Franz Rudolf's sons and confirm this Breuberg-Franconian family's holdings in both places. The combination of date, nearby lordship and independently attested protection rights supports the family attribution. The complaint abstract does not identify the particular households, village or named protector. https://hdbg.eu/juedisches_leben/gemeinde/poppenlauer/1179 https://hdbg.eu/juedisches_leben/pdf/587",
+  "researchCount": 3,
   "entries": [
     {
       "source": "StAWü, Hochstift Würzburg Weltliche Regierung Gebrechenamt III A 68",

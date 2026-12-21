@@ -1,8 +1,9 @@
 {
   "date": "1701",
-  "label": "to review",
-  "research": "The Wertheim file concerns a series of leases of Haidhof with its sheep farm, including Johann Jakob Wohlfahrt from Rosenberg. Rosenberg appears as a tenant’s place of origin; the abstract does not identify a Rosenberg-family owner or right, and does not specify every term of the leases. The leases or a history identifying the holder of Haidhof are needed to determine relevance.",
-  "researchCount": 2,
+  "label": ["to review", "Proposed: delete"],
+  "confidence": 0.9,
+  "research": "The catalog places this bundle in a series of Haidhof sheep-farm leases and lists Johann Jakob Wohlfahrt von Rosenberg as one of four tenants. Wohlfahrt is the surname and von Rosenberg reads as his place of origin. Wertheim archivist Robert Meier identifies Haidhof as a farm and sheep operation owned and leased by the counts of Wertheim, and documents their direct oversight of a near-contemporary tenancy. The Landesarchiv dates the Rochefort line's adoption of Löwenstein-Wertheim-Rosenberg to 1813, after these leases. The identified owners, lease subject and usage of Rosenberg support Proposed: delete. The underlying leases and Wohlfahrt's parish record were unavailable, so independent confirmation of his origin and of the individual contract terms is lacking. https://www.landesarchiv-bw.de/plink/?f=7-258633 https://www.oelangguth-stiftung.de/index.php/geschichte/archiv-geschichten/93-betrug-beim-dreschen-auf-dem-haidhof https://www.landesarchiv-bw.de/de/themen/praesentationen---themenzugaenge/71708",
+  "researchCount": 3,
   "entries": [
     {
       "source": "Staatsarchiv Wertheim R-Lit. B Nr. 1384a",

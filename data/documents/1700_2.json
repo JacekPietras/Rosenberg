@@ -1,8 +1,9 @@
 {
   "date": "1700",
-  "label": "to review",
-  "research": "The archive entry describes a map of Liptó County, Hungary, from the Cloos estate, with no named Rosenberg person, estate, location within the map or family interest. The abbreviated description does not establish a connection or prove that none exists. Examine the map and its catalogue context before proposing deletion.",
-  "researchCount": 2,
+  "label": ["to review", "Proposed: delete"],
+  "confidence": 0.94,
+  "research": "The full Arcinsys description adds a detail absent from the local extract: the county map contains an Ansicht von Rosenberg. The Hungarian Catholic Lexicon identifies Rosenberg as the German name of Rózsahegy (Ružomberok) in historic Liptó County, and the Hungarian Academy of Sciences' digitized study of Sámuel Mikoviny reproduces a view of that town from a Liptó county map. The title and described view together identify a geographic reference and support Proposed: delete. The listed TIF could not be inspected, so the exact map edition and its incidental markings remain unverified. https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails?archivalDescriptionId=3483138 https://www.lexikon.katolikus.hu/R/R%C3%B3zsahegy.html https://real.mtak.hu/105515/1/MIKOVINY%201-152%20LR.pdf#page=150",
+  "researchCount": 3,
   "entries": [
     {
       "source": "HStAD, P 2, 67/58",
