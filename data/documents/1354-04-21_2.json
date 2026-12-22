@@ -6,12 +6,33 @@
     {
       "source": "Vigener, RggEbMz Nr. 0111",
       "url": "https://www.ingrossaturbuecher.de/id/source/5536",
-      "german": "Erzbischof Gerlach von Mainz verlängert in Aschaffenburg einen Vertrag mit Eberhard von Rosenberg.\n\nAschaffenburg - Erzbischof Gerlach von Mainz ist in Aschaffenburg, wo der durch die Grafen Adolf und Johann von Nassau, Ulrich, Herrn zu Hanau, und den Ritter Konrad Rüdt, Burggrafen zu Starkenburg, am 20. Januar zwischen dem Erzbischof und Ritter Eberhard von Rosenberg, Vogt zu Wildenberg, vereinbarte Vertrag (siehe Regest Nr. 61) bis zum 24. Juni verlängert wird."
+      "german": "Erzbischof Gerlach von Mainz verlängert in Aschaffenburg einen Vertrag mit Eberhard von Rosenberg.\n\nAschaffenburg - Erzbischof Gerlach von Mainz ist in Aschaffenburg, wo der durch die Grafen Adolf und Johann von Nassau, Ulrich, Herrn zu Hanau, und den Ritter Konrad Rüdt, Burggrafen zu Starkenburg, am 20. Januar zwischen dem Erzbischof und Ritter Eberhard von Rosenberg, Vogt zu Wildenberg, vereinbarte Vertrag (siehe Regest Nr. 61) bis zum 24. Juni verlängert wird.",
+      "english": "Archbishop Gerlach of Mainz extends an agreement with Eberhard von Rosenberg at Aschaffenburg.\n\nAt Aschaffenburg, the agreement made on 20 January between the archbishop and Ritter Eberhard von Rosenberg, Vogt zu Wildenberg, through Counts Adolf and Johann of Nassau, Ulrich, lord of Hanau, and Ritter Konrad Rüdt, burgrave of Starkenburg (see regest no. 61), is extended until 24 June."
     }
   ],
   "mention": [
     {
       "place": "aschaffenburg"
+    },
+    {
+      "person": "Eberhard von Rosenberg",
+      "personTitle": [
+        "Ritter",
+        "Vogt zu Wildenberg"
+      ]
+    },
+    {
+      "person": "Erzbischof Gerlach",
+      "personTitle": [
+        "Erzbischof zu Mainz"
+      ]
+    },
+    {
+      "person": "Konrad Rüd",
+      "personTitle": [
+        "Burggraf zu Starkenburg",
+        "Ritter"
+      ]
     }
   ]
 }
