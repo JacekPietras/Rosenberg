@@ -12,8 +12,51 @@ Assess which Rosenberg families a document concerns or whether it is unrelated, 
 1. Resolve the filename under `data/documents/`, or search entry `source` strings and arrays for the exact citation. If multiple documents match, use their text and citations to identify the target; if still ambiguous, report the candidates without editing.
 2. Read the complete record, including dates, sources, texts, summaries, and relevant image or seal annotations. Prefer the original German or Latin. If only an archival abstract survives in the record, use it and identify it as the basis of the classification.
 3. Read `data/books/ai_2026.json` for the competing families and `data/distinctFamilies.md` for permitted labels.
-4. Search for related people, places, titles, offices, and transactions. Use `node scripts/document_label_ranges.mjs <document-filename.json>` or supply a person's full name or ID to find candidate records. Also search source text and name variants: the script can miss relevant records. Read the candidates and compare chronology and relationships to distinguish namesakes. Existing labels and matching names are leads, not proof of a family or identity.
-5. Search the web when historical context could distinguish candidates. Prefer archival, scholarly, or official sources and cite them. Explain any conflict with the document's explicit evidence.
+4. Start with the clue most likely to distinguish the families, such as a named spouse, an office and seat, or an unusual estate or transaction. Open the full entries for promising hits and compare dates, roles, and relationships. Search further while another query could resolve a competing attribution or change confidence.
+
+## Search tools
+
+Use every relevant search method the attribution needs. Start with the tool best suited to the strongest clue, then combine local passage search, semantic search, web search, and archive scripts as needed to verify evidence or resolve competing attributions. A hit from one tool can supply the name, place, or citation to query with another.
+
+### Project sources
+
+Run the commands that fit the available clues from the repository root. `research.py` searches active documents, books, and notes and returns citations and entry pointers.
+
+- **An office, estate, or transaction with distinctive keywords.** Run `python3 scripts/research.py search 'Vogt zu Lauda'` for a ranked shortlist of entries containing those terms, even when they appear apart.
+- **A person whose name may be spelled differently.** Run `python3 scripts/research.py search --name 'Kunz von Rosenberg'` for ranked matches that include known variants and similar spellings.
+- **One or more known phrases to trace across records.** Run `python3 scripts/research.py follow 'zu Klingenberg' 'zu Clingenberg'` for every entry containing either phrase, in date order.
+
+Use `search` for distinctive terms, `--name` for historical name variants, and `follow` to check known spellings of a phrase in one pass. Narrow broad searches with `--from` and `--to` when the chronology supports it. If an attested person’s label ranges would help locate related records, run `node scripts/document_label_ranges.mjs <document-filename.json>`.
+
+For paraphrases or cross-language matches, use the local vector index when the research environment is available. Start with the relevant years to limit new embeddings and check `semantic_results` alongside `results`.
+
+```sh
+.cache/research/venv/bin/python scripts/research.py search \
+  'sureties for a sale of Boxberg' --semantic --from 1400 --to 1450
+```
+
+### Remote archive catalogs and web
+
+**Use the standard web search tool whenever it can help identify the document or distinguish candidate families.** Web search is recommended and can be the first remote search. Search for citations or shelfmarks to locate catalog entries and scans, or combine a name with an office, estate, or place to find corroborating sources. Prefer archival, scholarly, and official sources.
+
+Use the archive scripts when the cited archive or a likely collection could supply related records. Run the relevant script from the repository root with `--list-only` to gather evidence without importing records.
+
+| Archive | Search script |
+| --- | --- |
+| Arcinsys Hessen | `scripts/archive_search/search_arcinsys_hessen.py` |
+| GDA Bayern | `scripts/archive_search/search_gda_bayern.py` |
+| Landesarchiv Baden-Württemberg | `scripts/archive_search/search_landesarchiv_bw.py` |
+| Landesarchiv Nordrhein-Westfalen | `scripts/archive_search/search_landesarchiv_nrw.py` |
+| Monasterium | `scripts/archive_search/search_monasterium.py` |
+| Regesta Imperii | `scripts/archive_search/search_regesta_imperii.py` |
+
+```sh
+python3 scripts/archive_search/search_landesarchiv_bw.py 'Konrad von Rosenberg' --list-only
+```
+
+Search the recorded full name or distinctive office and place first. Try relevant spelling variants when the first query leaves the attribution unresolved. Keep the scripts’ request delays and search each archive sequentially.
+
+Use direct catalog lookup when you have a known shelfmark. Open the sources behind promising hits and cite material source URLs in `research`.
 
 ## Choose a classification
 
@@ -50,7 +93,3 @@ Relevant traces include, but are not limited to: the same spouse in a record rel
 - For a document labeled `to review`, increment root-level `researchCount` before each classification research attempt, including an unresolved reassessment. Treat an absent counter as zero; do not infer earlier attempts from existing research. Do not increment for an ambiguous target.
 - Change no other fields. Preserve JSON structure and formatting, validate the JSON, and review the diff.
 - Report the file, citation, proposal and confidence or uncertainty, evidence, and edit. Distinguish direct evidence from inference and cite external sources when used.
-
-# Usage of internet is allowed
-
-If you are unsure, but it might be in internet - check it
