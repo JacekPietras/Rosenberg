@@ -2,6 +2,8 @@
   "archive": "landesarchiv_bw",
   "delaySeconds": 5,
   "queries": {
+    "Bering von Rosenbach": true,
+    "Martin von Helmstatt": true,
     "Rosemberch": true,
     "Rosemberg": true,
     "Rosenbach": true,
