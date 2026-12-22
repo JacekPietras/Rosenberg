@@ -1,6 +1,12 @@
 {
+  "researchCount": 1,
   "date": "1355-07-27",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Uissigheim"
+  ],
+  "confidence": 0.99,
+  "research": "Vigener no. 363 names Ritter Eberhard von Rosenberg in the apparatus as one of the five Mainz guardians who issued the two earlier Viernheim instruments incorporated into Gerlach’s 1355 repayment agreement. The Viernheim sale to the same Johann Schultheiß of Weinheim in 1346-10-25_1.json and the charge on Viernheim in 1347-03-29_1.json confirm the transaction and the five issuers. A separate instrument on 25 October names Eberhard as Vogt zu Dürn with the same four colleagues (1346-10-25_2.json); the appointment regest gives him the same office (https://www.ingrossaturbuecher.de/id/source/13603). The study of Arnold von Uissigheim identifies that Vogt as a son of Eberhard I, who used both Rosenberg and Uissigheim names (https://uissigheim.de/wp-content/uploads/2023/10/ARNOLD-VON-UISSIGHEIM.pdf#page=2). The shared issuers, beneficiary and transaction distinguish him from other Rosenberg houses. 1355-07-27_1.json is the parallel regest. Eberhard’s role belongs to the inserted instruments of 1346 and 1347.",
   "entries": [
     {
       "source": "Vigener, RggEbMz Nr. 0363",

@@ -1,7 +1,13 @@
 {
+  "researchCount": 1,
   "date": "1378-05-18",
   "place": "Prag",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Czechia"
+  ],
+  "confidence": 0.98,
+  "research": "The Mainz regest names Peter and Ulrich von Rosenberg together as noble witnesses to Charles IV's confirmation of Kloster Buch's privileges in Prague. The regest of the surviving charter (SHStA 10001, Ältere Urkunden, no. 4231) confirms the pair and also lists three Wartenberg nobles. In a separate imperial charter, 1364-06-24.json, Peter and Ulrich witness with their brothers Jodok and Johann, alongside Johann of Leuchtenberg and Burkhard of Hardegg, who also appear in 1378. The 1362 Rožmberk town privilege names the same four brothers. The paired names and repeated imperial witness circle identify the South Bohemian Rožmberks more securely than the Prague venue or a single name such as Peter von Helmstatt gen. von Rosenberg. https://klosterbuch.info/urkunden/Urkunde-266.htm https://www.regesta-imperii.de/id/b0ad929d-3942-40d9-a0ff-737f01012811 https://encyklopedie.ckrumlov.cz/de/region_histor_hispri/",
   "entries": [
     {
       "source": "StAD R 11 REM Nr. 01 [06]",

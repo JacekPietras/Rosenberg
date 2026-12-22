@@ -1,7 +1,13 @@
 {
+  "researchCount": 1,
   "date": "1389-01-19",
   "place": "Bischofsheim [Tauber]",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Uissigheim"
+  ],
+  "confidence": 0.99,
+  "research": "The Mainz regest records Adolf's augmentation of Engelhard von Rosenberg's fief with four pounds a year from the cellarer at Dürn, redeemable for forty pounds. Engelhard's counterpart repeats those terms (1389-01-19_2.json). His same-day fief declaration and joint quittance with his son Eberhard identify that augmentation alongside his Boxberg and Bischofsheim rents (1389-01-19_3.json and 1389-01-19_4.json). The 1381 Boxberg purchase records a separate obligation to continue paying Engelhard rents from Boxberg property, corroborating his ties to the Bauland family (1381-07-26.json). These connections distinguish him from the Mönch family, whose Mainz service is also documented. https://www.ingrossaturbuecher.de/id/source/3102 https://www.landesarchiv-bw.de/plink/?f=4-1723543",
   "entries": [
     {
       "source": "StA Wü, MIB 11 fol. 203v [01]",

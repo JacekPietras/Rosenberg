@@ -1,6 +1,12 @@
 {
+  "researchCount": 1,
   "date": "1333-1336",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Uissigheim"
+  ],
+  "confidence": 0.95,
+  "research": "The German regest records that Herr Eberhart von Rosenberg and the dean of Mainz negotiated with Thile Knorre. Its parallel regest is 1333_1.json (https://www.regesta-imperii.de/id/c9374d32-519b-4516-a188-4492825598fa). The cited regests of 24 April and 7 August 1336 show Ritter Eberhard and Dean Johann together recruiting Knorre, Wachstett and Konrad von Uder, then settling losses that included Knorre’s (1336-04-24.json and 1336-08-07_2.json). The recurring dean, claimants and accounting connect the records. Regest 3309 explicitly places Eberhard von Rosenberg, Vogt zu Dürn, in Balduin’s Mainz service in 1333 (1333-07-30.json, https://www.regesta-imperii.de/id/ad4a57a8-c62d-45ab-9526-171fc7fac487). This combination strongly favors the Bauland Uissigheim family over a Mönch, Schenk or other namesake. The account itself does not give Eberhard’s office.",
   "entries": [
     {
       "source": "Otto, RggEbMz Nr. 3676",

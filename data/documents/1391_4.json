@@ -1,6 +1,9 @@
 {
+  "researchCount": 1,
   "date": "1391",
-  "label": "to review",
+  "label": ["to review", "Proposed: Mönch"],
+  "confidence": 0.99,
+  "research": "The Mainz register names Hans Münch (Monich) von Rosenberg directly and records his castle fief of ten pounds at Buchen. The register list in 1390_3.json, nos. 267–270, repeats the same grant alongside the same cluster of recipients (https://www.ingrossaturbuecher.de/id/source/3719). The separate 1380 Buchen mill charter in 1380-02-28.json explicitly names Hans Mönch von Rosenberg zu Hainstadt (https://www.gda.bayern.de/gvl/document/6adb6dc1-7095-42c7-a5f0-eb0305871aa2). His byname and documented Buchen holdings support the Mönch house. The other grants in the notice concern separate holders.",
   "entries": [
     {
       "source": "StA Wü, MIB 12 fol. 080v [05]",

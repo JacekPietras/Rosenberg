@@ -1,7 +1,10 @@
 {
+  "researchCount": 1,
   "date": "1393-06-29",
   "place": "Bischofsstein [Eichsfeld]",
-  "label": "to review",
+  "label": ["to review", "Proposed: Uissigheim"],
+  "confidence": 0.89,
+  "research": "The Mainz regest explicitly names Eberhard von Rosenberg den jungen as Konrad's guarantor for payment to Arnold von Bebenburg. In 1395-04-22.json the same archbishop owes a younger Eberhard von Rosenberg for services, in a regest issued at Mergentheim (https://www.ingrossaturbuecher.de/id/source/3907). The 1403 Schweinberg charter in 1403-02-22.json documents a Bauland Eberhard, son of Engelhard, married to Anne von Bebenburg (https://www.landesarchiv-bw.de/plink/?f=7-166301). The service and marriage connections support the Bauland attribution, though they do not prove that the guarantor was Anne's husband or establish her relation to Arnold. Arnold also appears alongside an Eberhard explicitly styled Schenk von Rossberg in 1391-06-17.json, so the Bebenburg association alone is insufficient. Here the co-guarantor styled Schenk is the lord of Erbach, and the regest identifies Arnold as the holder of the Burleswagen share at issue. The record supplies no separate Würzburg Schenk family interest in that share.",
   "entries": [
     {
       "source": "StA Wü, MIB 12 fol. 202v [01]",

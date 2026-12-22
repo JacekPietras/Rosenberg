@@ -1,7 +1,13 @@
 {
+  "researchCount": 1,
   "date": "1388-03-04",
   "place": "Dieburg",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Mönch"
+  ],
+  "confidence": 0.99,
+  "research": "The Mainz regest explicitly names Ruprecht Mönch (Monich) von Rosenberg as the recipient of 140 gulden for losses and expenses in the archbishop's war against Hesse. The byname identifies the Mönch family despite its overlapping territory and Mainz service with the Uissigheim Rosenbergs. The 1401 pledge of Herbolzheim to Cuntze and Ruprecht, expressly brothers and named Münch (Monche) von Rosenberg, independently attests an early Ruprecht in the same family's dealings with Mainz (1401-09-18.json). https://www.ingrossaturbuecher.de/id/source/28",
   "entries": [
     {
       "source": "StA Wü, MIB 11 fol. 159 [02]",

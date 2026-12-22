@@ -1,6 +1,9 @@
 {
+  "researchCount": 1,
   "date": "1390-07-25",
-  "label": "to review",
+  "label": ["to review", "Proposed: Uissigheim"],
+  "confidence": 0.88,
+  "research": "The Latin register notice fixes the clue precisely: Hans von Rosenberg held one quarter of the Hochhausen tithe as a Gamburg castle fief. The same fief and service appear in 1390_3.json, nos. 56 and 60 (https://www.ingrossaturbuecher.de/id/source/3719). No. 268 there separately records Hans Mönch's Buchen castle fief. The 1378 Mainz regest in 1378-01-09.json names Hans von Rosenberg and Hans Mönch von Hainstadt as separate guarantors. A charter from March of the same year as this entry, 1390-03-13.json, explicitly seats a Hans von Rosenberg at Rosenberg and shows him arbitrating for the family of Else von Erligheim and the late Eberhard von Rosenberg (https://www.landesarchiv-bw.de/plink/?f=2-599708). This supports the Bauland attribution. The comparison does not fix Hans's individual identity: the Mainz name index leaves open whether some records under Hans von Rosenberg concern Hans Münch von Rosenberg (https://www.ingrossaturbuecher.de/id/person/276).",
   "entries": [
     {
       "source": "StA Wü, MIB 1 fol. 067",

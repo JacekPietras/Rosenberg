@@ -1,6 +1,9 @@
 {
+  "researchCount": 1,
   "date": "1391-1392",
-  "label": "to review",
+  "label": ["to review", "Proposed: Uissigheim"],
+  "confidence": 0.93,
+  "research": "No. 79 of Konrad of Mainz's household register explicitly names Eberhard, son of Eberhard von Rosenberg. The 1401 charter in 1401-01-31.json independently identifies a younger Eberhard as son of Eberhard, husband of Margaretha Hofwart and holder of Jagstberg, an estate of the Bauland Rosenbergs (https://www.landesarchiv-bw.de/plink/?f=7-234641). The younger Eberhard's service under Konrad is also attested in 1395-04-22.json (https://www.ingrossaturbuecher.de/id/source/3907). This supports the family attribution without settling which Eberhard held each Mainz fief. No. 56 supplies only the name Kunz von Uissigheim and gives no kinship link. The Schenk titles at nos. 64, 74, 76 and 144 go with other named houses, and no. 131 gives too little detail to tie Henne Schenk to the Würzburg Schenk von Roßberg.",
   "entries": [
     {
       "source": "StA Wü, MIB 12 fol. 323 [01]",
