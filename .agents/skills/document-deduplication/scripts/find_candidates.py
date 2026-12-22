@@ -68,12 +68,20 @@ def main():
     args = parser.parse_args()
     if args.offset < 0 or args.limit < 1:
         parser.error('offset must be nonnegative and limit positive')
+    if not args.directory.is_dir():
+        parser.error(f'Not a directory: {args.directory}')
     records, inverted, skipped = {}, collections.defaultdict(list), []
+    unreadable = {}
     for path in sorted(args.directory.glob('*.json')):
         try:
             record = json.loads(path.read_text(encoding='utf-8'))
+            if not isinstance(record, dict):
+                raise ValueError('expected a JSON object')
             if record.get('deleted') is True:
                 continue
+            entries = record.get('entries', [])
+            if not isinstance(entries, list) or any(not isinstance(entry, dict) for entry in entries):
+                raise ValueError('expected entries to be an array of objects')
             dates = interval(record.get('date'))
             if dates is None:
                 skipped.append(path.name)
@@ -82,10 +90,14 @@ def main():
             records[path.name] = (record['date'], dates, words)
             for word in words:
                 inverted[word].append(path.name)
-        except (OSError, ValueError, TypeError, AttributeError) as exc:
-            raise SystemExit(f'{path}: {exc}') from exc
+        except (OSError, ValueError) as exc:
+            unreadable[path.name] = str(exc)
+    if unreadable:
+        print(f'Skipped unreadable/malformed: {len(unreadable)}')
+        for name, error in unreadable.items():
+            print(f'  {name}: {error}')
     if args.file and args.file not in records:
-        raise SystemExit(f'File not found or has an unsupported/undated date: {args.file}')
+        raise SystemExit(f'File is missing, inactive, or could not be indexed: {args.file}')
     if args.year:
         try:
             requested = (dt.date(args.year, 1, 1).toordinal(), dt.date(args.year, 12, 31).toordinal())
