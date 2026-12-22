@@ -21,7 +21,7 @@ Compare people, chronology, places, roles, and relationships. A shared surname o
 
 ### Shared regions and overlapping place evidence
 
-Regional presence narrows candidates but does not identify a family. `Uissigheim` and Mönch both have Bauland/Odenwald associations; distinguish Schenk using Roßberg/Schenkenschloss and office or service evidence. Lengenfelder, Raydenbach, Voit, and Wirt are associated with Rosenberg near Sulzbach, but `Franken` can also appear in Sulzbach records.
+Regional presence narrows candidates but does not identify a family. `Uissigheim` and Mönch both have Bauland/Odenwald associations; distinguish Schenk using Roßberg/Schenkenschloss and office or service evidence. Lengenfelder, Voit, and Wirt are associated with Rosenberg near Sulzbach, but `Franken` can also appear in Sulzbach records.
 
 Brandenburg includes distinct Rosenburg, Querfurt, Barby, and Bredow-associated groups; a place reference does not establish continuity. The South Bohemian Rožmberks (`Czechia`) held lands in the Austrian Mühlviertel, while the Orsini-Rosenberg and Kamptal families are separate Austrian houses. Use the specific evidence in `ai_2026.json` to distinguish them.
 
