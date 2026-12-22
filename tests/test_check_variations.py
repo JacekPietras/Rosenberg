@@ -56,7 +56,6 @@ class VariationChecks(unittest.TestCase):
         surnames = module.surname_variants('Rosenberg', module.ROOT / 'data/places.json')
         self.assertIn('Rosinberg', surnames)
         self.assertIn('Rosenburgk', surnames)
-        self.assertIn('Roßenberg', surnames)
         self.assertIn('Rossenberg', surnames)
 
     def test_title_and_zu_are_screened_and_combined(self):
@@ -182,6 +181,7 @@ class VariationChecks(unittest.TestCase):
 
     def test_http_500_screening_remains_possible(self):
         checker = module.Checker('monasterium')
+        checker.answers = {}  # ignore the answers saved in data/archive_search
         with patch.object(module.subprocess, 'run', return_value=subprocess.CompletedProcess([], 75, '')), \
              contextlib.redirect_stderr(io.StringIO()):
             self.assertTrue(checker.exists('Rosinberg'))

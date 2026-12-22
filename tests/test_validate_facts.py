@@ -83,7 +83,9 @@ class FactValidatorTests(unittest.TestCase):
         path = self.write('documents/test.json', {'date': '1395-04-12', 'facts': [titled, *redundant, *kept]})
         path.write_text(json.dumps(json.loads(path.read_text()), ensure_ascii=False, indent=2) + '\n')
         facts.clean_facts(path, validator)
-        self.assertEqual([titled, *kept], json.loads(path.read_text())['facts'])
+        # Cleanup also sorts the titles of document facts.
+        expected = [titled, {**kept[0], 'personTitle': ['Edel', 'Ritter']}, kept[1]]
+        self.assertEqual(expected, json.loads(path.read_text())['facts'])
 
     def test_supported_types_and_flat_names_or_ids(self):
         items = [self.parent(type=kind) for kind in ('parent', 'sibling', 'spouse')]

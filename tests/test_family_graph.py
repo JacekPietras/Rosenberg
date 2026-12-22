@@ -809,7 +809,7 @@ class FamilyGraphTests(unittest.TestCase):
     def test_confirmed_registry_rejects_computation_fields(self):
         self.inputs()
         self.write('data/people.json', [person('a', 'Alex', relationships=[])])
-        with self.assertRaisesRegex(ValueError, 'only id and name'):
+        with self.assertRaisesRegex(ValueError, 'id, name, and optional title'):
             load_inputs(self.root)
 
 

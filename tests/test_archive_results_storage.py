@@ -68,8 +68,8 @@ class ResultsStorageTests(unittest.TestCase):
                     m = load('search_' + archive)
                     path = Path(directory) / 'results.json'
                     if saved is not None:
-                        ResultsStore(archive, path).record('Example name', saved)
-                    args = ['search', 'Example name', '--list-only']
+                        ResultsStore(archive, path).record('Example', saved)
+                    args = ['search', 'Example', '--list-only']
                     if archive in ('monasterium', 'gda_bayern', 'regesta_imperii', 'landesarchiv_nrw'):
                         args += ['--cache-dir', str(Path(directory) / 'cache')]
                     with patch.object(m, 'ResultsStore', side_effect=lambda archive: ResultsStore(archive, path)), \
@@ -78,13 +78,29 @@ class ResultsStorageTests(unittest.TestCase):
                         self.assertEqual(m.main(), 0 if saved is False else 1)
                     self.assertEqual(search.call_count, 0 if saved is False else 1)
 
+    def test_nrw_phrase_asks_the_archive_despite_a_saved_answer(self):
+        # Saved multi-word answers may predate phrase search, so they are not trusted.
+        with tempfile.TemporaryDirectory() as directory:
+            m = load('search_landesarchiv_nrw')
+            path = Path(directory) / 'results.json'
+            ResultsStore('landesarchiv_nrw', path).record('Example name', False)
+            args = ['search', 'Example name', '--exists', '--cache-dir', str(Path(directory) / 'cache')]
+            output = io.StringIO()
+            with patch.object(m, 'ResultsStore', side_effect=lambda archive: ResultsStore(archive, path)), \
+                 patch('sys.argv', args), patch.object(m.Client, 'search', return_value=([], 1)) as search, \
+                 contextlib.redirect_stdout(output):
+                self.assertEqual(m.main(), 0)
+            search.assert_called_once()
+            self.assertEqual(output.getvalue().strip(), 'true')
+            self.assertTrue(json.loads(path.read_text())['queries']['Example name'])
+
     def test_all_scripts_save_direct_searches_and_reuse_exists(self):
         for archive in ('monasterium', 'gda_bayern', 'regesta_imperii', 'landesarchiv_nrw', 'landesarchiv_bw', 'arcinsys_hessen'):
             for found in (False, True):
                 with self.subTest(archive=archive, found=found), tempfile.TemporaryDirectory() as directory:
                     m = load('search_' + archive)
                     results = Path(directory) / 'results.json'
-                    query = 'Example name'
+                    query = 'Example'
                     args = ['search', query, '--list-only']
                     if archive in ('monasterium', 'gda_bayern', 'regesta_imperii', 'landesarchiv_nrw'):
                         args += ['--cache-dir', str(Path(directory) / 'cache')]

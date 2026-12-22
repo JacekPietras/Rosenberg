@@ -1,5 +1,5 @@
 ---
-name: family-document-classification
+name: classification-family-document
 description: Classify a Rosenberg document by family or relevance using its filename or source citation, and record the research and any proposed labels.
 ---
 

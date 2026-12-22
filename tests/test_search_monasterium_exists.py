@@ -112,7 +112,7 @@ class ExistenceTests(unittest.TestCase):
                     args.append('--exists')
                 error = HTTPError('https://www.monasterium.net/mom/search', 500, 'Internal Server Error', {}, None)
                 with patch.object(module, 'ResultsStore', side_effect=lambda archive: ResultsStore(archive, Path(directory) / 'results.json')), \
-                 patch.object(sys, 'argv', args), patch.object(module.Client, 'wait'), \
+                 patch.object(sys, 'argv', args), patch.object(module.Client, 'wait'), patch('time.sleep'), \
                      patch.object(module, 'urlopen', side_effect=error), \
                      contextlib.redirect_stderr(io.StringIO()):
                     self.assertEqual(module.main(), 75)

@@ -1,5 +1,5 @@
 ---
-name: archive-person-search
+name: archive-search-person
 description: Search archive catalogs for a named person, optionally including historical name variants, and import matching catalog records.
 ---
 

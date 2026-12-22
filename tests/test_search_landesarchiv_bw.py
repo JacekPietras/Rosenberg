@@ -24,6 +24,12 @@ def result_page(record_id, page):
 
 
 class LandesarchivSearchTests(unittest.TestCase):
+    def setUp(self):
+        # Never let fake search results reach the real .cache directory.
+        cache = tempfile.TemporaryDirectory()
+        self.addCleanup(cache.cleanup)
+        self.cache = cache.name
+
     def test_specialized_catalogue_forms_without_title_are_imported(self):
         cases = [
             ('1869', [('Person', 'Dietz, Johann'), ('Gegenstand', 'Missbrauch des geistlichen Amtes'),
@@ -260,7 +266,7 @@ class LandesarchivSearchTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory, patch.object(storage, 'DOCUMENT_DIR', Path(directory)), \
                 patch.object(downloader, 'DOCUMENT_DIR', Path(directory)), patch.object(downloader, 'fetch_page', return_value=details), \
                 patch.object(downloader, 'verify_permalink', side_effect=lambda opener, url, aid, *args: url):
-            path, _ = downloader.create_record('https://www.landesarchiv-bw.de/plink/?f=4-4037151')
+            path, _ = downloader.create_record('https://www.landesarchiv-bw.de/plink/?f=4-4037151', '4037151', '123')
             self.assertIn(f'Siegelbeschreibung: {description}', json.loads(path.read_text())['entries'][0]['german'])
 
     def test_zeugen_are_preserved_as_catalogue_metadata(self):
@@ -298,7 +304,7 @@ class LandesarchivSearchTests(unittest.TestCase):
                 self.assertEqual(json.loads(promoted.read_text())['date'], '1418-02-22')
 
     def test_pagination_and_form(self):
-        client = search.Client(1)
+        client = search.Client(1, self.cache)
         output = io.StringIO()
         with patch.object(client, 'request', side_effect=['home', result_page('11', 0), result_page('12', 1)]) as req, \
                 patch.object(sys, 'stderr', output):
@@ -311,7 +317,7 @@ class LandesarchivSearchTests(unittest.TestCase):
         self.assertIn('Catalogue page 2: results through 2 of 2', output.getvalue())
 
     def test_pagination_ends_at_advertised_range_with_fewer_visible_rows(self):
-        client = search.Client(1)
+        client = search.Client(1, self.cache)
         first = result_page('11', 0).replace('value="2"', 'value="60"').replace('name="bisTreffer" value="1"', 'name="bisTreffer" value="30"')
         last = result_page('12', 1).replace('value="2"', 'value="60"').replace('name="bisTreffer" value="2"', 'name="bisTreffer" value="60"')
         with patch.object(client, 'request', side_effect=['home', first, last]) as req:
@@ -320,7 +326,7 @@ class LandesarchivSearchTests(unittest.TestCase):
         self.assertEqual(req.call_count, 3)
 
     def test_skip_pages_jumps_to_requested_page(self):
-        client = search.Client(1)
+        client = search.Client(1, self.cache)
         first = result_page('11', 0).replace('value="2"', 'value="90"').replace('name="bisTreffer" value="1"', 'name="bisTreffer" value="30"')
         last = result_page('33', 2).replace('value="2"', 'value="90"').replace('name="bisTreffer" value="3"', 'name="bisTreffer" value="90"')
         with patch.object(client, 'request', side_effect=['home', first, last]) as req:
@@ -330,7 +336,7 @@ class LandesarchivSearchTests(unittest.TestCase):
         self.assertIn(b'trefferseite=2', req.call_args.args[1])
 
     def test_empty_intermediate_page_is_an_error(self):
-        client = search.Client(1)
+        client = search.Client(1, self.cache)
         empty = result_page('11', 0).split('<form', 1)[1]
         with patch.object(client, 'request', side_effect=['home', '<form' + empty]):
             with self.assertRaisesRegex(ValueError, 'empty page'):
@@ -347,12 +353,12 @@ class LandesarchivSearchTests(unittest.TestCase):
             self.assertTrue(json.loads(results.read_text())['queries']['Rosenberg'])
 
     def test_canonical_resolution(self):
-        client = search.Client(1)
+        client = search.Client(1, self.cache)
         with patch.object(client, 'request', return_value='<link rel="canonical" href="http://www.landesarchiv-bw.de/plink/?f=4-123">'):
             self.assertEqual(client.resolve({'id': '11', 'bestand': '123'}), 'https://www.landesarchiv-bw.de/plink/?f=4-123')
 
     def test_missing_collection_is_recovered_from_detail_page(self):
-        client = search.Client(1)
+        client = search.Client(1, self.cache)
         row = {'id': '8472160', 'bestand': None}
         page = ('<link rel="canonical" href="https://www.landesarchiv-bw.de/plink/?f=7-43244">'
                 "<a href=\"javascript:oeffner('../olf/struktur.php?bestand=53073&amp;sprungId=8472160')\">Record</a>")

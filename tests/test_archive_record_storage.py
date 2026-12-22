@@ -71,7 +71,7 @@ class DownloaderStorageTests(unittest.TestCase):
                 'english': 'Existing translation', 'facts': []}]}
             path, _ = save_record(original, folder)
             incoming = {'date': '1342-04-23', 'entries': [{'source': 'Monasterium', 'url': 'new',
-                'german': 'The charter text. Aussteller: Ekkehart Empfänger: Abbey Siegel: First seal and second seal'}]}
+                'german': 'The charter text.\nAussteller: Ekkehart\nEmpfänger: Abbey\nSiegel: First seal and second seal'}]}
             self.assertEqual(save_record(incoming, folder), (path, True))
             self.assertEqual(save_record(incoming, folder), (path, True))
             entry = json.loads(path.read_text())['entries'][0]
@@ -82,9 +82,11 @@ class DownloaderStorageTests(unittest.TestCase):
             self.assertEqual(len(list(folder.glob('*.json'))), 1)
 
     def test_distinct_special_parts_are_preserved(self):
-        self.assertEqual(merge_text('Text\n\nSiegler: A', 'Text Siegler: B'),
+        self.assertEqual(merge_text('Text\n\nSiegler: A', 'Text\nSiegler: B'),
                          'Text\n\nSiegler: A\n\nSiegler: B')
-        self.assertEqual(merge_text('Text', 'Different text Aussteller: A'), 'Text')
+        self.assertEqual(merge_text('Text', 'Different text\nAussteller: A'), 'Text')
+        # A label inside a sentence belongs to the text and does not start a section.
+        self.assertEqual(merge_text('Seal of the Zeugen: A', 'Seal of the Zeugen: B'), 'Seal of the Zeugen: A')
 
     def test_existing_record_gains_images_and_missing_fields(self):
         with tempfile.TemporaryDirectory() as tmp:

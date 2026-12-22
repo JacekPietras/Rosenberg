@@ -21,6 +21,10 @@ consanguineus: blood | Sp in-law | broad
 """
 
 
+# The family graph only reads documents carrying this label.
+SELECTED = {'label': 'Uissigheim'}
+
+
 def context_fact(text, *mention):
     fact = {"type": "generic", "subject": "The source passage", "content": text}
     return {**fact, "mention": list(mention)} if mention else fact
@@ -30,7 +34,7 @@ def hoisted_document(date, facts):
     """A document whose entry-level mention gathers the mentions given on its facts."""
     mention = [item for fact in facts if isinstance(fact, dict) for item in fact.get('mention', [])]
     plain = [{key: value for key, value in fact.items() if key != 'mention'} if isinstance(fact, dict) else fact for fact in facts]
-    return {'date': date, 'facts': plain, **({'mention': mention} if mention else {})}
+    return {**SELECTED, 'date': date, 'facts': plain, **({'mention': mention} if mention else {})}
 
 
 def alex_mention(*extra):
@@ -317,7 +321,7 @@ class ProbabilityTests(unittest.TestCase):
         sibling = lambda: {'type': 'sibling', 'person': 'Alex von South', 'of': 'b'}
         inputs = self.repository([sibling()], [sibling()])
         (inputs.root / 'data/people.json').write_text(json.dumps([{'id': 'b', 'name': 'Bea von South'}]))
-        (inputs.root / 'data/documents/second.json').write_text(json.dumps({'date': '1394', 'facts': [sibling()]}))
+        (inputs.root / 'data/documents/second.json').write_text(json.dumps({**SELECTED, 'date': '1394', 'facts': [sibling()]}))
         (inputs.root / 'data/books').mkdir()
         (inputs.root / 'data/books/retold.json').write_text(json.dumps({'entries': [{'facts': [{**sibling(), 'date': '1393'}]}]}))
         graph = build(load_inputs(inputs.root, validate=False)).evidence_graph
@@ -396,7 +400,7 @@ class ProbabilityTests(unittest.TestCase):
                                   {'type': 'spouse', 'person': 'Alex von South', 'personTitle': ['Vogt zu North'], 'of': 'Bea'}], [])
         root = inputs.root
         (root / 'data/people.json').write_text(json.dumps([{'id': 'a', 'name': 'Alex von South'}, {'id': 'b', 'name': 'Alex von South'}]))
-        (root / 'data/documents/anchors.json').write_text(json.dumps({'date': '1393', 'facts': [title('a'), title('b')],
+        (root / 'data/documents/anchors.json').write_text(json.dumps({**SELECTED, 'date': '1393', 'facts': [title('a'), title('b')],
             'guesses': [{'type': 'death', 'person': 'b', 'diedOn': '1391'}]}))
         graph = build(load_inputs(root, validate=False), include_guesses=True).evidence_graph
         matched = next(node for node in graph['nodes'] if node.get('registry') == 'a')
@@ -444,7 +448,7 @@ class ProbabilityTests(unittest.TestCase):
                  '1395': [{'type': 'parent', 'person': 'vogt', 'of': 'son_e'}, {'type': 'parent', 'person': 'vogt', 'of': 'son_a'},
                           {'type': 'sibling', 'person': 'son_e', 'of': 'son_a'}], **extra}
         for date, items in facts.items():
-            (root / f'data/documents/{date}.json').write_text(json.dumps({'date': date, 'facts': items}))
+            (root / f'data/documents/{date}.json').write_text(json.dumps({**SELECTED, 'date': date, 'facts': items}))
         return build(load_inputs(root, validate=False)).evidence_graph
 
     def test_second_pass_attaches_vetter_to_fathers_brother(self):
@@ -495,7 +499,7 @@ class ProbabilityTests(unittest.TestCase):
         (root / 'data/places.json').write_text(json.dumps([{'id': 'north', 'variations': ['North']}]))
         (root / 'data/people.json').write_text(json.dumps([{'id': 'unrelated', 'name': 'Unrelated'}]))
         (root / 'data/matching.json').write_text(json.dumps(DEFAULTS))
-        (root / 'data/documents/one.json').write_text(json.dumps({'date': date, 'facts': list(facts), 'guesses': list(guesses)}))
+        (root / 'data/documents/one.json').write_text(json.dumps({**SELECTED, 'date': date, 'facts': list(facts), 'guesses': list(guesses)}))
         return load_inputs(root, validate=False)
 
     def test_opposite_ranks_in_one_passage_are_two_people(self):

@@ -25,6 +25,16 @@ class SearchTests(unittest.TestCase):
             self.assertNotEqual(first_path, second_path)
             self.assertEqual(record_storage.save_record(first, path), (first_path, True))
 
+    def test_same_text_with_incompatible_dates_stays_separate(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory)
+            first = {'date': '1399', 'entries': [{'source': 'First', 'german': 'The same text'}]}
+            second = {'date': '1400', 'entries': [{'source': 'Second', 'german': 'The same text'}]}
+            first_path, _ = record_storage.save_record(first, path)
+            second_path, matched = record_storage.save_record(second, path)
+            self.assertFalse(matched)
+            self.assertNotEqual(first_path, second_path)
+
     def test_detail_field_preserves_html_line_breaks(self):
         fields = downloader.Fields()
         fields.feed('<div class="row"><span class="d-none">(Voll-) Regest</span>'
@@ -77,9 +87,10 @@ class SearchTests(unittest.TestCase):
         responses = [('', form), ('', result), ('', '[{"id":"root"}]'),
                      ('', json.dumps({'data': [row(i) for i in range(100)], 'recordsFiltered': 101})),
                      ('', json.dumps({'data': [row(100)], 'recordsFiltered': 101}))]
-        client = search.Client(1)
-        with patch.object(client, 'request', side_effect=responses) as request:
-            rows = list(client.search('Rosenberg'))
+        with tempfile.TemporaryDirectory() as cache:
+            client = search.Client(1, cache)
+            with patch.object(client, 'request', side_effect=responses) as request:
+                rows = list(client.search('Rosenberg'))
         self.assertEqual(len(rows), 101)
         self.assertEqual(rows[-1][1], 101)
         self.assertIn('archivalDescriptionId=100', search.record_url(rows[-1][0]))
@@ -98,14 +109,14 @@ class SearchTests(unittest.TestCase):
             self.assertEqual(result, path)
             self.assertEqual(json.loads(path.read_text()), original)
 
-    def test_matching_text_merges_citations_across_fields_and_dates(self):
+    def test_matching_text_merges_citations_across_fields_and_compatible_dates(self):
         for field in ('german', 'latin', 'summary'):
             with self.subTest(field=field), tempfile.TemporaryDirectory() as directory:
                 path = Path(directory) / '1399.json'
                 original = {'date': '1399', 'entries': [{'source': 'old', 'url': 'old-url',
                     field: 'The same   text', 'english': 'Keep this translation'}]}
                 path.write_text(json.dumps(original))
-                incoming = {'date': '1400', 'entries': [{'source': 'new', 'url': 'new-url',
+                incoming = {'date': '1399-05-01', 'entries': [{'source': 'new', 'url': 'new-url',
                     'german': 'The same text'}]}
                 with patch.object(downloader, 'DOCUMENT_DIR', Path(directory)):
                     result, matched = downloader.save_record(incoming)
