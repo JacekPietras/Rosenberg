@@ -68,10 +68,12 @@ def normalized_url(url):
     return url
 
 
-SPECIAL_PART = re.compile(
-    r'(?:^|\n+)(Aussteller|Empfänger|Siegel|Siegler|Siegelbeschreibung|Besiegelung/Beglaubigung|Zeugen|Laufzeit|Enthält-/Darin-Vermerke|Vermerke|Enthält(?:\s+u\.\s*a\.)?|Umfang|Format|Formalbeschreibung)\s*:\s*',
-    re.M | re.I,
-)
+PART_LABEL = r'(Aussteller|Empfänger|Siegel|Siegler|Siegelbeschreibung|Besiegelung/Beglaubigung|Zeugen|Laufzeit|Enthält-/Darin-Vermerke|Vermerke|Enthält(?:\s+u\.\s*a\.)?|Umfang|Format|Formalbeschreibung)\s*:\s*'
+SPECIAL_PART = re.compile(r'(?:^|\n+)' + PART_LABEL, re.M | re.I)
+# Some catalogues run the labels into the abstract. Used only to compare texts.
+INLINE_LABEL = re.compile(r'(?<!\S)' + PART_LABEL, re.I)
+# A shorter opening, such as "Revers.", is too generic to identify a document.
+MIN_ABSTRACT_BEFORE_INLINE_LABEL = 100
 
 
 def normalized(text):
@@ -142,10 +144,19 @@ def merge_text(old, new):
     return main + ''.join(f'\n\n{label}: {content}' for label, content in parts)
 
 
+def abstract(text):
+    """Return the text before its first label, for matching records."""
+    main = text_parts(text)[0]
+    label = INLINE_LABEL.search(main)
+    if label and label.start() >= MIN_ABSTRACT_BEFORE_INLINE_LABEL:
+        main = main[:label.start()]
+    return normalized(main)
+
+
 def texts(entry):
-    return {normalized(main) for key in ('german', 'latin', 'summary')
+    return {main for key in ('german', 'latin', 'summary')
             if isinstance((value := entry.get(key)), str)
-            and (main := text_parts(value)[0]).strip()}
+            and (main := abstract(value))}
 
 
 def date_span(value):

@@ -88,6 +88,27 @@ class DownloaderStorageTests(unittest.TestCase):
         # A label inside a sentence belongs to the text and does not start a section.
         self.assertEqual(merge_text('Seal of the Zeugen: A', 'Seal of the Zeugen: B'), 'Seal of the Zeugen: A')
 
+    def test_labels_run_into_the_line_do_not_create_a_second_document(self):
+        abstract = 'The issuers certify that the knight has handed half of his property to the monastery for good. ' * 2
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp)
+            first = {'date': '1272', 'entries': [{'source': 'First archive', 'url': 'first',
+                     'german': f'{abstract}\nZeugen: A\n\nVermerke: B'}]}
+            path, _ = save_record(first, folder)
+            second = {'date': '1272', 'entries': [{'source': 'Second archive', 'url': 'second',
+                      'german': f'{abstract}Zeugen: A Siegel: C'}]}
+            self.assertEqual((path, True), save_record(second, folder))
+            entry = json.loads(path.read_text())['entries'][0]
+            self.assertEqual(['first', 'second'], entry['url'])
+            self.assertEqual(['First archive', 'Second archive'], entry['source'])
+
+    def test_short_opening_before_an_inline_label_does_not_match(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp)
+            save_record({'date': '1341', 'entries': [{'source': 'one', 'german': 'Revers. Siegler: A'}]}, folder)
+            other = {'date': '1341', 'entries': [{'source': 'two', 'german': 'Revers. Siegler: B'}]}
+            self.assertFalse(save_record(other, folder)[1])
+
     def test_existing_record_gains_images_and_missing_fields(self):
         with tempfile.TemporaryDirectory() as tmp:
             folder = Path(tmp)
