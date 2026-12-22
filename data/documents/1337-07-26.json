@@ -18,6 +18,60 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Heinrich von Uissigheim",
+      "personTitle": [
+        "genannt von Rieneck"
+      ],
+      "type": "spouse",
+      "of": "Adelheid"
+    },
+    {
+      "person": "Heinrich von Uissigheim",
+      "personTitle": [
+        "genannt von Rieneck"
+      ],
+      "type": "generic",
+      "content": "borrowed 15 pounds of Heller from the rent collector and church of Uissigheim, repayable on Petri Cathedra 1339, with interest of 30 shillings due on Martinmas."
+    },
+    {
+      "person": "Adelheid",
+      "type": "generic",
+      "content": "borrowed 15 pounds of Heller from the rent collector and church of Uissigheim, repayable on Petri Cathedra 1339, with interest of 30 shillings due on Martinmas."
+    },
+    {
+      "person": "Heinrich von Uissigheim",
+      "personTitle": [
+        "genannt von Rieneck"
+      ],
+      "type": "generic",
+      "content": "pledged two Morgen of meadow to the early Mass at Uissigheim as security for a loan of 15 pounds of Heller."
+    },
+    {
+      "person": "Adelheid",
+      "type": "generic",
+      "content": "pledged two Morgen of meadow to the early Mass at Uissigheim as security for a loan of 15 pounds of Heller."
+    },
+    {
+      "person": "Heinrich von Uissigheim",
+      "personTitle": [
+        "genannt von Rieneck"
+      ],
+      "type": "generic",
+      "content": "sealed the bond for the loan of 15 pounds of Heller as its issuer."
+    },
+    {
+      "person": "Erkinger von Uissigheim",
+      "type": "generic",
+      "content": "stood surety for the loan of 15 pounds of Heller taken by Heinrich von Uissigheim, genannt von Rieneck, and his wife Adelheid from the rent collector and church of Uissigheim."
+    },
+    {
+      "person": "Erkinger von Uissigheim",
+      "type": "generic",
+      "content": "sealed the bond for the loan of 15 pounds of Heller as guarantor."
+    }
+  ],
   "mention": [
     {
       "person": "Erkinger von Uissigheim"

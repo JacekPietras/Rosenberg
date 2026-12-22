@@ -32,6 +32,56 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Kraft von Uissigheim",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "kin",
+      "of": "Dietrich Geyer",
+      "ofTitle": [
+        "genannt von Giebelstadt",
+        "Ritter"
+      ],
+      "term": "sweher"
+    },
+    {
+      "person": "Dietrich Geyer",
+      "personTitle": [
+        "genannt von Giebelstadt",
+        "Ritter"
+      ],
+      "type": "spouse",
+      "of": "Wernhus"
+    },
+    {
+      "person": "Kraft von Uissigheim",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "generic",
+      "content": "stood surety for Dietrich Geyer and his wife Wernhus in their sale of 3¼ Morgen of vineyard at Edelfingen, with its fallow land and woodland, to the Teutonic house at Mergentheim."
+    },
+    {
+      "person": "Kraft von Uissigheim",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "generic",
+      "content": "sealed the charter of Dietrich Geyer and his wife Wernhus recording their sale of vineyard at Edelfingen to the Teutonic house at Mergentheim."
+    }
+  ],
+  "guesses": [
+    {
+      "person": "Kraft von Uissigheim",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "generic",
+      "content": "may have been the father of Wernhus, the wife of Dietrich Geyer, since the kinship term sweher can mean a father-in-law."
+    }
+  ],
   "mention": [
     {
       "person": "Dietrich Geyer"

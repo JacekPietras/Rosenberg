@@ -71,8 +71,8 @@ class VariationChecks(unittest.TestCase):
              patch('sys.argv', ['check_variations.py', 'monasterium', 'vogt zu Lauda']), \
              contextlib.redirect_stdout(output):
             self.assertEqual(module.main(), 0)
-        self.assertEqual(checked, ['Lauda', 'von Lauda', 'v Lauda', 'v. Lauda', 'von. Lauda', 'de Lauda',
-                                   'zu Lauda', 'des Lauda', 'vogt', 'Voigt', 'advocatus'])
+        self.assertEqual(checked, ['von Lauda', 'v Lauda', 'v. Lauda', 'von. Lauda', 'de Lauda',
+                                   'zu Lauda', 'des Lauda', 'Lauda', 'vogt', 'Voigt', 'advocatus'])
         self.assertEqual([c.args[0] for c in search.call_args_list],
                          ['vogt von Lauda', 'vogt zu Lauda', 'vogt des Lauda', 'vogt Lauda',
                           'advocatus von Lauda', 'advocatus zu Lauda', 'advocatus des Lauda', 'advocatus Lauda'])
@@ -94,7 +94,7 @@ class VariationChecks(unittest.TestCase):
         self.assertIn('von Lauda', checked)
         search.assert_called_once_with('Eberhard Lauda')
 
-    def test_place_without_given_name_searches_surviving_variations(self):
+    def test_place_without_given_name_never_searches_the_lone_surname(self):
         checked = []
         def exists(_self, query):
             checked.append(query)
@@ -106,8 +106,29 @@ class VariationChecks(unittest.TestCase):
             self.assertEqual(module.main(), 0)
         self.assertIn('v. Rosenberg', checked)
         self.assertIn('von. Rosinberg', checked)
+        self.assertNotIn('Rosenberg', checked)
+        self.assertNotIn('Rosinberg', checked)
         self.assertEqual([call.args[0] for call in search.call_args_list],
-                         ['von Rosenberg', 'Rosenberg', 'de Rosinberg', 'Rosinberg'])
+                         ['von Rosenberg', 'de Rosinberg'])
+
+    def test_name_with_or_without_particle_searches_both_forms(self):
+        def exists(_self, query):
+            return query in ('Rosenberg', 'von Rosenberg', 'Eberhard')
+        for name in ('Eberhard Rosenberg', 'Eberhard von Rosenberg', 'Eberhard v. Rosenberg'):
+            with self.subTest(name=name), \
+                 patch.object(module, 'surname_variants', return_value=['Rosenberg']), \
+                 patch.object(module, 'name_variants', return_value=['Eberhard']), \
+                 patch.object(module.Checker, 'exists', exists), \
+                 patch.object(module.Checker, 'run') as search, \
+                 patch('sys.argv', ['check_variations.py', 'monasterium', name]):
+                self.assertEqual(module.main(), 0)
+                self.assertEqual([call.args[0] for call in search.call_args_list],
+                                 ['Eberhard von Rosenberg', 'Eberhard Rosenberg'])
+
+    def test_lone_word_is_rejected(self):
+        with patch('sys.argv', ['check_variations.py', 'monasterium', 'Rosenberg']), \
+             contextlib.redirect_stderr(io.StringIO()), self.assertRaises(SystemExit):
+            module.main()
 
     def test_multiword_title_variants(self):
         self.assertEqual(module.title_variants('der Rote', module.ROOT / 'data/titles-office.md'),
@@ -126,8 +147,9 @@ class VariationChecks(unittest.TestCase):
              patch('sys.argv', ['check_variations.py', 'monasterium', 'Eberhard von Rosenberg']), \
              contextlib.redirect_stdout(output):
             self.assertEqual(module.main(), 0)
-        self.assertEqual(checked, ['Rosenburgk', 'Rosinberg', 'von Rosinberg', 'v Rosinberg',
-                                   'v. Rosinberg', 'von. Rosinberg', 'de Rosinberg',
+        self.assertEqual(checked, ['von Rosenburgk', 'v Rosenburgk', 'v. Rosenburgk', 'von. Rosenburgk',
+                                   'de Rosenburgk', 'Rosenburgk', 'von Rosinberg', 'v Rosinberg',
+                                   'v. Rosinberg', 'von. Rosinberg', 'de Rosinberg', 'Rosinberg',
                                    'Eberhard', 'Everhard'])
         self.assertEqual([c.args[0] for c in search.call_args_list],
                          ['Eberhard von Rosinberg', 'Eberhard de Rosinberg', 'Eberhard Rosinberg'])
@@ -145,9 +167,8 @@ class VariationChecks(unittest.TestCase):
              patch('sys.argv', ['check_variations.py', 'monasterium', 'Eberhard von Rosenberg']), \
              contextlib.redirect_stdout(output):
             self.assertEqual(module.main(), 0)
-        self.assertEqual(checked, ['Rosinberg', 'von Rosinberg', 'v Rosinberg',
-                                   'v. Rosinberg', 'von. Rosinberg', 'de Rosinberg',
-                                   'Eberhard'])
+        self.assertEqual(checked, ['von Rosinberg', 'v Rosinberg', 'v. Rosinberg',
+                                   'von. Rosinberg', 'de Rosinberg', 'Rosinberg', 'Eberhard'])
         search.assert_called_once_with('Eberhard Rosinberg')
 
     def test_normal_search_calls_script_without_exists_and_stops_on_failure(self):
@@ -192,7 +213,8 @@ class VariationChecks(unittest.TestCase):
              patch.object(module.Checker, 'exists', return_value=False) as check, \
              patch('sys.argv', ['check_variations.py', 'monasterium', 'Eberhard von Rosenberg']):
             self.assertEqual(module.main(), 0)
-        check.assert_called_once_with('Absent')
+        self.assertEqual([call.args[0] for call in check.call_args_list],
+                         ['von Absent', 'v Absent', 'v. Absent', 'von. Absent', 'de Absent', 'Absent'])
 
 
 if __name__ == '__main__':

@@ -144,7 +144,7 @@ class Checker:
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('archive', choices=SCRIPTS)
-    parser.add_argument('name', help='optional name or title followed by von or zu and a place')
+    parser.add_argument('name', help='name or title and a place, with or without von; or von/zu and a place')
     parser.add_argument('--cache-dir', type=Path, help='archive search cache directory (where supported)')
     parser.add_argument('--skip-result-id', action='append', default=[],
                         help='skip this catalogue result when importing (Landesarchiv BW only; repeatable)')
@@ -159,11 +159,13 @@ def main():
         parser.error('--skip-result-id is supported only for landesarchiv_bw')
     if args.resume_after_result_id and args.archive != 'landesarchiv_bw':
         parser.error('--resume-after-result-id is supported only for landesarchiv_bw')
-    match = re.fullmatch(r'(?:(.+?)\s+)?(von|zu)\s+(.+)', args.name.strip(), flags=re.IGNORECASE)
-    if not match:
-        parser.error('supply von or zu and a place, optionally preceded by a name or title')
-    preceding, particle, surname = match.groups()
-    preceding = preceding or ''
+    match = re.fullmatch(r'(?:(.+?)\s+)?(?:von\.?|v\.?|de|zu)\s+(.+)', args.name.strip(), flags=re.IGNORECASE)
+    if match:
+        preceding, surname = match[1] or '', match[2]
+    else:
+        preceding, _, surname = args.name.strip().rpartition(' ')
+        if not preceding:
+            parser.error('supply a place preceded by a name or title, by von or zu, or by both')
     try:
         surnames = surname_variants(surname, ROOT / 'data/places.json')
         whole_title = title_variants(preceding, *TITLE_FILES)
@@ -175,9 +177,11 @@ def main():
         prefixes = (*PREFIXES, 'zu', 'des') if only_titles else PREFIXES
         checker = Checker(args.archive, args.cache_dir, args.skip_result_id,
                           args.resume_after_result_id)
-        pairs = [f'{prefix} {family}' for family in surnames for prefix in prefixes]
-        prefixed_surnames = [pair for pair in pairs if checker.exists(pair)]
-        if not prefixed_surnames:
+        # A lone surname also matches towns and other families, so it needs a name or title.
+        particles = [f'{prefix} ' for prefix in prefixes] + ([''] if preceding else [])
+        pairs = [particle + family for family in surnames for particle in particles]
+        surname_forms = [pair for pair in pairs if checker.exists(pair)]
+        if not surname_forms:
             return 0
         surviving_names = []
         for variants in names:
@@ -187,7 +191,7 @@ def main():
                     print('Incomplete checks (HTTP 500): ' + ', '.join(repr(q) for q in checker.failed), file=sys.stderr)
                 return 1 if checker.failed else 0
             surviving_names.append(found)
-        for given, family in itertools.product(itertools.product(*surviving_names), prefixed_surnames):
+        for given, family in itertools.product(itertools.product(*surviving_names), surname_forms):
             query = ' '.join((*given, family))
             if args.exists_only:
                 print(f'{query}\t{str(checker.exists(query)).lower()}')

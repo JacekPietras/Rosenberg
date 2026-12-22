@@ -1,6 +1,100 @@
 {
   "date": "1285-01-14",
   "label": "Uissigheim",
+  "facts": [
+    {
+      "type": "sibling",
+      "person": "Eberhard von Uissigheim",
+      "personTitle": [
+        "Ritter",
+        "der Rote"
+      ],
+      "of": "Konrad von Uissigheim",
+      "ofTitle": [
+        "Ritter"
+      ]
+    },
+    {
+      "type": "sibling",
+      "person": "Eberhard von Uissigheim",
+      "personTitle": [
+        "Ritter",
+        "Vizedom"
+      ],
+      "of": "Friedrich Stahel",
+      "ofTitle": [
+        "Ritter"
+      ]
+    },
+    {
+      "type": "generic",
+      "person": "Eberhard von Uissigheim",
+      "personTitle": [
+        "Ritter",
+        "der Rote"
+      ],
+      "content": "stood surety for Rudolf, Graf von Wertheim's sale of four farms at Kirschfurt to the church of Aschaffenburg."
+    },
+    {
+      "type": "generic",
+      "person": "Konrad von Uissigheim",
+      "personTitle": [
+        "Ritter"
+      ],
+      "content": "stood surety for Rudolf, Graf von Wertheim's sale of four farms at Kirschfurt to the church of Aschaffenburg."
+    },
+    {
+      "type": "generic",
+      "person": "Eberhard von Uissigheim",
+      "personTitle": [
+        "Ritter",
+        "Vizedom"
+      ],
+      "content": "stood surety for Rudolf, Graf von Wertheim's sale of four farms at Kirschfurt to the church of Aschaffenburg."
+    },
+    {
+      "type": "generic",
+      "person": "Friedrich Stahel",
+      "personTitle": [
+        "Ritter"
+      ],
+      "content": "stood surety for Rudolf, Graf von Wertheim's sale of four farms at Kirschfurt to the church of Aschaffenburg."
+    },
+    {
+      "type": "generic",
+      "person": "Eberhard von Uissigheim",
+      "personTitle": [
+        "Ritter",
+        "der Rote"
+      ],
+      "content": "witnessed Rudolf, Graf von Wertheim's sale of four farms at Kirschfurt to the church of Aschaffenburg."
+    },
+    {
+      "type": "generic",
+      "person": "Konrad von Uissigheim",
+      "personTitle": [
+        "Ritter"
+      ],
+      "content": "witnessed Rudolf, Graf von Wertheim's sale of four farms at Kirschfurt to the church of Aschaffenburg."
+    },
+    {
+      "type": "generic",
+      "person": "Eberhard von Uissigheim",
+      "personTitle": [
+        "Ritter",
+        "Vizedom"
+      ],
+      "content": "witnessed Rudolf, Graf von Wertheim's sale of four farms at Kirschfurt to the church of Aschaffenburg."
+    },
+    {
+      "type": "generic",
+      "person": "Friedrich Stahel",
+      "personTitle": [
+        "Ritter"
+      ],
+      "content": "witnessed Rudolf, Graf von Wertheim's sale of four farms at Kirschfurt to the church of Aschaffenburg."
+    }
+  ],
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 5 Lade IX K Nr. 2",

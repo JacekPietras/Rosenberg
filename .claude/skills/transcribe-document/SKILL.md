@@ -57,16 +57,7 @@ Write `english` as a faithful translation of the stored text:
 
 ## 6. Improve the facts
 
-Follow `specs/facts.md` and `specs/json-formats.md`, and the `fact-extraction-review` skill if the work is substantial.
-
-- Verify every existing fact against the German text. Correct or delete unsupported and contradicted facts.
-- Every fact is a typed object. Use `parent`, `sibling`, `spouse`, `kin` and `title` for stated relationships and titles, and `generic` (`person`, optional `personTitle`, `content` starting with the predicate) for the rest.
-- `selig` or "deceased" sets `personDeceased`/`ofDeceased: true` on each fact naming that person, plus a `death` fact with `diedBefore` the day after the document date. Never infer more.
-- Omit prices and amounts. State the people, property, place and parties of each transaction. One assertion per fact.
-- Normalize names through `data/names.md` (for example Else to Elisabeth, Engelhart to Engelhard). The validator rejects unnormalized given names. Check places with `python3 scripts/list_place_variations.py`.
-- Do not link `people.json` IDs or merge namesakes without evidence in this document. Report possible matches instead.
-- Do not infer relationships or residence from proximity. Put assumptions in `guesses`, not `facts`.
-- Use the source's own designations in title arrays (`der Junge`, `Knecht`, `zu Boxberg`). Never put `selig` or `verstorben` there.
+Follow the `fact-filling` skill (`.agents/skills/fact-filling/SKILL.md`): verify every existing fact against the German text and add only relevant ones.
 
 ## 7. Verify and report
 

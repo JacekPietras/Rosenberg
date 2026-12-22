@@ -30,6 +30,39 @@ Do not equate people merely because their names or circumstances resemble one
 another. If continuity or identity is uncertain, preserve the source's own
 designation and report the uncertainty instead of asserting an identification.
 
+## Relevance
+
+Apply this before extracting. Most people named in a document get no facts.
+
+The target families are von Rosenberg, von Uissigheim, and von Erligheim.
+`Schenk von Rosenberg` and `Mönch` (`Münch`) `von Rosenberg` are other
+families: not targets, and never evidence for the von Rosenberg genealogy.
+
+**Family and kin** are members of the target families, and people whom this
+source or other project facts relate to a member by blood or marriage, whatever
+their surname or degree. A relative of kin is not kin unless also related to a
+member. A shared name, place, document, or transaction does not make kin.
+
+Add a fact or guess only if:
+
+1. `person`, `of`, or `subject` is family or kin; or
+2. it is about the village or castle of Boxberg, Rosenberg, Uissigheim,
+   Wölchingen, Erligheim, or Bartenstein, or property there.
+
+Appearing in the same document as a family member is not enough. Other
+witnesses, sureties, arbitrators, officials, scribes, parties, and their
+relatives get no facts; they remain in the text, where the linter lists them
+under `mention`. Write an event once, from the family member's side, naming the
+others in `content`: `stood surety for Heinrich Stainlinger's sale of a farm`,
+not a second fact saying that Stainlinger sold it.
+
+A person born into a target family stays family under a married name or another
+designation, if evidence (not a shared name alone) identifies them.
+
+When reviewing, remove facts that fail this test, first moving anything they say
+about a family member into that member's fact. If the person's connection is
+unresolved, keep the fact and flag it for identity review.
+
 ## Extraction
 
 Read the complete entry first. Extract what the source states explicitly or
@@ -47,19 +80,15 @@ names, titles, places, and epithets.
 | A designation at a date | `title` |
 | A death, or that someone was dead by a date | `death`; cause, manner or place in `circumstances` |
 | Acquisition, disposal, or holding of Rosenberg or Uissigheim family property | `estate` |
-| Anything else about a person | `generic` with `person` |
+| Anything else a person did or experienced | `generic` with `person` |
 | A family, place, institution, object, or unidentified figure | `generic` with `subject` |
 
 - Store a relationship once; never add its reverse or a symmetric copy.
 - Record every relationship the document explicitly or unambiguously conveys
-  among relevant family members and their kin, including each spouse and each
-  sibling pair. Do not stop after recording only parent-child relationships.
-  For example, if Konrad Rosenberg's brother had sons Hans and Eberhard, record
-  Konrad and his brother as siblings, the brother as parent of each son, Hans
-  and Eberhard as siblings, and Konrad's relationship to each nephew. If the
-  source does not supply a kinship term for a relationship, express it in a
-  `generic` fact rather than inventing a source term for `kin`. Preserve any
-  uncertainty in the wording.
+  that passes [Relevance](#relevance), including each spouse and sibling pair,
+  not only parent and child. If the source gives no kinship term, use a
+  `generic` fact rather than inventing a term for `kin`, and preserve any
+  uncertainty.
 - Never use grouped forms such as "Sons: A and B".
 - Do not infer relationships from proximity, transactions, witness status, or
   shared names, parents from siblings, a second parent from a spouse, full
@@ -86,9 +115,8 @@ names, titles, places, and epithets.
 - Use `description` for the share, the named lord and terms of a fief, other
   parties, and details of the transfer, such as a donation or exchange.
   Include prices and measurements only when needed to identify the event.
-- Record relevant transactions involving other families' property as
-  `generic`, including those involving the village or castle of Rosenberg or
-  Boxberg. Also extract witnesses, arbitrators, sureties, and official duties.
+- Other families' property is never `estate`; record such a transaction as
+  `generic` only if it passes [Relevance](#relevance).
 
 ### Deceased participants
 
@@ -149,46 +177,6 @@ is or how people are related.
 the date of the discussion: keep the recorded date and deceased status, and keep
 it a `generic` guess, never a `parent` fact.
 
-## Relevance
-
-Focus extraction on von Rosenberg, von Uissigheim, von Erligheim, and their
-kin. Capture all source-supported relationships involving these families and
-their kin, including distant relatives and relatives with another family name.
-Here, unrelated people are people who are not members or kin of these families,
-even distantly. Facts solely about unrelated people are less important and
-should be kept only when they meet the relevance rules below. Establish kinship
-from evidence rather than assuming it.
-
-Keep a fact when it mentions a member of von Rosenberg, von Uissigheim, or von
-Erligheim; documents a direct interaction with them (relative, witness, surety,
-arbitrator, transaction partner, other participant); or references Boxberg,
-Wölchingen, Uissigheim, Erligheim, Rosenberg, or Bartenstein. A person the
-source explicitly identifies as a relative of a target-family member remains
-relevant even when they bear another name or no family name. Also keep an
-explicit kinship fact about a named relative of a non-family participant when
-that participant has a direct role in a relevant target-family event and the
-source gives the relationship in that event. Do not infer family membership
-from the relationship or extend relevance through further unmentioned
-relatives. Keep relevant property and transaction facts even when they are not genealogical.
-
-A person documented as born into a target family remains relevant when later
-sources use a married name or another designation. Establish the identification
-from evidence, not a shared name alone. When the possible connection is
-unresolved, do not discard an existing source-supported assertion merely
-because the later designation does not name the target family; flag it for
-identity review.
-
-Remove facts only about unrelated nobility or clergy, unrelated administration,
-amounts or measurements, or third-party transactions without a target-family
-participant, except transactions involving the village or castle of Rosenberg
-or Boxberg.
-
-`Schenk von Rosenberg` and `Mönch` (`Münch`) `von Rosenberg` are separate
-families, distinct from each other and from the primary von Rosenberg family.
-Do not target them because of the name, and never use their genealogy as
-evidence about the primary family; a direct interaction with a target family is
-still relevant.
-
 ## Names
 
 - Write `person` and `of` as a normalized full name (`Konrad von Rosenberg`) or
@@ -213,9 +201,9 @@ names, dates, titles, places, relationships, and similarly named people. Report
 per fact: the fact, entry, exact quote (or `NOT FOUND`), status, reasoning, and
 recommendation. Status is **supported** (explicit), **partially supported**
 (core claim present, details wrong), **unsupported** (not found or needs
-inference), or **contradicted**. Correct clear errors; remove unsupported and
-contradicted facts. If the source is missing, corrupted, or ambiguous, leave the
-fact and report the issue.
+inference), or **contradicted**. Correct clear errors; remove unsupported,
+contradicted, and irrelevant facts. If the source is missing, corrupted, or
+ambiguous, leave the fact and report the issue.
 
 Review the event, participant identification, and each title or other detail
 separately. If the event is supported but a detail is wrong, correct that detail

@@ -97,7 +97,7 @@ test('Waldmannshofen has one village parent and Bartenstein keeps its castle nam
     ['waldmannshofen-evangelical-church', 'Johanniskirche', 'Johanniskirche Waldmannshofen'],
   ]) {
     const place = byId.get(id);
-    assert.deepEqual(stored.find((place) => place.id === id).variations, [localName]);
+    assert.deepEqual(stored.find((place) => place.id === id).variations, [expected]);
     assert.equal(place.name, expected);
     assert.ok(place.variations.every((name) => !/Bartenstein.*Bartenstein|Waldmannshofen.*Waldmannshofen/.test(name)));
     assert.ok(!place.variations.includes(localName));
@@ -124,7 +124,8 @@ test('Waldmannshofen has one village parent and Bartenstein keeps its castle nam
 test('migration keeps distinct Essingen sites, IDs, and settlement-only links', () => {
   const essingen = places.filter((place) => place.id.startsWith('essingen-'));
   assert.equal(essingen.length, 2);
-  assert.ok(essingen.every((place) => !place.parent && place.name === 'Essingen'));
+  assert.ok(essingen.every((place) => !place.parent));
+  assert.deepEqual(essingen.map((place) => place.name).sort(), ['Essingen St Quirinus', 'St. Wendelinuskapelle Essingen']);
   const { inlineMarkup } = createMarkupRenderer({ state: { places, placePattern: buildPlacePattern(places) } });
   assert.equal(inlineMarkup('St. Wendelinuskapelle Essingen'), '<a class="place-link" href="?place=essingen-st-wendelinuskapelle">St. Wendelinuskapelle Essingen</a>');
   assert.equal(inlineMarkup('Essingen St Quirinus'), '<a class="place-link" href="?place=essingen-st-quirinus">Essingen St Quirinus</a>');
@@ -175,7 +176,7 @@ test('shared settlement names link to settlements and each building has the corr
     }
   }
   assert.equal(inlineMarkup('rosenberg'), '<a class="place-link" href="?place=rosenberg-town">rosenberg</a>');
-  assert.equal(inlineMarkup('Essingen'), 'Essingen', 'an ambiguous name must not select the first church');
+  assert.equal(inlineMarkup('Essingen'), '<a class="place-link" href="?place=essingen">Essingen</a>', 'the bare name selects the village, not a church');
 });
 
 test('Haltenbergstetten historical spellings belong to the settlement and Oberlauda retains its confirmed full label', () => {
@@ -186,7 +187,9 @@ test('Haltenbergstetten historical spellings belong to the settlement and Oberla
     assert.ok(parent.variations.includes(name));
     assert.ok(!castle.variations.some((variation) => variation.includes(name)));
   }
-  assert.equal(castle.name, 'Schloss Haltenbergstetten');
+  // The first stored spelling, used in titles, has no "Schloss".
+  assert.equal(castle.name, 'Haltenbergstetten Niederstetten');
+  assert.ok(castle.variations.includes('Schloss Haltenbergstetten'));
   assert.equal(byId.get('burg-oberlauda').name, 'Burg Oberlauda Lauda');
 });
 
@@ -270,7 +273,7 @@ test('both map views use explicit short labels and full names with parents', (t)
     assert.equal(fitZoomSnaps.at(-1), 0.1, 'initial view fits places precisely');
     assert.equal(map.options.zoomSnap, 1, 'wheel zoom uses whole levels after fitting');
     assert.equal(html.length, 2);
-    assert.ok(html.some((markup) => markup.includes('>Essingen</span>')));
+    assert.ok(html.some((markup) => markup.includes('>St. Wendelinuskapelle Essingen</span>')));
     assert.ok(html.some((markup) => markup.includes('>Bartenstein</span>')));
   }
 });

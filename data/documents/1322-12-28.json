@@ -1,6 +1,86 @@
 {
   "date": "1322-12-28",
   "label": "Uissigheim",
+  "facts": [
+    {
+      "person": "Eberhard von Uissigheim",
+      "personTitle": [
+        "Ritter",
+        "Vizedom zu Aschaffenburg"
+      ],
+      "personDeceased": true,
+      "type": "parent",
+      "of": "Jutta von Uissigheim"
+    },
+    {
+      "person": "Friedrich von Uissigheim",
+      "type": "sibling",
+      "of": "Jutta von Uissigheim"
+    },
+    {
+      "person": "Albrecht von Uissigheim",
+      "type": "sibling",
+      "of": "Jutta von Uissigheim"
+    },
+    {
+      "person": "Kraft von Uissigheim",
+      "personTitle": [
+        "Edelknecht"
+      ],
+      "type": "sibling",
+      "of": "Jutta von Uissigheim"
+    },
+    {
+      "person": "Friedrich von Uissigheim",
+      "type": "sibling",
+      "of": "Kraft von Uissigheim",
+      "ofTitle": [
+        "Edelknecht"
+      ]
+    },
+    {
+      "person": "Jutta von Uissigheim",
+      "type": "estate",
+      "placeIds": [
+        "uissigheim"
+      ],
+      "estateType": "sold",
+      "propertyType": "rent",
+      "tenure": "unknown",
+      "description": "Sold Bronnbach Abbey an annual rent of 10 shillings Heller from arable land, reserving repurchase within one year from the feast of St. Peter's Chair."
+    },
+    {
+      "person": "Friedrich von Uissigheim",
+      "type": "generic",
+      "content": "consented to Jutta von Uissigheim's sale of an annual rent from land in Uissigheim to Bronnbach Abbey."
+    },
+    {
+      "person": "Albrecht von Uissigheim",
+      "type": "generic",
+      "content": "consented to Jutta von Uissigheim's sale of an annual rent from land in Uissigheim to Bronnbach Abbey."
+    },
+    {
+      "person": "Kraft von Uissigheim",
+      "personTitle": [
+        "Edelknecht"
+      ],
+      "type": "generic",
+      "content": "consented to Jutta von Uissigheim's sale of an annual rent from land in Uissigheim to Bronnbach Abbey."
+    },
+    {
+      "person": "Friedrich von Uissigheim",
+      "type": "generic",
+      "content": "sealed the charter for Jutta von Uissigheim's sale of an annual rent to Bronnbach Abbey."
+    },
+    {
+      "person": "Kraft von Uissigheim",
+      "personTitle": [
+        "Edelknecht"
+      ],
+      "type": "generic",
+      "content": "sealed the charter for Jutta von Uissigheim's sale of an annual rent to Bronnbach Abbey."
+    }
+  ],
   "entries": [
     {
       "source": "Staatsarchiv Wertheim R-US 1322 Dezember 28",

@@ -200,10 +200,14 @@ Phrase-search results are saved under `phraseQueries` with readable query
 keys, separate from the older broad searches under `queries`.
 
 The checker accepts `von` or `zu` and a place, optionally preceded by a name or title.
+After a name or title the particle may be omitted: `Eberhard Rosenberg` and
+`Eberhard von Rosenberg` run the same searches.
 It finds given-name variants in `data/names.md`, title variants in
 `data/titles-age.md`, `data/titles-office.md`, and exact matching place variants in `data/places.json`. It
 checks each surviving place with the prefixes `von`, `v`, `v.`, `von.`,
-and `de`, as well as without a connecting word. Titles also use `zu` and `des`.
+and `de`, and, after a name or title, without a connecting word. A place is never
+searched on its own, because it also matches towns and other families.
+Titles also use `zu` and `des`.
 It uses only surviving particle-place pairs in full queries. Unknown names and titles use the
 spelling supplied. It may take a long time because every surviving combination
 is searched with the archive’s normal delays. Successful true and false checks

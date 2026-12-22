@@ -30,7 +30,9 @@ test('source names take precedence over places and explicit IDs remain specific'
   assert.equal(inlineMarkup('Margaretha v. Rosenberg'),
     `<a class="person-link ${personMentionClass('Margaretha v. Rosenberg')}" href="?person=${encodeURIComponent('Margaretha von Rosenberg')}">Margaretha v. Rosenberg</a>`);
   assert.equal(inlineMarkup('[hans_id]'), '<a class="person-link person-id-link" href="?person=hans_id">Hans von Rosenberg</a>');
-  assert.equal(inlineMarkup('Irmtraut'), person('Irmtraut'));
+  // Irmtraut is a spelling of Irmtrud in data/names.md, so the link leads there.
+  assert.equal(inlineMarkup('Irmtraut'),
+    `<a class="person-link ${personMentionClass('Irmtraut')}" href="?person=Irmtrud">Irmtraut</a>`);
   assert.match(inlineMarkup('Rosenberg'), /^<a class="place-link"/);
   assert.doesNotMatch(inlineMarkup('Unknown von Rosenberg'), /class="person-link"/);
 });

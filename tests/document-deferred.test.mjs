@@ -26,10 +26,11 @@ test('document details are rendered only when a card is hydrated', () => {
   const hydrated = renderer.renderDocumentWithPersonLinks(doc, path, 0);
   for (const text of ['IMAGE', 'DIAGRAM', 'RESEARCH', 'facts-view']) assert.ok(hydrated.includes(text));
   assert.equal(images, 1);
-  assert.equal(factQueries, 1);
+  // Once for the entry and once for the document's own facts.
+  assert.equal(factQueries, 2);
   state.showFacts = false;
   renderer.renderDocumentWithPersonLinks(doc, path, 0);
-  assert.equal(factQueries, 1);
+  assert.equal(factQueries, 2);
 });
 
 test('research follows the facts visibility setting', () => {
