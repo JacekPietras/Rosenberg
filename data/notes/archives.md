@@ -5,7 +5,7 @@
 - [Bavarian State Archives](https://www.gda.bayern.de/gvl/search.xhtml)
 - [Nord Rhein Westfalen State Archives](https://www.archive.nrw.de/)
 - [Regesta Imperii](https://www.regesta-imperii.de/regesten/suche.html)
-- [Ingrossaturbücher](https://www.ingrossaturbuecher.de) (Currently site is down)
+- [Ingrossaturbücher](https://www.ingrossaturbuecher.de)
 - [Szukaj w Archiwach](https://www.szukajwarchiwach.gov.pl/de/wyszukiwarka) (Polish sources)
 - [Prussian Secret State Archives](https://archive.spk-berlin.de/actaproweb/search.xhtml)
 - [Archives in Thuringia](https://www.archive-in-thueringen.de/de/findbuch/view/bestand/19325?searchphrase=%22von+Rosenberg%22)

@@ -20,10 +20,11 @@ from search_results import search_delay
 
 SCRIPTS = {name: Path(__file__).with_name(f'search_{name}.py') for name in (
     'monasterium', 'arcinsys_hessen', 'gda_bayern', 'landesarchiv_bw',
-    'landesarchiv_nrw', 'regesta_imperii',
+    'landesarchiv_nrw', 'regesta_imperii', 'ingrossaturbuecher',
 )}
 CACHE_ARCHIVES = set(SCRIPTS)
-PERSISTENT_DELAY_ARCHIVES = {'monasterium', 'gda_bayern', 'landesarchiv_nrw', 'regesta_imperii'}
+PERSISTENT_DELAY_ARCHIVES = {'monasterium', 'gda_bayern', 'landesarchiv_nrw', 'regesta_imperii',
+                             'ingrossaturbuecher'}
 PREFIXES = ('von', 'v', 'v.', 'von.', 'de')
 
 

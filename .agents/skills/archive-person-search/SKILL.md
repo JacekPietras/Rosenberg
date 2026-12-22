@@ -10,6 +10,7 @@ Apply these steps to each requested or relevant archive:
 1. If the archive is listed below, use its script:
    - Arcinsys Hessen: `scripts/archive_search/search_arcinsys_hessen.py`
    - Bavarian State Archives (GDA Bayern): `scripts/archive_search/search_gda_bayern.py`
+   - Mainzer Ingrossaturbücher (ingrossaturbuecher.de): `scripts/archive_search/search_ingrossaturbuecher.py`. It matches the exact phrase, so `Hans von Rosenberg` misses `Hans und Gotze von Rosenberg`; also search `von Rosenberg` for broad coverage. Report any records it lists as not imported.
    - Landesarchiv Baden-Württemberg: `scripts/archive_search/search_landesarchiv_bw.py`
    - Landesarchiv Nordrhein-Westfalen: `scripts/archive_search/search_landesarchiv_nrw.py`
    - Monasterium: `scripts/archive_search/search_monasterium.py`

@@ -13,7 +13,7 @@ python3 scripts/archive_images/download_selected_archive_image.py 'https://digi.
 ```
 
 Supports Internet Archive, DigiVatLib, BLB Karlsruhe, GNM, LOC RBC, Findbuch,
-Bavarikon, and Landesarchiv Baden-Württemberg viewer and selected image URLs. For a Bavarikon object with multiple images, `--page` selects a
+Bavarikon, Landesarchiv Baden-Württemberg, and Mainzer Ingrossaturbücher viewer and selected image URLs. An Ingrossaturbücher record (`/id/source/N`) with several scans needs `--folio` (such as `75v`) or `--page`; a direct scan URL under `/fileadmin/digitalisate/` needs neither. For a Bavarikon object with multiple images, `--page` selects a
 one-based image sequence entry; a URL `p=` selector is used when present.
 `--resolve-only` prints image details without downloading. `--page` is a
 one-based viewer sequence number; Internet Archive `nNNN` URLs use zero-based

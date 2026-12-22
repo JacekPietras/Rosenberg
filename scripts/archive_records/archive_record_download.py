@@ -18,6 +18,7 @@ DOWNLOADERS = {
     "archive.nrw.de": "archive_record_nrw.py",
     "arcinsys.hessen.de": "archive_record_arcinsys_hessen.py",
     "monasterium.net": "archive_record_monasterium.py",
+    "ingrossaturbuecher.de": "archive_record_ingrossaturbuecher.py",
 }
 
 

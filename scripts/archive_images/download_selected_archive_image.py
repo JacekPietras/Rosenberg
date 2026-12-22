@@ -24,6 +24,10 @@ from urllib.request import HTTPCookieProcessor, Request, build_opener, urlopen
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "archive_utils"))
 from archive_anubis import solve_anubis
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "archive_records"))
+from archive_record_ingrossaturbuecher import get_page as ingrossaturbuecher_page, plain as ingrossaturbuecher_text, record_images, record_page
+from archive_record_storage import ingrossaturbuecher_id
+
 BAVARIKON_USER_AGENT = "Mozilla/5.0 (compatible; RosenbergResearch/1.0)"
 BAVARIKON_TIMEOUT = 45
 
@@ -39,7 +43,7 @@ class Client:
     def open(self, url):
         if urlsplit(url).scheme not in {"http", "https"}:
             raise DownloadError("Only HTTP(S) URLs are supported")
-        return retry_http_500(lambda: urlopen(Request(url, headers={"User-Agent": "RosenbergResearch/1.0"}),
+        return retry_http_500(lambda: urlopen(Request(url, headers={"User-Agent": "RosenbergResearch/1.0", "Accept": "*/*"}),
                        timeout=self.timeout))
 
     def text(self, url):
@@ -518,7 +522,47 @@ def loc(url, client, folio, page):
                                           "Visually confirm the requested page before cataloging."])
 
 
-HANDLERS = {"archive.org": archive_org, "digi.vatlib.it": vatican,
+def ingrossaturbuecher(url, client, folio, page):
+    """Resolve one scan of a Mainzer Ingrossaturbücher record, or a direct scan URL."""
+    path = urlsplit(url).path
+    if path.startswith("/fileadmin/digitalisate/") and path.lower().endswith((".jpg", ".jpeg", ".png")):
+        if folio or page is not None:
+            raise DownloadError("A direct scan URL already selects its image")
+        return Image(url, url, "ingrossaturbuecher_" + Path(path).name)
+    record_id = ingrossaturbuecher_id(url)
+    if record_id is None:
+        raise DownloadError("Expected an Ingrossaturbücher /id/source/NUMBER or scan URL")
+    text = record_page(record_id, lambda address: ingrossaturbuecher_page(address, client.timeout))
+    images = record_images(text)
+    if not images:
+        raise DownloadError("This Ingrossaturbücher record has no scans")
+    available = ", ".join(caption for caption, _ in images)
+
+    def key(value):
+        return normalize_folio(value).removeprefix("fol.").lstrip("0")
+
+    if folio:
+        matches = [index for index, (caption, _) in enumerate(images, 1) if key(caption) == key(folio)]
+        if len(matches) != 1:
+            raise DownloadError(f"Expected one exact folio {folio!r}; record has {available}")
+        number = matches[0]
+    elif page is not None:
+        number = positive_page(page)
+    elif len(images) == 1:
+        number = 1
+    else:
+        raise DownloadError(f"Record has {len(images)} scans ({available}); supply --folio or --page")
+    if number > len(images):
+        raise DownloadError(f"Page exceeds the record's {len(images)} scans ({available})")
+    caption, image_url = images[number - 1]
+    title = re.search(r'<div class="box identification">\s*<h2>(.*?)</h2>', text, re.S)
+    return Image(url, image_url, "ingrossaturbuecher_" + Path(urlsplit(image_url).path).name,
+                 title=ingrossaturbuecher_text(title[1]) if title else "",
+                 folio=caption.removeprefix("fol.").strip(), page=str(number),
+                 notes=[f"Record scans: {available}"])
+
+
+HANDLERS = {"ingrossaturbuecher.de": ingrossaturbuecher, "archive.org": archive_org, "digi.vatlib.it": vatican,
             "digital.blb-karlsruhe.de": blb, "dlib.gnm.de": gnm, "loc.gov": loc,
             "e-codices.unifr.ch": e_codices,
             "bavarikon.de": bavarikon, "www2.landesarchiv-bw.de": landesarchiv_bw,
@@ -577,7 +621,7 @@ def download(image, destination, client):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("url", help="Archive viewer URL; quote URLs containing & or #")
-    parser.add_argument("--folio", help="Exact folio, e.g. '108 r' (Vatican or GNM)")
+    parser.add_argument("--folio", help="Exact folio, e.g. '108 r' (Vatican, GNM or Ingrossaturbücher)")
     parser.add_argument("--page", type=int, help="One-based viewer sequence number")
     parser.add_argument("--output", type=Path, help="Destination file; existing files are refused")
     parser.add_argument("--resolve-only", action="store_true", help="Print image details without downloading")

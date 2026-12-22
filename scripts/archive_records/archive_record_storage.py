@@ -31,8 +31,34 @@ def read_document(path: Path):
         raise ValueError(f'Invalid document JSON in {path}: {exc}') from exc
 
 
+INGROSSATURBUECHER_HOSTS = {'ingrossaturbuecher.de', 'www.ingrossaturbuecher.de'}
+
+
+def ingrossaturbuecher_id(url):
+    """Return the source number from any form of an Ingrossaturbücher record URL."""
+    parts = urlsplit(url)
+    if parts.scheme not in {'http', 'https'} or parts.hostname not in INGROSSATURBUECHER_HOSTS:
+        return None
+    if match := re.fullmatch(r'/id/source/(\d+)/?', parts.path):
+        return match[1]
+    query = dict(parse_qsl(parts.query))
+    value = query.get('tx_hisodat_sources[source]') or query.get('tx_hisodat_search[source]', '')
+    return value if re.fullmatch(r'\d+', value) else None
+
+
+def image_key(src):
+    """Ingrossaturbücher serves the same scan over HTTP and HTTPS."""
+    if isinstance(src, str):
+        parts = urlsplit(src)
+        if parts.hostname in INGROSSATURBUECHER_HOSTS:
+            return 'ingrossaturbuecher', parts.path, parts.query
+    return src
+
+
 def normalized_url(url):
     """Normalize known alternate forms of the same archive record URL."""
+    if record_id := ingrossaturbuecher_id(url):
+        return f'https://www.ingrossaturbuecher.de/id/source/{record_id}'
     parts = urlsplit(url)
     if parts.hostname == 'www.gda.bayern.de' and parts.path in {
             '/gvl/archive.jsf', '/gvl/archive.xhtml'}:
@@ -56,6 +82,33 @@ def citation_contains(existing, incoming):
     """Recognize a complete citation optionally followed by a parenthetical reference."""
     existing, incoming = normalized(existing).casefold(), normalized(incoming).casefold()
     return bool(incoming and (existing == incoming or existing.startswith(incoming + ' (')))
+
+
+def same_mib_signature(first, second):
+    """Match a bare MIB signature with one prefixed by the holding institute."""
+    first, second = normalized(first).casefold(), normalized(second).casefold()
+    short, long = sorted((first, second), key=len)
+    return short.startswith('sta wü, mib ') and (long == short or long.endswith(', ' + short))
+
+
+# Printed Mainz regest volumes, as numbered by Ingrossaturbücher and Regesta Imperii.
+MAINZ_REGESTS = {'vogt': '1,1', 'otto': '1,2', 'vigener': '2,1'}
+
+
+def mainz_regest(citation):
+    """Return (volume, number) for a short Mainz archbishops' regest citation."""
+    citation = normalized(citation).casefold()
+    if match := re.fullmatch(r'(vogt|otto|vigener), rggebmz nr\. (\d+)', citation):
+        return MAINZ_REGESTS[match[1]], match[2]
+    if match := re.fullmatch(r'riplus regg\. eb mainz (\d)[,.](\d) n\. (\d+)', citation):
+        return f'{match[1]},{match[2]}', match[3]
+    return None
+
+
+def same_record_citation(first, second):
+    """Recognize one record cited in the forms used by different catalogues."""
+    regest = mainz_regest(first)
+    return same_mib_signature(first, second) or regest is not None and regest == mainz_regest(second)
 
 
 def text_parts(text):
@@ -151,7 +204,8 @@ def merge_entry(entry, incoming, transcribed=False):
             items = list(values(entry.get(key)))
             for value in values(new):
                 if key == 'source' and isinstance(value, str) and any(
-                        isinstance(item, str) and citation_contains(item, value) for item in items):
+                        isinstance(item, str) and (citation_contains(item, value) or same_mib_signature(item, value))
+                        for item in items):
                     continue
                 if value not in items:
                     items.append(value)
@@ -159,12 +213,12 @@ def merge_entry(entry, incoming, transcribed=False):
                 entry[key] = items[0] if len(items) == 1 else items
         elif key == 'img':
             old = list(values(entry.get('img')))
-            known = {item.get('src') if isinstance(item, dict) else item for item in old}
+            known = {image_key(item.get('src') if isinstance(item, dict) else item) for item in old}
             for item in values(new):
                 src = item.get('src') if isinstance(item, dict) else item
-                if src and src not in known:
+                if src and image_key(src) not in known:
                     old.append(item)
-                    known.add(src)
+                    known.add(image_key(src))
             if old:
                 entry['img'] = old
         elif key in ('german', 'latin') and transcribed:
@@ -193,6 +247,7 @@ def save_record(record, document_dir: Path):
     incoming_sources = set(values(incoming.get('source')))
     incoming_urls = {normalized_url(url) for url in values(incoming.get('url'))}
     incoming_texts = texts(incoming)
+    incoming_ids = {ingrossaturbuecher_id(url) for url in values(incoming.get('url'))} - {None}
     # A verified URL identifies a record even when its saved date has a
     # different precision (or the archive has corrected its date).
     for mode in ('url', 'source', 'text'):
@@ -213,6 +268,7 @@ def save_record(record, document_dir: Path):
                     match = bool(incoming_urls.intersection(existing_urls))
                 elif mode == 'source':
                     match = any(citation_contains(old, new) or citation_contains(new, old)
+                                or same_record_citation(old, new)
                                 for old in existing_sources for new in incoming_sources
                                 if isinstance(old, str) and isinstance(new, str))
                 else:
@@ -220,6 +276,10 @@ def save_record(record, document_dir: Path):
                 if mode == 'text' and (str(record.get('date')) == '9999'
                                       or str(document.get('date')) == '9999'
                                       or not compatible_dates(document.get('date'), record.get('date'))):
+                    match = False
+                # Records with different source numbers share folios and formulae.
+                existing_ids = {ingrossaturbuecher_id(url) for url in values(entry.get('url'))} - {None}
+                if mode != 'url' and incoming_ids and existing_ids and not incoming_ids & existing_ids:
                     match = False
                 if not match:
                     continue

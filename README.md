@@ -141,7 +141,10 @@ python3 scripts/archive_records/archive_record_download.py 'RECORD_URL'
 python3 scripts/archive_records/archive_record_download.py --list
 ```
 
-GDA Bayern, Landesarchiv Baden-Württemberg, Landesarchiv NRW, Regesta Imperii, Arcinsys Hessen, and Monasterium are supported.
+GDA Bayern, Landesarchiv Baden-Württemberg, Landesarchiv NRW, Regesta Imperii, Arcinsys Hessen, Monasterium, and
+Mainzer Ingrossaturbücher are supported.
+An Ingrossaturbücher import merges into an existing entry with the same source number, MIB signature, or printed
+Mainz regest number (`Vogt`, `Otto`, `Vigener`), rather than creating a second document.
 Their downloaders create a date-named document JSON entry labeled `to review`,
 with the catalog citation, German catalog text, and image links when available.
 GDA Bayern imports retain both the search-result URL and the verified public
@@ -224,6 +227,10 @@ Landesarchiv BW import after an interrupted catalogue result.
 
 Monasterium skips normal searches containing a dot, since those duplicate the
 undotted query. For `--exists`, it checks or reuses the undotted query instead.
+
+`search_ingrossaturbuecher.py` matches the exact phrase (`*` may end a word).
+Some records fail on the site itself; the search imports the rest and lists
+those under `NOT IMPORTED`.
 
 All archive search scripts accept `--exists` and print `true` or `false` without
 listing or importing records. They stop once the archive reports whether results
