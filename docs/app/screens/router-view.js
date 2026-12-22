@@ -158,7 +158,7 @@ export async function renderActiveScreen({
   const htmlStart = performance.now();
   if (documentsPage) {
     const sidebarStart = performance.now();
-    const sidebarHtml = browsingDocuments ? renderYearSidebar(paths, state.recordSource ? paths : allRecordPaths) : '';
+    const sidebarHtml = browsingDocuments ? renderYearSidebar(paths, allRecordPaths) : '';
     documentRenderTimings.sidebarMs = Math.round((performance.now() - sidebarStart) * 10) / 10;
     const documentHtmlParts = [];
     let documentHtmlLength = 0;

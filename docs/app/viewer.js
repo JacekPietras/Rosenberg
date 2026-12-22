@@ -4,7 +4,7 @@ import { escapeHtml, urlMarkup } from './rendering/html.js';
 import { imageLabels } from './image-labels.js';
 import { formatDate, dateSortValue } from './rendering/dates.js';
 import { renderPeopleTree, setupPeopleTreeZoom } from './screens/tree.js?v=126';
-import { renderActiveScreen } from './screens/router-view.js?v=34';
+import { renderActiveScreen } from './screens/router-view.js?v=35';
 import { documentAtMarker } from './components/document-navigation.js';
 import { createDocumentRenderer } from './screens/documents.js?v=53';
 import { hasProposedLabelFilter, meetsConfidenceThreshold } from './screens/document-confidence.js';
@@ -80,6 +80,9 @@ const DISTINCT_FAMILIES = new Set();
 const MISSING_SOURCE_LABEL = 'missing source';
 const MISSING_URL_LABEL = 'missing url';
 const WITH_IMAGES_LABEL = 'with images';
+const INGROSSATURBUECHER_LABEL = 'ingrossaturbuecher';
+const INGROSSATURBUECHER_URL = /^https?:\/\/(?:www\.)?ingrossaturbuecher\.de(?::\d+)?(?:[/?#]|$)/i;
+const INGROSSATURBUECHER_CITATION = /\b(?:ingrossaturb(?:uch|(?:ue|ü)cher)|MIB\s*\d+)\b/i;
 let leafletMap = null;
 
 function hasSource(source) {
@@ -93,6 +96,18 @@ function recordHasMissingSource(path) {
 
 function recordHasMissingUrl(path) {
   return (state.documents.get(path)?.entries || []).some((entry) => !hasSource(entry.url));
+}
+
+function recordHasIngrossaturbuecher(path) {
+  return (state.documents.get(path)?.entries || []).some((entry) => {
+    if ([entry.source].flat().some((source) => INGROSSATURBUECHER_CITATION.test(source))) return true;
+    if ([entry.url].flat().some((url) => INGROSSATURBUECHER_URL.test(url?.trim()))) return true;
+    return [entry.img].flat().some((image) => {
+      if (image?.deleted === true) return false;
+      const src = typeof image === 'string' ? image : image?.src;
+      return INGROSSATURBUECHER_URL.test(src?.trim());
+    });
+  });
 }
 
 function clearScreenCaches() {
@@ -233,18 +248,23 @@ function recordNeedsTranscription(doc) {
   return doc?.transcribed !== true && doc?.deleted !== true && recordHasImages(doc);
 }
 
+function recordPathsInSourceScope(paths) {
+  return state.recordSource
+    ? paths.filter((path) => citationIndex.recordHasSource(path, state.recordSource))
+    : paths;
+}
+
 function visibleRecordPaths(paths) {
   // The sidebar only offers filters represented by the current source scope.
   // Drop stale saved filters before applying them, otherwise they can hide
   // every document while leaving no visible control to clear the filter.
-  const filterPaths = state.recordSource
-    ? paths.filter((path) => citationIndex.recordHasSource(path, state.recordSource))
-    : paths;
+  const filterPaths = recordPathsInSourceScope(paths);
   const availableLabels = new Set(filterPaths.flatMap((path) => recordLabelForPath(path)));
   if (filterPaths.some((path) => recordLabelForPath(path).some((label) => DISTINCT_FAMILIES.has(label)))) availableLabels.add('distinct');
   if (filterPaths.some(recordHasMissingSource)) availableLabels.add(MISSING_SOURCE_LABEL);
   if (filterPaths.some(recordHasMissingUrl)) availableLabels.add(MISSING_URL_LABEL);
   if (filterPaths.some((path) => recordHasImages(state.documents.get(path)))) availableLabels.add(WITH_IMAGES_LABEL);
+  if (filterPaths.some(recordHasIngrossaturbuecher)) availableLabels.add(INGROSSATURBUECHER_LABEL);
   const selectedBefore = state.recordLabels.length;
   const hiddenBefore = (state.hiddenRecordLabels || []).length;
   state.recordLabels = state.recordLabels.filter((label) => availableLabels.has(label));
@@ -259,8 +279,7 @@ function visibleRecordPaths(paths) {
       && labels.includes('uissigheim')
       && !labels.includes('to review');
   };
-  return paths.filter((path) => {
-    if (state.recordSource && !citationIndex.recordHasSource(path, state.recordSource)) return false;
+  return filterPaths.filter((path) => {
     if (state.toTranscribe && !isToTranscribe(path)) return false;
     if (!meetsConfidenceThreshold(state.documents.get(path), state.recordLabels, state.confidenceThreshold)) return false;
     const labels = recordLabelForPath(path);
@@ -268,10 +287,12 @@ function visibleRecordPaths(paths) {
     if (labels.some((label) => !DISTINCT_FAMILIES.has(label) && hidden.has(label))) return false;
     if (hasDistinctFamily && hidden.has('distinct')) return false;
     if (hidden.has(WITH_IMAGES_LABEL) && recordHasImages(state.documents.get(path))) return false;
+    if (hidden.has(INGROSSATURBUECHER_LABEL) && recordHasIngrossaturbuecher(path)) return false;
     return !selected.size || [...selected].every((filter) => {
       if (filter === MISSING_SOURCE_LABEL) return recordHasMissingSource(path);
       if (filter === MISSING_URL_LABEL) return recordHasMissingUrl(path);
       if (filter === WITH_IMAGES_LABEL) return recordHasImages(state.documents.get(path));
+      if (filter === INGROSSATURBUECHER_LABEL) return recordHasIngrossaturbuecher(path);
       if (filter === 'distinct') return hasDistinctFamily;
       return labels.includes(filter);
     });
@@ -332,7 +353,8 @@ document.addEventListener('click', async (event) => {
   }
 });
 
-function renderYearSidebar(paths, labelPaths = paths) {
+function renderYearSidebar(paths, allRecordPaths) {
+  const labelPaths = recordPathsInSourceScope(allRecordPaths);
   const firstPathByYear = new Map();
   paths.forEach((path) => {
     const year = documentYear(state.documents.get(path));
@@ -358,20 +380,21 @@ function renderYearSidebar(paths, labelPaths = paths) {
   if (missingUrlPath) labels.set(MISSING_URL_LABEL, { label: MISSING_URL_LABEL, path: missingUrlPath, count: missingUrlCount });
   const imagePaths = labelPaths.filter((path) => recordHasImages(state.documents.get(path)));
   if (imagePaths.length) labels.set(WITH_IMAGES_LABEL, { label: WITH_IMAGES_LABEL, path: imagePaths[0] });
+  const ingrossaturbuecherPath = labelPaths.find(recordHasIngrossaturbuecher);
+  if (ingrossaturbuecherPath) labels.set(INGROSSATURBUECHER_LABEL, { label: 'MIB', path: ingrossaturbuecherPath });
   const transcriptionCount = labelPaths.filter((path) => {
     const labels = recordLabelForPath(path);
     return recordNeedsTranscription(state.documents.get(path)) && labels.includes('uissigheim') && !labels.includes('to review');
   }).length;
   const transcriptionLink = `<a href="#" class="${state.toTranscribe ? 'selected' : ''}" data-sidebar-type="transcribe">to transcribe (${transcriptionCount})</a>`;
-  const labelLinks = [...labels.values()]
-    .sort((left, right) => {
-      const leftIsFamily = left.label.toLocaleLowerCase() === 'distinct';
-      const rightIsFamily = right.label.toLocaleLowerCase() === 'distinct';
+  const labelLinks = [...labels]
+    .sort(([leftKey, left], [rightKey, right]) => {
+      const leftIsFamily = leftKey === 'distinct';
+      const rightIsFamily = rightKey === 'distinct';
       if (leftIsFamily !== rightIsFamily) return leftIsFamily ? 1 : -1;
       return left.label.localeCompare(right.label, undefined, { sensitivity: 'base' });
     })
-    .map(({ label, path, count: specialCount }) => {
-      const key = label.toLocaleLowerCase();
+    .map(([key, { label, path, count: specialCount }]) => {
       const count = key === 'to review'
         ? labelPaths.filter((itemPath) => recordLabelForPath(itemPath).includes(key)).length
         : specialCount;
@@ -457,7 +480,8 @@ function setupYearHighlight(paths) {
         : currentLabels.has(link.dataset.label)
           || (link.dataset.label === MISSING_SOURCE_LABEL && recordHasMissingSource(current.path))
           || (link.dataset.label === MISSING_URL_LABEL && recordHasMissingUrl(current.path))
-          || (link.dataset.label === WITH_IMAGES_LABEL && recordHasImages(state.documents.get(current.path)));
+          || (link.dataset.label === WITH_IMAGES_LABEL && recordHasImages(state.documents.get(current.path)))
+          || (link.dataset.label === INGROSSATURBUECHER_LABEL && recordHasIngrossaturbuecher(current.path));
       link.classList.toggle('active', active);
       if (active) link.setAttribute('aria-current', 'true');
       else link.removeAttribute('aria-current');
