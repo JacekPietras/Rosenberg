@@ -1,7 +1,7 @@
 import { buildRelationshipGraph, focusFamilyGraph, resolveEvidencePointer } from '../data/relationships.js?v=14';
 import { relationshipControls } from '../rendering/relationships.js?v=13';
-import { factText, factPersonMatch, factDate } from '../rendering/facts.js?v=10';
-import { renderFactsView } from '../components/facts_view.js?v=12';
+import { factText, factPersonMatch, factDate } from '../rendering/facts.js?v=11';
+import { renderFactsView } from '../components/facts_view.js?v=13';
 import { createMarkupRenderer } from '../rendering/markup.js';
 import { documentNavigationUrl } from '../rendering/navigation.js';
 import { dateSortValue } from '../rendering/dates.js';

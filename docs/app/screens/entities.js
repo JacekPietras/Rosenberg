@@ -1,7 +1,7 @@
 import { imageCardMarkup } from '../rendering/images.js?v=13';
-import { factText, factPersonMatch, sourceFactDate, isTypedFact } from '../rendering/facts.js?v=10';
-import { renderFactsView } from '../components/facts_view.js?v=12';
-import { findPlaceByName } from '../data/entities.js?v=90';
+import { factText, factPersonMatch, sourceFactDate, isTypedFact } from '../rendering/facts.js?v=11';
+import { renderFactsView } from '../components/facts_view.js?v=13';
+import { findPlaceByName } from '../data/entities.js?v=91';
 import { resolvePerson, resolveEvidencePointer } from '../data/relationships.js?v=14';
 import { relationshipControls, relationshipPanel } from '../rendering/relationships.js?v=13';
 

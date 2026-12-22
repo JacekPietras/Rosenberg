@@ -1969,7 +1969,18 @@
   {
     "id": "niederstetten",
     "variations": [
-      "Niederstetten",
+      "Niederstetten"
+    ],
+    "otherName": [
+      "Haltenbergstetten",
+      "Haldermannstetten",
+      "Haltmarstetten",
+      "Haldenbürgstetten",
+      "Halldenbergstetten",
+      "Halmerstetten",
+      "Haldennbergstetten",
+      "Haldenbergstetten",
+      "Haldenbergsteten",
       "Haltenerstetten",
       "Haldemarstetten",
       "Haldermansstetten",
@@ -1997,16 +2008,11 @@
   {
     "id": "niederstetten-schloss",
     "variations": [
-      "Haltenbergstetten",
-      "Haldermannstetten",
-      "Haltmarstetten",
-      "Haldenbürgstetten",
-      "Halldenbergstetten",
-      "Halmerstetten",
-      "Haldennbergstetten",
-      "Haldenbergstetten",
       "Schloss Haltenbergstetten",
-      "Haldenbergsteten"
+      "Schloss Haldenbergstetten",
+      "Schloss Haldenbergsteten",
+      "Burg Haltenbergstetten",
+      "Burg Haldenbergsteten"
     ],
     "category": "castle",
     "lat": 49.401,

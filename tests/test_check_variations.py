@@ -1,6 +1,7 @@
 import contextlib
 import importlib.util
 import io
+import json
 import subprocess
 import unittest
 from pathlib import Path
@@ -50,6 +51,17 @@ class VariationChecks(unittest.TestCase):
             checker.run('Eberhard von Rosenberg')
         self.assertIn('--phrase', run.call_args.args[0])
         self.assertIn('von Rosenberg', run.call_args.args[0])
+
+    def test_regesta_quotes_a_longer_query_without_particle(self):
+        self.assertEqual(module.regesta_phrase('Eberhard Rosenberg'), 'Eberhard Rosenberg')
+        self.assertIsNone(module.regesta_phrase('Rosenberg'))
+        saved = {'archive': 'regesta_imperii',
+                 'queries': {'Eberhard Rosenberg': True, 'Herman Rosenberg': True, 'Rosenberg': True},
+                 'phraseQueries': {'Herman Rosenberg': False}}
+        with patch.object(module.Path, 'read_text', return_value=json.dumps(saved)), \
+             patch.object(module, 'search_delay', return_value=15):
+            checker = module.Checker('regesta_imperii')
+        self.assertEqual(checker.answers, {'Rosenberg': True, 'Herman Rosenberg': False})
 
     def test_actual_variant_sources_preserve_distinct_spellings(self):
         self.assertIn('Eberhardi', module.name_variants('Eberhard', module.ROOT / 'data/names.md'))

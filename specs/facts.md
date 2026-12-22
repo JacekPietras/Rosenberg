@@ -8,8 +8,8 @@ assertions on the relevant entry. The object formats are in
 
 ## Source fields
 
-- `german`, `latin`: the original text (or a book's German text). This is the
-  source.
+- `german`, `latin`: the original text (or a book's German text), or the
+  archival abstract when there is no transcription. This is the source.
 - `summary`, `abstract`: an archival summary (regest) of the original, usually
   in modern German (`summary`) or English (`abstract`). It helps to read the
   original but is not the source.

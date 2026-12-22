@@ -183,13 +183,12 @@ test('Haltenbergstetten historical spellings belong to the settlement and Oberla
   const byId = new Map(places.map((place) => [place.id, place]));
   const parent = byId.get('niederstetten');
   const castle = byId.get('niederstetten-schloss');
-  for (const name of ['Haldemarstetten', 'Zaltenbergstetten', 'Haltermannstetten', 'Haltenbergsketten']) {
+  for (const name of ['Haltenbergstetten', 'Haldenbergstetten', 'Haldemarstetten', 'Haltermannstetten', 'Haltenbergsketten']) {
     assert.ok(parent.variations.includes(name));
-    assert.ok(!castle.variations.some((variation) => variation.includes(name)));
+    assert.ok(!castle.variations.includes(name));
   }
-  // The first stored spelling, used in titles, has no "Schloss".
-  assert.equal(castle.name, 'Haltenbergstetten Niederstetten');
-  assert.ok(castle.variations.includes('Schloss Haltenbergstetten'));
+  assert.equal(parent.name, 'Niederstetten');
+  assert.equal(castle.name, 'Schloss Haltenbergstetten');
   assert.equal(byId.get('burg-oberlauda').name, 'Burg Oberlauda Lauda');
 });
 

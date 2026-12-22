@@ -1,4 +1,4 @@
-import { buildDocumentPersonPatterns, findPersonNameMentions } from './person-name-recognition.js?v=30';
+import { buildDocumentPersonPatterns, findPersonNameMentions } from './person-name-recognition.js?v=32';
 
 self.onmessage = ({ data }) => {
   const { texts, titles, connectors, particles, names, byNames, places, personPatterns } = data;

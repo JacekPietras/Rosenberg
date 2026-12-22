@@ -23,11 +23,17 @@ SCRIPTS_ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(SCRIPTS_ROOT))
 from document_paths import json_paths
 from given_names import name_groups
-from place_names import resolve_place_names
+from place_names import canonical_place_name, resolve_place_names
 
 ROOT = SCRIPTS_ROOT.parent
 RELATIONS = frozenset({'parent', 'sibling', 'spouse', 'kin'})
-TYPES = RELATIONS | {'title', 'death', 'generic'}
+TYPES = RELATIONS | {'title', 'death', 'generic', 'estate'}
+ESTATE_CHOICES = {
+    'estateType': ('acquired', 'sold', 'kept'),
+    'propertyType': ('house', 'castle', 'settlement', 'land', 'building', 'estate', 'tithe', 'rent',
+                     'jurisdiction', 'patronage', 'office', 'right', 'other', 'unknown'),
+    'tenure': ('fief', 'allodial', 'other', 'unknown'),
+}
 MISSING = object()
 DATE_PATTERN = re.compile(r'[0-9]{1,4}(?:-[0-9]{2}(?:-[0-9]{2})?)?\Z')
 
@@ -97,6 +103,7 @@ class Validator:
         self.given_name_genders = {}
         self.particle_variants = set()
         self.place_name_variants = {}
+        self.place_ids = set()
         self.load_name_variants()
 
     def report(self, location, message, severity='error'):
@@ -142,10 +149,11 @@ class Validator:
                 }
             places = json.loads((self.root / 'data/places.json').read_text(encoding='utf-8'))
             for place in resolve_place_names(places):
+                self.place_ids.add(place.get('id'))
                 variations = place.get('variations', [])
                 if variations:
                     for form in variations:
-                        self.place_name_variants[form.casefold()] = variations[0]
+                        self.place_name_variants[form.casefold()] = canonical_place_name(place, form)
         except (OSError, UnicodeError, ValueError, KeyError) as exc:
             self.report(names_path, f'cannot load name/place variations: {exc}')
 
@@ -338,6 +346,27 @@ class Validator:
             if text[match.start() - 1:match.start()] != '[' or text[match.end():match.end() + 1] != ']':
                 self.report(location, f'person ID {match.group()!r} in prose must be enclosed in square brackets')
 
+    def check_estate(self, fact, location):
+        for field, choices in ESTATE_CHOICES.items():
+            if field in fact and fact[field] not in choices:
+                self.report(f'{location}/{field}', f'expected one of: {", ".join(choices)}')
+        places = fact.get('placeIds', MISSING)
+        if places is not MISSING:
+            if (not isinstance(places, list) or not places
+                    or not all(self.nonblank(item) for item in places) or len(set(places)) != len(places)):
+                self.report(location + '/placeIds', 'expected a non-empty array of unique place IDs')
+            else:
+                for place in places:
+                    if place not in self.place_ids:
+                        self.report(location + '/placeIds', f'unknown place ID {place!r}; IDs must exist in places.json')
+        if 'description' in fact:
+            if not self.nonblank(fact['description']):
+                self.report(location + '/description', 'expected a non-empty description string')
+            else:
+                self.check_text_person_references(fact['description'], location + '/description')
+        elif fact.get('propertyType') in ('right', 'other') or fact.get('tenure') == 'other':
+            self.report(location + '/description', "required for propertyType 'right' or 'other' and tenure 'other'")
+
     def check_fact(self, fact, location, require_date, explicit_date_required,
                    inherited, document_source=False, guess=False):
         self.counts['guesses' if guess else 'facts'] += 1
@@ -363,21 +392,6 @@ class Validator:
             elif kind == 'title':
                 allowed.add('personDeceased')
                 required.add('personTitle')
-            elif kind == 'generic':
-                allowed |= {'content', 'personDeceased', 'subject'}
-                required.discard('person')
-                if ('person' in fact) == ('subject' in fact):
-                    self.report(location, 'generic facts require exactly one of person or subject')
-                if 'subject' in fact:
-                    allowed -= {'personTitle', 'personDeceased'}
-                    if not self.nonblank(fact['subject']):
-                        self.report(location + '/subject', 'expected a non-empty non-person subject string')
-                required.add('content')
-                if 'content' in fact:
-                    if not self.nonblank(fact['content']):
-                        self.report(location + '/content', 'expected a non-empty content string')
-                    else:
-                        self.check_text_person_references(fact['content'], location + '/content')
             elif kind == 'death':
                 allowed |= {'diedOn', 'diedBefore', 'circumstances'}
                 death_fields = {'diedOn', 'diedBefore'} & set(fact)
@@ -388,6 +402,27 @@ class Validator:
                         self.check_date(fact[field], location + '/' + field)
                 if 'circumstances' in fact and not self.nonblank(fact['circumstances']):
                     self.report(location + '/circumstances', 'expected a non-empty circumstances string')
+            if kind in ('generic', 'estate'):
+                allowed |= {'personDeceased', 'subject'}
+                required.discard('person')
+                if ('person' in fact) == ('subject' in fact):
+                    self.report(location, f'{kind} facts require exactly one of person or subject')
+                if 'subject' in fact:
+                    allowed -= {'personTitle', 'personDeceased'}
+                    if not self.nonblank(fact['subject']):
+                        self.report(location + '/subject', 'expected a non-empty non-person subject string')
+            if kind == 'generic':
+                allowed.add('content')
+                required.add('content')
+                if 'content' in fact:
+                    if not self.nonblank(fact['content']):
+                        self.report(location + '/content', 'expected a non-empty content string')
+                    else:
+                        self.check_text_person_references(fact['content'], location + '/content')
+            if kind == 'estate':
+                allowed |= {'placeIds', 'description', *ESTATE_CHOICES}
+                required |= {'placeIds', *ESTATE_CHOICES}
+                self.check_estate(fact, location)
             if kind == 'kin':
                 allowed.add('term')
                 required.add('term')

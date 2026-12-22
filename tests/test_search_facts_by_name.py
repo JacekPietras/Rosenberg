@@ -62,6 +62,14 @@ class SearchFactsTests(unittest.TestCase):
         self.assertIn('Boxberg Castle was attacked.', self.run_search('Boxberg'))
         self.assertEqual('No matching facts found.\n', self.run_search('known_arnold', direct=True))
 
+    def test_estate_facts_are_searchable_by_person_and_place(self):
+        self.write('documents/estate.json', self.document({
+            'type': 'estate', 'person': 'known_arnold', 'placeIds': ['boxberg'], 'estateType': 'sold',
+            'propertyType': 'house', 'tenure': 'allodial', 'description': 'Sold a house.'}))
+        for query in ('known_arnold', 'Boxberg'):
+            self.assertIn('Arnold von Rosenberg [known_arnold] disposed of property at Boxberg. Sold a house.',
+                          self.run_search(query))
+
     def test_render_all_supported_types_and_title_lists(self):
         facts = [
             {'type': kind, 'person': 'known_arnold', 'personTitle': ['der Jüngere', 'Ritter'],

@@ -2,6 +2,7 @@
   "archive": "regesta_imperii",
   "delaySeconds": 15,
   "queries": {
+    "Eberhard Rosenberg": true,
     "Herman Rosenberg": true,
     "Herman Rosinberg": false,
     "Hermann Rosenberg": true,
@@ -118,6 +119,7 @@
     "von. Roßenberg": true
   },
   "phraseQueries": {
+    "Eberhard Rosenberg": true,
     "de Rosemberch": false,
     "de Rosemberg": true,
     "de Rosenbach": false,

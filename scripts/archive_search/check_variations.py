@@ -29,8 +29,11 @@ PREFIXES = ('von', 'v', 'v.', 'von.', 'de')
 
 
 def regesta_phrase(query):
+    """Return the part to quote: particle and place, else every word of a longer query."""
     match = re.search(r'(?:^|\s)((?:von\.?|v\.?|de|zu|des)\s+.+)$', query, re.IGNORECASE)
-    return match.group(1) if match else None
+    if match:
+        return match.group(1)
+    return query if len(query.split()) > 1 else None
 
 
 def unique(values):

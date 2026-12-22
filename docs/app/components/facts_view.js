@@ -1,5 +1,5 @@
-import { renderFactText, factDate, isTypedFact } from '../rendering/facts.js?v=10';
-import { personMentionClass } from '../data/person-name-recognition.js?v=29';
+import { renderFactText, factDate, isTypedFact } from '../rendering/facts.js?v=11';
+import { personMentionClass } from '../data/person-name-recognition.js?v=32';
 import { formatDate } from '../rendering/dates.js';
 import { escapeHtml } from '../rendering/html.js';
 

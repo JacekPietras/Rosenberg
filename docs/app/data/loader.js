@@ -1,4 +1,4 @@
-import { buildSourcePersonPattern } from './person-name-recognition.js?v=29';
+import { buildSourcePersonPattern } from './person-name-recognition.js?v=32';
 import { buildRelationshipGraph, verifyFamilyGraph, remapSourcePerson } from './relationships.js?v=14';
 
 export function createDataLoader({

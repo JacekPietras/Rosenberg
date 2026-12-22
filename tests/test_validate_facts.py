@@ -42,6 +42,22 @@ class FactValidatorTests(unittest.TestCase):
     def parent(self, **extra):
         return {'type': 'parent', 'person': 'known_id', 'of': 'Arnold von Rosenberg', **extra}
 
+    def test_estate_facts(self):
+        estate = {'type': 'estate', 'person': 'known_id', 'placeIds': ['uissigheim'],
+                  'estateType': 'sold', 'propertyType': 'rent', 'tenure': 'unknown'}
+        family = {key: value for key, value in estate.items() if key != 'person'}
+        self.assertEqual([], self.errors(self.check(self.document(estate, {**family, 'subject': 'The family'}))))
+        invalid = [{'placeIds': ['nowhere']}, {'placeIds': []}, {'estateType': 'lost'}, {'propertyType': 'horse'},
+                   {'tenure': 'loan'}, {'propertyType': 'right'}, {'tenure': 'other'}, {'subject': 'The family'},
+                   {'content': 'sold it.'}]
+        for change in invalid:
+            with self.subTest(change=change):
+                self.assertTrue(self.errors(self.check(self.document({**estate, **change}))))
+        for field in ('placeIds', 'estateType', 'propertyType', 'tenure'):
+            with self.subTest(missing=field):
+                partial = {key: value for key, value in estate.items() if key != field}
+                self.assertTrue(self.errors(self.check(self.document(partial))))
+
     def test_cleanup_orders_mixed_gender_symmetric_relations(self):
         validator = facts.Validator()
         validator.given_name_genders = {'anna': {'woman'}, 'arnold': {'man'}, 'unknown': {'man', 'woman'}}

@@ -41,16 +41,16 @@
       "type": "kin",
       "of": "Dietrich Geyer",
       "ofTitle": [
-        "genannt von Giebelstadt",
-        "Ritter"
+        "Ritter",
+        "genannt von Giebelstadt"
       ],
       "term": "sweher"
     },
     {
       "person": "Dietrich Geyer",
       "personTitle": [
-        "genannt von Giebelstadt",
-        "Ritter"
+        "Ritter",
+        "genannt von Giebelstadt"
       ],
       "type": "spouse",
       "of": "Wernhus"
@@ -84,9 +84,6 @@
   ],
   "mention": [
     {
-      "person": "Dietrich Geyer"
-    },
-    {
       "place": "edelfingen"
     },
     {
@@ -94,12 +91,6 @@
     },
     {
       "place": "koenigshofen"
-    },
-    {
-      "person": "Kraft von Uissigheim",
-      "personTitle": [
-        "Ritter"
-      ]
     },
     {
       "place": "rothenburg"

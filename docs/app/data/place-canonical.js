@@ -1,4 +1,5 @@
 import { parsePlaces } from './entities.js';
+import { canonicalPlaceName } from './person-name-recognition.js';
 
 const squash = (value) => String(value).trim().replace(/\s+/g, ' ');
 
@@ -9,10 +10,9 @@ export function createPlaceCanonicalizer(rawPlaces) {
   const records = new Map();
   parsed.forEach((place, index) => {
     const key = place.id || place.name || `@place/${index}`;
-    const canonical = place.canonicalName;
     for (const form of place.variations || []) {
       const slot = records.get(squash(form).toLocaleLowerCase()) ?? new Map();
-      slot.set(key, canonical);
+      slot.set(key, canonicalPlaceName(place, form));
       records.set(squash(form).toLocaleLowerCase(), slot);
     }
   });

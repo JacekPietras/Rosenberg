@@ -93,7 +93,10 @@ function parseTitleGroups(text) {
 // ---------------------------------------------------------------- dictionary
 
 // The canonical form of a place is the first variation of its places.json record.
-const canonicalPlaceName = (place) => place.canonicalName ?? place.variations?.[0] ?? place.name;
+// Spellings in `otherName` are a second name, written as that list's first entry.
+export const canonicalPlaceName = (place, form) => place.otherName?.includes(form)
+  ? place.otherName[0]
+  : place.canonicalName ?? place.variations?.[0] ?? place.name;
 export const GENERIC_BUILDING_NAMES = new Set(['abbey', 'monastery', 'burg', 'old burg', 'schloss', 'wasserschloss', 'kirche', 'evangelische kirche', 'johanniskirche', 'friedhofskapelle']);
 
 const dictionaries = new Map();
@@ -131,12 +134,10 @@ function buildDictionary(titleText, connectorText, particleText, namesText, byNa
   const titleGroups = parseTitleGroups(titleText);
   const connectorGroups = parseNameConnectorGroups(connectorText);
   const birthGroups = parseNameConnectorGroups(connectorText, 'birth-name markers');
-  const placeRecords = places.flatMap((place) => {
-    const canonical = canonicalPlaceName(place);
-    return (place.variations || [place.name])
-      .filter((form) => form && !(place.parent && GENERIC_BUILDING_NAMES.has(lower(form))))
-      .map((form) => [form, canonical]);
-  });
+  // Some callers pass places.json records as stored, without `otherName` merged in.
+  const placeRecords = places.flatMap((place) => [...new Set([...(place.variations || [place.name]), ...(place.otherName || [])])]
+    .filter((form) => form && !(place.parent && GENERIC_BUILDING_NAMES.has(lower(form))))
+    .map((form) => [form, canonicalPlaceName(place, form)]));
 
   // Seats (sees, territories, realms) arrive as extra sections of the connector text.
   const seatSections = { territorial: ['sees', 'territories'], realm: ['realms'] };

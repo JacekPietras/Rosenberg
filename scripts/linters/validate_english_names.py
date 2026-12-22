@@ -21,7 +21,7 @@ sys.path.insert(0, str(SCRIPTS_ROOT))
 
 from given_names import name_groups
 from document_paths import json_paths
-from place_names import GENERIC_BUILDING_NAMES, resolve_place_names
+from place_names import GENERIC_BUILDING_NAMES, canonical_place_name, resolve_place_names
 
 ROOT = SCRIPTS_ROOT.parent
 ROSENBERG_FAMILY_LABELS = {'rosenbach', 'uissigheim', 'schenk'}
@@ -45,8 +45,11 @@ def load_variants():
             if canonical.casefold() in GENERIC_BUILDING_NAMES:
                 canonical = forms[0]
             canonical_places[canonical.casefold()] = canonical
+            other = raw.get('otherName', [])
+            if other:
+                canonical_places[other[0].casefold()] = other[0]
             for form in forms:
-                place_forms[form.casefold()].add(canonical)
+                place_forms[form.casefold()].add(canonical_place_name(raw, form) if form in other else canonical)
     # Preserve each record's first variation as canonical even if another
     # record happens to list that spelling as an alias. Ambiguous aliases are
     # omitted so they do not produce an arbitrary normalization suggestion.

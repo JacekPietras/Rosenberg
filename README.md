@@ -196,6 +196,8 @@ Use `--exists-only` with `check_variations.py` to screen the surviving full
 queries for results without listing or importing records.
 For Regesta Imperii, particle and place are searched as a quoted phrase, so
 `von Rosenberg` does not match records where the words occur separately.
+A longer query without a particle, such as `Eberhard Rosenberg`, is quoted as a
+whole, so it does not find records with another word order or words between.
 Phrase-search results are saved under `phraseQueries` with readable query
 keys, separate from the older broad searches under `queries`.
 

@@ -3,7 +3,7 @@
 import re
 import unicodedata
 from given_names import name_groups
-from place_names import resolve_place_names
+from place_names import canonical_place_name, resolve_place_names
 
 
 def normalize(value):
@@ -42,7 +42,7 @@ class Names:
         variants = {}
         for place in resolve_place_names(places):
             for variant in place.get('variations', []):
-                variants.setdefault(normalize(variant), set()).add(normalize(place['variations'][0]))
+                variants.setdefault(normalize(variant), set()).add(normalize(canonical_place_name(place, variant)))
         self.places = {name: next(iter(values)) for name, values in variants.items() if len(values) == 1}
 
     def canonical_title(self, title):

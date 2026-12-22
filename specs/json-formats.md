@@ -139,9 +139,8 @@ title, and deceased status rules apply.
 python3 scripts/lint.py
 ```
 
-It checks syntax, fields, dates, and registry references, not historical
-support. An ID-like string that matches no ID is a warning.
-Estate facts are currently specified here and are pending validator support.
+It checks syntax, fields, dates, and registry and place references, not
+historical support. An ID-like string that matches no ID is a warning.
 
 ## Entry text fields
 
@@ -440,6 +439,7 @@ and 1.
 | --- | --- |
 | `id` | Unique, stable ID; check its uses before merging, removing, or reassigning a place |
 | `variations` | Canonical English name first, then historical spellings; the only place for names (no `aliases`, `nameFormat`, `mapLabel`) |
+| `otherName` | Optional: spellings of a second historical name of the same place; matched like `variations`, but written in titles and person names as its first entry |
 | `lat`, `lon` | WGS84 decimal degrees |
 | `category` | `castle`, `church`, `city`, or `village`, as in 1387; omitted when uncertain |
 | `parent` | For a church or castle: the ID of its city or village |
@@ -456,6 +456,9 @@ and 1.
   the displayed name adds the parent's first variation (`St. Laurentius
   Uissigheim`). Settlement spellings belong to the settlement, not to its
   buildings.
+- A settlement known by two names (Niederstetten, also Haltenbergstetten)
+  keeps the second name's spellings in `otherName`. A castle of that name lists
+  only forms with `Burg` or `Schloss`.
 - Generic building names (`Abbey`, `Monastery`, `Burg`, `Schloss`,
   `Wasserschloss`, `Old Burg`, `Kirche`, `Evangelische Kirche`,
   `Johanniskirche`, `Friedhofskapelle`) only match together with their parent.

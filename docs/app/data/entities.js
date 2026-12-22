@@ -1,18 +1,21 @@
-import { GENERIC_BUILDING_NAMES, placeMatchKey, placePatternSource } from './person-name-recognition.js?v=31';
+import { GENERIC_BUILDING_NAMES, placeMatchKey, placePatternSource } from './person-name-recognition.js?v=32';
+
+const allNames = (place) => [place.variations, place.otherName].flatMap((list) => Array.isArray(list) ? list : [])
+  .filter((name) => typeof name === 'string' && name.trim());
 
 export function parsePlaces(json) {
   const places = JSON.parse(json);
   if (!Array.isArray(places)) throw new Error('data/places.json must contain an array');
   const byId = new Map(places.filter((place) => place.id).map((place) => [place.id, place]));
   return places.map((place) => {
-    const names = Array.isArray(place.variations) ? place.variations.filter((name) => typeof name === 'string' && name.trim()) : [];
+    const names = allNames(place);
     let variations = names;
     if (place.parent) {
       const parent = byId.get(place.parent);
       if (!parent || !['city', 'village'].includes(parent.category) || parent.parent) {
         throw new Error(`Invalid settlement parent for place ${place.id}: ${place.parent}`);
       }
-      const parentNames = [...parent.variations].sort((left, right) => right.length - left.length);
+      const parentNames = allNames(parent).sort((left, right) => right.length - left.length);
       const parentPattern = new RegExp(`(?<![\\p{L}\\p{N}])(?:${parentNames.map((name) => name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})(?![\\p{L}\\p{N}])`, 'iu');
       variations = names.flatMap((name) => {
         const match = parentPattern.exec(name);
@@ -74,4 +77,4 @@ export function buildPersonPattern(people) {
     : [];
 }
 
-export { buildSourcePersonPattern } from './person-name-recognition.js?v=31';
+export { buildSourcePersonPattern } from './person-name-recognition.js?v=32';

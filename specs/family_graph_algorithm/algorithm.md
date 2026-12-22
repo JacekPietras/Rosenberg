@@ -15,7 +15,7 @@ the `tree.json` format is in [`json-formats.md`](../json-formats.md).
 | `data/titles-age.md` | Age titles with equivalent variants |
 | `data/titles-office.md` | Offices, ranks, and epithets with equivalent variants; also used by policy and name recognition |
 | `data/kinship.md` | Tree positions allowed and excluded by kinship terms |
-| `data/places.json` | Place variants for titles and context |
+| `data/places.json` | Place variants for titles and context; `otherName` spellings share their own surname key |
 | `data/matching.json` | All weights, thresholds and limits |
 
 The output is one evidence view that includes guesses: nodes (identities),
@@ -38,6 +38,10 @@ reads these lists and does not recognize names or places in prose. Provenance
 points at the document's `/mention` pointer or the fact. Mentions may support
 identity matching and contextual links, but never create family relationship
 assertions. See [document English recognition](person-name-text-migration.md).
+
+An `estate` fact is treated like a `generic` one: its `person` is a mention, a
+`subject` is not, and it creates no relationship. Its places and description do
+not affect matching.
 
 An explicit fact date, including a generic fact's date, overrides the enclosing
 document or entry date for its assertions and fact-text context. Document mentions retain the document date.

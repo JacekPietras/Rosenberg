@@ -72,6 +72,33 @@ class FamilyGraphTests(unittest.TestCase):
         self.assertEqual('/mention', inputs.observations[0].source.pointer)
         apply(inputs, tree)
 
+    def test_estate_facts_build_and_export_without_relationships(self):
+        self.write('data/people.json', [person('a', 'Alex')])
+        self.write('data/places.json', [{'id': 'north', 'variations': ['North']}])
+        estate = {'type': 'estate', 'placeIds': ['north'], 'estateType': 'kept',
+                  'propertyType': 'land', 'tenure': 'fief'}
+        self.write('data/documents/test.json', {'date': '1393', 'entries': [{'english': 'Alex held land.'}],
+                   'facts': [{**estate, 'person': 'a'}, {**estate, 'subject': 'The family'}]})
+        inputs = load_inputs(self.root)
+        self.assertEqual([1, 0], [len(assertion.mentions) for assertion in inputs.assertions])
+        result = build(inputs)
+        self.assertEqual([], result.relationships)
+        tree = serialize(inputs, [result])
+        validate_generated(tree, inputs.people, self.root)
+        apply(inputs, tree)
+
+    def test_second_place_name_keys_its_own_spellings_through_build_and_export(self):
+        self.write('data/places.json', [{'id': 'town', 'variations': ['Stetten'],
+                                         'otherName': ['Bergstetten', 'Haldstetten']}])
+        inputs = self.inputs(facts=[relation('Konrad von Haldstetten', 'a', 'sibling'),
+                                    relation('Konrad von Bergstetten', 'b', 'sibling')])
+        names = Names('', json.loads((self.root / 'data/places.json').read_text()))
+        self.assertEqual(names.key('Konrad von Haldstetten'), names.key('Konrad von Bergstetten'))
+        self.assertNotEqual(names.key('Konrad von Haldstetten'), names.key('Konrad von Stetten'))
+        tree = serialize(inputs, [build(inputs)])
+        validate_generated(tree, inputs.people, self.root)
+        apply(inputs, tree)
+
     def test_reichsvogt_title_survives_build_and_export(self):
         self.write('data/titles-office.md', 'Vogt\nReichsvogt, Reichs Vogt, Reichs-Vogt\n')
         inputs = self.inputs(facts=[relation('Konrad von North', 'a', 'sibling', personTitle=['Reichs Vogt zu North'])])

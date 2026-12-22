@@ -19,45 +19,39 @@
   ],
   "facts": [
     {
-      "type": "generic",
       "person": "Arnold von Rosenberg",
       "personTitle": [
         "Ritter"
       ],
+      "type": "generic",
       "content": "witnessed the sale of the castle of Laudenbach and associated rights by Boppe von Henneberg, Graf, and his wife Rychze, Gräfin, to Ludwig von Rieneck, Graf, and Rudolf von Wertheim, Graf."
     },
     {
-      "type": "generic",
       "person": "Arnold von Rosenberg",
       "personTitle": [
         "Ritter"
       ],
+      "type": "generic",
       "content": "was one of those, with Hans von Riedern, Ritter, and Albrecht von Karlsbach, whose consent, or that of their chosen representatives, was required before a purchaser's share in the property bought from Boppe von Henneberg, Graf, could pass to an outside party."
     },
     {
-      "type": "generic",
       "person": "Arnold von Rosenberg",
       "personTitle": [
         "Ritter"
       ],
+      "type": "generic",
       "content": "was designated, with Hans von Riedern, Ritter, and Albrecht von Karlsbach, to succeed Ludwig von Rieneck, Graf, and Rudolf von Wertheim, Graf, in possession of the property they bought from Boppe von Henneberg, Graf."
     },
     {
-      "type": "generic",
       "person": "Arnold von Rosenberg",
       "personTitle": [
         "Ritter"
       ],
+      "type": "generic",
       "content": "swore, with Hans von Riedern, Ritter, and Albrecht von Karlsbach, to surrender the property bought from Boppe von Henneberg, Graf, at Würzburg upon a proper offer and payment of the redemption sum, provided no \"uftlouft\" had arisen between them and the sellers."
     }
   ],
   "mention": [
-    {
-      "person": "Arnold von Rosenberg",
-      "personTitle": [
-        "Ritter"
-      ]
-    },
     {
       "place": "esselbach"
     },
@@ -86,7 +80,10 @@
       "person": "Kraft von Hohenlohe"
     },
     {
-      "person": "Ludwig von Rieneck"
+      "person": "Ludwig von Rieneck",
+      "personTitle": [
+        "Graf"
+      ]
     },
     {
       "person": "Reinhard von Hartheim",

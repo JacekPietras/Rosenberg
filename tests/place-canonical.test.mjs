@@ -9,7 +9,14 @@ const { canonicalPlace, placeKey } = createPlaceCanonicalizer([
   { id: 'nuremberg', variations: ['Nürnberg', 'Nuremberg'] },
   { id: 'a1', variations: ['Twin', 'Zwilling'] },
   { id: 'a2', variations: ['Other', 'Zwilling'] },
+  { id: 'town', variations: ['Stetten', 'Stettin'], otherName: ['Bergstetten', 'Haldstetten'] },
 ]);
+
+test('a second name keeps its own canonical spelling within one place', () => {
+  assert.equal(canonicalPlace('Haldstetten'), 'Bergstetten');
+  assert.equal(canonicalPlace('Stettin'), 'Stetten');
+  assert.equal(placeKey('Haldstetten'), placeKey('Stetten'));
+});
 
 test('canonical place is the record raw first variation', () => {
   assert.equal(canonicalPlace('Haldenbergstetten'), 'Haltenbergstetten');

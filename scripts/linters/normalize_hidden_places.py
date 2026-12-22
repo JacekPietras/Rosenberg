@@ -85,6 +85,7 @@ def variation_conflicts(places):
         variations = place.get("variations", [])
         if not isinstance(variations, list):
             continue
+        variations = [*variations, *place.get("otherName", [])]
         owner = place.get("id", f"data/places.json#/{index}")
         for variation in variations:
             if isinstance(variation, str) and variation.strip():

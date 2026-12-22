@@ -11,6 +11,7 @@ Examples:
 """
 
 import argparse
+from functools import lru_cache
 import json
 import re
 import unicodedata
@@ -89,6 +90,12 @@ def person_id_name_tokens():
     return result
 
 
+@lru_cache(maxsize=None)
+def place_names(root):
+    places = json.loads((root / "data/places.json").read_text(encoding="utf-8"))
+    return {place["id"]: place["variations"][0] for place in resolve_place_names(places) if place.get("variations")}
+
+
 def typed_fact_text(fact, people_by_id, include_ids=True, unresolved_references=()):
     """Render fields directly; a matching name never identifies a participant."""
     def participant(field, with_titles=True):
@@ -108,6 +115,15 @@ def typed_fact_text(fact, people_by_id, include_ids=True, unresolved_references=
             return f"{fact['subject']} {fact.get('content', '')}"
         status = " (deceased)" if fact.get("personDeceased") is True else ""
         return f"{participant('person')}{status} {fact.get('content', '')}"
+    if kind == "estate":
+        if 'subject' in fact:
+            holder = fact['subject']
+        else:
+            holder = participant('person') + (" (deceased)" if fact.get("personDeceased") is True else "")
+        action = {"acquired": "acquired", "sold": "disposed of"}.get(fact.get("estateType"), "held")
+        names = place_names(ROOT)
+        places = ", ".join(names.get(place, place) for place in fact.get("placeIds", []))
+        return f"{holder} {action} property at {places}. {fact.get('description', '')}".rstrip()
     if kind == "title":
         return f"{participant('person', False)} is designated {', '.join(fact.get('personTitle', []))}."
     if kind == "death":
