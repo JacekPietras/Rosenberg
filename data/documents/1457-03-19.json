@@ -1,14 +1,16 @@
 {
-  "date": "1457",
+  "date": "1457-03-19",
   "label": "to review",
   "research": "The original recto expands the short Neuenstein catalogue entry. Hans von Rosenberg acknowledges payment of 30 gulden from Count Kraft of Hohenlohe and Ziegenhain, also named in the parallel receipts 1455_5.json and 1456_2.json. The 1457 seal remnant did not provide a readable device. Hans, son of the late Kunz, is a contemporary candidate (1457-11-19.json), but that receipt names a different payer and a Wertheim castle payment. Hans Münch of Rosenberg also had dealings with nearby Konrad von Weinsberg (1444_4.json and 1445_5.json). The recurring payer identifies the receipt series, while Hans’s family remains open. https://www.landesarchiv-bw.de/plink/?f=3-194351\n\nA further comparison of GA 5 U 2787 (1495_4.json) shows that its recto records a separate receipt from Hans to the same Kraft for 90 Rhenish gulden due at Martinmas 1457 and appears to be dated St Anthony’s Day 1458. The catalogue year 1495 is therefore unreliable for distinguishing a later namesake. The Hohenlohe service receipts of Jörg von Rosenberg (1459_1.json and 1468_2.json, the latter with Wilhelm von Dottenheim as co-sealer) strengthen the Franconian context. However, the original of 1453-06-11.json shows that a contemporary Hans of the Mönch family could also be written simply as Hans von Rosenberg. The 1457 Wertheim receipt by Hans son of Kunz and the 1456 and apparent 1458 Hohenlohe receipts yielded no secure seal match at the available resolution. This leaves Uissigheim plausible and the identification open. https://www.landesarchiv-bw.de/plink/?f=3-194352 https://www.landesarchiv-bw.de/plink/?f=4-5383736\n\nReassessment: The 1450 Gauangelloch fief reverse identifies a second contemporary Hans through his brother Ruprecht and their joint Palatine fiefs. Hans takes the plain surname von Rosenberg in that charter as well (1450-07-23.json). The 30-gulden payment belongs to Kraft's Hohenlohe receipt series, while Hans son of Kunz documents a six-pound castle payment from Wertheim that November (1457-11-19.json). The payers, currencies and obligations differ. The overlapping dates cannot link the two Hans references, and the plain surname fits both candidates. https://www.landesarchiv-bw.de/plink/?f=4-5383134 https://www.landesarchiv-bw.de/plink/?f=7-199841",
   "researchCount": 3,
+  "transcribed": true,
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein GA 5 U 2786",
       "url": "https://www.landesarchiv-bw.de/plink/?f=3-194351",
-      "german": "Hans von Rosenberg: Dienstgeld.\n\nLaufzeit: 1457\n\nUmfang: 1 Urkunde, Papier",
-      "english": "Hans von Rosenberg: service payment.\n\nTerm: 1457\n\nExtent: 1 charter, paper",
+      "summary": "Hans von Rosenberg: Dienstgeld.\n\nLaufzeit: 1457\n\nUmfang: 1 Urkunde, Papier",
+      "german": "Ich Hans von Rosennberg bekenne mich offenbar an diesem brieffe vor aller\nmenglichen alls der wolgeborne herre her Crafft graue von Hohenloe\nvnd zu Ziegenhain mir an meiner gult des nehstuergangen Sand Mertins\ntages schuldig ist blieben dreyszig guldin das sin gnade mir die uff hute\ndato diß brieffs gutlichen vßgericht vnd bezalt hat vnd dar vmb so sage\nich den obgenanten meinen hern von Hohenlo vnd alle sin erben der obgenanten\ndreyszig guldin fur mich vnd alle mein erben gantz vnd gor quit ledig\nvnd lose mit diesem briefe on allerley geuerde Des zu vrkunde so ist\nmein eigen insigel vnden uff diesen brieff gedruckt Geben am Samßtag\nvor dem Sontag Oculi Anno etc lseptimo",
+      "english": "I, Hans von Rosenberg, publicly acknowledge by this letter before everyone: Whereas the well-born lord, lord Kraft, Graf von Hohenlohe and zu Ziegenhain, has remained owing me thirty gulden of my Gült on the last-passed St. Martin's day, which his grace has kindly paid and settled with me today, the date of this letter, I therefore declare the aforesaid my lord von Hohenlohe and all his heirs, for myself and all my heirs, wholly and entirely quit, free and released of the aforesaid thirty gulden by this letter, without any fraud. In witness whereof my own seal is pressed below onto this letter. Given on the Saturday before Oculi Sunday, in the year etc. fifty-seven.",
       "img": [
         {
           "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000194351%2F03_0000194351_0001_3-194351-1.jpg",
@@ -28,9 +30,45 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Kraft von Hohenlohe",
+      "personTitle": [
+        "Graf",
+        "zu Ziegenhain"
+      ],
+      "type": "title"
+    },
+    {
+      "person": "Hans von Rosenberg",
+      "type": "generic",
+      "content": "acknowledged that Graf Kraft von Hohenlohe had remained owing him part of his Gült on the last-passed St. Martin's day."
+    },
+    {
+      "person": "Hans von Rosenberg",
+      "type": "generic",
+      "content": "acknowledged that Graf Kraft von Hohenlohe had paid and settled the outstanding Gült with him on the date of the charter."
+    },
+    {
+      "person": "Hans von Rosenberg",
+      "type": "generic",
+      "content": "declared Graf Kraft von Hohenlohe and all his heirs quit, free and released of the paid sum, for himself and all his heirs."
+    },
+    {
+      "person": "Hans von Rosenberg",
+      "type": "generic",
+      "content": "had his own seal pressed onto the charter."
+    }
+  ],
   "mention": [
     {
-      "person": "Hans von Rosenberg"
+      "place": "hohenlohe"
+    },
+    {
+      "person": "Kraft von Hohenlohe",
+      "personTitle": [
+        "Graf von Hohenlohe"
+      ]
     }
   ]
 }
