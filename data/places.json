@@ -544,6 +544,18 @@
     "description": "Despite its name, this ruin is associated with the Vestenberg family, not the von Rosenbergs of the present study."
   },
   {
+    "id": "butthard",
+    "variations": [
+      "Bütthard",
+      "Butert",
+      "Buetert"
+    ],
+    "category": "village",
+    "lat": 49.6,
+    "lon": 9.8833,
+    "description": "Described as a village with its own district in 1387 (data/documents/1387-01-07.json). Coordinates: https://de.wikipedia.org/wiki/B%C3%BCtthard"
+  },
+  {
     "id": "bürgstadt",
     "variations": [
       "Bürgstadt",
@@ -1115,7 +1127,8 @@
   {
     "id": "gommersdorf",
     "variations": [
-      "Gommersdorf"
+      "Gommersdorf",
+      "Gummsdorff"
     ],
     "category": "village",
     "lat": 49.3686059,
@@ -1390,6 +1403,15 @@
       "Huti",
       "Hütten",
       "Huten"
+    ],
+    "showOnMap": false
+  },
+  {
+    "id": "höhefeld",
+    "variations": [
+      "Höhefeld",
+      "Hövelt",
+      "Hoevelt"
     ],
     "showOnMap": false
   },
@@ -1705,6 +1727,13 @@
       "Lynburg",
       "Limburg",
       "Limpurc"
+    ],
+    "showOnMap": false
+  },
+  {
+    "id": "lindelbach",
+    "variations": [
+      "Lindelbach"
     ],
     "showOnMap": false
   },
@@ -3111,6 +3140,13 @@
     "lon": 8.18337,
     "category": "city",
     "description": "The village and castle became Palatine holdings in the Middle Ages. Wachenheim was granted town rights in 1341."
+  },
+  {
+    "id": "wagenbuch",
+    "variations": [
+      "Wagenbuch"
+    ],
+    "showOnMap": false
   },
   {
     "id": "waldbuettelbrunn",

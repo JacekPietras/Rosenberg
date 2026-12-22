@@ -35,11 +35,12 @@ def endpoint(value, end=False):
 def interval(value):
     if not isinstance(value, str) or value == '9999':
         return None
-    if re.fullmatch(r'\d{1,3}X{1,3}', value):
-        return endpoint(value.replace('X', '0')), endpoint(value.replace('X', '9'), True)
-    parts = re.split(r'/|--', value)
-    if len(parts) == 1 and re.fullmatch(r'\d{4}-\d{4}', value):
+    if len(value) == 4 and re.fullmatch(r'\d{1,3}X{1,3}', value):
+        parts = [value.replace('X', '0'), value.replace('X', '9')]
+    elif re.fullmatch(r'\d{4}-\d{4}', value):
         parts = value.split('-')
+    else:
+        parts = re.split(r'/|--', value)
     if len(parts) == 1:
         parts *= 2
     if len(parts) != 2:
@@ -93,7 +94,9 @@ def main():
     scores = collections.defaultdict(float)
     shared = collections.defaultdict(list)
     n = len(records)
-    for word, names in inverted.items():
+    # Accumulate weights in a fixed order so separate page requests agree.
+    for word in sorted(inverted):
+        names = inverted[word]
         # Common vocabulary contributes little and creates huge candidate sets.
         if len(names) > max(30, n * 0.03):
             continue

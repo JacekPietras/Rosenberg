@@ -1,12 +1,14 @@
 {
   "date": "1389-02-21",
   "label": "Uissigheim",
+  "transcribed": true,
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 100 U 1389 Febr. 21",
       "url": "https://www.landesarchiv-bw.de/plink/?f=7-199351",
-      "german": "Engelhard von Rosenberg und Anne Ruchs, seine Ehefrau und Eberhard, ihr Sohn, urkunden: die Leibeigenen, die sie zu Hardheim haben, auf die ihnen Eberhard von Hardheim 120 fl. geliehen hat, hat ihnen derselben um 42 Pfd. Heller zu der vorgen. Summe abgekauft.",
-      "english": "Engelhard von Rosenberg and Anne Ruchs, his wife and Eberhard, their son, certify: the serfs they have in Hardheim, for whom Eberhard von Hartheim has lent them 120 florins, have been bought from them for 42 pound hellers in addition to the above sum.",
+      "summary": "Engelhard von Rosenberg und Anne Ruchs, seine Ehefrau und Eberhard, ihr Sohn, urkunden: die Leibeigenen, die sie zu Hardheim haben, auf die ihnen Eberhard von Hardheim 120 fl. geliehen hat, hat ihnen derselben um 42 Pfd. Heller zu der vorgen. Summe abgekauft.",
+      "german": "Ich Engelhart von Rossenberg vnd Anne Fuchssin myne eliche wirtin vnd Ebirhart vnser sun Bekenen\noffinlich an diesem brieffe fur vns vnd alle vnser erbin die armelude die wir hetten czu Hartheim\ndaruff vns Ebirhart von Hartheim czweinczig guldin vnd hundert guldin geluhen hette dieselben\narmelude hat Ebirhard von Hartheim vmb vns kaufft czu eime rechten erbe vmb czwei vnd vierczig\nphunt heller czu der vorgenanten summe gelts die er vns daruff geluhen hette der wir […] vnd genczlich\nvon im bezalt sin vff die vorgenanten armelude verczihe wir genczlich vnd gar vnd wollen auch\nkeine ansprache me nach yn haben mit keynerley gerichte er sy geistlich ader wertlich ane geuerde dez\nczu vrkunde han ich vorgenanter Engelhart vnd ich Ebirhart sine sune fur vns vnd alle vnser erbin vnser iclicher [?]\nsine eygen Ingesigel gehangen vnde an dieß brieff vnder den ich mich vorgenante Anna Fuchssin bekenne aller\nvorgeschriben rede vnd artickel stede vnd veste czu halten ane geuerde wan ich nit eygens Insigel habe dieß\nbrieff wart geben da man zalte nach crist geburt druczehenhundert Iare vnd darnach in dem\nNunvndachczigsten Iare an deme nehsten Sundage vor sant peters dag ad kathedram",
+      "english": "I, Engelhard von Rosenberg, and Anne Fuchssin, my wedded wife, and Eberhard, our son, publicly acknowledge by this charter, for ourselves and all our heirs: the armelude (serfs) whom we had at Hartheim, on whom Eberhard von Hartheim had lent us one hundred and twenty florins, these same armelude Eberhard von Hartheim has bought from us as a rightful inheritance for forty-two pounds of hellers in addition to the aforesaid sum of money that he had lent us on them, of which we have been […] and completely paid by him. We wholly and entirely renounce the aforesaid armelude and will have no further claim to them before any court, be it ecclesiastical or secular, without fraud. In witness whereof I, the aforesaid Engelhard, and I, Eberhard, his son, for ourselves and all our heirs, have each[?] hung our own seal at the foot of this charter, under which I, the aforesaid Anna Fuchssin, pledge to keep all the above-written words and articles firm and fast, without fraud, since I have no seal of my own. This charter was given in the year one thousand three hundred and eighty-nine after the birth of Christ, on the Sunday before St. Peter's day ad cathedram.",
       "img": [
         {
           "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=729&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000000729%2Ftitlaufn_0000199351%2F07_0000199351_0001_7-199351-1.jpg",
@@ -31,7 +33,7 @@
     {
       "person": "Engelhard von Rosenberg",
       "type": "spouse",
-      "of": "Anna Ruchs"
+      "of": "Anna Fuchs"
     },
     {
       "person": "Engelhard von Rosenberg",
@@ -39,19 +41,20 @@
       "of": "Eberhard von Rosenberg"
     },
     {
-      "person": "Engelhard von Rosenberg",
-      "type": "generic",
-      "content": "held serfs at Hardheim together with his wife Anne Ruchs and their son Eberhard."
-    },
-    {
-      "person": "Anna Ruchs",
+      "person": "Anna Fuchs",
       "type": "parent",
       "of": "Eberhard von Rosenberg"
     },
     {
       "person": "Engelhard von Rosenberg",
-      "type": "generic",
-      "content": "sold, with Anne Ruchs and their son Eberhard, the serfs they held at Hardheim to Eberhard von Hardheim."
+      "type": "estate",
+      "placeIds": [
+        "hartheim"
+      ],
+      "estateType": "sold",
+      "propertyType": "other",
+      "tenure": "unknown",
+      "description": "Sold, with Anna Fuchs and their son Eberhard, their armelude (serfs) at Hartheim to Eberhard von Hartheim, who had lent them 120 florins on them and paid a further 42 pounds of hellers."
     }
   ],
   "mention": [

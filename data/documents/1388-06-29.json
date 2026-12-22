@@ -1,6 +1,7 @@
 {
   "date": "1388-06-29",
   "label": "Uissigheim",
+  "transcribed": true,
   "entries": [
     {
       "source": "Staatsarchiv Ludwigsburg B 250 U 425",
@@ -8,8 +9,9 @@
         "https://www.landesarchiv-bw.de/plink/?f=2-1555745",
         "https://www.monasterium.net/mom/DE-StALB/DOKommendeMergentheimII/B_250_U_425/charter"
       ],
-      "german": "Heinz Seman, dessen Ehefrau Else von Rosenberg, sein Bruder Eckhard (Ege) Seman und dessen Ehefrau Anne von Leiningen (Leningen) beurkunden, daß sie Hans Spannrücken, Sohn des Seitz Ludener aus Hirschlanden (Hirßlanden), der ihr Leibeigener war (der unser gotzlehen waz), dem Komtur und den Herren des Deutschen Hauses zu Mergentheim für 19 Pfund und 4 Schilling Heller verkauft haben und verzichten auf alle Rechte an dem bereits erwähnten Hans Spannrücken",
-      "english": "Heinrich Seman, his wife Elisabeth von Rosenberg, his brother Eckhard Seman and his wife Anne von Leiningen certify that they have sold Hans Spannrücken, son of Seitz Ludener from Hirschlanden, who was their serf (who was our godzlehen), to the Komtur and the Lords of the German House in Mergentheim for 19 pounds and 4 shillings and renounce all rights to the aforementioned Hans Spannrücken",
+      "summary": "Heinz Seman, dessen Ehefrau Else von Rosenberg, sein Bruder Eckhard (Ege) Seman und dessen Ehefrau Anne von Leiningen (Leningen) beurkunden, daß sie Hans Spannrücken, Sohn des Seitz Ludener aus Hirschlanden (Hirßlanden), der ihr Leibeigener war (der unser gotzlehen waz), dem Komtur und den Herren des Deutschen Hauses zu Mergentheim für 19 Pfund und 4 Schilling Heller verkauft haben und verzichten auf alle Rechte an dem bereits erwähnten Hans Spannrücken",
+      "german": "Ich Heintze Seman und Else von Rosenberg myne eliche wirtin, und och Egen Seman gebrüder, und\nAnne von Leningen myne eliche wirtin, Bekennen offinlichen an diß briefe für uns und alle unser\nerben, daz wir Hansen Spanrincken[?] Sytzen[?] Ludeners son von Hirßlanden, der unser gotzlehen waz gegeben haben\ndem Comethur und den herren gemeinlich dez dutschen huß zu Mergentheim, und iren nachkomen und ist mir\nHeintzen Seman vorgenant worden nüntzehen pfunt vierschalling heller für mynen teil und reht daz ich\nan yme hatte So han ich Ege Seman und Anne myne eliche wirtin unsern teil und reht daz wir\nan yme hetten ingeben luterliche durch got und verzihen uns auch uff bede siten daruff für uns\nund alle unser erben nümmer kein ansprach noch forderunge furbaz mer nach ime zu […]\nsagen in auch quit ledig und loz der eygenschafft dy wir zu ime hatten mit […]\n[…] urkunde so geben wir diß brief versigelt mit unßern eigen Insigeln […]\n[…] Else von Rosenberg und Anne von Leningen verbunden stet und veste zu halten alle[…]\ngeschriben[?] stet von uns. Der geben ist nach cristes geburte drützehenhundert jar und darnach\nin dem acht und achtzigsten jar uff sent peters und pauls tage der […] aposteln",
+      "english": "I, Heintze Seman, and my wedded wife, Elisabeth von Rosenberg, and also Egen Seman, brothers, and Anne von Leningen, my wedded wife, publicly declare in this letter, for ourselves and all our heirs, that we have given Hans Spanrincke[?], son of Sytz[?] Ludener from Hirschlanden, who was our godzlehen, to the Komtur and the lords in common of the German House in Mergentheim and their successors. And I, the aforesaid Heintze Seman, have received nineteen pounds four shillings Heller for my share and right that I had in him. And I, Egen Seman, and Anne, my wedded wife, have given our share and right that we had in him purely for God's sake. We also renounce, on both sides, for ourselves and all our heirs, any claim or demand upon him henceforth […]. We also declare him quit, free and released from the Eigenschaft (serfdom) by which we held him, with […]. […] in witness we give this letter sealed with our own seals […]. […] Elisabeth von Rosenberg and Anne von Leningen bound to keep firm and inviolable all[…] that stands written[?] by us. Given in the year 1388 after Christ's birth, on the day of Saints Peter and Paul, the […] apostles.",
       "img": [
         {
           "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=5255&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_2%2Folf%2Fbestand_0000005255%2Ftitlaufn_0001555745%2F02_0001555745_0003_2-1555745-3.jpg",
@@ -39,15 +41,15 @@
     {
       "person": "Elisabeth von Rosenberg",
       "type": "generic",
-      "content": "joined her husband Heinrich Seman, her brother-in-law Eckhard Seman, and his wife Anne von Leiningen in selling their serf Hans Spannrücken to the Teutonic Order at Mergentheim."
+      "content": "joined her husband Heinrich Seman, her brother-in-law Egen Seman, and his wife Anna von Leiningen in giving their serf Hans Spannrücken to the Komtur and lords of the German House at Mergentheim and renouncing their claims to him; Heinrich received 19 pounds 4 shillings Heller for his share, while Egen and Anna gave theirs for God's sake."
     },
     {
-      "person": "Eckhard Seman",
+      "person": "Egen Seman",
       "type": "sibling",
       "of": "Heinrich Seman"
     },
     {
-      "person": "Eckhard Seman",
+      "person": "Egen Seman",
       "type": "spouse",
       "of": "Anna von Leiningen"
     }

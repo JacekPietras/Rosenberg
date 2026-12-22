@@ -1,8 +1,7 @@
 {
   "date": "1445-04-28",
-  "label": [
-    "to review"
-  ],
+  "place": "Aschaffenburg",
+  "label": "to review",
   "entries": [
     {
       "source": "StA Wü, MIB 25 fol. 130 [02]",
@@ -10,5 +9,9 @@
       "german": "Erzbischof Dietrich einigte sich mit Ritter Leonhart von Rosenbach über alle Forderungen, die sie aneinander haben. Der Erzbischof soll Leonhart 130 gute rheinische Gulden zahlen. 65 Gulden zahlt er am heutigen Tag, die restlichen 65 Gulden wird er am kommenden Bartholomeustag bezahlen. Der Erzbischof verzichtet auf alle weiteren Forderungen.\n\n- ... geben ... Aschaffemburg am Mitwoch nach dem Sontag Cantate ... [14]45"
     }
   ],
-  "place": "Aschaffenburg"
+  "mention": [
+    {
+      "place": "aschaffenburg"
+    }
+  ]
 }

@@ -431,24 +431,24 @@ def main(argv=None):
                 print(f"{display_path(path)}#/confidence: error: expected a number from 0 to 1")
                 errors += 1
 
-        def warn_abstract(value, location):
-            nonlocal warnings
+        def reject_abstract(value, location):
+            nonlocal errors
             if isinstance(value, dict):
                 for key, child in value.items():
                     child_location = f"{location}/{key.replace('~', '~0').replace('/', '~1')}"
                     if key == "abstract":
                         print(
-                            f"{display_path(path)}#{child_location}: warning: "
-                            "`summary` is expected; consult specs/json-formats.md"
+                            f"{display_path(path)}#{child_location}: error: "
+                            "unsupported field `abstract`; consult specs/json-formats.md"
                         )
-                        warnings += 1
+                        errors += 1
                     else:
-                        warn_abstract(child, child_location)
+                        reject_abstract(child, child_location)
             elif isinstance(value, list):
                 for child_index, child in enumerate(value):
-                    warn_abstract(child, f"{location}/{child_index}")
+                    reject_abstract(child, f"{location}/{child_index}")
 
-        warn_abstract(document, "")
+        reject_abstract(document, "")
 
         entries = document.get("entries") if isinstance(document, dict) else None
         if not isinstance(entries, list):

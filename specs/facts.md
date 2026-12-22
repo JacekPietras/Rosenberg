@@ -10,16 +10,16 @@ assertions on the relevant entry. The object formats are in
 
 - `german`, `latin`: the original text (or a book's German text), or the
   archival abstract when there is no transcription. This is the source.
-- `summary`, `abstract`: an archival summary (regest) of the original, usually
-  in modern German (`summary`) or English (`abstract`). It helps to read the
-  original but is not the source.
+- `summary`: an archival summary (regest) of the original. It is also a
+  source for facts, including details absent from the transcription.
 - `english`: normally the project's translation, not a source. When it is the
   entry's only text field, the source itself is English and `english` is
   authoritative.
 
-When fields disagree, `german`/`latin` wins over a summary, and both win over
-a translated `english`. A claim found only in a summary or a translation is not
-a fact; correct the translation or report the difference.
+Read both the original and the summary when available. When they disagree,
+`german`/`latin` wins over `summary`, and both win over a translated `english`;
+report the disagreement. A claim found only in a translation is not a fact;
+correct the translation or report the difference.
 
 An entry may be a continuation: its original text can refer back to a person,
 bond, or event in an adjacent passage. Read the connected original passages to

@@ -187,8 +187,7 @@ and rewrites it, so never edit it by hand. The family graph reads it and does
 not recognize names or places in prose, and does not read `[id]` markers in
 prose.
 
-The `abstract` field must never be used. Do not put an archive-provided
-abstract in `german` or `latin` when a full transcription is available; keep it
+Do not put an archive-provided abstract in `german` or `latin` when a full transcription is available; keep it
 in `summary` instead. When no full transcription is available, put the German
 abstract in `german` or `latin` and its normalized English translation in
 `english`; omit `summary` unless the document is marked transcribed.
