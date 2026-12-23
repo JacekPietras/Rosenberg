@@ -45,5 +45,28 @@
         }
       ]
     }
+  ],
+  "mention": [
+    {
+      "place": "aschaffenburg"
+    },
+    {
+      "place": "fulda-cathedral"
+    },
+    {
+      "place": "homburg"
+    },
+    {
+      "place": "mainz"
+    },
+    {
+      "person": "Philipp Wolfgang von Rosenberg",
+      "personTitle": [
+        "Graf von Rosenberg"
+      ]
+    },
+    {
+      "place": "prag"
+    }
   ]
 }
