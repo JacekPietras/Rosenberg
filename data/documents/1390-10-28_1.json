@@ -1,5 +1,6 @@
 {
   "date": "1390-10-28",
+  "place": "Ettelingen",
   "label": "Uissigheim",
   "entries": [
     {
@@ -7,6 +8,12 @@
       "url": "https://www.landesarchiv-bw.de/plink/?f=4-784199",
       "german": "Heinrich von Lichtenberg, Conrat von Rosenberg, Vitztum, Hans von Veningen [Venningen], Boemund von Ettendorf, Herrn zu Hohenfels, und Werlin Sturm d. Ä. entscheiden in einer Streitsache der Markgräfin Mechtild mit ihren Söhnen Bernhard und Rudolf über die beiden Städte und Schlösser Wildberg und Heydolfsheim [Heidelsheim].\n\nLaufzeit: 1390 Oktober 28 (an dem frytag nehst vor aller heiligen tag)\n\nSiegelbeschreibung: mitbesiegelt von Herzog Ruprecht von Baiern [Bayer], der Markgräfin Mechtild und ihren Söhnen Bernhard und Rudolf; von den 9 Siegeln fehlt an der einen Urkunde das des von Rosenberg, an der anderen hängen nur noch die Siegel des von Rosenberg, Beomunds von Ettendorf und Werlin Sturms\n\nVermerke: 2 gleichlautende Pergament Originale",
       "english": "Heinrich von Lichtenberg, Konrad von Rosenberg, Vitztum, Hans von Veningen, Boemund von Ettendorf, Herr zu Hohenfels, and Werlin Sturm der Ältere decide a dispute between Mechtild, Markgräfin and her sons Bernhard and Rudolf concerning the towns and castles of Wildberg and Heydolfsheim (Heidelsheim). Dated Friday before All Saints' Day, 28 October 1390. Two identical parchment originals survive. The nine seals were those of Herzog Ruprecht von Bayern, Mechtild, Markgräfin, her sons Bernhard and Rudolf, and the five arbiters. On one original, the seal of the von Rosenberg is missing; on the other, only the seals of the von Rosenberg, Boemund von Ettendorf, and Werlin Sturm remain attached."
+    },
+    {
+      "source": "RIplus Regg. Baden 1,1 n. 1506",
+      "url": "https://www.regesta-imperii.de/id/ec816be1-9976-4b6e-b9e7-73fb2f119e58",
+      "german": "(Ettelingen) Heinrich von Lichtenberg als obmann, Konrad von Rosenberg, vitztum, und ritter Hans von Venningen (Ven-) wegen M. Mechtilds, und Boemund von Ettendorf (-ff), herr zu Hohenfels, (nr. 1439) und Werlin Sturm d. ä. wegen M. Bernhards und M. Rudolfs entscheiden den streit zwischen der markgräfin und ihren söhnen wegen der städte und schlösser Wildberg (Wilt-) und Heidelsheim (Heydolfshein). Die von pfalzgraf Ruprecht d. ä. dem M. Rudolf (VI) vermachten schlösser und städte (vgl. nr. 1177) hatte pfalzgraf Ruprecht (II) den söhnen M. Rudolfs zur hälfte gelassen (1497), was mit dessen einwilligung dahin geändert wird, dass Bernhard und Rudolf halb Wildberg, ihre mutter halb Heidelsheim erhält, doch mit heimfall an ihre söhne und deren erben nach ihrem tode.",
+      "english": "Heinrich von Lichtenberg as arbitrator, Konrad von Rosenberg, Vizedom, and Ritter Hans von Venningen, on behalf of Margravine Mechtild, and Boemund von Ettendorf, lord of Hohenfels, and Werlin Sturm der Ältere, on behalf of Margrave Bernhard and Margrave Rudolf, settle the dispute between the margravine and her sons over the towns and castles of Wildberg and Heidelsheim. The castles and towns that Pfalzgraf Ruprecht der Ältere had bequeathed to Margrave Rudolf VI (see no. 1177) had been left by Pfalzgraf Ruprecht II to Margrave Rudolf's sons in equal shares in 1497. With the latter's consent, this is changed so that Bernhard and Rudolf receive half of Wildberg and their mother half of Heidelsheim, with both portions reverting to her sons and their heirs upon her death."
     }
   ],
   "facts": [
@@ -17,11 +24,6 @@
       ],
       "type": "generic",
       "content": "decided, with Heinrich von Lichtenberg, Hans von Veningen, Boemund von Ettendorf, and Werlin Sturm der Ältere, a dispute between Margravine Mechtild and her sons over Wildberg and Heidelsheim."
-    }
-  ],
-  "mention": [
-    {
-      "place": "rosenberg-town"
     }
   ]
 }
