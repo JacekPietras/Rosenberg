@@ -92,7 +92,7 @@ function recognizePlaces(text, spans) {
 
 export function recognizeMentions(text, { placesOnly = false, stated = new Map() } = {}) {
   if (!pattern || typeof text !== 'string' || !text.trim()) return [];
-  const plain = text.replace(/[\[\]]/g, ' ');
+  const plain = text.replace(/\[\p{L}+\?\]|[\[\]]/gu, (match) => match.length === 1 ? ' ' : match);
   const { people, spans } = placesOnly ? { people: [], spans: [] } : recognizePeople(plain);
   const items = [
     ...people.map(({ person, titles }) => (titles.length

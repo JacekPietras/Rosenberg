@@ -55,6 +55,19 @@ test('coordinated by-name mentions link each brother to the inherited place rout
   assert.match(rendered, /href="\?person=Konrad%20Marschalk%20von%20Pappenheim"/u);
 });
 
+test('coordinated links keep uncertain given-name annotations in their labels', () => {
+  const personNamesText = '# Men\nHans\nDietrich\nChristoph\nGeorg';
+  const nobiliaryParticlesText = 'von';
+  const places = [{ name: 'Rosenberg' }];
+  const state = { personNamesText, nobiliaryParticlesText, places, byNamesText: 'Schenk' };
+  const { inlineMarkup } = createMarkupRenderer({ state });
+  const source = 'Hans [Dietrich?] and Georg (Johan?) Christoph von Rosenberg';
+  const rendered = inlineMarkup(source);
+  assert.equal(rendered.replace(/<[^>]+>/gu, ''), source);
+  assert.match(rendered, /person=Hans%20Dietrich%20von%20Rosenberg">Hans \[Dietrich\?\]<\/a>/u);
+  assert.match(rendered, /person=Georg%20Christoph%20von%20Rosenberg">Georg \(Johan\?\) Christoph von Rosenberg<\/a>/u);
+});
+
 test('does not repeat a coordinated by-name before its trailing residence title', async () => {
   const files = ['names.md', 'nobiliary_particles.md', 'places.json', 'by-names.md', 'name-connectors.md', 'titles-age.md', 'titles-office.md'];
   const [names, particles, placesJson, byNames, connectors, ageTitles, officeTitles] = await Promise.all(files

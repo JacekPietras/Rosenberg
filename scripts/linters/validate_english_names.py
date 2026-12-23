@@ -6,7 +6,7 @@ Examples:
     python3 scripts/linters/validate_english_names.py data/documents/1466-10-25.json
 
 This tool normalizes unambiguous name variants in English text using
-``data/names.md`` and ``data/places.json``.
+``data/names.md``, ``data/by-names.md``, and ``data/places.json``.
 """
 
 import argparse
@@ -32,6 +32,11 @@ def load_variants():
     for forms, _ in name_groups((ROOT / 'data/names.md').read_text(encoding='utf-8')):
         for form in forms:
             given_names[form.casefold()] = forms[0]
+    by_names = {
+        form.casefold(): forms[0]
+        for forms, _ in name_groups((ROOT / 'data/by-names.md').read_text(encoding='utf-8'))
+        for form in forms
+    }
 
     places = json.loads((ROOT / 'data/places.json').read_text(encoding='utf-8'))
     place_forms = defaultdict(set)
@@ -59,42 +64,48 @@ def load_variants():
         if len(canonicals) == 1 and form not in canonical_places
     }
     surnames.update(canonical_places)
-    return given_names, surnames
+    return given_names, by_names, surnames
 
 
 def alternatives(values):
     return '|'.join(re.escape(value) for value in sorted(values, key=len, reverse=True))
 
 
-def name_pattern(given_names, surnames):
+def name_pattern(given_names, by_names, surnames):
     given = alternatives(given_names)
+    by_name = alternatives(by_names)
     surname = alternatives(surnames)
     return re.compile(
         rf'(?<!\w)(?P<given>{given})'
         rf'(?P<middle>(?:\s+(?:{given}))*)'
-        rf'(?P<byname>\s+Schenk)?'
+        rf'(?:\s+(?P<byname>{by_name})(?:\s+\(\s*(?P<byname_variant>[^()\r\n]+?)\s*\))?)?'
         rf'\s+(?P<connector>von|v\.|de)\s+'
         rf'(?P<surname>{surname})(?!\w)',
         re.IGNORECASE,
     )
 
 
-def suggested_name(match, given_names, surnames, labels, preserve_rosenberg):
+def suggested_name(match, given_names, by_names, surnames, labels, preserve_rosenberg):
+    original_byname = match.group('byname')
+    byname = by_names.get(original_byname.casefold()) if original_byname else None
+    variant = match.group('byname_variant')
+    if original_byname and (not byname or (variant and by_names.get(variant.casefold()) != byname)):
+        return match.group(0)
     given = given_names[match.group('given').casefold()]
     middle = match.group('middle')
     middle = ''.join(' ' + given_names[word.casefold()] for word in middle.split())
     surname = surnames[match.group('surname').casefold()]
     if len(surname.split()) > len(match.group('surname').split()):
         return match.group(0)
-    byname = match.group('byname') or ''
     if surname.casefold() == 'rosenberg':
         if preserve_rosenberg:
             surname = match.group('surname')
-        elif byname or 'schenk' in labels:
+        elif byname == 'Schenk' or (not byname and 'schenk' in labels):
             surname = 'Rossberg'
-        elif 'rosenbach' in labels:
+        elif not byname and 'rosenbach' in labels:
             surname = 'Rosenbach'
-    return f'{given}{middle}{byname} von {surname}'
+    byname_text = f' {byname}' if byname else ''
+    return f'{given}{middle}{byname_text} von {surname}'
 
 
 def collect_files(paths):
@@ -120,8 +131,8 @@ def main(argv=None):
         help='JSON files or directories (default: data/documents and data/books)',
     )
     args = parser.parse_args(argv)
-    given_names, surnames = load_variants()
-    pattern = name_pattern(given_names, surnames)
+    given_names, by_names, surnames = load_variants()
+    pattern = name_pattern(given_names, by_names, surnames)
     findings = 0
 
     for path in collect_files(args.paths or [ROOT / 'data/documents', ROOT / 'data/books']):
@@ -147,7 +158,7 @@ def main(argv=None):
                     if key == 'english' and isinstance(child, str):
                         def normalize(match):
                             nonlocal findings, changed
-                            suggested = suggested_name(match, given_names, surnames, labels, preserve_rosenberg)
+                            suggested = suggested_name(match, given_names, by_names, surnames, labels, preserve_rosenberg)
                             original = match.group(0)
                             if original != suggested:
                                 print(f'{path}#{child_location}: fixed: {original!r} -> {suggested!r}')

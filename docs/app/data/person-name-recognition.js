@@ -10,6 +10,7 @@ const LETTER_AFTER = '(?![\\p{L}\\p{N}])';
 const LETTER_BEFORE = '(?<![\\p{L}\\p{N}])';
 const ROMAN = '[IVXLCDM]+';
 const WORD = "\\p{L}[\\p{L}'’-]*";
+const BY_NAME_VARIANT = '(?:\\s+\\(\\s*[^\\s()[\\]?,.;]+\\s*\\))?';
 const UNCERTAIN_NAME_NOTE = '\\(\\s*[^\\s()[\\]?,.;]+\\s*\\?\\s*\\)';
 const uncertainNameNote = new RegExp(UNCERTAIN_NAME_NOTE, 'gu');
 const SAINT_BEFORE = '(?<!(?<![\\p{L}])(?:St|Sankt|Saint|Hl)\\.?\\s)';
@@ -217,7 +218,7 @@ function givenNameSequence(given) {
   return `${given}(?:\\s+${given}|\\s*${UNCERTAIN_NAME_NOTE})*`;
 }
 
-function composeSourceSource(d) {
+function composeSourceSource(d, byNameVariant = '') {
   const { alt } = d;
   const N = LETTER_AFTER;
   const given = `(?:${alt.given})`;
@@ -241,6 +242,7 @@ function composeSourceSource(d) {
   const leadingConnector = alt.connector ? `(?:(?:${alt.connector})\\s+)?` : '';
   const nameNote = '(?:\\s*\\(\\s*or\\s+[^)]*\\))?';
   const ordinal = `\\s+(?:\\(\\s*${ROMAN}\\.?\\s*\\)|\\[\\s*${ROMAN}\\.?\\s*\\]|${ROMAN}${N}\\.?)`;
+  const byName = `(?:${alt.byName})${N}${byNameVariant}`;
   const byNameGuard = alt.byName ? `(?!(?:${alt.byName})\\s+(?:${particle})\\s)` : '';
   const innerTitles = hasTitles ? `(?:[\\s,;]+${byNameGuard}${titleTail})*` : '';
   const trailingTitles = hasTitles ? `(?:[\\s,;]+(?:his\\s+)?${titleTail})*` : '';
@@ -253,7 +255,7 @@ function composeSourceSource(d) {
     ? `[\\s,;]+\\(?\\s*(?:${alt.birth})[\\s,;]+(?:(?:${given}|${alt.byName || never})\\s+)?${particle}\\s+${place}\\s*\\)?`
     : never;
   const byNameSurname = alt.byName
-    ? `,?\\s+(?:${alt.byName})${N}(?:\\s+(?:\\[\\s*(?=[^\\]\\n]*\\])|)(?:von\\s+(?:und|u\\.|and)\\s+zu|${particle})\\s+${place}(?:\\s*\\])?)?(?:\\s+(?:zu|zum)\\s+${placeAny})?${placeNote}${trailingTitles}(?:${birth})?`
+    ? `,?\\s+${byName}(?:\\s+(?:\\[\\s*(?=[^\\]\\n]*\\])|)(?:von\\s+(?:und|u\\.|and)\\s+zu|${particle})\\s+${place}(?:\\s*\\])?)?(?:\\s+(?:zu|zum)\\s+${placeAny})?${placeNote}${trailingTitles}(?:${birth})?`
     : never;
   const familyPart = `(?:(?:${particle}|\\(\\s*${particle}\\s*\\))|von\\s+(?:und|u\\.|and)\\s+zu)\\s+${placeClause}`;
   const familySurname = `[\\s,]+(?:\\[\\s*(?=[^\\]\\n]*\\])|)${familyPart}(?:\\s*\\])?${placeNote}${trailingTitles}${designation}(?:${birth})?`;
@@ -272,7 +274,7 @@ function composeSourceSource(d) {
   return `${SAINT_BEFORE}${LETTER_BEFORE}(?:${full}|${nameWithTitleLocative}|${titledName})`;
 }
 
-function composeCoordinatedSource(d) {
+function composeCoordinatedSource(d, byNameVariant = '') {
   const { alt } = d;
   const N = LETTER_AFTER;
   const given = `(?:${alt.given})`;
@@ -284,7 +286,8 @@ function composeCoordinatedSource(d) {
     alt.title && `(?:${alt.title})${N}(?:\\s+(?:zu|zum|an|of|von|vom)\\s+${placeAny})?${nextGiven}`,
     `(?:zu|zum)\\s+${placeAny}(?:\\s+(?:zu|zum)\\s+${place})*`,
   ].filter(Boolean).join('|');
-  const surname = `(?<byName>${alt.byName})(?:\\s+(?<byNameParticle>${alt.particle})\\s+(?<byNamePlace>${alt.place}))?|(?<particle>${alt.particle})\\s+(?<place>${alt.place})`;
+  const byName = byNameVariant ? `(?:${alt.byName})${N}${byNameVariant}` : alt.byName;
+  const surname = `(?<byName>${byName})(?:\\s+(?<byNameParticle>${alt.particle})\\s+(?<byNamePlace>${alt.place}))?|(?<particle>${alt.particle})\\s+(?<place>${alt.place})`;
   return `${LETTER_BEFORE}(?<givenList>${givenItem}(?:\\s*,\\s*${givenItem})*(?:\\s*,?\\s+(?:and|und)\\s+${givenItem}))(?:,?\\s+brothers)?\\s+(?<surname>${surname})(?:[,\\s]+(?<sharedTitle>${sharedTitle}))?${N}`;
 }
 
@@ -293,6 +296,14 @@ export function buildSourcePersonPattern(namesText, particlesText, places, title
   if (!d.alt.given || !d.alt.particle || !d.alt.place) return null;
   d.sourceSource ??= composeSourceSource(d);
   return new RegExp(d.sourceSource, 'giu');
+}
+
+function hasByNameVariant(text, d) {
+  for (const [, name, variant] of text.matchAll(/(\S+)\s+\(\s*([^\s()[\]?,.;]+)\s*\)/gu)) {
+    const canonical = d.byName.get(lower(name));
+    if (canonical && canonical === d.byName.get(lower(variant))) return true;
+  }
+  return false;
 }
 
 export function buildDocumentPersonPatterns(texts, titleText, connectorText, particleText, namesText, byNamesText, places) {
@@ -304,9 +315,10 @@ export function buildDocumentPersonPatterns(texts, titleText, connectorText, par
   const given = present(/[\[(]/u.test(text) ? d.givenAlternatives : d.plainGivenAlternatives);
   const place = present(d.placeAlternatives);
   const spans = { ...d, alt: { ...d.alt, given, place } };
+  const byNameVariant = hasByNameVariant(text, d) ? BY_NAME_VARIANT : '';
   return {
-    source: d.alt.given && d.alt.particle && d.alt.place ? new RegExp(composeSourceSource(spans), 'giu') : null,
-    coordinated: d.alt.given && d.alt.byName && d.alt.place ? new RegExp(composeCoordinatedSource(spans), 'giu') : null,
+    source: d.alt.given && d.alt.particle && d.alt.place ? new RegExp(composeSourceSource(spans, byNameVariant), 'giu') : null,
+    coordinated: d.alt.given && d.alt.byName && d.alt.place ? new RegExp(composeCoordinatedSource(spans, byNameVariant), 'giu') : null,
   };
 }
 
@@ -325,7 +337,12 @@ function cleanSpan(raw, d) {
     .replace(/\(\s*([IVXLCDM]+)\.?\s*\)|\[\s*([IVXLCDM]+)\.?\s*\]/gu, (_, round, square) => round ?? square);
   if (d.re.birthParen) text = text.replace(d.re.birthParen, '$1');
   text = text
-    .replace(/(\s*)\(-?[\p{L}\p{N}]+-?\)(\s*)/gu, (_, before, after) => (before || after ? ' ' : ''))
+    .replace(/(\s*)\(\s*(-?[\p{L}\p{N}]+-?)\s*\)(\s*)/gu, (match, before, note, after, offset, value) => {
+      const preceding = before ? /\S+$/u.exec(value.slice(0, offset))?.[0] : '';
+      const byName = d.byName.get(lower(preceding));
+      if (byName && byName !== d.byName.get(lower(note))) return match;
+      return before || after ? ' ' : '';
+    })
     .replace(/\s*\([^)]*\)\s*$/u, '')
     .replace(/\s+([,;])/gu, '$1')
     .trim()
@@ -783,21 +800,31 @@ function titlesBefore(text, end, d) {
 export function coordinatedByNameMatches(text, titleText = '', connectorText = '', particleText = '', namesText = '', byNamesText = '', places = [], pattern = null) {
   const d = dictionaryFor(titleText, connectorText, particleText, namesText, byNamesText, places);
   if (!d.alt.given || !d.alt.byName || !d.alt.place) return [];
+  const value = String(text);
+  if (!pattern && hasByNameVariant(value, d)) {
+    pattern = buildDocumentPersonPatterns([value], titleText, connectorText, particleText, namesText, byNamesText, places).coordinated;
+  }
   if (!pattern) {
     d.coordinatedSource ??= composeCoordinatedSource(d);
     pattern = new RegExp(d.coordinatedSource, 'giu');
   }
-  d.contextSource ??= `(?<byName>${d.alt.byName})\\s+(?<particle>${d.alt.particle})\\s+(?<place>${d.alt.place})`;
-  const value = String(text);
+  d.contextSource ??= `(?<byName>(?:${d.alt.byName})${LETTER_AFTER}${BY_NAME_VARIANT})\\s+(?<particle>${d.alt.particle})\\s+(?<place>${d.alt.place})`;
   const contextPattern = new RegExp(d.contextSource, 'giu');
+  const canonicalByName = (surface) => {
+    const [name, variant] = surface.split(/\s+\(/u, 2);
+    const canonical = d.byName.get(lower(name));
+    return !variant || d.byName.get(lower(variant.slice(0, -1).trim())) === canonical ? canonical : undefined;
+  };
   const splitGiven = (list) => list.split(/\s*,\s*(?:(?:and|und)\s+)?|\s+(?:and|und)\s+/iu).map((name) => name.trim());
   const matches = [];
   for (const match of value.matchAll(pattern)) {
     const { givenList, sharedTitle = '' } = match.groups;
     let surnameText = match.groups.surname;
+    const byName = match.groups.byName && canonicalByName(match.groups.byName);
+    if (match.groups.byName && !byName) continue;
     if (match.groups.byName && !match.groups.byNameParticle) {
       const prior = [...value.slice(0, match.index).matchAll(contextPattern)].at(-1);
-      if (prior && d.byName.get(lower(prior.groups.byName)) === d.byName.get(lower(match.groups.byName))) {
+      if (prior && canonicalByName(prior.groups.byName) === byName) {
         surnameText += ` ${prior.groups.particle} ${prior.groups.place}`;
       }
     }
@@ -856,6 +883,12 @@ function fitSpan(raw, d) {
 export function findPersonNameMentions(text, titleText = '', connectorText = '', particleText = '', namesText = '', byNamesText = '', places = [], sourcePattern = null, personPatterns = [], coordinatedPattern = null) {
   const value = String(text);
   const d = dictionaryFor(titleText, connectorText, particleText, namesText, byNamesText, places);
+  if (sourcePattern && hasByNameVariant(value, d)) {
+    // Keep annotated patterns small by using only the names and places present in the text.
+    const scoped = buildDocumentPersonPatterns([value], titleText, connectorText, particleText, namesText, byNamesText, places);
+    sourcePattern = scoped.source;
+    coordinatedPattern = scoped.coordinated;
+  }
   const coordinated = coordinatedByNameMatches(value, titleText, connectorText, particleText, namesText, byNamesText, places, coordinatedPattern);
   const singles = [];
   const bracketedFamily = new RegExp(`^\\[\\s*(?:${d.alt.particle || never})\\s+(?:${d.alt.place || never})\\s*\\]$`, 'iu');

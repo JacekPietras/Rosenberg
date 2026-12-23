@@ -33,7 +33,7 @@ export function createMarkupRenderer({ state }) {
     for (const group of coordinated) {
       let givenIndex = 0;
       const sharedResidenceTitle = group.residenceSurface;
-      const givenListPattern = new RegExp(`(?:${group.givenNames.map((name) => name.replace(/[.*+?^${}()|[\\]\\]/g, '\\$&')).join('|')})`, 'giu');
+      const givenListPattern = new RegExp(`(?:${group.givenNames.map((name) => name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})`, 'giu');
       const linkedGivenList = group.givenList.replace(givenListPattern, (givenName) => {
         const routeIndex = givenIndex++;
         const route = group.routes[routeIndex];

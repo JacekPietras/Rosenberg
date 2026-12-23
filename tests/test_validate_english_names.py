@@ -70,6 +70,17 @@ class EnglishNameContextTests(unittest.TestCase):
         self.assertEqual(self.normalize('Schenk', 'Hans von Lauda and Rosenberg Castle.'),
                          'Hans von Lauda and Rosenberg Castle.')
 
+    def test_equivalent_by_name_spellings_are_normalized(self):
+        for source in ['Johannes Münch (Monich) von Rosenberg,', 'Johannes Münch von Rosenberg,']:
+            with self.subTest(source=source):
+                self.assertEqual(self.normalize('Mönch', source), 'Hans Mönch von Rosenberg,')
+
+    def test_different_or_unknown_parenthetical_by_name_is_preserved(self):
+        for variant in ['Schenk', 'Unlisted']:
+            source = f'Johannes Münch ({variant}) von Rosenberg,'
+            with self.subTest(variant=variant):
+                self.assertEqual(self.normalize([], source), source)
+
 
 if __name__ == '__main__':
     unittest.main()

@@ -225,6 +225,7 @@ recognizer treats the place after them differently from other offices.
 - Normalize only clear variants from the lists. If a name, title, or place is
   ambiguous or not listed, keep the source form and report it; do not invent
   a standard form, and never unify names only because they look similar.
+  Omit a parenthetical by-name variant when both spellings share a group.
 - A name connector introduces an alternate designation, not a surname. For
   example, in `Ritters Eberhard genannt von Rosenberg`, recognize the person
   mention, but do not treat `von Rosenberg` as Eberhard's surname or rewrite it

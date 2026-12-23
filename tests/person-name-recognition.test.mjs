@@ -649,6 +649,17 @@ test('routes spelling variants to the canonical given name and by-name', () => {
     projectNames, byNames), 'Heinrich Marschalk von Pappenheim');
 });
 
+test('recognizes an equivalent spelling in parentheses after a by-name', () => {
+  const phrase = 'Johannes Münch (Monich) von Rosenberg';
+  const settings = [titles, connectors, particles, projectNames, byNames, places];
+  const source = buildSourcePersonPattern(projectNames, particles, places, titles, connectors, byNames);
+  const { singles } = findPersonNameMentions(`${phrase},`, ...settings, source);
+  assert.deepEqual(singles.map(({ text, route }) => [text, route]), [[phrase, 'Hans Mönch von Rosenberg']]);
+  assert.equal(personRouteName(`${phrase},`, ...settings), 'Hans Mönch von Rosenberg');
+  assert.deepEqual(coordinatedByNameRouteNames(`Georg and ${phrase},`, ...settings),
+    ['Georg Mönch von Rosenberg', 'Hans Mönch von Rosenberg']);
+});
+
 test('canonicalizes a place variation in a person route', () => {
   const placeRecords = [{ name: 'Helmstadt', variations: ['Helmstadt', 'Helmstat', 'Helmstatt'] }];
   assert.equal(personRouteName('Raban von Helmstatt', titles, connectors, particles,

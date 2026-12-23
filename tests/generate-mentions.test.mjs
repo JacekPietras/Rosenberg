@@ -50,6 +50,15 @@ test('recognizes historical s forms in people and places', () => {
   }
 });
 
+test('generated mentions normalize uncertain given-name annotations', () => {
+  assert.deepEqual(recognizeMentions('Hans [Dietrich?] Christoph von Rosenberg'), [
+    { person: 'Hans Dietrich Christoph von Rosenberg' },
+  ]);
+  assert.deepEqual(recognizeMentions('Hans (Johan?) Christoph von Rosenberg'), [
+    { person: 'Hans Christoph von Rosenberg' },
+  ]);
+});
+
 test('unqualified Clingenberg and compound Burg surnames do not create false identities', () => {
   const mentions = recognizeMentions('Heintz von Clingenberg, Berthold von Burg-Grumbach and Albrecht von Burg-Lon.');
   assert.ok(!mentions.some(({ person, place }) =>
