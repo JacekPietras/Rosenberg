@@ -1,7 +1,7 @@
 {
   "date": "1608-05-19",
   "label": "Rosenbach",
-  "research": "The Fulda counterpart expressly names Johann Konrad and Adam Hektor von Rosenbach for themselves and others. The inserted fief document 1608-05-19_1.json identifies their third brother Johann Dietrich and describes inheritance from Philipp von Karsbach, linking the brothers to the distinctive father and predecessor in 1634-02-27_2.json. Johann Dietrich’s biography identifies his father Dietz and mother Walburga von Karsbach and his son Bishop Johann Hartmann (https://de.wikipedia.org/wiki/Johann_Dietrich_von_Rosenbach). English incorrectly renders Rosenberg.",
+  "research": "The Fulda counterpart expressly names Johann Konrad and Adam Hektor von Rosenbach for themselves and others. The inserted fief document 1608-05-19_1.json identifies their third brother Johann Dietrich and describes inheritance from Philipp von Karsbach, linking the brothers to the distinctive father and predecessor in 1634-02-27_2.json. Johann Dietrich’s biography identifies his father Dietz and mother Walburga von Karsbach and his son Bishop Johann Hartmann (https://de.wikipedia.org/wiki/Johann_Dietrich_von_Rosenbach). English incorrectly renders Rosenberg. The Monasterium abstract describes the same counterpart charter.",
   "entries": [
     {
       "source": "HStAM, Urk. 76, 1112",
@@ -16,23 +16,20 @@
           "src": "https://digitalisate-he.arcinsys.de/hstam/urk._76/1112/00002.jpg"
         }
       ]
-    }
-  ],
-  "mention": [
-    {
-      "person": "Adam Hector von Rosenberg"
     },
     {
-      "person": "Adam von Fechenbach"
-    },
-    {
-      "place": "fulda-cathedral"
-    },
-    {
-      "person": "Hans Konrad von Rosenberg"
-    },
-    {
-      "person": "Ulrich von Cronberg"
+      "source": "Hessisches Staatsarchiv Marburg (HStAM) Urkunde in der Datenbank des Archivs, 1112",
+      "url": "https://www.monasterium.net/mom/DE-HStAMa/urk76/1112/charter",
+      "german": "Ulrich von Kronberg (Cronbergk), Johann Konrad und Adam Hektor von Rosenbach sowie weitere namentlich genannte Personen bestätigen für sich und andere namentlich genannte Personen die Belehnung mit Schackau (Schacken) samt allen seinen Zubehörungen in Holz und Feld sowie einem Gut ebendort, mit Kleinsassen (Sassen), Gerharts (Gerhardts) [alle Orte Gem. Hofbieber, Lkr. Fulda] und weiteren im Einzelnen aufgeführten Lehen durch Johann Friedrich [von Schwalbach], Abt von Fulda. Lehenbrief inseriert. Siegelankündigung.\n\nSiegler: Ulrich von Kronberg, Georg Daniel von und zu Mansbach (Manspach) und Daniel Adam von Fechenbach (Vechenbach)\n\nSiegel: drei anhängende Siegel, zwei davon in Holzkapseln, das dritte ab und verloren Ulrich von Kronberg, Georg Daniel von und zu Mansbach (Manspach) und Daniel Adam von Fechenbach (Vechenbach)",
+      "english": "Ulrich von Cronberg, Johann Konrad and Adam Hector von Rosenbach, and other named persons acknowledge for themselves and others their enfeoffment by Johann Friedrich von Schwalbach, Abbot of Fulda, with Schackau and all its woodland and field appurtenances, an estate there, Kleinsassen, Gerharts, and other specified fiefs (all these places are in the municipality of Hofbieber, district of Fulda). The enfeoffment charter is inserted; seals are announced.\n\nSealers: Ulrich von Cronberg, Georg Daniel von und zu Mansbach, and Daniel Adam von Fechenbach.\nSeals: Three attached seals, two in wooden capsules; the third is detached and lost.",
+      "img": [
+        {
+          "src": "https://images.monasterium.net/img/DE-HStAMa/Urk76/Urk.%2076%20Nr.%201112%20Vorderseite%20%281608%20Mai%2019%29.jpg"
+        },
+        {
+          "src": "https://images.monasterium.net/img/DE-HStAMa/Urk76/Urk.%2076%20Nr.%201112%20Rueckseite%20%281608%20Mai%2019%29.jpg"
+        }
+      ]
     }
   ]
 }

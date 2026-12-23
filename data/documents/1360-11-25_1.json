@@ -2,32 +2,19 @@
   "date": "1360-11-25",
   "place": "Nürnberg",
   "label": "Czechia",
+  "research": "The regest names Johann von Rosenberg among witnesses at Nuremberg with the imperial chamberlains Sbinco von Hasenburg and Thymo von Kolditz. The two regesta describe the same pasture grant. Two days earlier a Johann appeared in the same imperial setting (1360-11-23_1.json). The 1359-04-23_1.json charter explicitly identifies Peter, Jodok, Ulrich and Johann as brothers restored to imperial favor; 1362-04-03_1.json identifies their Bohemian crown fief Gratzen and calls Johann Jesko. In 1358-12-13_2.json Johann and Jodok appear together at Charles IV’s court. Scholarly context confirms the brothers’ political dealings with Charles (https://www.geschichte.hhu.de/fileadmin/redaktion/Fakultaeten/Philosophische_Fakultaet/Geschichtswissenschaften/Mittelalterliche_Geschichte/Publikationen/ausbau.pdf), and a biographical account reports that Bohemian Johann witnessed imperial charters (https://de.wikipedia.org/wiki/Johann_I._von_Rosenberg). These are independent contextual leads, not proof of identity in this particular act. A Franconian Hans, Ritter, is documented in 1360-10-23.json; neither the witness list nor a seal establishes which namesake is meant. Czechia is a probable inference from the court setting, chronology and associated Bohemian nobles, not an explicit identification.",
   "entries": [
     {
       "source": "[RIplus] Regg. Karl IV. n. 5055",
       "url": "https://www.regesta-imperii.de/id/b07d8865-17e4-4d51-810d-d9f6ae3f2a54",
       "german": "Karl IV. verleiht dem Propst und Kapitel in Trutenhausen Augustinerordens in Straßburger Diözese das Weiderecht für ihre Tiere in den Wäldern, Almenden, weiden seiner Dörfer Barre, Heiligenstein, Bergheim, Gertwiler, Gockeswiler, Ober und UnterBergheim.\n\nZeugen: illustris Rudolphus dux Saxonie, sacri imperii archiemarschallus, venerabiles Johannes Olomucensis, Theodricus Mindensis et Albertus Swerinensis ecclesiarum episcopi, illustres Bolko Swidnicensis, Johannes Opawiensis, Prziemko Teschinensis et Rydagerus Brunswicensis duces, spectabiles Burghardus burgravius Magdeburgensis, magister imperialis curie, Eberhardus de Wirtenberg, Lodowicus et Lodowicus de Otingen comites, Albertus et Friedricus burgravii Nurnbergenses, Johannes Ulricus lantgravii Liutembergenses et nobiles Sbinco de Hasenburg et Tymo de Coldiz, magistri imperialis camere, Engelhardus de Hirshorn et Johannes de Rosenberg et alii quamplures fideles nostri dilecti.",
       "english": "Charles IV grants the provost and chapter of the Augustinian monastery at Trutenhausen, in the diocese of Strasbourg, the right to pasture their animals in the forests, commons, and pastures of their villages Barre, Heiligenstein, Bergheim, Gertwiler, Gockeswiler, Oberbergheim, and Unterbergheim.\n\nWitnesses: the illustrious Rudolf, Herzog von Sachsen, Erzmarschall des Heiligen Römischen Reiches; the venerable Johann, Bischof von Olmütz, Dietrich, Bischof von Minden, and Albrecht, Bischof von Schwerin; the illustrious dukes Bolko von Świdnica, Johann von Opava, Prziemko von Teschen, and Rydagerus von Braunschweig; the distinguished Burkhard, Burggraf zu Magdeburg, Hofmeister, Eberhard von Württemberg, the counts Ludwig and Ludwig von Oettingen, Albrecht and Friedrich, Burggrafen von Nürnberg, and Johann Ulrich, Landgraf zu Leuchtenberg; and the nobles Sbinko von Hasenburg and Thimo von Colditz, Kammermeister, Engelhard von Hirschhorn, Hans von Rosenberg, and many other beloved and faithful followers of ours."
-    }
-  ],
-  "mention": [
-    {
-      "person": "Bolko von Świdnica"
     },
     {
-      "person": "Engelhard von Hirschhorn"
-    },
-    {
-      "person": "Hans Ulrich",
-      "personTitle": [
-        "Landgraf zu Leuchtenberg"
-      ]
-    },
-    {
-      "person": "Hans von Rosenberg"
-    },
-    {
-      "place": "nuremberg"
+      "source": "RI VIII n. 3430",
+      "url": "https://www.regesta-imperii.de/id/1360-11-25_2_0_8_0_0_3786_3430",
+      "german": "verleiht dem probst und capitel in Trutenhausen Augustinerordens in Strassburger diöcese das weiderecht für ihre thiere in den wäldern, almenden, weiden seiner dörfer Barre, Heiligenstein, Bergheim, Gertwiler, Gockeswiler, Ober und UnterBergheim. Z.: Rudolf herzog v. Sachsen; die bischöfe Johann v. Olmütz, Dietrich v. Minden, Albert v. Schwerin; die herzoge Bolko v. Schweidnitz, Johann v. Troppau; Burchard burggraf v. Magdeburg hofmeister, die grafen Eberhard v. Wirtenberg, Ludwig und Ludwig v. Oettingen, Albert und Friedrich burggrafen v. Nürnberg, Johann und Ulrich landgrafen v. Leuchtenberg; die edeln Sbinco v. Hasenburg und Thymo v. Kolditz kaiserliche kammermeister, Engelhard v. Hirschhorn und Johann v. Rosenberg. Schöpflin Als. dipl. 2,235.\n\nZeugen: Rudolf herzog v. Sachsen; die bischöfe Johann v. Olmütz, Dietrich v. Minden, Albert v. Schwerin; die herzoge Bolko v. Schweidnitz, Johann v. Troppau; Burchard burggraf v. Magdeburg hofmeister, die grafen Eberhard v. Wirtenberg, Ludwig und Ludwig v. Oettingen, Albert und Friedrich burggrafen v. Nürnberg, Johann und Ulrich landgrafen v. Leuchtenberg; die edeln Sbinco v. Hasenburg und Thymo v. Kolditz kaiserliche kammermeister, Engelhard v. Hirschhorn und Johann v. Rosenberg",
+      "english": "He grants the provost and chapter of the Augustinian house at Trutenhausen, in the Diocese of Strasbourg, the right to pasture their animals in the forests, commons, and pastures of his villages Barre, Heiligenstein, Bergheim, Gertwiler, Gockeswiler, Oberbergheim, and Unterbergheim. Witnesses: Rudolf, Duke of Saxony; the bishops Johann von Olmütz, Dietrich von Minden, and Albert von Schwerin; the dukes Bolko von Świdnica and Johann von Troppau; Burchard, Burgrave of Magdeburg and steward of the court; the counts Eberhard von Wirtenberg, Ludwig and Ludwig von Oettingen, Albert and Friedrich, burgraves of Nuremberg, Johann and Ulrich, landgraves of Leuchtenberg; the nobles Sbinco von Hasenburg and Thymo von Kolditz, imperial chamberlains, Engelhard von Hirschhorn, and Hans von Rosenberg. Schöpflin, Alsatia Diplomatica 2, 235.\n\nWitnesses: Rudolf, Duke of Saxony; the bishops Johann von Olmütz, Dietrich von Minden, and Albert von Schwerin; the dukes Bolko von Świdnica and Johann von Troppau; Burchard, Burgrave of Magdeburg and steward of the court; the counts Eberhard von Wirtenberg, Ludwig and Ludwig von Oettingen, Albert and Friedrich, burgraves of Nuremberg, Johann and Ulrich, landgraves of Leuchtenberg; the nobles Sbinco von Hasenburg and Thymo von Kolditz, imperial chamberlains, Engelhard von Hirschhorn, and Hans von Rosenberg."
     }
   ]
 }
