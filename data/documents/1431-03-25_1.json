@@ -1,5 +1,6 @@
 {
   "date": "1431-03-25",
+  "place": "Nürnberg",
   "label": "Czechia",
   "entries": [
     {
@@ -7,6 +8,12 @@
       "url": "https://www.monasterium.net/mom/RIXIii/1431-03-25_2_0_11_2_0_2512_8388/charter",
       "german": "Sigmund erlässt ein Gesetz über Pfahlbürger - u. Bürger-Aufnahme, Gerichtsstand der armen freien Leute in der Landvogtei Schwaben, Einungen. Zeugen: EB. Konrad v. Mainz, EB. Dietrich v. Köln, Mkgr. Friedrich v. Brandenburg, EB. Günther v. Magdeburg; die BB. Konrad v. Breslau, Johann v. Agram (Kanzler), Friedrich v. Bamberg, Peter v. Augsburg, Konrad v. Regensburg, Albrecht v. Eichstädt; die Pfalzgrafen u. Herzöge v. Baiern Wilhelm, Heinrich, Johann, Otto u. Stefan; Hrz. Adolf v. Jülich-Berg u. sein Sohn Ruprecht, Mkgr. Bernhard v. Baden, die Landgrr. Johann u. Leupolt v. Leuchtenberg; Mkgr. Wilhelm v. Rötteln; die Grr. Hugo v. Montfort (Meister der Johanniter), Friedrich v. Mors, Emich v. Leiningen, Hans v. Lupfen, Hans v. Wertheim, Heinrich v. Schwarzburg (Herr zu Arnstadt); Brunoro, Paul u. Bartholomäus v. d. Leiter, Ulrich v. Rosenberg, Puota v. Častolovic (Hauptmann zu Glatz u. Münsterberg), Wilhelm Hase v. Hasenburg, Alsso v. Sternberg, Leupold v. Eckartsau, Georg v. Puchheim, Haupt Marschall v. Pappenheim, Michael u. Oswald v. Wolkenstein. Ad m. d. r. Caspar Sligk ─ R ta M. Bris.",
       "english": "Sigismund issues a law concerning non-resident citizens (Pfahlbürger) and the admission of citizens, the jurisdiction over poor free people in the Landvogtei of Swabia, and leagues. Witnesses: Archbishop Konrad von Mainz, Archbishop Dietrich von Köln, Margrave Friedrich von Brandenburg, Archbishop Günther von Magdeburg; the bishops Konrad von Breslau, Johann von Agram (chancellor), Friedrich von Bamberg, Peter von Augsburg, Konrad von Regensburg, Albrecht von Eichstätt; the Palatine counts and dukes of Bavaria Wilhelm, Heinrich, Johann, Otto, and Stefan; Duke Adolf von Jülich-Berg and his son Ruprecht, Margrave Bernhard von Baden, the Landgraves Johann and Leopold von Leuchtenberg; Margrave Wilhelm von Rötteln; the counts Hugo von Montfort (Master of the Hospitallers), Friedrich von Mors, Emich von Leiningen, Hans von Lupfen, Hans von Wertheim, Heinrich von Schwarzburg (lord of Arnstadt); Brunoro, Paul, and Bartholomäus von der Leiter, Ulrich von Rosenberg, Puota von Častolovic (captain of Glatz and Münsterberg), Wilhelm Hase von Hasenburg, Alsso von Sternberg, Leupold von Eckartsau, Georg von Puchheim, Haupt Marschall von Pappenheim, Michael and Oswald von Wolkenstein. By mandate of the Roman king, Caspar Sligk — R ta M. Bris."
+    },
+    {
+      "source": "RI XI,2 n. 8388",
+      "url": "https://www.regesta-imperii.de/id/1431-03-25_2_0_11_2_0_2512_8388",
+      "german": "erlässt ein Gesetz über Pfahlbürger - u. Bürger-Aufnahme, Gerichtsstand der armen freien Leute in der Landvogtei Schwaben, Einungen. Zeugen: EB. Konrad v. Mainz, EB. Dietrich v. Köln, Mkgr. Friedrich v. Brandenburg, EB. Günther v. Magdeburg; die BB. Konrad v. Breslau, Johann v. Agram (Kanzler), Friedrich v. Bamberg, Peter v. Augsburg, Konrad v. Regensburg, Albrecht v. Eichstädt; die Pfalzgrafen u. Herzöge v. Baiern Wilhelm, Heinrich, Johann, Otto u. Stefan; Hrz. Adolf v. Jülich-Berg u. sein Sohn Ruprecht, Mkgr. Bernhard v. Baden, die Landgrr. Johann u. Leupolt v. Leuchtenberg; Mkgr. Wilhelm v. Rötteln; die Grr. Hugo v. Montfort (Meister der Johanniter), Friedrich v. Mors, Emich v. Leiningen, Hans v. Lupfen, Hans v. Wertheim, Heinrich v. Schwarzburg (Herr zu Arnstadt); Brunoro, Paul u. Bartholomäus v. d. Leiter, Ulrich v. Rosenberg, Puota v. Častolovic (Hauptmann zu Glatz u. Münsterberg), Wilhelm Hase v. Hasenburg, Alsso v. Sternberg, Leupold v. Eckartsau, Georg v. Puchheim, Haupt Marschall v. Pappenheim, Michael u. Oswald v. Wolkenstein. Ad m. d. r. Caspar Sligk ─ R M. Bris.",
+      "english": "He issues a law concerning Pfahlbürger and the admission of citizens, the jurisdiction over poor free people in the Landvogtei of Swabia, and leagues. Witnesses: the Archbishops Konrad of Mainz and Dietrich of Cologne; Margrave Friedrich of Brandenburg; Archbishop Günther of Magdeburg; the Bishops Konrad of Breslau, Johann of Zagreb (chancellor), Friedrich of Bamberg, Peter of Augsburg, Konrad of Regensburg, and Albrecht of Eichstätt; the Counts Palatine and Dukes of Bavaria Wilhelm, Heinrich, Johann, Otto, and Stefan; Duke Adolf of Jülich-Berg and his son Ruprecht; Margrave Bernhard of Baden; the Landgraves Johann and Leupold of Leuchtenberg; Margrave Wilhelm of Rötteln; the Counts Hugo of Montfort (Master of the Hospitallers), Friedrich of Moers, Emich of Leiningen, Hans of Lupfen, Hans of Wertheim, and Heinrich of Schwarzburg (lord of Arnstadt); Brunoro, Paul, and Bartholomäus della Scala; Ulrich von Rosenberg; Puota of Častolovice (captain of Glatz and Münsterberg); Wilhelm Hase of Hasenburg; Alsso of Sternberg; Leupold of Eckartsau; Georg of Puchheim; Haupt Marschall of Pappenheim; and Michael and Oswald of Wolkenstein. By the hand of the right-hand secretary Caspar Sligk. — R M. Bris."
     }
   ],
   "mention": [
@@ -23,19 +30,40 @@
       ]
     },
     {
+      "person": "Hans of Leuchtenberg"
+    },
+    {
+      "person": "Hans of Wertheim"
+    },
+    {
       "person": "Hans von Leuchtenberg"
     },
     {
       "person": "Hans von Wertheim"
     },
     {
+      "person": "Haubt Marschalk of Pappenheim"
+    },
+    {
       "person": "Haubt Marschalk von Pappenheim"
+    },
+    {
+      "person": "Heinrich of Schwarzburg"
     },
     {
       "person": "Heinrich von Schwarzburg"
     },
     {
+      "person": "Konrad of Mainz"
+    },
+    {
+      "person": "Leopold of Leuchtenberg"
+    },
+    {
       "person": "Leopold von Leuchtenberg"
+    },
+    {
+      "place": "nuremberg"
     },
     {
       "place": "sternberg"

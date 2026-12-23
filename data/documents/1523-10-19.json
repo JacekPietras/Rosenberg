@@ -1,6 +1,9 @@
 {
+  "researchCount": 1,
   "date": "1523-10-19",
-  "label": "to review",
+  "label": ["to review", "Proposed: Uissigheim"],
+  "confidence": 0.99,
+  "research": "The Mainz regest names Kunz von Rosenberg zu Gnötzheim, identifies Waldmannshofen, Gnötzheim and Dietenhofen as his seats, and calls the co-sealer Lorenz von Rosenberg, Amtmann zu Möckmühl, his Vetter. A 1520 feudal reverse independently pairs the same named man and seat with Waldmannshofen (1520-03-20.json, https://www.gda.bayern.de/gvl/document/c156038d-4a7e-4518-b7cb-91b69fb339ab). The published text of this oath preserves the same holdings and kinship clue (https://www.waldmannshofen.de/geschichte_plackerey_cuntz_v_rosenberg.htm). This combination identifies the Bauland Rosenberg house and distinguishes Kunz from same-name bearers in other branches or families.",
   "entries": [
     {
       "source": "StA Wü, MIB 60 fol. 326v",

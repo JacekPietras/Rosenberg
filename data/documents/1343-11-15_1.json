@@ -1,6 +1,6 @@
 {
   "date": "1343-11-15",
-  "place": "aschaffenburg",
+  "place": "Aschaffenburg",
   "label": "Uissigheim",
   "entries": [
     {
@@ -8,6 +8,12 @@
       "url": "https://www.ingrossaturbuecher.de/id/source/12948",
       "german": "Erzbischof Heinrich III. (von Virneburg) von Mainz bekundet, daß sein Kellerer und Kaplan in Scheuerberg (Schur-), Heinrich, über alle Einnahmen und Ausgaben seines Amtes von Donnerstag nach Allerheiligen 1341 bis zum 15. November (Samstag nach Martini)1 1343, sowie über die Burghut und die Ausgaben der Offiziate, Freunde, Diener (familiares) und Wächter für die Hut der Stadt (Neckar-) Sulm (Suolmen) (in suo officio et autumpni presentis) Rechnung abgelegt hat und unter Einschluß des letzten Abschlusses und von Abzügen für Mißwachs dem Erzbischof 12 Mltr. Korn, 74 Mltr. Hafer weniger 3 sumerini und 43 1/2 Fuder Wein schuldig blieb, der Erzbischof dagegen ihm 16 Mltr. Spelt, 13 Pfd. 2 sol. Heller außer2 den Ausgaben von 4 Bewaffneten für die Hut in Sulmen 8 Tage lang; diese sind bei der nächsten Abrechnung zu berücksichtigen. Zeugen: die Ritter Gotfrid Stail, Eberhard von Rosenberg, der Vitztum von Aschaffenburg Wildrich, der Burggraf in Starkenburg (-kin-) Conrad Rüdt (Ruode) und die Kleriker und Sekretäre des Erzbischofs, Conrad Spiegel und Johannes von Siegburg (Syberg). - A. et d. Aschaffinburg sabbato post Martini 1343. Fußnotenapparat: [a] korrigiert aus: Donnerstag = 13. Nov. [b] das Folgende von anderer Hand.",
       "english": "Archbishop Heinrich III of Virneburg of Mainz records that Heinrich, his cellarer and chaplain at Scheuerberg, rendered accounts for his office from the Thursday after All Saints’ Day in 1341 to 15 November 1343, including the garrison of Neckarsulm and the expenses of officials, companions, servants, and guards. After the final balance and deductions for crop failure, Heinrich owed the archbishop 12 malters of grain, 74 malters of oats less three sumerini, and 43½ loads of wine, while the archbishop owed him 16 malters of spelt and 13 pounds 2 shillings Heller, in addition to the expenses of four armed guards at Sulm for eight days. These expenses were to be included in the next account. Witnesses included Gotfrid Stail, Ritter; Eberhard von Rosenberg, Ritter, Wildrich, Vogt zu Aschaffenburg, Konrad Rüdt, Burgrave of Starkenburg, and the archbishop’s clerks and secretaries Konrad Spiegel and Hans von Siegburg.\n\nAlternative English rendering: Archbishop Heinrich III (von Virneburg) of Mainz testifies that his cellarer and chaplain Heinrich in Scheuerberg (Schurberg; not near Heppenheim) submitted an account of all income and expenditures of his office from the Thursday after All Saints' Day 1341 to November 15 (Saturday after Martinmas) 1343, as well as of the castle guard and the expenses of the officers, friends, servants (familiares), and guards for the guard of the city of (Neckar-)Sulm. Witnesses: The Ritter Gotfrid Stail, Eberhard von Rosenberg, Wildrich, Vitztum zu Aschaffenburg, Konrad Rüdt (Rude; von Collenberg), burgrave of Starkenburg (Starkinburg), and the clergy and secretaries of the archbishop, Konrad Spiegel and Johannes von Siegburg."
+    },
+    {
+      "source": "RIplus Regg. EB Mainz 1,2 n. 5052",
+      "url": "https://www.regesta-imperii.de/id/ad78328a-cb21-4050-a6ca-601ffb488ad1",
+      "german": "Erzbischof Heinrich bekundet, daß sein Kellerer und Kaplan in Scheuerberg (Schur-), Heinrich, über alle Einnahmen und Ausgaben seines Amtes von Donnerstag nach Allerheiligen 1341 bis zum 15. November (Samstag nach Martini)1 1343, sowie über die Burghut und die Ausgaben der Offiziate, Freunde, Diener (familiares) und Wächter für die Hut der Stadt (Neckar-) Sulm (Suolmen) (in suo officio et autumpni presentis) Rechnung abgelegt hat und unter Einschluß des letzten Abschlusses und von Abzügen für Mißwachs dem Erzbischof 12 Mltr. Korn, 74 Mltr. Hafer weniger 3 sumerini und 43 1/2 Fuder Wein schuldig blieb, der Erzbischof dagegen ihm 16 Mltr. Spelt, 13 Pfd. 2 sol. Heller außer2 den Ausgaben von 4 Bewaffneten für die Hut in Sulmen 8 Tage lang; diese sind bei der nächsten Abrechnung zu berücksichtigen.\n\nZeugen: die Ritter Gotfrid Stail, Eberhard von Rosenberg, der Vitztum von Aschaffenburg Wildrich, der Burggraf in Starkenburg (-kin-) Conrad Rüdt (Ruode) und die Kleriker und Sekretäre des Erzbischofs, Conrad Spiegel und Johannes von Siegburg (Syberg).",
+      "english": "Archbishop Heinrich declares that his cellarer and chaplain in Scheuerberg (Schur-), Heinrich, has rendered accounts of all revenues and expenditures of his office from Thursday after All Saints 1341 to November 15 (Saturday after Martin)1 1343, as well as for the castle guard and the expenses of officials, friends, servants (familiares), and watchmen for the guarding of the town (Neckar-) Sulm (Suolmen) (in suo officio et autumpni presentis). Including the final settlement and deductions for crop failure, he remains indebted to the Archbishop: 12 measures of grain, 74 measures of oats less 3 sumerini, and 43 1/2 loads of wine. The Archbishop, on the other hand, owes him 16 measures of spelt, 13 pounds 2 solidi of Heller, in addition to2 the expenses of 4 armed men for the guard in Sulmen for 8 days; these are to be accounted for at the next settlement.\n\nWitnesses: the knights Gotfrid Stail, Eberhard von Rosenberg, the vitztum zu Aschaffenburg Wildrich, the burgrave in Starkenburg (-kin-) Conrad Rüdt (Ruode), and the clerics and secretaries of the Archbishop, Conrad Spiegel and Johannes von Siegburg (Syberg)."
     }
   ],
   "facts": [
@@ -17,7 +23,7 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "witnessed the accounting at Aschaffenburg."
+      "content": "witnessed the accounting of Heinrich, cellarer and chaplain at Scheuerberg, at Aschaffenburg."
     }
   ],
   "mention": [

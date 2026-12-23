@@ -1,8 +1,13 @@
 {
-  "researchCount": 1,
+  "researchCount": 2,
   "date": "1445-08-31",
   "place": "Aschaffenburg",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.99,
+  "research": "The Mainz abstract names Leonhard (Lehenhart) von Rosenbach, formerly Amtmann at Neufels, and records the settlement of mutual claims with Archbishop Dietrich (https://www.ingrossaturbuecher.de/id/source/21774). The name, office, seat and employer match the 1435 Neufels undertaking (1435-10-03.json, https://www.landesarchiv-bw.de/plink/?f=2-5734514). The Mainz person index also links the notice to the April settlement in 1445-04-28_2.json (https://www.ingrossaturbuecher.de/id/source/21746). Its amount and installment terms match the same-day receipt in 1445-08-31_1.json despite that abstract's Rosemberg spelling. This anchors the family classification in the surname and a specific office attested independently. The proposed link to the Breuberg fiefholders remains provisional; the family and seal evidence is discussed in 1435-10-03.json.\n\nSecond review. The 1421 Wimpfen charter names Linhart as Anna's brother, the 1408 charter calls Cuntz her father, and the 1446 Obergriesheim sale again names Leonhard's sister Anna and gives his daughter as Else (1421-07-25.json, 1408-12-03_2.json and https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/22019/file/BLB_Badische_Heimat_1994_3.pdf#page=106). The 1409 Breuberg grant to Cuntz and the 1465–1466 receipts to Lenhard form a plausible family and tenure sequence. The same Breuberg roll pays three pounds for a castle fief to Hans Bache of Neustadt as well (https://www.landesarchiv-bw.de/plink/?f=7-151825), so the sum does not identify a particular fief. The catalog entries for the 1435 Neufels undertaking and Lenhard's two receipts describe seals but show no images for those items (https://www.landesarchiv-bw.de/plink/?f=2-5734514, https://www.landesarchiv-bw.de/plink/?f=7-151823 and https://www.landesarchiv-bw.de/plink/?f=7-151822). The Breuberg branch is probable, with the link between the Neufels official and the later fiefholder still unproved.",
   "entries": [
     {
       "source": "StA Wü, MIB 25 fol. 141v [01]",

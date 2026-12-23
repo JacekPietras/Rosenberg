@@ -1,7 +1,12 @@
 {
-  "researchCount": 1,
+  "researchCount": 2,
   "date": "1516",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Uissigheim"
+  ],
+  "confidence": 0.98,
+  "research": "The Mainz abstract names Hans Caspar von Rosenberg among Leonhart Yfelstat's sureties and sealers, alongside Philipp von Rüdigheim der Jüngere and Kunz von Dottenheim (https://www.ingrossaturbuecher.de/id/source/23334). A 1512 charter identifies Hans Kaspar as Arnold's son and records the family's sale of tithes and revenues in Rosenberg, Eubigheim, Hohenstadt, Bofsheim and Sindolsheim (1512-10-18.json, https://www.landesarchiv-bw.de/plink/?f=4-1771515). Bauer identifies that Hans Kaspar among the brothers reconciled over Boxberg in 1518 and records Arnold's Dottenheim ties (bauer_1872.json, entry 119). Philipp von Rüdigheim expressly excepts the Rosenbergs from Rockenberg in his 1520 service oath and appears alongside Hans Melchior von Rosenberg in the 1523 League papers (1520-03-06.json and 1523_3.json, https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=3349658). The exact name, chronology and recurring associates strongly favor Arnold's son and the Uissigheim family. Biedermann also lists a later Hans Caspar of the Haltenbergstetten line, likewise Uissigheim (bidermann_1751.json, entry 34). The regest supplies no personal seal description, seat or filiation to settle the individual's identity conclusively.\n\nSecond review. The 1512 original explicitly names Hans Caspar among Arnold's sons in the opening and preserves the sellers' seals (https://www.landesarchiv-bw.de/plink/?f=4-1771515). The 1519 Bronnbach letter independently places Kunz von Dottenheim, the 1516 co-surety, in negotiations concerning Melchior von Rosenberg and his brothers (1519-03-06.json, https://www.landesarchiv-bw.de/plink/?f=7-235425). With Philipp von Rüdigheim's independent association with Hans Melchior in 1523, two co-sureties now connect to the Boxberg brothers' circle. Arnold's son is the best-supported identification. The Mainz record offers no scan for comparison with the 1512 original, and Biedermann's Haltenbergstetten namesake remains a less likely alternative.",
   "entries": [
     {
       "source": "StA Wü, MIB 52 fol. 242",

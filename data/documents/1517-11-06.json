@@ -1,6 +1,9 @@
 {
+  "researchCount": 1,
   "date": "1517-11-06",
-  "label": "to review",
+  "label": ["to review", "Proposed: Uissigheim"],
+  "confidence": 0.99,
+  "research": "The Mainz regest names Ritter Jorg von Rosenberg zu Boxberg as Wolff Horn’s lord. Georg had Horn imprisoned at Boxberg and interceded for his release. Horn requested Hans Melchior von Rosenberg’s seal. Boxberg was a seat of the Bauland Rosenbergs (ai_2026.json and https://www.ebidat.de/cgi-bin/ebidat.pl?id=7580). The charter of 4 June 1517 (1517-06-04_2.json, https://www.landesarchiv-bw.de/plink/?f=2-1436033) independently identifies Hans Melchior as the brother of Hans Thomann von Rosenberg zu Boxberg. The seat and family connection distinguish both men from the Schenk and Mönch houses.",
   "entries": [
     {
       "source": "StA Wü, MIB 53 fol. 227",

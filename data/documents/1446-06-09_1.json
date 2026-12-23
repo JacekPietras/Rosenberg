@@ -1,7 +1,12 @@
 {
-  "researchCount": 1,
+  "researchCount": 2,
   "date": "1446-06-09",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Uissigheim"
+  ],
+  "confidence": 0.92,
+  "research": "The Mainz abstract lists Ulrich von Rosenberg (Rosemberg) among Count Palatine Ludwig's councillors at the Swiss settlement in Konstanz (https://www.ingrossaturbuecher.de/id/source/21917). Hans von Gemmingen and Diether von Sickingen recur with Ulrich in Ludwig's 1448 Heidelberg judgment (1448-10-24.json, https://www.regesta-imperii.de/id/e97c656c-de54-4866-95f2-4f209f158f83), and fellow negotiator Peter von Talheim appears with Ulrich, Friedrich's marshal, in 1450-06-22_4.json (https://www.landesarchiv-bw.de/plink/?f=2-2080345). The printed Baden regesta group the 1448 councillor with the marshal and the Möckmühl Amtmann and list the Bohemian Ulrich separately (https://archive.org/details/regestendermark01kriegoog). Bauer links the Amtmann to the Boxberg holdings through the 1458 house exchange (https://archive.org/details/bub_gb_TJUEAAAAQAAJ/page/186/mode/2up). This Palatine service network supports Uissigheim over the Bohemian and Swiss houses; Ulrich's exact parentage is still uncertain. Wiprecht von Helmstatt appears as Mainz Hofmeister, and the abstract gives no evidence that he belonged to the Helmstatt branch called Rosenberg.\n\nSecond review. In the 1450 Rottweil original, Ulrich is expressly styled Friedrich's Marschall. An annotated pressel between Talheim and the next named issuers identifies the surviving Rosenberg seal (1450-06-22_5.json, https://www.landesarchiv-bw.de/plink/?f=1-2615085). The impression is too dark in both front scans to establish a die match with the seal attributed to Ulrich in the 1447 Boxberg exchange (https://www.landesarchiv-bw.de/plink/?f=4-1723839). The 1456 Urbach settlement expressly names Ulrich as Amtmann at Möckmühl, but its online scans show seal strips without the impressions (https://www.landesarchiv-bw.de/plink/?f=1-29686). Two 1460 Mainz fief records name different fathers for contemporaneous Ulrichs: the late Arnold and the late Eberhard (1460_1.json and 1460-11-11.json). The Palatine service identification remains strong, with the councillor's father unresolved.",
   "entries": [
     {
       "source": "StA Wü, MIB 25 fol. 187 [02]",

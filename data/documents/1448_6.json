@@ -1,7 +1,12 @@
 {
-  "researchCount": 1,
+  "researchCount": 2,
   "date": "1448",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
+  "confidence": 0.96,
+  "research": "The Mainz abstract preserves only the beginning of Rulich von Butzbach's acknowledgment. It explicitly calls his ally Ritter Caspar von Rosenbach (Rosembach) and names Archbishop Dietrich as the opposing party. The editor assigns the fragment to 1448 by register position (https://www.ingrossaturbuecher.de/id/source/22045). The Frankfurt feud file of 1447 places Kaspar von Rosenbach and Friedrich von Beldersheim together in a case involving the same archbishop (1447_4.json, https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=10597954). The Raibach arbitration of 1445 and the later Lehenhof record place a contemporary Caspar of that name in the Breuberg tenure network (1445_9.json and 1483_5.json, https://www.landesarchiv-bw.de/plink/?f=7-8386 and https://www.landesarchiv-bw.de/plink/?f=7-8287). The Reinheim service grant supplies another compatible record (1444-03-11_2.json). The direct surname and nearby feud evidence support Rosenbach over a Rosenberg house. The fragment does not identify a seat, seal or relation that would settle Caspar's exact position within the Rosenbach family.\n\nSecond review. The surviving fragment gives a shared opponent with the 1447 Frankfurt feud papers, but those papers name Friedrich von Beldersheim where this fragment names Rulich von Butzbach. This supports a related feud context without proving a single incident. The 1444 Reinheim grant places a Kaspar von Rosenbach in the former Sinold residence (https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=3082204). The local Rosenbach connection to Breuberg can be traced through Philipp Sinolt von Rosenbach's 1455 Reinheim castle fief and his 1472 claim on the Breuberg Rosenbach fief (1455-11-16.json and 1472-11-04.json). That geographic and tenure link supports the Breuberg-area attribution of the 1448 knight, but neither document states his relationship to Philipp or equates him with the Raibach claimant. The Frankfurt representation remains a physical file (https://arcinsys.hessen.de/arcinsys/showRepresentationDetails.action?representationId=15133596).",
   "entries": [
     {
       "source": "StA Wü, MIB 25 fol. 258v [02]",

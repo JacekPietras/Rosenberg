@@ -1,7 +1,12 @@
 {
-  "researchCount": 1,
+  "researchCount": 2,
   "date": "1446-02-22",
-  "label": "to review",
+  "label": [
+    "to review",
+    "Proposed: Uissigheim"
+  ],
+  "confidence": 0.97,
+  "research": "The Mainz abstract names Georg (Jorge) and Eberhard von Rosenberg as sureties for Archbishop Dietrich's rent on Buchen sold to Hans Rüdt von Bödigheim and Margarethe (https://www.ingrossaturbuecher.de/id/source/21941). The same pair acts with Arnold and Ulrich von Rosenberg in the 1439 feud notices (1439-09-04.json, https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=5055734). Georg's Wertheim fief reverse names his purchase of half of Eubigheim from Anselm von Rosenberg in 1443 (1443-05-06.json, https://www.landesarchiv-bw.de/plink/?f=7-198214), and the estate passed at Georg's request to Bernhard von Ehenheim in 1448 (1448-10-29_2.json). A Rosenberg tithe deed also documents dealings with Hans Rüdt von Bödigheim in nearby Sindolsheim (1437-11-21.json). The paired names and the documented local relationships support the Boxberg/Bauland house. The regest gives neither surety an identifying title or seal description. The Mönch family also had Rüdt ties (1460-11-17.json), so that connection alone cannot distinguish the houses.\n\nSecond review. The original 1447 Boxberg exchange calls its issuers Eberhard der Ältere and the brothers Ulrich and Jörg, and Eberhard calls the brothers his Vetter (1447-05-01.json, https://www.landesarchiv-bw.de/plink/?f=4-1723839). The 1436 purchase names Jörg and Ulrich as sons of Arnold and Christine von Handschuhsheim (1436-10-05.json, https://www.landesarchiv-bw.de/plink/?f=4-1723838). The 1451 Hardheim rent charter independently places a Jörg von Rosenberg and Hans von Hardheim together as sureties and identifies them as Wernher von Hardheim's brother-in-law and brother, respectively (1451-02-02.json, https://www.landesarchiv-bw.de/plink/?f=2-928245). The repeated Jörg–Eberhard and Jörg–Hans pairings strengthen the identification of the 1446 sureties with Arnold's son and Eberhard der Ältere of Boxberg. The 1446 abstract gives no filiation or seal impression for direct confirmation.",
   "entries": [
     {
       "source": "StA Wü, MIB 25 fol. 197v [01]",

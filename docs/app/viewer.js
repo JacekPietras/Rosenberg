@@ -40,7 +40,6 @@ function savePreferences() {
     person: state.person,
     record: state.record,
     recordLabels: state.recordLabels,
-    toTranscribe: state.toTranscribe,
     hiddenRecordLabels: state.hiddenRecordLabels,
     sealNames: state.sealNames,
     sealType: state.sealType,
@@ -52,7 +51,7 @@ function savePreferences() {
     darkMode: state.darkMode,
   });
 }
-const state = { manifest: null, active: preferences.active, place: preferences.place, person: preferences.person, record: preferences.record, recordSource: null, navigationRecord: null, navigationRecordSource: null, recordLabels: preferences.recordLabels, toTranscribe: preferences.toTranscribe, hiddenRecordLabels: preferences.hiddenRecordLabels, sealNames: preferences.sealNames, sealType: preferences.sealType, imageRegions: preferences.imageRegions || [], language: preferences.language, showFacts: preferences.showFacts, darkMode: preferences.darkMode, canEditDocuments: false, documents: new Map(), people: [], personRecords: [], places: [], calibrationCities: [], personPattern: null, placePattern: null, snapshot: '', yearHighlightCleanup: null, sealHighlightCleanup: null, sealMarkerCleanup: null, lastRenderedDocumentsYear: null };
+const state = { manifest: null, active: preferences.active, place: preferences.place, person: preferences.person, record: preferences.record, recordSource: null, navigationRecord: null, navigationRecordSource: null, recordLabels: preferences.recordLabels, hiddenRecordLabels: preferences.hiddenRecordLabels, sealNames: preferences.sealNames, sealType: preferences.sealType, imageRegions: preferences.imageRegions || [], language: preferences.language, showFacts: preferences.showFacts, darkMode: preferences.darkMode, canEditDocuments: false, documents: new Map(), people: [], personRecords: [], places: [], calibrationCities: [], personPattern: null, placePattern: null, snapshot: '', yearHighlightCleanup: null, sealHighlightCleanup: null, sealMarkerCleanup: null, lastRenderedDocumentsYear: null };
 state.confidenceThreshold = 90;
 state.familyView = preferences.familyView || 'facts';
 state.familyFocus = preferences.familyFocus || null;
@@ -80,9 +79,7 @@ const DISTINCT_FAMILIES = new Set();
 const MISSING_SOURCE_LABEL = 'missing source';
 const MISSING_URL_LABEL = 'missing url';
 const WITH_IMAGES_LABEL = 'with images';
-const INGROSSATURBUECHER_LABEL = 'ingrossaturbuecher';
-const INGROSSATURBUECHER_URL = /^https?:\/\/(?:www\.)?ingrossaturbuecher\.de(?::\d+)?(?:[/?#]|$)/i;
-const INGROSSATURBUECHER_CITATION = /\b(?:ingrossaturb(?:uch|(?:ue|ü)cher)|MIB\s*\d+)\b/i;
+const TRANSCRIBED_LABEL = 'transcribed';
 let leafletMap = null;
 
 function hasSource(source) {
@@ -98,23 +95,10 @@ function recordHasMissingUrl(path) {
   return (state.documents.get(path)?.entries || []).some((entry) => !hasSource(entry.url));
 }
 
-function recordHasIngrossaturbuecher(path) {
-  return (state.documents.get(path)?.entries || []).some((entry) => {
-    if ([entry.source].flat().some((source) => INGROSSATURBUECHER_CITATION.test(source))) return true;
-    if ([entry.url].flat().some((url) => INGROSSATURBUECHER_URL.test(url?.trim()))) return true;
-    return [entry.img].flat().some((image) => {
-      if (image?.deleted === true) return false;
-      const src = typeof image === 'string' ? image : image?.src;
-      return INGROSSATURBUECHER_URL.test(src?.trim());
-    });
-  });
-}
-
 function clearScreenCaches() {
   state.record = state.navigationRecord;
   state.recordSource = state.navigationRecordSource;
   state.recordLabels = [];
-  state.toTranscribe = false;
   state.hiddenRecordLabels = ['distinct'];
   state.sealNames = [];
   state.sealType = null;
@@ -248,6 +232,10 @@ function recordNeedsTranscription(doc) {
   return doc?.transcribed !== true && doc?.deleted !== true && recordHasImages(doc);
 }
 
+function recordIsTranscribed(path) {
+  return state.documents.get(path)?.transcribed === true;
+}
+
 function recordPathsInSourceScope(paths) {
   return state.recordSource
     ? paths.filter((path) => citationIndex.recordHasSource(path, state.recordSource))
@@ -264,7 +252,7 @@ function visibleRecordPaths(paths) {
   if (filterPaths.some(recordHasMissingSource)) availableLabels.add(MISSING_SOURCE_LABEL);
   if (filterPaths.some(recordHasMissingUrl)) availableLabels.add(MISSING_URL_LABEL);
   if (filterPaths.some((path) => recordHasImages(state.documents.get(path)))) availableLabels.add(WITH_IMAGES_LABEL);
-  if (filterPaths.some(recordHasIngrossaturbuecher)) availableLabels.add(INGROSSATURBUECHER_LABEL);
+  if (filterPaths.some(recordIsTranscribed)) availableLabels.add(TRANSCRIBED_LABEL);
   const selectedBefore = state.recordLabels.length;
   const hiddenBefore = (state.hiddenRecordLabels || []).length;
   state.recordLabels = state.recordLabels.filter((label) => availableLabels.has(label));
@@ -273,26 +261,19 @@ function visibleRecordPaths(paths) {
   if (state.recordLabels.length !== selectedBefore || state.hiddenRecordLabels.length !== hiddenBefore) savePreferences();
   const selected = new Set(state.recordLabels);
   const hidden = new Set(state.hiddenRecordLabels || []);
-  const isToTranscribe = (path) => {
-    const labels = recordLabelForPath(path);
-    return recordNeedsTranscription(state.documents.get(path))
-      && labels.includes('uissigheim')
-      && !labels.includes('to review');
-  };
   return filterPaths.filter((path) => {
-    if (state.toTranscribe && !isToTranscribe(path)) return false;
     if (!meetsConfidenceThreshold(state.documents.get(path), state.recordLabels, state.confidenceThreshold)) return false;
     const labels = recordLabelForPath(path);
     const hasDistinctFamily = labels.some((label) => DISTINCT_FAMILIES.has(label));
     if (labels.some((label) => !DISTINCT_FAMILIES.has(label) && hidden.has(label))) return false;
     if (hasDistinctFamily && hidden.has('distinct')) return false;
     if (hidden.has(WITH_IMAGES_LABEL) && recordHasImages(state.documents.get(path))) return false;
-    if (hidden.has(INGROSSATURBUECHER_LABEL) && recordHasIngrossaturbuecher(path)) return false;
+    if (hidden.has(TRANSCRIBED_LABEL) && recordIsTranscribed(path)) return false;
     return !selected.size || [...selected].every((filter) => {
       if (filter === MISSING_SOURCE_LABEL) return recordHasMissingSource(path);
       if (filter === MISSING_URL_LABEL) return recordHasMissingUrl(path);
       if (filter === WITH_IMAGES_LABEL) return recordHasImages(state.documents.get(path));
-      if (filter === INGROSSATURBUECHER_LABEL) return recordHasIngrossaturbuecher(path);
+      if (filter === TRANSCRIBED_LABEL) return recordIsTranscribed(path);
       if (filter === 'distinct') return hasDistinctFamily;
       return labels.includes(filter);
     });
@@ -380,13 +361,8 @@ function renderYearSidebar(paths, allRecordPaths) {
   if (missingUrlPath) labels.set(MISSING_URL_LABEL, { label: MISSING_URL_LABEL, path: missingUrlPath, count: missingUrlCount });
   const imagePaths = labelPaths.filter((path) => recordHasImages(state.documents.get(path)));
   if (imagePaths.length) labels.set(WITH_IMAGES_LABEL, { label: WITH_IMAGES_LABEL, path: imagePaths[0] });
-  const ingrossaturbuecherPath = labelPaths.find(recordHasIngrossaturbuecher);
-  if (ingrossaturbuecherPath) labels.set(INGROSSATURBUECHER_LABEL, { label: 'MIB', path: ingrossaturbuecherPath });
-  const transcriptionCount = labelPaths.filter((path) => {
-    const labels = recordLabelForPath(path);
-    return recordNeedsTranscription(state.documents.get(path)) && labels.includes('uissigheim') && !labels.includes('to review');
-  }).length;
-  const transcriptionLink = `<a href="#" class="${state.toTranscribe ? 'selected' : ''}" data-sidebar-type="transcribe">to transcribe (${transcriptionCount})</a>`;
+  const transcribedPath = labelPaths.find(recordIsTranscribed);
+  if (transcribedPath) labels.set(TRANSCRIBED_LABEL, { label: TRANSCRIBED_LABEL, path: transcribedPath });
   const labelLinks = [...labels]
     .sort(([leftKey, left], [rightKey, right]) => {
       const leftIsFamily = leftKey === 'distinct';
@@ -408,7 +384,7 @@ function renderYearSidebar(paths, allRecordPaths) {
     .join('');
   const confidenceFilter = hasProposedLabelFilter(state.recordLabels)
     ? `<div class="confidence-filter"><label for="confidence-threshold">Minimum confidence</label><output for="confidence-threshold">${state.confidenceThreshold}%</output><input id="confidence-threshold" type="range" min="0" max="100" step="1" value="${state.confidenceThreshold}" aria-label="Minimum confidence percentage"></div>` : '';
-  return `${yearLinks ? `<aside class="year-sidebar" aria-label="Documents by year"><nav>${yearLinks}</nav></aside>` : ''}<aside class="label-sidebar" aria-label="Document filters"><nav><a href="#statistics" data-document-statistics>Statistics</a>${transcriptionLink}${labelLinks}${confidenceFilter}</nav></aside>`;
+  return `${yearLinks ? `<aside class="year-sidebar" aria-label="Documents by year"><nav>${yearLinks}</nav></aside>` : ''}<aside class="label-sidebar" aria-label="Document filters"><nav><a href="#statistics" data-document-statistics>Statistics</a>${labelLinks}${confidenceFilter}</nav></aside>`;
 }
 
 function setupYearHighlight(paths) {
@@ -436,12 +412,6 @@ function setupYearHighlight(paths) {
 
   links.forEach((link) => link.addEventListener('click', (event) => {
     event.preventDefault();
-    if (link.dataset.sidebarType === 'transcribe') {
-      state.toTranscribe = !state.toTranscribe;
-      savePreferences();
-      renderActive();
-      return;
-    }
     if (link.dataset.sidebarType === 'label') {
       const label = link.dataset.label;
       const wasExcluded = state.hiddenRecordLabels.includes(label);
@@ -474,14 +444,13 @@ function setupYearHighlight(paths) {
     const year = current.element.id.match(/^year-(\d{4})-/)?.[1];
     const currentLabels = new Set(recordLabelForPath(current.path));
     links.forEach((link) => {
-      if (link.dataset.sidebarType === 'transcribe') return;
       const active = link.dataset.sidebarType === 'year'
         ? link.textContent === year
         : currentLabels.has(link.dataset.label)
           || (link.dataset.label === MISSING_SOURCE_LABEL && recordHasMissingSource(current.path))
           || (link.dataset.label === MISSING_URL_LABEL && recordHasMissingUrl(current.path))
           || (link.dataset.label === WITH_IMAGES_LABEL && recordHasImages(state.documents.get(current.path)))
-          || (link.dataset.label === INGROSSATURBUECHER_LABEL && recordHasIngrossaturbuecher(current.path));
+          || (link.dataset.label === TRANSCRIBED_LABEL && recordIsTranscribed(current.path));
       link.classList.toggle('active', active);
       if (active) link.setAttribute('aria-current', 'true');
       else link.removeAttribute('aria-current');

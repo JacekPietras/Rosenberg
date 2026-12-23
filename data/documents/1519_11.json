@@ -1,6 +1,9 @@
 {
+  "researchCount": 1,
   "date": "1519",
-  "label": "to review",
+  "label": ["to review", "Proposed: Uissigheim"],
+  "confidence": 0.95,
+  "research": "The Mainz accounting regest records a receipt from Hanns Thoman von Rosenberg for 60 gulden in service pay in 1522. A 1517 charter gives the same distinctive name with the seat zu Boxberg (1517-06-04_2.json, https://www.landesarchiv-bw.de/plink/?f=2-1436033). The 1523 authorization from Franz von Sickingen names Hanns Thomas von Rosenberg as his representative at Schweinfurt (1523-01-14.json), and the imperial litigation independently connects Hans Thomas and his brother Hans Melchior with Boxberg (https://www.archivinformationssystem.at/detail.aspx?ID=4303968). This supports the Bauland Uissigheim attribution over the other Rosenberg houses. The receipt gives neither a seat nor details of the service, and the separate Sickingen receipt in the same account does not identify who employed Rosenberg.",
   "entries": [
     {
       "source": "StA Wü, MIB 62 fol. 381",

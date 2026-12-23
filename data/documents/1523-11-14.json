@@ -1,6 +1,9 @@
 {
+  "researchCount": 1,
+  "research": "The German archival regest names Contze von Rosenbach zu Waischenfeld as one of two affinal relatives (schweher und schweger) whom the Aufseß brothers ask to co-seal their Trubach settlement with the Swabian League. The explicit Rosenbach surname and Franconian setting favor the Breuberg-origin Rosenbach family, which also had Franconian holdings. The 1510 guardianship case (1510_6.json, https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=5195214) and the 1555 Breuberg fief (1555-12-02.json, https://www.landesarchiv-bw.de/plink/?f=7-235747) attest men named Konrad von Rosenbach, but neither establishes that he is the Waischenfeld co-sealer. The regest gives no description of his seal. The Bauland Rosenbergs are a weaker attribution: a 1558 charter (1558-06-16.json) distinguishes Ernst von Rosenbach from Kunz von Rosenberg of Waldmannshofen.",
+  "confidence": 0.74,
   "date": "1523-11-14",
-  "label": "to review",
+  "label": ["to review", "Proposed: Rosenbach"],
   "entries": [
     {
       "source": "StA Wü, MIB 60 fol. 330",
