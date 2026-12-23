@@ -25,5 +25,38 @@
       "type": "generic",
       "content": "attended the meeting at Bensheim from the evening of 1 December until after breakfast on 4 December with the dean of Mainz and other friends of the archbishop to meet the friends of the dukes of Bavaria."
     }
+  ],
+  "mention": [
+    {
+      "person": "Hans",
+      "personTitle": [
+        "Domdekan zu Mainz"
+      ]
+    },
+    {
+      "person": "Hans von Waldeck"
+    },
+    {
+      "person": "Konrad",
+      "personTitle": [
+        "Burggraf",
+        "genannt Rüd"
+      ]
+    },
+    {
+      "person": "Konrad Rüd",
+      "personTitle": [
+        "Burggraf zu Starkenburg"
+      ]
+    },
+    {
+      "person": "Konrad Schenk von Erbach",
+      "personTitle": [
+        "Ritter"
+      ]
+    },
+    {
+      "place": "mainz"
+    }
   ]
 }

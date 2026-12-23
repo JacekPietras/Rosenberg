@@ -1,7 +1,9 @@
 {
   "date": "1528-02-23",
-  "label": "to review",
+  "label": ["to review", "Proposed: Uissigheim"],
   "researchCount": 1,
+  "research": "In the German regest Gilg Ott names Contz von Rosenberg, Amtmann zu Rosenberg und Röttingen, as a requested co-sealer with Bernhard von Thüngen of Rothenfels. Rothenburg's January 1528 correspondence names the same Contz/Cunz as Amtmann at Röttingen but gives Raigelberg/Reigelberg (Reichelsburg) as the second seat (1528-01-02.json and 1528-01-04.json, https://www.gda.bayern.de/gvl/document/2d45afdf-081a-4c92-8825-ab241b8d596e). The 1523 charter 1523-06-08_2.json documents Hans von Rosenberg at Röttingen and his brother Jörg at Reichelsburg, with Hans's wife Richezza, linking these offices to the Bauland family's documented Schüpf branch. Another Swabian League oath of reconciliation links a Conradt von Rosenberg of the Waldmannshofen family with Bernhard von Thüngen as a co-sealer (https://www.waldmannshofen.de/geschichte_plackerey_cuntz_v_rosenberg.htm). The name, Röttingen office, chronology and co-sealer favor Uissigheim over Schenk or Mönch. The discrepancy in the second seat remains unresolved.",
+  "confidence": 0.97,
   "entries": [
     {
       "source": "StA Wü, MIB 60 fol. 343",
