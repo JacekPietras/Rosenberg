@@ -485,6 +485,26 @@ test('removes editorial delimiters from parenthetical and bracketed given-name e
   }
 });
 
+test('keeps an uncertain supplied given name and omits an uncertain parenthetical given name', () => {
+  const settings = [titles, connectors, particles, projectNames, byNames, places];
+  const source = buildSourcePersonPattern(projectNames, particles, places, titles, connectors, byNames);
+  for (const [phrase, route] of [
+    ['Hans [Dietrich?] Christoph von Rosenberg', 'Hans Dietrich Christoph von Rosenberg'],
+    ['Hans (Johan?) Christoph von Rosenberg', 'Hans Christoph von Rosenberg'],
+  ]) {
+    const text = `A letter from ${phrase}, dated in May.`;
+    const start = text.indexOf(phrase);
+    const scoped = buildDocumentPersonPatterns([text], ...settings);
+    assert.equal(personRouteName(phrase, ...settings), route);
+    for (const [sourcePattern, coordinated] of [[source], [scoped.source, scoped.coordinated]]) {
+      const { singles } = findPersonNameMentions(text, ...settings, sourcePattern, [], coordinated);
+      assert.deepEqual(singles.map(({ text, start, end, route }) => ({ text, start, end, route })), [
+        { text: phrase, start, end: start + phrase.length, route },
+      ]);
+    }
+  }
+});
+
 test('recognizes an office title in context after the person name', () => {
   pattern.lastIndex = 0;
   const sentence = 'which were paid to him by Konrad von Rosenberg, Vizdom zu Amberg, for the damages he suffered on behalf of Duke Ruprecht';

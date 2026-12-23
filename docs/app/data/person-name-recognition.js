@@ -10,6 +10,8 @@ const LETTER_AFTER = '(?![\\p{L}\\p{N}])';
 const LETTER_BEFORE = '(?<![\\p{L}\\p{N}])';
 const ROMAN = '[IVXLCDM]+';
 const WORD = "\\p{L}[\\p{L}'’-]*";
+const UNCERTAIN_NAME_NOTE = '\\(\\s*[^\\s()[\\]?,.;]+\\s*\\?\\s*\\)';
+const uncertainNameNote = new RegExp(UNCERTAIN_NAME_NOTE, 'gu');
 const SAINT_BEFORE = '(?<!(?<![\\p{L}])(?:St|Sankt|Saint|Hl)\\.?\\s)';
 const NON_PLACE_WORDS = ['the', 'a', 'an', 'der', 'die', 'das', 'dem', 'den', 'des', 'ein', 'eine', 'einem',
   'einer', 'he', 'she', 'it', 'they', 'we', 'his', 'her', 'their', 'our', 'its', 'this', 'that', 'these',
@@ -119,11 +121,13 @@ function dictionaryFor(titleText, connectorText, particleText, namesText, byName
 
 function givenNameForms(groups) {
   const forms = groups.flat();
-  const editorial = forms.filter((form) => /^\p{L}+$/u.test(form)).flatMap((form) =>
-    Array.from({ length: form.length - 1 }, (_, index) => [
+  const editorial = forms.filter((form) => /^\p{L}+$/u.test(form)).flatMap((form) => [
+    `[${form}?]`,
+    ...Array.from({ length: form.length - 1 }, (_, index) => [
       `${form.slice(0, index + 1)}(${form.slice(index + 1)})`,
       `${form.slice(0, index + 1)}[${form.slice(index + 1)}]`,
-    ]).flat());
+    ]).flat(),
+  ]);
   return [...forms, ...editorial];
 }
 
@@ -209,11 +213,15 @@ function buildDictionary(titleText, connectorText, particleText, namesText, byNa
 
 // ------------------------------------------------------------ span patterns
 
+function givenNameSequence(given) {
+  return `${given}(?:\\s+${given}|\\s*${UNCERTAIN_NAME_NOTE})*`;
+}
+
 function composeSourceSource(d) {
   const { alt } = d;
   const N = LETTER_AFTER;
   const given = `(?:${alt.given})`;
-  const names = `${given}(?:\\s+${given})*`;
+  const names = givenNameSequence(given);
   const place = `(?:${alt.place})${N}`;
   const placeAny = `(?:${place}|${d.stop}${WORD}${N})`;
   const particle = `(?:${alt.particle})`;
@@ -268,7 +276,7 @@ function composeCoordinatedSource(d) {
   const { alt } = d;
   const N = LETTER_AFTER;
   const given = `(?:${alt.given})`;
-  const givenItem = `${given}(?:\\s+${given})*`;
+  const givenItem = givenNameSequence(given);
   const place = `(?:${alt.place})${N}`;
   const placeAny = `(?:${place}|${d.stop}${WORD}${N})`;
   const nextGiven = `(?!\\s+${given}${N})`;
@@ -306,7 +314,9 @@ export function buildDocumentPersonPatterns(texts, titleText, connectorText, par
 
 function cleanSpan(raw, d) {
   let text = String(raw ?? '')
+    .replace(uncertainNameNote, '')
     .replace(/\s+/gu, ' ')
+    .replace(/\[(\p{L}+)\?\]/gu, '$1')
     .replace(new RegExp(`\\[\\s*((?:${d.alt.particle || never})\\s+[^\\[\\]]+)\\s*\\]`, 'giu'), '$1')
     .replace(/\(\s*(von\.?|v\.|de|an|van|zu)\s*\)/giu, '$1')
     .replace(/(\p{L})\((\p{L}+)\)/gu, '$1$2')

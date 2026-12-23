@@ -56,6 +56,12 @@ An editorial bracket around a particle and listed place is retained in the
 matched text and omitted from the route: `Johann Hartmann [von Rosenbach]`
 is recognized as `Hans Hartmann von Rosenbach`.
 
+Uncertain given-name annotations stay in the matched text. A supplied name in
+square brackets is included in the route (`Hans [Dietrich?] Christoph von
+Rosenberg` → `Hans Dietrich Christoph von Rosenberg`). An uncertain name in
+parentheses is omitted (`Hans (Johan?) Christoph von Rosenberg` → `Hans
+Christoph von Rosenberg`).
+
 For a listed by-name followed by the Rosenberg place, `von Rosenberg` and
 `zu Rosenberg` forms identify the same family name: `Schenk von Rosenberg`
 and `Schenk zu Rosenberg` are equal family-name forms. This equivalence is
