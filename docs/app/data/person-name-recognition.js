@@ -254,11 +254,13 @@ function composeSourceSource(d, byNameVariant = '') {
   const birth = alt.birth
     ? `[\\s,;]+\\(?\\s*(?:${alt.birth})[\\s,;]+(?:(?:${given}|${alt.byName || never})\\s+)?${particle}\\s+${place}\\s*\\)?`
     : never;
+  const withOptionalBrackets = (part) => `(?:\\[(?=[^\\]\\n]*\\])\\s*${part}\\s*\\]|${part})`;
+  const byNameFamily = `(?:von\\s+(?:und|u\\.|and)\\s+zu|${particle})\\s+${place}`;
   const byNameSurname = alt.byName
-    ? `,?\\s+${byName}(?:\\s+(?:\\[\\s*(?=[^\\]\\n]*\\])|)(?:von\\s+(?:und|u\\.|and)\\s+zu|${particle})\\s+${place}(?:\\s*\\])?)?(?:\\s+(?:zu|zum)\\s+${placeAny})?${placeNote}${trailingTitles}(?:${birth})?`
+    ? `,?\\s+${byName}(?:\\s+${withOptionalBrackets(byNameFamily)})?(?:\\s+(?:zu|zum)\\s+${placeAny})?${placeNote}${trailingTitles}(?:${birth})?`
     : never;
   const familyPart = `(?:(?:${particle}|\\(\\s*${particle}\\s*\\))|von\\s+(?:und|u\\.|and)\\s+zu)\\s+${placeClause}`;
-  const familySurname = `[\\s,]+(?:\\[\\s*(?=[^\\]\\n]*\\])|)${familyPart}(?:\\s*\\])?${placeNote}${trailingTitles}${designation}(?:${birth})?`;
+  const familySurname = `[\\s,]+${withOptionalBrackets(familyPart)}${placeNote}${trailingTitles}${designation}(?:${birth})?`;
   const barePlace = `(?<!\\.)(?:,\\s|\\s)${place}${trailingTitles}(?:${birth})?`;
   const surname = `(?:${byNameSurname}|${familySurname}|${birth}|${barePlace})`;
 

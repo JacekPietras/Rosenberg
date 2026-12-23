@@ -133,6 +133,17 @@ test('recognizes a by-name followed by an editorially bracketed particle and pla
   }]);
 });
 
+test('recognizes the full bracketed name Hans Mönch von Rosenberg in an installment entry', () => {
+  const source = 'To the same [Hans Mönch von Rosenberg], 100 gulden as an installment for his damage';
+  const settings = [projectTitles, connectors, particles, projectNames, byNames, places];
+  const { source: sourcePattern, coordinated } = buildDocumentPersonPatterns([source], ...settings);
+  const result = findPersonNameMentions(source, ...settings, sourcePattern, [], coordinated);
+  assert.deepEqual(result.singles.map(({ text, route }) => ({ text, route })), [{
+    text: 'Hans Mönch von Rosenberg',
+    route: 'Hans Mönch von Rosenberg',
+  }]);
+});
+
 test('recognizes the parties in a pledge debt description, including King Sigmund', () => {
   const scenarioNames = projectNames;
   const scenarioTitles = `${titles}\n${projectTitles}`;

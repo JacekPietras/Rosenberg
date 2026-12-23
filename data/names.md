@@ -98,7 +98,7 @@ Leonhard, Lenhard, Lenhart, Leonardus, Leonhardus, Leonhart, Lienhard, Lienhart,
 Leopold, Leupold, Leupolt, Lupold, Lupolt, Luppold, Luppolt
 Lionhart
 Lorenz, Lorentz
-Ludwig, Lotz, Lucz, Ludewig, Ludovicus, Luitz, Lutz, Lutze, Lutzo, Lutzonis, Luz
+Ludwig, Lotz, Lucz, Ludewig, Ludovicus, Luitz, Lutz, Lutze, Lutzo, Lutzonis, Luz, Lodewig
 Manegold
 Mangold, Mangolt
 Marcus, Marx
