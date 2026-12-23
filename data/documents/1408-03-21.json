@@ -1,7 +1,10 @@
 {
+  "researchCount": 1,
   "date": "1408-03-21",
   "place": "Wiesbaden",
-  "label": "to review",
+  "label": ["to review", "Proposed: Mönch"],
+  "confidence": 0.99,
+  "research": "The Mainz full regest explicitly calls the beneficiary Cuntze Münch (Monchin) von Rosenberg (https://www.ingrossaturbuecher.de/id/source/8802). The regest heading names Bischofsstein, while the body describes half of Steinsberg as the immediate pledge and Bischofsstein as a conditional substitute. Hildebrandt’s Steinsberg regests ST65–ST71 identify Cuntze Münch von Rosenberg as Vogt at Steinsberg, including attestations near this date (https://regionalia.blb-karlsruhe.de/files/17078/BLB_Hildebrandt_Regesten_Burg_Steinsberg.pdf#page=11). The explicit family byname and the same castle connection distinguish him from other men called Kunz von Rosenberg.",
   "entries": [
     {
       "source": "StA Wü, MIB 14 fol. 200v [01]",

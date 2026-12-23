@@ -1,6 +1,9 @@
 {
+  "researchCount": 1,
   "date": "1416",
-  "label": "to review",
+  "label": ["to review", "Proposed: Mönch"],
+  "confidence": 0.99,
+  "research": "The Mainz administration's receipt register begins in 1416, but the relevant item on fol. 162v is from 1465. It explicitly names Johann Münch (Muntz) von Rosenberg among the Mainz cathedral canons in a receipt for 250 gulden at Lahnstein. The Mainz register entry in 1455-03-16.json also names Johannes Münch (Monich) von Rosenberg as a Mainz canon and records his appointment as the city's Kämmerer. The canon's memorial and funeral shield in 1487-05-16.json confirm his full name and Mainz and Worms canonries, and the memorial records the Mönch von Rosenberg arms (https://digi.hadw-bw.de/view/di002/0201). The branch name and matching office establish Mönch. The entries for Ewalt Münch and Gottfried Mönch omit the territorial surname, so their identities remain open. The receipt of Cardinal de Ursini supplies no Rosenberg designation or evidence for the Austrian Orsini-Rosenberg house.",
   "entries": [
     {
       "source": "StA Wü, MIB 62 fol. 162",

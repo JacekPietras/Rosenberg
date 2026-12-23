@@ -1,7 +1,10 @@
 {
+  "researchCount": 1,
   "date": "1396-06-16",
   "place": "Solme [Neckarsulm]",
-  "label": "to review",
+  "label": ["to review", "Proposed: Uissigheim"],
+  "confidence": 0.94,
+  "research": "The Mainz regest names Arnold von Rosenberg, Vogt zu Ballenburg, among the sureties for the 900-gulden loan from Hans von Eicholzheim and Agnese Gebsetdel. Its catalog identifies Rosenberg in Baden and Ballenberg in Ravenstein (https://www.ingrossaturbuecher.de/id/source/3995). Arnold's 1394 reversal to the same archbishop independently records his office at Ballenberg (1394-11-15.json, https://www.landesarchiv-bw.de/plink/?f=4-1720646), and the same day's separate 400-gulden debt calls him Amtmann there (1396-06-16_2.json). The specific office, local sureties and Mainz service support the Bauland house. The Mönch family also served Mainz in this period, but the regest gives Arnold no Mönch byname or other Mönch-specific tie. Arnold's place within the Bauland pedigree remains open.",
   "entries": [
     {
       "source": "StA Wü, MIB 12 fol. 295v [04]",
