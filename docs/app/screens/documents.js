@@ -1,8 +1,13 @@
-import { personHasFamilyName, personRouteName } from '../data/person-name-recognition.js?v=32';
+import { personHasFamilyName, personRouteName, personRouteNameWithAlternateGivenNames } from '../data/person-name-recognition.js?v=33';
 import { factDate } from '../rendering/facts.js?v=11';
 import { dateSortValue } from '../rendering/dates.js';
 import { renderFactsView } from '../components/facts_view.js?v=13';
 import { confidencePercentage } from './document-confidence.js';
+
+const propositionGivenNameAlternates = new Map([
+  ['kunz', 'Konrad'],
+  ['konrad', 'Kunz'],
+]);
 
 export function createDocumentRenderer({
   state,
@@ -24,6 +29,8 @@ export function createDocumentRenderer({
 }) {
   let indexedPlaces;
   let placeKeys = new Map();
+  const mentionKey = (name) => state.searchNameKey ? state.searchNameKey(name) : name.toLocaleLowerCase();
+
   function personMentions(doc) {
     const found = new Map();
     const peopleById = new Map((state.people || []).filter((person) => person.id).map((person) => [person.id, person.name]));
@@ -37,7 +44,7 @@ export function createDocumentRenderer({
     }
     const add = (routeName, titles = []) => {
       if (!state.searchIncludeGivenNames && !personHasFamilyName(routeName, state.personNameTitlesText, state.nameConnectorsText, state.nobiliaryParticlesText, state.personNamesText, state.byNamesText, state.places)) return;
-      const key = state.searchNameKey ? state.searchNameKey(routeName) : routeName.toLocaleLowerCase();
+      const key = mentionKey(routeName);
       if (!key) return;
       if (!found.has(key)) found.set(key, { name: routeName, places: new Set() });
       for (const title of Array.isArray(titles) ? titles : []) {
@@ -113,7 +120,16 @@ export function createDocumentRenderer({
 
   async function reviewNameLabelData(doc, path) {
     const index = await documentMentionIndex();
-    const people = index.get(path) || personMentions(doc);
+    const mentions = index.get(path) || personMentions(doc);
+    const people = new Map(mentions);
+    // Keep source documents and date ranges separate for each suggested name.
+    for (const { name, places } of mentions.values()) {
+      const alternate = personRouteNameWithAlternateGivenNames(name, propositionGivenNameAlternates,
+        state.personNameTitlesText, state.nameConnectorsText, state.nobiliaryParticlesText, state.personNamesText, state.byNamesText, state.places);
+      if (!alternate) continue;
+      const key = mentionKey(alternate);
+      if (!people.has(key) && documentsByMention.has(key)) people.set(key, { name: alternate, places });
+    }
     const documentYears = documentYearBounds(doc.date);
     if (!people.size) return [];
     const labelsByName = new Map([...people.keys()].map((key) => [key, new Map()]));
@@ -182,7 +198,7 @@ export function createDocumentRenderer({
 
   async function propositionDocuments(path, name, label, years) {
     await documentMentionIndex();
-    const key = state.searchNameKey ? state.searchNameKey(name) : name.toLocaleLowerCase();
+    const key = mentionKey(name);
     const bounds = years ? years.split('-').map(Number) : null;
     if (bounds?.length === 1) bounds.push(bounds[0]);
     return (documentsByMention.get(key) || []).filter(({ path: otherPath, doc }) => {

@@ -271,6 +271,41 @@ test('review label propositions merge nearby date ranges but keep distant period
   assert.deepEqual(rows[0].labels.map(({ years }) => years), ['1150', '1200-1205', '1662']);
 });
 
+test('review label propositions suggest Kunz and Konrad in both directions with separate source links', async () => {
+  const kunz = 'Kunz Arnold von Rosenberg';
+  const konrad = 'Konrad Arnold von Rosenberg';
+  const kunzPath = 'data/documents/kunz.json';
+  const konradPath = 'data/documents/konrad.json';
+  const kunzSource = 'data/documents/kunz-source.json';
+  const konradSource = 'data/documents/konrad-source.json';
+  const documents = new Map([
+    [kunzPath, { date: '1450', label: 'to review', mention: [{ person: 'kunz-id' }] }],
+    [konradPath, { date: '1450', label: 'to review', facts: [{ person: konrad }] }],
+    [kunzSource, { date: '1450', label: 'Boxberg', entries: [{ mention: [{ person: kunz }] }] }],
+    [konradSource, { date: '1450', label: 'Boxberg', guesses: [{ of: 'Conrad Arnold von Rosenberg' }] }],
+    ['data/documents/distant.json', { date: '1501', label: 'Distant', mention: [{ person: konrad }] }],
+    ['data/documents/other-family.json', { date: '1450', label: 'Other family', mention: [{ person: 'Konrad Arnold von Lauda' }] }],
+  ]);
+  const state = {
+    documents, people: [{ id: 'kunz-id', name: kunz }],
+    personNamesText: '# Men\nKunz\nKonrad, Conrad\nArnold',
+  };
+  const renderer = createDocumentRenderer({ state, escapeHtml });
+  for (const [path, name, alternate, source] of [
+    [kunzPath, kunz, konrad, konradSource],
+    [konradPath, konrad, kunz, kunzSource],
+  ]) {
+    const doc = documents.get(path);
+    const rows = await renderer.reviewNameLabelData(doc, path);
+    assert.deepEqual(rows.map((row) => row.name), [name, alternate]);
+    assert.deepEqual(rows.map((row) => row.labels.map(({ label, years }) => [label, years])),
+      [[['Boxberg', '1450']], [['Boxberg', '1450']]]);
+    const html = await renderer.reviewNameLabels(doc, path);
+    assert.ok(html.includes(`data-proposition-name="${alternate}" data-proposition-label="Boxberg" data-proposition-years="1450"`));
+    assert.deepEqual(await renderer.propositionDocuments(path, alternate, 'Boxberg', '1450'), [{ path: source }]);
+  }
+});
+
 test('review label proposition chips use the title-free canonical person route', async () => {
   const [names, particles, titles, connectors, byNames] = await Promise.all([
     readFile(new URL('../data/names.md', import.meta.url), 'utf8'),

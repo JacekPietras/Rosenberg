@@ -6,7 +6,7 @@ import { formatDate, dateSortValue } from './rendering/dates.js';
 import { renderPeopleTree, setupPeopleTreeZoom } from './screens/tree.js?v=127';
 import { renderActiveScreen } from './screens/router-view.js?v=35';
 import { documentAtMarker } from './components/document-navigation.js';
-import { createDocumentRenderer } from './screens/documents.js?v=54';
+import { createDocumentRenderer } from './screens/documents.js?v=55';
 import { hasProposedLabelFilter, meetsConfidenceThreshold } from './screens/document-confidence.js';
 import { setupDocumentTextEditor } from './components/document-text-editor.js?v=2';
 import { setupRecordLabelSelector } from './screens/record-label-selector.js?v=23';

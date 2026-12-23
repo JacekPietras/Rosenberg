@@ -750,6 +750,14 @@ export function personRouteName(name, titleText = '', connectorText = '', partic
   return analyze(name, dictionaryFor(titleText, connectorText, particleText, namesText, byNamesText, places)).route;
 }
 
+export function personRouteNameWithAlternateGivenNames(name, alternates, titleText = '', connectorText = '', particleText = '', namesText = '', byNamesText = '', places = []) {
+  const dictionary = dictionaryFor(titleText, connectorText, particleText, namesText, byNamesText, places);
+  const parsed = scan(cleanSpan(name, dictionary), dictionary);
+  if (!parsed.given.some((given) => alternates.has(lower(given)))) return '';
+  parsed.given = parsed.given.map((given) => alternates.get(lower(given)) ?? given);
+  return resolve(parsed, dictionary).route;
+}
+
 export function personHasFamilyName(name, titleText = '', connectorText = '', particleText = '', namesText = '', byNamesText = '', places = []) {
   const dictionary = dictionaryFor(titleText, connectorText, particleText, namesText, byNamesText, places);
   const parsed = scan(cleanSpan(name, dictionary), dictionary);
