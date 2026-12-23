@@ -1,9 +1,7 @@
 {
   "date": "1401-09-18",
   "label": "Mönch",
-  "confidence": 0.99,
   "research": "The Mainz full regest explicitly names the brothers Cuntze and Ruprecht Münch von Rosenberg as holders of the Herbolzheim pledge alongside Hans von Hirschhorn, with Cuntze announcing his seal for both brothers (https://www.ingrossaturbuecher.de/id/source/5878). The Bavarian state archive regest in 1408-05-02.json independently identifies the same three prior holders, the same castle and village, and the same 3,000-gulden sum (https://www.gda.bayern.de/gvl/document/affed90f-0c61-45d1-bb22-4374fa864e44). The explicit Münch byname and matching pledge distinguish these brothers from the Bauland Uissigheim and Würzburg Schenk houses.",
-  "researchCount": 1,
   "entries": [
     {
       "source": "StA Wü, MIB 13 fol. 254 [01]",
@@ -36,9 +34,6 @@
     },
     {
       "place": "heilbronn"
-    },
-    {
-      "person": "Kunz Mönch"
     },
     {
       "person": "Kunz Mönch von Rosenberg"
