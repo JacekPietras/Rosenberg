@@ -20,10 +20,20 @@
       ]
     }
   ],
-  "need_fact_review": true,
+  "facts": [
+    {
+      "person": "Albrecht von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "generic",
+      "content": "acknowledged holding fiefs from Elector Ludwig V of the Palatinate."
+    }
+  ],
   "mention": [
     {
       "person": "Albrecht von Rosenberg"
     }
-  ]
+  ],
+  "need_fact_review": false
 }

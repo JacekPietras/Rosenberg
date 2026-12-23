@@ -23,10 +23,17 @@
       ]
     }
   ],
-  "need_fact_review": true,
+  "facts": [
+    {
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "acknowledged holding fiefs from Elector Ludwig V of the Palatinate."
+    }
+  ],
   "mention": [
     {
       "person": "Georg von Rosenberg"
     }
-  ]
+  ],
+  "need_fact_review": false
 }

@@ -17,10 +17,17 @@
       ]
     }
   ],
-  "need_fact_review": true,
+  "facts": [
+    {
+      "person": "Philipp von Uissigheim",
+      "type": "generic",
+      "content": "acknowledged holding fiefs from Elector Ludwig V of the Palatinate."
+    }
+  ],
   "mention": [
     {
       "person": "Philipp von Uissigheim"
     }
-  ]
+  ],
+  "need_fact_review": false
 }
