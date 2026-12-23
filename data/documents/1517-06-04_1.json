@@ -19,8 +19,8 @@
     {
       "person": "Hans Thomas von Rosenberg",
       "personTitle": [
-        "zu Boxberg",
-        "Ritter"
+        "Ritter",
+        "zu Boxberg"
       ],
       "type": "estate",
       "placeIds": [
@@ -32,7 +32,6 @@
       "description": "Sold the bailiwick and lower court jurisdiction at Üttingshof to Grand Master Dietrich von Cleen."
     }
   ],
-  "need_fact_review": false,
   "mention": [
     {
       "place": "uettingshof"
