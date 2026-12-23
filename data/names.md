@@ -145,6 +145,7 @@ Valentin
 Veit
 Viktor
 Walter, Gualterius, Gualterus, Walterus, Walthar, Walther, Waltherus, Wolter, Wolterus, Wolther, Wouter
+Waltmann, Walman, Walmann, Walmannus
 Weigrecht
 Wenceslaus, Venceslaus, Václav, Waczlaw, Watzlaus, Wenzel, Wenzeslaus, Wenzezlaus
 Werenher
