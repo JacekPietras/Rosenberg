@@ -22,5 +22,22 @@
       "type": "generic",
       "content": "was ordered by Karl IV to protect Seligenporten Abbey."
     }
+  ],
+  "mention": [
+    {
+      "place": "amberg"
+    },
+    {
+      "place": "nuremberg"
+    },
+    {
+      "place": "rosenberg-town"
+    },
+    {
+      "person": "vitztum_zu_Heidelberg",
+      "personTitle": [
+        "Vizedom zu Amberg"
+      ]
+    }
   ]
 }
