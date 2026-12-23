@@ -169,7 +169,7 @@ Agatha
 Agnes, Agnese
 Amalie, Amalia
 Anastasia
-Anna, Anne, Ennel, Ennelin, Annen
+Anna, Anne, Annen, Ennel, Ennelin
 Attalia, Artila, Atala, Athala, Attala
 Barbara
 Berta, Berchta, Berchte, Bertha, Perch, Perchta
