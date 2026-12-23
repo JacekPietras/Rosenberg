@@ -1,9 +1,12 @@
 {
-  "researchCount": 1,
   "date": "1441-04-24",
-  "label": ["to review", "Proposed: Uissigheim"],
+  "label": [
+    "to review",
+    "Proposed: Uissigheim"
+  ],
   "confidence": 0.96,
   "research": "The Mainz regest calls the recipient Ritter Anshelm von Rosenberg and records 50 gulden for service to Archbishop Dietrich, paid by chamber clerk Paul Heinsberg. A Franconian debt instrument from February of the same year calls him Ritter Anßhelm von Rosenberg, names his wife Els von Seinsheim, and lists Thomas von Rosenberg and Kunz von Rosenberg zu Boxberg among the sureties (1441-02-26.json, https://www.gda.bayern.de/gvl/document/929207fc-22b3-4cf6-803e-8a30305b1c67). The Prosselsheim pledge in 1429_1.json and the later Würzburg record naming him as a knight tie the distinctive name to a documented line of the Bauland house (https://www.historisches-unterfranken.uni-wuerzburg.de/fries/fries-results.php?eintrag=1748 and https://www.historisches-unterfranken.uni-wuerzburg.de/fries/fries-results.php?eintrag=5719). The separate Wertheim receipt in 1441_3.json concerns a different payment. The matching uncommon name, rank and date, plus the Boxberg association in the debt instrument, strongly favor Uissigheim. The April regest announces his seal without describing it or naming his family or seat, and gives no specific evidence for Mönch or Schenk.",
+  "researchCount": 1,
   "entries": [
     {
       "source": "StA Wü, MIB 24 fol. 130 [02]",

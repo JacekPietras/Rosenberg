@@ -1,9 +1,12 @@
 {
-  "researchCount": 1,
   "date": "1405-09-27",
-  "label": ["to review", "Proposed: Uissigheim"],
+  "label": [
+    "to review",
+    "Proposed: Uissigheim"
+  ],
   "confidence": 0.98,
   "research": "The Mainz head regest names Engelhard and his son Eberhard as sellers of the Greffingen rent, and Arnold von Rosenberg der Junge as purchaser. Its subject index assigns the transaction to Rosenberg [Baden]: Herren von (https://www.ingrossaturbuecher.de/id/source/7263). The same father-son pair is documented in 1389-01-19_4.json alongside Engelhard’s Mainz fiefs at Boxberg, Tauberbischofsheim and Dürn in 1389-01-19_3.json, and in the Schweinberg sale in 1403-02-22.json (https://www.landesarchiv-bw.de/plink/?f=7-166301). The younger Arnold is independently attested at Schweigern and at Boxberg in 1404-03-24.json and 1406-09-04.json. These links support the Bauland house over Mönch and Schenk. The identification of the Greffingen farm with any other holding is open, and the buyer’s kinship to the sellers is unspecified.",
+  "researchCount": 1,
   "entries": [
     {
       "source": "StA Wü, MIB 14 fol. 126 [01]",

@@ -1,10 +1,13 @@
 {
-  "researchCount": 1,
   "date": "1519-08-07",
   "place": "Aschaffenburg - Stadt [2]",
-  "label": ["to review", "Proposed: Uissigheim"],
+  "label": [
+    "to review",
+    "Proposed: Uissigheim"
+  ],
   "confidence": 0.98,
   "research": "The Mainz regest names Barbara, née von Rosenberg, as Hans Georg von Aschhausen’s wife and beneficiary of a lifelong widow’s provision from Mainz fiefs near Krautheim. The 1533 settlement (1533-01-30.json, https://www.landesarchiv-bw.de/plink/?f=2-528563) cites their 1515 marriage agreement, names her second husband Hans von Ehrenberg, and records Lorenz von Rosenberg as a guardian of her children. Biedermann (bidermann_1751.json, entry 25) identifies Barbara by both husbands as the daughter of Hieronymus von Rosenberg zu Uttenhofen, a member of the Bauland house (1507-11-13.json and ai_2026.json). Biedermann’s dates for the first husband’s death and second marriage conflict with the contemporary 1531 and 1533 records. The match of both spouses and the documented family connections support the Uissigheim attribution.",
+  "researchCount": 1,
   "entries": [
     {
       "source": "StA Wü, MIB 52 fol. 330",

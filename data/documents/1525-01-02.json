@@ -1,7 +1,9 @@
 {
-  "researchCount": 1,
   "date": "1525-01-02",
-  "label": "to review",
+  "label": ["to review", "Proposed: Uissigheim"],
+  "researchCount": 1,
+  "research": "The German archival regest identifies Hans as the son of the late Michel von Rosenberg and husband of Ritz née von Adelsheim. Archbishop Albrecht authorizes the provision of her 1,400-gulden Wittum from the Mainz fiefs in Oberschüpf and Unterschüpf. The two Schüpf holdings are characteristic of the Bauland Rosenbergs: LEO-BW traces the Rosenberg lordship in Oberschüpf (https://www.leo-bw.de/de/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/3684/Obersch%C3%BCpf), and Bauer 1872 discusses the family's Schüpf lordship and relations with Mainz. 1508-11-15.json independently attests a son of a late Michael von Rosenberg holding fiefs at Lauda and Oberlauda, without establishing how that son and Hans were related. Ritz's Adelsheim surname alone could also fit the Mönch family's Bauland setting, but the paired Mainz fiefs support Uissigheim.",
+  "confidence": 0.99,
   "entries": [
     {
       "source": "StA Wü, MIB 53 fol. 040 [02]",

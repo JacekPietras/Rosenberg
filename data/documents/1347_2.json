@@ -1,5 +1,4 @@
 {
-  "researchCount": 1,
   "date": "1347-1350",
   "label": [
     "to review",
@@ -7,12 +6,24 @@
   ],
   "confidence": 0.82,
   "research": "The German regest names only der von Rosenberg among those present at Gerlach Sledorn’s accounting, alongside the Burggraf of Starkenburg, a von Riedern and Ebirhard von Heusenstamm, Vogt zu Dieburg. LAGIS confirms those designations (https://www.lagis-hessen.de/de/subjects/idrec/sn/lgr/id/10778). The first name Eberhard supplied by the English rendering in the parallel 1347_1.json is absent from both German regests. The Mainz financial setting and the Starkenburg and Riedern connections favor the Bauland Uissigheim family: in 1346 Ritter Eberhard, Vogt zu Dürn, was appointed a financial guardian of Mainz, with Burggraf Konrad Rüdt of Starkenburg named as a substitute (1346-09-14_2.json). Eberhard had previously served Mainz alongside Johan von Riedern (1333-07-30.json). This supports the family proposal, while the forename and precise identity of the Rosenberg attendee remain uncertain. The regest supplies no distinctive Schenk, Mönch or other family connection.",
+  "researchCount": 1,
   "entries": [
     {
       "source": "Otto, RggEbMz Nr. 6085",
       "url": "https://www.ingrossaturbuecher.de/id/source/12811",
       "german": "Gerlach Sledorn bittet den Erzbischof um Ersatz seines Schadens.\n\nGerlach Sledorn bittet Eb. [...] um Ersatz s. Schadens: Er verlor 1 Pferd in der Leistung, daz er für 20 Mk. \"gelden muosste\", u. \"muºsste zu aczunge\" 24 Mk. geben, die ihn Vitztum Wernher v. Rockenberg (-berch)[a] zahlen (abelegen) ließ. Dafür ließ G. 100 Pfd. \"varen\", die er im Gefängnis zu Romrode (Romeraden) in Hessen \"verdan\" hatte. Bei der Abrechnung waren der Burggr. v. Starkenburg (-berch); der v. Riedern (Ryederen); H. Ebirhard v. Heusenstamm (Husenstam), Vogt zu Dieburg (Dyppurg)[b] u. der v. Rosenberg (-berc). Außerdem bittet G. ihm die 2 Pferde zu ersetzen, die ihm die v. Orb (Urba) genommen, deren Ersatz d. Erzbischof schon einmal befohlen hat.\n\nFußnotenapparat: [a] Wernher v. R. erscheint weder 1345 noch 1347 [Reg. 5288, 5581] als Vitztum.\n\n[b] S. Korrespondenzbl. XXXII (1884) z. 11. Sept. 1340; zum 3. März 1350 [Reg. 5826] wird Graslake v. Kronberg als Vogt von D. genannt.",
       "english": "Gerlach Sledorn asks the archbishop to compensate him for his loss.\n\nGerlach Sledorn asks the Archbishop [...] to compensate him for his loss: He lost one horse in the service for which he had to pay 20 marks, and had to give 24 marks for provisions, which Vitztum Wernher von Rockenberg made him pay. In return, Gerlach let 100 pounds go, which he had earned while imprisoned at Romrode in Hesse. Those present at the accounting were the Burggraf von Starkenburg; the man von Riedern; H. Ebirhard von Heusenstamm, Vogt zu Dieburg; and the man von Rosenberg. Gerlach also asks that he be compensated for the two horses taken from him by the men von Orb, compensation for which the archbishop had already ordered once.\n\nFootnotes: Wernher von Rockenberg appears neither in 1345 nor in 1347 as Vitztum. See Korrespondenzblatt XXXII (1884), for 11 September 1340; on 3 March 1350 Graslake von Kronberg is named as Vogt von Dieburg."
+    }
+  ],
+  "mention": [
+    {
+      "place": "cronberg"
+    },
+    {
+      "place": "riedern"
+    },
+    {
+      "place": "rosenberg-town"
     }
   ]
 }

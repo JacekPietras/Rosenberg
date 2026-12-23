@@ -1,15 +1,18 @@
 {
-  "researchCount": 2,
   "date": "1445-04-28",
-  "label": ["to review", "Proposed: Rosenbach"],
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
   "confidence": 0.98,
   "research": "The Mainz regest describes Leonhart von Rosenbach's revers and gives the surname form Rosembach. Its source note points directly to fol. 130 [02], 1445-04-28_2.json, where Archbishop Dietrich calls Leonhart a knight and agrees to pay him 130 gulden. The documents are reciprocal records of one transaction. The later Mainz settlement in 1445-08-31_2.json identifies a Leonhard von Rosenbach as former Amtmann at Neufels, a match for the official in 1435-10-03.json. The study of the Swabian towns also identifies Lienhard von Rosenbach in that specific Mainz office at Neufels (https://d-nb.info/1352319721/34#page=3). The explicit surname on both April records and the contemporary Mainz service context strongly support Rosenbach over a Rosenberg house. The revers gives no family or property detail to establish the exact branch or independently link Leonhart to the later Breuberg fief holder.\n\nSecond review. The express reference to fol. 130 [02] joins this acknowledgment to the settlement in 1445-04-28_2.json. The Mainz person index links that settlement to the August act naming Leonhart as former Amtmann at Neufels (https://www.ingrossaturbuecher.de/id/source/21774). The Wimpfen documents identify Linhart as Anna's brother and Cuntz as her father (1421-07-25.json and 1408-12-03_2.json). The 1446 Mosbach sale corroborates the sibling link and names Leonhard's daughter Else (https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/22019/file/BLB_Badische_Heimat_1994_3.pdf#page=106). A contemporary Cuntz holds Hof Rosenbach and a three-pound Breuberg castle fief in 1409-01-09.json, and a Lenhard receives three pounds for his Breuberg fief in 1465_3.json and 1466_2.json. This supports a probable Breuberg connection, subject to the unresolved identities of the two fief recipients and comparison with their surviving seals.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "StA Wü, MIB 25 fol. 130v [01]",
       "url": "https://www.ingrossaturbuecher.de/id/source/21747",
       "german": "Revers des Leonhart von Rosenbach (Rosembach) zum Übereinkommen mit Erzbischof Dietrich vom gleichen Tag.\n\n- ... geben ... Mitwoch nach dem Sontage Cantate ... [14]45.\n\nQuellenkommentar: Vgl. MIB 25 fol. 130 [02]",
-      "english": "Acknowledgment by Leonhart von Rosenbach of the agreement with Archbishop Dietrich made on the same day.\n\nGiven on the Wednesday after Cantate Sunday, 1445.\n\nSource note: Compare MIB 25, fol. 130."
+      "english": "Acknowledgment by Leonhard von Rosenbach of the agreement with Archbishop Dietrich made on the same day.\n\nGiven on the Wednesday after Cantate Sunday, 1445.\n\nSource note: Compare MIB 25, fol. 130."
     }
   ]
 }

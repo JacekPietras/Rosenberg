@@ -1,10 +1,13 @@
 {
-  "researchCount": 2,
   "date": "1440-02-22",
   "place": "Aschaffenburg",
-  "label": ["to review", "Proposed: Uissigheim"],
+  "label": [
+    "to review",
+    "Proposed: Uissigheim"
+  ],
   "confidence": 0.96,
   "research": "The Mainz regest requires Hans von Hardheim and Else Erbelin, as pledgees of Walldürn, to pay out the four-pound Burglehen it names for Contze von Rosenberg. Ulrich's feudal acknowledgment to the same archbishop in 1435-09-18.json records four pounds on the Walldürn cellarage formerly held by his brother Kunz and assigned to Ulrich in their partition (https://www.gda.bayern.de/gvl/archive.jsf?id=Vz++++++d8314969-3c94-4497-a5ae-b35959d05785). The identical sum, seat, lord and former holder strongly link the right to the Bauland house, which also held Walldürn fief property in 1406-07-17_1.json. The regests leave open why the 1440 text still names Kunz after the 1435 partition. That discrepancy limits individual identification, while the specific fief evidence strongly favors Uissigheim over Mönch or Schenk.\n\nSecond review. The printed inventory of the Historischer Verein, no. 211, independently confirms the reading of the 1435 charter: Ulrich received the four pounds on the Walldürn cellarage in his partition with his brother Kunz, and Mainz reserved the right to redeem the charge (https://upload.wikimedia.org/wikipedia/commons/0/0d/Die_Sammlungen_des_historischen_Vereins_f%C3%BCr_Unterfranken_und_Aschaffenburg_zu_W%C3%BCrzburg_%28microform%29_%28IA_diesammlungendes00hist%29.pdf#page=186). This is another description of the same charter. The 1440 regest names Kunz alongside Konrad von Hardheim and gives four pounds for his fief, without reporting the 40-pound redemption or a later transfer. Kunz, son of Eberhard and brother of Ulrich, is the leading identification because he is the documented former holder of the matching charge. The regests leave the holder in 1440 and any intervening transfer unresolved. The Mainz person index groups Kunz entries from 1380 into the sixteenth century, so its shared index identifier supplies no individual identification.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "StA Wü, MIB 24 fol. 050v [01]",

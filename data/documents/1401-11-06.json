@@ -1,9 +1,12 @@
 {
-  "researchCount": 1,
   "date": "1401-11-06",
-  "label": ["to review", "Proposed: Uissigheim"],
+  "label": [
+    "to review",
+    "Proposed: Uissigheim"
+  ],
   "confidence": 0.96,
   "research": "The Mainz full regest calls Arnold von Rosenberg der Alte a surety for Archbishop Johan in the Tauberbischofsheim debt and appointment (https://www.ingrossaturbuecher.de/id/source/5978). The same archbishop names Arnold der Alte and fellow surety Gotze von Aschhausen in 1401-04-24.json, where Arnold is described as a citizen of Adelsheim (https://www.ingrossaturbuecher.de/id/source/5417). The 1398-12-19.json regest anchors the elder Arnold in the Bauland house through his Mainz fiefs at Schüpf and Uiffingen, and Regesta Imperii names an elder Arnold as Ruprecht’s Amtmann at Lauda (1403-01-03.json). The repeated name and age designation, shared surety and fief evidence favor Uissigheim over Mönch, whose holdings also reached Adelsheim. Eberhard von Grumbach’s designation zu Uissigheim identifies his seat and supplies no kinship link.",
+  "researchCount": 1,
   "entries": [
     {
       "source": "StA Wü, MIB 13 fol. 240 [01]",

@@ -1,10 +1,13 @@
 {
-  "researchCount": 1,
   "date": "1395-04-22",
   "place": "Mergentheim",
-  "label": ["to review", "Proposed: Uissigheim"],
+  "label": [
+    "to review",
+    "Proposed: Uissigheim"
+  ],
   "confidence": 0.92,
   "research": "The Mainz regest names Eberhard von Rosenberg der Jüngere as the recipient of 50 gulden for service to Archbishop Konrad, at Mergentheim (https://www.ingrossaturbuecher.de/id/source/3907). The same archbishop named Eberhard von Rosenberg den jungen as his trusted surety in 1393-06-29.json (https://www.ingrossaturbuecher.de/id/source/3693). The register of Konrad's household in 1391_5.json, no. 79, lists Eberhard as the son of a same-named Eberhard (https://www.ingrossaturbuecher.de/id/source/4024). The January 1395 Palatine grant in 1395-01-27.json names Eberhard and his brother Arnold, sons of Eberhard, and gives their mother Else von Erligheim dower on a quarter of Boxberg (https://www.regesta-imperii.de/id/ee2b5a0e-6f2d-460e-9617-04418037bd16). This supports the Bauland family attribution and makes that Boxberg Eberhard a plausible match. The Mainz person index groups several bearers (https://www.ingrossaturbuecher.de/id/person/1269), and the payment entry itself gives no father or seat. The distinct Eberhard Schenk in the 1393 regest is styled Herr zu Erbach.",
+  "researchCount": 1,
   "entries": [
     {
       "source": "StA Wü, MIB 12 fol. 278 [02]",

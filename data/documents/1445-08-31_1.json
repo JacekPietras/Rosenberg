@@ -1,5 +1,4 @@
 {
-  "researchCount": 2,
   "date": "1445-08-31",
   "label": [
     "to review",
@@ -7,6 +6,7 @@
   ],
   "confidence": 0.97,
   "research": "This is a Mainz register abstract. It calls Leonhard Rosemberg and indexes him as Rosenberg (https://www.ingrossaturbuecher.de/id/source/21842). The April settlement in 1445-04-28_2.json calls him Ritter Leonhart von Rosenbach and gives the same archbishop, comprehensive settlement, 130-gulden total, 65 gulden already paid and 65 due at St Bartholomew (https://www.ingrossaturbuecher.de/id/source/21746). Its revers explicitly references that settlement and spells the name Rosembach (1445-04-28_3.json, https://www.ingrossaturbuecher.de/id/source/21747). The August receipt confirms payment of the precise balance on the agreed terms. The matching transaction strongly identifies the payee as Rosenbach despite the surname and index discrepancy. A same-day notice identifies the former Amtmann at Neufels as Leonhard von Rosenbach (1445-08-31_2.json). His precise place in the Breuberg lineage remains provisional.\n\nSecond review. The register gives the receipt and April settlement separate Rosenberg and Rosenbach person headings, so the index is not independent confirmation of the match. The exact installment terms and the April Rosembach revers remain stronger evidence. For the likely Breuberg connection and the limits of the three-pound fief comparison, see the second review of the same day's Neufels notice in 1445-08-31_2.json.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "StA Wü, MIB 25 fol. 163 [021]",

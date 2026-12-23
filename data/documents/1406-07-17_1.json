@@ -1,9 +1,12 @@
 {
-  "researchCount": 1,
   "date": "1406-07-17",
-  "label": ["to review", "Proposed: Uissigheim"],
+  "label": [
+    "to review",
+    "Proposed: Uissigheim"
+  ],
   "confidence": 0.99,
   "research": "The Mainz regest records Johann’s consent for Eberhard von Rosenberg to settle a revocable dower on his wife Anne Bebinberg from fief property in Dürn (https://www.ingrossaturbuecher.de/id/source/8703). The independent Wertheim charter in 1403-02-22.json names the same couple, with the spelling Anne von Bebenburg, and identifies Eberhard’s father as Engelhard (https://www.landesarchiv-bw.de/plink/?f=7-166301). Engelhard’s fief declaration records holdings at both Dürn and Boxberg (1389-01-19_3.json), and 1412-06-11.json again names Anne alongside Engelhard as Eberhard’s widow. The specific spouse and estate links strongly distinguish the Bauland house from other regional Rosenbergs, including the contemporary Schenk Eberhard associated with Walpurga von Seckendorf. 1406-07-17_2.json is the confirmation of the same transaction.",
+  "researchCount": 1,
   "entries": [
     {
       "source": "StA Wü, MIB 14 fol. 158v [03]",

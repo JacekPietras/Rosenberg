@@ -1,10 +1,13 @@
 {
-  "researchCount": 1,
   "date": "1391-12-26",
   "place": "Aschaffenburg",
-  "label": ["to review", "Proposed: Mönch"],
+  "label": [
+    "to review",
+    "Proposed: Mönch"
+  ],
   "confidence": 0.97,
   "research": "The Mainz regest names Hans Münch (Munich) von Rosenberg among the guarantors and renders his additional designation as von Helmstadt (Heinstad). The 1385 Wertheim charter in 1385-10-13.json calls its sealer Hans Monehe von Heinstat and records de Rosenberg on his seal (https://www.landesarchiv-bw.de/plink/?f=7-165783). The 1380 Buchen mill charter in 1380-02-28.json likewise names Hans Mönch von Rosenberg zu Hainstadt, where Mönch family holdings are independently documented (https://www.leo-bw.de/en/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/6003/Hainstadt%2BBuchen). This favors Hainstadt as the place meant and establishes the Mönch family. The Helmstatt house used the distinct Helmstatt gen. von Rosenberg designation. The Mainz person index identifies Eberhard von Grumbach zu Uissigheim as a Grumbach with a seat designation (https://www.ingrossaturbuecher.de/id/person/297). The guarantee supplies no additional evidence of Rosenberg kinship or rights for that co-guarantor.",
+  "researchCount": 1,
   "entries": [
     {
       "source": "StA Wü, MIB 12 fol. 136 [01]0",

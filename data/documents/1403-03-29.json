@@ -1,10 +1,13 @@
 {
-  "researchCount": 1,
   "date": "1403-03-29",
   "place": "Miltenberg",
-  "label": ["to review", "Proposed: Uissigheim"],
+  "label": [
+    "to review",
+    "Proposed: Uissigheim"
+  ],
   "confidence": 0.9,
   "research": "The Mainz head regest records Archbishop Johan taking Eberhard von Rosenberg den jungen into paid service at Miltenberg and gives no parent, spouse or seat (https://www.ingrossaturbuecher.de/id/source/6227). Regests in 1393-06-29.json and 1395-04-22.json likewise call an Eberhard von Rosenberg the younger a trusted surety and paid servant of Archbishop Konrad, respectively. Konrad’s household list (1391_5.json, no. 79) records an Eberhard son of Eberhard, and 1395-01-27.json names the sons Eberhard and Arnold securing dower for Else von Erligheim on a quarter of Boxberg. That sequence favors the Bauland house. The Mainz person index groups several namesakes (https://www.ingrossaturbuecher.de/id/person/1269), so continuity of the individual appointment across archbishops remains inferred. Mainz service and Miltenberg alone would leave other regional houses possible.",
+  "researchCount": 1,
   "entries": [
     {
       "source": "StA Wü, MIB 14 fol. 031 [02]",

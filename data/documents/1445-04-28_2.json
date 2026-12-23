@@ -1,16 +1,19 @@
 {
-  "researchCount": 2,
   "date": "1445-04-28",
   "place": "Aschaffenburg",
-  "label": ["to review", "Proposed: Rosenbach"],
+  "label": [
+    "to review",
+    "Proposed: Rosenbach"
+  ],
   "confidence": 0.98,
   "research": "The Mainz regest names Ritter Leonhart von Rosenbach and records Archbishop Dietrich's 130-gulden settlement with him. The same-day revers in 1445-04-28_3.json expressly references this entry and supplies the variant Rosembach. A separate Mainz settlement notice in 1445-08-31_2.json names Leonhard von Rosenbach as former Amtmann at Neufels, matching Leonhard’s undertaking as Mainz Amtmann at Neufels in 1435-10-03.json (https://www.landesarchiv-bw.de/plink/?f=2-5734514). These parallels support identification with the Franconian Rosenbach official. The later Breuberg fief receipts in 1465_3.json and 1466_2.json attest a Lenhard of the same surname (https://www.landesarchiv-bw.de/plink/?f=7-151822), but the April regest supplies no office, kinship or seal evidence to join him to that man securely. The explicit surname and matching Mainz context strongly support Rosenbach over a Rosenberg house, while the precise branch remains less certain.\n\nSecond review. The Mainz register expressly groups this April settlement with the August settlement naming Leonhart as former Amtmann at Neufels (person index 9754, https://www.ingrossaturbuecher.de/index.php?id=217&tx_hisodat_registers%5Bperson%5D=9754&tx_hisodat_registers%5Baction%5D=show&tx_hisodat_registers%5Bcontroller%5D=Persons&cHash=e84b9b7a3f0f18fbc118cbec4cab58de). Independent evidence gives a probable Breuberg connection. The Wimpfen originals name Linhart as Anna's brother in 1421 and explicitly call Cuntz her father in 1408 (1421-07-25.json and 1408-12-03_2.json). The 1446 Mosbach sale independently calls Anna his sister and names his daughter Else (https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/22019/file/BLB_Badische_Heimat_1994_3.pdf#page=106). The 1409 Breuberg charter grants a contemporary Cuntz von Rosenbach the ancestral Hof Rosenbach and a three-pound castle fief (https://www.landesarchiv-bw.de/plink/?f=7-234680). A Lenhard of the same surname receives three pounds for a Breuberg castle fief in 1465 and 1466. This is a plausible family and tenure sequence. The charters do not expressly equate Anna's father with the 1409 fiefholder or the Neufels official with the later recipient, and the online entries for the receipts supply no seal images for comparison.",
+  "researchCount": 2,
   "entries": [
     {
       "source": "StA Wü, MIB 25 fol. 130 [02]",
       "url": "https://www.ingrossaturbuecher.de/id/source/21746",
       "german": "Erzbischof Dietrich einigte sich mit Ritter Leonhart von Rosenbach über alle Forderungen, die sie aneinander haben. Der Erzbischof soll Leonhart 130 gute rheinische Gulden zahlen. 65 Gulden zahlt er am heutigen Tag, die restlichen 65 Gulden wird er am kommenden Bartholomeustag bezahlen. Der Erzbischof verzichtet auf alle weiteren Forderungen.\n\n- ... geben ... Aschaffemburg am Mitwoch nach dem Sontag Cantate ... [14]45",
-      "english": "Archbishop Dietrich reached an agreement with Ritter Leonhart von Rosenbach concerning all claims they have against one another. The archbishop shall pay Leonhart 130 good Rhenish gulden. He pays 65 gulden today and will pay the remaining 65 gulden on the coming Feast of Saint Bartholomew. The archbishop waives all further claims.\n\nGiven at Aschaffenburg on the Wednesday after Cantate Sunday, 1445."
+      "english": "Archbishop Dietrich reached an agreement with Ritter Leonhard von Rosenbach concerning all claims they have against one another. The archbishop shall pay Leonhart 130 good Rhenish gulden. He pays 65 gulden today and will pay the remaining 65 gulden on the coming Feast of Saint Bartholomew. The archbishop waives all further claims.\n\nGiven at Aschaffenburg on the Wednesday after Cantate Sunday, 1445."
     }
   ],
   "mention": [

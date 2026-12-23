@@ -1,10 +1,13 @@
 {
-  "researchCount": 1,
   "date": "1401-04-24",
   "place": "Eltville",
-  "label": ["to review", "Proposed: Uissigheim"],
+  "label": [
+    "to review",
+    "Proposed: Uissigheim"
+  ],
   "confidence": 0.93,
   "research": "The Mainz regest names Arnold von Rosenberg der Alte, a citizen of Adelsheim, and Ulrich von Rosenberg der Alte as sureties for the archbishop's pledge of half of Krautheim Castle to the Hofwart creditors. The catalog indexes them under the lords of Rosenberg in Baden (https://www.ingrossaturbuecher.de/id/source/5417). A 1415 charter puts Ulrich von Rosenberg, Amtmann zu Krautheim, in the circle of Arnold von Rosenberg zu Boxberg and Eberhard von Rosenberg zu Jagstberg (1415-07-07.json, https://www.landesarchiv-bw.de/plink/?f=7-129229). The shared Krautheim connection supports the Bauland attribution, although it does not establish that the two references to Ulrich concern the same person. A separate 1401 Jagstberg pledge documents a marriage connection between the Boxberg Rosenberg line and the Hofwart family, with two Arnolds among the witnesses (1401-01-31.json, https://www.landesarchiv-bw.de/plink/?f=7-234641). The Mönch family also had Adelsheim ties, so Arnold's citizenship alone would be insufficient. The catalog dates this entry to 24 April 1401 under Johann II (1396/97–1419), while the regest's closing formula reads 1341. The classification follows the catalog chronology and leaves the discrepancy open.",
+  "researchCount": 1,
   "entries": [
     {
       "source": "StA Wü, MIB 13 fol. 222v [01]",
