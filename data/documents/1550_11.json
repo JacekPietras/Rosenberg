@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1550-1600",
   "label": "Uissigheim",
   "entries": [
@@ -13,15 +12,20 @@
       "english": "Dispute between the Bishopric of Würzburg and Zaisolph von Rosenberg zu Haltenbergstetten or the guardians of his children concerning hunting rights in the districts of Oberndorf (Struth forest) and Dunzendorf (Kühholz forest)"
     }
   ],
-  "mention": [
-    {
-      "place": "wurzburg"
-    },
+  "facts": [
     {
       "person": "Zaisolph von Rosenberg",
       "personTitle": [
-        "zu Haltenbergstetten"
-      ]
+        "zu Niederstetten"
+      ],
+      "type": "generic",
+      "content": "was involved, with the guardians of his children, in a dispute with the Prince-Bishopric of Würzburg over hunting rights in the Struth forest at Oberndorf and the Kühholz forest at Dunzendorf."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "wurzburg"
     }
   ]
 }

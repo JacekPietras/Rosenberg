@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1576-1582",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Feudal matters and vassal services of the Lords von Rosenberg, spanning 1569–1603, 1612, and 1630–1631. The volume contains: requests by the Lords von Rosenberg for enfeoffment with their Hohenlohe fiefs when a fief-holder died (1576–1582); One volume."
     }
   ],
+  "facts": [
+    {
+      "subject": "the Lords von Rosenberg",
+      "type": "generic",
+      "content": "petitioned for enfeoffment with their Hohenlohe fiefs when fief-holders died."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "hohenlohe"

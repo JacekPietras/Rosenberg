@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1487-12-20",
   "label": "Uissigheim",
   "research": "The Wertheim regest records Hans Jacob von Uissigheim and wife Margaretha selling a meadow rent to Bronnbach; no Rosenberg is named. The historical connection of Uissigheim and Rosenberg families does not establish this couple’s kinship. The full charter or seal evidence might resolve family relevance.",
@@ -19,12 +18,28 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Hans Jakob von Uissigheim",
+      "type": "spouse",
+      "of": "Margaretha von Uissigheim"
+    },
+    {
+      "person": "Hans Jakob von Uissigheim",
+      "type": "estate",
+      "estateType": "sold",
+      "propertyType": "rent",
+      "tenure": "unknown",
+      "description": "Jointly with his wife Margaretha, sold Bronnbach Abbey a yearly rent from a meadow at the Amorsbach for 20 gulden, subject to repurchase.",
+      "placeIds": [
+        "uissigheim"
+      ]
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bronnbach"
-    },
-    {
-      "person": "Hans Jakob von Uissigheim"
     },
     {
       "place": "uissigheim"

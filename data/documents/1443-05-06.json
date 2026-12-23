@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1443-05-06",
   "label": "Uissigheim",
   "entries": [
@@ -30,6 +29,20 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Georg von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "eubigheim"
+      ],
+      "estateType": "acquired",
+      "propertyType": "settlement",
+      "tenure": "fief",
+      "description": "Received half of Eubigheim with its rights and appurtenances as a manorial fief from Count Johann, after purchasing it from Anselm von Rosenberg."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Anselm von Rosenberg"
@@ -39,9 +52,6 @@
     },
     {
       "place": "eubigheim"
-    },
-    {
-      "person": "Georg von Rosenberg"
     }
   ]
 }

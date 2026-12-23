@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1461-02-28",
   "label": "Uissigheim",
   "entries": [
@@ -18,17 +17,21 @@
     },
     {
       "person": "Ulrich von Rosenberg",
+      "type": "kin",
+      "of": "Frank von Cronberg",
+      "ofTitle": [
+        "der Ältere"
+      ],
+      "term": "Vetter und Schwager"
+    },
+    {
+      "person": "Ulrich von Rosenberg",
       "type": "generic",
-      "content": "and his wife Anna von Kronberg borrowed 200 florins in Frankfurt currency from their cousin and brother-in-law Frank von Kronberg der Ältere, to be repaid by Michaelmas in Frankfurt."
+      "content": "borrowed 200 florins in Frankfurt currency with his wife Anna von Kronberg from Frank von Kronberg der Ältere, to be repaid at Michaelmas in Frankfurt"
     }
   ],
+  "need_fact_review": false,
   "mention": [
-    {
-      "person": "Frank von Cronberg",
-      "personTitle": [
-        "der Ältere"
-      ]
-    },
     {
       "person": "Hans von Erlenbach"
     }

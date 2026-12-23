@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1592-1684",
   "label": "Uissigheim",
   "entries": [
@@ -13,6 +12,14 @@
       "english": "Proceedings concerning the allodial heirs of Konrad von Rosenberg der Ältere zu Waldmannshofen (Rüd von Collenberg, Sickingen, Wolmershausen and Erthal) against his fief heirs, Konrad, Albrecht Christoph and Georg Siegmund von Rosenberg, and against the Bishopric of Würzburg as an interested party. The dispute concerned the village of Bofsheim and meadows at Hembsbach, specifically whether these were held as fiefs or as allodial property."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "was in a dispute with the Bishopric of Würzburg over whether the village of Bofsheim and meadows at Hembsbach were fiefs or allodial property."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht Christoph von Rosenberg"

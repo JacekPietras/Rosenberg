@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1558",
   "label": "Uissigheim",
   "entries": [
@@ -10,15 +9,26 @@
       "english": "Disputes between Zaisolph von Rosenberg and the city of Rothenburg over the tithe at Niederstetten; submission of a formal protest by the city.\n\nTerm: 1558, 1575.\n\nExtent: 2 documents."
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "was involved in disputes with Rothenburg over the tithe at Niederstetten."
+    },
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "was involved in disputes with Rothenburg over the tithe at Niederstetten.",
+      "date": "1575"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "niederstetten"
     },
     {
       "place": "rothenburg"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

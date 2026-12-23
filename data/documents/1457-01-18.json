@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1457-01-18",
   "label": [
     "to review",
@@ -24,12 +23,17 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Georg von Rosenberg"
+      "person": "Ulrich von Rosenberg",
+      "type": "generic",
+      "content": "Was among the persons Ursula von Alatzheim asked the Mergentheim commander to receive and deliver her movable property stored there."
     },
     {
-      "person": "Ulrich von Rosenberg"
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "Was among the persons Ursula von Alatzheim asked the Mergentheim commander to receive and deliver her movable property stored there."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1486-07-12",
   "place": "Aachen",
   "label": "Uissigheim",
@@ -11,10 +10,16 @@
       "english": "King Friedrich confirms to his councillor Bishop Rudolf II of Würzburg that Rudolf has amicably settled and made full satisfaction and payment to him concerning the estate of Anselm von Rosenberg, which belonged to King and Empire and who had killed himself at Prosselsheim Castle (Brassoltzheim). Although Anselm’s property had fallen to the emperor and Empire because such a case and act had occurred in the Holy Empire, the late Bishop Gottfried of Würzburg and his successors had taken it into their possession and held it until now. Therefore Friedrich, as was incumbent upon him, had written to Bishop Rudolf under threat of punishment, demanding that he hand over the estate or make reasonable restitution for it. Now Friedrich, for himself and his successors in the Empire, declares Bishop Rudolf and his successors, and the Würzburg see and chapter, entirely quit, released, and discharged by this document from all claims raised concerning the estate, from the episcopal handling of it, and from all penalties. By imperial authority, of his own motion and with full knowledge, he provides that this amicable settlement shall not diminish Bishop Rudolf’s and his successors’ customary practice and established usage—shared by their predecessors—of taking possession of every suicide’s estate openly and treating it as they wish."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Anselm von Rosenberg"
-    },
+      "person": "Anselm von Rosenberg",
+      "personDeceased": true,
+      "type": "generic",
+      "content": "His estate at Prosselsheim was the subject of claims by the Empire and Würzburg; King Friedrich released Bishop Rudolf and Würzburg from those claims after a settlement."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Bischof Gotfried",
       "personTitle": [

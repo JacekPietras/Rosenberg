@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1414-04-23",
   "label": "Uissigheim",
   "entries": [
@@ -25,6 +24,7 @@
       "content": "was named in the roster accompanying the statutes and tournament regulations of the Rittergesellschaft zum Esel."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Eberhard von Gemmingen"

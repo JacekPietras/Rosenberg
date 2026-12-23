@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1373-07-08",
   "label": "Uissigheim",
   "entries": [
@@ -65,6 +64,7 @@
       "content": "sealed the instrument."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bronnbach"

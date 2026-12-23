@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1409-09-28",
   "label": [
     "to review",
@@ -29,22 +28,13 @@
       ]
     },
     {
-      "person": "Parzifal Zenger von Schwarznegk",
-      "type": "sibling",
-      "of": "Tristram Zenger von Schwarznegk"
-    },
-    {
       "person": "Hans von Rosenberg",
       "personTitle": [
         "Ritter"
       ],
       "type": "generic",
-      "content": "held the fortress and town of Hilpoltstain in pledge from the brothers Parzifal and Tristram Zenger von Schwarznegk jointly with his wife Elisabeth Marschalkinn zu Pappenheim."
-    },
-    {
-      "subject": "the fortress and town of Hilpoltstain",
-      "type": "generic",
-      "content": "were to be an open house for Stephan, Herzog von Bayern, and his heirs under the pledge held by Hans von Rosenberg and Elisabeth Marschalkinn zu Pappenheim."
+      "content": "held the fortress and town of Hilpoltstein in pledge jointly with his wife Elisabeth Marschalkinn zu Pappenheim from Parzifal and Tristram Zenger von Schwarznegk; it was to be an open house for Stephan, Herzog von Bayern, and his heirs."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

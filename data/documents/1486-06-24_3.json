@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1486-06-24",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "King Friedrich likewise informs Bishop Rudolf II of Würzburg that he has commissioned Archbishop Berthold of Mainz to settle Rudolf’s dispute with the brothers and cousins Georg, Arnold and Friedrich von Rosenberg and their maternal aunt Kunigunde Besserer over the estate of Anselm von Rosenberg, who died by suicide, and orders him not to trouble the opposing party but to bring his alleged claims exclusively before the commissioner."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "was the subject of an imperial commission over the inheritance of their deceased relative Anselm von Rosenberg; the Emperor directed Bishop Rudolf to bring his claims solely before the commissioner."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Anselm von Rosenberg"

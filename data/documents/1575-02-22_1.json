@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1575-02-22",
   "label": "Uissigheim",
   "entries": [
@@ -38,20 +37,22 @@
         "zu Waldmannshofen"
       ],
       "type": "generic",
-      "content": "stood surety for Hans von Aschhausen’s 1,000-Gulden loan from his mother, Apollonia von Aschhausen."
-    },
-    {
-      "person": "Georg Siegmund von Adelsheim",
-      "type": "generic",
-      "content": "stood surety with Konrad von Rosenberg for Hans von Aschhausen’s 1,000-Gulden loan from his mother, Apollonia von Aschhausen."
+      "content": "stood surety for Hans von Aschhausen’s 1,000-gulden loan from his mother, Apollonia von Aschhausen."
     }
   ],
+  "need_fact_review": false,
   "mention": [
+    {
+      "person": "Georg Siegmund von Adelsheim"
+    },
     {
       "place": "reichelsburg-aub"
     },
     {
       "place": "roettingen"
+    },
+    {
+      "place": "wachbach"
     }
   ]
 }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1501-08-21",
   "label": "Uissigheim",
   "entries": [
@@ -15,6 +14,17 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Georg von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "generic",
+      "content": "Was authorized by Elector Philipp of the Palatinate, together with Anselm von Eicholzheim, to receive hereditary homage from Lauda and its associated settlements and courts and to confirm their liberties and customs."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Anselm of Eicholzheim",
@@ -23,10 +33,7 @@
       ]
     },
     {
-      "person": "Georg von Rosenberg",
-      "personTitle": [
-        "Ritter"
-      ]
+      "person": "Anselm von Eicholzheim"
     },
     {
       "place": "lauda"

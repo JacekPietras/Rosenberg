@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1504-12-03",
   "place": "Augsburg",
   "label": "Uissigheim",
@@ -11,12 +10,17 @@
       "english": "(The Strasbourg captain and treasurer) Klaus Werly reports to the mayor and council of Strasbourg: (1) To discuss further action in the Landshut War of Succession, the King of the Romans requested that the League assembly be moved to Innsbruck to meet him, but it refused. When he then demanded that three empowered representatives of the three estates of the (Swabian) League be sent, the councillors of Brandenburg (Ansbach-Bayreuth), Württemberg, and Nuremberg refused to issue powers without their lords' knowledge and consent, since the matter (the Landshut War of Succession) affected them more than the others. All the other League councillors, however, authorized the three representatives to negotiate peace or a truce; if the matter concerns prolonging the war or further garrisons, it must be reported immediately to the League assembly at Augsburg, where it is to remain until further notice from the King. The representatives sent to Innsbruck were the Mainz League envoy Dr. (Johann) Küchenmeister for the princes, Herr (Abbot Heinrich) von Schussenried for the counts, prelates, and knights, and Werly for the League's towns. (2) Dr. Bleniger (Dietrich von Plieningen?) read a sharp instruction at the League assembly as envoy of Duke Albrecht of Bavaria-Munich, claiming that the League had failed to keep its promises to Duke Albrecht. The assembly was angered, since it had supported the Duke at great expense. (3) No one yet knows when (or where) the Imperial Chamber Court will sit. Since Werly has also received no word about it from Meister Georg (and must now ride to Innsbruck), he instructed his innkeeper to forward letters from Regensburg (where the court had previously met) to (Heinrich von) Wildsberg in Donauwörth, who should immediately send them on to Strasbourg with a servant. (4) Regarding the prisoners, the councillors of the princes and towns think they should be released without much discussion unless they are repudiators. Werly will also seek Duke Albrecht's advice. Deilacker (Hans von Massenbach) and his companions were not discussed; Oswald von Wiler, who only recently repudiated his allegiance, is said to be staying at Heideck. (5) The League's advance to the Lechfeld (near Augsburg) was not discussed, because many of Duke Ruprecht's captains are withdrawing, as (Konrad) Halblützel and (Albrecht von) Landenberg are now doing with 60 horsemen and foot soldiers. Georg von Rosenberg is said to be seriously wounded: he was shot in the arm and the ball (=bullet) remains inside. Tuesday after St Andrew's Day, 1504. Your willing Klaus Werlin, signed."
     }
   ],
+  "facts": [
+    {
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "was severely wounded in the arm in the war; a bullet remained lodged there"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "brandenburg"
-    },
-    {
-      "person": "Georg von Rosenberg"
     },
     {
       "place": "heideck"

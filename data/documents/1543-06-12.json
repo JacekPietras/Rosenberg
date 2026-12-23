@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1543-06-12",
   "label": "Uissigheim",
   "entries": [
@@ -18,6 +17,14 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "subject": "the heirs of Hans von Rosenberg",
+      "type": "generic",
+      "content": "were involved in an appeal by Bronnbach Abbey concerning administration and care of the Mary chapel at Kupprichhausen."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bronnbach"

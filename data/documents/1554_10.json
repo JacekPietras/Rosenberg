@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1554-1555",
   "label": "Uissigheim",
   "entries": [
@@ -13,14 +12,19 @@
       "english": "Petition by Albrecht von Rosenberg zu Boxberg, Ritter to the Archbishop of Mainz for permission to use, along the length of his adjoining garden, the stream flowing from Kupprichshausen to Unterschüpf."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Albrecht von Rosenberg",
       "personTitle": [
         "Ritter",
         "zu Boxberg"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "asked the Archbishop of Mainz for permission to use the stream flowing from Kupprichhausen to Unterschüpf along the length of his garden."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "kupprichhausen"
     },

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1470-10-21",
   "label": "Uissigheim",
   "entries": [
@@ -25,5 +24,6 @@
       "type": "generic",
       "content": "was addressed in a letter from the Schultheiß of Frankfurt, which Ludwig zum Paradies arranged to deliver."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

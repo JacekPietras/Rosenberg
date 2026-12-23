@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1595",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Feudal matters and vassal services of the Lords von Rosenberg, spanning 1569–1603, 1612, and 1630–1631. The volume contains: summonses to attend feudal courts issued by Graf Wolfgang von Hohenlohe-Weikersheim (1595); One volume."
     }
   ],
+  "facts": [
+    {
+      "subject": "the Lords von Rosenberg",
+      "type": "generic",
+      "content": "were summoned by Count Wolfgang of Hohenlohe-Weikersheim to attend feudal courts."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

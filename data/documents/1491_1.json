@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1491",
   "label": "Uissigheim",
   "entries": [
@@ -16,6 +15,14 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "the record refers to driving rules for the family’s shepherd at Waldmannshofen and Reuebrunnen"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

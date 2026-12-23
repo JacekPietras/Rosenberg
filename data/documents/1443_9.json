@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1443-1444",
   "label": "Uissigheim",
   "entries": [
@@ -13,15 +12,22 @@
       "english": "Korrespondenz of the Konrad von Rosenberg and seiner Ehefrau Margaretha von Seinsheim with Peter Vilzdorfer as Währbürgen and Konrad von Weinsberg as Verkäufer concerning the versuchte redemption the fünf villages 1443-1444 (Nr. 10-14; also: Q 34);"
     }
   ],
+  "facts": [
+    {
+      "person": "Konrad von Rosenberg",
+      "type": "spouse",
+      "of": "Margaretha von Seinsheim"
+    },
+    {
+      "person": "Konrad von Rosenberg",
+      "type": "generic",
+      "content": "corresponded with his wife Margaretha, Peter Vilzdorfer, and Konrad von Weinsberg about an attempted repurchase of five villages in 1443–1444."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
-      "person": "Konrad von Rosenberg"
-    },
-    {
       "person": "Konrad von Weinsberg"
-    },
-    {
-      "person": "Margaretha von Seinsheim"
     }
   ]
 }

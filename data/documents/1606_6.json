@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1606",
   "label": "Uissigheim",
   "entries": [
@@ -13,16 +12,21 @@
       "english": "Additional plaintiff/intervener: Count Wolfgang zu Castell of Castell and Remlingen. Additional defendant/intervener: Albrecht Christoph von Rosenberg zu Rosenberg zu Waldmannshofen, councilor and collector of the Odenwald knightly canton; also intervening were Hans Sigmund Zollner von und zu Hallburg and Hans Georg von Fronhofen.\nPlaintiff’s attorney: Lic. Peter Paul Steurnagel (1603). Defendant’s attorneys: (Dr. Johann Melchior) Weißenberger (1604); Dr. Johann Gödelmann (1604); Dr. Christodorus Engelhardt (1604); Dr. Georg Amandus Wolf (1605); Dr. Johann Melchior Reinhardt (1606).\nSubject (contemporary): summons to appear so that guardians may be appointed.\nSubject (modern): Assumption of guardianship over the minor son of the Castellian feudal tenant Wilhelm von Vestenberg. After Wilhelm’s death, the count considered his fief at and around Burghaslach endangered and took interim administration of it. In the absence of agnatic relatives, he asked the defendants, as the nearest cognatic relatives, to assume guardianship of the minor Adam von Vestenberg. They refused, citing private and official business, litigation, and other guardianships; Albrecht Christoph von Rosenberg also cited a disagreement with the widow Margaretha Agatha Zollner von Hallburg. The intervener, the ward’s brother-in-law, had been temporarily entrusted with guardianship administration by the directors, captains, and councilors of the Franconian Imperial Knighthood and opposed the count’s involvement. The count accused him of damaging the fief and oppressing Vestenberg’s subjects. On 25 September 1606 the defendants were released from the summons.\nProceedings: Imperial Chamber Court, 1604–1607 (record dates also given as 1604–1606).\nContains: Reconciliation oath of the intervener, arrested in 1604 for threatening and injuring Vestenberg subjects at Burghaslach (item 17); excerpt from the knightly ordinance concerning assistance to widows and orphans (no. 20).\n\nProcess register: proceedings began in 1604."
     }
   ],
-  "mention": [
-    {
-      "person": "Adam von Vestenberg"
-    },
+  "facts": [
     {
       "person": "Albrecht Christoph von Rosenberg",
       "personTitle": [
         "zu Rosenberg",
         "zu Waldmannshofen"
-      ]
+      ],
+      "type": "generic",
+      "content": "declined a summons to assume guardianship of Adam von Vestenberg, citing existing business and other guardianships; he also cited a disagreement with the boy’s mother, Margaretha Agatha Zollner von Hallburg."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "person": "Adam von Vestenberg"
     },
     {
       "place": "vestenberg"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1555",
   "label": "Uissigheim",
   "entries": [
@@ -10,13 +9,18 @@
       "english": "Receipt, dated Geislingen 3 December 1555, by Albrecht von Rosenberg, Ritter, for the compensation paid to him at Emperor Charles V's instigation by numerous estates (including Abbot Christoph of Marchtal), amounting to 39,000 florins, for the seizure [1523] and retention of his fortress of Boxberg by the Swabian League. Date range: 1555. Extent: 1 printed document, certified in handwriting by Abbot Gerwig of Weingarten and Ochsenhausen."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Albrecht von Rosenberg",
       "personTitle": [
         "Ritter"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "received 39,000 florins in compensation for the Swabian League’s seizure and retention of Boxberg Fortress."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "boxberg-town"
     }

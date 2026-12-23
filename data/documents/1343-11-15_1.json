@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1343-11-15",
   "place": "Aschaffenburg",
   "label": "Uissigheim",
@@ -27,6 +26,7 @@
       "content": "witnessed the accounting of Heinrich, cellarer and chaplain at Scheuerberg, at Aschaffenburg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aschaffenburg"

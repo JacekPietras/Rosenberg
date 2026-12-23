@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1423-04-23",
   "label": "Uissigheim",
   "entries": [
@@ -10,12 +9,29 @@
       "english": "Surety given by Rüdiger Sützel, Konz von Ochsenfurt, Kunz von Rosenberg zu Reichelsburg, Kunz von Rosenberg zu Bartenstein, Hans von Dottenheim, Dietrich Geyer, Hartrach Truchseß, and Heinrich Knebel for payment of the remaining purchase price of Herrenzimmern Castle by 22 February 1424, 23 April 1423."
     }
   ],
+  "facts": [
+    {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "zu Reichelsburg"
+      ],
+      "type": "generic",
+      "content": "stood surety jointly with Konrad von Rosenberg zu Bartenstein for payment of the remaining purchase price for Herrenzimmern Castle by 22 February 1424."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Dietrich Geyer"
     },
     {
       "person": "Hans von Dottenheim"
+    },
+    {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "zu Bartenstein"
+      ]
     },
     {
       "person": "Kunz von Rosenberg",

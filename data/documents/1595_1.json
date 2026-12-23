@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1595",
   "label": "Uissigheim",
   "entries": [
@@ -279,9 +278,20 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "joined Schöntal Abbey in a lawsuit against Archbishop Wolfgang of Mainz concerning the tithe at Osterburken (records cover 1595–1599)."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
+      "person": "Erzbischof Wolfgang",
+      "personTitle": [
+        "Erzbischof zu Mainz"
+      ]
     },
     {
       "place": "osterburken"

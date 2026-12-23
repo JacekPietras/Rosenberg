@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1599-04-30",
   "label": "Uissigheim",
   "entries": [
@@ -59,8 +58,23 @@
       ],
       "type": "generic",
       "content": "was appointed with Gotfried von Seckendorf and Eberhard von Eltershouen as guardian of Georg Albrecht and Philipp Ludwig, the sons of the late Hans Georg von Seckendorf."
+    },
+    {
+      "person": "Hans Georg von Seckendorf",
+      "personTitle": [
+        "zu Sugenheim"
+      ],
+      "personDeceased": true,
+      "type": "parent",
+      "of": "Anna Margaretha"
+    },
+    {
+      "person": "Brigitta von Rosenberg",
+      "type": "parent",
+      "of": "Anna Margaretha"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Gotfried von Seckendorf"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1518",
   "label": "Uissigheim",
   "research": "The archive abstract mentions a 1518 dispute between the Pülfringen priest and Lorenz von Rosenberg but gives no title, relationship or specific estate to distinguish him. The regional setting alone cannot distinguish the Uissigheim and Mönch houses; the underlying dispute and named individuals need examination. No proposal is supported yet.",
@@ -11,9 +10,12 @@
       "english": "Parish of Pülfringen\n\nDate range: 1518–1632\n\nIncludes, among other things: disputes between the pastor and Lorenz von Rosenberg (1518)"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Lorenz von Rosenberg"
+      "person": "Lorenz von Rosenberg",
+      "type": "generic",
+      "content": "was involved in a dispute with the pastor of Pülfringen."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

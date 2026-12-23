@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1398",
   "place": "Frankfurt",
   "label": "Uissigheim",
@@ -11,7 +10,21 @@
       "english": "Wenceslas permits Rupert III, Count Palatine, to redeem the king's subjects between Mosbach and Lauda from the Lords of Rosenberg."
     }
   ],
+  "facts": [
+    {
+      "subject": "The von Rosenberg family",
+      "type": "generic",
+      "content": "King Wenceslaus permitted Count Palatine Ruprecht III to redeem the royal subjects between Mosbach and Lauda from the von Rosenbergs."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
+    {
+      "person": "König Wenceslaus",
+      "personTitle": [
+        "König"
+      ]
+    },
     {
       "place": "lauda"
     },

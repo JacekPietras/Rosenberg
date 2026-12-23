@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1422",
   "label": "Uissigheim",
   "entries": [
@@ -10,9 +9,12 @@
       "english": "Tuesday before Walpurgis Day. Reinhard von Uissigheim: Weyprechtzimmern, Rüsselhausen, fishing rights in the Aspach, and three estates at Büllingsbach.\n\nSeal: Reinhard von Uissigheim.\n\nDate: 1422\n\nExtent: 1 charter"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Reinhard von Uissigheim"
+      "person": "Reinhard von Uissigheim",
+      "type": "generic",
+      "content": "was named in a charter concerning Weyprechtzimmern, Rüsselhausen, fishing rights in the Aspach and three estates at Büllingsbach."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

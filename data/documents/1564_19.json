@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1564",
   "label": [
     "to review",
@@ -16,12 +15,17 @@
       "english": "Agreements between the Lords von Rosenberg and the Counts von Hatzfeldt with neighboring lordships, including concerning the jointly held village of Münster; folios 1–258, with an index.\n\nDate range: 1503, 1553–1640.\n\nContents: Included: (1) fols. 70–73, agreement between Hans von Finsterlohe and Zaisolph von Rosenberg concerning hunting rights (original), 1564"
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "was party to a hunting-rights contract with Hans von Finsterlohe in 1564."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

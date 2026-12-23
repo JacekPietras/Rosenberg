@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1568",
   "label": "Uissigheim",
   "entries": [
@@ -13,10 +12,15 @@
       "english": "Fragments concerning Albrecht von Rosenberg's complaint for the restitution of Boxberg Castle and other matters."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
-    },
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "complained about the failure to restore Boxberg Castle and other matters."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "boxberg-town"
     }

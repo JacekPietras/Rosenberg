@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1405-09-09",
   "label": "Uissigheim",
   "entries": [
@@ -10,10 +9,15 @@
       "english": "Account book for the Jagstberg district, compiled by Johann Arnold, cellarer (a continued copy of the district record; volume 2).\n\nContents: 4. Folio 475, 9 September 1405 (Wednesday after the Nativity of Mary). Ulrich von Tierbach, Edelknecht, Conz Erler of Niedermulfingen and the community of the parish of Mulfingen establish an early mass at the altar of St Lienhart in the parish church at Mulfingen, to be endowed by the provost and chapter of the collegiate church of Möckmühl, and provide it with the specified revenues. Sealers: 1. Ulrich von Tierbach; 2. Eberhard von Rosenberg."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Eberhard von Rosenberg"
-    },
+      "person": "Eberhard von Rosenberg",
+      "type": "generic",
+      "content": "Sealed the endowment charter for an early Mass at St. Lienhart’s altar in the parish church of Mulfingen."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "jagstberg"
     }

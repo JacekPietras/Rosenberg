@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1590",
   "label": "Uissigheim",
   "entries": [
@@ -12,26 +11,38 @@
   ],
   "facts": [
     {
-      "subject": "Albrecht Christoph, Konrad and Georg Siegmund von Rosenberg",
-      "type": "generic",
-      "content": "disputed with the allodial heirs of Konrad the Elder over Bofsheim."
-    }
-  ],
-  "mention": [
-    {
-      "person": "Albrecht Christoph von Rosenberg"
+      "person": "Konrad von Rosenberg",
+      "type": "sibling",
+      "of": "Albrecht Christoph von Rosenberg"
     },
     {
-      "place": "boffsheim"
+      "person": "Konrad von Rosenberg",
+      "type": "sibling",
+      "of": "Georg Siegmund von Rosenberg"
     },
     {
-      "person": "Georg Siegmund von Rosenberg"
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "sibling",
+      "of": "Georg Siegmund von Rosenberg"
     },
     {
       "person": "Konrad von Rosenberg",
       "personTitle": [
         "der Ältere"
-      ]
+      ],
+      "type": "death",
+      "diedBefore": "1590"
+    },
+    {
+      "subject": "Albrecht Christoph, Konrad and Georg Siegmund von Rosenberg",
+      "type": "generic",
+      "content": "disputed with the allodial heirs of Konrad von Rosenberg der Ältere over possession of the fief village of Bofsheim."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "boffsheim"
     }
   ]
 }

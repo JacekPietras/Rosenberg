@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1392-09-13",
   "label": [
     "Mönch",
@@ -36,7 +35,7 @@
         "Vizedom zu Heidelberg"
       ],
       "type": "generic",
-      "content": "had a daughter to whom the Count Palatine had pledged money."
+      "content": "was owed 810 gulden by Count Palatine Ruprecht and had used the money to redeem Minneburg from Kunz Münch von Rosenberg."
     },
     {
       "person": "vitztum_zu_Heidelberg",
@@ -44,31 +43,17 @@
         "Vizedom zu Heidelberg"
       ],
       "type": "generic",
-      "content": "was owed money by Ruprecht and also held claims to money pledged to his daughter and to himself."
-    },
-    {
-      "person": "vitztum_zu_Heidelberg",
-      "personTitle": [
-        "Vizedom zu Heidelberg"
-      ],
-      "type": "generic",
-      "content": "held Minneburg as security for debts owed by Ruprecht to him and Margarethe von Hirschhorn."
-    },
-    {
-      "person": "vitztum_zu_Heidelberg",
-      "type": "generic",
-      "content": "was acknowledged by Pfalzgraf Ruprecht as a creditor, having used the money to redeem the Minneburg from Kunz Mönch von Rosenberg."
-    },
+      "content": "held Minneburg as security for debts owed by Ruprecht to him and Margaretha von Hirschhorn, as well as money pledged to his daughter and to himself."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Kunz Mönch von Rosenberg",
       "personTitle": [
         "Vogt zu Steinsberg"
-      ],
-      "type": "generic",
-      "content": "held the Minneburg before its redemption."
-    }
-  ],
-  "mention": [
+      ]
+    },
     {
       "place": "minneburg"
     },

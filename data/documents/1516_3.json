@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1516",
   "label": [
     "to review",
@@ -16,10 +15,15 @@
       "english": "Leonhart Yfelstat’s oath of reconciliation.\n\nLeonhart Yfelstat had been imprisoned by Archbishop Albrecht, etc., for misconduct and, after his release, swore an oath of reconciliation.\n\nHe appoints Ritter David Truchseß, Kunz von Dottenheim, Heinrich von Wasen, Philipp von Rüdigheim der Jüngere, Contze Geiling, and Hans Caspar von Rosenberg as guarantors, who also seal the charter.\n\nGiven Tuesday after St Giles’s Day, 1516."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Hans Caspar von Rosenberg"
-    },
+      "person": "Hans Caspar von Rosenberg",
+      "type": "generic",
+      "content": "Was appointed a guarantor and sealed Leonhart Yfelstat’s Urfehde after his release from the archbishop’s custody."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Kunz von Dottenheim"
     }

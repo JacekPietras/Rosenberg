@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1416-03-18",
   "label": [
     "to review",
@@ -54,5 +53,6 @@
       "type": "generic",
       "content": "had redeemed the pledge of the fortress and town of Hilpoltstain from his sister Elisabeth and her husband Hans von Rosenberg."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

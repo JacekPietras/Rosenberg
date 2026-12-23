@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1555-03-11",
   "label": "Uissigheim",
   "entries": [
@@ -18,9 +17,10 @@
         "zu Boxberg"
       ],
       "type": "generic",
-      "content": "enfeoffed Philipp von Helmstatt with Wagenbach as Mannlehen through his guardian Philipp von Neuhaus zu Neuhaus."
+      "content": "enfeoffed Philipp von Helmstatt with Wagenbach as a male fief, acting through Philipp von Neuhaus as his guardian."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Philipp von Helmstatt"

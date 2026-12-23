@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1347-03-27",
   "place": "Mainz",
   "label": "Uissigheim",
@@ -18,9 +17,10 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "with the other guardians of Mainz pledged the village of Erlenbach to Johannes von dem Hirschhorn and his heirs."
+      "content": "with the other guardians of Mainz pledged the village of Erlenbach to Johannes von dem Hirschhorn and his heirs for 350 small gulden, which Johannes had paid on the church’s behalf."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "erlenbach"

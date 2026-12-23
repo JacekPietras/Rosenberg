@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1538-03-18",
   "label": "Uissigheim",
   "entries": [
@@ -17,9 +16,10 @@
         "zu Haltenbergstetten"
       ],
       "type": "generic",
-      "content": "received half of Neubronn and Oberndorf as fiefs from Bishop Konrad of Würzburg after the death of Konrad von Rosenberg."
+      "content": "received half of the villages of Neubronn and Oberndorf as fiefs after the death of Konrad von Rosenberg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Konrad",

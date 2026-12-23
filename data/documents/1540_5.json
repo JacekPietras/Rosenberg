@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1540",
   "label": [
     "to review",
@@ -19,12 +18,15 @@
       "english": "Wolfgang von Rosenberg, Komtur zu Virnsberg, asks for a stag found dead, which was indeed given to him."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Wolfgang von Rosenberg",
       "personTitle": [
         "Komtur zu Virnsberg"
-      ]
+      ],
+      "type": "generic",
+      "content": "asked for a stag that had been found dead; it was given to him."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

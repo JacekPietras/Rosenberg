@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1594-1600",
   "label": "Uissigheim",
   "entries": [
@@ -13,6 +12,14 @@
       "english": "Disputes between the cousins Sigmund and Georg Truchseß von Baldersheim zu Aub and the brothers Albrecht Christoph and Georg Siegmund von Rosenberg over the noval tithe at Deubach."
     }
   ],
+  "facts": [
+    {
+      "subject": "the brothers Albrecht Christoph and Georg Siegmund von Rosenberg",
+      "type": "generic",
+      "content": "were involved in disputes with Sigmund and Georg Truchseß von Baldersheim over the newly cleared-land tithe at Deubach."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht Christoph von Rosenberg"

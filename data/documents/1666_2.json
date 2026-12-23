@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1666",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Correspondence exchanged with the Hatzfeldt counts concerning the Odenwald knightly canton’s right of collection and related rights in the three Hatzfeldt offices of Haltenbergstetten, Waldmannshofen, and Rosenberg, and the resulting disputes with the canton over the unequal assessment contributions of the three offices, with Rosenberg bearing the greater burden.\n\nCoverage period: 1666–1719"
     }
   ],
+  "facts": [
+    {
+      "subject": "the former Rosenberg territories",
+      "type": "generic",
+      "content": "were among the Hatzfeldt offices affected by disputes over the Odenwald knight canton’s right to levy taxes."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "niederstetten"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1467-01-08",
   "label": "Uissigheim",
   "entries": [
@@ -10,13 +9,20 @@
       "english": "King Frederick records the judgment of his chamber court, confirming a judgment of the territorial court of the Duchy of Franconia in favor of Elisabeth von Rosenberg, wife of Hans von Helmstatt, and awarding Elisabeth by judgment and law 2,000 Rhenish florins and arrears of revenue from Klingenberg Castle and office."
     }
   ],
+  "facts": [
+    {
+      "person": "Hans von Helmstatt",
+      "type": "spouse",
+      "of": "Elisabeth von Rosenberg"
+    },
+    {
+      "person": "Elisabeth von Rosenberg",
+      "type": "generic",
+      "content": "was awarded 2,000 Rhenish florins and accrued income on Schloss and Amt Klingenberg by the judgment confirmed by King Friedrich’s Kammergericht."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
-    {
-      "person": "Elisabeth von Rosenberg"
-    },
-    {
-      "person": "Hans von Helmstatt"
-    },
     {
       "place": "klingenberg"
     },
@@ -25,6 +31,9 @@
       "personTitle": [
         "König"
       ]
+    },
+    {
+      "place": "schloss-klingenberg-wipfeld"
     }
   ]
 }

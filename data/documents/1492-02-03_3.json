@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1492-02-03",
   "label": "Uissigheim",
   "entries": [
@@ -20,6 +19,7 @@
       "content": "issued a fief acknowledgment for the villages Burggriesbach and Schmellnricht and a meadow in the Schwall."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

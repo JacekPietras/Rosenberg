@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1625",
   "label": [
     "to review",
@@ -19,15 +18,20 @@
       "english": "Disputes between Melchior Reinhardt von Berlichingen, Georg Siegmund von Rosenberg, and Georg Philipp von Gemmingen on one side and Baron von Dachröden on the other, concerning a surety of 3,000 florins."
     }
   ],
+  "facts": [
+    {
+      "person": "Georg Siegmund von Rosenberg",
+      "type": "generic",
+      "content": "was involved in disputes with Melchior Reinhardt von Berlichingen and Georg Philipp von Gemmingen against Baron von Dachröden concerning a 3,000-gulden surety."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "berlichingen"
     },
     {
       "person": "Georg Philipp von Gemmingen"
-    },
-    {
-      "person": "Georg Siegmund von Rosenberg"
     }
   ]
 }

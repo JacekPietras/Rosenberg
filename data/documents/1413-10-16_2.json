@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1413-10-16",
   "label": "Uissigheim",
   "entries": [
@@ -30,13 +29,19 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Hans von Rosenberg",
+      "person": "schultheiss_zu_nurnberg",
       "personTitle": [
-        "Ritter"
-      ]
-    },
+        "Ritter",
+        "Schultheiß zu Nürnberg"
+      ],
+      "type": "generic",
+      "content": "certified that Eberhard Eck bequeathed to the infirm at the New Hospital in Nuremberg half of the tithe he received from Heroldsberg."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "nuremberg"
     }

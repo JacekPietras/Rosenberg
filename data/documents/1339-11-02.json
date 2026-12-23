@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1339-11-02",
   "label": "Uissigheim",
   "entries": [
@@ -20,11 +19,12 @@
   ],
   "facts": [
     {
-      "subject": "the Rosenberg Manor at Duttenbrunn",
+      "subject": "the farm at Duttenbrunn called the Rosenberg farm",
       "type": "generic",
       "content": "was held as a fief from Count Rudolf von Wertheim and transferred by Konrad Scherpf to the altar of St. Catherine at Lohr."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "lohr"

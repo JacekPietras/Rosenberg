@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1602",
   "label": "Uissigheim",
   "entries": [
@@ -13,10 +12,31 @@
       "english": "A petition (supplic. pro mand.) in the matter of the Prince-Bishopric of Würzburg against Albrecht Christoph von Rosenberg, concerning the spiritual jurisdiction and consistory court jurisdiction exercised by the latter within the lordship of Rosenberg, held as a fief from the Prince-Bishopric, especially over a Würzburg subject at Bossheim (Rosenberg also held the jus patronatus there)."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "rosenberg-town"
+      ],
+      "estateType": "kept",
+      "propertyType": "jurisdiction",
+      "tenure": "fief",
+      "description": "He exercised spiritual jurisdiction and consistory jurisdiction within the lordship of Rosenberg, held as a fief from Würzburg."
     },
+    {
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "held the patronage right at Bossheim."
+    },
+    {
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "exercised spiritual and consistory jurisdiction over a Würzburg subject at Bossheim."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "rosenberg-town"
     },

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1470-12-13",
   "label": "Uissigheim",
   "entries": [
@@ -22,23 +21,31 @@
     {
       "person": "Georg von Rosenberg",
       "type": "generic",
-      "content": "had taken Wendel von Remchingen captive."
+      "content": "captured Wendel von Remchingen after Wendel failed to appear at Boxberg as he had promised."
     },
     {
-      "person": "Wendel von Remchingen",
+      "person": "Georg von Rosenberg",
       "type": "generic",
-      "content": "was released from captivity by Georg, Michel and Arnold von Rosenberg before Elector Friedrich I of the Palatinate."
+      "content": "intended to surrender Wendel von Remchingen to Elector Friedrich I of the Palatinate without payment."
     },
     {
-      "person": "Melchior von Hirschhorn",
+      "person": "Georg von Rosenberg",
       "type": "generic",
-      "content": "acted as Wendel's trusted representative in prison to negotiate his release from Georg von Rosenberg."
+      "content": "released Wendel von Remchingen from captivity with Michael and Arnold von Rosenberg before Elector Friedrich I of the Palatinate."
+    },
+    {
+      "person": "Michael von Rosenberg",
+      "type": "generic",
+      "content": "released Wendel von Remchingen from captivity with Georg and Arnold von Rosenberg before Elector Friedrich I of the Palatinate."
+    },
+    {
+      "person": "Arnold von Rosenberg",
+      "type": "generic",
+      "content": "released Wendel von Remchingen from captivity with Georg and Michael von Rosenberg before Elector Friedrich I of the Palatinate."
     }
   ],
+  "need_fact_review": false,
   "mention": [
-    {
-      "person": "Arnold von Rosenberg"
-    },
     {
       "place": "boxberg-town"
     },
@@ -49,7 +56,7 @@
       "place": "heidelberg"
     },
     {
-      "person": "Michael von Rosenberg"
+      "person": "Melchior von Hirschhorn"
     },
     {
       "place": "rosenberg-town"

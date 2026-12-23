@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1521-07-11",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Friedrich von Rosenberg, Fritz Zobel, Adam von Thüngen, Jörg Fuchs von Schweinshaupten, and Landa von Konsberg, acting for Christoph von Rosenberg; and Adam Schenk von Schenkenstein, Hans Zolner, Hans von Seckendorf, Wolf von Krelsheim, and Erasmus von Seckendorf, acting for Wiprecht von Wolffskeel, certify a settlement between Christoph von Rosenberg and Wiprecht von Wolffskeel concerning reciprocal claims, including claims arising from Christoph's wife Veronica's marriage portion; she was Weiprecht's sister. The issuers announce their seals.\n\nDate range: 11 July 1521 (Thursday after Kilian)\n\nSeal description: all missing."
     }
   ],
+  "facts": [
+    {
+      "person": "Friedrich von Rosenberg",
+      "type": "generic",
+      "content": "Represented Christoph von Rosenberg in a settlement with Weiprecht von Wolfskeel over mutual claims, including claims arising from Christoph’s wife Veronica’s marriage portion."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Adam Schenk"
@@ -22,9 +29,6 @@
     },
     {
       "person": "Erasmus von Seckendorf"
-    },
-    {
-      "person": "Friedrich von Rosenberg"
     },
     {
       "person": "Friedrich Zobel"

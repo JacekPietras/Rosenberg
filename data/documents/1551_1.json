@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1551",
   "label": "Uissigheim",
   "entries": [
@@ -48,10 +47,15 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
-    },
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "was in a legal dispute with Elector Friedrich III of the Palatinate over the lordship of Boxberg."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "boxberg-town"
     }

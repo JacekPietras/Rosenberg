@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1421",
   "label": [
     "to review",
@@ -37,37 +36,6 @@
   ],
   "facts": [
     {
-      "person": "Friedrich",
-      "personTitle": [
-        "Burggraf zu Nürnberg",
-        "Marggraf zu Brandenburg"
-      ],
-      "type": "generic",
-      "content": "asked Albrecht von Hohenlohe to become Geysell (hostage-surety) toward Konrad von Rosenberg der Ältere and to hang his seal with Friedrich's on the bond."
-    },
-    {
-      "person": "Friedrich",
-      "personTitle": [
-        "Burggraf zu Nürnberg",
-        "Marggraf zu Brandenburg"
-      ],
-      "type": "generic",
-      "content": "promised for himself, his heirs and successors to release Albrecht von Hohenlohe and his heirs from the Geysell-ship amicably and without damage to them."
-    },
-    {
-      "person": "Albrecht von Hohenlohe",
-      "personTitle": [
-        "Herr zu Hohenlohe"
-      ],
-      "type": "kin",
-      "of": "Friedrich",
-      "ofTitle": [
-        "Burggraf zu Nürnberg",
-        "Marggraf zu Brandenburg"
-      ],
-      "term": "Oheim"
-    },
-    {
       "person": "Konrad von Rosenberg",
       "personTitle": [
         "der Ältere"
@@ -76,9 +44,19 @@
       "content": "was named as the party toward whom Friedrich, Marggraf zu Brandenburg, asked Albrecht von Hohenlohe to become Geysell."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
+      "person": "Albrecht von Hohenlohe"
+    },
+    {
       "place": "brandenburg"
+    },
+    {
+      "person": "Friedrich",
+      "personTitle": [
+        "Marggraf zu Brandenburg"
+      ]
     },
     {
       "place": "hohenlohe"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1386-08-23",
   "label": "Uissigheim",
   "entries": [
@@ -20,6 +19,7 @@
       "content": "were to provide confirmation concerning annual revenues due from the Johanniterkommende and town of Boxberg to Würzburg cathedral chapter."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"

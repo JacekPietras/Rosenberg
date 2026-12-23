@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1565",
   "label": "Uissigheim",
   "research": "The archival abstract explicitly identifies subfile I as containing a 1565 Schüpfergrund settlement between Archbishop Daniel of Mainz and Albrecht von Rosenberg. 1565_19.json describes the agreement by those parties and names Oberschüpf Castle and its associated Mainz fiefs. 1565_17.json and 1565_20.json describe extracts of the same agreement. The named parties, year and estate identify the Uissigheim house. The abstracts leave the physical relationship between the surviving versions open.",
@@ -14,10 +13,15 @@
       "english": "Schüpf. Disputes between Electoral Mainz and the co-heirs of the Schüpf district (Tauberbischofsheim county) concerning territorial sovereignty in the Schüpfer Grund, especially in Sachsenflur, Ober- and Unterschüpf, Lengenrieden, Kupprichhausen (all in Tauberbischofsheim county), and Uffingen/Uettingen (?). The file is divided into fourteen subfiles. Enclosures include: the 1565 settlement between Archbishop Daniel of Mainz and Albrecht von Rosenberg concerning the Schüpfer Grund (subfile I);"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
-    },
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "made a settlement with Archbishop Daniel of Mainz concerning the Schüpfergrund."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "bischofsheim"
     },
@@ -32,6 +36,9 @@
     },
     {
       "place": "sachsenflur"
+    },
+    {
+      "place": "uiffingen"
     },
     {
       "place": "unterschuepf"

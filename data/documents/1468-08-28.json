@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1468-08-28",
   "label": [
     "to review",
@@ -24,12 +23,23 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Erasmus von Rosenberg",
+      "personTitle": [
+        "Amtmann zu Bischofsheim"
+      ],
+      "type": "generic",
+      "content": "Testified that, for strategic reasons during the feud, he had ordered the community to demolish farm buildings near the Hochhausen churchyard."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bischofsheim"
     },
     {
-      "person": "Erasmus von Rosenberg"
+      "place": "hochhausen"
     },
     {
       "place": "mainz"

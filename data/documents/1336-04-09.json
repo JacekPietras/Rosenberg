@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1336-04-09",
   "label": "Uissigheim",
   "entries": [
@@ -18,16 +17,9 @@
       ],
       "type": "generic",
       "content": "made a reconciliation with Count Heinrich von Hohnstein-Sondershausen on behalf of the Mainz foundation and cathedral chapter together with Domdekan Johann of Mainz and Bertold von Worbis."
-    },
-    {
-      "person": "Eberhard von Rosenberg",
-      "personTitle": [
-        "Ritter"
-      ],
-      "type": "generic",
-      "content": "promised with the other issuers to obtain Archbishop Baldewin’s document of consent."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans",

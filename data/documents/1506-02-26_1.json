@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1506-02-26",
   "label": "Uissigheim",
   "entries": [
@@ -17,6 +16,7 @@
       "content": "was a member of the noble von Rosenberg family."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Christiana von Rosenberg"

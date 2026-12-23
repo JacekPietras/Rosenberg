@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1451-03-26",
   "label": [
     "to review",
@@ -16,6 +15,17 @@
       "english": "Friedrich, Pfalzgraf bei Rhein, confirms the agreement between Albrecht (IV) von Österreich, Herzog and the city of Ulm and other cities concerning the pledges of Rottenburg am Neckar, Horb (Horwe), Binsdorf, and Schönberg, in accordance with the settlement made at Bamberg on 22 June 1450. He had accordingly scheduled a court day for 17 August 1450 (Monday after the Assumption), at Heidelberg, where both parties presented their positions. After the Austrian accounts were delivered to the cities' representatives, a further court day was scheduled for 29 October 1450 (Thursday after the feast of Simon and Jude the Apostles), when Friedrich, together with his councillors—Reinhard von Worms, Bischof; Jost von Venningen, Teutonic Grand Master; Johann Wildgraf zu Dhaun and Kyrburg, Rhinegrave zu Rheingrafenstein and Lower Bailiff in Alsace; Schaffrid zu Leiningen, Graf; Ludwig von Aste, doctor of both laws and cathedral provost at Worms; Friedrich von Flersheim; the knights Swicker von Sickingen and Philipp Vetzer von Geispolzheim; Master Bartholmes of St. Trudpert; Master Johannes Guldenkopf, chancellor; Master Konrad Degen, doctors of canon law; Master Johannes Ernst, licentiate in Holy Scripture and cathedral sacristan at Worms; Masters Johannes von Laudenburg and Johannes Wildenherz von Fritzlar, doctors of civil law; Jörg von Bach, Amtmann zu Ortenberg; Hans von Gemmingen, Amtmann zu Möckmühl; Dietrich von Sickingen, burgrave at Alzey; Ulrich von Rosenberg; Philipp von Udenheim, Amtmann zu Oppenheim; Martin Göler von Ravensburg; chamberlain Wendel von Gemmingen; and Friedrich Sturmfeder—now gives judgment. The judgment chiefly regulates the parties' mutual monetary claims and obligations. A court day for enforcing the judgment and administering the parties' oaths is set for 19 July 1451 at the town hall in Heidelberg.\n\nDate range: 26 March 1451.\n\nSeal description: One seal, detached from a blue-and-white silk cord.\n\nSealer: A."
     }
   ],
+  "facts": [
+    {
+      "person": "Ulrich von Rosenberg",
+      "personTitle": [
+        "Marschall"
+      ],
+      "type": "generic",
+      "content": "served among the counselors of Count Palatine Friedrich when he pronounced judgment in the dispute over the Rottenburg, Horb, Binsdorf and Schönberg pledges."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "alzey"
@@ -43,9 +53,6 @@
     },
     {
       "person": "Swicker von Sickingen"
-    },
-    {
-      "person": "Ulrich von Rosenberg"
     }
   ]
 }

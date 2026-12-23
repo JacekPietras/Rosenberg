@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1531-07-07",
   "place": "Aschaffenburg - Stadt [2]",
   "label": [
@@ -17,6 +16,14 @@
       "english": "Archbishop Albrecht appoints guardians for the children of the late Hans Georg von Aschhausen.\n\nBy this letter Archbishop Albrecht of Mainz confirms that the late Hans Georg von Aschhausen left several children, namely Götz, Wolff, Diethrich, and Philipp Jakob. Hans Georg’s widow [Barbara] petitioned him as territorial prince to provide guardians for her children.\n\nThe archbishop grants her request and appoints Hans von Berlichingen, Lorenz von Rosenberg, and Steffan Rüdt as their lawful tutors and guardians. They must represent the children and their property in and out of court, faithfully safeguard it for their benefit, and render an account at the proper time.\n\nThe guardians pledged to the archbishop and swore a personal oath to God and the saints to fulfill their duties conscientiously.\n\nThe archbishop announces that he will attach his seal to this letter.\n\nGiven at Aschaffenburg on Friday after the Visitation of Mary, 1531."
     }
   ],
+  "facts": [
+    {
+      "person": "Lorenz von Rosenberg",
+      "type": "generic",
+      "content": "was appointed one of the guardians of the children of the late Hans Georg von Aschhausen."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aschaffenburg"
@@ -29,9 +36,6 @@
     },
     {
       "person": "Hans von Berlichingen"
-    },
-    {
-      "person": "Lorenz von Rosenberg"
     }
   ]
 }

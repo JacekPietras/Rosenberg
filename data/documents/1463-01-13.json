@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1463-01-13",
   "label": "Uissigheim",
   "entries": [
@@ -26,9 +25,10 @@
       ],
       "personDeceased": true,
       "type": "generic",
-      "content": "held fiefs that reverted to Mainz after his death, including holdings at Huchhusen, Werpachhusen, Impfingen, Eiersheim, and Uissigheim."
+      "content": "had fiefs at Huchhusen, Werpachhusen, Impfingen, Eiersheim, and Uissigheim that reverted to Mainz after his death, including court rights, rents, grain dues, and tithes"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bischofsheim"

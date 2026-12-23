@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1627",
   "label": "Uissigheim",
   "research": "The Neuenstein archive names Georg Sigmund von Rosenberg as recipient of a reversal after an accused fugitive was arrested at Neubronn within Rosenberg cent jurisdiction. 1618-10-26_1.json identifies Georg Sigmund and his brother Albrecht Christoph as enfeoffed with the village of Neubronn, inherited from their brother Konrad. The same specific person and village interest support Uissigheim Rosenberg attribution.",
@@ -11,10 +10,15 @@
       "english": "Johann Söhnlein of Rothenburg, a theology student and former plague attendant here at Weikersheim, who had committed fornication and adultery with the wife of Hans Gruber, a burgher here, and then intended to leave with her, was caught again at Neubronn, a village within the Rosenberg cent jurisdiction, arrested, and returned here against a counter-reversal issued to Georg Siegmund von Rosenberg. Both were punished: after serving his imprisonment and swearing the oath of abjuration, Johann Söhnlein was banished from the territory, while Gruber’s wife was reconciled with her husband again after much effort.\n\nDate range: 1627.\n\nExtent: 22 documents."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Georg Siegmund von Rosenberg"
-    },
+      "person": "Georg Siegmund von Rosenberg",
+      "type": "generic",
+      "content": "received the arrested Johann Söhnlein at Neubronn under a written undertaking; Söhnlein was then punished and later expelled after imprisonment and swearing an Urfehde."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "rosenberg-town"
     },

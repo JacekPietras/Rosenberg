@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1413-02-27",
   "label": "Uissigheim",
   "entries": [
@@ -24,6 +23,7 @@
       "content": "received another bond from Bishop Johann von Brunn concerning the 8,000 florins, jointly with the Truchsessen and Berlichingen."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aub"

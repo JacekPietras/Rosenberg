@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1557",
   "label": "Uissigheim",
   "entries": [
@@ -13,10 +12,15 @@
       "english": "Co-plaintiffs/applicants/interveners: Prince-Abbot Wolfgang of Fulda; his court councillors Christoph von Uissigheim, Philipp von Mörlau called Böhm, Johann Israel von Zillenhart, Justus Studeus, Doctor of Laws and chancellor, and Valentin Klymhart, Master; and Blasius von Otterau, secretary of Fulda's court.\nCo-defendants/interveners: Georg von Rosenau and Christoph von Bastheim, and their wives Barbara and Margarethe, née von der Tann. Counsel for plaintiff: Dr. Jaspar Fichardt (1554).\nContemporary subject: summons. Modern subject: insults in Imperial Chamber Court pleadings. In a petition filed at the Imperial Chamber Court in 1556, the defendants accused the plaintiffs of partiality and falsifying records, and called the Prince-Abbot of Fulda a biased judge. They asked Fulda's court to release records for a proceeding against the brothers Eberhard and Christoph von der Tann concerning Fulda fiefs left by Hans Wolf von der Tann, brother of the defendant sisters Barbara von Rosenau and Margarethe von Bastheim, who died without issue in 1555 (see order no. 2223). Considering themselves insulted, the plaintiffs turned to the Imperial Chamber Court. Instances: Imperial Chamber Court, 1557. File notes: process began 1557. Prior instance: Fulda court."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Christoph von Uissigheim"
-    },
+      "person": "Christoph von Uissigheim",
+      "type": "generic",
+      "content": "was among the Fulda court councillors who joined the abbot as an intervening plaintiff in a dispute over alleged bias and document falsification in court pleadings."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "fulda-cathedral"
     },

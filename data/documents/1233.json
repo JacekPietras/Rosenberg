@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1233",
   "label": "Uissigheim",
   "entries": [
@@ -18,18 +17,27 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Eberhard von Uissigheim",
+      "type": "generic",
+      "content": "acted as surety and feoffee for Heinrich zu Eiersheim's sale of his property at Uissigheim to Bronnbach Abbey."
+    },
+    {
+      "person": "Arnold von Uissigheim",
+      "type": "generic",
+      "content": "acted as surety and feoffee for Heinrich zu Eiersheim's sale of his property at Uissigheim to Bronnbach Abbey."
+    },
+    {
+      "person": "Albrecht von Uissigheim",
+      "type": "generic",
+      "content": "acted as surety and feoffee for Heinrich zu Eiersheim's sale of his property at Uissigheim to Bronnbach Abbey."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
-      "person": "Albrecht von Uissigheim"
-    },
-    {
-      "person": "Arnold von Uissigheim"
-    },
-    {
       "place": "bronnbach"
-    },
-    {
-      "person": "Eberhard von Uissigheim"
     },
     {
       "person": "Heinrich zu Eiersheim"

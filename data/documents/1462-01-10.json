@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1462-01-10",
   "label": "Uissigheim",
   "entries": [
@@ -26,10 +25,17 @@
   "facts": [
     {
       "person": "Walpurga von Rosenberg",
-      "type": "generic",
-      "content": "sold the Fronwiese at Bretzingen to the chapel of Our Lady at Dornberg with her husband Georg von Hardheim."
+      "type": "estate",
+      "placeIds": [
+        "bretzingen"
+      ],
+      "estateType": "sold",
+      "propertyType": "land",
+      "tenure": "unknown",
+      "description": "Sold the Fronwiese at Bretzingen to the chapel of Our Lady at Dornberg with her husband Georg von Hardheim for 300 gulden."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bretzingen"

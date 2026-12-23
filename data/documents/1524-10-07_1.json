@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1524-10-07",
   "label": "Uissigheim",
   "entries": [
@@ -20,6 +19,7 @@
       "content": "joined the division of the estate of Hans von Ingelheim and Margareth von Handschuhsheim."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "handschuhsheim"

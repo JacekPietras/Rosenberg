@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1420-01-03",
   "label": "Uissigheim",
   "entries": [
@@ -29,12 +28,7 @@
         "gesessen zu Röttingen"
       ],
       "type": "generic",
-      "content": "sold one third of the tithe at Schweinberg to Eberhard Pfale."
-    },
-    {
-      "person": "Eberhard Pfale",
-      "type": "generic",
-      "content": "sold one third of the tithe at Schweinberg to Reinhard von Hardheim."
+      "content": "Sold one third of the tithe at Schweinberg to Eberhard Pfale, who then sold it to Reinhard von Hardheim."
     },
     {
       "person": "Hans zu Würzburg",
@@ -42,9 +36,10 @@
         "Bischof von Würzburg"
       ],
       "type": "generic",
-      "content": "granted Reinhard von Hardheim one third of the tithe at Schweinberg."
+      "content": "Granted Reinhard von Hardheim the third of the tithe at Schweinberg that Reinhard had bought through Eberhard Pfale."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Hans",

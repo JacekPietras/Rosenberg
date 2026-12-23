@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1617-1617",
   "label": "Uissigheim",
   "research": "The abstract identifies co-heirs Albrecht Christoph and Georg Sigmund von Rosenberg with Wolf von Stetten and Wolf Heinrich von Ega in a petition involving Oberschüpf. Neumaier identifies Albrecht Christoph zu Waldmannshofen and Georg Sigmund zu Haltenbergstetten as brothers of the Uissigheim Rosenberg line (https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/24829/file/BLB_Neumaier_Odenwald_Reichsritterschaft.PDF#page=34); their joint appearance and Schüpf coheirship strengthen the match.",
@@ -14,6 +13,14 @@
       "english": "Bound file concerning the homicide committed by Vogteischultheiß Lorenz Helmlin, who struck Hans Schmidt, called Gamberger, during an inn brawl at Oberschippach, causing his death (142 folios).\n\nContents and enclosures: reports by the bailiff of Tauberbischofsheim and the Schultheiß of Königshofen; memorials from Helmlin, the Schultheiß of “Egi,” to the Archbishop, as well as from his wife and children; petition by the community of Oberschüpf to Archbishop Johann Schweickard and by the co-heirs Albrecht Christof and Georg Siegmund von Rosenberg, Wolfgang von Stetten, and Wolf Heinrich von Ega to the Mainz territorial government; list of lodging expenses for the Schultheiß imprisoned at Königshofen on the Tauber."
     }
   ],
+  "facts": [
+    {
+      "subject": "Albrecht Christoph and Georg Siegmund von Rosenberg",
+      "type": "generic",
+      "content": "joined the community of Oberschüpf in petitioning the Mainz government concerning the homicide committed by Lorenz Helmlin."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht Christoph von Rosenberg"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1403-02-22",
   "label": "Uissigheim",
   "entries": [
@@ -36,27 +35,12 @@
     {
       "person": "Engelhard von Rosenberg",
       "type": "generic",
-      "content": "sold the property and dues in Schweinberg to Heintz Stumpff of Schweinberg and his wife Anne, jointly with Eberhard von Rosenberg and Anne von Bebenburg; the property was freehold and the dues were held as fiefs."
-    },
-    {
-      "person": "Eberhard von Rosenberg",
-      "type": "generic",
-      "content": "sold their property and dues in Schweinberg to Heintz Stumpff of Schweinberg and his wife Anne, jointly with his father Engelhard von Rosenberg and Anne von Bebenburg."
-    },
-    {
-      "person": "Anna von Bebenburg",
-      "type": "generic",
-      "content": "sold their property and dues in Schweinberg to Heintz Stumpff of Schweinberg and his wife Anne, jointly with Engelhard and Eberhard von Rosenberg."
+      "content": "sold his allodial property at Schweinberg and the fief-held dues there to Heintz Stumpff and his wife Anne, jointly with his son Eberhard and Eberhard’s wife Anna von Bebenburg, for 200 Rhenish gulden and half a Tauber-measure fuder of wine."
     },
     {
       "person": "Engelhard von Rosenberg",
       "type": "generic",
-      "content": "was obliged with the other sellers to compensate the buyers for losses from third-party claims arising within a year and a day, and to perform Einlager at Hardheim if they failed to pay."
-    },
-    {
-      "person": "Eberhard von Rosenberg",
-      "type": "generic",
-      "content": "was obliged with the other sellers to compensate the buyers for losses from third-party claims arising within a year and a day, and to perform Einlager at Hardheim if they failed to pay."
+      "content": "was bound with the other sellers to compensate the buyers for third-party claims arising within a year and a day and, if payment was not made, to perform Einlager at Hardheim."
     },
     {
       "person": "Engelhard von Rosenberg",
@@ -69,6 +53,7 @@
       "content": "sealed the charter as a seller."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "burg-schweinberg"

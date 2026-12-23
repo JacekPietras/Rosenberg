@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1561",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,25 @@
       "english": "Enfeoffment of the Lords von Rosenberg with a fief at Edelfingen and parish-collation rights at Balbach and Schwaigern."
     }
   ],
+  "facts": [
+    {
+      "subject": "the Lords von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "edelfingen"
+      ],
+      "estateType": "acquired",
+      "propertyType": "unknown",
+      "tenure": "fief",
+      "description": "Received an unspecified fief at Edelfingen against enfeoffing their own property."
+    },
+    {
+      "subject": "the Lords von Rosenberg",
+      "type": "generic",
+      "content": "received parish-collation rights at Balbach and Schwaigern against enfeoffing their own property."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "edelfingen"

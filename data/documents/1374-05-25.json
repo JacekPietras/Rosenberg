@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1374-05-25",
   "label": "Uissigheim",
   "entries": [
@@ -17,7 +16,7 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "took part in deciding the dispute over the notary’s conduct concerning the parties’ properties at Tetwang."
+      "content": "with Heinrich Mulstein and Sifrit Homburg, decided the dispute over the notary’s conduct concerning the parties’ properties at Tetwang and ruled that the notary must not go beyond the gutter."
     },
     {
       "person": "Engelhard von Rosenberg",
@@ -25,15 +24,19 @@
         "Komtur zu Virnsberg"
       ],
       "type": "generic",
-      "content": "appeared as a party in the dispute over the notary’s conduct concerning the parties’ properties at Tetwang."
+      "content": "as commander of the house at Virnsberg, appeared as a party in the dispute concerning the parties’ properties at Tetwang and the notary’s conduct."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rothenburg"
     },
     {
       "person": "Siegfried Homburg"
+    },
+    {
+      "place": "virnsberg"
     }
   ]
 }

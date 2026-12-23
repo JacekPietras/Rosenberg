@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1419-07-22",
   "label": "Uissigheim",
   "entries": [
@@ -24,10 +23,15 @@
       "english": "Fourteen days earlier, on St Margaret's Day, Count Palatine Ludwig of the Rhine, as von Rosenberg's feudal lord, had already consented to the sale of the last-mentioned quarter of the rent."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Arnold von Rosenberg"
-    },
+      "person": "Arnold von Rosenberg",
+      "type": "generic",
+      "content": "received the Palatine fief lord’s consent to sell to Schöntal Abbey an annual rent from goods at Gommersdorf belonging to his quarter of Boxberg Castle."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "boxberg-town"
     },
@@ -36,6 +40,9 @@
     },
     {
       "place": "rosenberg-town"
+    },
+    {
+      "place": "schoental-monastery"
     }
   ]
 }

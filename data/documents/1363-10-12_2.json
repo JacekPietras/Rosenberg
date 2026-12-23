@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1363-10-12",
   "place": "Lengenfeld",
   "label": "Uissigheim",
@@ -11,12 +10,15 @@
       "english": "Ruprecht, Count Palatine, provides that, if he should die in a foreign land and Konrad von Rosenberg, his vitztum zu Amberg, is still alive, his heirs shall pay Conrad 400 pounds Heller before removing him from his office. Karlsruhe copybook 464, fol. 33v."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "vitztum_zu_Heidelberg",
       "personTitle": [
         "Vizedom zu Amberg"
-      ]
+      ],
+      "type": "generic",
+      "content": "was to receive 400 pounds Heller from the Count Palatine’s heirs before being dismissed from office, if he were still alive when the Count Palatine died abroad."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

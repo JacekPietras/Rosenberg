@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1555",
   "label": "Uissigheim",
   "entries": [
@@ -302,15 +301,20 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "petitioned the Imperial Diet concerning the former Swabian League’s occupation of Haus Boxberg."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht",
       "personTitle": [
         "Marggraf zu Brandenburg"
       ]
-    },
-    {
-      "person": "Albrecht von Rosenberg"
     },
     {
       "place": "boxberg-town"

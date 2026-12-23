@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1414",
   "label": "Uissigheim",
   "entries": [
@@ -13,15 +12,20 @@
       "english": "Hans von Rosenberg, Schultheiß zu Nuremberg, and the lay judges of the city of Nürnberg confirm, on the testimony of Stephan Coler and Paul Vorchtel, that Weygel Graser, as guardian of Alheid Swegler, relinquished all rights to the estate at Ottensoos (Otensaß, district of Lauf an der Pegnitz) on behalf of Alheid Swegler’s daughter, as did Hertel Reyn and his wife Gerhaus."
     }
   ],
-  "mention": [
-    {
-      "place": "nuremberg"
-    },
+  "facts": [
     {
       "person": "schultheiss_zu_nurnberg",
       "personTitle": [
         "Schultheiß zu Nürnberg"
-      ]
+      ],
+      "type": "generic",
+      "content": "confirmed, with the Nürnberg aldermen, the surrender of rights in the estate at Ottensoos for Alheid Swegler’s daughter."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "nuremberg"
     }
   ]
 }

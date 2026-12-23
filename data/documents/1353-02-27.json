@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1353-02-27",
   "place": "Würzburg",
   "label": "Uissigheim",
@@ -15,71 +14,28 @@
   ],
   "facts": [
     {
-      "person": "Heinrich",
-      "personTitle": [
-        "Dekan des Domkapitels"
-      ],
-      "type": "generic",
-      "content": "issued the chapter's consent for the bishop to sell or pledge property of the diocese of Würzburg, and sealed it with the chapter's seal."
-    },
-    {
-      "person": "Albrecht",
-      "personTitle": [
-        "Bischof zu Würzburg"
-      ],
-      "type": "generic",
-      "content": "was permitted by the cathedral chapter to pledge or sell property of the diocese of Würzburg, and bound himself not to alienate immovable goods without the chapter's consent."
-    },
-    {
-      "person": "Gotfried von Niedeck",
-      "personTitle": [
-        "Archidiakon"
-      ],
-      "type": "generic",
-      "content": "was one of the seven persons deputed to receive and keep the money from pledges and sales of diocesan property and to apply it to recovering fiefs and goods of the church of Würzburg."
-    },
-    {
-      "person": "Hans Schenk von Erbach",
-      "personTitle": [
-        "Archidiakon"
-      ],
-      "type": "generic",
-      "content": "was one of the seven persons deputed to receive and keep the money from pledges and sales of diocesan property and to apply it to recovering fiefs and goods of the church of Würzburg."
-    },
-    {
-      "person": "Hans von Grumbach",
-      "personTitle": [
-        "Archidiakon"
-      ],
-      "type": "generic",
-      "content": "was one of the seven persons deputed to receive and keep the money from pledges and sales of diocesan property and to apply it to recovering fiefs and goods of the church of Würzburg."
-    },
-    {
       "person": "Hans von Rosenberg",
       "personTitle": [
         "Domherr"
       ],
       "type": "generic",
-      "content": "was one of the seven persons deputed to receive and keep the money from pledges and sales of diocesan property and to apply it to recovering fiefs and goods of the church of Würzburg."
-    },
-    {
-      "person": "Engelhard von Bebenburg",
-      "personTitle": [
-        "Domherr"
-      ],
-      "type": "generic",
-      "content": "was one of the seven persons deputed to receive and keep the money from pledges and sales of diocesan property and to apply it to recovering fiefs and goods of the church of Würzburg."
-    },
-    {
-      "person": "Ernst von Rysthenhusen",
-      "personTitle": [
-        "Domherr"
-      ],
-      "type": "generic",
-      "content": "was one of the seven persons deputed to receive and keep the money from pledges and sales of diocesan property and to apply it to recovering fiefs and goods of the church of Würzburg."
+      "content": "was one of the seven persons deputed by the Würzburg cathedral chapter to receive and keep money from pledges and sales of diocesan property for recovering the church’s fiefs and goods."
     }
   ],
+  "need_fact_review": false,
   "mention": [
+    {
+      "person": "Engelhard von Bebenburg"
+    },
+    {
+      "person": "Gotfried von Niedeck"
+    },
+    {
+      "person": "Hans Schenk von Erbach"
+    },
+    {
+      "person": "Hans von Grumbach"
+    },
     {
       "place": "wurzburg"
     }

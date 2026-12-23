@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1558",
   "label": [
     "to review",
@@ -19,6 +18,7 @@
       "english": "Settlement between Ulrich von Knöringen and Kaspar Fischer, “servant” of Albrecht von Rosenberg.\n\nContains/inserted note: Note: no original charter; see Gemeinbuch X, fol. 56."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Rosenberg"

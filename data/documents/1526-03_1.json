@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1526-03",
   "label": "Uissigheim",
   "entries": [
@@ -13,9 +12,12 @@
       "english": "List of damages of Zaisolph von Rosenberg."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Zaisolph von Rosenberg"
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "was associated with a list of damages."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

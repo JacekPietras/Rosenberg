@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1362-01-23",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,29 @@
       "english": "The brothers Konrad von Uissigheim der Ältere, Konrad von Uissigheim, and Eberhard called von Rannenberg, noble squires, acknowledge that they have bound themselves to Archbishop Gerlach with their quarter of Zwingenberg Castle, which they purchased, according to the terms of the inserted charter of the people of Zwingenberg dated 26 July 1357."
     }
   ],
+  "facts": [
+    {
+      "person": "Konrad von Uissigheim",
+      "type": "sibling",
+      "of": "Konrad von Uissigheim"
+    },
+    {
+      "person": "Konrad von Uissigheim",
+      "type": "sibling",
+      "of": "Eberhard gen. von Rannenberg"
+    },
+    {
+      "person": "Konrad von Uissigheim",
+      "type": "sibling",
+      "of": "Eberhard gen. von Rannenberg"
+    },
+    {
+      "subject": "the brothers von Uissigheim",
+      "type": "generic",
+      "content": "purchased a quarter of Zwingenberg Castle and bound themselves to Archbishop Gerlach with that share under the terms of the 1357 charter."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Eberhard",

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1599",
   "label": [
     "to review",
@@ -16,6 +15,14 @@
       "english": "Designation of the lords von Rosenberg and the Counts von Hatzfeld as members of the Imperial Knighthood, especially their membership in the Odenwald knightly canton, and disputes with the Knighthood over its assessments.\n\nTerm: (1599) 1613–1657.\n\nExtent: 1 volume."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg lords",
+      "type": "generic",
+      "content": "were designated to the Imperial Knighthood, including membership in the Odenwald knightly canton, and disputed assessments with the knighthood (records cover 1599–1657)."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

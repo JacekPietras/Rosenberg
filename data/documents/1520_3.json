@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1520",
   "label": "Uissigheim",
   "entries": [
@@ -10,18 +9,26 @@
       "english": "Gabriel von Stetten sells Albrecht von Hohenlohe properties and rents at Jungholzhausen, the bailiwick over the Comburg properties, and his share in the Eichholz there, subject to the Stetten family's right of redemption.\nParchment, two seals: Gabriel von Stetten; Friedrich von Rosenberg (brother-in-law).\n\nDate range: 1520\n\nExtent: 1 document."
     }
   ],
+  "facts": [
+    {
+      "person": "Friedrich von Rosenberg",
+      "type": "generic",
+      "content": "sealed Gabriel von Stetten’s sale of property and revenues at Jungholzhausen."
+    },
+    {
+      "person": "Friedrich von Rosenberg",
+      "type": "kin",
+      "of": "Gabriel von Stetten",
+      "term": "Schwager"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Hohenlohe"
     },
     {
       "place": "comburg-stiftskirche"
-    },
-    {
-      "person": "Friedrich von Rosenberg"
-    },
-    {
-      "person": "Gabriel von Stetten"
     },
     {
       "place": "stetten"

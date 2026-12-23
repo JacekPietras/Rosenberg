@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1456-05-08",
   "label": "Uissigheim",
   "entries": [
@@ -19,21 +18,22 @@
   ],
   "facts": [
     {
+      "person": "Thomas von Rosenberg",
+      "type": "generic",
+      "content": "received, with the other named creditors, a redeemable annual rent of 150 Rhenish florins secured on taxes from Haßfurt, Volkach and Keller for 3,000 Rhenish florins."
+    },
+    {
       "person": "Ulrich von Rosenberg",
       "type": "generic",
-      "content": "received an annual rent secured on the village of Köhler from Bishop Johann von Grumbach."
+      "content": "received, with the other named creditors, a redeemable annual rent of 150 Rhenish florins secured on taxes from Haßfurt, Volkach and Keller for 3,000 Rhenish florins."
     },
     {
       "person": "Georg von Rosenberg",
       "type": "generic",
-      "content": "received an annual rent secured on the village of Köhler from Bishop Johann von Grumbach."
-    },
-    {
-      "person": "Thomas von Rosenberg",
-      "type": "generic",
-      "content": "received an annual rent secured on the village of Köhler from Bishop Johann von Grumbach."
+      "content": "received, with the other named creditors, a redeemable annual rent of 150 Rhenish florins secured on taxes from Haßfurt, Volkach and Keller for 3,000 Rhenish florins."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans von Absberg"

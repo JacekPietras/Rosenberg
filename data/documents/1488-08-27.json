@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1488-08-27",
   "label": "Uissigheim",
   "entries": [
@@ -24,5 +23,6 @@
       "type": "generic",
       "content": "established together with her husband a perpetual Thursday procession with the Most Holy Sacrament and a High Mass in the parish church of St. Andreas at Weyssenburgk on the Rüttmanßperg, and requested the bishop’s confirmation."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

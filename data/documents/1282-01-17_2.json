@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1282-01-17",
   "place": "Oppenheim",
   "label": "Uissigheim",
@@ -11,6 +10,14 @@
       "english": "The Counts Ludwig and Gerhard von Rieneck make a settlement with Bishop Berthold of Würzburg, following the instructions of the arbitrators appointed for this purpose by the king (Brother Gerhard von Hirschberg, the brothers Eberhard and Ulrich von Schlüsselberg, and Gottfried von Brauneck), concerning everything that had occurred between them since the settlement concluded at Nuremberg “on the king's behalf.” The matter chiefly concerns settlement of a homicide, for which some notable provisions were made. Witnesses: the named arbitrators, then Wolfrat von Eberstein, Count Rudolf von Wertheim, Sibot von Walhusen, Dietrich Phal, Eberhard von Uissigheim, and Horant, Vogt zu Rieneck. German text. Archive of the Historical Society of Lower Franconia 3, 23. Monumenta Boica 37, 543. The first settlement mentioned here, mediated by King Rudolf at Nuremberg, must have occurred during his stay there in July and August 1281; see no. 1383."
     }
   ],
+  "facts": [
+    {
+      "person": "Eberhard von Uissigheim",
+      "type": "generic",
+      "content": "witnessed the settlement between the counts Ludwig and Gerhard von Rieneck and Bishop Berthold of Würzburg."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Berthold",
@@ -20,9 +27,6 @@
     },
     {
       "person": "Dietrich Pahl"
-    },
-    {
-      "person": "Eberhard von Uissigheim"
     },
     {
       "place": "eberstein"

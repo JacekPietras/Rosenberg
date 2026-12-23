@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1509-09-13",
   "label": "Uissigheim",
   "entries": [
@@ -13,10 +12,18 @@
       "english": "Pauls Lebetzer, Melcher Lebetzer, Heintz Troß, Claus Keßler, Hanns Startz, Claus Meder, Peter Bamberger, Heintz Cleyn, Baltazar Casperlein, Peter Startz, Mertein Awracher, and Pauls Krey, all resident at Sickershausen, undertake to pay an annual perpetual rent of 12 Rhenish florins to Herr Sigmundt von Randis, holder and possessor of the vicarage at Eybach near Nuremberg, in return for the capital of 200 florins he paid them, with the perpetual rent redeemable by agreement. The following are appointed guarantors and principal debtors, bound to lodge in an inn at Kitzingen if payment is defaulted: Pauls Lebetzer, Melcher Lebetzer, Hanns Startz, Claus Meder, Heintz Cleyn, and Peter Startz. Seals: the squires Arnold von Uissigheim and Peter von Randerßacker. Authentication: with two attached seals."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Arnold von Uissigheim"
-    },
+      "person": "Arnold von Uissigheim",
+      "personTitle": [
+        "Junker"
+      ],
+      "type": "generic",
+      "content": "Sealed the perpetual-rent contract made by residents of Sickershausen with Sigmund von Randis."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "nuremberg"
     }

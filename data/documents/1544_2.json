@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1544",
   "label": "Uissigheim",
   "entries": [
@@ -142,9 +141,12 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "was the subject of letters in the Landgrave’s records concerning the Diet at Worms."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

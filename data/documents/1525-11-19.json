@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1525-11-19",
   "label": "Uissigheim",
   "research": "Georg von Rosenberg’s Reichelsburg damage matches the 1525 destruction while he was Würzburg Amtmann there; the identification of Schwaigern with Schweigern remains uncertain. The images are of the entire archival file and have not been allocated to specific items.",
@@ -616,10 +615,15 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Georg von Rosenberg"
-    },
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "settled with Mergentheim, Neuhaus, and Gelchsheim for 400 florins over damage to his properties at Schwaigern and Reichelsburg."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "neuhaus"
     },

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1451",
   "label": [
     "to review",
@@ -16,10 +15,15 @@
       "english": "Letter from Ulrich von Rosenberg to Zaisolph von Adelsheim"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Ulrich von Rosenberg"
-    },
+      "person": "Ulrich von Rosenberg",
+      "type": "generic",
+      "content": "Wrote to Zeisolf von Adelsheim."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Zaisolph von Adelsheim"
     }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1484",
   "label": "Uissigheim",
   "research": "The archive description lists a Würzburg bishopric agreement and Philipp von Uissigheim’s letter on a meeting of Franconian knights; it does not list the agreement’s participants or any Rosenberg. Uissigheim is associated with the early Uissigheim family, but the name alone does not establish that this particular letter documents Rosenberg kin or affairs. A participant list or the letter itself is needed before proposing deletion or a family.",
@@ -11,15 +10,20 @@
       "english": "Agreement between Bishop Johann of Würzburg and the counts, lords, and knights of the Prince-Bishopric of Würzburg.\n\nDate range: 1461, 1484, 1562\n\nAlso contains: Letter from Philipp von Uissigheim concerning the meeting of the Franconian knights (1484)"
     }
   ],
+  "facts": [
+    {
+      "person": "Philipp von Uissigheim",
+      "type": "generic",
+      "content": "Wrote regarding a meeting of the Franconian knights in 1484."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Hans",
       "personTitle": [
         "Bischof zu Würzburg"
       ]
-    },
-    {
-      "person": "Philipp von Uissigheim"
     },
     {
       "place": "wurzburg"

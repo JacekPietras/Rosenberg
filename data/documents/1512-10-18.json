@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1512-10-18",
   "label": "Uissigheim",
   "entries": [
@@ -18,6 +17,24 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "estate",
+      "placeIds": [
+        "rosenberg-town",
+        "eubigheim",
+        "hohenstadt",
+        "boffsheim",
+        "sindolsheim"
+      ],
+      "estateType": "sold",
+      "propertyType": "tithe",
+      "tenure": "unknown",
+      "description": "Arnold von Rosenberg and his sons Hans Melchior, Hans Kaspar and Hans Thomas sold various tithes and revenues at these places to St. Juliana in Mosbach."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Arnold von Rosenberg"

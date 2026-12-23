@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1403-01-03",
   "place": "Nürnberg",
   "label": "Uissigheim",
@@ -11,12 +10,23 @@
       "english": "He acknowledges that he owes Peter Haberkorn 350 florins: 350 florins on Count Friedrich of Henneberg’s account, which he owes him, and 100 on his own account, because they have followed his request to settle amicably the disputes and dissension that had arisen between them. He promises to pay the debt from the taxes accruing to him and the city of Schweinfurt over the next two years: half on the coming St Martin’s Day and the other half one year after that, giving Peter a sealed receipt each year for the people of Schweinfurt. Any shortfall in the 350 florins after the prescribed term will be paid by the king from other funds. He appoints as sureties Arnold von Rosenberg the Elder, Amtmann zu Lauda, and Aphel Fachs, who are to perform entry into lodging at Schweinfurt. The king and the sureties seal."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Arnold von Rosenberg",
       "personTitle": [
         "Amtmann zu Lauda",
         "der Ältere"
+      ],
+      "type": "generic",
+      "content": "Was appointed a surety by King Ruprecht for the debt arrangement with Peter Haberkorn and was to perform Einlager in Schweinfurt."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "person": "König Ruprecht",
+      "personTitle": [
+        "König"
       ]
     },
     {

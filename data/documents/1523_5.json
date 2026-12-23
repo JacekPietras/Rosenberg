@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1523",
   "label": [
     "to review",
@@ -19,12 +18,17 @@
       "english": "Copybook compiled by the notaries Georg Schleenrieth and Gabriel Gallenmeyer.\n\nContents: p. 85: Agreement between Weiprecht and Wende von Wolffskeel, concluded by Wolf von Crailsheim, Hans von Grumbach, Friedrich von Rosenberg, Adam Schenk von Schenkenstein, and Peter von Randersacker, concerning fields in the territories of Albertshausen and Üngershausen, the chapel in Reichenberg Castle, and other matters, 1523."
     }
   ],
+  "facts": [
+    {
+      "person": "Friedrich von Rosenberg",
+      "type": "generic",
+      "content": "was party to a contract concerning fields in the districts of Albertshausen and Üngershausen and other matters."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Adam Schenk"
-    },
-    {
-      "person": "Friedrich von Rosenberg"
     },
     {
       "person": "Hans von Grumbach"

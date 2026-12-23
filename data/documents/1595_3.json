@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1595",
   "label": [
     "to review",
@@ -16,6 +15,14 @@
       "english": "Toll passes of the lords von Rosenberg.\n\nTerm: 1595–1624.\n\nExtent: 1 file."
     }
   ],
+  "facts": [
+    {
+      "subject": "the Lords von Rosenberg",
+      "type": "generic",
+      "content": "held toll passes."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

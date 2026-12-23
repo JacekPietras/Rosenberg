@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1473-09-30",
   "label": [
     "to review",
@@ -21,10 +20,15 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Georg von Rosenberg"
-    },
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "Was one of the guarantors for Wiprecht and Wilhelm von Mergentheim called Sützel in their debt to Count Johann of Wertheim."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Hans von Wertheim",
       "personTitle": [

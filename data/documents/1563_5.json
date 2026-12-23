@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1563",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Matters concerning the parish of Rinderfeld.\n\nDuration of the collection: 1563–1572, 1591, 1625–1631, 1646–1651.\n\nContains: 1. Petition by Zaisolph von Rosenberg to Margrave Georg Friedrich of Brandenburg-Ansbach for confirmation of Kilian Graiß as pastor of Rinderfeld (later copy), 1563."
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "asked Margrave Georg Friedrich of Brandenburg-Ansbach to confirm Kilian Graiß as parish priest at Rinderfeld."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Georg Friedrich",
@@ -19,9 +26,6 @@
     },
     {
       "place": "rinderfeld"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

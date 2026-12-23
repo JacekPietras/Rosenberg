@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1504-11-02",
   "place": "Baumburg (Kloster bei Altenmarkt)",
   "label": "Uissigheim",
@@ -11,9 +10,12 @@
       "english": "Blasius Hölzl to Dr. Konrad Peutinger: (1) Hölzl fears that his last letters and secret request were lost, since he received no answer. Baunburg, 2 November 1504. — BLASI HÖLTZL, signed. (2) For the new war report, Hölzl tells him: Since the capture of Kufstein (17 October), Altpeurn Castle near Rosenheim (by Neubeuern) was captured, then Marquartstein Castle, then Traunstein Castle and town. Georg von Rosenberg fled that town with 80 horsemen and 150 foot soldiers shortly before its capture. (3) Thereafter Trostberg Castle and town were captured. Yesterday evening (1 November) the troops encamped around Baumburg monastery, where they remained today as well. Hölzl currently has no time for further reports. In haste at Baunburg, 2 November 1504. — BLASI HÖLTZL, signed."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Georg von Rosenberg"
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "escaped from Traunstein shortly before its capture with 80 cavalry and 150 foot soldiers."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

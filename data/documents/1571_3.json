@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1571",
   "label": "Uissigheim",
   "entries": [
@@ -10,10 +9,20 @@
       "english": "The fief of the patronage right at Oberbalbach in the possession of Hans Karius von Rosenberg, 1571."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Hans Karius von Rosenberg"
-    },
+      "person": "Hans Karius von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "oberbalbach"
+      ],
+      "estateType": "kept",
+      "propertyType": "patronage",
+      "tenure": "fief"
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "oberbalbach"
     }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1416-05-09",
   "label": "Uissigheim",
   "entries": [
@@ -10,16 +9,21 @@
       "english": "Hans Lose zu Biberehren sells to Konrad von Weinsberg and his wife Anna an annual rent charged on a farmstead at Biberehren, which he had purchased from Junker Wiprecht von Ehenheim, called Wild, for 34 pounds of Heller.\nParchment; seal: Junker Reinhard von Uissigheim, Vogt zu Weikersheim.\n\nTerm: 9 May 1416, no place of issue\n\nExtent: 1 charter"
     }
   ],
-  "mention": [
-    {
-      "person": "Konrad von Weinsberg"
-    },
+  "facts": [
     {
       "person": "Reinhard von Uissigheim",
       "personTitle": [
-        "Junker",
-        "Vogt zu Weikersheim"
-      ]
+        "Vogt zu Weikersheim",
+        "Junker"
+      ],
+      "type": "generic",
+      "content": "sealed Hans Lose’s sale of an annuity on a farmstead at Biberehren to Konrad von Weinsberg and Anna."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "person": "Konrad von Weinsberg"
     },
     {
       "person": "Wiprecht von Ehenheim",

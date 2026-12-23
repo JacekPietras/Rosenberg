@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1466",
   "label": [
     "to review",
@@ -24,6 +23,7 @@
       ]
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Friedrich von Rosenberg"

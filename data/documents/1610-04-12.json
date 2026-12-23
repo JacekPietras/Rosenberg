@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1610-04-12",
   "label": "Uissigheim",
   "research": "The charter names Brigitta née Rosenberg and husband Hans Joachim von Seckendorff zu Jochsberg. 1609_8.json identifies the same couple and records her prior widowhood; 1628_9.json explicitly names Hans Joachim zu Jochsberg as brother-in-law of Albrecht Christoph von und zu Rosenberg. The husband and kinship support Uissigheim, with some uncertainty about the exact legal path of the brother-in-law relationship.",
@@ -14,16 +13,29 @@
       "english": "Margrave Joachim Ernst zu Brandenburg grants the liege lord's consent to the dower settlement made by Hans Joachim von Seckendorf zu Jochsberg for his wife Brigitta, née von Rosenberg, in the amount of 6,000 florins (3,000 florins marriage portion and 3,000 florins counter-dower), charged on his third share of the seat of Jochsberg with all its appurtenances. This is also to serve as her widow's residence; 80 florins per year are assessed for construction and firewood. Seal: A."
     }
   ],
-  "mention": [
-    {
-      "person": "Brigitta von Rosenberg"
-    },
+  "facts": [
     {
       "person": "Hans Joachim von Seckendorf",
       "personTitle": [
         "zu Jochspurg"
-      ]
+      ],
+      "type": "spouse",
+      "of": "Brigitta von Rosenberg"
     },
+    {
+      "person": "Brigitta von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "jochspurg"
+      ],
+      "estateType": "acquired",
+      "propertyType": "right",
+      "tenure": "unknown",
+      "description": "A 6,000-florin dower (3,000-florin dowry and 3,000-florin counter-dower) was secured on her husband’s one-third share of Jochsberg, which was also designated as her widow’s residence."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Joachim Ernst",
       "personTitle": [

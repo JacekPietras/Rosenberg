@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1472-10-25",
   "label": "Uissigheim",
   "entries": [
@@ -17,16 +16,11 @@
     {
       "person": "Ulrich von Rosenberg",
       "type": "generic",
-      "content": "had the perpetual rent from Röttingen, which Bishop Johann of Würzburg had sold him in 1456, redeemed by Bishop Rudolf."
+      "content": "was associated with the 50-gulden perpetual rent from Röttingen that Bishop Johann had sold him in 1456; Bishop Rudolf later redeemed the rent for 5,000 gulden from Johannes von Heideck and his wife Veronika."
     }
   ],
+  "need_fact_review": false,
   "mention": [
-    {
-      "person": "Bischof Hans",
-      "personTitle": [
-        "Bischof zu Würzburg"
-      ]
-    },
     {
       "person": "Bischof Rudolf",
       "personTitle": [

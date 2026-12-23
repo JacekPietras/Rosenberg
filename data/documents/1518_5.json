@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1518",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Arbitration award by Count Palatine Friedrich and Margrave Kasimir of Brandenburg in the disputes over Boxberg between Hans Thomas von Rosenberg and his brothers, on the one hand, and Georg von Rosenberg and his brothers, on the other.\n\nTerm: 1518\n\nExtent: 1 document."
     }
   ],
+  "facts": [
+    {
+      "subject": "Hans Thomas von Rosenberg and his brothers, and Georg von Rosenberg and his brothers",
+      "type": "generic",
+      "content": "were parties to an arbitration by Pfalzgraf Friedrich and Markgraf Kasimir concerning disputes over Boxberg."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"

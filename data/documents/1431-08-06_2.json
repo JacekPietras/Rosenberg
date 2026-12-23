@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1431-08-06",
   "label": "Uissigheim",
   "entries": [
@@ -33,6 +32,7 @@
       "content": "received payment from Nürnberg on behalf of Heydingsfelt and Bernheim at the command of King Sigmund."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Balthasar von Thüngen"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1368-03-17",
   "label": "Uissigheim",
   "entries": [
@@ -18,9 +17,17 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Anna von Rosenberg",
+      "type": "generic",
+      "content": "declared that no income from the tithe at Großrinderfeld had been assigned to her."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
-      "person": "Anna von Rosenberg"
+      "place": "grossrinderfeld"
     },
     {
       "person": "Hans Pahl von Grünsfeld"

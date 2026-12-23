@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1546-02-22",
   "label": "Uissigheim",
   "entries": [
@@ -13,15 +12,26 @@
       "english": "Feudal acknowledgment by Lorenz von Rosenberg to Georg Friedrich von Brandenburg, Markgraf concerning the fiefs at Waldmannshofen. — Sealer: Lorenz von Rosenberg.\n\nSealing/authentication: one seal in a wooden capsule without a lid"
     }
   ],
+  "facts": [
+    {
+      "person": "Lorenz von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "waldmannshofen"
+      ],
+      "estateType": "kept",
+      "propertyType": "estate",
+      "tenure": "fief",
+      "description": "Acknowledged the fiefs at Waldmannshofen from Margrave Georg Friedrich of Brandenburg."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Georg Friedrich von Brandenburg",
       "personTitle": [
         "Marggraf"
       ]
-    },
-    {
-      "person": "Lorenz von Rosenberg"
     },
     {
       "place": "waldmannshofen"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1361-05-24",
   "label": "Uissigheim",
   "entries": [
@@ -34,9 +33,10 @@
         "Vizedom zu Amberg"
       ],
       "type": "generic",
-      "content": "judicially confirmed the listed tithes at Schmidmühlen to Abbot Ulrich of Ensdorf Monastery."
+      "content": "judicially confirmed to Abbot Ulrich of Ensdorf the listed tithes at Schmidmühlen."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "amberg"

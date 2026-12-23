@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1470-01-22",
   "label": "Uissigheim",
   "entries": [
@@ -21,9 +20,10 @@
     {
       "person": "Georg von Rosenberg",
       "type": "generic",
-      "content": "was described as a thief and robber in the Odenwald and as having several supporters."
+      "content": "was accused in the note of being a thief and robber in the Odenwald and of having several supporters."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "mainz"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1300-05-31",
   "label": "Uissigheim",
   "transcribed": true,
@@ -21,12 +20,25 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Konrad von Uissigheim",
       "personTitle": [
         "Ritter"
-      ]
+      ],
+      "type": "parent",
+      "of": "Eberhard von Uissigheim"
+    },
+    {
+      "person": "Eberhard von Uissigheim",
+      "type": "generic",
+      "content": "stood surety for Rudolf, Count of Wertheim's sale of property at Wenkheim and Nassig to Bronnbach Abbey."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "bronnbach"
     },
     {
       "person": "Rudolf von Wertheim",

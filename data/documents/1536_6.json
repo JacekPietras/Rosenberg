@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1536",
   "label": "Uissigheim",
   "entries": [
@@ -10,10 +9,15 @@
       "english": "Six printed settlements and other writings concerning the Rosenberg feud, chiefly Hans Thomas von Rosenberg.\n\nTerm: 1536.\n\nContents include: settlements from Augsburg (28 April 1536, 2 June 1536, 10 September 1536).\n\nExtent: 1 volume, 1 cm (6 printed items)."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Hans Thomas von Rosenberg"
-    },
+      "person": "Hans Thomas von Rosenberg",
+      "type": "generic",
+      "content": "was the main subject of six printed settlements and other writings concerning the Rosenberg feud."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "rosenberg-town"
     }

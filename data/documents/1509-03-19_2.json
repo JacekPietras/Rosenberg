@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1509-03-19",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,17 @@
       "english": "19 March 1509 (Monday after Laetare); Wilhelm von Vellberg, Amtmann zu Werdeck, Seman von Stetten zu Ingelfingen, and Wilhelm von Bemburg zu Michelfeld stand surety to Zaisolph von Rosenberg zu Niederstetten, in place of three citizens who had been approached, for a loan of 1,000 florins made to the brothers Christoph and Georg von Wollmershausen, with annual interest of 50 florins; seal: the issuers, 1st–3rd. Parchment, 3 seals (1st and 2nd missing, 3rd damaged).\n\nDate range: 1509\n\nExtent: original copy; parchment, 3 seals"
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "personTitle": [
+        "zu Niederstetten"
+      ],
+      "type": "generic",
+      "content": "was the lender of 1,000 gulden to Christoph and Jörg von Wollmershausen, with three citizens standing surety and annual interest of 50 gulden"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Christoph von Wollmershausen"
@@ -22,12 +32,6 @@
     },
     {
       "person": "Seman von Stetten"
-    },
-    {
-      "person": "Zaisolph von Rosenberg",
-      "personTitle": [
-        "zu Niederstetten"
-      ]
     }
   ]
 }

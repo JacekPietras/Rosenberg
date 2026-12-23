@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1594-04-03",
   "label": "Uissigheim",
   "entries": [
@@ -28,10 +27,50 @@
         "zu Gnötzheim",
         "zu Schüpf"
       ],
-      "type": "generic",
-      "content": "bought the great and small tithes and other rents and rights at Ober- and Unterschüpf from the heirs of Konrad von Vellberg for 1,800 Gulden."
+      "type": "estate",
+      "placeIds": [
+        "oberschuepf",
+        "unterschuepf"
+      ],
+      "estateType": "acquired",
+      "propertyType": "tithe",
+      "tenure": "unknown",
+      "description": "Bought the great and small tithes at Ober- and Unterschüpf for 1,800 gulden."
+    },
+    {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "zu Gnötzheim",
+        "zu Schüpf"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "oberschuepf",
+        "unterschuepf"
+      ],
+      "estateType": "acquired",
+      "propertyType": "rent",
+      "tenure": "unknown",
+      "description": "Bought other dues and rents at Ober- and Unterschüpf for 1,800 gulden."
+    },
+    {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "zu Gnötzheim",
+        "zu Schüpf"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "oberschuepf",
+        "unterschuepf"
+      ],
+      "estateType": "acquired",
+      "propertyType": "right",
+      "tenure": "unknown",
+      "description": "Bought other rights at Ober- and Unterschüpf for 1,800 gulden."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Anna von Grumbach",

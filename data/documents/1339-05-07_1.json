@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1339-05-07",
   "place": "Rohrbrunn",
   "label": "Uissigheim",
@@ -17,22 +16,6 @@
   ],
   "facts": [
     {
-      "person": "Heinrich",
-      "personTitle": [
-        "Erzbischof zu Mainz"
-      ],
-      "type": "generic",
-      "content": "allied himself for four years with Bishop Otto of Würzburg in a mutual defensive alliance."
-    },
-    {
-      "person": "Otto",
-      "personTitle": [
-        "Bischof zu Würzburg"
-      ],
-      "type": "generic",
-      "content": "allied himself for four years with Archbishop Heinrich of Mainz in a mutual defensive alliance."
-    },
-    {
       "person": "vogt_zu_Durn",
       "personTitle": [
         "Ritter",
@@ -40,25 +23,9 @@
       ],
       "type": "generic",
       "content": "was chosen as counselor for the archbishop of Mainz to settle disputes under the alliance."
-    },
-    {
-      "person": "Konrad Jemerer",
-      "personTitle": [
-        "Amtmann zu Hohenburg",
-        "Ritter"
-      ],
-      "type": "generic",
-      "content": "was chosen as counselor for the bishop of Würzburg to settle disputes under the alliance."
-    },
-    {
-      "person": "Rudolf",
-      "personTitle": [
-        "Graf von Wertheim"
-      ],
-      "type": "generic",
-      "content": "was chosen as common arbiter of the alliance, with seat at Wertheim."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aschaffenburg"
@@ -67,12 +34,6 @@
       "person": "Bischof Otto",
       "personTitle": [
         "Bischof zu Würzburg"
-      ]
-    },
-    {
-      "person": "Erzbischof Heinrich",
-      "personTitle": [
-        "Erzbischof zu Mainz"
       ]
     },
     {

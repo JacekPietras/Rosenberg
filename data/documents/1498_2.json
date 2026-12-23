@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1498",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Letters from the Ritters Jörg, Friedrich and Erasmus von Rosenberg to Graf Michael II. von Wertheim, among others, concerning a farm at Hohenstadt, disputes between Arnold and Lorenz von Rosenberg, and compensation for lost horses.\n\nTerm: 1498–1515.\n\nExtent: 8 leaves."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "was represented in letters to Count Michael II of Wertheim concerning a farm at Hohenstadt, disputes between Arnold and Lorenz von Rosenberg, and compensation for lost horses."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Arnold von Rosenberg"

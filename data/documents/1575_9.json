@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1575-1591",
   "label": "Uissigheim",
   "entries": [
@@ -13,18 +12,23 @@
       "english": "Disputes between the bishopric of Würzburg and Zaisolph von Rosenberg zu Haltenbergstetten, chiefly over hunting rights near Laudenbach, in the Dunzendorf communal woods, and in a woodland between Neubronn and Rinderfeld."
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "personTitle": [
+        "zu Niederstetten"
+      ],
+      "type": "generic",
+      "content": "was involved in disputes with the Bishopric of Würzburg over hunting rights near Laudenbach, in the Dunzendorf communal woods, and in a wood between Neubronn and Rinderfeld."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rinderfeld"
     },
     {
       "place": "wurzburg"
-    },
-    {
-      "person": "Zaisolph von Rosenberg",
-      "personTitle": [
-        "zu Haltenbergstetten"
-      ]
     }
   ]
 }

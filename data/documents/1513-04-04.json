@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1513-04-04",
   "label": "Uissigheim",
   "entries": [
@@ -20,29 +19,62 @@
   "facts": [
     {
       "person": "Georg von Rosenberg",
-      "type": "generic",
-      "content": "sold several tithes, rents, properties, and rights in Lauda and its district to Lorenz von Bibra, Bischof, for the bishopric."
+      "type": "estate",
+      "placeIds": [
+        "lauda"
+      ],
+      "estateType": "sold",
+      "propertyType": "tithe",
+      "tenure": "unknown",
+      "description": "With his brothers Hans and Eberhard, sold tithes at Lauda to Bishop Lorenz of Würzburg for 600 Rhenish gulden."
     },
     {
-      "person": "Hans von Rosenberg",
-      "type": "generic",
-      "content": "sold several tithes, rents, properties, and rights in Lauda and its district to Lorenz von Bibra, Bischof, for the bishopric."
+      "person": "Georg von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "lauda"
+      ],
+      "estateType": "sold",
+      "propertyType": "rent",
+      "tenure": "unknown",
+      "description": "With his brothers Hans and Eberhard, sold rents at Lauda to Bishop Lorenz of Würzburg for 600 Rhenish gulden."
     },
     {
-      "person": "Eberhard von Rosenberg",
-      "type": "generic",
-      "content": "sold several tithes, rents, properties, and rights in Lauda and its district to Lorenz von Bibra, Bischof, for the bishopric."
+      "person": "Georg von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "lauda"
+      ],
+      "estateType": "sold",
+      "propertyType": "estate",
+      "tenure": "unknown",
+      "description": "With his brothers Hans and Eberhard, sold properties at Lauda to Bishop Lorenz of Würzburg for 600 Rhenish gulden."
+    },
+    {
+      "person": "Georg von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "lauda"
+      ],
+      "estateType": "sold",
+      "propertyType": "right",
+      "tenure": "unknown",
+      "description": "With his brothers Hans and Eberhard, sold rights at Lauda to Bishop Lorenz of Würzburg for 600 Rhenish gulden."
     }
   ],
+  "need_fact_review": false,
   "mention": [
+    {
+      "person": "Eberhard von Rosenberg"
+    },
+    {
+      "person": "Hans von Rosenberg"
+    },
     {
       "place": "lauda"
     },
     {
-      "person": "Lorenz von Bibra",
-      "personTitle": [
-        "Bischof"
-      ]
+      "person": "Lorenz von Bibra"
     }
   ]
 }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1542-03-15",
   "label": [
     "to review",
@@ -19,18 +18,23 @@
       "english": "Wolfgang von Rosenberg, Komtur of the Teutonic Order at Virnsperg, and Arnold von Seckendorf Aberdar, Pfleger zu Wembding, reach an agreement, mediated by Chancellor Lic. Christoph Strass and town clerk Georg Stainmackh of Wembding. Leonhard Reutter, a Seckendorff tenant, who threw a table belonging to Michael Derrer into a clay pit at the church fair in Sondernach, is to pay the Komtur a fine of 1 gulden within a month. The brawl between Hans Stainmetz of Rappenaw, the [Teutonic Order] innkeeper Kilian Trescher zu Nidernaltenbern, and his servant Thoman Burckhard is to be punished through the usual legal process. In the case of the hand Franz Horbacher cut off Hans Schertlein in the Seckendorff inn, it must first be determined whether this is a high-court criminal matter or a lesser offense; a day of arbitration is to be arranged at Neuenstat an der Aisch with the jurists Dr. Zacharias Birer, councilor to the Grand and German Master, and Lic. Christoph Strass, margravial chancellor. The newly introduced summons fee (“furboth gelt”) for court is abolished as too burdensome for the subjects. The lords recognize the rights of the taverns [in Unteraltenbernheim] and allow their subjects to visit the other lord’s establishments. Since Arnold has received 4 pounds Heller annually from the community of Nidernalltenbern for its pond for more than 20 years, from now on either he or the community is to pay the Komtur an annual rent of 3 pounds Heller. Both lordships are to assist their subjects in collecting outstanding debts. Weddings are to continue to be held only at the inn belonging to the responsible lordship. Shrovetide dances in Nidernalltenbern are to alternate between the two inns, whose innkeepers are to accommodate the village youth. The Komtur’s fine of 10 gulden against his subject Stör for breaking the peace remains in force, but Arnold may again punish the offenses committed in his inn. Seals: 1. issuer 1; 2. issuer 2."
     }
   ],
+  "facts": [
+    {
+      "person": "Wolfgang von Rosenberg",
+      "personTitle": [
+        "Komtur zu Virnsberg"
+      ],
+      "type": "generic",
+      "content": "settled a dispute with Arnold von Seckendorf concerning a fine owed by the latter’s tenant Leonhard Reutter."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Arnold von Seckendorf"
     },
     {
       "place": "seckendorff"
-    },
-    {
-      "person": "Wolfgang von Rosenberg",
-      "personTitle": [
-        "Komtur"
-      ]
     }
   ]
 }

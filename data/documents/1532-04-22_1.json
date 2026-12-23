@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1532-04-22",
   "label": "Uissigheim",
   "entries": [
@@ -62,14 +61,10 @@
         "Hauskomtur zu Mergentheim"
       ],
       "type": "generic",
-      "content": "took possession of the village of Rengershausen and received the allegiance of its inhabitants for the Teutonic Order."
-    },
-    {
-      "person": "Hans von Rosenberg",
-      "type": "generic",
-      "content": "sealed the notarial record of the transfer of Rengershausen to the Teutonic Order."
+      "content": "took possession of Rengershausen for the Teutonic Order and received the inhabitants’ oath of allegiance."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Seldeneck"

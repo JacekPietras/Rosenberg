@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1407-10-27",
   "label": "Uissigheim",
   "transcribed": true,
@@ -11,15 +10,20 @@
       "english": "Jacob Zuckmantel acknowledges payment by Burgrave Friedrich of the pledge sum for Limpurg and Wilburgstetten. 27 October 1407.\n\nI, Jacob Zuckmantel, at present residing at Wassertrüdingen, and I, Katerina, his lawful wife, publicly declare by this letter before everyone, for ourselves and all our heirs, that the late Wilhelm von Holzhausen and we held eleven hundred and fifty gulden on the security of Limpurg and one third of Wilburgstetten. We have been fully and amicably paid all this money by the high-born prince Friedrich, Burgrave of Nürnberg, our gracious lord. By this letter we release him and all his heirs entirely from the debt and from our claims to the aforesaid castle of Limpurg and Wilburgstetten, with all goods and appurtenances as we held them. Neither we, any of our heirs, nor anyone acting for us shall ever have or acquire any claim, demand or right to them, great or small, in any manner, in good faith.\n\nIf the principal charter or any other letters should be produced that might harm the aforesaid burgrave and his heirs in their possession of Limpurg and Wilburgstetten, with people, goods and all appurtenances as we held them, all such letters shall be void and without force or effect before all people and courts, spiritual and secular, and shall have no force anywhere, in good faith.\n\nIn witness I have attached my seal to this letter and have asked the worthy lord Willing, abbot of Auhausen, and the honorable and steadfast knight Sir Hans von Rosenberg to attach their seals alongside mine as testimony to all the foregoing, without prejudice to themselves, their heirs or successors. I, the aforesaid Katerina Zuckmantel, bind myself to all the foregoing under these seals, which were attached at my request and with my knowledge. Given on the Thursday before the feast of the apostles Simon and Jude, in the year 1407 after Christ's birth."
     }
   ],
+  "facts": [
+    {
+      "person": "Hans von Rosenberg",
+      "type": "generic",
+      "content": "sealed Jacob Zuckmantel’s quittance to Burgrave Friedrich of Nuremberg for repayment of the pledge sums on Limpurg and Wilburgstetten."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Friedrich",
       "personTitle": [
         "Burggraf zu Nürnberg"
       ]
-    },
-    {
-      "person": "Hans von Rosenberg"
     },
     {
       "place": "limpurg"

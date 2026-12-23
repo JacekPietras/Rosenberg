@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1552",
   "label": "Uissigheim",
   "entries": [
@@ -42,6 +41,19 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "subject": "Boxberg",
+      "type": "generic",
+      "content": "was occupied and transferred to the Palatinate, as recorded in correspondence of Landgrave Wilhelm."
+    },
+    {
+      "person": "Anna von Rosenberg",
+      "type": "generic",
+      "content": "was the subject of the Bishop of Würzburg’s intercession concerning her house at Haldermannstetten."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "absberg"
@@ -51,9 +63,6 @@
       "personTitle": [
         "Zobel"
       ]
-    },
-    {
-      "person": "Anna von Rosenberg"
     },
     {
       "person": "Bischof Melchior",

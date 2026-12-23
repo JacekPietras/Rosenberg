@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1504-04",
   "place": "sine loco",
   "label": "Uissigheim",
@@ -11,6 +10,14 @@
       "english": "The contemporary chronicler Kilian Leib (d. 1553) reports in his Annales sui temporis on the beginnings of the Bavarian War: (1) Herzog Ruprecht perhaps disregarded the King's edict of 23 April (vol. IV/1, no. 18631) out of regard for his father, Pfalzgraf Philipp, and his estates; thus the war broke out. The King, the Swabian League, and the Imperial cities of Augsburg, Nuremberg, and Ulm supported Herzöge Albrecht und Wolfgang von Bayern-München. Markgraf Friedrich of Brandenburg-Ansbach-Bayreuth and his sons Kasimir and Georg also sided with the King. (2) Most noble families, however, supported Herzog Ruprecht, including Markgraf Johannes of Leuchtenberg. The ‘golden knight’ Siegmund von Thüngen led the horsemen Bischof Lorenz Bibra of Würzburg had sent to Herzog Georg von Bayern-Landshut while he was still alive. Among them served Georg Truchseß von Baldersheim, Georg von Velberg, the famed warrior Georg von Rosenberg, and Wolfgang Count von Castel; all were Franconians and golden knights. (3) Pfalzgraf Philipp sent his son Ruprecht the golden knight Swiker von Sickingen as a particularly trusted man. Also serving Herzog Ruprecht were Ritter Georg Wispeck, a brave warrior from Lower Bavaria, and the golden knight Adam von Törring, a steadfast character. The golden knight Ludwig von Eyb, brother of Bischof Gabriel von Eichstätt, deserves mention among the foremost: he was vice-captain at Amberg and was regarded among the nobility of his time as a man of the greatest decency and finest manners. Philipp von Rechberg came to help the Palatines from Swabia and was struck by a cannonball near Neuburg. The golden knight Wilwolt von Schaumburg served as an experienced troop commander; by language he was a Franconian, but by right a Saxon. Dr Theoderich von Witzleben was a knight and, like his brother Friedrich, from Meissen, hence a Saxon. Johannes von Weitenmühl was a Bohemian and Johann Pienzenauer a Bavarian. All served Herzog Ruprecht. (4) The King requested auxiliary forces from the German princes and bishops to support Herzöge Albrecht und Wolfgang. The Bischof von Eichstätt obtained from the King, for an enormous sum of money, exemption from sending auxiliary troops to Herzog Albrecht, since he feared his bishopric would be plundered and devastated because its lands were scattered. While the princes fought one another, the poor peasants suffered even more from arson than from the sword. Among the nobility only Georg von Seinsheim fell, stabbed by Ruprecht's men at Biburg. (5) Each prince tried to capture towns for himself, resulting in looting at the expense of poor Bavaria. Cattle and sheep were driven away almost daily, houses and villages set on fire. Peasants were captured, thrown into towers, and ransomed. Even the weather and nature favored the enemy troops: Bavaria, marshy in many places, dried out in the summer heat, making it passable for enemies everywhere. The territories of the late Herzog Georg von Bayern-Landshut were particularly often ravaged by looting and arson. (6) Pfalzgraf Philipp faced especially dangerous enemies in Herzog Ulrich of Württemberg and Landgraf Wilhelm of Hesse. Herzog Ulrich took many towns from him; Landgraf Wilhelm devastated the Palatine lands on this side of the Rhine with fire and sword. The people of Nuremberg captured the towns of Laufen, Hersbruck, and Altdorf in the Nordgau, formerly part of Lower Bavaria. Leib inserts reflections on the origin of the word ‘Gau’ from the Greek Ge or Gaia and describes the four Bavarian subdivisions (tetrarchies). Munich, Herzog Albrecht's seat, is the most beautiful and largest city in Upper Germany. Herzog Georg von Bayern-Landshut was the most powerful of the four Bavarian princes. He possessed 36 towns, 57 markets or small towns more strongly fortified than villages, 67 castles or palaces, and 64 monasteries."
     }
   ],
+  "facts": [
+    {
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "served among the riders with Duke Georg of Bavaria-Landshut during the Bavarian War, according to Kilian Leib’s chronicle"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "amberg"
@@ -23,9 +30,6 @@
     },
     {
       "person": "Georg Truchsess von Baldersheim"
-    },
-    {
-      "person": "Georg von Rosenberg"
     },
     {
       "person": "Georg von Seinsheim"

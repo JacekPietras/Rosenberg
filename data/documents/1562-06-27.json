@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1562-06-27",
   "label": "Uissigheim",
   "entries": [
@@ -10,9 +9,12 @@
       "english": "27 June; Albrecht von Rosenberg – Neidlingen; seal: Albrecht von Rosenberg."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "was named in a 27 June document associated with Neidlingen; the catalogue gives no further details."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

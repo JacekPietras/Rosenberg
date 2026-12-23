@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1476-10-08",
   "label": "Uissigheim",
   "entries": [
@@ -35,15 +34,20 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Kunz von Rosenberg",
+      "type": "generic",
+      "content": "issued a fief reversal to Count Johann of Wertheim concerning the Mannlehen identified in the preceding record."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans von Wertheim",
       "personTitle": [
         "Graf von Wertheim"
       ]
-    },
-    {
-      "person": "Kunz von Rosenberg"
     }
   ]
 }

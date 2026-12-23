@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1288-08-25",
   "place": "Würzburg",
   "label": "Uissigheim",
@@ -17,7 +16,7 @@
     {
       "person": "Eberhard von Uissigheim",
       "type": "generic",
-      "content": "witnessed Bishop Manegold of Würzburg's judgment in the dispute between the counts of Henneberg and Wertheim."
+      "content": "witnessed Bishop Manegold of Würzburg’s judgment in the dispute between the counts of Henneberg and Wertheim."
     },
     {
       "person": "Eberhard von Uissigheim",
@@ -25,6 +24,7 @@
       "of": "Konrad von Uissigheim"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Manegold",

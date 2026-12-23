@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1577-02-04",
   "label": "Uissigheim",
   "entries": [
@@ -30,6 +29,20 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "estate",
+      "placeIds": [
+        "waldmannshofen"
+      ],
+      "estateType": "kept",
+      "propertyType": "estate",
+      "tenure": "fief",
+      "description": "The feudal acknowledgment by Hans Werner von Wolmershausen as agent for Philipp Jakob, Konrad, Hans Christoph, and Kunz von Rosenberg concerned male and castle fiefs described in the referenced item no. 5."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "eberstein"

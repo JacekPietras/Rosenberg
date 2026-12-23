@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1408",
   "label": "Uissigheim",
   "entries": [
@@ -21,6 +20,7 @@
       "content": "sealed the deed concerning Johann Neythart's gift of a house to the parish and church of Lentersheim."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "lentersheim"

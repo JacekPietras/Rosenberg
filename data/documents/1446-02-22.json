@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1446-02-22",
   "label": [
     "to review",
@@ -16,6 +15,19 @@
       "english": "Archbishop Dietrich confirms that, for the benefit and advantage of the archbishopric, he has sold to Ritter Hans Rüdt von Bödigheim, his wife Margarethe, and their heirs an annual rent of 100 Rhenish gulden, payable each St Martin’s Day (11 November) and charged on the archiepiscopal town and treasury at Buchen. The couple had previously lent him 1,500 gulden. The annual rent is to be delivered at the archbishop’s cost and risk, either at Bödigheim or Adelsheim. The Rüdts may demand repayment of their money only if they are taken captive, assessed for a levy, or threatened by dire personal need. If any such case occurs, the archbishop will repay the sum in cash, in a single payment, within two months. The archbishop may repay the money on his own initiative, at Adelsheim, Wertheim, or Buchen, but must announce this in writing three months before St Peter’s Day (22 February). The town, treasury, and castle at Buchen must then be released.\n\nAs guarantors, with the customary obligations—including lodging at Buchen, Adelsheim, or Bödigheim with servants and horses, and replacement of any guarantors, servants, or horses that fail—the archbishop appoints Georg von Rosenberg, Eberhard von Rosenberg, Hans von Hartheim, Zurich von Stetten, Georg von Adelsheim, and Ludwig von Sickingen.\n\nDamage to this charter, whether it becomes moldy, holed, or wet, shall not affect its validity.\n\nThe archbishop announces his seal. Dean Peter von Udenheim and the Mainz cathedral chapter announce the chapter seal as a sign of their consent. The guarantors acknowledge their duties and announce their seals.\n\n— Given at Aschaffenburg on St Peter’s Day ad vincula, 1446."
     }
   ],
+  "facts": [
+    {
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "served as a surety for Archbishop Dietrich of Mainz’s 1,500-gulden debt to Hans Rüdt von Bödigheim and his wife Margarethe, secured by an annual rent on Buchen."
+    },
+    {
+      "person": "Eberhard von Rosenberg",
+      "type": "generic",
+      "content": "served as a surety for Archbishop Dietrich of Mainz’s 1,500-gulden debt to Hans Rüdt von Bödigheim and his wife Margarethe, secured by an annual rent on Buchen."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "adelsheim"
@@ -30,13 +42,13 @@
       "place": "buchen"
     },
     {
-      "person": "Eberhard von Rosenberg"
+      "person": "Erzbischof Dietrich",
+      "personTitle": [
+        "Erzbischof zu Mainz"
+      ]
     },
     {
       "person": "Georg von Adelsheim"
-    },
-    {
-      "person": "Georg von Rosenberg"
     },
     {
       "person": "Hans Rüd von Bödigheim",

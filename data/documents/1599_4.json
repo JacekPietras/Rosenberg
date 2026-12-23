@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1599",
   "label": "Uissigheim",
   "entries": [
@@ -10,10 +9,15 @@
       "english": "Guardianship of the children Georg Albrecht, Philipp Ludwig, and Anna Margareta of the late Hans Georg von Seckendorf zu Sugenheim by Albrecht Christoph von Rosenberg, Gotfried von Seckendorf zu Untern- and Obernzenn, and Eberhard von Eltershofen zu Ippesheim (vol. 1).\n\nTerm: 1599–1606.\n\nExtent: 1 volume, fols. 1–506."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
-    },
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "served as a guardian for the children of the late Hans Georg von Seckendorf zu Sugenheim."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Gotfried von Seckendorf"
     },

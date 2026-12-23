@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1514",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Feud of Count Georg with Werner von Lutter and Philipp Rüdigheim.\n\nPeriod: 1514–1519\n\nContents: Among other items: Lutter’s detention at Helmstadt; Lutter’s service to the von Rosenbergs; letter from Johann von Löwenstein, Amtmann zu Schweinberg.\n\nExtent: 7 documents"
     }
   ],
+  "facts": [
+    {
+      "person": "The von Rosenberg family",
+      "type": "generic",
+      "content": "Employed Lutter, according to a file concerning Count Georg’s feud with Werner von Lutter and Philipp Rüdigheim."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "burg-schweinberg"

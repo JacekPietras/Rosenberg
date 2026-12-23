@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1514",
   "label": "Uissigheim",
   "entries": [
@@ -10,13 +9,18 @@
       "english": "Examen Testium ad futuram rei memoriam (examination of witnesses for the future record), authorized by the Imperial Chamber Court in the case of the noble and steadfast brothers Job and Hans der Lochinger von Archshofen (the von Lochingen family) against Wolfgang and Philipp, and also their late brother Friedrich, of blessed memory, Counts von Hohenlohe and lords zu Langenburg, and the noble and steadfast Georg Siegmund von Rosenberg zu Haltenbergstetten: the hunting and game rights in the district of Münster, on this side of the Rimbach stream toward Archshofen or the Tauber valley.\n\nPeriod: 1514–1590\n\nExtent: 1 volume, sections 1–17 and 1–53 (2 documents)"
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Georg Siegmund von Rosenberg",
       "personTitle": [
         "zu Haltenbergstetten"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "was a party to proceedings over hunting rights in the Münster district between the Lochinger brothers and the counts of Hohenlohe"
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "hohenlohe"
     }

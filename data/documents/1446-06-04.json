@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1446-06-04",
   "label": "Uissigheim",
   "entries": [
@@ -33,5 +32,6 @@
       "type": "generic",
       "content": "sold various rents and properties in Dainbach to Jost von Venningen, Komtur zu Mergentheim."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

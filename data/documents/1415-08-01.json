@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1415-08-01",
   "label": "Uissigheim",
   "transcribed": true,
@@ -102,7 +101,7 @@
   ],
   "facts": [
     {
-      "person": "Anna Marschalk von Pappenheim",
+      "person": "Anna Marschalk",
       "type": "parent",
       "of": "Kunz von Rosenberg",
       "ofTitle": [
@@ -120,7 +119,7 @@
       "of": "Anna von Sickingen"
     },
     {
-      "person": "arnold_boxberg",
+      "person": "Arnold von Rosenberg",
       "personTitle": [
         "Knecht"
       ],
@@ -133,62 +132,22 @@
         "der Ältere",
         "zu Minneburg"
       ],
-      "type": "generic",
-      "content": "sold the quarter of the castle and town of Boxberg to [arnold_boxberg] and his wife Christine von Handschuhsheim, together with his mother Anna Marschalk and his wife Anna von Sickingen."
-    },
-    {
-      "person": "Anna von Sickingen",
-      "type": "generic",
-      "content": "sold the quarter of the castle and town of Boxberg to [arnold_boxberg] and his wife Christine von Handschuhsheim, together with her husband Kunz von Rosenberg der Ältere and his mother Anna Marschalk."
-    },
-    {
-      "person": "Anna Marschalk von Pappenheim",
-      "type": "generic",
-      "content": "sold the quarter of the castle and town of Boxberg to [arnold_boxberg] and his wife Christine von Handschuhsheim, together with her son Kunz von Rosenberg der Ältere and his wife Anna von Sickingen."
+      "type": "estate",
+      "estateType": "sold",
+      "propertyType": "estate",
+      "tenure": "allodial",
+      "placeIds": [
+        "boxberg"
+      ],
+      "description": "Sold his quarter of Boxberg castle and town, with its appurtenances, to Arnold von Rosenberg and his wife Christine, jointly with his mother Anna Marschalk and his wife Anna von Sickingen, for 6,500 gulden. He had inherited the share from his father, who had bought it from the Hospitallers."
     },
     {
       "person": "Kunz von Rosenberg",
       "personTitle": [
-        "der Ältere",
-        "zu Minneburg"
+        "der Jüngere"
       ],
       "type": "generic",
-      "content": "had inherited the quarter of the castle and town of Boxberg from his late father."
-    },
-    {
-      "person": "Anna Marschalk von Pappenheim",
-      "type": "generic",
-      "content": "sealed the sale charter as a seller."
-    },
-    {
-      "person": "Kunz von Rosenberg",
-      "personTitle": [
-        "der Ältere",
-        "zu Minneburg"
-      ],
-      "type": "generic",
-      "content": "sealed the sale charter as a seller."
-    },
-    {
-      "person": "Anna von Sickingen",
-      "type": "generic",
-      "content": "sealed the sale charter as a seller."
-    },
-    {
-      "person": "Kunz von Rosenberg",
-      "personTitle": [
-        "der Junge"
-      ],
-      "type": "generic",
-      "content": "stood surety for the sale of a quarter of Boxberg by Kunz von Rosenberg der Ältere zu Minnenberg to [arnold_boxberg]."
-    },
-    {
-      "person": "Kunz von Rosenberg",
-      "personTitle": [
-        "der Junge"
-      ],
-      "type": "generic",
-      "content": "sealed the sale charter as a surety."
+      "content": "stood surety for the sale of the quarter of Boxberg and sealed the charter."
     },
     {
       "person": "Hans von Rosenberg",
@@ -196,112 +155,45 @@
         "der Ältere"
       ],
       "type": "generic",
-      "content": "stood surety for the sale of a quarter of Boxberg by Kunz von Rosenberg der Ältere zu Minnenberg to [arnold_boxberg]."
-    },
-    {
-      "person": "Hans von Rosenberg",
-      "personTitle": [
-        "der Ältere"
-      ],
-      "type": "generic",
-      "content": "sealed the sale charter as a surety."
-    },
-    {
-      "person": "Leopold von Seldeneck",
-      "personTitle": [
-        "zu Torrbach"
-      ],
-      "type": "generic",
-      "content": "stood surety for the sale of a quarter of Boxberg by Kunz von Rosenberg der Ältere zu Minnenberg to [arnold_boxberg]."
-    },
-    {
-      "person": "Leopold von Seldeneck",
-      "personTitle": [
-        "zu Torrbach"
-      ],
-      "type": "generic",
-      "content": "sealed the sale charter as a surety."
-    },
-    {
-      "person": "Heinrich Knebel",
-      "type": "generic",
-      "content": "stood surety for the sale of a quarter of Boxberg by Kunz von Rosenberg der Ältere zu Minnenberg to [arnold_boxberg]."
-    },
-    {
-      "person": "Heinrich Knebel",
-      "type": "generic",
-      "content": "sealed the sale charter as a surety."
+      "content": "stood surety for the sale of the quarter of Boxberg and sealed the charter."
     },
     {
       "person": "gotz_von_rosenberg",
       "type": "generic",
-      "content": "stood surety for the sale of a quarter of Boxberg by Kunz von Rosenberg der Ältere zu Minnenberg to [arnold_boxberg]."
-    },
-    {
-      "person": "gotz_von_rosenberg",
-      "type": "generic",
-      "content": "sealed the sale charter as a surety."
+      "content": "stood surety for the sale of the quarter of Boxberg and sealed the charter."
     },
     {
       "person": "Thomas von Rosenberg",
       "type": "generic",
-      "content": "stood surety for the sale of a quarter of Boxberg by Kunz von Rosenberg der Ältere zu Minnenberg to [arnold_boxberg]."
-    },
-    {
-      "person": "Thomas von Rosenberg",
-      "type": "generic",
-      "content": "sealed the sale charter as a surety."
+      "content": "stood surety for the sale of the quarter of Boxberg and sealed the charter."
     },
     {
       "person": "Reinhard von Uissigheim",
       "type": "generic",
-      "content": "stood surety for the sale of a quarter of Boxberg by Kunz von Rosenberg der Ältere zu Minnenberg to [arnold_boxberg]."
-    },
-    {
-      "person": "Reinhard von Uissigheim",
-      "type": "generic",
-      "content": "sealed the sale charter as a surety."
+      "content": "stood surety for the sale of the quarter of Boxberg and sealed the charter."
     },
     {
       "person": "Ulrich von Rosenberg",
       "type": "generic",
-      "content": "stood surety for the sale of a quarter of Boxberg by Kunz von Rosenberg der Ältere zu Minnenberg to [arnold_boxberg]."
-    },
-    {
-      "person": "Ulrich von Rosenberg",
-      "type": "generic",
-      "content": "sealed the sale charter as a surety."
-    },
-    {
-      "person": "Götz von Berlichingen",
-      "type": "generic",
-      "content": "stood surety for the sale of a quarter of Boxberg by Kunz von Rosenberg der Ältere zu Minnenberg to [arnold_boxberg]."
-    },
-    {
-      "person": "Götz von Berlichingen",
-      "type": "generic",
-      "content": "sealed the sale charter as a surety."
-    },
-    {
-      "person": "Peter von Finsterlohe",
-      "type": "generic",
-      "content": "stood surety for the sale of a quarter of Boxberg by Kunz von Rosenberg der Ältere zu Minnenberg to [arnold_boxberg]."
-    },
-    {
-      "person": "Peter von Finsterlohe",
-      "type": "generic",
-      "content": "sealed the sale charter as a surety."
+      "content": "stood surety for the sale of the quarter of Boxberg and sealed the charter."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
-      "person": "Anna Marschalk"
+      "person": "Anna Marschalk von Pappenheim"
     },
     {
       "place": "boxberg-town"
     },
     {
+      "person": "Götz von Berlichingen"
+    },
+    {
       "place": "lauda"
+    },
+    {
+      "person": "Leopold von Seldeneck"
     }
   ]
 }

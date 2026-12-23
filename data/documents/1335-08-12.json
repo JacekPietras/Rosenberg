@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1335-08-12",
   "label": "Uissigheim",
   "entries": [
@@ -30,6 +29,7 @@
       "content": "received Archbishop Balduin’s consent to endow his wife Grete with a widow’s provision or morning gift on Mainz fiefs at Dieburg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "mainz"

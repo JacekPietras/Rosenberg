@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1470-1470",
   "label": "Uissigheim",
   "entries": [
@@ -15,11 +14,12 @@
   ],
   "facts": [
     {
-      "subject": "The von Rosenberg family",
+      "subject": "the von Rosenberg family",
       "type": "generic",
       "content": "was involved with the von Dottenheim family in a feud against Horneck von Hornberg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "dottenheim"

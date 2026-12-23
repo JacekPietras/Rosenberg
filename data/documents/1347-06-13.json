@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1347-06-13",
   "label": "Uissigheim",
   "entries": [
@@ -17,9 +16,10 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "with the other guardians of Mainz authorized Bertold von Worbis and Johann von Wintzingerode to spend money on Burg Gieboldehausen and add it to their pledge."
+      "content": "with the other guardians of Mainz authorized Bertold von Worbis and Johann von Wintzingerode to spend 20 marks of fine silver on Burg Gieboldehausen and add it to their 300-mark pledge."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans von Bellersheim"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1486-03-08",
   "label": "Uissigheim",
   "entries": [
@@ -28,9 +27,10 @@
         "zu Uissigheim"
       ],
       "type": "generic",
-      "content": "served among the court judges and councillors deciding the dispute between Hirsau monastery and the community of Bauerbach."
+      "content": "served among the court judges and councillors deciding the dispute between Hirsau monastery and the community of Bauerbach over the monastery’s compulsory labor rights"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Friedrich von Fleckenstein",

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1554",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,17 @@
       "english": "Ordinances and regulations. Date range: 1554–1557, 1601, 1621–1670, 1720–1723. Contains, among other items: 1. Ordinance of Zaisolf zu Rosenberg zu Haltenbergstetten on how his subjects are to conduct themselves in spiritual and secular matters, 1554 (1678)"
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "personTitle": [
+        "zu Niederstetten"
+      ],
+      "type": "generic",
+      "content": "issued an ordinance governing how his subjects should conduct themselves in spiritual and secular matters."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Zaisolph zu Rosenberg",

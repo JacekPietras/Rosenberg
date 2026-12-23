@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1347-02-02",
   "place": "Mainz",
   "label": "Uissigheim",
@@ -18,9 +17,10 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "with the other guardians of Mainz appointed Ludwig Schenk von Schweinsberg a Burgmann at Wenigen Burg in Amöneburg."
+      "content": "with the other guardians of Mainz appointed Ludwig Schenk von Schweinsberg as a Burgmann at Wenigen Burg in Amöneburg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans von Bellersheim"

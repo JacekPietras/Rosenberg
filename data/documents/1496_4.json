@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1496",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Judgment concerning the weir and fishing in the Umpfach stream between the community of Königshofen and the lords von Rosenberg zu Boxberg, against their co-heirs at Ober- and Unterschüpf (copy).\n\nDate range: 1496.\n\nExtent: 1 document."
     }
   ],
+  "facts": [
+    {
+      "subject": "The von Rosenberg lords of Boxberg",
+      "type": "generic",
+      "content": "Were parties to a dispute with their coheirs at Ober- and Unterschüpf over a weir and fishing rights in the Umpfach stream."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"

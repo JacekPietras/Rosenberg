@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1442",
   "label": [
     "to review",
@@ -22,12 +21,17 @@
       "english": "Letter from Ulrich von Rosenberg to Konrad von Weinsberg, stating that Conz von Wiesenbach, called Ratz, Konrad von Weinsberg's servant, had stolen sheep from him and his people; he has been continually extorting protection money from him. Ulrich now asks Konrad von Weinsberg to reprimand Conz von Wiesenbach (copy).\n\nTerm: 1442\n\nExtent: 1 sheet"
     }
   ],
+  "facts": [
+    {
+      "person": "Ulrich von Rosenberg",
+      "type": "generic",
+      "content": "Complained to Konrad von Weinsberg that Konrad’s servant Conz von Wiesenbach had stolen sheep from him and his people and was repeatedly exacting tribute; he asked Konrad to discipline the servant."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Konrad von Weinsberg"
-    },
-    {
-      "person": "Ulrich von Rosenberg"
     }
   ]
 }

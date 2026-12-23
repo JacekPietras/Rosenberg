@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1608-11-14/1608-11-24",
   "label": "Uissigheim",
   "entries": [
@@ -13,10 +12,15 @@
       "english": "Agreement between the Würzburg princely officials at Nöttingen and the noble guardians and relatives of the Geyer family, Friedrich Schenk von Synau and Albrecht Christoph von Rosenberg, concerning several points not fully clarified in the previous agreement of 1607: the weir on the Steinich and joint hunting and small-game hunting in the Bieberehr district.\n\nNote: See cited location, no. 5."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
-    },
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "joined an agreement concerning a weir on the Steinich and joint hunting rights in the Bieberehr district."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Friedrich Schenk"
     },

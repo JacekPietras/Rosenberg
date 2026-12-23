@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1559-11-20",
   "label": "Uissigheim",
   "entries": [
@@ -71,6 +70,7 @@
       "content": "made an agreement with Philipp Jakob, Konrad and Hans Eucharius von Rosenberg concerning their subjects’ sheep drives at Hohenstadt, Rosenberg and Hirschlanden."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans Karius von Rosenberg",

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1478-10-28",
   "label": "Uissigheim",
   "entries": [
@@ -34,9 +33,10 @@
         "Amtmann"
       ],
       "type": "generic",
-      "content": "was to be paid by Friedrich and Anna von Fleckenstein for four years of service."
+      "content": "was to be paid by Friedrich and Anna von Fleckenstein for his four years of service as their Amtmann."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Anna von Fleckenstein"

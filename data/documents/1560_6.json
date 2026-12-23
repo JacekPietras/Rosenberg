@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1560",
   "label": "Uissigheim",
   "entries": [
@@ -46,9 +45,11 @@
     {
       "person": "Albrecht von Rosenberg",
       "type": "generic",
-      "content": "wrote about the Franconian bishops’ recruitment of cavalry."
+      "content": "wrote about the Franconian bishops’ recruitment of cavalry.",
+      "date": "1560-01"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Friedrich von Reifenberg"

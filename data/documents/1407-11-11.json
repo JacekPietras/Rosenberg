@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1407-11-11",
   "label": "Uissigheim",
   "entries": [
@@ -18,6 +17,48 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Konrad von Uissigheim",
+      "personTitle": [
+        "der Ältere"
+      ],
+      "type": "parent",
+      "of": "Wilhelm Stettenberg"
+    },
+    {
+      "person": "Konrad von Uissigheim",
+      "personTitle": [
+        "der Ältere"
+      ],
+      "type": "parent",
+      "of": "Anna Stettenberg"
+    },
+    {
+      "person": "Konrad von Uissigheim",
+      "personTitle": [
+        "der Ältere"
+      ],
+      "type": "parent",
+      "of": "Elisabeth Stettenberg"
+    },
+    {
+      "person": "Wilhelm Stettenberg",
+      "type": "sibling",
+      "of": "Anna Stettenberg"
+    },
+    {
+      "person": "Wilhelm Stettenberg",
+      "type": "sibling",
+      "of": "Elisabeth Stettenberg"
+    },
+    {
+      "subject": "Wilhelm Stettenberg, Anna Stettenberg, and Else Stettenberg",
+      "type": "generic",
+      "content": "Waived against payment of ten gulden all claims against Bronnbach Abbey concerning the poor people who had belonged to their father, Konrad von Uissigheim the Elder."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bronnbach"
@@ -30,12 +71,6 @@
     },
     {
       "person": "Konrad Uissigheim"
-    },
-    {
-      "person": "Konrad von Uissigheim",
-      "personTitle": [
-        "der Alte"
-      ]
     },
     {
       "place": "uissigheim"

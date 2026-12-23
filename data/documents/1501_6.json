@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1501-1600",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Violation of Sindolsheim’s immunity by the Lords von Rosenberg.\n\nDate range: (16th century).\n\nExtent: 1 leaf."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "was reported to have violated Sindolsheim’s immunity"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

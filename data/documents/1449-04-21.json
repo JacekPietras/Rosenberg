@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1449-04-21",
   "label": "Uissigheim",
   "entries": [
@@ -24,10 +23,14 @@
   "facts": [
     {
       "person": "Thomas von Rosenberg",
+      "personTitle": [
+        "Freischöffe"
+      ],
       "type": "generic",
-      "content": "issued a certified copy with the other named lay judges of King Friedrich III’s charter of 21 March 1449 concerning the Teutonic commanders’ purgatory oath and the validity of a royal judgment."
+      "content": "issued a vidimus with Götz and Wilhelm von Dottenheim of King Friedrich III’s charter of March 21, 1449, at Jost von Venningen’s request"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Gotfried",

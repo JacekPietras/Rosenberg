@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1521-02-06",
   "label": "Uissigheim",
   "entries": [
@@ -25,14 +24,11 @@
       ]
     }
   ],
-  "facts": [
-    {
-      "person": "Friedrich von Rosenberg",
-      "type": "generic",
-      "content": "was named as sealer of Bernhard and Margarete Schopper’s sale of their rights to two vineyards in Würzburg to the dean and chapter of Neumünster."
-    }
-  ],
+  "need_fact_review": false,
   "mention": [
+    {
+      "person": "Friedrich von Rosenberg"
+    },
     {
       "place": "wurzburg"
     }

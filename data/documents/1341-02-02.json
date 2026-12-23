@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1341-02-02",
   "label": "Uissigheim",
   "entries": [
@@ -26,15 +25,7 @@
       ]
     },
     {
-      "person": "Konrad von Rosenberg",
-      "personTitle": [
-        "Edelknecht"
-      ],
-      "type": "sibling",
-      "of": "Herman von Rosenberg"
-    },
-    {
-      "person": "Konrad von Rosenberg",
+      "person": "Eberhard von Rosenberg",
       "personTitle": [
         "Edelknecht"
       ],
@@ -50,12 +41,25 @@
       "of": "Herman von Rosenberg"
     },
     {
-      "person": "Eberhard von Rosenberg",
+      "person": "Konrad von Rosenberg",
       "personTitle": [
         "Edelknecht"
       ],
       "type": "sibling",
       "of": "Engelhard von Rosenberg"
+    },
+    {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "Edelknecht"
+      ],
+      "type": "sibling",
+      "of": "Herman von Rosenberg"
+    },
+    {
+      "person": "Engelhard von Rosenberg",
+      "type": "sibling",
+      "of": "Herman von Rosenberg"
     },
     {
       "person": "vogt_zu_Durn",
@@ -80,30 +84,20 @@
       ]
     },
     {
-      "person": "Eberhard von Rosenberg",
+      "person": "vogt_zu_Durn",
       "personTitle": [
-        "Edelknecht"
+        "zu Dürn"
       ],
-      "type": "generic",
-      "content": "received people called the King’s people from Eberhard von Rosenberg zu Dürn."
+      "type": "parent",
+      "of": "Engelhard von Rosenberg"
     },
     {
-      "person": "Engelhard von Rosenberg",
-      "type": "generic",
-      "content": "received people called the King’s people from Eberhard von Rosenberg zu Dürn."
-    },
-    {
-      "person": "Konrad von Rosenberg",
+      "person": "vogt_zu_Durn",
       "personTitle": [
-        "Edelknecht"
+        "zu Dürn"
       ],
-      "type": "generic",
-      "content": "received people called the King’s people from Eberhard von Rosenberg zu Dürn."
-    },
-    {
-      "person": "Herman von Rosenberg",
-      "type": "generic",
-      "content": "received people called the King’s people from Eberhard von Rosenberg zu Dürn."
+      "type": "parent",
+      "of": "Herman von Rosenberg"
     },
     {
       "person": "Eberhard von Rosenberg",
@@ -111,7 +105,7 @@
         "Edelknecht"
       ],
       "type": "generic",
-      "content": "promised not to subject the people called the King’s people to unjust exactions, excessive lodging demands, or other encroachments."
+      "content": "received the people called the King’s people from his father, Eberhard von Rosenberg zu Dürn, along with his brothers Engelhard, Konrad, and Herman."
     },
     {
       "person": "Konrad von Rosenberg",
@@ -119,9 +113,26 @@
         "Edelknecht"
       ],
       "type": "generic",
-      "content": "promised not to subject the people called the King’s people to unjust exactions, excessive lodging demands, or other encroachments."
+      "content": "received the people called the King’s people from his father, Eberhard von Rosenberg zu Dürn, along with his brothers Engelhard, Eberhard, and Herman."
+    },
+    {
+      "person": "Eberhard von Rosenberg",
+      "personTitle": [
+        "Edelknecht"
+      ],
+      "type": "generic",
+      "content": "promised not to subject the people called the King’s people to unjust taxes, excessive lodging demands, or other encroachments."
+    },
+    {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "Edelknecht"
+      ],
+      "type": "generic",
+      "content": "promised not to subject the people called the King’s people to unjust taxes, excessive lodging demands, or other encroachments."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

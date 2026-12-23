@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1369-10-05",
   "label": "Uissigheim",
   "entries": [
@@ -20,14 +19,10 @@
     {
       "person": "Hans von Rosenberg",
       "type": "generic",
-      "content": "was named among the protectors charged with certifying the debt judgment against Gerlach von Hohenloch’s properties."
-    },
-    {
-      "person": "Hans von Rosenberg",
-      "type": "generic",
-      "content": "was appointed a protector of Bertholt Holtschuher and Dietrich Goltsmit in their possession of Gerlach von Hohenloch’s property for their claim."
+      "content": "was named among the protectors charged with certifying the debt judgment against Gerlach von Hohenlohe’s properties."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aub"

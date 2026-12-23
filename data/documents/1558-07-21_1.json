@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1558-07-21",
   "label": "Uissigheim",
   "entries": [
@@ -10,10 +9,15 @@
       "english": "Agreement between Hohenlohe and Rosenberg: 1. ratification of the preceding agreement of 1556; 2. hunting and coursing; 3. protection wine at Münster; 4. division of the tithe at Münster (?); 5. Leuzenbronn meadows; 6. forest fines; 7. boundary dispute between Stetten and Sichertshausen; 8. newly cleared land at Queckbronn; 9. passage at Queckbronn and Ebertsbronn; 10. 20 Malter of rent at Streichental. Seals: Count Ludwig Casimir von Hohenlohe, Albrecht von Rosenberg, Hans Barthelmes von Vellberg, Götz Lochinger, Ludwig von Morstein, Michael von Rosenberg.\n\nTerm: 21 July 1558.\n\nExtent: 1 charter."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
-    },
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "sealed an agreement between the lords von Hohenlohe and von Rosenberg resolving various disputes, including matters at Münster, Sichertshausen, and Queckbronn."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "hohenlohe"
     },

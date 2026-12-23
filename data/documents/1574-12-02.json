@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1574-12-02",
   "label": "Uissigheim",
   "entries": [
@@ -17,9 +16,10 @@
         "zu Rosenberg"
       ],
       "type": "generic",
-      "content": "consented to the sale by local courts and communities of a 220-Gulden annuity to Agatha von Helmstatt."
+      "content": "consented to the sale by local courts and communities of a 220-florin annuity to Agatha von Helmstatt."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Agatha von Helmstatt"
@@ -41,6 +41,9 @@
     },
     {
       "place": "unterschuepf"
+    },
+    {
+      "place": "wachbach"
     }
   ]
 }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1447-05-10",
   "label": [
     "to review",
@@ -16,15 +15,20 @@
       "english": "Horneck von Hornberg der Jüngere undertakes, in connection with the truce arranged by Jakob, Markgraf, between Albrecht von Brandenburg, Markgraf, as an ally, and Hans von Absberg and Georg von Rosenberg, as captains, on one side, and his father, his brother Nythart, and himself on the other, that if his father, who was not present at these negotiations, refuses his consent, he will give him no support for the duration of the truce."
     }
   ],
+  "facts": [
+    {
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "Was one of the captains in a truce arrangement between Markgrave Albrecht’s side and Horneck von Hornberg’s side."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Brandenburg",
       "personTitle": [
         "Marggraf"
       ]
-    },
-    {
-      "person": "Georg von Rosenberg"
     },
     {
       "person": "Hans von Absberg"

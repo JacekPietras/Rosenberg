@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1535",
   "label": "Uissigheim",
   "entries": [
@@ -10,12 +9,17 @@
       "english": "Debt claims by Otto von Boineburg, Philipp von Stein, Jakob von der Kehre, Dietrich Behmen, Frowin Hutten, Werner von Schlitz, Christoph von Uissigheim, and Martin von Haun against the daughters of Hans von der Tann, Anna von Gutenberg, and Barbara von Reckrod; seizure of the Fulda fiefs.\n\nTerm: 1535–1542."
     }
   ],
+  "facts": [
+    {
+      "person": "Christoph von Uissigheim",
+      "type": "generic",
+      "content": "was among the creditors asserting claims against the daughters of Hans von der Tann."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Anna von Gutenberg"
-    },
-    {
-      "person": "Christoph von Uissigheim"
     },
     {
       "place": "fulda-cathedral"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1420-01-12",
   "label": "Uissigheim",
   "entries": [
@@ -42,16 +41,9 @@
       ],
       "type": "generic",
       "content": "had been enfeoffed with the tithe at Lore by König Siegmund jointly with his brother Kunz von Rosenberg."
-    },
-    {
-      "person": "Konrad",
-      "personTitle": [
-        "Herr zu Weinsberg"
-      ],
-      "type": "generic",
-      "content": "co-sealed the authorization of Sewfrid von Gossheim and Stepſſan von Lewzenprun by Hans and Kunz von Rosenberg concerning their tithe at Lore."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "König Siegmund",

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1521",
   "label": "Uissigheim",
   "entries": [
@@ -10,12 +9,17 @@
       "english": "Feud against Grand Master Dietrich von Cleen, in particular the looting and burning of the hamlet of Deubach by Reinhard von Uissigheim over alleged unpaid claims arising from a journey to Prussia, 1521. Term: 1207–1818."
     }
   ],
+  "facts": [
+    {
+      "person": "Reinhard von Uissigheim",
+      "type": "generic",
+      "content": "Was involved in a feud with the Teutonic Master Dietrich von Cleen, including plundering and burning Deubach over disputed claims from a Prussian journey."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "deubach"
-    },
-    {
-      "person": "Reinhard von Uissigheim"
     }
   ]
 }

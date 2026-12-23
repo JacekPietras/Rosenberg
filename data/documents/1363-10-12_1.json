@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1363-10-12",
   "label": "Uissigheim",
   "entries": [
@@ -12,19 +11,15 @@
   ],
   "facts": [
     {
-      "person": "Ruprecht",
-      "type": "generic",
-      "content": "directed his heirs to pay Konrad von Rosenberg 400 pounds Heller if he died abroad while Konrad was still alive."
-    },
-    {
       "person": "vitztum_zu_Heidelberg",
       "personTitle": [
         "Vizedom zu Amberg"
       ],
       "type": "generic",
-      "content": "was to receive 400 pounds Heller before being removed from office if Ruprecht died abroad while Konrad was still alive."
+      "content": "was to receive 400 pounds Heller from Ruprecht’s heirs before being removed from office if Ruprecht died abroad while Konrad was still alive."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "amberg"

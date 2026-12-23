@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1557-05-06",
   "label": "Uissigheim",
   "entries": [
@@ -28,9 +27,10 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "planned an exchange of parish patronage rights at Assamstadt and Buch with Abbot Theobald of Amorbach, approved by Archbishop Daniel of Mainz."
+      "content": "planned to exchange parish patronage rights at Assamstadt and Buch with Abbot Theobald of Amorbach; Archbishop Daniel of Mainz approved the plan."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "assamstadt"

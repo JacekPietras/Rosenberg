@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1460-08-18",
   "label": "Uissigheim",
   "entries": [
@@ -21,16 +20,21 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Thomas von Rosenberg",
+      "personDeceased": true,
+      "type": "spouse",
+      "of": "Elisabeth von Wolffskeel"
+    },
+    {
+      "person": "Ulrich von Rosenberg",
+      "type": "generic",
+      "content": "Asked the Würzburg regional court to require Else, widow of Thomas von Rosenberg, to produce a marriage and friendship agreement and her husband’s rent books; the court rejected both requests."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
-    {
-      "person": "Elisabeth von Wolffskeel"
-    },
-    {
-      "person": "Thomas von Rosenberg"
-    },
-    {
-      "person": "Ulrich von Rosenberg"
-    },
     {
       "place": "wurzburg"
     }

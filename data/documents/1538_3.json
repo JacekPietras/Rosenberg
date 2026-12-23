@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1538",
   "label": "Uissigheim",
   "entries": [
@@ -49,6 +48,7 @@
       "content": "made an agreement with Landgraf Philipp."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "nuremberg"

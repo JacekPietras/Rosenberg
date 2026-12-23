@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1653",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Acquisition by Hatzfeldt of the privately owned properties of the late Albrecht Christoph von Rosenberg.\n\nDate span: 1640, 1653–1656.\n\nContents: 2. Receipt by the Rosenberg property heirs for 55,000 Reichstaler (copy), 1653.\n\nExtent: 1 volume."
     }
   ],
+  "facts": [
+    {
+      "subject": "the Rosenberg allodial heirs",
+      "type": "generic",
+      "content": "issued a receipt for 55,000 Reichstaler as part of Hatzfeldt’s acquisition of the late Albrecht Christoph von Rosenberg’s privately owned properties."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht Christoph von Rosenberg"

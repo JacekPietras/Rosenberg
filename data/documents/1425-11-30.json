@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1425-11-30",
   "label": "Uissigheim",
   "entries": [
@@ -12,20 +11,18 @@
   ],
   "facts": [
     {
-      "subject": "the castle peace at Reigelsberg",
+      "person": "Konrad von Rosenberg",
       "type": "generic",
-      "content": "was concluded by Konrad von Weinsberg and Konrad von Rosenberg and covered Reigelsberg Castle and the named surrounding roads, bridge, and boundaries."
+      "content": "concluded a castle peace with Konrad von Weinsberg covering Reigelsberg Castle and the named surrounding roads, bridge and boundaries."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aub"
     },
     {
       "place": "baldersheim"
-    },
-    {
-      "person": "Konrad von Rosenberg"
     },
     {
       "person": "Konrad von Weinsberg"

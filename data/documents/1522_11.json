@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1522-1522",
   "label": "Uissigheim",
   "entries": [
@@ -13,6 +12,17 @@
       "english": "Imperial summons to the knight Kunz von Rosenberg and his retainers Philipp Geyger, Gegker, and Gilg concerning the capture of Rupprecht Zurcken of St. Veit in Carinthia. According to the court messenger's note, it was publicly posted at (Bad) Windsheim, Aub (‘Auwe’), and Röttingen. The prisoner had been taken to ‘Gurka’ Castle belonging to Kunz von Rosenberg, imprisoned in the tower, put in the stocks, tortured, and extorted for 400 florins. (4 folios.)"
     }
   ],
+  "facts": [
+    {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "generic",
+      "content": "was cited with his servants over the capture and imprisonment of Rupprecht Zurcken, who was held at Schloss Gurka and tortured for ransom."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aub"

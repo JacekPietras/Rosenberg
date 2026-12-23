@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1526-01-18",
   "label": "Uissigheim",
   "entries": [
@@ -20,6 +19,7 @@
       "content": "was involved in a dispute with Rothenburg for which Markgraf Casimir scheduled a court day."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rothenburg"

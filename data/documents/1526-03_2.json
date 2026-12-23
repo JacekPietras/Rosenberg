@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1526-03",
   "label": "Uissigheim",
   "entries": [
@@ -13,12 +12,17 @@
       "english": "Rothenburg in dispute with Zaisolph von Rosenberg (procedural matters)."
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "was in a dispute with Rothenburg over procedural matters."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rothenburg"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

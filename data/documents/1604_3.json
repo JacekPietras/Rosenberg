@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1604",
   "label": "Uissigheim",
   "entries": [
@@ -10,15 +9,22 @@
       "english": "Joint surety by the brothers Albrecht Christoph and Georg Siegmund von Rosenberg for a loan of 3,000 florins from Dorothea von Berlichingen to Hans Christoph Zobel von Giebelstadt.\n\nDate range: 1604–1619\n\nExtent: 1 volume, folios 1–289"
     }
   ],
+  "facts": [
+    {
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "sibling",
+      "of": "Georg Siegmund von Rosenberg"
+    },
+    {
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "acted with his brother Georg Siegmund as joint surety for a 3,000-florin loan to Hans Christoph Zobel von Giebelstadt."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
-    },
-    {
       "person": "Dorothea von Berlichingen"
-    },
-    {
-      "person": "Georg Siegmund von Rosenberg"
     },
     {
       "person": "Hans Christoph Zobel von Giebelstadt"

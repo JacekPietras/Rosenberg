@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1492",
   "label": [
     "to review",
@@ -22,10 +21,15 @@
       "english": "Georg von Rosenberg to Kraft von Hohenlohe.\n\nTerm: 1492\n\nExtent: One document"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Georg von Rosenberg"
-    },
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "Wrote to Kraft von Hohenlohe in 1492."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Kraft von Hohenlohe"
     }

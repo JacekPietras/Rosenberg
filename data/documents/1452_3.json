@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1452",
   "label": "Uissigheim",
   "entries": [
@@ -42,6 +41,7 @@
       "date": "1449-08-16"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "König Friedrich",

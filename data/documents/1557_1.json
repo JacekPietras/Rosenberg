@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1557",
   "label": "Uissigheim",
   "entries": [
@@ -18,12 +17,12 @@
   ],
   "facts": [
     {
-      "person": "Philipp Jakob von Rosenberg",
-      "type": "sibling",
-      "of": "Konrad von Rosenberg",
-      "ofTitle": [
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
         "Ritter"
-      ]
+      ],
+      "type": "death",
+      "diedBefore": "1558"
     },
     {
       "person": "Zaisolph von Rosenberg",
@@ -35,30 +34,21 @@
       "person": "Zaisolph von Rosenberg",
       "type": "kin",
       "of": "Konrad von Rosenberg",
-      "ofTitle": [
-        "Ritter"
-      ],
       "term": "Vetter"
     },
     {
-      "person": "Zaisolph von Rosenberg",
-      "type": "generic",
-      "content": "received a quarter of the town of Aub as Mannlehen from Elector Ottheinrich of the Palatinate together with the other named Rosenberg heirs."
-    },
-    {
-      "person": "Philipp Jakob von Rosenberg",
-      "type": "generic",
-      "content": "received a quarter of the town of Aub as Mannlehen from Elector Ottheinrich of the Palatinate together with the other named Rosenberg heirs."
-    },
-    {
-      "person": "Konrad von Rosenberg",
-      "personTitle": [
-        "Ritter"
+      "subject": "Zaisolph, Philipp Jakob, and Konrad von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "aub"
       ],
-      "type": "generic",
-      "content": "received a quarter of the town of Aub as Mannlehen from Elector Ottheinrich of the Palatinate together with the other named Rosenberg heirs."
+      "estateType": "acquired",
+      "propertyType": "settlement",
+      "tenure": "fief",
+      "description": "The three cousins received one quarter of the town of Aub as a male fief after inheriting it from the late Ritter Konrad von Rosenberg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aub"

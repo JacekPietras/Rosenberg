@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1596-01-30",
   "label": "Uissigheim",
   "entries": [
@@ -24,10 +23,15 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
-    },
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "made an agreement with Archbishop Wolfgang of Mainz concerning hunting rights in the Buchen district."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "buchen"
     },

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1399-06-30",
   "label": "Uissigheim",
   "entries": [
@@ -22,14 +21,7 @@
       "type": "generic",
       "content": "issued a court letter concerning the abbess of Pülnhofen and the administration of justice at Lengfeld.",
       "date": "1379-11-21"
-    },
-    {
-      "person": "Altman Kemnater",
-      "personTitle": [
-        "Landrichter zu Lengfeld"
-      ],
-      "type": "generic",
-      "content": "confirmed to Anna, abbess of Pülnhofen, a court letter issued by Konrad von Rosenberg, Vizedom zu Amberg, concerning the administration of justice at Lengfeld."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

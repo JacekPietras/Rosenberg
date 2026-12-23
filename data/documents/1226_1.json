@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1226",
   "label": "Uissigheim",
   "entries": [
@@ -10,10 +9,15 @@
       "english": "Declares that he has settled his dispute with Bronnbach Abbey over the boundaries of a forest in his village of Külsheim, following the proposal of his vicedoms Konrad and Heinrich, who had determined the boundaries under oath as his authorized representatives. He further orders that the boundaries of the community there are to remain as they are. Witnesses: Gerboto, provost; Cristan, dean; Reinolt, provost of St. Severus in Erfurt; Lutheger, provost of Rasdorf; Albert von Cugilinberc, Mainz canon; Rudolf, dean of Cimmerin; Burchart, parish priest of Grusfeld; Gernot, parish priest of Hausen. Laymen: Friderich von Randenberc; Heinrich Vitzthum von Rudincheim; Godefrit von Cugelinberc; Dither von Heidebach. Castlemen of Gamburg: Arnold von Uissigheim and his son Eberhart; Ropert von Kanninberc; Wernher, marshal; the brothers Albert and Albero; Heinrich, son of Wortwin, and his brothers; Crafto and his brother Winther."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Arnold von Uissigheim"
-    },
+      "person": "Arnold von Uissigheim",
+      "type": "parent",
+      "of": "Eberhard von Uissigheim"
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "bronnbach"
     },

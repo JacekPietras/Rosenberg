@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1504-03-18",
   "place": "Augsburg",
   "label": "Uissigheim",
@@ -11,9 +10,20 @@
       "english": "The King to Mang von Habsperg and Georg von Rosenberg: The King is now negotiating with Herzöge Albrecht und Wolfgang von Bayern-München and Pfalzgraf Ruprecht bei Rhein to settle their dispute over the inheritance of the late Herzog Georg von Bayern-Landshut. The King orders Habsberg and Rosenberg not to use force against the subjects of the late Herzog Georg's principality, whom the King has taken under his and the Empire's protection, lest war and unrest result. Augsburg, 18 March 1504. Endorsement: dispatched."
     }
   ],
+  "facts": [
+    {
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "was ordered by King Maximilian not to use force against the subjects of the late Duke Georg of Bavaria."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
-      "person": "Georg von Rosenberg"
+      "person": "König Maximilian",
+      "personTitle": [
+        "König"
+      ]
     },
     {
       "place": "rosenberg-town"

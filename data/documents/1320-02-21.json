@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1320-02-21",
   "label": "Uissigheim",
   "entries": [
@@ -17,6 +16,7 @@
       "content": "witnessed Elisabeth von Wertheim's confirmation that the properties at Nassach belonged to Bronnbach Abbey; he was identified as the cellarer."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bronnbach"

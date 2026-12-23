@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1415-07-07",
   "label": "Uissigheim",
   "entries": [
@@ -82,7 +81,11 @@
       "content": "sealed the charter."
     }
   ],
+  "need_fact_review": false,
   "mention": [
+    {
+      "place": "hochhausen"
+    },
     {
       "place": "höhefeld"
     }

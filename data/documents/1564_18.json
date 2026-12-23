@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1564-1599",
   "label": "Uissigheim",
   "entries": [
@@ -13,10 +12,15 @@
       "english": "Plans by the children of Kunz Rüd von Kollenberg of Bödigheim to sell their woodlands held jointly with Electoral Mainz: (1) Hardt, near Mudau on the road; (2) Birkig, above Steinbach-Hettingenbeuren; and (3) Ünglert, in Mudau centena. (39 leaves). Contents include correspondence between Albrecht von Rosenberg, as guardian of the Rüdt wards, and Archbishop Daniel; the Amorbach cellarer's objections to Electoral Mainz buying the woods; and correspondence between Christoffel Rüdt von und zu Bödigheim and Archbishop Wolfgang (1599), as well as the archbishop's correspondence with the cellarer and bailiff at Amorbach."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
-    },
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "corresponded with Archbishop Daniel as guardian of the Rüdt wards."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "boedigheim-kreuzkirche"
     },

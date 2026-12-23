@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1608-11-24",
   "label": "Uissigheim",
   "entries": [
@@ -13,10 +12,15 @@
       "english": "Agreement between the Würzburg princely officials at Röttingen and the noble guardians and relatives of the Geyer family, Friedrich Schenk von Symaw and Albrecht Christoph von Rosenberg, concerning points not fully clarified in the previous agreement of 1607: the weir on the Steinich and joint hunting and small-game hunting in the Bieberehr district.\n\nEnclosure: Copy. Note: The charter was transferred in the nineteenth century to the Secret State Archives in Munich and has not yet been identified; only the copy survives."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
-    },
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "reached an agreement with Würzburg officials and the Geyer family’s guardians and relatives about the weir on the Steinich and joint hunting and small-game hunting at Bieberehr."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Friedrich Schenk"
     },

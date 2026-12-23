@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1457-03-26",
   "label": "Uissigheim",
   "research": "This notarial copy concerns the sale by Stephan von der Thann and his wife Margaretha von Uissigheim in 1457-03-26_2.json. Uissigheim was associated with the early Rosenbergs of the Uissigheim house, but the couple’s names and the sale abstract do not establish Margaretha’s kinship to that house or the relevant family’s rights. Her personal seal and the full copied instrument may provide further evidence; unresolved.",
@@ -19,15 +18,22 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Stephan von Thanne",
+      "type": "spouse",
+      "of": "Margaretha von Uissigheim"
+    },
+    {
+      "person": "Margaretha von Uissigheim",
+      "type": "generic",
+      "content": "Sealed the deed for the purchase of goods belonging to the von Thanne family."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bronnbach"
-    },
-    {
-      "person": "Margaretha von Uissigheim"
-    },
-    {
-      "person": "Stephan von Thanne"
     },
     {
       "place": "thanne"

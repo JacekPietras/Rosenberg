@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1519-03-06",
   "label": "Uissigheim",
   "entries": [
@@ -10,12 +9,22 @@
       "english": "Kunz von Dottenheim, Amtmann zu Krautheim, writes to Abbot Johann zu Bronnbach that the von Steten family and Georg and Eberhard von Rosenberg wish to waive Hans and Georg Schaden's tax assessment if the people of Kupprichhausen will provide Melchior von Rosenberg and his brothers no assistance against them, and asks him to write to those parties accordingly.\n\nDate range: 6 March 1519 (dated Sunday Esto mihi in 1519)\n\nSeal: Kunz von Dottenheim."
     }
   ],
+  "facts": [
+    {
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "Was prepared, with Eberhard von Rosenberg, to waive taxes due from Hans and Georg Schaden if the people of Kupprichhausen withheld assistance from Melchior von Rosenberg and his brothers."
+    },
+    {
+      "person": "Melchior von Rosenberg",
+      "type": "generic",
+      "content": "Was part of the condition in a proposal to waive taxes due from Hans and Georg Schaden if the people of Kupprichhausen withheld assistance from him and his brothers."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Eberhard von Rosenberg"
-    },
-    {
-      "person": "Georg von Rosenberg"
     },
     {
       "person": "Hans",
@@ -31,9 +40,6 @@
     },
     {
       "place": "kupprichhausen"
-    },
-    {
-      "person": "Melchior von Rosenberg"
     },
     {
       "place": "stetten"

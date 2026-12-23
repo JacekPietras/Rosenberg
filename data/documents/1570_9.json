@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1570-1580",
   "label": "Uissigheim",
   "entries": [
@@ -13,6 +12,17 @@
       "english": "Dispute between Zaisolph von Rosenberg zu Haltenbergstetten and Veit von Lichtenstein zum Geiersberg, on behalf of his wife, née von Hutten, concerning the boundary stones between Gnötzheim and Ippesheim. Includes three colored plans of the disputed districts, now in Würzburg maps and plans I/283–285."
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "personTitle": [
+        "zu Haltenbergstetten"
+      ],
+      "type": "generic",
+      "content": "was in a dispute with Veit von Lichtenstein zum Geiersberg over boundary stones between Gnötzheim and Ippesheim."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "gnoetzheim"
@@ -25,12 +35,6 @@
     },
     {
       "place": "wurzburg"
-    },
-    {
-      "person": "Zaisolph von Rosenberg",
-      "personTitle": [
-        "zu Haltenbergstetten"
-      ]
     }
   ]
 }

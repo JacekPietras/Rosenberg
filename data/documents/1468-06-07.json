@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1468-06-07",
   "label": "Uissigheim",
   "entries": [
@@ -44,23 +43,22 @@
   ],
   "facts": [
     {
-      "person": "Martin von Uissigheim",
-      "personTitle": [
-        "Junker"
-      ],
-      "type": "generic",
-      "content": "and Arnold von Rosenberg sealed Hans Glaßkopf’s oath of feudlessness after his release from prison at Mergentheim."
-    },
-    {
       "person": "Arnold von Rosenberg",
       "personTitle": [
         "Junker"
       ],
       "type": "generic",
-      "content": "sealed Hans Glaßkopf’s oath of feudlessness after his release from prison at Mergentheim."
+      "content": "sealed Hans Glaßkopf’s oath of feudlessness after his release from prison at Mergentheim together with Martin von Uissigheim."
     }
   ],
+  "need_fact_review": false,
   "mention": [
+    {
+      "person": "Martin von Uissigheim",
+      "personTitle": [
+        "Junker"
+      ]
+    },
     {
       "person": "Ulrich von Lentersheim"
     }

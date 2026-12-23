@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1482-09-09",
   "label": "Uissigheim",
   "entries": [
@@ -28,6 +27,7 @@
       "content": "with Count Philipp von Rieneck der Ältere settled a dispute between Wilhelm von Dottenheim and Arnold von Rosenberg about sheep grazing at Oberschüpf and Sachsenflur."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Arnold von Rosenberg"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1455-1466",
   "label": "Uissigheim",
   "entries": [
@@ -23,10 +22,17 @@
       "personTitle": [
         "zu Bartenstein"
       ],
-      "type": "generic",
-      "content": "held the Fronhof at Gnötzheim as a pledge; the tithe and rent there were exempt until the pledge was redeemed."
+      "type": "estate",
+      "placeIds": [
+        "gnoetzheim"
+      ],
+      "estateType": "acquired",
+      "propertyType": "estate",
+      "tenure": "other",
+      "description": "Held the Fronhof at Gnötzheim as a pledge for a sum of money; the tithe and rent there were exempt until redemption."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "gnoetzheim"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1404-06-14",
   "place": "Heidelberg",
   "label": "Uissigheim",
@@ -11,10 +10,20 @@
       "english": "He approves Arnold von Rosenberg’s assignment to his wife Cristin von Hentschuhsheim of 2,300 Rhenish florins as her marriage portion and morning gift, secured on his share of the castle at Boxberg."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Arnold von Rosenberg"
+      "person": "Arnold von Rosenberg",
+      "type": "spouse",
+      "of": "Christiana von Hentschuhsheim"
     },
+    {
+      "person": "Arnold von Rosenberg",
+      "type": "generic",
+      "content": "assigned his wife Christine 2,300 Rhenish gulden as dowry and morning gift on his share of Boxberg Castle."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "boxberg-town"
     },

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1383-02-08",
   "label": "Uissigheim",
   "entries": [
@@ -31,6 +30,7 @@
       "content": "was surety for Adolf of Mainz’s debt to Kunz and Fritz von Aulenbach genannt Pile and Kunz der Junge."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Adolf of Mainz"

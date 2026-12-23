@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1618",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Lawsuit by Albrecht Christoph and Georg Siegmund von Rosenberg before the Reichskammergericht seeking the return of Wertheim fiefs.\n\nDate range: 1618\n\nContains only: copy of a summons concerning denial of justice.\n\nExtent: 1 document"
     }
   ],
+  "facts": [
+    {
+      "subject": "Albrecht Christoph and Georg Siegmund von Rosenberg",
+      "type": "generic",
+      "content": "sued before the Imperial Chamber Court for return of Wertheim fiefs."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht Christoph von Rosenberg"

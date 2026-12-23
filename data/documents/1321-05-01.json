@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1321-05-01",
   "label": "Uissigheim",
   "entries": [
@@ -25,62 +24,21 @@
   ],
   "facts": [
     {
-      "person": "Rudolf von Wertheim",
-      "personTitle": [
-        "Graf"
-      ],
-      "type": "sibling",
-      "of": "Rudolf von Wertheim",
-      "ofTitle": [
-        "Domherr zu Würzburg"
-      ]
-    },
-    {
-      "person": "Rudolf von Wertheim",
-      "personTitle": [
-        "Graf"
-      ],
-      "type": "kin",
-      "of": "Berthold von Henneberg",
-      "ofTitle": [
-        "Graf"
-      ],
-      "term": "Oheim"
-    },
-    {
-      "person": "Rudolf von Wertheim",
-      "personTitle": [
-        "Domherr zu Würzburg"
-      ],
-      "type": "kin",
-      "of": "Berthold von Henneberg",
-      "ofTitle": [
-        "Graf"
-      ],
-      "term": "Oheim"
-    },
-    {
-      "person": "Berthold von Henneberg",
-      "personTitle": [
-        "Graf",
-        "Johanniter-Prior",
-        "Komtur zu Boxberg"
-      ],
+      "subject": "the Johanniter goods at Boxberg",
       "type": "generic",
-      "content": "led the Johanniter commandery at Boxberg."
-    },
-    {
-      "person": "Rudolf von Wertheim",
-      "personTitle": [
-        "Graf"
-      ],
-      "type": "generic",
-      "content": "renounced the Wertheim family’s feudal rights over the Johanniter goods at Boxberg in favor of Henneberg."
+      "content": "were released from the feudal rights of the brothers Rudolf von Wertheim in favor of Count Berthold von Henneberg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"
+    },
+    {
+      "person": "Rudolf von Wertheim",
+      "personTitle": [
+        "Graf"
+      ]
     },
     {
       "place": "wertheim"

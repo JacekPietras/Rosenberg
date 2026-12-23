@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1480-10-27",
   "label": [
     "to review",
@@ -19,6 +18,20 @@
       "english": "Prior Michel Spengler of the Carmelite monastery at Dinkelsbühl acknowledges that the late Heinrich von Seckendorf Aberdar, Vogt zu Crewlßham, had in his lifetime earmarked 20 Rhenish florins for an annual memorial service for the monastery. The sum has now passed to Magdalena von Kindsberg, née von Seckendorff, as his nearest relative, and to Hans von Seckendorf zu Cresperg, as his nearest agnate, and has been invested to yield one florin in annual interest. In return, the monastery is to hold an annual memorial service on the Wednesday after the church dedication celebrated on the Sunday after Bartholomew’s Day [24 August], for the deceased, his two wives Margarethe, née von Rosenberg, and Brigitta, née von Eyb, and Hans’s parents Friedrich von Seckendorf and Ottilgen, née von Helmstatt. If the service is neglected, the heirs may give the interest to the churches at Lustnaw or Weylting. Seal: the issuer with the prior’s and convent’s seals."
     }
   ],
+  "facts": [
+    {
+      "person": "Heinrich von Seckendorf Aberdar",
+      "personDeceased": true,
+      "type": "spouse",
+      "of": "Margaretha von Rosenberg"
+    },
+    {
+      "person": "Heinrich von Seckendorf Aberdar",
+      "type": "death",
+      "diedBefore": "1480-10-27"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Friedrich von Seckendorf"
@@ -31,9 +44,6 @@
     },
     {
       "place": "helmstatt"
-    },
-    {
-      "person": "Margaretha von Rosenberg"
     },
     {
       "place": "seckendorff"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1574",
   "label": "Uissigheim",
   "entries": [
@@ -23,9 +22,9 @@
       "of": "Kunigunde von Seckendorf"
     },
     {
-      "person": "Philipp Jakob von Rosenberg",
+      "person": "Konrad von Rosenberg",
       "type": "sibling",
-      "of": "Konrad von Rosenberg"
+      "of": "Philipp Jakob von Rosenberg"
     },
     {
       "person": "Konrad von Rosenberg",
@@ -36,9 +35,15 @@
     {
       "person": "Konrad von Rosenberg",
       "type": "generic",
-      "content": "was permitted to secure a 2,000-Gulden Wittum for his wife on the quarter share of Aub held jointly with Philipp Jakob and Zaisolph von Rosenberg."
+      "content": "was permitted to secure a 2,000-gulden widow’s provision for his wife on the quarter of Aub held with his brother Philipp Jakob and cousin Zaisolf."
+    },
+    {
+      "person": "Konrad von Rosenberg",
+      "type": "generic",
+      "content": "required his next fief heirs, if he died without legitimate male heirs, to pay 2,000 gulden to his three legitimate daughters and the only daughter of his deceased son, under the stated widowhood conditions."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aub"

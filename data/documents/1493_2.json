@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1493",
   "label": "Uissigheim",
   "entries": [
@@ -40,6 +39,7 @@
       "content": "was promised indemnification by Johann, Graf von Wertheim; Philipp, Count of Hanau-Lichtenberg; and Michel and Asmus, Counts of Wertheim, for the services he was to perform."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans von Wertheim",

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1548-06-24",
   "label": "Uissigheim",
   "entries": [
@@ -26,8 +25,14 @@
       "person": "Margaretha von Rosenberg",
       "type": "parent",
       "of": "Alexander von Helmstatt"
+    },
+    {
+      "person": "Balthasar von Rosenberg",
+      "type": "generic",
+      "content": "served as a guardian of the Helmstatt brothers and acknowledged receipt of a 500-florin debt instrument from Konrad von Helmstatt."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Philipp",

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1472-08-19",
   "label": [
     "to review",
@@ -24,6 +23,14 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Hans von Rosenberg",
+      "type": "generic",
+      "content": "served as an arbitrator in the settlement between Hans von Aschhausen and the abbot and convent of Schöntal concerning seven claims by Hans and ten claims by the abbot."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "erlenbach"
@@ -33,9 +40,6 @@
       "personTitle": [
         "Ritter"
       ]
-    },
-    {
-      "person": "Hans von Rosenberg"
     },
     {
       "person": "Kuno von Dürn"

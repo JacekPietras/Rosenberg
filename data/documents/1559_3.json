@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1559",
   "label": "Uissigheim",
   "research": "The archive lists Ferdinand I's 1559 confirmation of Niederstetten's town privilege at Zaisolf von Rosenberg's request. The original charter's regest (1559-03-14.json, Ni 5 U 70) explicitly styles the petitioner Zaisolf von Rosenberg zu Haltenbergstetten. The finding aid for the copies also lists Charles V's 1530 confirmation at Zaisolf's request (https://www.landesarchiv-bw.de/plink/?f=3-75155). The seat and the rights directly identify the Uissigheim Rosenberg family. The 1340 date belongs to Emperor Ludwig's underlying privilege.",
@@ -11,12 +10,17 @@
       "english": "Privileges of German emperors for the owners of the market and town of Niederstetten. Copies. Date range: 1340, 1367, 1530, 1559. Contents: (3) In 1559 Emperor Ferdinand I, at Zaisolph von Rosenberg's request, confirms Emperor Louis's town-law privilege, dated 1340."
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "requested and received Emperor Ferdinand I’s confirmation of Emperor Ludwig’s town-law privilege for Niederstetten."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "niederstetten"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

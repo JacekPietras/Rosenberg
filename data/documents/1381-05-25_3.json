@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1381-05-25",
   "label": "Uissigheim",
   "entries": [
@@ -62,39 +61,36 @@
       "term": "Schwager"
     },
     {
-      "person": "vogt_zu_Lauda",
+      "person": "Eberhard von Rosenberg",
       "personTitle": [
         "Ritter"
       ],
       "type": "generic",
-      "content": "opened their half of Boxberg Castle and town, held as a fief from the Palatinate, to the three Counts Palatine Ruprecht."
+      "content": "with Arnold von Rosenberg, Edelknecht, opened their half of Boxberg Castle and town, held as a fief from the Palatinate, to the three Counts Palatine Ruprecht."
     },
     {
-      "person": "vogt_zu_Lauda",
-      "personTitle": [
-        "Ritter"
-      ],
+      "subject": "Burg Boxberg",
       "type": "generic",
-      "content": "allowed whichever of the three Counts Palatine Ruprecht was eldest at the time to use Boxberg and establish himself there against any enemy."
+      "content": "was open to whichever of the three Counts Palatine Ruprecht was eldest at the time, except against the Bishop of Würzburg, the Count of Wertheim, and the Rosenbergs’ cousins who bore the same helmet."
     },
     {
-      "person": "vogt_zu_Lauda",
+      "person": "vitztum_zu_Heidelberg",
       "personTitle": [
-        "Ritter"
+        "Ritter",
+        "Vizedom zu Heidelberg"
       ],
       "type": "generic",
-      "content": "excepted the Bishop zu Würzburg, the Graf von Wertheim, and their cousins bearing the same helmet from the open-house grant"
-    },
-    {
-      "person": "arnold_brother_of_vogt_zu_Lauda",
-      "personTitle": [
-        "Edelknecht"
-      ],
-      "type": "generic",
-      "content": "opened their half of Boxberg Castle and town, held as a fief from the Palatinate, to the three Counts Palatine Ruprecht."
+      "content": "issued a similar opening charter for his half of Boxberg, with his brothers-in-law from Hirschhorn excepted."
     }
   ],
+  "need_fact_review": false,
   "mention": [
+    {
+      "person": "Arnold von Rosenberg",
+      "personTitle": [
+        "Edelknecht"
+      ]
+    },
     {
       "place": "boxberg-town"
     },
@@ -103,6 +99,9 @@
     },
     {
       "place": "hirschhorn"
+    },
+    {
+      "place": "rosenberg-town"
     },
     {
       "place": "wertheim"

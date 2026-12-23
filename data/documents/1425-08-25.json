@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1425-08-25",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Agreement between Konrad von Weinsberg and Kunz von Rosenberg to meet at Röttingen concerning the redemption of Reigelsberg Castle; paper, with the seals of Hans Truchseß von Baldersheim; Heinrich von Ehenheim called von Gattenhofen; Enno von Ehenheim called von Ochsenfurt; Dietrich Geyer; Fritz Truchseß von Baldersheim; Frit von Rauhenbuch called Trophler; and Fritz von Geiselheim.\n\nDate: 25 August 1425, place of issue not stated.\n\nExtent: 1 charter."
     }
   ],
+  "facts": [
+    {
+      "person": "Konrad von Rosenberg",
+      "type": "generic",
+      "content": "agreed with Konrad von Weinsberg to meet at Röttingen concerning redemption of Reigelsberg Castle."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Dietrich Geyer"

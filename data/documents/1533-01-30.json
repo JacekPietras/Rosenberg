@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1533-01-30",
   "label": "Uissigheim",
   "entries": [
@@ -64,16 +63,6 @@
       "of": "Wolfgang Dietrich von Aschhausen"
     },
     {
-      "person": "Barbara von Rosenberg",
-      "type": "parent",
-      "of": "Hans Götz von Aschhausen"
-    },
-    {
-      "person": "Barbara von Rosenberg",
-      "type": "parent",
-      "of": "Wolfgang Dietrich von Aschhausen"
-    },
-    {
       "person": "Lorenz von Rosenberg",
       "type": "generic",
       "content": "served as a guardian of the children of Hans Georg von Aschhausen in the inheritance dispute involving Barbara von Rosenberg."
@@ -93,8 +82,19 @@
       ],
       "type": "generic",
       "content": "served as an arbitrator and approved the settlement on behalf of the guardians of the children of Hans Georg von Aschhausen."
+    },
+    {
+      "person": "Barbara von Rosenberg",
+      "type": "parent",
+      "of": "Hans Götz von Aschhausen"
+    },
+    {
+      "person": "Barbara von Rosenberg",
+      "type": "parent",
+      "of": "Wolfgang Dietrich von Aschhausen"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Christoph von Maßbach"

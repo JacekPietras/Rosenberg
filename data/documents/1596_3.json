@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1596",
   "label": "Uissigheim",
   "entries": [
@@ -18,10 +17,17 @@
         "zu Haltenbergstetten",
         "zu Schüpf"
       ],
-      "type": "generic",
-      "content": "sold all his rights at Oberbalbach except the parish patronage to Stefan Zobel von Giebelstadt."
+      "type": "estate",
+      "placeIds": [
+        "oberbalbach"
+      ],
+      "estateType": "sold",
+      "propertyType": "right",
+      "tenure": "unknown",
+      "description": "Sold all rights at Oberbalbach except the church patronage to Stefan Zobel von Giebelstadt."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "oberbalbach"

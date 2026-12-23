@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1426-06-11",
   "label": "Uissigheim",
   "entries": [
@@ -25,6 +24,7 @@
       "content": "was involved in Nuremberg’s feud with the named nobles over the attack on nine Nuremberg citizens on the imperial road near Neustadt an der Aisch."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans von Hirschhorn",

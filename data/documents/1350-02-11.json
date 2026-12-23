@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1350-02-11",
   "label": "Uissigheim",
   "entries": [
@@ -79,6 +78,7 @@
       "of": "hans_domherr_zu_wurzburg"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

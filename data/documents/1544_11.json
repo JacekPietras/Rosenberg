@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1544",
   "label": [
     "to review",
@@ -16,6 +15,14 @@
       "english": "Ellwangen, 25 January 154. Hans Walter von Hürnheim und Niederalfingen and Balthasar Adelmann von Adelmannsfelden zu Schechingen stand surety, at the request of Heinrich von Ellwangen, Propst, administrator of the bishoprics of Worms and Freising, Pfalzgraf bei Rhein and Herzog in Bayern, in place of deceased citizens, for 50 florins’ interest on 1,000 florins of principal that Wolfgang von Rosenberg inherited from Burkhard von Wollmershausen; sealed by the issuers.\n\nPeriod: 1544\n\nExtent: Original; parchment, two seals."
     }
   ],
+  "facts": [
+    {
+      "person": "Wolfgang von Rosenberg",
+      "type": "generic",
+      "content": "had inherited a debt claim of 1,000 florins principal and 50 florins interest from Burkhard von Wollmershausen."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Burkhard von Wollmershausen"
@@ -25,9 +32,6 @@
     },
     {
       "person": "Hans Walter von Hürnheim"
-    },
-    {
-      "person": "Wolfgang von Rosenberg"
     }
   ]
 }

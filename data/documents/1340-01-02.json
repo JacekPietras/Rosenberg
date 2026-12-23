@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1340-01-02",
   "label": "Uissigheim",
   "entries": [
@@ -45,22 +44,24 @@
       ],
       "type": "generic",
       "content": "exchanged the tithe at Wulfingsloch for a vineyard at Hochhausen."
-    },
-    {
-      "person": "Rudolf von Wertheim",
-      "personTitle": [
-        "Graf von Wertheim"
-      ],
-      "type": "generic",
-      "content": "consented to Eberhard von Rosenberg’s exchange of the tithe at Wulfingsloch for a vineyard at Hochhausen."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bronnbach"
     },
     {
+      "place": "hochhausen"
+    },
+    {
       "place": "rosenberg-town"
+    },
+    {
+      "person": "Rudolf von Wertheim",
+      "personTitle": [
+        "Graf von Wertheim"
+      ]
     },
     {
       "place": "wertheim"

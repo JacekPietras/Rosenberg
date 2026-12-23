@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1474-12-13",
   "label": "Uissigheim",
   "entries": [
@@ -29,6 +28,7 @@
       "of": "Jutta von Rosenberg"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Balthasar von Hürnheim"

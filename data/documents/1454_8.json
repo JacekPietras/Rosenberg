@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1454",
   "label": "Uissigheim",
   "research": "The copybook abstract names Else von Rosenberg née Wolffskeel as purchaser at Lenggericht, but gives neither husband nor other identifying relationship. Oberschüpf and Lengenrieden are regional leads rather than proof of a particular Rosenberg family; the complete copy or a separate record naming her husband is needed.\n\nReassessment: The contemporary Wertheim court record in 1460-08-18.json calls Else von Wolfskeel the widow of Thomas von Rosenberg in a dispute with Ulrich von Rosenberg over Thomas’s marriage contract and registers. An independent 1477 receipt preserved in 1454_1.json repeats both Else’s birth name and her late husband’s name. Bidermann’s Boxberg genealogy identifies her as the wife of Thomas von Rosenberg zu Boxberg. The 1447 Boxberg deed in 1447-05-01.json places Thomas and Ulrich in the same documented castle transaction, independently anchoring the court record’s pair in that family. https://www.landesarchiv-bw.de/plink/?f=4-1723839 The combination of birth surname, married surname, husband and chronology identifies the 1454 buyer with high confidence. The copybook abstract itself omits her husband. https://www.landesarchiv-bw.de/plink/?f=7-166513 https://www.landesarchiv-bw.de/plink/?f=2-629328",
@@ -14,6 +13,14 @@
       "english": "Copybook compiled by the notaries Georg Schleenrieth and Gabriel Gallenmeyer.\n\nContents: p. 181: Hedwig Kalbensleg at Oberschüpf sells Elisabeth von Rosenberg née von Wolffskeel a meadow at Lenggericht [Lengenrieden, Tauberbischofsheim district], 1454."
     }
   ],
+  "facts": [
+    {
+      "person": "Elisabeth von Rosenberg",
+      "type": "generic",
+      "content": "Bought a meadow at Lenggericht (Lengenrieden) from Hedwig Kalbensleg of Oberschüpf in 1454."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bischofsheim"

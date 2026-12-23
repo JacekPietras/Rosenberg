@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1589-01-14",
   "label": "Uissigheim",
   "entries": [
@@ -49,7 +48,7 @@
     {
       "person": "Konrad von Rosenberg",
       "personTitle": [
-        "zu Külzheim",
+        "zu Gnötzheim",
         "zu Schüpf"
       ],
       "type": "generic",
@@ -67,12 +66,18 @@
     {
       "person": "Georg Siegmund von Rosenberg",
       "personTitle": [
-        "zu Haltenbergstetten"
+        "zu Niederstetten"
       ],
       "type": "generic",
       "content": "advised Brigitta von Rosenberg in her marriage agreement."
+    },
+    {
+      "person": "Hans Georg von Seckendorf",
+      "type": "spouse",
+      "of": "Brigitta von Rosenberg"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Liebenstein"
@@ -85,9 +90,6 @@
       "personTitle": [
         "der Jüngere"
       ]
-    },
-    {
-      "person": "Hans Georg von Seckendorf"
     },
     {
       "person": "Hans Ludwig von Seckendorf",

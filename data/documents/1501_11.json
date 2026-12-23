@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1501",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Feud between Graf Erasmus von Wertheim and Georg von Rosenberg, and correspondence concerning it between Asmus and his relatives, Grafen Ludwig and Michael II von Wertheim, as well as the Teutonic Order’s master at Mergentheim.\n\nDate range: 1501–1504.\n\nContents: Letters from Georg von Rosenberg to Erzbischof Berthold von Mainz (1501)"
     }
   ],
+  "facts": [
+    {
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "Was involved in a feud with Count Asmus of Wertheim; related correspondence includes his letter to Archbishop Berthold of Mainz and a Würzburg court letter concerning Rosenberg’s complaint against Asmus."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Erasmus von Wertheim",
@@ -24,10 +31,13 @@
       ]
     },
     {
-      "person": "Georg von Rosenberg"
+      "person": "Michael von Wertheim"
     },
     {
-      "person": "Michael von Wertheim"
+      "place": "rosenberg-town"
+    },
+    {
+      "place": "wurzburg"
     }
   ]
 }

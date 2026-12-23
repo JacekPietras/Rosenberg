@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1592-06-08",
   "label": "Uissigheim",
   "entries": [
@@ -10,9 +9,12 @@
       "english": "Copy of the withdrawal agreement between Württemberg and Albrecht Christoph von Rosenberg.\n\nTerm: 8 June 1592.\n\nExtent: item 1."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "was party to a withdrawal agreement with Württemberg."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

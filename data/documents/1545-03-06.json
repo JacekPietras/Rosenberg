@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1545-03-06",
   "label": "Uissigheim",
   "entries": [
@@ -17,7 +16,7 @@
         "Vogt zu Lauterbourg"
       ],
       "type": "generic",
-      "content": "mediated a settlement between Philipp, Johann and Alexander von Helmstatt over the Bischofsheim Steinhaus."
+      "content": "mediated a settlement between Philipp, Johann, and Alexander von Helmstatt concerning Alexander’s third share in the Bischofsheim stone house."
     },
     {
       "person": "Margaretha von Rosenberg",
@@ -31,6 +30,7 @@
       "of": "Alexander von Helmstatt"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bischofsheim"

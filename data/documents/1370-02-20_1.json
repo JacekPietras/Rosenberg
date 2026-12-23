@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1370-02-20",
   "place": "Dietfurt",
   "label": "Uissigheim",
@@ -23,92 +22,15 @@
   ],
   "facts": [
     {
-      "person": "Wilhelm von Raitenbuch",
-      "personTitle": [
-        "Landrichter in der Grafschaft Hirschberg"
-      ],
-      "type": "generic",
-      "content": "issued the letter and sealed it with the seal of the Landgericht, in the case between Kastl Monastery and Konrad the provost of Niederbuchfeld over a property at Niederbuchfeld."
-    },
-    {
-      "person": "Otto Nörtwäner",
-      "personTitle": [
-        "Prior zu Kastl"
-      ],
-      "type": "generic",
-      "content": "sued Konrad the provost of Niederbuchfeld at the court, with full authority of the abbot and convent, over a property at Niederbuchfeld."
-    },
-    {
-      "person": "Konrad",
-      "personTitle": [
-        "Propst von Unterbuchfeld"
-      ],
-      "type": "generic",
-      "content": "was sued by the prior of Kastl over a property at Niederbuchfeld, which he claimed as his own."
-    },
-    {
-      "person": "Konrad der Puchuelder",
-      "personTitle": [
-        "Vorsprecher"
-      ],
-      "type": "generic",
-      "content": "acted as spokesman at the court."
-    },
-    {
-      "person": "Dietrich Hilprant",
-      "personTitle": [
-        "von Ernspach"
-      ],
-      "type": "generic",
-      "content": "was judged able to confirm his warranty by oath."
-    },
-    {
-      "person": "Heinrich von Strutperg",
-      "type": "generic",
-      "content": "acted as spokesman of the prior of Kastl at the court."
-    },
-    {
       "person": "vitztum_zu_Heidelberg",
       "personTitle": [
         "Vizedom zu Amberg"
       ],
       "type": "generic",
-      "content": "was named among the lords and officials by whom the monastery of Kastl was granted a letter and protectors in the case."
-    },
-    {
-      "person": "Heinrich der Loterpech",
-      "personTitle": [
-        "Pfleger zu Velburg"
-      ],
-      "type": "generic",
-      "content": "was named among the officials by whom the monastery of Kastl was granted protectors in the case."
-    },
-    {
-      "person": "Konrad der Gotmanshofer",
-      "personTitle": [
-        "Vogt zu Kastl"
-      ],
-      "type": "generic",
-      "content": "was named among the officials by whom the monastery of Kastl was granted protectors in the case."
-    },
-    {
-      "person": "Heinrich der Töbrisch",
-      "personTitle": [
-        "Schultheiß zu Neumarkt"
-      ],
-      "type": "generic",
-      "content": "was named among the officials by whom the monastery of Kastl was granted protectors in the case."
-    },
-    {
-      "person": "vitztum_zu_Heidelberg",
-      "personTitle": [
-        "Herr",
-        "Vizedom zu Amberg"
-      ],
-      "type": "generic",
-      "content": "was named a protector of the judgment awarding an estate at Niedernpuchfeld to the monastery of Kastell against the claims of the provost of Niederpuchfeld."
+      "content": "was named among the protectors of the judgment awarding the estate at Niederbuchfeld to Kastl Monastery against the claims of the provost."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "kastl-oberpfalz"

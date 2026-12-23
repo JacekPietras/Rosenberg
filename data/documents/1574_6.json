@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1574",
   "label": "Uissigheim",
   "entries": [
@@ -31,6 +30,19 @@
       "english": "Hans Karius von Rosenberg to Bishop Julius in 1574 concerning complaints brought before the Reichskammergericht by Joachim von Niedeck and Zaisolph von Rosenberg respectively (see order no."
     }
   ],
+  "facts": [
+    {
+      "person": "Hans Karius von Rosenberg",
+      "type": "generic",
+      "content": "wrote to Bishop Julius of Würzburg concerning lawsuits at the Imperial Chamber Court brought by Zaisolph von Rosenberg and Joachim von Neideck."
+    },
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "brought a lawsuit before the Imperial Chamber Court."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Julius",
@@ -39,13 +51,7 @@
       ]
     },
     {
-      "person": "Hans Karius von Rosenberg"
-    },
-    {
       "person": "Joachim von Niedeck"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

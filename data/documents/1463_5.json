@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1463",
   "label": [
     "to review",
@@ -16,6 +15,14 @@
       "english": "Loan of money to Dietrich von Isenburg, Erzbischof von Mainz\n\nDate range: 1463–1484\n\nContents: Includes, among other items: the bond of Dietrich von Isenburg, Erzbischof von Mainz, for 3,300 gulden owed to Wilhelm von Wertheim, Graf and Kurmainzer Burggraf in Miltenberg; the archbishop’s letter to the guarantors (1463: Hermann Echter, Wilhelm Sützel, Cunz Echter, Dietrich Rüdt, Hans Truchsess, Erasmus von Rosenberg); the Archbishop of Mainz’s release letter for Hans Truchsess as guarantor for a 3,300-gulden principal debt incurred by the archbishop to Wilhelm von Wertheim, Graf, on account of the latter’s wife Agnes von Isenburg, the archbishop’s sister (1463, copy); a list of a capital sum of 5,230 gulden lent by Wilhelm zu Wertheim, Graf, and its repayment (undated); a list of indemnity letters of Dietrich von Isenburg, Erzbischof von Mainz (for a total of about 85,000 gulden); a copy of a letter from Adolf von Mainz, Erzbischof."
     }
   ],
+  "facts": [
+    {
+      "person": "Erasmus von Rosenberg",
+      "type": "generic",
+      "content": "Was named as a surety in Archbishop Diether’s 1463 debt instruments for a loan to Count Wilhelm of Wertheim."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Adolf von Mainz",
@@ -27,9 +34,6 @@
       "person": "Dietrich Rüd"
     },
     {
-      "person": "Erasmus von Rosenberg"
-    },
-    {
       "person": "Hans Truchsess"
     },
     {
@@ -38,7 +42,7 @@
     {
       "person": "Wilhelm von Wertheim",
       "personTitle": [
-        "Graf"
+        "Graf von Wertheim"
       ]
     },
     {

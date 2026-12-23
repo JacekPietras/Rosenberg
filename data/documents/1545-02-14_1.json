@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1545-02-14",
   "label": "Uissigheim",
   "entries": [
@@ -24,10 +23,15 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
-    },
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "was among those whom Emperor Charles V authorized Nuremberg to pursue and arrest after the attack and abduction of envoy Hieronymus Paungartner."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Hieronymus Paungartner"
     },

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1354-01-20",
   "place": "Miltenberg",
   "label": [
@@ -17,6 +16,28 @@
       "english": "Deliberations concerning the debts of the Archbishopric of Mainz.\n\nAdolf and Johann, counts of Nassau and brothers, Ulrich, lord of Hanau, and Konrad Rüdt, knight and burgrave of Starkenburg, reached an agreement, with the knowledge and consent of both parties, between Archbishop Gerlach of Mainz and Ritter Eberhard von Rosenberg, Vogt zu Wildenberg. Eberhard claimed to hold letters from the Mainz cathedral chapter concerning debts of the archbishopric to him, and had demanded payment from Archbishop Gerlach. They chose Count Rudolf von Wertheim, Konrad von Bickenbach der Ältere, and Schenk Konrad von Erbach. These men are to examine the letters Eberhard mentions and decide by Easter, based on those letters and any records and testimony the chapter can produce.\n\nIf a substitute is needed, the other two shall choose one of the knights Eberhard Rüdt, Amtmann zu Miltenberg, and Engelhard von Hirschhorn. If the archbishop does not do what the three appointed men deem appropriate, the issuers, upon Eberhard’s demand, must each send one servant and one horse to Frankfurt within fourteen days to perform service. The three are to decide at Aschaffenburg, and the archbishop shall ask them to do so within the stated period.\n\nGiven at Miltenberg on the feast of the holy martyrs Fabian and Sebastian, 1354. The attached note says the term was extended on 21 April to 24 June with the knowledge and consent of Archbishop Gerlach and Eberhard von Rosenberg; the parties remained bound as guarantors under the same conditions. The instrument therefore cannot have been issued before 21 April."
     }
   ],
+  "facts": [
+    {
+      "person": "Eberhard von Rosenberg",
+      "personTitle": [
+        "Ritter",
+        "Vogt zu Wildenberg"
+      ],
+      "type": "generic",
+      "content": "claimed that he held letters from the Mainz cathedral chapter documenting debts owed to him by the archbishopric and agreed with Archbishop Gerlach to submit the letters and evidence to three arbitrators."
+    },
+    {
+      "person": "Eberhard von Rosenberg",
+      "personTitle": [
+        "Ritter",
+        "Vogt zu Wildenberg"
+      ],
+      "type": "generic",
+      "content": "agreed to extend the arbitrators’ decision deadline to St John the Baptist’s Day.",
+      "date": "1354-04-21"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aschaffenburg"
@@ -25,13 +46,6 @@
       "person": "Eberhard Rüd",
       "personTitle": [
         "Amtmann zu Miltenberg"
-      ]
-    },
-    {
-      "person": "Eberhard von Rosenberg",
-      "personTitle": [
-        "Ritter",
-        "Vogt zu Wildenberg"
       ]
     },
     {

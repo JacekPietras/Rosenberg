@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1507",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Litigation before the Imperial Chamber Court between Konrad, Albrecht Christoph, and Georg Siegmund von Rosenberg, as successors to the fief of the late Konrad von Rosenberg der Ältere zu Waldmannshofen, as plaintiffs, and Franz von Sickingen, Wolfgang Dietrich Rüd von Kollenberg, and Hans Wernher von Wollmershausen zu Amlishagen, as sons-in-law and allodial heirs of Konrad von Rosenberg der Ältere, on the other side, concerning the delivery of rent books and documents relating to Waldmannshofen.\n\nTerm: (1507, 1579–1584) 1586–1594 (1638–1640\n\nExtent: 1 volume, folios 1–190"
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "a Reichskammergericht dispute concerned the delivery of Waldmannshofen account books and charters between Konrad, Albrecht Christoph, and Georg Sigmund von Rosenberg as feudal successors of the late Konrad der Ältere and his sons-in-law and allodial heirs"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht Christoph von Rosenberg"

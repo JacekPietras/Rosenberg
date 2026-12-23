@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1408-03-02",
   "place": "Heidelberg",
   "label": "Uissigheim",
@@ -11,13 +10,24 @@
       "english": "He permits Arnold von Rosenberg the Younger to exchange the revenues belonging to his half of Boxberg Castle at Erlebach and Merchingen—three malters of grain, two malters of oats, seven geese, seven Fastnacht hens, seven summer hens, four and a half pounds of hellers, four shillings of hellers, and two hellers—to the abbot and convent of Schöntal for the hamlet of Zum Buche with its appurtenances and whatever rights and dues the abbot and convent have at Sewe and Sahssen. Arnold von Rosenberg is to receive the property acquired in exchange from the Palatinate as a fief."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Arnold von Rosenberg",
       "personTitle": [
         "der Jüngere"
-      ]
-    },
+      ],
+      "type": "estate",
+      "placeIds": [
+        "boxberg"
+      ],
+      "estateType": "acquired",
+      "propertyType": "rent",
+      "tenure": "fief",
+      "description": "With the Palatine’s permission, exchanged revenues belonging to his half of Boxberg fortress (grain, oats, geese, hens, and money dues at Erlebach and Merchingen) to Schöntal Abbey for the hamlet of Buch and associated rights at Seew and Sahsen; the acquired property was to be held as a Palatine fief."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "boxberg-town"
     },

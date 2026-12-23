@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1545",
   "label": "Uissigheim",
   "entries": [
@@ -10,10 +9,15 @@
       "english": "Volume 2 (unorganized; stack height: approx. 10 cm).\n\nDescription: augmented private and official papers of the Fulda councillor Christoph von Uissigheim zu Niederkalbach.\n\nPeriod: 1545–1612\n\n(Former) provenance: Christoph von Uissigheim"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Christoph von Uissigheim"
-    },
+      "person": "Christoph von Uissigheim",
+      "type": "generic",
+      "content": "was identified as a Fulda councillor of Niederkalbach; the volume contains his private and service papers from 1545 to 1612."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "fulda-cathedral"
     }

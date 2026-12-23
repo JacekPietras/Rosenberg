@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1556",
   "label": "Uissigheim",
   "entries": [
@@ -10,12 +9,17 @@
       "english": "28. Folios 404–448: Oaths of non-hostility: b) Valentin Breuner, reeve of Enheim (failure to prosecute Philipp Stezel, an enemy of Zaisolph von Rosenberg), 1556;"
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "was identified as the enemy of Philipp Stezel, whose non-pursuit was addressed in Valentin Breuner’s oath of allegiance."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "ehenheim"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

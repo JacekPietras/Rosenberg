@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1429-05-01",
   "label": "Uissigheim",
   "research": "The RI regest concerns Wilhelm von Dürrwangen’s morning gift to wife Margaretha von Uissigheim. The historical von Uissigheim family and the Rosenberg house had closely related arms and possible earlier connections (data/books/ai_2026.json), but the abstract does not give Margaretha’s parents or a specific Rosenberg relationship. 1457-02-06.json names a Margaretha of Uissigheim married to Stefan von der Thann, but identity with the earlier woman is not established. Without kinship evidence no family or deletion proposal is justified.",
@@ -14,18 +13,25 @@
       "english": "Sigmund gives his letter of consent to the fact that the knight Wilhelm von Dürrwangen has assigned his wife Margaretha von Uissigheim, as her morning gift, a sum of money charged on his imperial fiefs—the castle, market, and game preserve at Dürrwangen. Copy follows."
     }
   ],
-  "mention": [
-    {
-      "place": "durrwangen"
-    },
-    {
-      "person": "Margaretha von Uissigheim"
-    },
+  "facts": [
     {
       "person": "Wilhelm von Dürrwangen",
       "personTitle": [
         "Ritter"
-      ]
+      ],
+      "type": "spouse",
+      "of": "Margaretha von Uissigheim"
+    },
+    {
+      "person": "Margaretha von Uissigheim",
+      "type": "generic",
+      "content": "received her husband Wilhelm von Dürrwangen’s Morgen gift, secured on his imperial fiefs, with Sigmund’s approval; the fiefs included a castle, market, and wild-bann at Dürrwangen."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "durrwangen"
     }
   ]
 }

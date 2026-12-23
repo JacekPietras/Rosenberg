@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1626-02-22",
   "label": "Uissigheim",
   "entries": [
@@ -39,6 +38,7 @@
       "content": "lent 337 Gulden to the community of Sachsenflur."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "sachsenflur"

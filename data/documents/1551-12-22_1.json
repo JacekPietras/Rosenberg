@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1551-12-22",
   "label": "Uissigheim",
   "entries": [
@@ -45,10 +44,15 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Christoph von Uissigheim"
-    },
+      "person": "Christoph von Uissigheim",
+      "type": "generic",
+      "content": "received a fief from Simon Beutler, sacristan of Fulda Abbey, comprising the large free Kemenate under the Tuesday market in Fulda, a small house, and an adjoining garden."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "fulda-cathedral"
     }

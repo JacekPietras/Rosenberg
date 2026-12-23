@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1336-04-15",
   "label": "Uissigheim",
   "entries": [
@@ -28,6 +27,7 @@
       "content": "sealed the agreement with Heinrich, Herr von Salza."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans",

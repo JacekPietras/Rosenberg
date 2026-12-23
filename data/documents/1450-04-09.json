@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1450-04-09",
   "label": [
     "to review",
@@ -16,15 +15,21 @@
       "english": "On 22 April 1450, Thomas von Rosenberg, Ritter, issued an arbitration award effective until the Deutschmeister returned [from Prussia]. The parties were Albrecht von Gebsattel, Statthalter des Meisteramts and Komtur zu Mergentheim, and Albrecht von Venningen, Hauskomtur zu Mergentheim, on one side, and Rüdiger Sützel von Mergentheim, Amtmann zu Neuhaus, on the other. The dispute concerned the killing of Kaspar Sützel von Mergentheim by Speckfeld, beadle at Mergentheim.\n\nAlbrecht von Gebsattel, Statthalter and Komtur zu Mergentheim, rejected the demands of Rüdiger Sützel von Mergentheim, Amtmann zu Neuhaus. He ordered Rüdiger to leave Albrecht von Venningen, Hauskomtur, and Speckfeld, the beadle, undisturbed until the Deutschmeister returned and to continue administering the district of Neuhaus."
     }
   ],
-  "mention": [
-    {
-      "place": "neuhaus"
-    },
+  "facts": [
     {
       "person": "Thomas von Rosenberg",
       "personTitle": [
         "Ritter"
-      ]
+      ],
+      "type": "generic",
+      "content": "issued an arbitration award in the dispute between Albrecht von Gebsattel and Albrecht von Venningen on one side and Rüdiger Sützel on the other, concerning the killing of Kaspar Sützel by Speckfeld; the award lasted until the Grand Master returned from Prussia",
+      "date": "1450-04-22"
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "neuhaus"
     }
   ]
 }

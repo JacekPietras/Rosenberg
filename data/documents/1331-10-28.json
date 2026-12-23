@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1331-10-28",
   "label": "Uissigheim",
   "entries": [
@@ -12,16 +11,12 @@
   ],
   "facts": [
     {
-      "person": "vogt_zu_Durn",
-      "type": "parent",
-      "of": "Engelhard von Rosenberg"
-    },
-    {
       "person": "Engelhard von Rosenberg",
       "type": "generic",
-      "content": "opened his fortress Mure to the persons previously mentioned in the regest."
+      "content": "opened his fortress Mure to the parties referred to in the preceding context."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "mauer"

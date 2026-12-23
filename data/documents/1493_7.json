@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1493",
   "label": "Uissigheim",
   "transcribed": true,
@@ -15,20 +14,16 @@
     {
       "person": "Kunz von Rosenberg",
       "type": "generic",
-      "content": "went on pilgrimage to Palestine."
+      "content": "went on pilgrimage to Palestine"
     },
     {
-      "person": "Kunz von Rosenberg",
+      "subject": "the arms of the von Rosenberg family",
       "type": "generic",
-      "content": "died at Venice on the return journey from the pilgrimage to Palestine."
-    },
-    {
-      "subject": "Arms of the Rosenberg",
-      "type": "generic",
-      "content": "were found at Ramle by Hiernheim.",
+      "content": "were found at Ramle by Hiernheim",
       "date": "1569"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

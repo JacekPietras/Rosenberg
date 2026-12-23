@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1543",
   "label": "Uissigheim",
   "entries": [
@@ -13,6 +12,17 @@
       "english": "Marriage contract of Hans von Sternberg zu Schenkenau auf Callenberg with Anna von Rosenberg zu Rosenberg und Gnotzheim."
     }
   ],
+  "facts": [
+    {
+      "person": "Hans von Sternberg",
+      "personTitle": [
+        "zu Schenkenau"
+      ],
+      "type": "spouse",
+      "of": "Anna von Rosenberg und Gnötzheim"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Anna von Rosenberg",
@@ -22,12 +32,6 @@
     },
     {
       "place": "gnoetzheim"
-    },
-    {
-      "person": "Hans von Sternberg",
-      "personTitle": [
-        "zu Schenkenau"
-      ]
     }
   ]
 }

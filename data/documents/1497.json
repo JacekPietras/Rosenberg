@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1497",
   "label": "Uissigheim",
   "entries": [
@@ -14,9 +13,10 @@
     {
       "person": "Hans von Rosenberg",
       "type": "generic",
-      "content": "and Konrad von Rosenberg agreed to settle disputes concerning the inn at Bofsheim and sheep-driving at Grünacker."
+      "content": "made an agreement with Konrad von Rosenberg to settle disputes concerning the tavern at Bofsheim and sheep driving at Grünacker"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boffsheim"

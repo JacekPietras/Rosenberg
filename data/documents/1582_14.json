@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1582",
   "label": "Uissigheim",
   "entries": [
@@ -10,13 +9,23 @@
       "english": "Feudal matters and vassal services of the Lords von Rosenberg, spanning 1569–1603, 1612, and 1630–1631. The volume contains: and the Lords von Rosenberg’s 1582 request to Graf Heinrich von Castell following the death of Konrad von Rosenberg der Ältere. One volume."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Konrad von Rosenberg",
       "personTitle": [
         "der Ältere"
-      ]
+      ],
+      "type": "death",
+      "diedBefore": "1583"
     },
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "sought enfeoffment from Count Heinrich of Castell after the death of Konrad the Elder."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "rosenberg-town"
     }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1504-08-21",
   "place": "Speyer",
   "label": "Uissigheim",
@@ -11,15 +10,23 @@
       "english": "The chronicler Nikolaus Basellius reports the following in his continuation of Johannes Nauclerus's chronicle: (1) At about this time, on 12 Kalends of September 1504, Ludwig von Helmstatt, Bischof von Speyer, died in the twenty-seventh year of his pontificate. His body was buried in Speyer Cathedral. He was a capable man of pure conduct, but faint-hearted, avoiding dangers, including those he ought justly to have faced. He converted three Benedictine monasteries into collegiate chapters of secular canons: Odenheim, Klingenmünster, and Sinsheim. (2) By election he was succeeded as bishop by Philipp von Rosenberg, cantor of the cathedral chapter of Speyer, who governed for about nine years. He suffered from gout and the French disease (syphilis). He moved the collegiate chapter of Odenheim, with all its properties, privileges, and revenues, from the old monks' monastery into the city of Bruchsal and completely erased the famous old site of the monastery, so that grass and shrubs grew in the church and its surroundings."
     }
   ],
+  "facts": [
+    {
+      "person": "Philipp von Rosenberg",
+      "personTitle": [
+        "Bischof zu Speyer"
+      ],
+      "type": "generic",
+      "content": "succeeded Ludwig von Helmstadt as Bishop of Speyer in 1504"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Ludwig von Helmstatt",
       "personTitle": [
         "Bischof von Speyer"
       ]
-    },
-    {
-      "person": "Philipp von Rosenberg"
     },
     {
       "place": "speyer"

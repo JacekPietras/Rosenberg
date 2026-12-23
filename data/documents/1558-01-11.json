@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1558-01-11",
   "label": "Uissigheim",
   "entries": [
@@ -30,9 +29,12 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Hans Karius von Rosenberg"
+      "person": "Hans Karius von Rosenberg",
+      "type": "generic",
+      "content": "issued Count Ludwig of Stolberg-Königstein a feudal acknowledgment concerning the man and castle fief specified in the cited item 5."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

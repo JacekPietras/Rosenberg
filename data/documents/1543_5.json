@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1543",
   "label": "Uissigheim",
   "research": "The archival title gives an unnamed von Rosenberg and a fishing-right dispute with Königshofen in Dambach. Dainbach near Königshofen later belonged to the Franconian Schüpf estate, as described in https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/13009/file/BLB_Neumaier_Bauland.pdf, but the title does not establish that Dambach is Dainbach or show continuous possession of the specific fishing right in 1543. Other Rosenberg families had regional associations; inspect the parties’ examination for identifying details.\n\nReassessment. The Würzburg catalog confirms the spelling Dambach and specifies Königshofen an der Tauber (https://www.gda.bayern.de/gvl/document/e0e283f4-4074-479d-8b72-eac1cfdff35d). Dainbach is a strong identification because the same archive records a jurisdictional dispute explicitly joining Dainbach, the Schüpfergrund, and Königshofen (1522_2.json), and a later report specifically lists fishing rights at Dainbach and in the Königshofen district, with enclosures naming Albrecht von Rosenberg (1565_18.json, https://www.gda.bayern.de/gvl/document/525a4c69-9f81-4492-abdc-109eacefec4a). A separate 1565 contract names Albrecht as the party in disputes over Dainbach and Sachsenflur (1565_22.json). Earlier, Hans Thomas von Rosenberg of Boxberg held jurisdiction at nearby Üttingshof before his 1517 sale (1517-06-04_2.json). LEO-BW traces the village’s protectorate to the Rosenbergs and identifies Albrecht’s 1561 agreement over Dainbach (https://www.leo-bw.de/fr/detail-gis/-/Detail/details/ORT/labw_ortslexikon/3644/Dainbach%2B-%2BAltgemeinde~Teilort). The specific overlap of places, parties and rights supports Franken. The 1543 examination is needed to identify the individual and show whether the later report covers the same fishing reach.",
@@ -14,6 +13,14 @@
       "english": "Examination of the parties in the case of von Rosenberg against Königshofen/Tauber (Baden) concerning fishing rights in Dambach."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "was involved in litigation against Königshofen on the Tauber concerning fishing rights at Dambach."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "koenigshofen"

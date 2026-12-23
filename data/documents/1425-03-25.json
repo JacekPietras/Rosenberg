@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1425-03-25",
   "label": [
     "to review",
@@ -16,6 +15,14 @@
       "english": "25 March 1425. The brothers Thomas and Hans von Rosenberg (the surname is uncertain in the source) acknowledge that Counts Wilhelm and Friedrich von Castell have fully compensated them for damage the counts had caused their father to property at Clepsheim and Witstat, as well as to his people and livestock, during a feud between Hans von Hohenlohe and the Archbishop of Mainz. Given on Judica Sunday."
     }
   ],
+  "facts": [
+    {
+      "subject": "Thomas von Rosenberg and Hans von Rosenberg",
+      "type": "generic",
+      "content": "Acknowledged receiving full compensation from Counts Wilhelm and Friedrich of Castell for damage to their father’s goods, people, and livestock during a feud."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans von Hohenlohe"

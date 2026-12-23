@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1568",
   "label": [
     "to review",
@@ -16,6 +15,14 @@
       "english": "Correspondence of the von Rosenberg lords with lawyers. Dates: 1568–1608. Includes: (1) Dr. Johann Gödelmann zu Speyer, 1582–1608; (2) Dr. Benedikt Dobner zu Kitzingen, 1568–1572. Extent: 1 volume."
     }
   ],
+  "facts": [
+    {
+      "subject": "the Lords von Rosenberg",
+      "type": "generic",
+      "content": "corresponded with their lawyers, including Dr Johann Gödelmann and Dr Benedikt Dobner."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

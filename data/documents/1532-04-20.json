@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1532-04-20",
   "label": "Uissigheim",
   "entries": [
@@ -20,6 +19,7 @@
       "content": "was authorized by Wolfgang von Bibra to take possession of the village of Rengershausen and receive hereditary homage from its officials and community."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Kilian von Berlichingen"

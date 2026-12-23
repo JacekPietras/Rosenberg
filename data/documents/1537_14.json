@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1537",
   "label": "Uissigheim",
   "entries": [
@@ -24,9 +23,12 @@
       "english": "Hans Thomas von Rosenberg’s business before the king at Vienna and Krems."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Hans Thomas von Rosenberg"
+      "person": "Hans Thomas von Rosenberg",
+      "type": "generic",
+      "content": "acted before the king in Vienna and Krems."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

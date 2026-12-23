@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1376-04-01",
   "place": "Nürnberg",
   "label": "Uissigheim",
@@ -19,11 +18,12 @@
   ],
   "facts": [
     {
-      "subject": "The Edel von Rosenberg, Viztum zu Amberg",
+      "subject": "the von Rosenberg Vizedom at Amberg",
       "type": "generic",
-      "content": "was ordered by Karl IV to protect Seligenporten Abbey."
+      "content": "was ordered by Emperor Charles IV to protect Seligenporten Abbey and its property."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "amberg"

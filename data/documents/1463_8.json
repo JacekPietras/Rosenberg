@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1463-1463",
   "label": "Uissigheim",
   "entries": [
@@ -13,18 +12,26 @@
       "english": "Concerning the cent court rights in the Schüpfergrund (4 leaves). Contents: Agreement between Wilhelm von Dottenheim, Ritter, and his cousin Ulrich von Rosenberg concerning their half-share in Schüpf Castle."
     }
   ],
+  "facts": [
+    {
+      "person": "Ulrich von Rosenberg",
+      "type": "kin",
+      "of": "Wilhelm von Dottenheim",
+      "ofTitle": [
+        "Ritter"
+      ],
+      "term": "Vetter"
+    },
+    {
+      "person": "Ulrich von Rosenberg",
+      "type": "generic",
+      "content": "entered an agreement with his cousin Wilhelm von Dottenheim concerning their half-share in Schüpf Castle"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "oberschuepf"
-    },
-    {
-      "person": "Ulrich von Rosenberg"
-    },
-    {
-      "person": "Wilhelm von Dottenheim",
-      "personTitle": [
-        "Ritter"
-      ]
     }
   ]
 }

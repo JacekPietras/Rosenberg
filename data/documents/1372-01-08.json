@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1372-01-08",
   "label": "Uissigheim",
   "entries": [
@@ -22,19 +21,17 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "was surety and sealed the sale of a farm at Werbach by Fritz von Stetenberg and his son Konrad to Stein von Riedern."
-    },
+      "content": "stood surety and sealed, with Konrad von Uissigheim der Ältere and Albrecht von Stetenberg, the sale of a farm at Werbach by Fritz von Stetenberg and his son Konrad to Stein von Riedern."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Konrad von Uissigheim",
       "personTitle": [
-        "Edelknecht",
         "der Ältere"
-      ],
-      "type": "generic",
-      "content": "was surety and sealed the sale of a farm at Werbach by Fritz von Stetenberg and his son Konrad to Stein von Riedern."
-    }
-  ],
-  "mention": [
+      ]
+    },
     {
       "person": "Steyn von Riedern"
     }

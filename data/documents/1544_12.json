@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1544",
   "label": "Uissigheim",
   "entries": [
@@ -10,13 +9,36 @@
       "english": "Albrecht von Rosenberg zu Boxberg’s attack on the mayor Hieronymus Baumgartner of Nuremberg and his capture; the imperial city of Nuremberg’s incursion into the lordship of Haltenbergstetten, owned by the minor Zaisolph von Rosenberg; settlement between Albrecht von Rosenberg and the estates of the League, including Nuremberg; Albrecht von Rosenberg’s assumption of the obligation to compensate Zaisolph von Rosenberg; Zaisolf’s efforts to obtain the compensation, including 8,000 florins after Albrecht’s death.\n\nPeriod: 1544–1573\n\nExtent: 1 volume."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Albrecht von Rosenberg",
       "personTitle": [
         "zu Boxberg"
-      ]
+      ],
+      "type": "generic",
+      "content": "attacked Nuremberg mayor Hieronymus Baumgartner and captured him."
     },
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "was a minor whose property at Haltenbergstetten was invaded by Nuremberg."
+    },
+    {
+      "person": "Albrecht von Rosenberg",
+      "personTitle": [
+        "zu Boxberg"
+      ],
+      "type": "generic",
+      "content": "assumed the obligation to compensate Zaisolf von Rosenberg after a settlement with the Swabian League, including Nürnberg."
+    },
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "sought the compensation owed to him, including 8,000 gulden after Albrecht von Rosenberg’s death."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Hieronymus Paungartner"
     },
@@ -25,9 +47,6 @@
     },
     {
       "place": "nuremberg"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

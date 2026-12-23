@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1347-04-13",
   "place": "Mainz",
   "label": "Uissigheim",
@@ -21,6 +20,7 @@
       "content": "with the other guardians of Mainz pledged the office of Gieboldehausen to Bertold von Worbis and Johann von Wintzingerode."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans von Bellersheim"

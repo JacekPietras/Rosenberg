@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1428-01-05",
   "label": "Uissigheim",
   "transcribed": true,
@@ -11,6 +10,18 @@
       "english": "5 January 1428. Bishop Johann of Würzburg, Konrad von Weinsberg, Friedrich Schoder, provost of Haug, and the knight Hans Voyt von Salzberg amicably settle a dispute between Counts Wilhelm and Friedrich von Castell on one side and Konrad von Rosenberg zu Bartenstein on the other concerning interference with hunting.\n\nWe, Johann, by God's grace Bishop of Würzburg; Konrad von Weinsberg and hereditary chamberlain of the Holy Roman Empire; Friedrich Schoder, provost of Haug and canon of Würzburg; and Hans Voyt von Salzberg, knight, make known to all by this letter that the noble counts Wilhelm and Friedrich von Castell on one side and Konrad von Rosenberg zu Bartenstein, at present Amtmann zu Ochsenfurt, on the other, have fallen into dispute. The counts of Castell had arranged hunting near the Ochsenfurt wood, and Konrad therefore captured their servants and took their horses, hare nets and hunting dogs. Whatever followed in the matter, whether in words, writing or otherwise, the parties have submitted it to the four of us, promising faithfully to keep and carry out the amicable settlement we make, without deceit or fraud.\n\nWe four therefore decide by this letter that they shall be good friends again and that all hostility among them, their people and everyone on either side implicated or involved in the matter shall cease entirely. Henceforth neither side shall renew it or seek revenge against the other by word or deed or through any hostility, in good faith. Konrad von Rosenberg shall release the servants and people of the counts of Castell whom he or his men captured, upon an ordinary oath of release from feud.\n\nWe further decide that Konrad shall return to the counts all the horse, cart, hare nets, dogs and anything else taken from them and their people that remains available. For anything unavailable that he cannot return, he shall give them something else as good as the missing item was, in good faith. If they disagree about the restitution and cannot agree among themselves, both parties shall accept what the four of us or a majority decide or settle concerning it, in good faith. Konrad shall deliver the property he is to return to the Schultheiss zu Sommerhausen between now and the next Sunday on which Judica is sung in the church, in good faith.\n\nIn witness, we, Johann, Bishop of Würzburg, Friedrich Schoder, provost of Haug and canon of Würzburg, and Hans Voyt von Salzberg, knight, have each had our own seal attached to this letter. I, Konrad von Weinsberg, use their seals on this occasion because my own is unavailable. Given on the Saturday before Epiphany, in the year 1428 after Christ's birth."
     }
   ],
+  "facts": [
+    {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "Amtmann zu Ochsenfurt",
+        "zu Bartenstein"
+      ],
+      "type": "generic",
+      "content": "was settled amicably with Counts Wilhelm and Friedrich of Castell over hunting on the Ochsenfurt forest; the settlement required him to release their captured servants and return their horses, carts, hunting nets, and dogs or equivalent replacements, and barred further retaliation."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Hans",
@@ -22,12 +33,6 @@
       "person": "Hans Voit",
       "personTitle": [
         "Ritter"
-      ]
-    },
-    {
-      "person": "Konrad von Rosenberg",
-      "personTitle": [
-        "zu Bartenstein"
       ]
     },
     {

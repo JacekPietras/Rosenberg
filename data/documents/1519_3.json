@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1519-1538",
   "label": "Uissigheim",
   "entries": [
@@ -17,9 +16,10 @@
     {
       "person": "Hans Thomas von Rosenberg",
       "type": "generic",
-      "content": "was reported to have captured Jakob Erbtruchsess of the Holy Roman Empire, after which he gave a promise of peace and non-aggression."
+      "content": "captured Jakob Erbtruchsess and gave a promise of peace and non-aggression."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bibra"

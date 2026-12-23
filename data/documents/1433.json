@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1433",
   "label": [
     "to review",
@@ -12,6 +11,12 @@
       "url": "https://www.ingrossaturbuecher.de/id/source/24701",
       "german": "[fol. 234]\n\nHans (Hanns) Symolt von Rosenbach (Rosinbach) 80 fl. für Jahrsold von des Amts wegen zu Mönchberg (Mengebewr) anno 1433",
       "english": "[fol. 234]\n\nHans Sinold von Rosenbach (Rosinbach), 80 gulden for annual salary by reason of his office at Mönchberg (Mengebewr), 1433"
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "person": "Hans Sinold von Rosenberg"
     }
   ]
 }

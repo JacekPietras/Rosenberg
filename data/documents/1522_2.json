@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1522-1660",
   "label": "Uissigheim",
   "entries": [
@@ -25,6 +24,7 @@
       "content": "made a settlement with Kurmainz concerning Sachsenflur and Schloss Oberschüpf."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"

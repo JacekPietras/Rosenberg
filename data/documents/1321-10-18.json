@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1321-10-18",
   "place": "Würzburg",
   "label": "Uissigheim",
@@ -17,41 +16,74 @@
       "personTitle": [
         "Ritter"
       ],
-      "type": "generic",
-      "content": "transferred two thirds of the wine tithe of Ruchsheim to Seligenthal Monastery in exchange for 11 pounds of rent in Syndoltsheim, with Count Ruprecht von Dürn acting as his liege lord."
+      "type": "estate",
+      "placeIds": [
+        "ruchsen"
+      ],
+      "estateType": "sold",
+      "propertyType": "tithe",
+      "tenure": "fief",
+      "description": "Alongside Eberhard and Wiprecht von Rosenberg, transferred two thirds of the wine tithe in Ruchsen to Seligenthal Monastery through their liege lord Count Ruprecht von Dürn; the tithe was granted to the monastery as freehold with Bishop Gottfried von Würzburg’s consent."
     },
     {
-      "person": "Eberhard von Rosenberg",
+      "person": "Arnold von Rosenberg",
       "personTitle": [
-        "Knecht"
+        "Ritter"
       ],
-      "type": "generic",
-      "content": "transferred two thirds of the wine tithe of Ruchsheim to Seligenthal Monastery in exchange for 11 pounds of rent in Syndoltsheim, with Count Ruprecht von Dürn acting as his liege lord."
+      "type": "estate",
+      "placeIds": [
+        "sindolsheim"
+      ],
+      "estateType": "acquired",
+      "propertyType": "rent",
+      "tenure": "unknown",
+      "description": "Alongside Eberhard and Wiprecht von Rosenberg, received 11 pounds of annual rent from Seligenthal Monastery in exchange for the tithe."
     },
     {
-      "person": "Wiprecht von Rosenberg",
+      "person": "Arnold von Rosenberg",
       "personTitle": [
-        "Knecht"
+        "Ritter"
       ],
-      "type": "generic",
-      "content": "transferred two thirds of the wine tithe of Ruchsheim to Seligenthal Monastery in exchange for 11 pounds of rent in Syndoltsheim, with Count Ruprecht von Dürn acting as his liege lord."
+      "type": "estate",
+      "placeIds": [
+        "sindolsheim"
+      ],
+      "estateType": "sold",
+      "propertyType": "rent",
+      "tenure": "fief",
+      "description": "Alongside Eberhard and Wiprecht von Rosenberg, enfeoffed the received annual rent to their liege lord Count Ruprecht von Dürn."
     },
     {
       "person": "Eberhard von Rosenberg der Kleine",
+      "personTitle": [
+        "der Kleine"
+      ],
       "type": "death",
       "diedBefore": "1321-10-19"
     },
     {
       "person": "Eberhard von Rosenberg der Kleine",
+      "personTitle": [
+        "der Kleine"
+      ],
       "personDeceased": true,
       "type": "parent",
-      "of": "Eberhard von Rosenberg"
+      "of": "Eberhard von Rosenberg",
+      "ofTitle": [
+        "Knecht"
+      ]
     },
     {
       "person": "Eberhard von Rosenberg der Kleine",
+      "personTitle": [
+        "der Kleine"
+      ],
       "personDeceased": true,
       "type": "parent",
-      "of": "Wiprecht von Rosenberg"
+      "of": "Wiprecht von Rosenberg",
+      "ofTitle": [
+        "Knecht"
+      ]
     },
     {
       "person": "Eberhard von Rosenberg",
@@ -70,39 +102,7 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "enfeoffed Count Ruprecht von Dürn with the rents in Syndoltsheim received from Seligenthal Monastery."
-    },
-    {
-      "person": "Eberhard von Rosenberg",
-      "personTitle": [
-        "Knecht"
-      ],
-      "type": "generic",
-      "content": "enfeoffed Count Ruprecht von Dürn with the rents in Syndoltsheim received from Seligenthal Monastery."
-    },
-    {
-      "person": "Wiprecht von Rosenberg",
-      "personTitle": [
-        "Knecht"
-      ],
-      "type": "generic",
-      "content": "enfeoffed Count Ruprecht von Dürn with the rents in Syndoltsheim received from Seligenthal Monastery."
-    },
-    {
-      "person": "Ruprecht von Dürn",
-      "personTitle": [
-        "Graf von Dürn"
-      ],
-      "type": "generic",
-      "content": "confirmed that he had granted the Ruchsheim wine tithe to Seligenthal Monastery as freehold with Bishop Gottfried of Würzburg's consent, and received the Syndoltsheim rents as a fief from the Rosenbergs before granting them onward as a fief to the Bishopric of Würzburg."
-    },
-    {
-      "person": "Gotfried von Würzburg",
-      "personTitle": [
-        "Bischof zu Würzburg"
-      ],
-      "type": "generic",
-      "content": "consented to Count Ruprecht von Dürn's grant of the Ruchsheim wine tithe to Seligenthal Monastery as freehold."
+      "content": "sealed the charter."
     },
     {
       "person": "Eberhard von Rosenberg",
@@ -121,6 +121,7 @@
       "content": "sealed the charter with Eberhard von Rosenberg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Gotfried",
@@ -130,6 +131,12 @@
     },
     {
       "place": "rosenberg-town"
+    },
+    {
+      "person": "Ruprecht von Dürn",
+      "personTitle": [
+        "Graf von Dürn"
+      ]
     },
     {
       "place": "sindolsheim"

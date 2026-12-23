@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1562",
   "label": "Uissigheim",
   "entries": [
@@ -13,15 +12,26 @@
       "english": "Complaint by the schultheiß of Count Ludwig Casimir von Hohenlohe-Langenburg against Zaisolph von Rosenberg concerning the arbitrary arrest of a thirteen-year-old."
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "personTitle": [
+        "zu Niederstetten"
+      ],
+      "type": "generic",
+      "content": "was sued by Hohenlohe’s Schultheiß at Ebertsbronn over the arbitrary detention of a thirteen-year-old."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
+    {
+      "place": "hohenlohe"
+    },
     {
       "person": "Ludwig Casimir von Hohenlohe",
       "personTitle": [
         "Graf von Hohenlohe"
       ]
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

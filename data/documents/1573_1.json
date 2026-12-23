@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1573",
   "label": "Uissigheim",
   "entries": [
@@ -23,10 +22,7 @@
         "zu Waldmannshofen"
       ],
       "type": "spouse",
-      "of": "Kunigunde von Seckendorf",
-      "ofTitle": [
-        "von Rosenberg"
-      ]
+      "of": "Kunigunde von Rosenberg"
     },
     {
       "person": "Konrad von Rosenberg",
@@ -34,14 +30,18 @@
         "zu Waldmannshofen"
       ],
       "type": "generic",
-      "content": "assigned 6,000 Gulden in fiefs to his wife to secure her dowry and his three daughters’ dowries after his two sons died without male heirs."
+      "content": "assigned 6,000 Rhenish florins from his share of Würzburg fiefs to his wife as security for her provision and the dowries of their three daughters, subject to the stated succession condition."
     },
     {
-      "subject": "Konrad von Rosenberg’s two sons",
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "zu Waldmannshofen"
+      ],
       "type": "generic",
-      "content": "died without leaving male heirs."
+      "content": "had two sons who recently died without male heirs."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aub"
@@ -58,6 +58,12 @@
     },
     {
       "place": "guelchsheim"
+    },
+    {
+      "person": "Kunigunde von Seckendorf",
+      "personTitle": [
+        "von Rosenberg"
+      ]
     },
     {
       "person": "Kunz von Rosenberg"

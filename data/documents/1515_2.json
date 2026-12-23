@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1515",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,17 @@
       "english": "Karl von Heßberg, Amtmann zu Kollenberg, and Melchior von Birkenfels bind themselves as guarantors to Zaisolph von Rosenberg zu Niederstetten in place of two former guarantors, for a principal of 1,000 florins and annual interest of 50 florins lent to the brothers Christoph and Georg von Wollmershausen.\nSealers: 1–2. The guarantors. Parchment; 2 seals (the first missing, the second damaged).\n\nDate range: 1515\n\nExtent: Original; parchment; 2 seals."
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "personTitle": [
+        "zu Niederstetten"
+      ],
+      "type": "generic",
+      "content": "received surety from Karl von Hessberg and Melchior von Birkenfels for the 1,000 florin loan he made to Christoph and Jörg von Wollmershausen."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Christoph von Wollmershausen"
@@ -19,12 +29,6 @@
     },
     {
       "place": "kollenberg"
-    },
-    {
-      "person": "Zaisolph von Rosenberg",
-      "personTitle": [
-        "zu Niederstetten"
-      ]
     }
   ]
 }

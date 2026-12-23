@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1557-1557",
   "label": "Uissigheim",
   "entries": [
@@ -13,13 +12,61 @@
       "english": "Various complaints by Albrecht von Rosenberg zu Boxberg to Archbishop Daniel of Mainz: (1) concerning the jurisdictional rights of the lordship at Schüpf; (2) concerning the Rosenberg hereditary fiefs, namely half of Uiffingen village, which Michael von Rosenberg had sold to the Rüdt von Collenberg family; (3) concerning the proposed exchange of the benefice at Uissigheim (‘Ussumstadt’) for those at Buchen; (4) concerning Sebastian and Kunz Rüd von Kollenberg of Bödigheim's interference with grazing rights; and (5) concerning Sebastian Rüd von Kollenberg's sole claim to guardianship of Veltin Rüdt's children. (6 leaves)."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Albrecht von Rosenberg",
       "personTitle": [
         "zu Boxberg"
-      ]
+      ],
+      "type": "generic",
+      "content": "complained to Archbishop Daniel of Mainz about lordship rights at Schüpf."
     },
+    {
+      "person": "Michael von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "uiffingen"
+      ],
+      "estateType": "sold",
+      "propertyType": "settlement",
+      "tenure": "unknown",
+      "description": "Sold half of the village, held as a Rosenberg hereditary fief, to the Rüdt von Collenberg."
+    },
+    {
+      "person": "Albrecht von Rosenberg",
+      "personTitle": [
+        "zu Boxberg"
+      ],
+      "type": "generic",
+      "content": "complained about Rosenberg hereditary fiefs, including Michel von Rosenberg’s sale of half of Uiffingen to the Rüdt von Collenberg."
+    },
+    {
+      "person": "Albrecht von Rosenberg",
+      "personTitle": [
+        "zu Boxberg"
+      ],
+      "type": "generic",
+      "content": "complained about a proposed exchange of the benefices at Uissigheim and Buchen."
+    },
+    {
+      "person": "Albrecht von Rosenberg",
+      "personTitle": [
+        "zu Boxberg"
+      ],
+      "type": "generic",
+      "content": "complained that Sebastian and Contz Rüdt von Collenberg were disturbing the pasture rights."
+    },
+    {
+      "person": "Albrecht von Rosenberg",
+      "personTitle": [
+        "zu Boxberg"
+      ],
+      "type": "generic",
+      "content": "complained about Sebastian Rüdt von Collenberg’s sole claim to guardianship of Veltin Rüdt’s children."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "boedigheim-kreuzkirche"
     },
@@ -34,9 +81,6 @@
     },
     {
       "place": "mainz"
-    },
-    {
-      "person": "Michael von Rosenberg"
     },
     {
       "place": "oberschuepf"

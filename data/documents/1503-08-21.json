@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1503-08-21",
   "label": "Uissigheim",
   "entries": [
@@ -14,20 +13,13 @@
     {
       "person": "Hieronymus von Rosenberg",
       "personTitle": [
-        "Hofmeister des Fürstbischofs von Eichstätt",
-        "Ritter"
-      ],
-      "type": "title"
-    },
-    {
-      "person": "Hieronymus von Rosenberg",
-      "personTitle": [
         "Ritter"
       ],
       "type": "generic",
       "content": "joined the prince-bishop’s councillors in settling by agreement the dispute concerning the chapel and dues at Bitz."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "absberg"

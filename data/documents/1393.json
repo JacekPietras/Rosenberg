@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1393",
   "label": "Uissigheim",
   "transcribed": true,
@@ -80,6 +79,7 @@
       "content": "sealed the charter at the request of Hans von Rosenberg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans zu Wertheim",

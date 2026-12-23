@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1568",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,17 @@
       "english": "Hohenlohe against Rosenberg: Zaisolph von Rosenberg's planned establishment of a weekly market at Haltenbergstetten, for which he intends to compel the subjects of Münster to attend. Dates: 1568. Extent: items 1–3."
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "personTitle": [
+        "zu Haltenbergstetten"
+      ],
+      "type": "generic",
+      "content": "planned to establish a weekly market at Haltenbergstetten and sought to compel his subjects at Münster to attend."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "hohenlohe"
@@ -19,9 +29,6 @@
     },
     {
       "place": "rosenberg-town"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

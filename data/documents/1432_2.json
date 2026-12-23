@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1432",
   "label": "Uissigheim",
   "entries": [
@@ -10,13 +9,18 @@
       "english": "Wednesday after Invocavit Sunday; Konrad von Rosenberg zu Bartenstein, opposite Count Kraft von Hohenlohe — castle and fortress of Bartenstein and a residence with a courtyard in Röttingen.\nSeal: Konrad von Rosenberg.\n\nDate: 1432.\n\nExtent: One charter."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Konrad von Rosenberg",
       "personTitle": [
         "zu Bartenstein"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "Issued a feudal acknowledgment to Count Kraft of Hohenlohe concerning Bartenstein Castle and a house and farmstead at Röttingen."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Kraft von Hohenlohe",
       "personTitle": [

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1526-10-23",
   "place": "Aschaffenburg",
   "label": [
@@ -17,12 +16,39 @@
       "english": "Archbishop Albrecht grants permission to provide Anna von Rosenberg, mother of Albrecht von Rosenberg, with a widow’s provision and morning gift from estates in Unterschüpf.\n\nArchbishop Albrecht, etc., confirms that his ‘beloved and loyal’ Georg von Rosenberg and Albrecht von Dienheim, guardians of Albrecht von Rosenberg, their young cousin, told him that Anna von Rosenberg, née von Dienheim, the archbishop’s ‘special beloved’, Albrecht’s mother and the widow of the late Eberhard von Rosenberg, had brought her husband 1,000 gulden as her marriage portion during his lifetime. She had received neither a widow’s provision nor a morning gift. So that she might now be adequately provided for, the guardians asked him graciously to permit them to assign Anna a widow’s provision from Albrecht’s estates at Unterschüpf, held in fief from Mainz, of 1,000 gulden for her marriage portion and 1,000 gulden as compensation, together with annual revenue of 10 gulden as a morning gift, redeemable for 200 gulden. The archbishop grants their request by this letter, permitting them to provide Anna von Rosenberg as described above, in accordance with the custom and practice of the See of Mainz. She is to receive, collect, and use for her benefit the sum of 2,200 gulden for life, without prejudice to the archbishop, his successors in office, or the See of Mainz regarding feudal obligations and services or ownership.\n\nThe archbishop announces that he will attach his secret seal to this letter as confirmation.\n\nGiven at Aschaffenburg on the Tuesday after St Severus’s Day, 1526."
     }
   ],
+  "facts": [
+    {
+      "person": "Anna von Rosenberg",
+      "type": "parent",
+      "of": "Albrecht von Rosenberg"
+    },
+    {
+      "person": "Eberhard von Rosenberg",
+      "personDeceased": true,
+      "type": "spouse",
+      "of": "Anna von Rosenberg"
+    },
+    {
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "served as guardian of the young Albrecht von Rosenberg."
+    },
+    {
+      "person": "Anna von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "unterschuepf"
+      ],
+      "estateType": "acquired",
+      "propertyType": "rent",
+      "tenure": "unknown",
+      "description": "Was granted lifelong widow’s provision from Albrecht von Rosenberg’s Mainz fiefs: 1,000 gulden marriage portion, 1,000 gulden compensation, and a 10-gulden annual morning gift redeemable for 200 gulden."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Dienheim"
-    },
-    {
-      "person": "Albrecht von Rosenberg"
     },
     {
       "person": "Anna von Dienheim",
@@ -31,16 +57,7 @@
       ]
     },
     {
-      "person": "Anna von Rosenberg"
-    },
-    {
       "place": "aschaffenburg"
-    },
-    {
-      "person": "Eberhard von Rosenberg"
-    },
-    {
-      "person": "Georg von Rosenberg"
     },
     {
       "place": "mainz"

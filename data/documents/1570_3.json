@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1570",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Disputes between Hohenlohe and Zaisolph von Rosenberg concerning the cent district of Schrozberg; capture of two Rosenberg subjects; and the cent and cent-court ordinance at Haltenbergstetten. Dates: 1570, 1614. Extent: 1 file, items 1–17."
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "was in dispute with Hohenlohe over the cent district of Schrozberg; two Rosenberg subjects were captured."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "hohenlohe"
@@ -19,9 +26,6 @@
     },
     {
       "place": "rosenberg-town"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

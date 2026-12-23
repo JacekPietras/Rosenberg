@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1594-1595",
   "label": "Uissigheim",
   "entries": [
@@ -10,10 +9,15 @@
       "english": "Cases of insult and defamation involving the lords von Rosenberg and their relatives.\n\nDate range: (1551) 1552, 1591–1624\n\nContents: 4. fols. 406–423, insult of Dr. Johann Büttner, Rat, and Dr. Simon Eiß, Rat, both at Ansbach, by Albrecht Christoph von Rosenberg, 1594–1595;\n\nExtent: 1 volume, fols. 1–443"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
-    },
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "was accused of insulting Dr Johann Büttner and Dr Simon Eiß, both councillors at Ansbach."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "rosenberg-town"
     }

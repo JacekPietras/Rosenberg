@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1373-08-24",
   "place": "Heidelberg",
   "label": "Uissigheim",
@@ -32,7 +31,7 @@
         "Vizedom zu Amberg"
       ],
       "type": "generic",
-      "content": "was owed 2,000 florins by Ruprecht for the Zugeld of his wife Margarethe von Hirschhorn."
+      "content": "was owed 2,000 gulden by Ruprecht for the marriage portion of his wife Margaretha von Hirschhorn."
     },
     {
       "person": "vitztum_zu_Heidelberg",
@@ -40,14 +39,15 @@
         "Vizedom zu Amberg"
       ],
       "type": "generic",
-      "content": "was promised the ordinary tax at Amberg and the mint’s seigniorage toward this debt until 2,000 florins had been collected."
+      "content": "was promised the ordinary tax at Amberg and the mint’s seigniorage by Ruprecht toward the debt until 2,000 gulden had been collected."
     },
     {
       "person": "Margaretha von Hirschhorn",
       "type": "generic",
-      "content": "was granted a Wittum on the village and fortress of Mure by Ruprecht."
+      "content": "was granted by Ruprecht a Wittum of 4,000 gulden on the village and fortress of Mauer."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "amberg"

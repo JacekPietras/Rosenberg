@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1349-04-19",
   "place": "Eltville",
   "label": "Uissigheim",
@@ -18,6 +17,7 @@
       "content": "consented with the other co-guardians of Mainz to Kuno von Falkenstein’s sale of revenues from properties near Erfurt."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans von Bellersheim"

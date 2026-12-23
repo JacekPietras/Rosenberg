@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1416-01-24",
   "label": "Uissigheim",
   "entries": [
@@ -13,10 +12,18 @@
   "facts": [
     {
       "person": "Konrad von Rosenberg",
-      "type": "generic",
-      "content": "confirmed that Konrad von Weinsberg and his wife Anna had sold him Reigelsberg Castle with Baldersheim, Burgerrode, and the hamlet of Buche subject to repurchase for 7,000 gulden."
+      "type": "estate",
+      "placeIds": [
+        "reichelsburg-aub",
+        "baldersheim"
+      ],
+      "estateType": "acquired",
+      "propertyType": "estate",
+      "tenure": "unknown",
+      "description": "Acquired by redeemable purchase from Konrad von Weinsberg and Anna the composite holding of Reigelsberg Castle with Baldersheim, Burgerrode, and the hamlet of Buche for 7,000 gulden."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "baldersheim"

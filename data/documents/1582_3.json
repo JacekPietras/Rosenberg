@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1582",
   "label": "Uissigheim",
   "entries": [
@@ -20,7 +19,6 @@
     {
       "person": "Konrad von Rosenberg",
       "personTitle": [
-        "Ritter",
         "der Ältere"
       ],
       "type": "death",
@@ -28,9 +26,17 @@
     },
     {
       "person": "Zaisolph von Rosenberg",
+      "type": "death",
+      "diedBefore": "1583"
+    },
+    {
+      "person": "Zaisolph von Rosenberg",
       "personDeceased": true,
       "type": "parent",
-      "of": "Konrad von Rosenberg"
+      "of": "Konrad von Rosenberg",
+      "ofTitle": [
+        "Ritter"
+      ]
     },
     {
       "person": "Zaisolph von Rosenberg",
@@ -45,9 +51,33 @@
       "of": "Georg Siegmund von Rosenberg"
     },
     {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "sibling",
+      "of": "Albrecht Christoph von Rosenberg"
+    },
+    {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "sibling",
+      "of": "Georg Siegmund von Rosenberg"
+    },
+    {
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "sibling",
+      "of": "Georg Siegmund von Rosenberg"
+    },
+    {
       "person": "Hans Christoph von Rosenberg",
       "type": "kin",
       "of": "Konrad von Rosenberg",
+      "ofTitle": [
+        "Ritter"
+      ],
       "term": "Vetter"
     },
     {
@@ -63,11 +93,18 @@
       "term": "Vetter"
     },
     {
-      "subject": "the sons of Zaisolph von Rosenberg",
-      "type": "generic",
-      "content": "inherited a quarter of Aub as an hereditary Mannlehen after the death of Konrad von Rosenberg the Elder."
+      "person": "Hans Christoph von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "aub"
+      ],
+      "estateType": "acquired",
+      "propertyType": "settlement",
+      "tenure": "fief",
+      "description": "Received one quarter of Aub as an hereditary male fief for himself and his cousins Konrad, Albrecht Christoph, and Georg Siegmund after the death of Konrad the Elder."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aub"

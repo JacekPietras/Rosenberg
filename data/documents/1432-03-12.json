@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1432-03-12",
   "label": "Uissigheim",
   "entries": [
@@ -33,6 +32,7 @@
       "content": "was granted the right for his daughters to inherit those fiefs if he died without male heirs, with their sons to receive them as man fiefs."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans von Seldeneck"

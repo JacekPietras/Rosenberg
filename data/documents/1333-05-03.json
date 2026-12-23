@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1333-05-03",
   "label": "Uissigheim",
   "entries": [
@@ -17,10 +16,14 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "was a surety and co-sealer for Heinrich von Salza’s opening of the fortress, castle and town of Salza to Baldewin of Trier and the Mainz church."
+      "content": "stood surety and co-sealed for Engelhard von Weinsberg’s promise to Archbishop Baldewin concerning Weinsberg Castle."
     }
   ],
+  "need_fact_review": false,
   "mention": [
+    {
+      "person": "Engelhard von Weinsberg"
+    },
     {
       "place": "hirschhorn"
     },
@@ -32,6 +35,9 @@
     },
     {
       "place": "speyer"
+    },
+    {
+      "place": "weinsberg"
     },
     {
       "place": "wurzburg"

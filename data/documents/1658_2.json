@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1658",
   "label": "Uissigheim",
   "entries": [
@@ -13,10 +12,15 @@
       "english": "Co-plaintiff/applicant/intervener: Friedrich von Stain zu Reichenstein, guardian of the surviving daughter of Bleickard von Helmstatt, Ursula Sophia. Co-defendant/intervener: the mayor and council of the imperial city of Dinkelsbühl.\n\nSubject: claim for repayment of a loan. The plaintiff seeks repayment of a debt of 9,000 thalers that Albrecht Christoph von Rosenberg had lent to the defendants and that passed to his ward. The defendants argue that war damage suffered during the Thirty Years’ War and other financial obligations prevented repayment; they also invoke an ordinance of Emperor Ferdinand III granting debtors a moratorium in such cases.\n\nCounsel: Dr. Paul Gams and (substitute) Dr. Abraham Ludwig von Gülchen for the plaintiff (1658); Dr. Jakob Friedrich Küehorn for the defendants (1658).\n\nInstance: Imperial Chamber Court, 1658. The file includes the defendants’ 1627 bond to Albrecht Christoph von Rosenberg, secured for 9,000 thalers, the 1655 imperial decree on payment extensions for debtors in the Swabian Circle, and agreements between Rosenberg and the defendants concerning wine deliveries and repayment (1626–1631). The register records the beginning of proceedings in 1658."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
-    },
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "had lent Dinkelsbühl 9,000 Reichstaler, secured by a debt instrument from 1627; repayment was disputed in 1658."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "helmstatt"
     },

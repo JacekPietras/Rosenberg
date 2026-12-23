@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1472-05-26",
   "label": "Uissigheim",
   "entries": [
@@ -29,9 +28,10 @@
     {
       "person": "Arnold von Rosenberg",
       "type": "generic",
-      "content": "sealed a document appointing Michel Strasperger as representative of Georg von Hausen before the Imperial Chamber Court."
+      "content": "sealed the document appointing Michel Strasperger to represent Georg von Hausen before the Imperial Chamber Court."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "nuremberg"

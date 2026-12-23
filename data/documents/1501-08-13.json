@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1501-08-13",
   "label": "Uissigheim",
   "entries": [
@@ -18,17 +17,22 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Philipp von Rosenberg",
+      "personTitle": [
+        "Propst von St. German in Speyer"
+      ],
+      "type": "generic",
+      "content": "invested Anselm Wagenleitter with the parish of Mörsch after Count Bernhard von Eberstein presented him"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bernhard von Eberstein",
       "personTitle": [
         "Graf von Eberstein"
-      ]
-    },
-    {
-      "person": "Philipp von Rosenberg",
-      "personTitle": [
-        "Propst"
       ]
     },
     {

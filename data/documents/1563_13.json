@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1563-1619",
   "label": "Uissigheim",
   "entries": [
@@ -13,15 +12,23 @@
       "english": "Sheepfolds of Zaisolph von Rosenberg zu Gnötsheim.\n\nContains: Records of the baronial von Lichtenstein administration concerning the Ippesheim sheep-grazing dispute with Zaisolph von Rosenberg."
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "personTitle": [
+        "zu Gnötzheim"
+      ],
+      "type": "generic",
+      "content": "was involved in a sheep-grazing dispute at Ippesheim with Veit von Lichtenstein."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "lichtenstein"
     },
     {
-      "person": "Zaisolph von Rosenberg",
-      "personTitle": [
-        "zu Gnötzheim"
-      ]
+      "person": "Veit von Lichtenstein"
     }
   ]
 }

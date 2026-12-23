@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1560",
   "label": "Uissigheim",
   "entries": [
@@ -49,9 +48,10 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "corresponded with Landgraf Philipp and Duke Christoph of Württemberg."
+      "content": "corresponded with Landgrave Philipp and Duke Christoph of Württemberg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "holtzhusen"

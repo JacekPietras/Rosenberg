@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1548-05-05",
   "label": "Uissigheim",
   "entries": [
@@ -42,6 +41,20 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Lorenz von Rosenberg",
+      "type": "kin",
+      "of": "Hans Karius von Rosenberg",
+      "term": "Vetter"
+    },
+    {
+      "subject": "Lorenz and Hans Carius von Rosenberg",
+      "type": "generic",
+      "content": "were parties to a dispute handled by named arbitrators."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Rosenberg",
@@ -51,12 +64,6 @@
     },
     {
       "place": "gutenberg"
-    },
-    {
-      "person": "Hans Karius von Rosenberg"
-    },
-    {
-      "person": "Lorenz von Rosenberg"
     },
     {
       "person": "Sebastian Rüd von Kollenberg",

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1538",
   "label": [
     "to review",
@@ -16,9 +15,12 @@
       "english": "General writings sent and delivered to my gracious lord, Christoph, Herzog, in and after the taking of the Duchy of Württemberg.\nContains Hans Thomas von Rosenberg 1538"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Hans Thomas von Rosenberg"
+      "person": "Hans Thomas von Rosenberg",
+      "type": "generic",
+      "content": "was the author of an item dated 1538 among writings sent to Duke Christoph of Württemberg."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

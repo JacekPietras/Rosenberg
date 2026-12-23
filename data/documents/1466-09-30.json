@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1466-09-30",
   "label": "Uissigheim",
   "entries": [
@@ -17,9 +16,10 @@
     {
       "person": "Hieronymus von Rosenberg",
       "type": "generic",
-      "content": "sealed Ekarius von Petstatt’s Urfehde upon his release from prison."
+      "content": "sealed Ekarius von Petstatt’s Urfehde when he was released from prison."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Pauls von Absberg"

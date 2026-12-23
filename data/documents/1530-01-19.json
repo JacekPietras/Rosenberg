@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1530-01-19",
   "label": "Uissigheim",
   "entries": [
@@ -10,11 +9,10 @@
       "english": "Melchior Kling von Steinau issues a deed of homage to Count Balthasar von Hanau Münzenberg, stating that, in gratitude for receiving 27 florins annually for three years to pursue legal studies, he will place himself at the service of the lordship of Hanau after completing his studies.\n\nFormal description: Original, parchment, German. Attached is the seal of Georg von Rosenberg; the seal of Johans von Dorfelden is missing."
     }
   ],
-  "facts": [
+  "need_fact_review": false,
+  "mention": [
     {
-      "person": "Georg von Rosenberg",
-      "type": "generic",
-      "content": "had his seal attached to Melchior Kling von Steinau’s deed of homage to Count Balthasar von Hanau Münzenberg."
+      "person": "Georg von Rosenberg"
     }
   ]
 }

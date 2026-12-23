@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1682-12-15",
   "label": "Uissigheim",
   "entries": [
@@ -24,6 +23,14 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "subject": "the former Rosenberg fiefs and territory",
+      "type": "generic",
+      "content": "were mentioned as collateral for a 5,000 florin loan secured by a 250 florin annual rent sold by Graf Heinrich von Hatzfeld to the Teutonic Order; the fief had reverted after Albrecht Christoph von Rosenberg’s death."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht Christoph von Rosenberg"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1532",
   "label": [
     "to review",
@@ -16,6 +15,14 @@
       "english": "Hunting matters of the lords von Rosenberg and the counts von Hatzfeldt.\n\nTerm: 1532, 1551–1569, 1586–1597, 1619–1662.\n\nContents: tters of the lords von Rosenberg and the counts von Hatzfeldt.\n\nTerm: 1532, 1551–1569, 1586–1597, 1619–1662.\n\nContents: 1. Complain"
     }
   ],
+  "facts": [
+    {
+      "subject": "Hunting affairs of the lords von Rosenberg",
+      "type": "generic",
+      "content": "were among the matters listed in an archive bundle covering 1532 and later years."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

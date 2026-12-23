@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1506-07-05",
   "label": "Uissigheim",
   "entries": [
@@ -30,17 +29,22 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Philipp von Uissigheim",
+      "personTitle": [
+        "Vogt zu Wertheim"
+      ],
+      "type": "generic",
+      "content": "Sealed, at the issuer’s request, the fief grant of a vineyard in the Sanderau near Würzburg."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Michael von Wertheim",
       "personTitle": [
         "Graf"
-      ]
-    },
-    {
-      "person": "Philipp von Uissigheim",
-      "personTitle": [
-        "Vogt zu Wertheim"
       ]
     },
     {

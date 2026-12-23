@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1497-08-11",
   "label": "Uissigheim",
   "entries": [
@@ -22,6 +21,7 @@
       "content": "exchanged a rent from the Weyherwiese belonging to his castle with Abbot Matheus of Plankstetten for a rent from a farm at Uttenhofen."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "uttenhofen"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1526-02-08",
   "label": "Uissigheim",
   "entries": [
@@ -20,9 +19,10 @@
     {
       "person": "Zaisolph von Rosenberg",
       "type": "generic",
-      "content": "was named as an opponent in a dispute between Rothenburg and the Lochingers, about which the city wrote to Konrad Eberhard, Jörg Bermetter, and town clerk Thomas Zweifel."
+      "content": "was named as an opponent in a dispute between Rothenburg and the Lochingers."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rothenburg"

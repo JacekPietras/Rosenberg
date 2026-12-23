@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1539",
   "label": "Uissigheim",
   "entries": [
@@ -114,13 +113,7 @@
       ]
     }
   ],
-  "facts": [
-    {
-      "subject": "the von Rosenberg family",
-      "type": "generic",
-      "content": "was the subject of a charter of liberties for Uiffingen."
-    }
-  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "uiffingen"

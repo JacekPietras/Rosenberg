@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1409-10-22",
   "place": "Heidelberg",
   "label": "to review",
@@ -13,6 +12,14 @@
       "english": "Hans zu Wertheim, Graf and Hofmeister of Roman King Ruprecht, records that he held the royal Hofgericht at Heidelberg Castle on this day. Siegfried von Oberstein appeared with power of attorney from Kunigunde von Oberstein, wife of Hans von Cronberg, Ritter, and had a charter bearing the seal of the Landgericht of the Duchy of Franken read aloud. The charter is inserted. Through his spokesman, Siegfried asked the court to recognize the charter in Kunigunde's favour and confirm it with the Hofgericht seal so that it would have legal force in ecclesiastical and secular courts. The court confirmed it in due form. The seal is that of the Hofgericht. Given at Heidelberg in 1409 on the Tuesday after St Gall's day.\n\nThe copy was certified on an unspecified date by Heinrich von Romrod, Heinrich von Zwehren and Herman Rosenberg. Heinrich von Romrod and Heinrich von Zwehren announce their seals, which are impressed beneath the text. The finding aid identifies the insert as no. 248, dated 21 January 1409 in this cross-reference."
     }
   ],
+  "facts": [
+    {
+      "person": "Herman Rosenberg",
+      "type": "generic",
+      "content": "authenticated the inserted instrument concerning Kunigunde von Oberstein."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans von Cronberg",
@@ -28,9 +35,6 @@
     },
     {
       "place": "heidelberg"
-    },
-    {
-      "person": "Herman Rosenberg"
     },
     {
       "person": "König Ruprecht",

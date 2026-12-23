@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1614-1620",
   "label": "Uissigheim",
   "entries": [
@@ -13,10 +12,15 @@
       "english": "Complaint by Albrecht Christoph von Rosenberg against Mainz and the council at Osterburken concerning the right to pasture in the forest called Kalben, contested for Rosenberg's shepherd at Bofsheim in Baden."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
-    },
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "complained to Electoral Mainz and the council of Osterburken about a contested grazing right for his shepherd from Bofsheim in the Kalben forest."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "boffsheim"
     },

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1383-06-27",
   "label": "Uissigheim",
   "transcribed": true,
@@ -25,67 +24,24 @@
       "of": "Katharina von Rosenberg"
     },
     {
-      "person": "Dietzel Zobel",
-      "type": "sibling",
-      "of": "Friedmann Zobel"
-    },
-    {
       "person": "Friedmann Zobel",
       "type": "generic",
-      "content": "exchanged goods at Essfeld with his brother Dietzel Zobel for goods at Wolkshausen, jointly with his wife Katharina von Rosenberg."
+      "content": "exchanged goods at Essfeld for goods at Wolkshausen with his brother Dietzel Zobel, jointly with his wife Katharina."
     },
     {
       "person": "Katharina von Rosenberg",
       "type": "generic",
-      "content": "exchanged goods at Essfeld with her husband's brother Dietzel Zobel for goods at Wolkshausen, jointly with her husband Friedmann Zobel."
-    },
-    {
-      "person": "Sicze Rysener",
-      "type": "generic",
-      "content": "held the goods at Essfeld that Friedmann Zobel and Katharina von Rosenberg exchanged with Dietzel Zobel."
-    },
-    {
-      "person": "Heinrich Schuwurt",
-      "type": "generic",
-      "content": "held the goods at Essfeld that Friedmann Zobel and Katharina von Rosenberg exchanged with Dietzel Zobel."
-    },
-    {
-      "person": "Dietzel Zobel",
-      "type": "generic",
-      "content": "received goods at Essfeld from his brother Friedmann Zobel in exchange for goods at Wolkshausen."
-    },
-    {
-      "person": "Friedmann Zobel",
-      "type": "generic",
-      "content": "granted his brother Dietzel Zobel the reversion to his share of the Essfeld goods after the death of his sister."
-    },
-    {
-      "person": "Friedmann Zobel",
-      "type": "generic",
-      "content": "sealed the exchange agreement."
-    },
-    {
-      "person": "Katharina von Rosenberg",
-      "type": "generic",
-      "content": "sealed the exchange agreement."
-    },
-    {
-      "person": "Friedmann Zobel",
-      "type": "spouse",
-      "of": "Katherin von Rosenberg"
-    },
-    {
-      "person": "Katherin von Rosenberg",
-      "type": "generic",
-      "content": "exchanged goods at Eygzfelt with Diez Zobel for goods at Wolkzhusen, jointly with her husband Frideman Zobel."
-    },
-    {
-      "person": "Dietrich Zobel",
-      "type": "sibling",
-      "of": "Friedmann Zobel"
+      "content": "granted her husband’s brother Dietzel Zobel the reversion of her share of the Essfeld goods after her sister’s death."
     }
   ],
+  "need_fact_review": false,
   "mention": [
+    {
+      "person": "Dietrich Zobel"
+    },
+    {
+      "person": "Dietzel Zobel"
+    },
     {
       "place": "rosenberg-town"
     }

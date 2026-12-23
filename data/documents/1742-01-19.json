@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1742-01-19",
   "label": "Uissigheim",
   "entries": [
@@ -23,6 +22,7 @@
       "content": "had held high and blood jurisdiction over Ober- and Niederessingen before the von Dalberg family bought Essingen."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "essingen"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1525-09-02",
   "label": "Uissigheim",
   "entries": [
@@ -28,20 +27,15 @@
   ],
   "facts": [
     {
-      "person": "Ludwig von der Pfalz",
-      "personTitle": [
-        "Kurfürst"
-      ],
+      "person": "Georg von Rosenberg",
       "type": "generic",
-      "content": "settled a dispute with Jörg von Rosenberg and the citizens of Boxberg concerning the woodland called die Klingen."
+      "content": "was involved in a dispute with the citizens of Boxberg over the woodland called die Klingen; Elector Ludwig V settled the dispute."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"
-    },
-    {
-      "person": "Georg von Rosenberg"
     }
   ]
 }

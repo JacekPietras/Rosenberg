@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1573",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "The Wolkersfelden tithe and the disputes that initially arose with the town of Rothenburg, and subsequently with the Lords von Rosenberg, over its collection. Term: 1573–1574, 1578, 1584, 1587, 1595. Extent: 62 documents."
     }
   ],
+  "facts": [
+    {
+      "subject": "the lords von Rosenberg",
+      "type": "generic",
+      "content": "were involved in disputes over the tithe at Wolkersfelden and the associated 1473 agreement concerning sheep-driving rights to Erkartshof."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

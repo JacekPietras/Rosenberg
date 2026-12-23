@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1597-05-27",
   "label": "Uissigheim",
   "entries": [
@@ -21,6 +20,17 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Georg Siegmund von Rosenberg",
+      "personTitle": [
+        "zu Niederstetten"
+      ],
+      "type": "generic",
+      "content": "served as captain, councillor, and revenue collector of the Odenwald Knight Canton in its sale of 75 Rhine gold florins in annual interest on a 1,500-florin loan to Christoph von Westernach."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bernhard von Hutten"
@@ -35,13 +45,10 @@
       ]
     },
     {
-      "person": "Georg Siegmund von Rosenberg",
-      "personTitle": [
-        "zu Haltenbergstetten"
-      ]
+      "person": "Hans Georg von Berlichingen"
     },
     {
-      "person": "Hans Georg von Berlichingen"
+      "place": "wachbach"
     }
   ]
 }

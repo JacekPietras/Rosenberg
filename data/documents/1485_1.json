@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1485",
   "label": "Uissigheim",
   "entries": [
@@ -23,8 +22,44 @@
         "Amtmann zu Uffenheim",
         "Ritter"
       ],
-      "type": "generic",
-      "content": "received as Mannlehen from Bishop Rudolf of Würzburg the half of the chapel fief at Schloss Waldmannshofen and property and income at Gülchsheim, Steinach and Geiselheim, previously bought from Reinhard Truchseß."
+      "type": "estate",
+      "placeIds": [
+        "waldmannshofen-castle"
+      ],
+      "estateType": "acquired",
+      "propertyType": "patronage",
+      "tenure": "fief",
+      "description": "Received half of the fief of the chaplaincy in Waldmannshofen Castle as a Mannlehen."
+    },
+    {
+      "person": "Erasmus von Rosenberg",
+      "personTitle": [
+        "Amtmann zu Uffenheim",
+        "Ritter"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "guelchsheim"
+      ],
+      "estateType": "acquired",
+      "propertyType": "estate",
+      "tenure": "fief",
+      "description": "Received two farms at Gülchsheim as Mannlehen, together with the stated annual rent and dues."
+    },
+    {
+      "person": "Erasmus von Rosenberg",
+      "personTitle": [
+        "Amtmann zu Uffenheim",
+        "Ritter"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "steinach"
+      ],
+      "estateType": "acquired",
+      "propertyType": "rent",
+      "tenure": "fief",
+      "description": "Received annual grain and poultry dues from a farm at Steinach as Mannlehen."
     },
     {
       "person": "Erasmus von Rosenberg",
@@ -33,9 +68,25 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "received the tithe at Gülchsheim as fief from Bishop Rudolf of Würzburg after buying it from Reinhard and Asmus Truchseß."
+      "content": "received annual dues from a farm at Geiselheim as a Mannlehen"
+    },
+    {
+      "person": "Erasmus von Rosenberg",
+      "personTitle": [
+        "Amtmann zu Uffenheim",
+        "Ritter"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "guelchsheim"
+      ],
+      "estateType": "acquired",
+      "propertyType": "tithe",
+      "tenure": "fief",
+      "description": "Received the tithe and its appurtenances at Gülchsheim as a Mannlehen."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Rudolf",

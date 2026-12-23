@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1327-06-05",
   "label": "Uissigheim",
   "entries": [
@@ -20,6 +19,7 @@
       "content": "sold two farms at Sindolsheim to Bronnbach Abbey."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bronnbach"

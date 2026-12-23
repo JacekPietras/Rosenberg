@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1545-12-21",
   "label": "Uissigheim",
   "entries": [
@@ -10,12 +9,23 @@
       "english": "21 December; Zaisolph von Rosenberg — one third of the wine tithe and of the small tithe at Haltenbergstetten.\nSeal: Zaisolph von Rosenberg.\n\nPeriod: 21 December 1545\n\nExtent: 1 document"
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "niederstetten"
+      ],
+      "estateType": "kept",
+      "propertyType": "tithe",
+      "tenure": "unknown",
+      "description": "Held one third of the wine tithe and the small tithe at Haltenbergstetten."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "niederstetten"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

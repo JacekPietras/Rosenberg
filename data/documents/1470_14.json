@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1470",
   "label": "Uissigheim",
   "research": "The archival regest names Michel Gramsbs and sealer Mertin von Ussigheim, without describing the obligation or a Rosenberg. The close arms and medieval association of the historical von Uissigheim family and the Rosenberg house in data/books/ai_2026.json do not establish this Mertin’s kinship; the charter images may clarify the matter.",
@@ -30,9 +29,12 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Martin von Uissigheim"
+      "person": "Martin von Uissigheim",
+      "type": "generic",
+      "content": "sealed Michel Gramsbs’s obligation."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

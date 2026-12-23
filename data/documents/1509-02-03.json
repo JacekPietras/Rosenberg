@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1509-02-03",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,26 @@
       "english": "Guarantee assignment: Zaisolph von Rosenberg, knight, of Haltenbergstetten, Leonhard von Rosenberg, Amtmann zu Uffenheim, and Steffan von Mentzingen, Amtmann zu Creglingen, guarantee a debt of 1,000 gulden principal and 50 gulden annual interest, which the late Count Gotfried von Hohenlohe had incurred from Linhartt Nordlinger, deceased, and his heirs; following the death of several named guarantors, they now stand as guarantors for Count Hans von Hohenlohe before Carel Nordlinger. - Sealer: the three guarantors."
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "personTitle": [
+        "Ritter",
+        "zu Haltenbergstetten"
+      ],
+      "type": "generic",
+      "content": "stood surety with Leonhart von Rosenberg and Steffan von Mentzingen for Graf Johann von Hohenlohe’s debt to the heirs of Linhart Nordlinger."
+    },
+    {
+      "person": "Leonhard von Rosenberg",
+      "personTitle": [
+        "Amtmann zu Uffenheim"
+      ],
+      "type": "generic",
+      "content": "stood surety with Zeisolf von Rosenberg and Steffan von Mentzingen for Graf Johann von Hohenlohe’s debt to the heirs of Linhart Nordlinger."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Gotfried von Hohenlohe",
@@ -24,19 +43,7 @@
       ]
     },
     {
-      "person": "Leonhard von Rosenberg",
-      "personTitle": [
-        "Amtmann zu Uffenheim"
-      ]
-    },
-    {
       "place": "niederstetten"
-    },
-    {
-      "person": "Zaisolph von Rosenberg",
-      "personTitle": [
-        "Ritter"
-      ]
     }
   ]
 }

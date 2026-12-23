@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1453-04-04",
   "label": "Uissigheim",
   "entries": [
@@ -23,25 +22,15 @@
     {
       "person": "Konrad von Rosenberg",
       "type": "death",
-      "diedBefore": "1453-04-05"
+      "diedBefore": "1453-04-04"
     },
     {
-      "subject": "the heirs of Konrad von Rosenberg",
+      "subject": "the heirs of Konrad (Contzen) von Rosenberg",
       "type": "generic",
-      "content": "transferred Amt Klingenberg to Bishop Gottfried of Würzburg, who assumed the heirs’ outstanding debts in return."
-    },
-    {
-      "person": "Kunz von Rosenberg",
-      "type": "death",
-      "diedBefore": "1453-04-05"
-    },
-    {
-      "person": "Kunz von Rosenberg",
-      "personDeceased": true,
-      "type": "generic",
-      "content": "had received the Amt Clingenberg by purchase subject to redemption from Gottfried, Bischof zu Würzburg."
+      "content": "transferred Amt Klingenberg to Bishop Gottfried IV of Würzburg, who assumed their outstanding debts in return."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Gotfried",

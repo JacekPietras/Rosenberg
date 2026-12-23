@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1542-03-15",
   "label": "Uissigheim",
   "research": "The archival regest names Wolf von Rosenberg as Teutonic commander at Virnsberg in a settlement with Arnold von Seckendorf; 1542-03-15_2.json and 1542-03-15_3.json describe the same agreement. The Bavarian archival inventory confirms a Wolfgang von Rosenberg as Virnsberg commander in a 1541–1542 case (https://www.gda.bayern.de/fileadmin/user_upload/PDFs_fuer_Publikationen/Archivinventare/50-07-D-RKG-Inventar_Online-Druckfassung.pdf). Wolfgang Hauskomtur of Mergentheim in the Uissigheim family account is a possible candidate, but the documents do not establish that the two offices belonged to the same person or supply an independent family identification. The digitized seals may provide further evidence.",
@@ -36,6 +35,17 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Wolfgang von Rosenberg",
+      "personTitle": [
+        "Komtur zu Virnsberg"
+      ],
+      "type": "generic",
+      "content": "accepted the mediated settlement with Arnold von Seckendorf Aberdar, including terms concerning an assault, jurisdiction, annual payments, and fines."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Arnold von Seckendorf"

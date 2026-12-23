@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1462",
   "label": [
     "to review",
@@ -16,6 +15,14 @@
       "english": "Correspondence between Hans von Wertheim, Graf and Ulrich von Rosenberg concerning forced contributions at Bofsheim and Hohenstadt\n\nDate range: 1462–1463\n\nContents: Includes a letter from Hans Lohmann to Hans von Wertheim, Graf concerning his lay benefice at Bronnbach Monastery (1462).\n\nExtent: 3 leaves"
     }
   ],
+  "facts": [
+    {
+      "person": "Ulrich von Rosenberg",
+      "type": "generic",
+      "content": "corresponded with Count Johann von Wertheim concerning levies in Bofsheim and Hohenstadt"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boffsheim"
@@ -26,14 +33,11 @@
     {
       "person": "Hans von Wertheim",
       "personTitle": [
-        "Graf"
+        "Graf von Wertheim"
       ]
     },
     {
       "place": "hohenstadt"
-    },
-    {
-      "person": "Ulrich von Rosenberg"
     }
   ]
 }

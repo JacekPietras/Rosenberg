@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1637-03-31",
   "label": "Uissigheim",
   "entries": [
@@ -13,6 +12,14 @@
       "english": "Württemberg agreement between the dean, senior, and chapter of St. Burkhard’s Collegiate Church in Würzburg, and Count Melchior von Hatzfeld, together with his brothers and cousins, concerning the tithe at Waldmannshofen.\n\nContains: Enclosure: vidimus of the agreement concluded between the said collegiate church and the von Rosenberg family concerning the aforementioned tithe, 5 August 1585; episcopal Bamberg and Würzburg ratification of both agreements, 31 March 1637"
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "had a contract concerning the Waldmannshofen tithe with St. Burckhardt’s in Würzburg, later confirmed in the 1637 agreement with Graf von Hatzfeld and his relatives."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

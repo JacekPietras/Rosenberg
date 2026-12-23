@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1358-06-12",
   "place": "Miltenberg",
   "label": "Uissigheim",
@@ -11,13 +10,18 @@
       "english": "Archbishop Gerlach states that Ritter Konrad Rüdt (Rude), his Burggraf zu Wildenberg, paid Hencze von Schatthausen (Schadehusen) 50 gulden on his behalf for a stallion ruined in the Archbishop’s service; Eberhard von Uissigheim der Ältere 25 gulden for a stallion lost in the Archbishop’s service; and Dytzelin von Urhausen 9 gulden for his services. Konrad himself is to receive 76 gulden from him for a stallion. To collect these 160 gulden, Gerlach assigns him, for the coming St Martin’s Day, 60 gulden from the tax and levy at Dürn, 40 gulden from the people of Steinau (Steynauwer), and 60 gulden from the tax at Götzingen and Hettingen (Hedinkeim)."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Eberhard von Uissigheim",
       "personTitle": [
-        "der Ältere"
-      ]
-    },
+        "der Alte"
+      ],
+      "type": "generic",
+      "content": "lost a horse in the service of Archbishop Gerlach and was compensated with 25 gulden."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "goetzingen"
     },

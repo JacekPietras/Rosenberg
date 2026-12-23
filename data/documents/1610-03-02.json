@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1610-03-02",
   "label": "Uissigheim",
   "entries": [
@@ -17,6 +16,7 @@
       "content": "had restored the blood court at Essingen and sold it with the two villages to Elector Wolfgang of Mainz and the von Dalberg family."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "essingen"

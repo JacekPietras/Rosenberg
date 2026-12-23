@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1354-04-21",
   "place": "Aschaffenburg",
   "label": "Uissigheim",
@@ -19,9 +18,10 @@
         "Vogt zu Wildenberg"
       ],
       "type": "generic",
-      "content": "had an agreement with Archbishop Gerlach of Mainz extended until 24 June."
+      "content": "had his agreement with Archbishop Gerlach of Mainz extended until 24 June."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aschaffenburg"

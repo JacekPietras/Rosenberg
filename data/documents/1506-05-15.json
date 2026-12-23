@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1506-05-15",
   "label": "Uissigheim",
   "entries": [
@@ -13,13 +12,16 @@
       "english": "Judgment (by whom?) between Herr Veytt Bartt, governor of the Hospitaller houses at Rotemburg and Reychartzrode, on one side, and Jörg Lotter on the other, concerning three meadows (Müllwies, Schelßpful, and Heuring). It rules that the division made of them is impermissible, enfeoffment must be obtained from the governor, and the overdue rent must be paid. Named are Pauls Lotter, the defendant's late brother and holder of part of the meadows; Kuelwein, formerly Vogt zum Rod; the late knight Eraßmus von Rosenberg, Amtmann zu Uffenheim; Jörg Reuchle, steward there; and the late Burkhart Megel. Witnesses are Palls Wacker and Hainrich Brinntzendorffer, both on the inner council at Rottenburg. Archival note: The item is missing."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Erasmus von Rosenberg",
       "personTitle": [
         "Amtmann zu Uffenheim",
         "Ritter"
-      ]
+      ],
+      "type": "death",
+      "diedBefore": "1506-05-15"
     }
-  ]
+  ],
+  "need_fact_review": false
 }

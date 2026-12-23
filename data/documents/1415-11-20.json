@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1415-11-20",
   "label": [
     "to review",
@@ -17,6 +16,14 @@
       "english": "Award of the captain of the territorial peace between the Bishop of Würzburg and Burggraf Johann of Nuremberg. 20 November 1415.\n\nI, Ernfrid von Seckendorff, Ritter and captain, and those who have now been at Bamberg and sat with me in the territorial peace court, unanimously declare: our gracious lords Johann, Bishop of Würzburg, and Johann, Burggraf zu Nürnberg, have negotiated certain matters between them and submitted them to us, namely matters concerning Dietrich von Thüngen der Ältere and Dietrich von Thüngen der Jüngere on one side, and Konrad von Rosenberg, Jakob Schenk and Hans Horn on the other. The Bishop of Würzburg, Apel von Milcz on his behalf, and Wirich von Treuchtlingen on behalf of Burggraf Johann have fully presented these matters to us. We have deliberated and ruled as follows.\n\nSince the burgrave has accepted Dietrich von Thüngen der Jüngere as a servant and undertaken responsibility for him, he shall appoint the bishop a suitable day in good faith and bring Dietz before his honorable councillors for an amicable hearing between now and the coming Epiphany. There the bishop may present his case and needs, and Dietz may answer. Whatever the appointed councillors rule, and whatever is decided where any ecclesiastical or feudal matters are properly referred, shall stand and be observed by both parties.\n\nThe burgrave shall now declare here whether he will also accept Dietrich von Thüngen der Ältere as a servant and undertake to answer for him at law. If so, he shall bring him before the bishop for judgment within the same period and on the same terms as Dietz der Jüngere. If he will not accept responsibility for him, he shall disclaim him as a servant and give him no help or support against the bishop in any way.\n\nLikewise the bishop shall now declare here whether he will accept Konrad von Rosenberg, Jakob Schenk and Hans Horn as servants and undertake responsibility for them at law. For whichever of them he accepts, he shall bring them before his honorable councillors for an amicable hearing with the burgrave, help him obtain justice, and appoint a suitable day in good faith. The proceedings shall be concluded within fourteen days after the burgrave has appointed a day and afforded the bishop justice concerning Dietz der Jüngere and also Dietz der Ältere if he accepts responsibility for him. If the bishop will not undertake responsibility for any of Konrad, Jakob and Hans, he shall disclaim those persons as servants and give them no help or support against the burgrave. All this shall be done without deceit.\n\nGiven at Bamberg under the seal of the territorial peace, on the Wednesday before St Catherine’s day, in the year after Christ’s birth 1415."
     }
   ],
+  "facts": [
+    {
+      "person": "Konrad von Rosenberg",
+      "type": "generic",
+      "content": "was named among the Bishop of Würzburg’s men whose authorization to act on the bishop’s behalf had to be clarified in the Landfrieden arbitration; if authorized, they were to appear before the Burgrave of Nuremberg’s council, otherwise the bishop was to disclaim them and provide no aid."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Hans",
@@ -46,7 +53,7 @@
       "person": "Jakob Schenk"
     },
     {
-      "person": "Konrad von Rosenberg"
+      "place": "nuremberg"
     },
     {
       "place": "seckendorff"

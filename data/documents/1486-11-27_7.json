@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1486-11-27",
   "place": "Andernach",
   "label": "Uissigheim",
@@ -11,7 +10,18 @@
       "english": "By imperial authority, and invoking the prohibition of feud and the penalties arising from it for the crime of lèse-majesté, as well as the imperial ban and counter-ban and the penalties contained in the Golden Bull, his royal Reformation, and the peace concluded at Frankfurt by him, King Maximilian, the electors, and princes, King Friedrich orders all electors, spiritual and temporal princes, prelates, counts, barons, knights, councillors, citizens and communities, and all imperial subjects to give Georg, Arnold and Friedrich Rosenberg and their followers and helpers in his and their lands, dominions, castles, cities, markets, villages, courts, and territories neither openly nor secretly lodging, help, or assistance, but to take them prisoner. He explains that the brothers and cousins Georg, Arnold and Friedrich von Rosenberg have wantonly proceeded with feud and hostility against Bishop Rudolf II of Würzburg, his chapter, see, and subjects, damaging the see’s subjects and possessions by murder, robbery, arson, imprisonment, and other improper means, and have thereby incurred the penalties of the Golden Bull, his royal Reformation, and the Frankfurt peace. He guarantees all imperial subjects complete immunity from punishment for every measure they take and declares that all who fail to obey his command will themselves incur the prescribed penalties."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "King Friedrich ordered the Empire’s estates to deny Georg, Arnold, and Friedrich von Rosenberg and their helpers shelter or aid and to arrest them; he alleged they had attacked the Würzburg bishopric and its people, and ordered that their claims concerning Anselm von Rosenberg’s estate be brought before him"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
+    {
+      "person": "Anselm von Rosenberg"
+    },
     {
       "person": "Arnold von Rosenberg"
     },
@@ -41,6 +51,9 @@
       "personTitle": [
         "König"
       ]
+    },
+    {
+      "place": "wurzburg"
     }
   ]
 }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1362-05-19",
   "place": "Heidelberg",
   "label": "Uissigheim",
@@ -11,15 +10,20 @@
       "english": "Ruprecht, Count Palatine, authorizes Konrad von Rosenberg, his vitztum zu Amberg, to serve him and procure 2,000 florins for him in the planned war of the Count Palatine and his Bavarian cousins against those who “fured” Duke Meinhard of Tyrol “from us and his lands and people.” Karlsruhe copybook 463, fol. 60v (where the number 1352 is undoubtedly a scribal error)."
     }
   ],
-  "mention": [
-    {
-      "place": "heidelberg"
-    },
+  "facts": [
     {
       "person": "vitztum_zu_Heidelberg",
       "personTitle": [
         "Vizedom zu Amberg"
-      ]
+      ],
+      "type": "generic",
+      "content": "received authority from Count Palatine Ruprecht to serve him and procure 2,000 gulden for his planned war."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "heidelberg"
     }
   ]
 }

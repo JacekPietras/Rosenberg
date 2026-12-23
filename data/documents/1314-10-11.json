@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1314-10-11",
   "label": "Uissigheim",
   "entries": [
@@ -58,8 +57,29 @@
         "Ritter",
         "der Ältere"
       ],
-      "type": "generic",
-      "content": "with his wife [irmtraut_wife_of_vogt_zu_Durn], bequeathed their estate in Königheim and Dienstadt to Bronnbach Abbey."
+      "type": "estate",
+      "placeIds": [
+        "koenigheim"
+      ],
+      "estateType": "sold",
+      "propertyType": "estate",
+      "tenure": "unknown",
+      "description": "Bequeathed with his wife Irmtraut their farm and specified annual revenues in Königheim to Bronnbach Abbey under conditions."
+    },
+    {
+      "person": "vogt_zu_Durn",
+      "personTitle": [
+        "Ritter",
+        "der Ältere"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "dienstadt"
+      ],
+      "estateType": "sold",
+      "propertyType": "estate",
+      "tenure": "unknown",
+      "description": "Bequeathed with his wife Irmtraut their farm and specified annual revenues in Dienstadt to Bronnbach Abbey under conditions."
     },
     {
       "person": "Arnold von Uissigheim",
@@ -73,9 +93,10 @@
         "der Ältere"
       ],
       "type": "generic",
-      "content": "sealed the charter"
+      "content": "sealed the charter."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bronnbach"
@@ -85,9 +106,6 @@
     },
     {
       "place": "koenigheim"
-    },
-    {
-      "place": "wallduern"
     }
   ]
 }

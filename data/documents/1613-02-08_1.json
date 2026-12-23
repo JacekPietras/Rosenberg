@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1613-02-08",
   "label": "Uissigheim",
   "entries": [
@@ -28,6 +27,7 @@
       "content": "purchased Margrave Joachim Ernst’s share of the great and small tithes at Ober- and Unterschüpf and rents at Sachsenflur for 2,000 Gulden."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Joachim Ernst",

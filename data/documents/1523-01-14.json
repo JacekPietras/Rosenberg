@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1523-01-14",
   "label": "Uissigheim",
   "entries": [
@@ -20,6 +19,7 @@
       "content": "received authority from Franz von Sickingen to represent him at the nobles’ assembly in Schweinfurt."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Franz von Sickingen"

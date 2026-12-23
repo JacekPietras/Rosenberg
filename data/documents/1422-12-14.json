@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1422-12-14",
   "label": [
     "to review",
@@ -82,6 +81,7 @@
       "content": "co-sealed his brother Hans von Rosenberg’s charter concerning Seyfrid Heuptlin’s will and the tithe at Lore, under the designation Contz on Rosemberg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aub"

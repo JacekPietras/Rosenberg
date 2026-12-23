@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1508-10-26",
   "label": "Uissigheim",
   "entries": [
@@ -17,6 +16,7 @@
       "content": "sealed the Verbundbrief of Hans Monche von Schluchtern."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans Mönch"

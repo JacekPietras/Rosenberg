@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1515",
   "label": [
     "to review",
@@ -16,6 +15,17 @@
       "english": "Letters addressed to Philipp von Uissigheim, Vogt and court judge at Wertheim, and his drafts.\n\nDates: 1499, 1500, 1503, 1504, 1506, 1508–1523, and undated.\n\nContents include: a letter to the steward at Prozelten concerning seizure of an ox belonging to Hans Hoffmann of Michelrieth, mentioning the Prozelten game park (1515)"
     }
   ],
+  "facts": [
+    {
+      "person": "Philipp von Uissigheim",
+      "personTitle": [
+        "Vogt und Hofrichter zu Wertheim"
+      ],
+      "type": "generic",
+      "content": "Was the recipient of a collection of letters and drafts, including a 1515 letter to the cellarer at Prozelten about seizure of an ox from Hans Hoffmann of Michelrieth."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Philipp von Uissigheim",

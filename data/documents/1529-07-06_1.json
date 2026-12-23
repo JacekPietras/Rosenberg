@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1529-07-06",
   "label": [
     "to review",
@@ -16,15 +15,20 @@
       "english": "mandate of the Swabian League concerning the duty of pursuit, especially against Hans Thomas von Absberg, Hector von Gutenberg, Christoph Marschalk [von Pappenheim], Hans Jörg von Aschhausen, Wilhelm Heuss, Georg Rechberger, Enderlin Ham[m]erschmid, Hans Thomas von Rosenberg, and their helpers, 6 July 1529\n\nDate range: 1526–1543"
     }
   ],
+  "facts": [
+    {
+      "person": "Hans Thomas von Rosenberg",
+      "type": "generic",
+      "content": "was named, with his helpers, in the Swabian League’s mandate concerning the duty to pursue offenders."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Christoph Marschalk von Pappenheim"
     },
     {
       "person": "Hans Thomas von Absberg"
-    },
-    {
-      "person": "Hans Thomas von Rosenberg"
     },
     {
       "person": "Hector von Gutenberg"

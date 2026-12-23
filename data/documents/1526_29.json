@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1526",
   "label": "Uissigheim",
   "entries": [
@@ -13,12 +12,17 @@
       "english": "Fragment: NN Wolf, Licentiate, to NN (“E.F.G.” = Margrave Casimir?) concerning the excesses of the Rothenburg peasants against Zaisolph von Rosenberg."
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "was the subject of a report concerning encroachments by Rothenburg peasants."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rothenburg"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

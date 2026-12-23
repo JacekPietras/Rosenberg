@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1613",
   "label": "Uissigheim",
   "research": "The Neuenstein archive names Georg Sigmund von Rosenberg in Hohenlohe litigation concerning damage at Weidensee to subjects of Stetten, Wermutshausen and Rinderfeld. The distinct name and specific Haltenbergstetten estate places recur in 1586_4.json, which names Georg Sigmund and his brothers and their rights in Rinderfeld and Wermutshausen. This estate/person combination identifies the Uissigheim Rosenberg family despite the present abstract omitting his seat.",
@@ -11,10 +10,15 @@
       "english": "Hohenlohe against Georg Siegmund von Rosenberg: damage inflicted on the subjects of Stetten, Wermutshausen, and Rinderfeld at the Weidensee, and the requested appearance and other penalties arising from it.\n\nDates: 1613–1626\n\nExtent: items 1–52."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Georg Siegmund von Rosenberg"
-    },
+      "person": "Georg Siegmund von Rosenberg",
+      "type": "generic",
+      "content": "was sued by Hohenlohe over damage to its subjects at the Weidensee and faced a demand to appear and other penalties."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "hohenlohe"
     },

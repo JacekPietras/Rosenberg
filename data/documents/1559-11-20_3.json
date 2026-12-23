@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1559-11-20",
   "label": "Uissigheim",
   "entries": [
@@ -19,32 +18,46 @@
   ],
   "facts": [
     {
-      "person": "Albrecht von Rosenberg",
-      "type": "generic",
-      "content": "entered an agreement with members of the von Rosenberg family, their subjects, and the people of Hohenstadt concerning sheep grazing at Lauda."
+      "person": "Philipp von Rosenberg",
+      "type": "sibling",
+      "of": "Jakob von Rosenberg"
     },
     {
       "person": "Philipp von Rosenberg",
-      "type": "generic",
-      "content": "entered an agreement with members of the von Rosenberg family, their subjects, and the people of Hohenstadt concerning sheep grazing at Lauda."
+      "type": "sibling",
+      "of": "Konrad von Rosenberg"
+    },
+    {
+      "person": "Philipp von Rosenberg",
+      "type": "sibling",
+      "of": "Hans Karius von Rosenberg"
     },
     {
       "person": "Jakob von Rosenberg",
-      "type": "generic",
-      "content": "entered an agreement with members of the von Rosenberg family, their subjects, and the people of Hohenstadt concerning sheep grazing at Lauda."
+      "type": "sibling",
+      "of": "Konrad von Rosenberg"
+    },
+    {
+      "person": "Jakob von Rosenberg",
+      "type": "sibling",
+      "of": "Hans Karius von Rosenberg"
     },
     {
       "person": "Konrad von Rosenberg",
-      "type": "generic",
-      "content": "entered an agreement with members of the von Rosenberg family, their subjects, and the people of Hohenstadt concerning sheep grazing at Lauda."
+      "type": "sibling",
+      "of": "Hans Karius von Rosenberg"
     },
     {
-      "person": "Hans Charing von Rosenberg",
+      "subject": "Albrecht von Rosenberg and the brothers Philipp, Jakob, Konrad, and Hans Carius von Rosenberg",
       "type": "generic",
-      "content": "entered an agreement with members of the von Rosenberg family, their subjects, and the people of Hohenstadt concerning sheep grazing at Lauda."
+      "content": "agreed with their subjects and the people of Hohenstadt on sheep-driving rights at Lauda."
     }
   ],
+  "need_fact_review": false,
   "mention": [
+    {
+      "person": "Albrecht von Rosenberg"
+    },
     {
       "place": "hirschlanden"
     },

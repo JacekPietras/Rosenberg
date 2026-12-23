@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1495-09-30",
   "label": "Uissigheim",
   "entries": [
@@ -10,9 +9,17 @@
       "english": "30.09.1495: Alliance deed (Verbundbrief) of Engelbrecht von Haizfelt, Johan von Holzheym, and Syfrit Rosenberger.\n\nSealers: S1: Engelbrecht von Haizfelt (brown wax, diameter 2.3 cm, well preserved) on parchment strip. S2: Johann von Holzheim (brown wax, diameter 3 cm, well preserved) on parchment strip. S3: Friedrich von Feilsch, Captain of Frankfurt (brown wax, diameter 2.7 cm, well preserved) on parchment strip.\n\nSealers: S1: Engelbrecht von Haizfelt (brown wax, diameter 2.3 cm, well preserved) on parchment strip.\nS2: Johann von Holzheim (brown wax, diameter 3 cm, well preserved) on parchment strip.\nS3: Friedrich von Feilsch, Captain of Frankfurt (brown wax, diameter 2.7 cm, well preserved) on parchment strip."
     }
   ],
+  "facts": [
+    {
+      "person": "Siegfried Rosenberg",
+      "type": "generic",
+      "content": "Was named as a party to the 1495 alliance letter; the source does not establish his identity relative to the von Rosenberg family."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
-      "person": "Siegfried Rosenberg"
+      "place": "rosenberg-town"
     }
   ]
 }

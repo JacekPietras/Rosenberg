@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1518",
   "label": "Uissigheim",
   "entries": [
@@ -18,12 +17,23 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Siegmund von Uissigheim",
+      "type": "estate",
+      "estateType": "sold",
+      "propertyType": "estate",
+      "tenure": "unknown",
+      "description": "Sold his castle and settlement at Zimmern and the village of Rüsselhausen to Georg von Hohenlohe.",
+      "placeIds": [
+        "zimmern"
+      ]
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Georg von Hohenlohe"
-    },
-    {
-      "person": "Siegmund von Uissigheim"
     },
     {
       "place": "zimmern"

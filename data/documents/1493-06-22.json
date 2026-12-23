@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1493-06-22",
   "label": "Uissigheim",
   "entries": [
@@ -25,9 +24,10 @@
     {
       "person": "Philipp von Rosenberg",
       "type": "generic",
-      "content": "as canon and provost of St. German and Mauritius in Speyer and vicar of its clergy recorded a settlement between Baden foundation and parish priest Andreas Duchrherer concerning the tithe at Au."
+      "content": "as canon and provost of St. German and Mauritius in Speyer and vicar of its clergy recorded a settlement over the great and small tithes at Au"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "eberstein"

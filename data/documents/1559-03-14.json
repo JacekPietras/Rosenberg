@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1559-03-14",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,17 @@
       "english": "14 March 1559, Augsburg. Emperor Ferdinand confirms, at the request of Zaisolph von Rosenberg zu Haltenbergstetten, the following charter: 14 September 1340 (Thursday after the Nativity of Mary), Wimpfen. Emperor Ludwig permits his sons Ludwig and Stefan, Margraves of Brandenburg, Counts Palatine of the Rhine and Dukes in Bavaria, and the noble Ulrich von Brauneck to turn their market town of Haltenbergstetten into a town and surround it with moat and walls. He grants it ban, stocks, and gallows, exemption of its citizens from foreign courts, and the rights of the imperial city of Gelnhausen. Seal: the issuer.\n\nTerm: 14 March 1559.\n\nNote: the attached seal is presumably a more recent seal impression.\n\nExtent: original; parchment, one seal (detached)."
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "personTitle": [
+        "zu Haltenbergstetten"
+      ],
+      "type": "generic",
+      "content": "petitioned Emperor Ferdinand to confirm a charter granting Haltenbergstetten market-town status and the right to fortify the town."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "brandenburg"
@@ -19,12 +29,6 @@
     },
     {
       "place": "niederstetten"
-    },
-    {
-      "person": "Zaisolph von Rosenberg",
-      "personTitle": [
-        "zu Haltenbergstetten"
-      ]
     }
   ]
 }

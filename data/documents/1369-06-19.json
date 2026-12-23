@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1369-06-19",
   "place": "Heidelberg",
   "label": "Uissigheim",
@@ -11,6 +10,17 @@
       "english": "Hans von Hirschhorn, Conrad Landschad, Vizedom zu Neustadt, Konrad von Rosenberg, Vizedom zu Amberg, and Peter von Mauer, Propst zu Wimpfen, receipt the Count Palatine for 4,000 florentiner gulden, with which the Count Palatine redeemed Wersau (see no. 3452). Karlsruhe copybook 469, fol. 65v."
     }
   ],
+  "facts": [
+    {
+      "person": "vitztum_zu_Heidelberg",
+      "personTitle": [
+        "Vizedom zu Amberg"
+      ],
+      "type": "generic",
+      "content": "gave the Count Palatine a receipt for 4,000 florentine gulden used to redeem Wersau."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans von Hirschhorn"
@@ -28,12 +38,6 @@
       "person": "Peter von Mauer",
       "personTitle": [
         "Propst zu Wimpfen"
-      ]
-    },
-    {
-      "person": "vitztum_zu_Heidelberg",
-      "personTitle": [
-        "Vizedom zu Amberg"
       ]
     }
   ]

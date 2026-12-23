@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1435",
   "label": [
     "to review",
@@ -16,6 +15,14 @@
       "english": "Feud with Johann II von Brunn, Bischof, and with Hohenlohe, Weinsberg, and Brandenburg.\n\nDates: 1435–1439.\n\nContents include: Feud letter to Johann, Bischof (“vyndsbrif,” 3 March 1437); the claim by Michael I von Wertheim, Graf, to be installed in the lordship of Hohenlohe (copies of letters from Michael to Kraft of Hohenlohe, Elisabeth of Hohenlohe née von Hanau, the lords von Rosenberg, and Hohenlohe towns in 1435 and 1436, in which, citing a judgment of the regional court of the Duchy of Franconia [G-Rep. 100 UN 1435 March 7], he demands the transfer of Hohenlohe to him); letters from Johann, Bischof; Friedrich von Brandenburg, Markgraf; Kraft von Hohenlohe; and Konrad zu Weinsberg concerning recognition of an arbitral tribunal before Ludwig, Pfalzgraf; before Friedrich von Sachsen, Herzog; or before the council of the city of Nuremberg (Tauberbischofsheim, 15 October 1437); Georg von Schweinfurt’s feud letter; various feud letters from Würzburg retainers; an undated settlement between Michael and Johann concerning Schweinberg and debts; “Register of our helpers”; and the complaint by the Bishop of Würzburg before the Council of Basel against Friedrich Schoder and Heinrich von Schmalkalden.\n\nExtent: 1 file and individual letters."
     }
   ],
+  "facts": [
+    {
+      "subject": "The lords of Rosenberg",
+      "type": "generic",
+      "content": "were among the parties to whom Count Michael I of Wertheim sent letters demanding the transfer of Hohenlohe to him, citing a judgment of the Landgericht of the Duchy of Franconia."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bischofsheim"
@@ -59,7 +66,7 @@
     {
       "person": "Michael von Wertheim",
       "personTitle": [
-        "Graf"
+        "Graf von Wertheim"
       ]
     },
     {

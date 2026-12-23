@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1605-02-22",
   "label": "Uissigheim",
   "research": "The Nuremberg archive names Georg Sigmund von Rosenberg zu Haldenbürgstetten, with Eyb and Seckendorff as guardians for the same two Seckendorff minors, mortgaging an Obernzenn farm. 1605-01-07.json names the same guardians and wards and calls the seat Haldenbergstetten, while 1586-08-08.json identifies Georg Sigmund with this Franconian estate.",
@@ -14,13 +13,18 @@
       "english": "As guardians of the still-underage sons Albrecht Ludwig and Hans Christoph of the late Gotfried von Seckendorf zu Nidern- und Obern Zenn, Georg Siegmund von Rosenberg zu Haldenbürgstetten, Martin Conrad von Eyb zu Dörtzbach, and Joachim Christoph von Seckendorf zu Vlstatt mortgage to Wolfgang Raminger, former mayor of Windßhaim, for 1,000 Rhenish florins a freehold farm in Obernzenn, cultivated on its own account. The first interest payment of 50 Rhenish florins is due on the next feast of Saint Peter's Chair [22 February 1606]. The mortgage may be redeemed after six months' notice given before the interest payment date. Seals and signatures: A 1, A 2, A 3."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Georg Siegmund von Rosenberg",
       "personTitle": [
         "zu Haltenbergstetten"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "mortgaged a freehold farm at Obernzenn on behalf of his wards, the minor sons of the late Gotfried von Seckendorf, for 1,000 Rhenish florins."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Gotfried von Seckendorf"
     },

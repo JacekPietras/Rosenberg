@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1551",
   "label": "Uissigheim",
   "research": "The court inventories describe the 1550 letters, 1551 judgment and 1574 letter together. The repeated descriptions concern the same exhibits. 1550_7.json and 1567_8.json identify the 1550 litigation as Joachim von Neideck zu Eubigheim against Lorenz von Rosenberg over the jurisdiction of the Franconian territorial court. The contemporaneous 1550-11-27.json records Lorenz and Hans Eucharius settling a dispute over the family castle at Rosenberg. Another file identifies Hans Eucharius as an heir of Albrecht zu Boxberg in litigation with Zaisolf over compensation for the invasion of Haltenbergstetten (1555_9.json), independently placing both names in the Uissigheim family's affairs. The intertwined participants and specific estates support the family assignment. The inventories do not show that the Neideck and 1574 suits were the same case (https://www.gda.bayern.de/fileadmin/user_upload/PDFs_fuer_Publikationen/Archivinventare/15-L-RKG-Druck.pdf#page=310).",
@@ -41,6 +40,25 @@
       "english": "letters from Lorenz von Rosenberg to Bishop Melchior of Würzburg in 1550 and Hans Karius von Rosenberg to Bishop Julius in 1574 concerning complaints brought before the Reichskammergericht by Joachim von Niedeck and Zaisolph von Rosenberg respectively (see order no."
     }
   ],
+  "facts": [
+    {
+      "person": "Lorenz von Rosenberg",
+      "type": "generic",
+      "content": "wrote to Bishop Melchior of Würzburg about Joachim von Neudeck’s lawsuit in 1550."
+    },
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "was involved in a lawsuit at the Imperial Chamber Court, with a related judgment in 1551."
+    },
+    {
+      "person": "Hans Karius von Rosenberg",
+      "type": "generic",
+      "content": "wrote to Bishop Julius of Würzburg about lawsuits by Joachim von Neudeck and Zaisolf von Rosenberg.",
+      "date": "1574"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Julius",
@@ -55,13 +73,7 @@
       ]
     },
     {
-      "person": "Hans Karius von Rosenberg"
-    },
-    {
       "person": "Joachim von Niedeck"
-    },
-    {
-      "person": "Lorenz von Rosenberg"
     },
     {
       "person": "Wolfgang Jakob von Schwarzenberg",
@@ -71,9 +83,6 @@
     },
     {
       "place": "wurzburg"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

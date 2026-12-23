@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1424-08-31",
   "label": "Uissigheim",
   "entries": [
@@ -33,9 +32,22 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Reinhard von Uissigheim",
+      "type": "spouse",
+      "of": "Anna von Uissigheim"
+    },
+    {
+      "person": "Reinhard von Uissigheim",
+      "type": "generic",
+      "content": "Jointly with his wife Anna, sold their freehold fishing rights in the Vorbach between Haagen and Vorbachzimmern to Johann Buhel, parish priest of Laudenbach."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
-      "person": "Reinhard von Uissigheim"
+      "place": "vorbachzimmern"
     }
   ]
 }

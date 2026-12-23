@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1583-1632",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Dispute between the Electoral Palatinate and the co-heirs of the Schüpfer Grund—Lords Albrecht Christoph and Georg Siegmund von Rosenberg, Wolf and Caspar von Stetten, and Wolf Heinrich von Ege (?)—over whether the Gräffinger Farm lies in the Uiffingen district or has its own boundary marked with stones.\n\nDates: Approximately 1583–1632.\n\nExtent: 2 documents."
     }
   ],
+  "facts": [
+    {
+      "subject": "Albrecht Christoph and Georg Siegmund von Rosenberg",
+      "type": "generic",
+      "content": "were involved with other co-heirs in a dispute with the Palatinate over whether the Gräffinger Hof lay within the Uiffingen district or had its own marked boundary."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht Christoph von Rosenberg"

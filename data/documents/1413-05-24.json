@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1413-05-24",
   "label": "Uissigheim",
   "entries": [
@@ -22,5 +21,6 @@
       "type": "generic",
       "content": "issued a vidimus of the testament of Clara, widow of Heintz Geuder, to its executors Mertein Geuder and Ulrich Ortlieb."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

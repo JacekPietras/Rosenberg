@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1475-10-02",
   "label": "Uissigheim",
   "entries": [
@@ -33,15 +32,16 @@
     },
     {
       "person": "Kunz von Rosenberg",
-      "type": "generic",
-      "content": "entered into a marriage contract with Elche von Riedern."
+      "type": "spouse",
+      "of": "Elichin von Riedern"
     },
     {
       "person": "Kunz von Rosenberg",
       "type": "generic",
-      "content": "sealed the marriage contract."
+      "content": "entered into and sealed the marriage contract with Elche von Riedern."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Dietrich von Thüngen"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1569-08-19",
   "label": "Uissigheim",
   "entries": [
@@ -13,15 +12,33 @@
       "english": "Konrad von Rosenberg zu Waldmannshofen invites the Komtur of the Knights Hospitaller Hans Jörg von Schönborn zu Worms, Schleißingen, and Rothenburg to the wedding of his son Hans Konrad von Rosenberg and the young woman Waldburga Geyerin, daughter of the late Sebastian Geyer von Giebelstadt. Enclosure: a note requesting that game meat be sent."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Hans Konrad von Rosenberg"
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "zu Waldmannshofen"
+      ],
+      "type": "parent",
+      "of": "Hans Konrad von Rosenberg"
+    },
+    {
+      "person": "Hans Konrad von Rosenberg",
+      "type": "spouse",
+      "of": "Walpurga Geyer"
     },
     {
       "person": "Konrad von Rosenberg",
       "personTitle": [
         "zu Waldmannshofen"
-      ]
+      ],
+      "type": "generic",
+      "content": "invited Hans Jörg von Schönborn to the wedding of his son Hans Konrad and Walburga Geyerin."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "person": "Hans Konrad Geyer"
     },
     {
       "place": "rothenburg"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1638",
   "label": "Uissigheim",
   "entries": [
@@ -18,11 +17,12 @@
   ],
   "facts": [
     {
-      "subject": "the former von Rosenberg family and the Hatzfeldt family",
+      "subject": "the von Rosenberg and Hatzfeldt families",
       "type": "generic",
       "content": "settled the Vogtei rights at Waldmannshofen that they had disputed."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "brandenburg"

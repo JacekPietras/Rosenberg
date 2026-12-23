@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1437",
   "label": "Uissigheim",
   "entries": [
@@ -33,17 +32,16 @@
         "zu Bartenstein"
       ],
       "type": "generic",
-      "content": "received Amt Klingenberg as a pledge jointly with his cousin Anselm von Rosenberg from Wilhelm von Elm."
-    },
-    {
-      "person": "Anselm von Rosenberg",
-      "type": "generic",
-      "content": "received Amt Klingenberg as a pledge jointly with his cousin Konrad von Rosenberg zu Bartenstein from Wilhelm von Elm."
+      "content": "received Amt Klingenberg jointly with his cousin Anselm from Wilhelm von Elm after paying the pledge sum, and jointly lent Bishop Johann von Brunn a further 1,400 gulden, bringing the 14,000-gulden total secured on the Amt."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
-      "person": "Hans von Brunn"
+      "person": "Hans von Brunn",
+      "personTitle": [
+        "Bischof"
+      ]
     },
     {
       "place": "schloss-klingenberg-wipfeld"

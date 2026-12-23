@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1609",
   "label": "Uissigheim",
   "research": "The archive identifies Georg Siegmund von Rosenberg in a dispute involving Adolzhausen, the Eulenhof and Niederstetten livestock driven into the Schöntal district. 1586-08-08.json names him as Haltenbergstetten fiefholder, and 1586_4.json names the same individual and related estate transfers. The distinctive name and associated Niederstetten lordship support Uissigheim.",
@@ -11,10 +10,15 @@
       "english": "Hohenlohe, concerning the subjects of Adolzhausen against Georg Siegmund von Rosenberg, over the shepherd at Eulenhof and the shepherd at Niederstetten driving livestock again onto several stubble fields in the Schöntal district.\n\nDate: 1609\n\nExtent: items 1–7."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Georg Siegmund von Rosenberg"
-    },
+      "person": "Georg Siegmund von Rosenberg",
+      "type": "generic",
+      "content": "was accused by Hohenlohe of repeated overgrazing by shepherds at the Eulenhof and Niederstetten on stubble fields in the Schöntal district."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "hohenlohe"
     },

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1576",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Disputes between denen von Rosenberg and the Herrn von Wolfskehl, Wertheim vassals, the tithes to Hirschlanden and Buch am Ahorn concerning\n\nTerm: 1576 ff."
     }
   ],
+  "facts": [
+    {
+      "subject": "the Lords von Rosenberg",
+      "type": "generic",
+      "content": "were in dispute with the Wolfskeel family over tithes at Hirschlanden and Buch am Ahorn."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "buch"

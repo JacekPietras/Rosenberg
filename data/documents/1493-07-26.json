@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1493-07-26",
   "label": "Uissigheim",
   "entries": [
@@ -17,15 +16,25 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "pledged six years of service and support in feuds, subject to exceptions, to Johann and Michel and Asmus, counts of Wertheim, and Philipp, count of Hanau-Lichtenberg."
+      "content": "pledged six years of service to Counts Johann, Michel, and Asmus of Wertheim and Philipp of Hanau-Lichtenberg and promised support in their feuds, subject to the stated exceptions"
     }
   ],
+  "need_fact_review": false,
   "mention": [
+    {
+      "person": "Erasmus of Wertheim"
+    },
+    {
+      "person": "Hans of Wertheim"
+    },
     {
       "person": "Hans von Wertheim",
       "personTitle": [
         "Graf von Wertheim"
       ]
+    },
+    {
+      "person": "Michael of Wertheim"
     },
     {
       "place": "wertheim"

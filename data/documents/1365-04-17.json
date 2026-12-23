@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1365-04-17",
   "place": "Mergentheim",
   "label": "Uissigheim",
@@ -12,6 +11,7 @@
       "english": "Charles IV to Thüngen, Uissigheim, etc., concerning Neustadt Monastery."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "thuengen"

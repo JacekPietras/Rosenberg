@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1348-05-07",
   "label": "Uissigheim",
   "entries": [
@@ -10,13 +9,42 @@
       "english": "Edelknecht Konrad von Uissigheim sells to Edelknecht Cunrat, called Frischenbach, with the consent of his brothers Eberhard and Fritz and the approval (special permission and goodwill) of his mother Elizabeth von Neuenstein, all his property and rights at Heppdiel, in the village and fields, together with the court, one quarter of the village, and all revenues from it; all of this is a fief of the Archbishop of Mainz. The price is 66 pounds of Heller in Wertheim currency, received. The issuer and his mother seal; his brother Eberhard also seals (Fritz’s seal is carried)."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Konrad von Uissigheim",
       "personTitle": [
         "Edelknecht"
+      ],
+      "type": "sibling",
+      "of": "Eberhard von Uissigheim"
+    },
+    {
+      "person": "Konrad von Uissigheim",
+      "personTitle": [
+        "Edelknecht"
+      ],
+      "type": "sibling",
+      "of": "Friedrich von Uissigheim"
+    },
+    {
+      "person": "Elisabeth von Neuenstein",
+      "type": "parent",
+      "of": "Konrad von Uissigheim",
+      "ofTitle": [
+        "Edelknecht"
       ]
     },
+    {
+      "person": "Konrad von Uissigheim",
+      "personTitle": [
+        "Edelknecht"
+      ],
+      "type": "generic",
+      "content": "sold his fief, court, one quarter of the village, and all revenues at Heppdiel to Konrad Frischenbach for 66 pounds Heller, with the consent of his brothers Eberhard and Fritz and his mother Elizabeth von Neuenstein."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "mainz"
     },

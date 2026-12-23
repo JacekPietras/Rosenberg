@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1375-09-30",
   "label": "Uissigheim",
   "entries": [
@@ -14,9 +13,17 @@
       "english": "The issuers acknowledge receipt from the recipients of the agreed amount for redeeming property that the knight Hermann Schelriß, father of the female issuer, had assigned to her and her sister Christine (\"Dryne\"). Some property consisted of fiefs granted by the abbot of Seligenstadt, and some of property bought by their father and their cousin Richwin from the knight Friedrich Schelriß. The recipients had obtained the redemption by action before the abbot of Seligenstadt’s feudal court. Issuers: Konrad von Uissigheim and his wife Gisela (\"Getzel\"). Recipients: Richwin and Hermann Schelriß, sons of the issuer’s cousin. Seals 1–5 are missing; see the external description for authentication."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Konrad von Uissigheim"
+      "person": "Konrad von Uissigheim",
+      "type": "spouse",
+      "of": "Gisela von Uissigheim"
+    },
+    {
+      "person": "Konrad von Uissigheim",
+      "type": "generic",
+      "content": "with his wife Gisela acknowledged receiving the agreed redemption payment for properties her father had assigned to her and her sister Christine, releasing the recipients from the claims."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

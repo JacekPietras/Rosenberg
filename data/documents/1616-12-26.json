@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1616-12-26",
   "label": "Uissigheim",
   "entries": [
@@ -28,6 +27,7 @@
       "content": "included the court of Neubronn."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

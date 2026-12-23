@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1481-03-10",
   "label": "Uissigheim",
   "entries": [
@@ -26,5 +25,6 @@
       "type": "generic",
       "content": "sealed his service commitment to Elector Philipp of the Palatinate."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

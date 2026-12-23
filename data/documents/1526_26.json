@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1526",
   "label": "Uissigheim",
   "entries": [
@@ -13,9 +12,12 @@
       "english": "List of participants in the Peasants’ War (those who damaged Zaisolph von Rosenberg’s property)."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Zaisolph von Rosenberg"
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "was associated with a list of participants in the Peasants’ War who damaged his property."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

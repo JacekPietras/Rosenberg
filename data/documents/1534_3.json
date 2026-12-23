@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1534",
   "label": "Uissigheim",
   "entries": [
@@ -42,9 +41,12 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Hans Thomas von Rosenberg"
+      "person": "Hans Thomas von Rosenberg",
+      "type": "generic",
+      "content": "was the author of a letter included among the Landgrave Philipp’s records."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

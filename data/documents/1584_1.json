@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1584",
   "label": "Uissigheim",
   "entries": [
@@ -18,29 +17,83 @@
   ],
   "facts": [
     {
-      "subject": "Hans Christoph von Rosenberg and his cousins",
-      "type": "generic",
-      "content": "received the quarter of Aub as a Mannlehen after inheriting it from the deceased Zeisolf von Rosenberg."
-    }
-  ],
-  "mention": [
-    {
-      "place": "aub"
+      "person": "Zaisolph von Rosenberg",
+      "personDeceased": true,
+      "type": "parent",
+      "of": "Konrad von Rosenberg"
     },
     {
-      "person": "Hans Christoph von Rosenberg"
+      "person": "Zaisolph von Rosenberg",
+      "personDeceased": true,
+      "type": "parent",
+      "of": "Albrecht Christoph von Rosenberg"
+    },
+    {
+      "person": "Zaisolph von Rosenberg",
+      "personDeceased": true,
+      "type": "parent",
+      "of": "Georg Siegmund von Rosenberg"
+    },
+    {
+      "person": "Konrad von Rosenberg",
+      "type": "sibling",
+      "of": "Albrecht Christoph von Rosenberg"
+    },
+    {
+      "person": "Konrad von Rosenberg",
+      "type": "sibling",
+      "of": "Georg Siegmund von Rosenberg"
+    },
+    {
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "sibling",
+      "of": "Georg Siegmund von Rosenberg"
+    },
+    {
+      "person": "Hans Christoph von Rosenberg",
+      "type": "kin",
+      "of": "Konrad von Rosenberg",
+      "term": "Vetter"
+    },
+    {
+      "person": "Hans Christoph von Rosenberg",
+      "type": "kin",
+      "of": "Albrecht Christoph von Rosenberg",
+      "term": "Vetter"
+    },
+    {
+      "person": "Hans Christoph von Rosenberg",
+      "type": "kin",
+      "of": "Georg Siegmund von Rosenberg",
+      "term": "Vetter"
     },
     {
       "person": "Konrad von Rosenberg",
       "personTitle": [
         "Ritter"
-      ]
+      ],
+      "type": "death",
+      "diedBefore": "1584"
+    },
+    {
+      "subject": "the von Rosenberg family",
+      "type": "estate",
+      "placeIds": [
+        "aub"
+      ],
+      "estateType": "acquired",
+      "propertyType": "settlement",
+      "tenure": "fief",
+      "description": "Inherited and were enfeoffed with one quarter of the town of Aub in their respective shares."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "aub"
     },
     {
       "place": "rosenberg-town"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

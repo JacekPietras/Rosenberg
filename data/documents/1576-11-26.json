@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1576-11-26",
   "label": "Uissigheim",
   "entries": [
@@ -10,12 +9,15 @@
       "english": "26 November; Konrad von Rosenberg zu Haltenerstetten;\nSeal: Konrad von Rosenberg.\n\nTerm: 26 November 1576\n\nExtent: 1 document"
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Konrad von Rosenberg",
       "personTitle": [
         "zu Haltenbergstetten"
-      ]
+      ],
+      "type": "generic",
+      "content": "was named as sealer of a document."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

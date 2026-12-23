@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1580",
   "label": [
     "to review",
@@ -16,6 +15,14 @@
       "english": "Petition by Hans Zobel for permission to refer his son Lamprecht's wife, née von Rosenberg, to the Messelhausen fief.\n\nDates: 1580\n\nExtent: 9 items."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg-born wife of Lamprecht Zobel",
+      "type": "generic",
+      "content": "was the subject of Hans Zobel’s petition for permission to refer her to the Messelhausen fief."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans Zobel"

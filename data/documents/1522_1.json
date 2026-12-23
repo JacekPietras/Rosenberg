@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1522",
   "label": "Uissigheim",
   "entries": [
@@ -51,13 +50,14 @@
   "facts": [
     {
       "person": "Hans Thomas von Rosenberg",
-      "type": "generic",
-      "content": "sought compensation from the Swabian League for monetary claims belonging to his brother Albrecht von Rosenberg."
+      "type": "sibling",
+      "of": "Albrecht von Rosenberg"
     },
     {
       "person": "Hans Thomas von Rosenberg",
-      "type": "sibling",
-      "of": "Albrecht von Rosenberg"
+      "type": "generic",
+      "content": "sought compensation from the Swabian League for monetary claims belonging to his brother Albrecht von Rosenberg."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

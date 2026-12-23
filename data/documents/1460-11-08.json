@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1460-11-08",
   "label": "Uissigheim",
   "entries": [
@@ -20,6 +19,7 @@
       "content": "received as a male fief from Diether, elected Archbishop of Mainz, an eighth share of Schipff Castle, previously held by Anselm von Rosenberg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Anselm von Rosenberg",

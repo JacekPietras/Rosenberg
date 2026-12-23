@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1343-09-11",
   "place": "Heidelberg",
   "label": "Uissigheim",
@@ -21,16 +20,6 @@
   ],
   "facts": [
     {
-      "person": "vogt_zu_Durn",
-      "type": "parent",
-      "of": "Herman von Rosenberg"
-    },
-    {
-      "person": "Herman von Rosenberg",
-      "type": "generic",
-      "content": "pledged himself and his house at Mauer to Ruprecht der Ältere and Ruprecht der Jüngere."
-    },
-    {
       "person": "Eberhard von Rosenberg",
       "type": "parent",
       "of": "Herman von Rosenberg"
@@ -38,9 +27,10 @@
     {
       "person": "Herman von Rosenberg",
       "type": "generic",
-      "content": "bound himself to Ruprecht der Ältere and Ruprecht der Jüngere with his house Mauer."
+      "content": "pledged himself and his house at Mauer to Ruprecht der Ältere and Ruprecht der Jüngere."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "heidelberg"

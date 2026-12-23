@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1340-03-12",
   "label": "Uissigheim",
   "entries": [
@@ -30,6 +29,7 @@
       ]
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans von Holzhausen"

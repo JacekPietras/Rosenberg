@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1420",
   "label": "Uissigheim",
   "entries": [
@@ -20,9 +19,10 @@
     {
       "person": "Elisabeth von Erligheim",
       "type": "generic",
-      "content": "was recorded among the benefactors of Neuburg monastery as a widow born von Rosenberg."
+      "content": "was recorded in 1420 among the benefactors of Neuburg monastery as a widow born von Rosenberg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "neuburg"

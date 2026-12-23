@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1429-03-29",
   "label": [
     "to review",
@@ -37,38 +36,19 @@
   ],
   "facts": [
     {
-      "person": "Wolfgang Meyser",
-      "type": "generic",
-      "content": "swore an oath at Mergentheim, before Eberhard von Seinsheim, Meister of the Teutonic Order in German and Welsh lands, never to act against Friedrich, Margrave of Brandenburg and Burgrave of Nuremberg, or against his people."
-    },
-    {
       "person": "Konrad von Rosenberg",
       "personTitle": [
         "Ritter"
       ],
       "type": "generic",
-      "content": "was asked by Wolfgang Meyser to be present as a witness of his agreement."
-    },
-    {
-      "person": "Konrad von Rosenberg",
-      "personTitle": [
-        "Ritter"
-      ],
-      "type": "generic",
-      "content": "attached his seal to Wolfgang Meyser's charter at his request."
-    },
-    {
-      "person": "Eberhard von Dottenheim",
-      "type": "generic",
-      "content": "was asked by Wolfgang Meyser to be present as a witness of his agreement."
-    },
-    {
-      "person": "Eberhard von Dottenheim",
-      "type": "generic",
-      "content": "attached his seal to Wolfgang Meyser's charter at his request."
+      "content": "was asked by Wolfgang Meyser to witness his sworn undertaking and attached his seal to the charter."
     }
   ],
+  "need_fact_review": false,
   "mention": [
+    {
+      "person": "Eberhard von Dottenheim"
+    },
     {
       "person": "Eberhard von Seinsheim"
     },

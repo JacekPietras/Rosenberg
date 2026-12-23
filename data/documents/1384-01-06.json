@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1384-01-06",
   "label": "Uissigheim",
   "transcribed": true,
@@ -15,17 +14,7 @@
     {
       "person": "Hans Pfall von Rosenberg",
       "type": "generic",
-      "content": "acknowledged payment by Bishop Gerhard of Würzburg for the years 1383 and 1384 for his Burggut at Hohenburg."
-    },
-    {
-      "person": "Hans Pfall von Rosenberg",
-      "type": "generic",
-      "content": "held a Burggut at Hohenburg."
-    },
-    {
-      "person": "Hans Pfall von Rosenberg",
-      "type": "generic",
-      "content": "released Bishop Gerhard of Würzburg from the payment for these two years."
+      "content": "acknowledged receipt from Bishop Gerhard of Würzburg of 12 pounds Heller for his Burggut at Hohenburg and released the bishop from payment for those two years."
     },
     {
       "person": "Hans Pfall von Rosenberg",
@@ -33,6 +22,7 @@
       "content": "sealed the receipt with his own seal."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Gerhard",

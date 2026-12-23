@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1535",
   "label": "Uissigheim",
   "entries": [
@@ -42,6 +41,7 @@
       ]
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans Thomas von Rosenberg"

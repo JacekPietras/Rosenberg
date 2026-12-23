@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1511",
   "label": "Uissigheim",
   "entries": [
@@ -10,10 +9,15 @@
       "english": "Letter from Hans von Schwarzenberg, Georg von Rosenberg, Alweg von Bleichover, Kilian Münch, Siegmund von Thüngen, Ott Voyt, and Peter von Aufseß to Michael II von Wertheim, Graf concerning loans.\n\nPeriod: 1511"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Georg von Rosenberg"
-    },
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "wrote with Johannes von Schwarzenberg and others to Count Michael II von Wertheim concerning money loans"
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Hans von Schwarzenberg"
     },
@@ -23,7 +27,7 @@
     {
       "person": "Michael von Wertheim",
       "personTitle": [
-        "Graf"
+        "Graf von Wertheim"
       ]
     },
     {

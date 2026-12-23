@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1426-11-07",
   "label": "Uissigheim",
   "entries": [
@@ -10,13 +9,18 @@
       "english": "Judgment in the case of Ulrich von Alfingen against Walter von Hürnheim regarding the irrigation of a meadow on the Michelbach belonging to the fief of Hohenalfingen, held from Ellwangen Abbey\n\nSealers: Abbot of Ellwangen; Konrad von Rosenberg zu Bartenstein ?; Ulrich von Alfingen of Wasseralfingen; Heinrich von Westerstetten"
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Konrad von Rosenberg",
       "personTitle": [
         "zu Bartenstein"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "sealed the arbitration ruling in Ulrich von Alfingen’s dispute with Walther von Hürnheim over irrigation of the meadow at Hohenalfingen."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Walter von Hürnheim"
     }

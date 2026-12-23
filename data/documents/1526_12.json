@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1526",
   "label": "Uissigheim",
   "entries": [
@@ -17,9 +16,10 @@
     {
       "person": "Zaisolph von Rosenberg",
       "type": "generic",
-      "content": "was reportedly harmed by subjects of Stift Herrieden during the Peasants’ War."
+      "content": "was reportedly harmed by subjects of Herrieden Abbey during the Peasants’ War."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "herrieden"

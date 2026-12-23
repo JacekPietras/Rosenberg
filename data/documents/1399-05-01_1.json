@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1399-05-01",
   "label": "Uissigheim",
   "entries": [
@@ -22,6 +21,7 @@
       "content": "helped settle, together with Heinrich Knebel von Bretzenheim, the dispute between Konrad von Hartheim and Götz von Hedekeim concerning a stallion that Götz had lent to Konrad while he served the Burgrave of Nuremberg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Konrad von Hartheim"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1410-05-16",
   "label": "Uissigheim",
   "entries": [
@@ -22,9 +21,10 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "arbitrated an agreement between the brothers Sigmund and Haupt Marschalk von Pappenheim concerning the administration and defense of Pappenheim Castle."
+      "content": "arbitrated an agreement between the brothers Sigmund and Haupt Marschalk von Pappenheim concerning their shared revenues and the administration and defense of Pappenheim Castle."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Friedrich Schenk von Limpurg"

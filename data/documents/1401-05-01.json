@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1401-05-01",
   "label": "Uissigheim",
   "research": "The archival abstract names Kunz von Uissigheim, his wife Catharina von Gabelstein and sister Gudel. The same spouses appear with son Eberhard in 1406-12-06.json; 1394-05-01.json documents two contemporary Kunzes of Uissigheim. The Rosenberg and Uissigheim houses had a historical connection, but this alone does not establish how this particular Kunz or Gudel was related to a Rosenberg family. Searches of associated records, names and the date-range script did not establish that kinship; leave unresolved.",
@@ -19,12 +18,27 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Katharina von Gabelstein"
+      "person": "Kunz von Uissigheim",
+      "type": "spouse",
+      "of": "Katharina von Gabelstein"
     },
     {
-      "person": "Kunz von Uissigheim"
+      "person": "Kunz von Uissigheim",
+      "type": "sibling",
+      "of": "Gudel von Uissigheim"
+    },
+    {
+      "person": "Kunz von Uissigheim",
+      "type": "generic",
+      "content": "With his wife Catharina and sister Gudel, redeemed from the Carthusian monastery at Grünau a Martinmas hen due from a meadow at Hochhausen."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "hochhausen"
     },
     {
       "place": "uissigheim"

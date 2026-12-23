@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1564-1595",
   "label": "Uissigheim",
   "entries": [
@@ -13,10 +12,15 @@
       "english": "Conditions of Waldhausen parish and its branches at Scheringen and Einbach. Contents: introduction of Protestantism by Albrecht von Rosenberg as guardian of the children of Konrad Rüdt von Bödigheim, a Würzburg vassal; restoration of Catholicism by the abbot of Amorbach; and the resulting disputes with Amorbach and Electoral Mainz."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
-    },
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "introduced Protestantism at Waldhausen and its branch churches while acting as guardian of the children of Konrad Rüdt von Bödigheim."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Konrad Rüd von Bödigheim"
     },

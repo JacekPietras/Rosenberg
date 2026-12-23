@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1594",
   "label": "Uissigheim",
   "entries": [
@@ -138,6 +137,14 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg lord",
+      "type": "generic",
+      "content": "made an agreement with the Elector of Mainz concerning forest rights and hunting (records cover 1594–1595)."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "mainz"

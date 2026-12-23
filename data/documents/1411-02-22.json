@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1411-02-22/1412-12-17",
   "label": "Uissigheim",
   "entries": [
@@ -20,17 +19,23 @@
   "facts": [
     {
       "person": "Eberhard von Rosenberg",
-      "type": "generic",
-      "content": "received Schloss, Stadt, and Amt Jagstberg as a pledge from Bishop Johann von Brunn for 3,400 florins, with the bishopric retaining rights of redemption, access, and hereditary homage.",
-      "date": "1411-02-22"
+      "type": "estate",
+      "estateType": "acquired",
+      "propertyType": "estate",
+      "tenure": "other",
+      "placeIds": [
+        "jagstberg"
+      ],
+      "description": "Received the castle, town and district of Jagstberg as a pledge from Bishop Johann von Brunn for 3,400 gulden; the bishopric retained redemption, access and hereditary homage rights."
     },
     {
       "person": "Eberhard von Rosenberg",
       "type": "generic",
-      "content": "was permitted to spend up to 600 florins on repairs to the castle and town, and the amount was credited to the pledge sum.",
+      "content": "was permitted to spend up to 600 gulden on repairs to Jagstberg castle and town, with the amount added to the pledge sum.",
       "date": "1412-12-17"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "brunn"

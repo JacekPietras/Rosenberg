@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1355-10-15",
   "label": "Uissigheim",
   "entries": [
@@ -29,7 +28,7 @@
         "genannt von Neideck"
       ],
       "type": "generic",
-      "content": "received a right of first refusal for the rights of the hermitage of Neunkirchen to its property at Berolzheim."
+      "content": "had bought the hermitage’s property at Berolzheim from the widow of Hildebrandt."
     },
     {
       "person": "Hans von Rosenberg",
@@ -37,9 +36,10 @@
         "genannt von Neideck"
       ],
       "type": "generic",
-      "content": "bought the property at Berolzheim from Hildebrandt's widow."
+      "content": "received a right of first refusal if the hermitage at Neunkirchen sold its rights in the property at Berolzheim."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans von Rosenberg",

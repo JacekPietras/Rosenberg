@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1614",
   "label": [
     "to review",
@@ -16,6 +15,14 @@
       "english": "Agreements between the Lords von Rosenberg and the Counts von Hatzfeldt with neighboring lordships, including concerning the jointly held village of Münster; folios 1–258, with an index.\n\nDate range: 1503, 1553–1640.\n\nContents: Included: (2) fols. 145–147, agreement between Graf Georg Friedrich von Hohenlohe, Zaisolph von Rosenberg, and Hans Ludwig Lochinger zu Archshofen concerning hunting rights in Münster (original), 1614"
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "made an agreement with Count Georg Friedrich of Hohenlohe and Hans Ludwig Lochinger concerning hunting rights at Münster."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Georg Friedrich von Hohenlohe",
@@ -25,9 +32,6 @@
     },
     {
       "place": "rosenberg-town"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1535",
   "label": "Uissigheim",
   "entries": [
@@ -10,12 +9,23 @@
       "english": "Division of the estate of Albrecht Christoph von Rosenberg.\n\nTerm: (1535–1613) 1632–1641 (1653).\n\nContents: sale of Gnötzheim Castle and estate."
     }
   ],
+  "facts": [
+    {
+      "subject": "the estate of Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "was divided in proceedings that included the sale of Schloss and Gut Gnötzheim; the catalogue gives a broad date range of 1535–1653."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht Christoph von Rosenberg"
     },
     {
       "place": "gnoetzheim"
+    },
+    {
+      "person": "Jutta Gnötzheim"
     }
   ]
 }

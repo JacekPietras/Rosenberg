@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1486-08-17",
   "label": [
     "to review",
@@ -24,14 +23,25 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Georg von Rosenberg"
-    },
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "mediated a settlement between Simon Fuchs von Cannenberg and Count Johann zu Wertheim; Simon renounced his feud and swore to the agreed terms"
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Hans von Wertheim",
       "personTitle": [
         "Graf von Wertheim"
+      ]
+    },
+    {
+      "person": "Hans zu Wertheim",
+      "personTitle": [
+        "Graf zu Wertheim"
       ]
     },
     {

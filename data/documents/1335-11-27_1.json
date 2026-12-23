@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1335-11-27",
   "label": "Uissigheim",
   "entries": [
@@ -20,6 +19,7 @@
       "content": "sealed Hermann von Liesberg’s confirmation of his appointment as Amtmann of the Archbishopric of Mainz."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aschaffenburg"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1393-01-20",
   "place": "Heidelberg",
   "label": "Uissigheim",
@@ -24,9 +23,10 @@
         "Vizedom zu Heidelberg"
       ],
       "type": "generic",
-      "content": "witnessed the sale by Ruprecht and his brothers to the Neustadt foundation of half their wine tithe at Winzingen and the aspen tithe at Gymeltingen."
+      "content": "witnessed the sale by the three Counts Palatine Ruprecht of half their wine tithe at Winzingen and the aspen tithe at Gymeltingen to the Neustadt foundation."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Nicolaus",

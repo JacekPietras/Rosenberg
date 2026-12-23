@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1532",
   "label": "Uissigheim",
   "entries": [
@@ -30,37 +29,28 @@
   ],
   "facts": [
     {
+      "person": "Lorenz von Rosenberg",
+      "personTitle": [
+        "zu Rosenberg"
+      ],
+      "type": "generic",
+      "content": "said he had stood surety for Count Michael of Wertheim and, to his knowledge, had not yet been released; he asked Barbara von Wertheim to release him."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
       "person": "Barbara von Wertheim",
       "personTitle": [
-        "Graf zu Wertheim"
-      ],
-      "type": "title"
+        "Graf von Wertheim"
+      ]
     },
     {
       "person": "Michael von Wertheim",
       "personTitle": [
-        "Graf zu Wertheim"
-      ],
-      "type": "title"
+        "Graf von Wertheim"
+      ]
     },
-    {
-      "person": "Lorenz von Rosenberg",
-      "personTitle": [
-        "zu Rosenberg"
-      ],
-      "type": "generic",
-      "content": "was surety for Michael von Wertheim and, to his knowledge, had not yet been released from the surety."
-    },
-    {
-      "person": "Lorenz von Rosenberg",
-      "personTitle": [
-        "zu Rosenberg"
-      ],
-      "type": "generic",
-      "content": "asked Barbara von Wertheim to release him from the surety."
-    }
-  ],
-  "mention": [
     {
       "place": "wertheim"
     }

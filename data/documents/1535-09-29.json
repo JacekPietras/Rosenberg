@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1535-09-29",
   "label": "Uissigheim",
   "entries": [
@@ -16,5 +15,6 @@
       "type": "generic",
       "content": "was commissioned by Jakob Sendelbacher von Urba to attack Danzig and Elbing."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

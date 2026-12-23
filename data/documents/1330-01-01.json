@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1330-01-01",
   "place": "Würzburg",
   "label": "Uissigheim",
@@ -13,19 +12,15 @@
   ],
   "facts": [
     {
-      "subject": "Comburg Monastery",
-      "type": "generic",
-      "content": "held feudal lordship over Nagelsberg Castle and the village of Künzelsau with their appurtenances."
-    },
-    {
       "person": "Eberhard von Rosenberg",
       "personTitle": [
         "Ritter"
       ],
       "type": "generic",
-      "content": "was ordered by Bishop Wolfram of Würzburg to restore Comburg Monastery to possession of Nagelsberg Castle and Künzelsau, and protect it there, if Kraft von Hohenlohe had violently expelled it."
+      "content": "was ordered by Bishop Wolfram of Würzburg to restore Comburg Monastery to possession of Nagelsberg Castle and Künzelsau, and protect it there if Kraft von Hohenlohe had violently expelled it."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Wolfram",

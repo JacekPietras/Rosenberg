@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1496",
   "label": "Uissigheim",
   "entries": [
@@ -52,9 +51,10 @@
     {
       "subject": "the von Rosenberg lords",
       "type": "generic",
-      "content": "were parties to contracts concerning the Schüpfer Grund during the period 1496 and 1562–1565."
+      "content": "were parties to contracts concerning the Schüpfer Grund in 1496 and 1562–1565"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

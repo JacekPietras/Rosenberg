@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1578-1662",
   "label": [
     "to review",
@@ -19,6 +18,7 @@
       "english": "The Schaumberg cent court at Maßbach and various disputes with Würzburg arising from it concerning individual cent-court cases, attendance at the cent court, the composition of the court, etc."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "massbach-st-bartholomaeus"

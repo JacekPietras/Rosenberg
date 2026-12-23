@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1610-08-28",
   "label": "Uissigheim",
   "entries": [
@@ -73,15 +72,39 @@
   "facts": [
     {
       "person": "Albrecht Christoph von Rosenberg",
-      "type": "generic",
-      "content": "bought Albrecht von Dienheim the Elder’s castle in Unterschüpf for 26,000 Gulden."
+      "type": "sibling",
+      "of": "Georg Siegmund von Rosenberg"
     },
     {
-      "person": "Georg Siegmund von Rosenberg",
+      "subject": "the brothers Albrecht Christoph and Georg Siegmund von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "unterschuepf",
+        "unterschuepf-wasserschloss"
+      ],
+      "estateType": "acquired",
+      "propertyType": "estate",
+      "tenure": "unknown",
+      "description": "They bought Albrecht von Dienheim the Elder’s castle and mill at Unterschüpf."
+    },
+    {
+      "subject": "the brothers Albrecht Christoph and Georg Siegmund von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "sachsenflur"
+      ],
+      "estateType": "acquired",
+      "propertyType": "land",
+      "tenure": "unknown",
+      "description": "They bought a morning’s measure of meadow at Sachsenflur."
+    },
+    {
+      "subject": "the brothers Albrecht Christoph and Georg Siegmund von Rosenberg",
       "type": "generic",
-      "content": "bought Albrecht von Dienheim the Elder’s castle in Unterschüpf for 26,000 Gulden."
+      "content": "also bought the village of Lengenrieden from Albrecht von Dienheim the Elder for 26,000 florins."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Dienheim",

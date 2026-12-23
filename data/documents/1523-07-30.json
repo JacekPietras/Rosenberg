@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1523-07-30",
   "label": "Uissigheim",
   "entries": [
@@ -25,14 +24,12 @@
   ],
   "facts": [
     {
-      "person": "Ludwig von der Pfalz",
-      "personTitle": [
-        "Kurfürst"
-      ],
+      "subject": "Boxberg Castle",
       "type": "generic",
-      "content": "paid 5,000 florins in cash for Boxberg Castle through his secretaries and servants Bernhard Freinsheimer and Ott Reiß, as acknowledged by Nördlingen’s mayor and council on behalf of the Swabian League."
+      "content": "was the subject of a 5,000-gulden payment by Elector Ludwig of the Palatinate to the Swabian League."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1223-12-08",
   "place": "Frankfurt",
   "label": "Uissigheim",
@@ -26,6 +25,7 @@
       "content": "witnessed Archbishop Siegfried II of Mainz's consent to Albert von Ingelstatt's exchange of properties with Bronnbach Abbey."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aschaffenburg"
@@ -41,6 +41,9 @@
     },
     {
       "person": "Herman Lesch"
+    },
+    {
+      "place": "hochhausen"
     },
     {
       "place": "hohenlohe"

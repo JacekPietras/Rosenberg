@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1370-10-09",
   "label": "Uissigheim",
   "transcribed": true,
@@ -26,29 +25,16 @@
   "facts": [
     {
       "person": "Engelhard von Rosenberg",
-      "personTitle": [
-        "Komtur zu Virnsberg"
-      ],
       "type": "generic",
-      "content": "answered through an advocate at the Landgericht the suit of Konrad Herrider and Heinrich Wilde over the goods of Mosparcz at Freschendorf, stating that others had already sued on these goods before his court at Virnsberg."
+      "content": "as commander of the house at Virnsberg, stated that the goods at Freschendorf belonged to him and his house and that his court had earlier judgments on the property."
     },
     {
       "person": "Engelhard von Rosenberg",
-      "personTitle": [
-        "Komtur zu Virnsberg"
-      ],
       "type": "generic",
-      "content": "was ordered by judgment to prove at the next Landgericht, with the sworn Schöffen of Virnsberg, the earlier claims on the goods of Mosparcz at Freschendorf."
-    },
-    {
-      "person": "Engelhard von Rosenberg",
-      "personTitle": [
-        "Komtur zu Virnsberg"
-      ],
-      "type": "generic",
-      "content": "brought the sworn Schöffen Friedrich Snayder and Kunz Karl before the Landgericht and obtained judgment that those who had sued at Virnsberg on the goods of Mosparcz at Freschendorf had precedence over the suit of Konrad Herrider and Heinrich Wilde."
+      "content": "was ordered to prove at the next Landgericht, with the sworn Schöffen of Virnsberg, the earlier claims on Mosparcz’s goods at Freschendorf; after they testified, the court awarded the claimants precedence."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "nuremberg"

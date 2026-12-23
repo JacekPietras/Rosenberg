@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1517-07-10",
   "label": "Uissigheim",
   "entries": [
@@ -28,20 +27,6 @@
   ],
   "facts": [
     {
-      "person": "Casimir von Brandenburg",
-      "personTitle": [
-        "Marggraf"
-      ],
-      "type": "title"
-    },
-    {
-      "person": "Georg von Brandenburg",
-      "personTitle": [
-        "Marggraf"
-      ],
-      "type": "title"
-    },
-    {
       "person": "Georg von Rosenberg",
       "type": "generic",
       "content": "served as a councilor to Margraves Kasimir and Georg of Brandenburg."
@@ -52,6 +37,7 @@
       "content": "received from Margraves Kasimir and Georg of Brandenburg a letter of protection for Boxberg, Schweigern, and the Seehof near Boxberg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"
@@ -60,7 +46,13 @@
       "person": "Casimir of Brandenburg"
     },
     {
+      "person": "Casimir von Brandenburg"
+    },
+    {
       "person": "Georg of Brandenburg"
+    },
+    {
+      "person": "Georg von Brandenburg"
     },
     {
       "place": "schweigern"

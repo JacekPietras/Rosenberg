@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1550-02-17",
   "label": "Uissigheim",
   "entries": [
@@ -14,15 +13,19 @@
     {
       "person": "Zaisolph von Rosenberg",
       "personTitle": [
-        "zu Haltenbergstetten"
+        "zu Niederstetten"
       ],
       "type": "generic",
-      "content": "permitted Hans Nörrer, Thomas Grener, and Kilian Grener to stand surety for Martin Grener in the matter of Kunz Korber’s murder."
+      "content": "permitted three men to stand surety for Martin Grener of Vorbachzimmern in a murder matter."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rothenburg"
+    },
+    {
+      "place": "vorbachzimmern"
     }
   ]
 }

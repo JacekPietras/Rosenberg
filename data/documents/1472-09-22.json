@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1472-09-22",
   "label": "Uissigheim",
   "entries": [
@@ -13,11 +12,17 @@
   "facts": [
     {
       "person": "Erasmus von Rosenberg",
+      "type": "death",
+      "diedBefore": "1472-09-22"
+    },
+    {
+      "person": "Erasmus von Rosenberg",
       "personDeceased": true,
       "type": "generic",
-      "content": "was owed a debt of 150 florins."
+      "content": "was owed a debt of 150 florins secured by the tithe at Bruchsal, which the heirs of the debtors agreed to bear jointly"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Heinrich von Helmstatt"

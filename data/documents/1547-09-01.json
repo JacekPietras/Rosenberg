@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1547-09-01",
   "label": "Uissigheim",
   "entries": [
@@ -25,6 +24,14 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Martin von Uissigheim",
+      "type": "death",
+      "diedBefore": "1547-09-02"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Melchior Zobel",
@@ -37,9 +44,6 @@
       "personTitle": [
         "Domherr zu Würzburg"
       ]
-    },
-    {
-      "person": "Martin von Uissigheim"
     },
     {
       "place": "wurzburg"

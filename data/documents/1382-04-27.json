@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1382-04-27",
   "label": "Uissigheim",
   "entries": [
@@ -24,6 +23,7 @@
       ]
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aschaffenburg"

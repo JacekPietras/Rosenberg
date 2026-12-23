@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1349-09-02",
   "place": "ehrenfels",
   "label": "Uissigheim",
@@ -24,33 +23,10 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "served as a guardian of the Archbishopric of Mainz alongside Kuno II von Falkenstein, Hans von Randeck, and Hans von Bellersheim."
-    },
-    {
-      "person": "Eberhard von Rosenberg",
-      "personTitle": [
-        "Ritter"
-      ],
-      "type": "generic",
-      "content": "was named in the letters governing return of the Mainz archbishopric, together with Hans von Randeck and Hans von Bellersheim."
-    },
-    {
-      "person": "Eberhard von Rosenberg",
-      "personTitle": [
-        "Ritter"
-      ],
-      "type": "generic",
-      "content": "participated in the accounting process for Kuno II von Falkenstein's guardianship period."
-    },
-    {
-      "person": "Eberhard von Rosenberg",
-      "personTitle": [
-        "Ritter"
-      ],
-      "type": "generic",
-      "content": "had issued letters with Kuno von Falkenstein and the other Mainz guardians concerning the return of the archdiocese to Archbishop Heinrich."
+      "content": "served as a guardian of the Archbishopric of Mainz and was named among the issuers of letters governing its return to Archbishop Heinrich after Kuno von Falkenstein’s debt was paid and the agreed term ended."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aschaffenburg"

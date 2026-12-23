@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1568",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Hunting matters of the lords von Rosenberg and the counts von Hatzfeldt.\n\nTerm: 1532, 1551–1569, 1586–1597, 1619–1662.\n\nContents: 3. likewise over small-game hunting in the Münster district, 1568"
     }
   ],
+  "facts": [
+    {
+      "subject": "the Lords von Rosenberg",
+      "type": "generic",
+      "content": "were involved in a dispute over small-game hunting in the Münster district."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

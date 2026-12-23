@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1795-1795",
   "label": "Uissigheim",
   "research": "The archival abstract inventories the succession of the Dottenheim hereditary fiefs in the Schüpfergrund, expressly listing von Rosenberg among their holders. Helmut Neumaier documents Albrecht von Rosenberg’s acquisition of the former Dottenheim share after its conversion to hereditary fief, making him lord of the Schüpfergrund (https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/13009/file/BLB_Neumaier_Bauland.pdf#page=25). This specific fief succession, rather than region alone, identifies the Uissigheim family.",
@@ -14,6 +13,14 @@
       "english": "Inventory of the Dottenheim hereditary fiefs in the Schüpfergrund from 1483 onward, and the names of their holders: von Hoheneck, von Rosenberg, von Seyfried, von Gemmingen, von Sternfeld, von Rüdt, von Adler, and the princes von Hohenlohe. (8 leaves.)"
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "was listed among the holders of the Dottenheim hereditary fiefs in the Schüpfergrund."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "dottenheim"

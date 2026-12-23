@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1529-07-21",
   "label": "Uissigheim",
   "entries": [
@@ -10,13 +9,18 @@
       "english": "Grand Master Walter von Cronberg to Georg von Rosenberg zu Schweigern: approval of the count-and-knights’ assembly of the six Franconian knightly cantons announced for Mergentheim on 10 August 1529, with assurance of safe conduct, 21 July 1529\n\nDate range: 1526–1543"
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Georg von Rosenberg",
       "personTitle": [
         "zu Schweigern"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "received approval for the six-canton Franconian knight meeting scheduled at Mergentheim on 10 August 1529, with safe conduct."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Walter von Cronberg"
     }

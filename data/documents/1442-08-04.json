@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1442-08-04",
   "place": "Frankfurt",
   "label": "Uissigheim",
@@ -17,6 +16,31 @@
       "english": "King Friedrich III enfeoffs the knight Konrad von Rosenberg and his wife Margarethe, at their request, with Gnetzheym Castle as an hereditary imperial fief, previously free property, which Rosenberg has surrendered to the King. In succession through the male and female lines, the male line takes precedence."
     }
   ],
+  "facts": [
+    {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "spouse",
+      "of": "Margaretha von Seinsheim"
+    },
+    {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "gnoetzheim-castle"
+      ],
+      "estateType": "kept",
+      "propertyType": "castle",
+      "tenure": "fief",
+      "description": "Surrendered Gnötzheim Castle, previously held as free hereditary property, to King Frederick III and received it back with his wife Margaretha as an inheritable imperial fief. The fief was to pass first to their sons and male heirs, then their daughters, and if their line failed, to Konrad’s nearest heirs."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "gnoetzheim"
@@ -26,15 +50,6 @@
       "personTitle": [
         "König"
       ]
-    },
-    {
-      "person": "Konrad von Rosenberg",
-      "personTitle": [
-        "Ritter"
-      ]
-    },
-    {
-      "person": "Margaretha von Seinsheim"
     },
     {
       "place": "rosenberg-town"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1606-1608",
   "label": "Uissigheim",
   "entries": [
@@ -13,14 +12,27 @@
       "english": "Additional plaintiff/applicant/intervener: Eberhard von Eltershofen of Ipsheim, Brandenburg margravial councilor and Amtmann zu Hoheneck, and his wife Anna Margaretha von Seckendorf. Powers of attorney were also issued by Georg Siegmund von Rosenberg zu Haltenbergstetten, Martin Konrad von Eyb of Dörzbach, and Joachim Christoph von Seckendorf of Ullstadt as guardians of Hans Christoph von Seckendorf, son of Gotfried von Seckendorf of Obern- and Unternzenn; and by Albrecht Christoph von Rosenberg zu Rosenberg zu Waldmannshofen and Georg Friedrich von Seckendorf zu Langenfeld as guardians of Georg Albrecht and Philipp Ludwig von Seckendorf, sons of Hans Georg von Seckendorf of Sugenheim.\nPlaintiffs’ attorneys: Dr. Konrad Fabri (1605); Lic. Leo Greck (1605).\nSubject of dispute (contemporary): confirmation of a renunciation.\nSubject of dispute (modern): Confirmation of Anna Margaretha von Eltershofen’s renunciation, agreed at her marriage in 1588 and documented in 1593, of all claims to her father Hans Ludwig von Seckendorf’s inheritance in favor of her brothers Hans Georg and Gotfried von Seckendorf.\nStages: Imperial Chamber Court, 1606–1608.\nContains: Marriage contract of Eberhard von Eltershofen and Anna Margaretha von Seckendorf (1588) and her renunciation (1593), items 4 and 5.\n\nProcess register: proceedings began in 1606."
     }
   ],
-  "mention": [
+  "facts": [
+    {
+      "person": "Georg Siegmund von Rosenberg",
+      "personTitle": [
+        "zu Haltenbergstetten"
+      ],
+      "type": "generic",
+      "content": "issued a power of attorney as guardian for Hans Christoph von Seckendorff in the inheritance renunciation case."
+    },
     {
       "person": "Albrecht Christoph von Rosenberg",
       "personTitle": [
         "zu Rosenberg",
         "zu Waldmannshofen"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "issued a power of attorney as guardian for Georg Albrecht and Philipp Ludwig von Seckendorff in the inheritance renunciation case."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Anna Margaretha von Seckendorf"
     },
@@ -32,12 +44,6 @@
     },
     {
       "person": "Georg Friedrich von Seckendorf"
-    },
-    {
-      "person": "Georg Siegmund von Rosenberg",
-      "personTitle": [
-        "zu Haltenbergstetten"
-      ]
     },
     {
       "person": "Gotfried von Seckendorf"

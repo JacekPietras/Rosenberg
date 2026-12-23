@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1486-08-26",
   "place": "−",
   "label": "Uissigheim",
@@ -11,6 +10,14 @@
       "english": "King Friedrich intercedes with Bishop Rudolf II of Würzburg on behalf of a payment of 1,000 Rhenish florins from Anselm von Rosenberg’s estate to his daughter Kunigunde Besserer."
     }
   ],
+  "facts": [
+    {
+      "person": "Kunigunde Besserer",
+      "type": "generic",
+      "content": "King Friedrich asked Bishop Rudolf of Würzburg to pay her 1,000 gulden from her father Anselm von Rosenberg’s estate."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Anselm von Rosenberg"

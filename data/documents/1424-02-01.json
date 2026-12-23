@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1424-02-01",
   "label": "Uissigheim",
   "entries": [
@@ -21,10 +20,39 @@
       "personTitle": [
         "zu Bartenstein"
       ],
+      "type": "estate",
+      "placeIds": [
+        "giebelstadt"
+      ],
+      "estateType": "acquired",
+      "propertyType": "castle",
+      "tenure": "fief",
+      "description": "Bought half of the castle of Giebelstadt from Fritz Zobel von Giebelstadt and his wife Christine for 3,500 florins."
+    },
+    {
+      "person": "Kunz von Rosenberg",
+      "personTitle": [
+        "zu Bartenstein"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "giebelstadt"
+      ],
+      "estateType": "acquired",
+      "propertyType": "house",
+      "tenure": "fief",
+      "description": "Bought half of the dwelling at Giebelstadt, with its appurtenances, from Fritz Zobel von Giebelstadt and his wife Christine for 3,500 florins."
+    },
+    {
+      "person": "Kunz von Rosenberg",
+      "personTitle": [
+        "zu Bartenstein"
+      ],
       "type": "generic",
-      "content": "bought half of Giebelstadt Castle and residence, related holdings, and half of Herchsheim from Fritz Zobel von Giebelstadt and his wife Christine for 3,500 florins."
+      "content": "also bought a half share of Herchsheim from Fritz Zobel von Giebelstadt and his wife Christine for 3,500 florins."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "brandenburg"

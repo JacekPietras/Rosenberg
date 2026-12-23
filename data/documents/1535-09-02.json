@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1535-09-02",
   "label": "Uissigheim",
   "entries": [
@@ -43,16 +42,12 @@
   ],
   "facts": [
     {
-      "person": "Lorenz von Rosenberg",
-      "type": "generic",
-      "content": "mediated the agreement between Heinrich von Pappenheim and Christoph von Rosenberg concerning disputed properties at Hirschlanden."
-    },
-    {
       "person": "Christoph von Rosenberg",
       "type": "generic",
-      "content": "entered into an agreement with Heinrich von Pappenheim concerning disputed properties at Hirschlanden, mediated by Lorenz von Rosenberg and Hans von Riedern."
+      "content": "entered into an agreement with Heinrich von Pappenheim concerning disputed properties at Hirschlanden; Lorenz von Rosenberg and Hans von Riedern mediated."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans von Riedern"
@@ -62,6 +57,9 @@
     },
     {
       "place": "hirschlanden"
+    },
+    {
+      "person": "Lorenz von Rosenberg"
     }
   ]
 }

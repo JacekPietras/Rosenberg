@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1342-10-27",
   "place": "Würzburg",
   "label": "Uissigheim",
@@ -19,15 +18,32 @@
     },
     {
       "person": "Kunigunde von Lißberg",
-      "type": "generic",
-      "content": "transferred her paternal inheritance, including the fortresses Lißberg and Brachtauwe, to her sons."
+      "type": "parent",
+      "of": "Engelhard"
+    },
+    {
+      "person": "Kunigunde von Lißberg",
+      "type": "parent",
+      "of": "Hans"
+    },
+    {
+      "person": "Kunigunde von Lißberg",
+      "type": "parent",
+      "of": "Herman"
+    },
+    {
+      "person": "Kunigunde von Lißberg",
+      "type": "kin",
+      "of": "Herman von Lißberg",
+      "term": "Bruder"
     },
     {
       "person": "Kunigunde von Lißberg",
       "type": "generic",
-      "content": "had a brother Hermann."
+      "content": "transferred her paternal inheritance, including the fortresses of Lißberg and Bracht with their appurtenances, to her sons Engelhard, Hans, and Hermann for their use and benefit."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Herman von Hirschhorn"

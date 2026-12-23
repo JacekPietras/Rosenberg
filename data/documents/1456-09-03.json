@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1456-09-03",
   "label": "Uissigheim",
   "research": "The archival abstract records a homestead sale to Paul von Uissigheim, Nuremberg hospital master. The Uissigheim name invites comparison with the medieval ancestry of the Uissigheim house, but the abstract does not establish Paul’s parentage or kinship to a Rosenberg. The absence of a named Rosenberg is not proof of no family connection; unresolved.",
@@ -11,12 +10,17 @@
       "english": "Sale of a homestead at Eckersmühlen to Pauls von Uissigheim, Spitalmeister zu Nürnberg, by the guardians of the children of the late Merkel Wild of Eckersmühlen, 3 September 1456 [abstract]."
     }
   ],
+  "facts": [
+    {
+      "person": "Pauls von Uissigheim",
+      "type": "generic",
+      "content": "acquired a farmstead at Eckersmühlen from the guardians of the children of the late Merkel Wild."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "nuremberg"
-    },
-    {
-      "person": "Pauls von Uissigheim"
     }
   ]
 }

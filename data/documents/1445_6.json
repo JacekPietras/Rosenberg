@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1445",
   "label": "Uissigheim",
   "entries": [
@@ -16,10 +15,15 @@
       "english": "Konrad von Weinsberg, Kraft von Hohenlohe, Konrad Schenk von Limpurg, and Anselm von Rosenberg acknowledge that they became sureties for William, Count of Castell, for his debt to Bernhold and Eberhard von Auerbach and Wilhelm von Dottenheim (copy).\n\nTerm: 1445\n\nExtent: 1 letter"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Anselm von Rosenberg"
-    },
+      "person": "Anselm von Rosenberg",
+      "type": "generic",
+      "content": "served as a surety with Konrad von Weinsberg, Kraft von Hohenlohe and Konrad Schenk von Limpurg for Wilhelm, Graf von Castell’s debt to Bernhold and Eberhard von Auerbach and Wilhelm von Tottenheim."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Eberhard von Auerbach"
     },

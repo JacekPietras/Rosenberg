@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1568-1570",
   "label": "Uissigheim",
   "entries": [
@@ -13,17 +12,22 @@
       "english": "Correspondence on the same matter between Zaisolph von Rosenberg zu Haldenbergstetten and Hans von Sternberg zu Schenkenau."
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "personTitle": [
+        "zu Haltenbergstetten"
+      ],
+      "type": "generic",
+      "content": "corresponded with Hans von Sternberg zu Schenkenau on the same matter."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans von Sternberg",
       "personTitle": [
         "zu Schenkenau"
-      ]
-    },
-    {
-      "person": "Zaisolph von Rosenberg",
-      "personTitle": [
-        "zu Haltenbergstetten"
       ]
     }
   ]

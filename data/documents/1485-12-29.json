@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1485-12-29",
   "label": "Uissigheim",
   "entries": [
@@ -19,18 +18,17 @@
       "personTitle": [
         "Ritter"
       ],
-      "type": "generic",
-      "content": "acknowledged receiving half of Schloss, village and court of Waldmannshofen as a fief from Margrave Albrecht of Brandenburg."
-    },
-    {
-      "person": "Erasmus von Rosenberg",
-      "personTitle": [
-        "Ritter"
+      "type": "estate",
+      "placeIds": [
+        "waldmannshofen"
       ],
-      "type": "generic",
-      "content": "sealed his fief acknowledgment for Waldmannshofen."
+      "estateType": "acquired",
+      "propertyType": "estate",
+      "tenure": "fief",
+      "description": "Received half of the castle, village and court of Waldmannshofen with all appurtenances as a fief from Margrave Albrecht of Brandenburg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht",

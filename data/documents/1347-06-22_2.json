@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1347-06-22",
   "place": "Mainz",
   "label": "Uissigheim",
@@ -18,9 +17,10 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "with the other guardians of Mainz increased the pledge on Burg Gleichenstein held by Bertold von Worbis and Johann von Wintzingerode."
+      "content": "with the other guardians of Mainz increased by 400 marks the pledge on Burg Gleichenstein held by Bertold von Worbis and Johann von Wintzingerode; 100 marks were designated for building work and redemption remained possible for 1,600 marks."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans von Bellersheim"

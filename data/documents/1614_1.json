@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1614",
   "label": "Uissigheim",
   "research": "The petitions explicitly identify Georg Sigmund von Rosenberg zu Haltenbergstetten in a tithe dispute at Vorbachzimmern. 1582_2.json names Georg Siegmund at the same seat jointly with his kin in fiefs connected to Waldmannshofen, establishing the Uissigheim house.",
@@ -11,12 +10,20 @@
       "english": "Petitions by Georg Siegmund von Rosenberg zu Haltenbergstetten for discussion of the disputes over tithes at Vorbachzimmern.\n\nDates: 1614–1617\n\nExtent: 3 documents."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Georg Siegmund von Rosenberg",
       "personTitle": [
         "zu Haltenbergstetten"
-      ]
+      ],
+      "type": "generic",
+      "content": "sought clarification of the tithe disputes at Vorbachzimmern."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "vorbachzimmern"
     }
   ]
 }

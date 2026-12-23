@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1456-04-27",
   "label": "Uissigheim",
   "entries": [
@@ -17,6 +16,7 @@
       "content": "accused Lutz Schott the Younger of stealing fish and wood from his father, Konrad von Rosenberg; Palatine Count Friedrich settled the dispute."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Konrad von Rosenberg",

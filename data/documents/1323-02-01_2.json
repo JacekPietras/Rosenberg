@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1323-02-01",
   "label": "Uissigheim",
   "entries": [
@@ -55,7 +54,7 @@
   ],
   "facts": [
     {
-      "person": "vogt_zu_Durn",
+      "person": "Eberhard von Rosenberg",
       "personTitle": [
         "Ritter",
         "Vogt"
@@ -64,6 +63,7 @@
       "content": "certified that Heinrich Wernheri, his wife Hadewig, their daughters, and son-in-law sold an annual rent from vineyards and fields at (Tauber-)Bischofsheim to the dean and chapter of Aschaffenburg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aschaffenburg"

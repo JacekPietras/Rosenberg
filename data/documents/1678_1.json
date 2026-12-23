@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1678",
   "label": "Uissigheim",
   "entries": [
@@ -33,6 +32,7 @@
       "content": "claimed ownership of a quarter of Rosenberg Castle."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

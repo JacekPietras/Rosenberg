@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1608",
   "label": "Uissigheim",
   "entries": [
@@ -17,6 +16,7 @@
       "content": "disputed ownership of the fief village of Bofsheim."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boffsheim"

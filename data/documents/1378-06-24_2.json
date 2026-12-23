@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1378-06-24",
   "label": "Uissigheim",
   "entries": [
@@ -28,9 +27,10 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "was surety for Adolf of Mainz’s debt to Albrecht von Neuenstein secured on the Bede of Dürn."
+      "content": "was a surety for Archbishop Adolf of Mainz’s debt to Albrecht von Neuenstein, secured on the annual Bede of Walldürn."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "adelsheim"
@@ -43,6 +43,12 @@
       "personTitle": [
         "der Ältere",
         "zu Bödigheim"
+      ]
+    },
+    {
+      "person": "Erzbischof Adolf",
+      "personTitle": [
+        "Erzbischof zu Mainz"
       ]
     },
     {

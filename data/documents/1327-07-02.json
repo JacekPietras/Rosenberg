@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1327-07-02",
   "label": "Uissigheim",
   "entries": [
@@ -10,13 +9,18 @@
       "english": "Archbishop Mathias owes the Würzburg Jews Gottlieb Gumprecht von Krautheim, Abraham von Weimar, Frau Schön and her son Jakob von Bingen 600 pounds of Heller, which he intends to pay them on 29 July (the feast of Peter and Paul). If he pays them 400 pounds during the current year, together with whatever accrues on that amount from the day the charter was issued, the debt is settled. He appoints as sureties Hans von Riedern, Ritter; Reinhard von Hartheim, Ritter; Arnold von Uissigheim, Ritter; and Wiprecht Rüdt, Ritter; Rüdiger Pfal and Eberhard von Rannenberg, Edelknechte; Gernot Irremut, Schultheiß zu Wertheim; Johann Brunlin, citizen of Würzburg; Gebhard, Schultheiß zu Miltenberg; Fritz von Ergersheim, citizen there; Winther, Schultheiß zu Tauberbischofsheim; and Wignant, citizen there. At the Jews’ request, each surety must send a horse to their stable. After 29 June 1328, if the principal has not been repaid, it increases by 2 Heller per pound each week. The archbishop will not take them to court over these Heller. As long as the Jews hold the charter, the archbishop remains their debtor and is obliged to release the sureties."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Arnold von Uissigheim",
       "personTitle": [
         "Ritter"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "served as a surety for Archbishop Matthias’s debt to the Würzburg Jews Gottlieb Gumprecht, Abraham von Weimar, Schön, and her son Jakob von Bingen."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "bischofsheim"
     },

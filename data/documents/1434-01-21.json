@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1434-01-21",
   "label": [
     "to review",
@@ -44,27 +43,19 @@
     {
       "person": "Anna von Rosenberg",
       "type": "generic",
-      "content": "sold, together with her husband Hans von Rechenberg, their allodial wood between Ossental and Brehmen to Michael, Graf zu Wertheim."
-    },
-    {
-      "person": "Hans von Rechenberg",
-      "type": "generic",
-      "content": "sold, together with his wife Anna von Rosenberg, their allodial wood between Ossental and Brehmen to Michael, Graf zu Wertheim."
-    },
-    {
-      "person": "Anna von Rosenberg",
-      "type": "generic",
-      "content": "sealed the deed of sale for the wood between Ossental and Brehmen with her own seal."
-    },
-    {
-      "person": "Hans von Rechenberg",
-      "type": "generic",
-      "content": "sealed the deed of sale for the wood between Ossental and Brehmen with his own seal."
+      "content": "sold, jointly with her husband Hans von Rechenberg, their allodial wood between Ossental and Brehmen to Count Michel von Wertheim for 25 gulden; both sellers sealed the charter."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "brehmen"
+    },
+    {
+      "person": "Michael von Wertheim",
+      "personTitle": [
+        "Graf von Wertheim"
+      ]
     },
     {
       "person": "Michael zu Wertheim",

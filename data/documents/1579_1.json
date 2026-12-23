@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1579",
   "label": [
     "to review",
@@ -16,9 +15,26 @@
       "english": "Disputes between the subjects at Vorbachzimmern and the Lords von Rosenberg concerning sheep-driving rights in the Vorbachzimmern district.\n\nTerm: 1579, 1590\n\nExtent: 3 documents"
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "was involved in disputes with its subjects at Vorbachzimmern over sheep grazing."
+    },
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "was involved in disputes with its subjects at Vorbachzimmern over sheep grazing.",
+      "date": "1590"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"
+    },
+    {
+      "place": "vorbachzimmern"
     }
   ]
 }

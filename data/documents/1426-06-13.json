@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1426-06-13",
   "label": "Uissigheim",
   "entries": [
@@ -24,6 +23,17 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "zu Bartenstein"
+      ],
+      "type": "generic",
+      "content": "answered the fehde letter sent by Nuremberg, jointly with Thomas von Rosenberg and others, and offered to appear at a hearing before the king or other named authorities."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Friedrich",
@@ -39,12 +49,6 @@
     },
     {
       "person": "Karl von Thüngen"
-    },
-    {
-      "person": "Konrad von Rosenberg",
-      "personTitle": [
-        "zu Bartenstein"
-      ]
     },
     {
       "place": "mainz"

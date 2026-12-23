@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1535-09-17",
   "label": "Uissigheim",
   "entries": [
@@ -10,12 +9,17 @@
       "english": "Counter-deed by Georg von Rosenberg to Gabriel von Stetten concerning certain revenues from his fief at Künzelsau, for 100 Rhenish gulden, dated 17 September 1535 (copy, paper)."
     }
   ],
+  "facts": [
+    {
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "issued a feudal acknowledgment to Gabriel von Stetten concerning 100 Rhenish gulden in revenues from his fief at Künzelsau."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Gabriel von Stetten"
-    },
-    {
-      "person": "Georg von Rosenberg"
     }
   ]
 }

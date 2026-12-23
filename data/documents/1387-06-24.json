@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1387-06-24",
   "label": [
     "Uissigheim",
@@ -33,18 +32,6 @@
       ]
     }
   ],
-  "facts": [
-    {
-      "person": "Ruprecht",
-      "personTitle": [
-        "Herzog zu Bayern",
-        "Pfalzgraf bei Rhein",
-        "der Jüngste"
-      ],
-      "type": "generic",
-      "content": "agreed with Graf Hans von Wertheim that the common people they both have in the Amt Lauda are to remain unburdened by Ruprecht and his people until Ruprecht revokes it."
-    }
-  ],
   "guesses": [
     {
       "person": "Ruprecht",
@@ -57,13 +44,8 @@
       "content": "agreed with Graf Hans von Wertheim that the common people they both have in the Amt Lauda are exempt from the death duty until Ruprecht revokes it."
     }
   ],
+  "need_fact_review": false,
   "mention": [
-    {
-      "person": "Hans von Wertheim",
-      "personTitle": [
-        "Graf von Wertheim"
-      ]
-    },
     {
       "person": "Hans zu Wertheim",
       "personTitle": [

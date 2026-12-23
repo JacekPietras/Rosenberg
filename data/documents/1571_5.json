@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1571",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "The requisition by the von Rosenberg lord at Haltenbergstetten of certain subjects of the Schrozberg district, who were his serfs, to demand payment of their serf dues. Dates: 1571."
     }
   ],
+  "facts": [
+    {
+      "subject": "the lord von Rosenberg at Niederstetten",
+      "type": "generic",
+      "content": "requested that Schrozberg officials make his serf subjects pay their serf dues."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "niederstetten"

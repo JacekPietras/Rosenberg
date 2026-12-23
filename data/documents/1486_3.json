@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1486",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Destruction of Edelfingen during the [second] Rosenberg feud, 1486."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "the village of Edelfingen was destroyed in 1486 during the Second Rosenberg Feud"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "edelfingen"

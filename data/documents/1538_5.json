@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1538",
   "label": "Uissigheim",
   "entries": [
@@ -50,6 +49,7 @@
       "date": "1538-12"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Georg",

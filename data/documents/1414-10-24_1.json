@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1414-10-24",
   "place": "Nürnberg",
   "label": "Uissigheim",
@@ -29,24 +28,9 @@
       ],
       "type": "generic",
       "content": "decided with the Schöpfen of Nürnberg a dispute between Albrecht, Meister and pastor of St. Sebolt, and Anna, widow of Eberhard Quetrer, ruling that new houses at the Weinmarkt could not be higher than those previously demolished."
-    },
-    {
-      "person": "Eberhard Quetrer",
-      "personDeceased": true,
-      "type": "spouse",
-      "of": "Anna"
-    },
-    {
-      "person": "Weygel Graser",
-      "type": "generic",
-      "content": "witnessed the decision by Hans von Rosenberg and the Schöpfen of Nürnberg concerning houses at the Weinmarkt."
-    },
-    {
-      "person": "Pauls Vorchtell",
-      "type": "generic",
-      "content": "witnessed the decision by Hans von Rosenberg and the Schöpfen of Nürnberg concerning houses at the Weinmarkt."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "nuremberg"

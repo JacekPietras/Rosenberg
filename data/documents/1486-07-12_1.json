@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1486-07-12",
   "place": "Achen",
   "label": "Uissigheim",
@@ -11,6 +10,14 @@
       "english": "He declares, concerning the death that Anselm von Rosenberg inflicted upon himself at Grasselszheim Castle, whereby his property and goods, since this suicide occurred within the Empire, lapsed to the Empire, but which the late Gottfried, Bishop zu Würzburg, took possession of and which he and his successors have held until now, and because the emperor therefore ordered Bishop Rudolph zu Würzburg under penalties to hand over or restore such property and goods, that, after that bishop reached an amicable settlement with the emperor and gave full satisfaction, he releases and discharges, for himself and his successors in the Empire, the said Bishop Rudolph, his successors, the see, and the chapter from the aforementioned property and goods, and also from all claims and demands together with all penalties, punishments, and fines; and he declares that this agreement shall not prejudice the said bishop, his successors, or the see in their right and custom of taking possession of and receiving the property and goods left by a suicide."
     }
   ],
+  "facts": [
+    {
+      "subject": "the estate of Anselm von Rosenberg",
+      "type": "generic",
+      "content": "was the subject of an agreement between the Emperor and Bishop Rudolf of Würzburg: the bishop and his successors were released from claims and penalties concerning Anselm’s confiscated goods, and the agreement preserved the bishopric’s customary right to take the goods of people who died by suicide"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Anselm von Rosenberg"

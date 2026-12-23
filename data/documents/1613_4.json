@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1613",
   "label": "Uissigheim",
   "entries": [
@@ -10,12 +9,15 @@
       "english": "Claim by Albrecht Christoph von Rosenberg zu Waldmannshofen for a hand-labor levy on a meadow bought from Jakob Köler of Gnodstadt.\n\nDates: 1613\n\nExtent: 1 file."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Albrecht Christoph von Rosenberg",
       "personTitle": [
         "zu Waldmannshofen"
-      ]
+      ],
+      "type": "generic",
+      "content": "claimed a hand-money levy on a meadow bought by Jakob Köler of Gnodstadt."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

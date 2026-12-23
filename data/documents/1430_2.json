@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1430",
   "label": "Uissigheim",
   "entries": [
@@ -10,10 +9,21 @@
       "english": "Counterdeed of Reinhard von Uissigheim concerning a fief in Niederschüpf (vineyards on Mühlenberg)\n\nDate range: 1430\n\nExtent: 1 document"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Reinhard von Uissigheim"
-    },
+      "person": "Reinhard von Uissigheim",
+      "type": "estate",
+      "estateType": "kept",
+      "propertyType": "land",
+      "tenure": "fief",
+      "placeIds": [
+        "unterschuepf"
+      ],
+      "description": "Held a fief consisting of vineyards at Mühlenberg in Niederschüpf."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "unterschuepf"
     }

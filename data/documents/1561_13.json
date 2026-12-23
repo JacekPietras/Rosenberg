@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1561-1562",
   "label": "Uissigheim",
   "entries": [
@@ -13,10 +12,15 @@
       "english": "Dispute between Albrecht von Rosenberg and the Electorate of Mainz’s subjects at Tauberkönigshofen over fishing rights in the Umpfer and the hunting right claimed in the Melberg."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
-    },
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "was involved in a dispute with Kurmainz subjects at Tauberkönigshofen over fishing rights in the Umpfer and claimed hunting rights at Melberg."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "mainz"
     }

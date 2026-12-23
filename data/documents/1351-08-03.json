@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1351-08-03",
   "place": "Bamberg",
   "label": "Uissigheim",
@@ -15,30 +14,16 @@
   ],
   "facts": [
     {
-      "person": "Friedrich",
-      "personTitle": [
-        "Bischof zu Bamberg"
-      ],
-      "type": "generic",
-      "content": "absolved the clergy of the diocese of Würzburg from the penalties of the papal processes concerning supporters of Emperor Ludwig and the dispute over the see of Würzburg, as papal commissary."
-    },
-    {
       "person": "Hans von Rosenberg",
       "type": "generic",
-      "content": "was named among the canons of the cathedral church of Würzburg absolved of the penalties of the papal processes."
-    },
-    {
-      "person": "Albrecht von Hohenlohe",
-      "type": "generic",
-      "content": "was provided as bishop of Würzburg by the pope, in the dispute with Albert von Hohenberg."
-    },
-    {
-      "person": "Albrecht von Hohenberg",
-      "type": "generic",
-      "content": "was the former bishop of Würzburg, later translated to Freising, whose processes against supporters of Albert von Hohenloch were lifted."
+      "content": "was named among the canons of Würzburg Cathedral absolved of the penalties of papal processes by Friedrich, Bishop of Bamberg and papal commissary."
     }
   ],
+  "need_fact_review": false,
   "mention": [
+    {
+      "person": "Albrecht von Hohenlohe"
+    },
     {
       "place": "amberg"
     },

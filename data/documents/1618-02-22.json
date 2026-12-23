@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1618-02-22",
   "label": "Uissigheim",
   "entries": [
@@ -10,10 +9,15 @@
       "english": "(1) A rent-charge bond by Albrecht Christoph von Rosenberg, captain of the knightly canton, and Georg Friedrich von Seckendorf zu Langenfeld, as guardians of Georg Albrecht and Philipp Ludwig von Seckendorf zu Sugenheim, in favor of the Odenwald canton for 3,000 gulden, 22 February 1618 (two paper copies).\n\nDate range: February 1618, 1620, 1641\n\nExtent: 1 bundle"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
-    },
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "as a guardian, issued a 3,000-florin rent-charge bond with Georg Friedrich von Seckendorf for their wards Georg Albrecht and Philipp Ludwig von Seckendorf."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Georg Albrecht von Seckendorf",
       "personTitle": [

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1486-07-06",
   "label": "Uissigheim",
   "entries": [
@@ -34,6 +33,7 @@
       "content": "was party to a dispute with the children of the deceased Otto Küchenmeister concerning marriage property, a morning gift and dowry, settled by Abbot Johann zu Fulda."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans",

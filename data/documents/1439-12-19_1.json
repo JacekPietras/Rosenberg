@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1439-12-19",
   "label": "Uissigheim",
   "entries": [
@@ -24,15 +23,31 @@
       "english": "The knights Thomas and Anselm von Rosenberg and their wives Els Wolfskelin and Elisabeth von Seinsheim sell their two shares of the wine tithe at the Old Hills there to the collegiate foundation at Möckmühl for 560 florins.\n\nDate: 19 December 1439.\n\nNotes: Regest of a charter; not a copy."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Anselm von Rosenberg"
+      "person": "Thomas von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "spouse",
+      "of": "Elisabeth Wolfskelin"
     },
     {
-      "person": "Elisabeth von Seinsheim"
+      "person": "Anselm von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "spouse",
+      "of": "Elisabeth von Seinsheim"
     },
     {
-      "person": "Thomas von Rosenberg"
+      "person": "Thomas von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "generic",
+      "content": "sold, jointly with his wife Els Wolfskelin, Anshelm von Rosenberg and his wife Els von Seinsheim, their two parts of the wine tithe on the old hills at Möckmühl to the chapter for 560 gulden."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

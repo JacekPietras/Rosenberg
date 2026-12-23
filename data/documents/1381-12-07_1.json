@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1381-12-07",
   "place": "heidelberg",
   "label": "Uissigheim",
@@ -21,9 +20,10 @@
     {
       "person": "Eberhard von Rosenberg",
       "type": "generic",
-      "content": "surrendered his quarter share of Veste Rosenberg and its forecourt to the Count Palatine as a fief."
+      "content": "submitted his quarter share of Veste Rosenberg and its forecourt to the Count Palatine as a fief."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "heidelberg"

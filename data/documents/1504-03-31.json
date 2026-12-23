@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1504-03-31",
   "place": "Augsburg",
   "label": "Uissigheim",
@@ -11,9 +10,20 @@
       "english": "The King to Georg von Rosenberg and Mang von Habsberg, his faithful subjects: The King has instructed his councillors, the honorable and learned Jörg von Losenstein, his chamber judge of the princely chamber court at Wiener Neustadt, Dr Jörg Breitenauer, and Niklas Teschitz, to speak and negotiate with the recipients of this instrument concerning the citizens and inhabitants who have sworn oaths of allegiance and service to them. The King orders them earnestly to trust the said royal councillors and their mission as they would the King himself, and to conduct themselves obediently in this matter; this is our earnest command."
     }
   ],
+  "facts": [
+    {
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "Was one of the recipients of King Maximilian’s instructions concerning royal councillors dealing with people who had sworn fealty and service to the recipients."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
-      "person": "Georg von Rosenberg"
+      "person": "König Maximilian",
+      "personTitle": [
+        "König"
+      ]
     }
   ]
 }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1500-11-24",
   "label": "Uissigheim",
   "entries": [
@@ -44,7 +43,7 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "submitted his dispute with Philipp Stumpf zu Domeneck to Pfalzgraf Ludwig, Ruprecht, and Friedrich for a decision."
+      "content": "submitted his dispute with Philipp Stumpf zu Domeneck to the Palatine princes Ludwig, Ruprecht and Friedrich for a decision."
     },
     {
       "person": "Erasmus von Rosenberg",
@@ -52,7 +51,7 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "was awarded 200 gulden from Philipp Stumpf or his heirs for damages, payable by Saint Lucy’s Day at Heidelberg."
+      "content": "was awarded 200 gulden from Philipp Stumpf or his heirs for damages, payable by St. Lucy’s Day at Heidelberg."
     },
     {
       "person": "Erasmus von Rosenberg",
@@ -60,9 +59,10 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "was involved in a feud with Siegmund, called Rack, arising from the killing of a poor man by one of Erasmus’s servants; the judgment ordered the feud ended and the parties reconciled."
+      "content": "settled his feud with Siegmund, called Rack, which arose after one of Erasmus’s servants killed a poor man; the judgment ordered the feud ended and the parties reconciled."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "burg-schweinberg"

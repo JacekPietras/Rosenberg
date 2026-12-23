@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1640",
   "label": "Uissigheim",
   "research": "The abstract concerns the fallen Rosenberg fiefs and Edelfingen patronage transferred to Hatzfeld. 1601-02_1.json names the brothers Albrecht Christoph and Georg Sigmund von Rosenberg zu Waldmannshofen, Haltenbergstetten and Schüpf as village lords of Edelfingen; 1632_2.json describes the same transfer. The distinctive property and transfer identify the Franconian estate.",
@@ -11,6 +10,14 @@
       "english": "Transfer of the reverted fiefs of the Rosenberg vassals to Count Melchior von Hatzfeldt, except for the patronage of the parish of Edelfingen; appointment of Kaspar Hermann as parish priest at Edelfingen.\n\nDate span: 1640–1650 (1696).\n\nExtent: items 1–4."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "had their lapsed fiefs, except the patronage of Edelfingen parish, transferred to Graf Melchior von Hatzfeld."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "edelfingen"

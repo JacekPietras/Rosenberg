@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1420-04-22",
   "label": "Uissigheim",
   "entries": [
@@ -27,12 +26,8 @@
     {
       "person": "Thomas von Rosenberg",
       "type": "generic",
-      "content": "sent a declaration of hostility to the Archbishop of Salzburg together with his brother."
-    },
-    {
-      "person": "Hans von Rosenberg",
-      "type": "generic",
-      "content": "sent a declaration of hostility to the Archbishop of Salzburg together with his brother."
+      "content": "sent a declaration of hostility to the Archbishop of Salzburg, jointly with his brother Hans von Rosenberg."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

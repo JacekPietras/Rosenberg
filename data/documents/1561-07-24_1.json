@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1561-07-24",
   "label": "Uissigheim",
   "entries": [
@@ -46,19 +45,6 @@
   ],
   "facts": [
     {
-      "person": "Hans Friedrich",
-      "personTitle": [
-        "Herzog zu Sachsen",
-        "der Mittlere"
-      ],
-      "type": "title"
-    },
-    {
-      "person": "Hans Friedrich",
-      "type": "generic",
-      "content": "mediated an agreement between Elector Friedrich II of the Palatinate and Albrecht von Rosenberg."
-    },
-    {
       "person": "Friedrich von der Pfalz",
       "personTitle": [
         "Kurfürst"
@@ -66,9 +52,28 @@
       "type": "title"
     },
     {
-      "person": "Albrecht von Rosenberg",
+      "person": "Hans Friedrich von Sachsen",
+      "personTitle": [
+        "Herzog zu Sachsen",
+        "der Mittlere"
+      ],
       "type": "generic",
-      "content": "ceded all his rights and claims to Boxberg and its appurtenances to Elector Friedrich II of the Palatinate in return for payment of 27,000 florins."
+      "content": "mediated a settlement between Elector Friedrich II of the Palatinate and Albrecht von Rosenberg."
+    },
+    {
+      "person": "Albrecht von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "boxberg",
+        "boxberg-town"
+      ],
+      "estateType": "sold",
+      "propertyType": "estate",
+      "tenure": "unknown",
+      "description": "Ceded Boxberg, its castle and town, with its appurtenances to the Palatinate for 27,000 florins."
     },
     {
       "person": "Albrecht von Rosenberg",
@@ -76,7 +81,102 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "agreed to surrender Boxberg and Winzingen to the Palatinate in a settlement mediated by Duke Johann Friedrich of Saxony."
+      "content": "surrendered Wintzingen, formerly held by the deceased Georg and Michael von Rosenberg, to the Palatinate as part of the settlement."
+    },
+    {
+      "person": "Georg von Rosenberg",
+      "type": "death",
+      "diedBefore": "1561"
+    },
+    {
+      "person": "Michael von Rosenberg",
+      "type": "death",
+      "diedBefore": "1561"
+    },
+    {
+      "person": "Albrecht von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "sachsenflur"
+      ],
+      "estateType": "sold",
+      "propertyType": "settlement",
+      "tenure": "unknown",
+      "description": "Ceded half of Sachsenflur, together with the villages Epplingen and Deinbach, with 7,000 florins credited toward the settlement payment."
+    },
+    {
+      "person": "Albrecht von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "sachsenflur"
+      ],
+      "estateType": "kept",
+      "propertyType": "settlement",
+      "tenure": "fief",
+      "description": "Held Örlingen, Deinbach and Sachsenflur as fiefs of the Palatinate under the settlement."
+    },
+    {
+      "person": "Albrecht von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "sachsenflur"
+      ],
+      "estateType": "kept",
+      "propertyType": "land",
+      "tenure": "fief",
+      "description": "Rendered his freehold properties, valued at 3,000 florins, to the Palatinate as fiefs under the settlement."
+    },
+    {
+      "person": "Albrecht von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "boffsheim",
+        "sindolsheim"
+      ],
+      "estateType": "acquired",
+      "propertyType": "right",
+      "tenure": "unknown",
+      "description": "Received Palatinate rights at Bofsheim and Sindelsheim, credited at 1,500 florins toward the 27,000-florin settlement."
+    },
+    {
+      "person": "Albrecht von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "schillingstadt"
+      ],
+      "estateType": "acquired",
+      "propertyType": "settlement",
+      "tenure": "fief",
+      "description": "Received Schillingstadt as a fief from the Palatinate under the settlement."
+    },
+    {
+      "person": "Albrecht von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "rosenberg-town"
+      ],
+      "estateType": "acquired",
+      "propertyType": "settlement",
+      "tenure": "unknown",
+      "description": "Received one quarter of Rosenberg from the Palatinate under the settlement."
     },
     {
       "person": "Albrecht von Rosenberg",
@@ -84,45 +184,16 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "transferred Epplingen, Deinbach and half of Sachsenflur to the Palatinate as part payment toward the 27,000 Gulden due to him under the settlement."
-    },
-    {
-      "person": "Albrecht von Rosenberg",
-      "personTitle": [
-        "Ritter"
-      ],
-      "type": "generic",
-      "content": "offered Örlingen, Dainbach, Sachsenflur and freehold property to the Palatinate as fiefs under the settlement."
-    },
-    {
-      "person": "Albrecht von Rosenberg",
-      "personTitle": [
-        "Ritter"
-      ],
-      "type": "generic",
-      "content": "was to receive Schillingstadt as a fief from the Palatinate under the settlement."
-    },
-    {
-      "person": "Albrecht von Rosenberg",
-      "personTitle": [
-        "Ritter"
-      ],
-      "type": "generic",
-      "content": "was to receive a quarter of Rosenberg from the Palatinate under the settlement."
+      "content": "was to be held harmless by the Palatinate against claims by the agnates of the deceased Georg and Michael von Rosenberg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boffsheim"
     },
     {
       "place": "boxberg-town"
-    },
-    {
-      "person": "Georg von Rosenberg"
-    },
-    {
-      "person": "Michael von Rosenberg"
     },
     {
       "place": "mosbach-st-juliana"

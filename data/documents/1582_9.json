@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1582-1711",
   "label": "Uissigheim",
   "research": "The collection explicitly includes Rosenberg claims to the Wolkersfelden tithe. In 1578_6.json, a deed about that same tithe is sealed by Zaisolph von Rosenberg together with Vellberg, Steinau and Geyer; 1582_10.json identifies the same three as guardians of the children of Zaisolf of the Uissigheim house. This creates a specific estate and personnel link, although the collection abstract does not name its Rosenberg claimants or date each claim.",
@@ -14,6 +13,14 @@
       "english": "Records concerning the tithe at Wolkersfelden (Mergentheim district).\n\nContents/inserted notes: Includes, among other things, claims of the Lords von Rosenberg and disputes with Hohenlohe and Würzburg."
     }
   ],
+  "facts": [
+    {
+      "subject": "the Lords von Rosenberg",
+      "type": "generic",
+      "content": "claimed rights to the tithe at Wolkersfelden and disputed the matter with Hohenlohe and Würzburg."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "hohenlohe"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1530-04-25",
   "label": "Uissigheim",
   "entries": [
@@ -40,12 +39,16 @@
       "content": "sealed the amicable settlement between Lienhard Derrer and Nikolaus Vehe concerning woodland at the Üttingshof."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bobstadt"
     },
     {
       "place": "neuhaus"
+    },
+    {
+      "place": "uettingshof"
     }
   ]
 }

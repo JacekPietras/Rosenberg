@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1315-04-17",
   "place": "München",
   "label": "to review",
@@ -16,70 +15,12 @@
   ],
   "facts": [
     {
-      "person": "Ludwig",
-      "personTitle": [
-        "römischer König"
-      ],
-      "type": "generic",
-      "content": "pledged the castle Wildenrod to Konrad von Wildenrod, his wife and their heirs for his debts."
-    },
-    {
-      "person": "Konrad von Wildenrod",
-      "type": "generic",
-      "content": "received the castle Wildenrod as a pledge from King Ludwig, together with his wife and their heirs, redeemable within ten years from Candlemas."
-    },
-    {
-      "person": "Konrad von Wildenrod",
-      "type": "generic",
-      "content": "became surety for King Ludwig towards Konrad von Winchel."
-    },
-    {
-      "person": "Konrad von Wildenrod",
-      "type": "generic",
-      "content": "became surety for King Ludwig towards Otto Etesloher and his brother."
-    },
-    {
-      "person": "Konrad von Wildenrod",
-      "type": "generic",
-      "content": "sold a horse to King Ludwig, who gave it to Seifried von Altheim."
-    },
-    {
-      "person": "Konrad von Wildenrod",
-      "type": "generic",
-      "content": "became surety for the king's brother for a horse which the brother gave to Hermann von Rosenberg."
-    },
-    {
-      "person": "Konrad von Wildenrod",
-      "type": "generic",
-      "content": "served King Ludwig at Frankfurt and was bound to serve him with ten helmets within the land and five outside it during the war with Austria."
-    },
-    {
       "person": "Herman von Rosenberg",
       "type": "generic",
       "content": "received a horse from the brother of King Ludwig."
-    },
-    {
-      "person": "Wilhelm von Piberpach",
-      "personTitle": [
-        "Marschalk"
-      ],
-      "type": "generic",
-      "content": "received a palfrey from the brother of King Ludwig."
-    },
-    {
-      "person": "Siegfried von Altheim",
-      "type": "generic",
-      "content": "received a horse from King Ludwig."
-    },
-    {
-      "person": "Cholb",
-      "personTitle": [
-        "Jägermeister"
-      ],
-      "type": "generic",
-      "content": "served King Ludwig as Jägermeister."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "König Ludwig",

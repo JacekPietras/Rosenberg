@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1287-06-13",
   "label": "Uissigheim",
   "entries": [
@@ -32,6 +31,7 @@
       "content": "served as guarantor to the dean and chapter of Aschaffenburg for the warranty by Boppo IV’s heirs of the farm at Mönchberg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aschaffenburg"

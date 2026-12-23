@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1480-07-08",
   "label": "Uissigheim",
   "entries": [
@@ -18,6 +17,20 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Georg von Rosenberg",
+      "type": "kin",
+      "of": "Michael von Rosenberg",
+      "term": "Vetter"
+    },
+    {
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "Together with his cousin Michael, stood surety for his brother-in-law Georg von Hardheim and Hardheim’s wife and son in connection with the sale of the Betzwiesen farm to Count Wilhelm of Wertheim."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Eberhard von Hartheim"
@@ -26,10 +39,13 @@
       "person": "Georg von Hartheim"
     },
     {
-      "person": "Georg von Rosenberg"
+      "place": "hartheim"
     },
     {
-      "person": "Michael von Rosenberg"
+      "person": "Wilhelm von Wertheim",
+      "personTitle": [
+        "Graf von Wertheim"
+      ]
     },
     {
       "person": "Wilhelm zu Wertheim",

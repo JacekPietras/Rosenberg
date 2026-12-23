@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1394-01-30",
   "label": "Uissigheim",
   "entries": [
@@ -31,17 +30,17 @@
         "der Ältere"
       ],
       "type": "death",
-      "diedBefore": "1394-01-31"
+      "diedBefore": "1394-01-30"
     },
     {
       "person": "Anna Marschalk von Pappenheim",
       "type": "generic",
-      "content": "undertook to pay an annual grain rent from a farm at Ewrheusen to the Carthusian monastery at Tükelhusen for the anniversary of her late husband Kunz von Rosenberg."
+      "content": "undertook to pay an annual grain rent from a farm at Ewrheusen to the Carthusian monastery at Tückelhausen for the anniversary of her late husband Kunz von Rosenberg."
     },
     {
       "person": "Kunz von Rosenberg",
       "type": "generic",
-      "content": "co-sealed his mother Anna Marschalkein’s charter for the Carthusian monastery at Tükelhusen."
+      "content": "sealed his mother Anna Marschalk’s charter for the Carthusian monastery at Tückelhausen."
     },
     {
       "person": "Hans von Rosenberg",
@@ -49,33 +48,23 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "co-sealed Anna Marschalkein’s charter for the Carthusian monastery at Tükelhusen."
+      "content": "sealed Anna Marschalk’s charter for the Carthusian monastery at Tückelhausen."
     },
     {
       "person": "Arnold von Rosenberg",
       "personTitle": [
         "der Junge",
+        "gesessen zu Boxberg",
         "zu Boxberg"
       ],
       "type": "generic",
-      "content": "co-sealed Anna Marschalkein’s charter for the Carthusian monastery at Tükelhusen."
-    },
-    {
-      "person": "Arnold von Rosenberg",
-      "personTitle": [
-        "der Junge",
-        "zu Boxberg"
-      ],
-      "type": "generic",
-      "content": "resided at Boxberg."
+      "content": "sealed Anna Marschalk’s charter for the Carthusian monastery at Tückelhausen."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Anna Marschalk"
-    },
-    {
-      "place": "boxberg-town"
     }
   ]
 }

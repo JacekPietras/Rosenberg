@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1498-06-08",
   "label": "Uissigheim",
   "entries": [
@@ -18,17 +17,22 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Philipp von Uissigheim",
+      "personTitle": [
+        "Junker"
+      ],
+      "type": "generic",
+      "content": "sealed the fief charter for Hans Scherpffe at the issuer’s request."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Michael von Wertheim",
       "personTitle": [
         "Graf von Wertheim"
-      ]
-    },
-    {
-      "person": "Philipp von Uissigheim",
-      "personTitle": [
-        "Junker"
       ]
     },
     {

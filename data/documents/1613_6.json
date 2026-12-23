@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1613",
   "label": "Uissigheim",
   "entries": [
@@ -10,15 +9,35 @@
       "english": "Hohenlohe against Rosenberg: miscellaneous matters.\n\nDates: 1613–1619\n\nContains: 1) storage of grain at Münster; 2) files from the Hohenlohe–Rosenberg case conducted at Neuenstein on 11 and 13 June 1608; 3) punishment of masons who dared to transfer property to Albrecht Christoph von Rosenberg; 4) a man found dead in the beechwood and taken by Rosenberg to Wermutshausen; 5) the mayor of Münster asks whether the lordship is entitled to hunt in Hattenhölzlein; 6) request to Georg Siegmund von Rosenberg for his position on a settlement of neighborly disputes; 7) the mayor of Münster complains that Rosenberg will not grant him his share of 50 timber trunks; 8) the mayor of Rinderfeld reports that Rosenberg intends to hunt at Münster; 9) extract from Chancellor Albrecht von Rosenberg's letter concerning forms of address; 10) the Rosenberg bailiff requests that Margarethe, Wolf Ernst's maid, go to Haltenbergstetten and be urged to settle matters properly with her fiancé Georg Bart; 11) matters for discussion at the Rosenberg concordat.\n\nExtent: items 1–13."
     }
   ],
+  "facts": [
+    {
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "was the subject of punishment proceedings against masons accused of transferring property to him (records cover 1613–1619)."
+    },
+    {
+      "person": "Georg Siegmund von Rosenberg",
+      "personTitle": [
+        "zu Niederstetten"
+      ],
+      "type": "generic",
+      "content": "was asked to state his position on a settlement of neighboring disputes (records cover 1613–1619)."
+    },
+    {
+      "subject": "the Lords von Rosenberg",
+      "type": "generic",
+      "content": "were involved in disputes at Münster over hunting rights and a share of 50 timber trees (records cover 1613–1619)."
+    },
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "was associated with a proposed agreement of concord (records cover 1613–1619)."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
-    },
-    {
       "person": "Albrecht von Rosenberg"
-    },
-    {
-      "person": "Georg Siegmund von Rosenberg"
     },
     {
       "place": "hohenlohe"

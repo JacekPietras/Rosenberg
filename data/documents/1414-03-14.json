@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1414-03-14",
   "label": "Uissigheim",
   "entries": [
@@ -22,9 +21,10 @@
         "Schultheiß zu Nürnberg"
       ],
       "type": "generic",
-      "content": "recorded with the Nürnberg aldermen Albrecht Bernolt’s sale of a meadow and an estate to Kungund."
+      "content": "certified with the Nürnberg Schöffen that Albrecht Bernolt sold a meadow and an estate to Kungund, with her mother retaining their use for life."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "nuremberg"

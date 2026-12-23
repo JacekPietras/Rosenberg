@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1540",
   "label": "Uissigheim",
   "entries": [
@@ -24,25 +23,10 @@
       "term": "Vetter"
     },
     {
-      "person": "Wolfgang von Rosenberg",
-      "type": "generic",
-      "content": "received a quarter of the town of Aub as a Mannlehen from Elector Ludwig of the Palatinate, represented by Lorenz von Rosenberg."
-    },
-    {
       "person": "Lorenz von Rosenberg",
       "type": "kin",
       "of": "Christoph von Rosenberg",
       "term": "Vetter"
-    },
-    {
-      "person": "Christoph von Rosenberg",
-      "type": "generic",
-      "content": "received a quarter of the town of Aub as a Mannlehen from Elector Ludwig of the Palatinate, represented by Lorenz von Rosenberg."
-    },
-    {
-      "person": "Wolfgang von Rosenberg",
-      "type": "sibling",
-      "of": "Christoph von Rosenberg"
     },
     {
       "person": "Lorenz von Rosenberg",
@@ -51,9 +35,15 @@
       "term": "Vetter"
     },
     {
-      "person": "Ludwig von Rosenberg",
-      "type": "generic",
-      "content": "received a quarter of the town of Aub as a Mannlehen from Elector Ludwig of the Palatinate, represented by Lorenz von Rosenberg."
+      "person": "Lorenz von Rosenberg",
+      "type": "kin",
+      "of": "Zaisolph von Rosenberg",
+      "term": "Vetter"
+    },
+    {
+      "person": "Wolfgang von Rosenberg",
+      "type": "sibling",
+      "of": "Christoph von Rosenberg"
     },
     {
       "person": "Wolfgang von Rosenberg",
@@ -61,25 +51,35 @@
       "of": "Ludwig von Rosenberg"
     },
     {
-      "person": "Lorenz von Rosenberg",
-      "type": "kin",
-      "of": "Zaisolph von Rosenberg",
-      "term": "Vetter"
-    },
-    {
-      "person": "Zaisolph von Rosenberg",
-      "type": "generic",
-      "content": "received a quarter of the town of Aub as a Mannlehen from Elector Ludwig of the Palatinate, represented by Lorenz von Rosenberg."
-    },
-    {
       "person": "Wolfgang von Rosenberg",
       "type": "sibling",
       "of": "Zaisolph von Rosenberg"
     },
     {
+      "person": "Christoph von Rosenberg",
+      "type": "sibling",
+      "of": "Ludwig von Rosenberg"
+    },
+    {
+      "person": "Christoph von Rosenberg",
+      "type": "sibling",
+      "of": "Zaisolph von Rosenberg"
+    },
+    {
+      "person": "Ludwig von Rosenberg",
+      "type": "sibling",
+      "of": "Zaisolph von Rosenberg"
+    },
+    {
       "person": "Lorenz von Rosenberg",
-      "type": "generic",
-      "content": "received the quarter of Aub as a fief on behalf of his cousins Wolf, Christoph, Ludwig, and Zaisolph von Rosenberg after the death of Konrad von Rosenberg."
+      "type": "estate",
+      "placeIds": [
+        "aub"
+      ],
+      "estateType": "acquired",
+      "propertyType": "settlement",
+      "tenure": "fief",
+      "description": "Received a quarter of the city on behalf of his cousins Wolf, Christoph, Ludwig, and Zaisolph, as an hereditary male fief previously held by Konrad von Rosenberg and his ancestors."
     },
     {
       "person": "Konrad von Rosenberg",
@@ -90,6 +90,7 @@
       "diedBefore": "1541"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aub"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1542-12-24",
   "label": [
     "to review",
@@ -19,15 +18,20 @@
       "english": "Teutonic Order administrator to Rothenburg (Wolfgang von Rosenberg, Komtur zu Virnsberg, who is dying, wishes to be buried in the parish church at Rothenburg)"
     }
   ],
-  "mention": [
-    {
-      "place": "rothenburg"
-    },
+  "facts": [
     {
       "person": "Wolfgang von Rosenberg",
       "personTitle": [
         "Komtur zu Virnsberg"
-      ]
+      ],
+      "type": "generic",
+      "content": "while dying, expressed his wish to be buried in the parish church at Rothenburg."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "rothenburg"
     }
   ]
 }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1560",
   "label": "Uissigheim",
   "transcribed": true,
@@ -34,34 +33,30 @@
     {
       "person": "Albrecht von Rosenberg",
       "type": "generic",
-      "content": "is described as a Franconian nobleman (Edelmann) and a horseman (Reüttersmann)."
+      "content": "is described as a Franconian nobleman and a horseman."
     },
     {
       "person": "Albrecht von Rosenberg",
       "type": "generic",
-      "content": "suffered much harm from the people of Nürnberg, who broke down his house and farmstead with great force."
+      "content": "suffered harm when people from Nuremberg destroyed his house and farmstead."
     },
     {
       "person": "Albrecht von Rosenberg",
       "type": "generic",
-      "content": "was besieged at his house by the people of Nürnberg and had to give it up and leave the land to save his life."
+      "content": "was besieged at his house by people from Nuremberg and had to give it up and leave the land to save his life."
     },
     {
       "person": "Albrecht von Rosenberg",
       "type": "generic",
-      "content": "was joined by many horsemen who attacked the people of Nürnberg, beat them, and captured Baumgartner."
+      "content": "was joined by many horsemen who attacked people from Nuremberg, beat them, and captured Baumgartner."
     },
     {
       "person": "Albrecht von Rosenberg",
       "type": "generic",
-      "content": "hunted merchants on horseback near the Nürnberg forest."
-    },
-    {
-      "subject": "Hieronymus Baumgartner",
-      "type": "generic",
-      "content": "was captured by horsemen serving Albrecht von Rosenberg against the people of Nürnberg."
+      "content": "hunted merchants on horseback near the Nuremberg forest."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "nuremberg"

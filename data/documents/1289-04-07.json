@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1289-04-07",
   "label": "Uissigheim",
   "entries": [
@@ -13,10 +12,16 @@
       "english": "Gerwich [von Meiningen], canon of Stift Haug and official of the Würzburg curia, records that before him the Würzburg burgher Arnold called Zweimost and his wife Reinheidis vom Schild sold 6.5 yokes of vineyard, or somewhat more, in the territory of the village of Thüngersheim at the Ho/e/heberg to Wieland von Waldeck, notary to Rudolf von Hürnheim, dean of Würzburg cathedral, and his successors. The vineyard adjoins above a field belonging to Frau von Jossa, below vineyards of the Hospitallers in Würzburg, and on both sides vineyards of Hake. The sellers have already received the purchase price of 63 pounds of heller in cash. They therefore renounce all their rights to the vineyard, transfer it to the buyer as unencumbered allodial property, and warrant his title (“gwarandia”) and protect him against eviction (“evictio”). As security they provide the Würzburg burghers Herbord von Weigenheim and Heinrich Freudenreich. Witnesses: Werner, canon of Stift Neumünster; Konrad, parish priest of Randersacker; Konrad, notary to the cathedral provost; Ludwig, chaplain to the provost; Albert, clerk of the provost; the clerics Magister Witigo von Erfurt and Heinrich vom Kleebaum (“Kleboum”); the Hospitallers Konrad , Konrad von Arnstein, and Heinrich Marburger; Ritter Eberlin von Randersacker, his stepson (“filiaster”) Eberhard von Uissigheim, and his nephew Dietrich [von Randersacker]; the Würzburg burghers Johannes von Euerheim, Wilhelm von Pleichfeld, Herbord and Heinrich von Weigenheim, Heinrich Jude, Iring Kenzeler, Konrad Deckinger, and many others. This was enacted at Würzburg, in the public street before the Red Gate, on the seventh day before the Ides of April, 1289. Issuer: Gerwich von Meiningen, official of the Würzburg curia. Recipient: Wieland von Waldeck. Notes: summaries (13th/14th and 16th/17th centuries). Authentication: official's seal of red wax attached by a parchment strip, slightly damaged."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Eberhard von Uissigheim"
-    },
+      "person": "Eberhard von Uissigheim",
+      "type": "kin",
+      "of": "Eberlin von Randersacker",
+      "term": "Stiefsohn"
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Konrad von Arnstein"
     },

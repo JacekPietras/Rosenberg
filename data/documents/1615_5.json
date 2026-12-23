@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1615",
   "label": "Uissigheim",
   "research": "The archive describes 1615 and 1618 correspondence between Lichtenstein and Rosenberg over the boundary stones between Ippesheim and Gnötzheim. 1570_9.json describes the specific same boundary-stone dispute between Veit von Lichtenstein and Zeisolf von Rosenberg zu Haltenbergstetten. This named earlier dispute over the identical boundary and parties supports the Franconian estate connection, while the later letters themselves do not give personal names.",
@@ -14,6 +13,14 @@
       "english": "A bound file of exchanged letters between Lichtenstein and Rosenberg concerning the boundary marking and erection of boundary stones previously carried out between Ippesheim and Gnezheim, from the years 1615 and 1618, items 1 through 5 inclusive."
     }
   ],
+  "facts": [
+    {
+      "subject": "the Lords von Rosenberg",
+      "type": "generic",
+      "content": "exchanged letters with the Lichtenstein family about boundary stones set between Ippesheim and Gnötzheim."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "gnoetzheim"

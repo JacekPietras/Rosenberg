@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1545",
   "label": "Uissigheim",
   "research": "The German archival inventory explicitly identifies Albrecht von Rosenberg's demand for the return of Boxberg before imperial commissioners at Donauwörth and his 1545 request for counsel from the Wertheim guardianship government. The Austrian State Archives inventory independently records Albrecht's 1545 Worms complaint and the subsequent League deliberations at Donauwörth (https://www.archivinformationsystem.at/detail.aspx?ID=4303968). The same Wertheim file's 1547 entry (1547_1.json) concerns his subjects and the Boxberg mill. The named estate and proceedings identify the Uissigheim Rosenberg family.",
@@ -11,10 +10,15 @@
       "english": "Proceedings between the estates of the Swabian League and Albrecht von Rosenberg before imperial commissioners in Donauwörth concerning von Rosenberg’s demand for the return of Boxberg.\n\nPeriod: 1545–1547\n\nContents: also includes: Albrecht von Rosenberg’s request to the guardianship government of the County of Wertheim to provide him with legal counsel for the proceedings against the Swabian League (1545)"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
-    },
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "pursued the return of Boxberg in proceedings against the former members of the Swabian League and requested legal counsel from the County of Wertheim’s guardianship government."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "boxberg-town"
     },

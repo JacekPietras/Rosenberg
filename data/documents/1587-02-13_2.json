@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1587-02-13",
   "label": "Uissigheim",
   "research": "Wolfgang II von Hohenlohe-Weikersheim assures his brothers Friedrich and Philipp regarding disputed tithes and rent produce in litigation with the lords von Rosenberg. The matching parties and exact date in 1587-02-13_1.json add the Wißamer and Wolkersfelden tithe and Streichental details; those rights are identified in 1556_4.json and 1561_16.json as the Hohenlohe dispute with Zaisolf von Rosenberg zu Haltenbergstetten. This makes the Uissigheim Rosenberg assignment likely, subject to the brief abstract being the same bond.",
@@ -11,6 +10,14 @@
       "english": "Count Wolfgang II of Hohenlohe-Weikersheim assures his brothers, Count Friedrich of Hohenlohe and Count Philipp of Hohenlohe, of repayment and payment of the abolished tithes and rent produce, which are still in litigation with the lords von Rosenberg.\n\nTerm: 13 February 1587\n\nSealer: Count Wolfgang II of Hohenlohe-Weikersheim"
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "was still involved in litigation over abolished tithes and rent produce."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Friedrich von Hohenlohe",

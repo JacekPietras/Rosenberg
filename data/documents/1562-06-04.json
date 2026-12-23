@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1562-06-04",
   "label": "Uissigheim",
   "entries": [
@@ -13,6 +12,17 @@
       "english": "Wolfgang Dietrich von Hutten, dean of Würzburg Cathedral; Hans Zobel zu Gibelstat, Würzburg court steward; Arnold von Seckendorf zu Nidernzenn, Oberstadtvogt zu Onnolspach; Georg Ludwig von Sainshaim zum Seehof, imperial and Würzburg councillor and Amtmann zu Marcktbibart; Dietrich von Dungen at Weytzenbach, Würzburg councillor; Bernhart von Liebenstain zu Liebenstain, Amtmann zu Jagstbergckh; Joachim von Seckendorf zu Vllstat; Claus Ludwig vom Stain zum Alten Stain; and Wolf Casimir von Sekkendorff zu Sugenhaim, acting as Hans Ludwig von Seckendorf zu Sugenhaim's supporters, agree with Albrecht von Adelsheim, Amtmann zu Krautheim; Philipp Jakob von Rosenberg zu Rosenburg; Eberhard von Gemingen der Jüngere; Philipp von Witstat called Hagenbach zu Helffenberg; Christoph von Nipenburck zu Schecklingen; Valentin von Adelshaim zu Adelshaim; Georg Sigmund von Adolshaim zu Wachbach, Amtmann zu Ragelsberg; Theobald Julius von Dungen zu Bucholt; and Hans von und zu Aschhausen, supporters of Ursula, sister of Sebastian von Adelsheim, the following marriage agreement. The bride's marriage portion is 3,000 Rhenish florins and the clothes and jewelry bequeathed to her by her father Martin von Adelshaim, which her brother must deliver within a year and a day. Her inheritance renunciation before Würzburg's Imperial Chamber Court lapses if her brother dies childless. The groom provides 3,000 Rhenish florins as a counter-gift and 400 as a morning gift; he secures a widow's portion of 6,400 Rhenish florins at five percent interest and provides a suitable widow's residence, valued annually at 16 florins, and support. Inheritance provisions as in no. 684. The widow's portion may be redeemed in Ochsenfurth or Awe on six months' notice. Seals: (1) A 1, (2) A 3, (3) A 4, (4) A 5, (5) A 9, (6) A 10, (7) A 11, (8) A 12, (9) A 14, (10) A 16, (11) the groom, (12) the bride's brother."
     }
   ],
+  "facts": [
+    {
+      "person": "Philipp Jakob von Rosenberg",
+      "personTitle": [
+        "zu Rosenberg"
+      ],
+      "type": "generic",
+      "content": "served as an adviser in a marriage agreement involving Ursula von Adelsheim and her brother Bastian."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Adelsheim",
@@ -39,13 +49,13 @@
       "person": "Joachim von Seckendorf"
     },
     {
-      "person": "Philipp Jakob von Rosenberg",
-      "personTitle": [
-        "zu Rosenberg"
-      ]
+      "person": "Sebastian von Adelsheim"
     },
     {
-      "person": "Sebastian von Adelsheim"
+      "person": "Ursula von Adelsheim"
+    },
+    {
+      "place": "wachbach"
     },
     {
       "person": "Wolfgang Dietrich von Hutten",

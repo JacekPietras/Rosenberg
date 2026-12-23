@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1502-06-05",
   "label": "Uissigheim",
   "entries": [
@@ -10,14 +9,19 @@
       "english": "Knight Georg von Rosenberg zu Boxberg enfeoffs Hans von Helmstatt the Younger, son of the late Konrad, on behalf of himself and his brothers Knight Konrad and Hans the Elder, and their male-line heirs, with the fortified manor of Wagenbach, as it had previously been received by the late Veit von Helmstatt.\nSealer: Issuer\n\nDate range: 1502 (1502 June 5 - Saint Boniface)"
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Georg von Rosenberg",
       "personTitle": [
         "Ritter",
         "zu Boxberg"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "Enfeoffed Hans von Helmstatt the Younger and his brothers Konrad and Hans the Elder, with their male heirs, with Wagenbach Castle as previously held by the late Veit von Helmstatt."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Hans von Helmstatt",
       "personTitle": [

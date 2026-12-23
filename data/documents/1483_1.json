@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1483",
   "label": [
     "to review",
@@ -19,7 +18,18 @@
       "english": "Letter from Elector Philipp of the Palatinate to the provincial judge Georg von Giech concerning the summons before the provincial court at Würzburg of his vassal Symon von Adoltzheim, sued by Marten von Ussickeim zu Herrenzymmern? and Karl Mertin of Nördlingen."
     }
   ],
+  "facts": [
+    {
+      "person": "Marten von Uissigheim",
+      "type": "generic",
+      "content": "Was among those who brought a complaint against Simon von Adelsheim before the Würzburg regional court."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
+    {
+      "person": "Seman von Adelsheim"
+    },
     {
       "place": "uissigheim"
     },

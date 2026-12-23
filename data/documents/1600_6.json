@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1600",
   "label": [
     "to review",
@@ -19,6 +18,14 @@
       "english": "Johann Philipp von Crailsheim zu Hornberg (town of Kirchberg an der Jagst, Schwäbisch Hall district) borrows 2,500 Rhenish florins from the widow Ursula von Lentersheim, née von Rosenberg (bond).\n\nNotes: Registry note: 4, Lit. P, No. 66, 34, 40."
     }
   ],
+  "facts": [
+    {
+      "person": "Ursula von Lentersheim",
+      "type": "generic",
+      "content": "lent 2,500 Rhenish florins to Johann Philipp von Crailsheim zu Hornberg."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "hornberg"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1430-06-09",
   "label": "Uissigheim",
   "entries": [
@@ -17,9 +16,10 @@
     {
       "person": "Konrad von Rosenberg",
       "type": "generic",
-      "content": "was among the issuers who confirmed that Konrad von Weinsberg and his wife Anna had pledged Weikersheim Castle and the named places to them with the consent of the Bishop zu Würzburg, their liege lord."
+      "content": "was among the recipients of the pledge by Konrad von Weinsberg and Anna of Weikersheim Castle and the named places, made with the consent of Bishop Johann of Würzburg as liege lord."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Anna von Hohenlohe"
@@ -40,10 +40,10 @@
       "person": "Konrad von Weinsberg"
     },
     {
-      "place": "rinderfeld"
+      "place": "rettersheim"
     },
     {
-      "place": "wurzburg"
+      "place": "rinderfeld"
     }
   ]
 }

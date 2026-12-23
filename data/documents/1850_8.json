@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1850",
   "label": "Uissigheim",
   "research": "The Ludwigsburg collection includes 71 digitized images of Bauer’s separate genealogical notes. Scan 42 (the 42nd linked image) includes a note headed 1545 naming Zaisolf von Rosenberg and Haldenbergstetten; 1553_11.json independently names Zaisolf von Rosenberg with his kin as co-heirs of Aub, and data/books/ai_2026.json identifies Haldenbergstetten and Aub among the Uissigheim family’s holdings. Scan 43 also discusses a Waldmannshofen holding and Rosenberg. These specific names and estates identify the Uissigheim material; the mixed collection also mentions an apparently separate Münch von Rosenberg in scan 42, but the handwriting and family attribution need further comparison before proposing an additional label.",
@@ -226,6 +225,14 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "was included in Hermann Bauer’s manuscript genealogical sketches, notes and short regesta about the nobility of Franconia."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "oberschuepf"

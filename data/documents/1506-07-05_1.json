@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1506-07-05",
   "label": "Uissigheim",
   "entries": [
@@ -30,17 +29,22 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Philipp von Uissigheim",
+      "personTitle": [
+        "Vogt zu Wertheim"
+      ],
+      "type": "generic",
+      "content": "sealed a fief charter for Bartholomäus Weyglen at the issuer’s request"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Michael von Wertheim",
       "personTitle": [
         "Graf"
-      ]
-    },
-    {
-      "person": "Philipp von Uissigheim",
-      "personTitle": [
-        "Vogt zu Wertheim"
       ]
     },
     {

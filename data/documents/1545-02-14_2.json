@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1545-02-14",
   "label": "Uissigheim",
   "entries": [
@@ -13,10 +12,15 @@
       "english": "Karl V., Kaiser grants the mayors and council of the city of Nürnberg authority to pursue and take into custody all those who have acted against them and their people in breach of the peace of the Empire, especially Albrecht von Rosenberg and his helpers, because they attacked and dragged away in the open street, on his return, the envoy Hieronymus Paungartner of Nürnberg who had been sent to the Imperial Diet at Speyer; and further to seek out and release their fellow citizens unlawfully held captive in the castles, towns, and other walled places of other lords."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
-    },
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "was named among those accused of breaching the imperial peace by attacking and abducting Nuremberg envoy Hieronymus Paumgartner."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Hieronymus Paungartner"
     },

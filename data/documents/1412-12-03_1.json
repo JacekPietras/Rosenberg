@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1412-12-03",
   "label": "Uissigheim",
   "entries": [
@@ -35,16 +34,21 @@
       ]
     }
   ],
-  "mention": [
-    {
-      "place": "nuremberg"
-    },
+  "facts": [
     {
       "person": "schultheiss_zu_nurnberg",
       "personTitle": [
         "Ritter",
         "Schultheiß zu Nürnberg"
-      ]
+      ],
+      "type": "generic",
+      "content": "certified the city court’s ruling that Els Krewsin was entitled to an inheritance at Ludersheim against a claim by her brother-in-law Ulrich Hubmeyr."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "nuremberg"
     }
   ]
 }

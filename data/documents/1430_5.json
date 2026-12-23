@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1430",
   "label": [
     "to review",
@@ -19,10 +18,15 @@
       "english": "Copybook compiled by the notaries Georg Schleenrieth and Gabriel Gallenmeyer.\n\nContents: p. 174: Anna von Rosenberg sells properties and revenues at Iffigheim and Euerfeld to Wernher von Hartheim, 1430."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Anna von Rosenberg"
-    },
+      "person": "Anna von Rosenberg",
+      "type": "generic",
+      "content": "sold goods and revenues at Iffigheim and Euerfeld to Werner von Hardheim, as recorded on page 174 of the copybook."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Wernher von Hartheim"
     }

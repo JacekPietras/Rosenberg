@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1573-1590",
   "label": "Uissigheim",
   "entries": [
@@ -13,15 +12,20 @@
       "english": "Act of the Würzburg chancery concerning the complaint of Konrad von Rosenberg zu Waldmannshofen in Württemberg against the bishopric of Würzburg and the town of Aub over the disputed right to pasture sheep in the district of Aub."
     }
   ],
-  "mention": [
-    {
-      "place": "aub"
-    },
+  "facts": [
     {
       "person": "Konrad von Rosenberg",
       "personTitle": [
         "zu Waldmannshofen"
-      ]
+      ],
+      "type": "generic",
+      "content": "brought a lawsuit against Würzburg and the city of Aub over a disputed right to pasture sheep on Aub’s district."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "aub"
     },
     {
       "place": "wurzburg"

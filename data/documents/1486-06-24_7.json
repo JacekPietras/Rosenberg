@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1486-06-24",
   "place": "Köln",
   "label": "Uissigheim",
@@ -11,10 +10,20 @@
       "english": "King Friedrich reminds Bishop Rudolf II of Würzburg of Anselm von Rosenberg’s suicide at Prosselsheim Castle during the time of Rudolf’s predecessor, Bishop Gottfried, and of the commission to Archbishop Berthold of Mainz that he issued at the request of Georg, Arnold and Friedrich von Rosenberg and later withdrew. By imperial authority and under threat of a penalty of 100 marks of gold, he commands Rudolf, within 15 days after receiving this letter, to hand over Anselm von Rosenberg’s estate to him or to reach an amicable settlement with him concerning it."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Anselm von Rosenberg"
+      "person": "Anselm von Rosenberg",
+      "type": "death",
+      "diedBefore": "1486-06-24"
     },
+    {
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "had requested a commission from Archbishop Berthold of Mainz concerning the late Anselm’s estate; King Friedrich ordered Bishop Rudolf to surrender the estate or settle the matter within 15 days, under threat of a 100-mark gold penalty"
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Arnold von Rosenberg"
     },
@@ -32,9 +41,6 @@
     },
     {
       "person": "Friedrich von Rosenberg"
-    },
-    {
-      "person": "Georg von Rosenberg"
     },
     {
       "person": "König Friedrich",

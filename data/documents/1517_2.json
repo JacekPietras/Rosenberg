@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1517",
   "label": "Uissigheim",
   "entries": [
@@ -16,6 +15,13 @@
       "type": "generic",
       "content": "was involved in a dispute with the Swabian League.",
       "date": "1545"
+    },
+    {
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "was involved in a dispute with the Swabian League.",
+      "date": "1545"
     }
-  ]
+  ],
+  "need_fact_review": false
 }

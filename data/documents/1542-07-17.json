@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1542-07-17",
   "label": "Uissigheim",
   "entries": [
@@ -32,6 +31,18 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Martin von Uissigheim",
+      "personTitle": [
+        "Domherr zu Würzburg",
+        "Propst des Stifts St. Johann zu Neumünster zu Würzburg"
+      ],
+      "type": "generic",
+      "content": "released the fief obligations on goods held by the monastery of Rebdorf near Eichstätt in return for 100 Rhenish florins paid by Ludwig von Hutten."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Christoph von Ehenheim"
@@ -44,12 +55,6 @@
     },
     {
       "person": "Ludwig von Hutten"
-    },
-    {
-      "person": "Martin von Uissigheim",
-      "personTitle": [
-        "Domherr zu Würzburg"
-      ]
     },
     {
       "person": "Philipp von Ehenheim"

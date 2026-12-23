@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1482-02-24",
   "label": "Uissigheim",
   "entries": [
@@ -21,12 +20,42 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Martin von Uissigheim",
+      "type": "estate",
+      "placeIds": [
+        "wachbach"
+      ],
+      "estateType": "acquired",
+      "propertyType": "castle",
+      "tenure": "fief",
+      "description": "Bought a quarter of Wachbach Castle with its named rights and income from Ludwig von Wiesenbronn for 420 Rhenish gulden, with the consent of his liege lord, the Count Palatine."
+    },
+    {
+      "person": "Martin von Uissigheim",
+      "type": "estate",
+      "placeIds": [
+        "wachbach"
+      ],
+      "estateType": "acquired",
+      "propertyType": "tithe",
+      "tenure": "fief",
+      "description": "Bought a quarter of the tithe at Wachbach from Ludwig von Wiesenbronn for 420 Rhenish gulden, with the consent of the Count Palatine."
+    },
+    {
+      "person": "Martin von Uissigheim",
+      "type": "generic",
+      "content": "also bought half of the Hagenhof from Ludwig von Wiesenbronn as part of the 420-gulden transaction."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Götz von Berlichingen"
     },
     {
-      "person": "Martin von Uissigheim"
+      "place": "wachbach"
     }
   ]
 }

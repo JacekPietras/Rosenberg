@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1445-05-10",
   "label": "Uissigheim",
   "entries": [
@@ -10,10 +9,15 @@
       "english": "10 May 1445. Count Wilhelm von Castell and his wife Anna, née von Helfenstein, sell to Konrad Schenk von Limpurg der Ältere, his brothers and heirs, for a sum of Rhenish gulden (the amount is unclear in the supplied text), their share of the escort rights and associated fees, large and small; the surplus of their share of the tolls at Einersheim and Leimbach; their share of the toll and the rent at Niedernbreit; the mill at Winterhausen; and their shares of the Dornheim forest and the meadows at Ziegenbach and on the Höchstet. These came to them from the lordship of Hohenlohe and belong to Speckfeld Castle, with all appurtenances except vassalage and hunting rights. The sellers reserve a perpetual right of redemption. Given on the Monday before Pentecost. Seal witnesses: Konrad von Weinsberg, Anselm von Rosenberg and Weiprecht von Crailsheim."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Anselm von Rosenberg"
-    },
+      "person": "Anselm von Rosenberg",
+      "type": "generic",
+      "content": "was a seal witness to the sale by Count Wilhelm of Castell and his wife Anna to Conrad the Elder, Lord of Limpurg, and his brothers."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "hohenlohe"
     },
@@ -25,6 +29,9 @@
     },
     {
       "person": "Konrad von Weinsberg"
+    },
+    {
+      "place": "limpurg"
     }
   ]
 }

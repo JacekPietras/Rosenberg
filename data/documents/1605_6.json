@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1605",
   "label": "Uissigheim",
   "research": "The abstract expressly identifies Georg Sigmund von Rosenberg zu Haldenbergstetten as guardian and debtor. Neumaier identifies Georg Sigmund zu Haltenbergstetten as brother of Konrad zu Gnötzheim and Albrecht Christoph zu Waldmannshofen, members of the Uissigheim Rosenberg family (https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/24829/file/BLB_Neumaier_Odenwald_Reichsritterschaft.PDF#page=34). The same unusual name and seat give a strong match.",
@@ -14,13 +13,18 @@
       "english": "As guardians of the sons Albrecht Ludwig and Hans Christoph of the late Gotfried von Seckendorf zu Vndern- und Obernzenn, Georg Siegmund von Rosenberg zu Haldenbergstetten, Martin Conrad von Eyb zu Dortzbach, and Joachim Christoph von Seckendorf zu Vllstatt declare that they owe Eberhard von Eltershouen zu Ipßheim 2,000 Rhenish florins, on which they will pay him annual interest of 100 Rhenish florins beginning in 1606 on the feast of Saint Peter's Chair [22 February]. Notice of redemption must be given one year before the interest date; repayment is to take place in Windtßheim or Neuenstatt an der Aysch. Seven unnamed guarantors are provided. Guarantor: Bernhard Ludwig von und zu Adoltzheim. Seals and signatures: A 1, A 2, A 3, B."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Georg Siegmund von Rosenberg",
       "personTitle": [
-        "zu Haltenbergstetten"
-      ]
-    },
+        "zu Niederstetten"
+      ],
+      "type": "generic",
+      "content": "as a guardian of the sons of the late Gottfried von Seckendorf, declared with his co-guardians that they owed Eberhard von Eltershofen 2,000 Rhenish florins and would pay 100 florins in annual interest from 1606."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Gotfried von Seckendorf"
     },

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1601-1605",
   "label": "Uissigheim",
   "entries": [
@@ -13,13 +12,26 @@
       "english": "(Co-)Plaintiffs, petitioners, and interveners: Markgraf Georg Friedrich von Brandenburg-Ansbach and Brandenburg-Kulmbach, on account of his interest as feudal lord, and his vassal Hans Jakob von Seckendorf zu Bechhofen and Bibergau, captain of the Altmühl knighthood canton (interested party and respondent in the first instance).\n\n(Co-)Defendants and interveners: Hans Erkinger von Seinsheim, Freiherr, zu Hohenkottenheim, Seehaus, Sünching, and Erlach; Caspar von Stein zu Nordheim; Friedrich Albrecht von Heßberg; Philipp von Thüngen (reported dead by the courier); Albrecht von Thüngen zu Wolfsmünster; Georg Sigmund von und zu Adelsheim (reported dead by the courier); Wolf Bartholomäus Wolfskeel zu Reichenberg; Neidhard Konrad Wolfskeel zu Albertshausen; the brothers Albrecht Christoph and Georg Siegmund von Rosenberg zu Rosenberg and Haltenbergstetten; Bernhard von Bibra zu Irmelshausen; Hans Karl Forstmeister von Lebenhan zu Steinach; the brothers Paul Martin and Sebastian von Lichtenstein zu Geiersberg; Veit Ulrich von Maßbach zu Madenhausen; Otto Voit von Salzburg zu Eichenhausen; and Maria von Brempt, widow of Konrad von Grumbach, zu Unterpleichfeld. They are creditors, guarantors, and interested parties of Konrad and Wilhelm von Grumbach, father and son, who were the petitioners in the first instance.\n\nCounsel for the plaintiff: Dr. Werner Bontz (1599).\nCounsel for the defendants: Lic. Hartmann Cogmann (1600); Dr. Sebastian Wolf (1601); Dr. Konrad Fabri (1601).\n\nSubject of the dispute (contemporary): second appeal from the declaration of a penalty under a mandate.\nSubject of the dispute (modern): Competing claims to Grumbach properties at Bibergau.\n\nFirst-instance proceedings: At the end of June 1600, the Würzburg prince-bishop’s court, acting as a delegated court and handling the Grumbach debts, issued a judgment against Hans Jakob von Seckendorf. This followed his appeal concerning the refusal to provide a copy of the underlying imperial commission from early June 1599 (see order no. 882), an imperial letter from Rudolf II in early March 1600 prompted by the knighthood’s notification that the Grumbach properties at Bibergau consisted partly of allodial and partly of fief holdings, and finally the failure of Markgraf Georg Friedrich von Brandenburg-Ansbach and Brandenburg-Kulmbach to act. The judgment ordered Seckendorff to comply within one month with the arrest mandate issued in spring 1596. When he failed to do so, at the end of July 1600 the court imposed the threatened penalty of ten marks of refined gold and also issued a stricter mandate against him under penalty of double the amount.\n\nMarkgraf Georg Friedrich von Brandenburg-Ansbach and Brandenburg-Kulmbach and Hans Jakob von Seckendorf appealed to the Imperial Chamber Court (see order no. 2185). The Markgraf sought to be included in the sequestration of Bibergau, since the imperial commission concerned only the properties of Konrad and Wilhelm von Grumbach, and Bishop Julius of Würzburg was not the proper judge over either the property at Bibergau belonging to his monastery of Kitzingen or his vassal Hans Jakob von Seckendorf. Konrad von Grumbach had indeed bought the property from the estate of a manor, but had never paid the purchase price. By contrast, his co-plaintiff and vassal had lawfully bought it from his cousin Julius von Seckendorf before the commission was issued.\n\nOtto Voit von Salzburg, Albrecht von Thüngen, and Hans Karl Forstmeister objected that in mid-March 1591 Konrad von Grumbach had pledged the Bibergau property—which was to be regarded as allodial unless proved otherwise—as security for a loan of 9,000 florins from Susanna von der Tann. In mid-March 1601 she assigned this loan claim to them. They argued that the property could not lawfully be pledged or transferred behind the backs of the earliest and therefore senior creditors.\n\nCourt instances:\n1. Bishop Julius of Würzburg as imperial commissioner, and the judges and councilors of Würzburg as delegated judges, 1596.\n2. Imperial Chamber Court, 1601–1609 (this file, 1601–1605).\n\nThe file contains: A 1591 bond from Konrad von Grumbach zu Burggrumbach, Unterpleichfeld, and Rimpar to Susanna von der Tann, née von Waiblingen, hereditary landholder at Vacha, for 9,000 florins; the 1591 pledge of his revenues, rents, and dues at Bibergau as security; and a 1591 order to his subjects, vassals, and rent-paying tenants there (items 15–17). It also contains Susanna von der Tann’s 1601 deed assigning her claims against Konrad von Grumbach to Otto Voit von Salzburg, Albrecht von Thüngen, and Hans Karl Forstmeister, including the inserted settlement with them as guarantors for the Grumbachs (item 18).\n\nFile notes: The case began in 1601. Previous instances: Würzburg bishopric and prince-bishopric courts, under Julius as overlord and imperial commissioner; and the prince-bishop’s court and chancery court in Würzburg as delegated court."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Albrecht Christoph von Rosenberg",
       "personTitle": [
         "zu Rosenberg"
+      ],
+      "type": "sibling",
+      "of": "Georg Siegmund von Rosenberg",
+      "ofTitle": [
+        "zu Rosenberg"
       ]
     },
+    {
+      "subject": "Albrecht Christoph and Georg Siegmund von Rosenberg",
+      "type": "generic",
+      "content": "were among the creditors, guarantors and interested parties of Konrad and Wilhelm von Grumbach in litigation over Grumbach properties at Bibergau."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Albrecht von Thüngen"
     },
@@ -45,12 +57,6 @@
       "person": "Georg Siegmund von Adelsheim",
       "personTitle": [
         "zu Adelsheim"
-      ]
-    },
-    {
-      "person": "Georg Siegmund von Rosenberg",
-      "personTitle": [
-        "zu Rosenberg"
       ]
     },
     {

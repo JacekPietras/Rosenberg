@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1470-10-19",
   "label": "Uissigheim",
   "entries": [
@@ -23,15 +22,24 @@
   ],
   "facts": [
     {
+      "person": "Hans von Rosenberg",
+      "type": "parent",
+      "of": "Friedrich von Rosenberg"
+    },
+    {
       "person": "Friedrich von Rosenberg",
-      "type": "generic",
-      "content": "sold Castle Madenburg (-berg) with appurtenances to Elector Friedrich I of the Palatinate."
+      "type": "estate",
+      "placeIds": [
+        "madenburg"
+      ],
+      "estateType": "sold",
+      "propertyType": "castle",
+      "tenure": "unknown",
+      "description": "Sold Castle Madenburg with its appurtenances to Elector Friedrich I of the Palatinate."
     }
   ],
+  "need_fact_review": false,
   "mention": [
-    {
-      "person": "Hans von Rosenberg"
-    },
     {
       "place": "madenburg"
     }

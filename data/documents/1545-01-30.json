@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1545-01-30",
   "label": "Uissigheim",
   "entries": [
@@ -12,17 +11,21 @@
   ],
   "facts": [
     {
-      "person": "Margaretha von Rosenberg",
+      "person": "Margaretha von Helmstatt",
       "type": "generic",
-      "content": "lent money to Elector Friedrich, who assigned the interest to the Kellerei Umstadt."
+      "content": "née von Rosenberg, lent Elector Friedrich 1,000 gulden; he assigned the interest to the Kellerei at Umstadt."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Margaretha von Rosenberg",
       "personTitle": [
         "von Helmstatt"
       ]
+    },
+    {
+      "place": "rosenberg-town"
     }
   ]
 }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1636-1677",
   "label": "Uissigheim",
   "entries": [
@@ -17,6 +16,7 @@
       "content": "were administered as Hatzfeldt-Gleichen offices between 1636 and 1677."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "niederstetten"

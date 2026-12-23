@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1597-02-17",
   "label": "Uissigheim",
   "entries": [
@@ -12,9 +11,11 @@
   ],
   "facts": [
     {
-      "person": "Margaretha von Rosenberg",
-      "type": "generic",
-      "content": "entered into a marriage contract with Georg Orth von Wachenheim."
+      "person": "Georg Orth von Wachenheim",
+      "type": "spouse",
+      "of": "Margaretha von Rosenberg",
+      "date": "1597"
     }
-  ]
+  ],
+  "need_fact_review": false
 }

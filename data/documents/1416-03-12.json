@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1416-03-12",
   "label": "Uissigheim",
   "entries": [
@@ -32,6 +31,7 @@
       "content": "agreed with Konrad von Weinsberg to the redemption of Reigelsberg Fortress purchased by his cousin Konrad von Rosenberg der Jüngere."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans Truchsess von Baldersheim"

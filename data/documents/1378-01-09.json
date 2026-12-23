@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1378-01-09",
   "label": "Uissigheim",
   "entries": [
@@ -25,9 +24,10 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "was a surety for Adolf of Mainz’s debt to Furderer von Waldeck."
+      "content": "was a surety for Archbishop Adolf of Mainz’s debt to Furderer von Waldeck."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Adolf of Mainz"
@@ -61,6 +61,12 @@
     },
     {
       "person": "Egen Seman"
+    },
+    {
+      "person": "Erzbischof Adolf",
+      "personTitle": [
+        "Erzbischof zu Mainz"
+      ]
     },
     {
       "person": "Fürderer von Waldeck"

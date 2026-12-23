@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1548",
   "label": "Uissigheim",
   "research": "The Neuenstein inventory explicitly names Zaisolf von Rosenberg or his heirs as creditors suing Georg Friedrich for the late Margrave Albrecht's debts. BayHStA, Reichskammergericht 966 (1561_10.json) independently lists Zaisolf as a claimant in the same debt proceedings and points to his individual file, no. 10935 (https://www.gda.bayern.de/mam/typo3/user_upload/PDFs_fuer_Publikationen/50-04-b-teil3-rkg-inventar-online-druckfassung.pdf#page=51). The Neuenstein catalogue groups Bd 183 with the Haltenbergstetten papers, including the entry at https://www.landesarchiv-bw.de/plink/?f=3-98073 on Zaisolf's compensation for the invasion of his lordship. 1555_9.json documents that separate compensation claim and 1561-08-25.json identifies Zaisolf zu Haldenbergstetten among the Boxberg agnates. 1538_18.json also names a Franconian Zaisolf in a Waldmannshofen grant issued on behalf of Albrecht Alcibiades. The combination of archival grouping, matching proceedings and documented family interests supports Uissigheim. The precise debt and the identity of the individual claimant within the Haltenbergstetten line remain to be checked in the pleadings.",
@@ -11,11 +10,25 @@
       "english": "Legal dispute before the Imperial Chamber Court between the creditors of the late Albrecht von Brandenburg, Markgraf, including Zaisolph von Rosenberg or his heirs, as plaintiffs, and Georg Friedrich von Brandenburg, Markgraf, concerning the creditors’ demand that Albrecht’s successor Georg Friedrich assume his debts.\n\nDate range: (1548–1566), 1569–1593\n\nExtent: 1 volume, fols. 1–553"
     }
   ],
+  "facts": [
+    {
+      "subject": "Zaisolf von Rosenberg and his heirs",
+      "type": "generic",
+      "content": "were among the creditors suing Margrave Georg Friedrich of Brandenburg over responsibility for the debts of the late Margrave Albrecht."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Brandenburg",
       "personTitle": [
         "Marggraf"
+      ]
+    },
+    {
+      "person": "Georg Friedrich",
+      "personTitle": [
+        "Marggraf zu Brandenburg"
       ]
     },
     {

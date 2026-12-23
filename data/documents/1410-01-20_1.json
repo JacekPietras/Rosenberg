@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1410-01-20",
   "label": "Uissigheim",
   "entries": [
@@ -22,14 +21,23 @@
   "facts": [
     {
       "person": "Hans von Rosenberg",
-      "type": "generic",
-      "content": "sold, with his wife Else Marschalkin von Bappenheim, their house, courtyard, and associated property with its garden in Heidelberg to Wilhelm, the Roman king’s physician, for 145 florins."
+      "type": "spouse",
+      "of": "Elisabeth Marschalk von Pappenheim"
+    },
+    {
+      "person": "Hans von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "heidelberg"
+      ],
+      "estateType": "sold",
+      "propertyType": "house",
+      "tenure": "unknown",
+      "description": "Sold, jointly with his wife Else, their house, courtyard, associated property, and garden in Heidelberg to the Roman king’s physician Wilhelm for 145 florins."
     }
   ],
+  "need_fact_review": false,
   "mention": [
-    {
-      "person": "Elisabeth Marschalk von Pappenheim"
-    },
     {
       "place": "heidelberg"
     }

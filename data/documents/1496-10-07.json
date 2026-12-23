@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1496-10-07",
   "label": "Uissigheim",
   "entries": [
@@ -25,9 +24,10 @@
     {
       "person": "Georg von Rosenberg",
       "type": "generic",
-      "content": "was proposed by Heinrich and Ulrich Capler genannt Bautz as arbitrator in their dispute with the Deutschmeister."
+      "content": "was proposed by the Capler brothers as an arbitrator in their dispute with the Deutschmeister."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Ludwig",

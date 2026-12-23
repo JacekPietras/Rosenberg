@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1558",
   "label": "Uissigheim",
   "entries": [
@@ -42,13 +41,19 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Albrecht von Rosenberg",
       "personTitle": [
-        "Ritter"
-      ]
-    },
+        "Ritter",
+        "zu Boxberg"
+      ],
+      "type": "generic",
+      "content": "was a correspondent in the Landgrave’s files with Duke Christoph, Elector Ott Heinrich of the Palatinate, and others."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "boxberg-town"
     },

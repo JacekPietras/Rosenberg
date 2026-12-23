@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1523",
   "label": "Uissigheim",
   "entries": [
@@ -52,10 +51,11 @@
     {
       "person": "Hans Thomas von Rosenberg",
       "type": "generic",
-      "content": "was the subject of protection sought by Kurpfalz through the Rheinische Einung.",
+      "content": "was the subject of protection sought by the Palatinate through the Rheinische Einung.",
       "date": "1537-05"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bickenbach"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1519",
   "label": "Uissigheim",
   "entries": [
@@ -30,15 +29,26 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Siegmund von Uissigheim",
+      "type": "estate",
+      "estateType": "sold",
+      "propertyType": "settlement",
+      "tenure": "unknown",
+      "description": "Sold Georg von Hohenlohe his castle, outer court, and settlement at Weyprechtszimmern, as well as Rüsselhausen.",
+      "placeIds": [
+        "zimmern"
+      ]
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Christoph von Uissigheim"
     },
     {
       "person": "Georg von Hohenlohe"
-    },
-    {
-      "person": "Siegmund von Uissigheim"
     }
   ]
 }

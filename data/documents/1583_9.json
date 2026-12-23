@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1583-1590",
   "label": "Uissigheim",
   "research": "The file states that H. Ch. von Rosenberg appointed a pastor at Osterburken. 1592_5.json specifically names Albrecht Christoph von Rosenberg as patron and collator of that same parish, and 1582_2.json connects him to the Uissigheim house at Haltenbergstetten and Waldmannshofen. The shared specific patronage supports the family, but the initials in this abstract do not establish which individual acted and its date range is broad.",
@@ -14,6 +13,14 @@
       "english": "Exercise of ecclesiastical jurisdiction in the Odenwald by the Bishopric of Würzburg; restoration of the rural chapters that had fallen into disuse (Buchen, Ingelfingen, Weinsberg); summoning the pastors to Lauda for this purpose and their partial disobedience; negotiations held at Bischofsheim an der Tauber; introduction of the new calendar; publication of a marriage edict against clandestine marriages; payment of the subsidium charitativum; the rights of the County of Hohenlohe over the parishes of Niederhall and Künzelsau; appointment of the pastor of Osterburken by Albrecht Christoph von Rosenberg with an apostate; visitation of the parish of Krautheim, removal of its pastor, and the Teutonic Order’s objection as patron; complaint by the municipality of Sindelfingen (Württemberg) against its pastor."
     }
   ],
+  "facts": [
+    {
+      "person": "Hans Christoph von Rosenberg",
+      "type": "generic",
+      "content": "appointed a pastor to the parish of Osterburken."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht Christoph von Rosenberg"

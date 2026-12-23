@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1424-02-22",
   "label": "Uissigheim",
   "entries": [
@@ -51,6 +50,7 @@
       "diedBefore": "1424-04-22"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans von Brunn",

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1422-10-25",
   "label": "Uissigheim",
   "entries": [
@@ -44,40 +43,21 @@
         "zu Bartenstein"
       ],
       "type": "generic",
-      "content": "built a structure at Bartenstein as an entrance to the castle chapel."
-    },
-    {
-      "person": "Leopold von Seldeneck",
-      "type": "generic",
-      "content": "resided at Bartenstein."
-    },
-    {
-      "person": "Kunz von Rosenberg",
-      "personTitle": [
-        "zu Bartenstein"
-      ],
-      "type": "generic",
-      "content": "sealed the charter."
-    },
-    {
-      "person": "Leopold von Seldeneck",
-      "type": "generic",
-      "content": "sealed the charter."
+      "content": "Built a structure at Bartenstein as an entrance to the castle chapel and sealed the record."
     },
     {
       "person": "Reinhard von Uissigheim",
       "type": "generic",
-      "content": "sealed the charter."
-    },
-    {
-      "person": "Friedrich Truchsess von Baldersheim Aub",
-      "type": "generic",
-      "content": "sealed the charter."
+      "content": "Sealed the record concerning the structure built at Bartenstein."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Friedrich Truchsess von Baldersheim"
+    },
+    {
+      "person": "Leopold von Seldeneck"
     },
     {
       "place": "schloss-bartenstein"

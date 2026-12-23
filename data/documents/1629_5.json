@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1629-1640",
   "label": "Uissigheim",
   "research": "The catalogue describes this numbered group of lists or papers collectively; it does not identify each individual document.",
@@ -11,6 +10,14 @@
       "english": "Property holdings of the Lords von Rosenberg and their heirs.\n\nTime span: 1532, 1577-1582, 1594-1602, 1629-1641\n\nContents: Contains: 6. Fol.55ff., 113ff. Lists of documents and files, primarily concerning legal matters of the Lords von Rosenberg, 1629-1640"
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family and their heirs",
+      "type": "generic",
+      "content": "had property and legal records listed in the 1629–1640 inventories."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

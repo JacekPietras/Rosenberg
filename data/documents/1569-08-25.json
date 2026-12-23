@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1569-08-25",
   "label": [
     "to review",
@@ -48,6 +47,14 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "was among the people with whom Wolf Christoph von Rechberg was placed, according to Wolf Christoph’s will; the source does not identify Albrecht’s seat or office."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "falkenstein"

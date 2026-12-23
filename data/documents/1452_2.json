@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1452",
   "label": "Uissigheim",
   "entries": [
@@ -25,9 +24,10 @@
     {
       "person": "Anselm von Rosenberg",
       "type": "generic",
-      "content": "was instructed in Albrecht von Hohenlohe’s letter to come to Kitzingen with the other named recipients."
+      "content": "was named among the recipients of Albrecht von Hohenlohe’s letter calling them to Kitzingen"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Hohenlohe"

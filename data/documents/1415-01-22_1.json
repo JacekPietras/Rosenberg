@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1415-01-22",
   "label": "Uissigheim",
   "entries": [
@@ -12,22 +11,15 @@
   ],
   "facts": [
     {
-      "person": "arnold_boxberg",
+      "person": "Arnold von Rosenberg",
       "type": "generic",
-      "content": "received King Sigmund’s permission to appoint reeves and aldermen and exercise high jurisdiction in Schweigern jointly with [eberhard_jagstberg]."
-    },
-    {
-      "person": "eberhard_jagstberg",
-      "type": "generic",
-      "content": "received King Sigmund’s permission to appoint reeves and aldermen and exercise high jurisdiction in Schweigern jointly with [arnold_boxberg]."
+      "content": "received King Sigmund’s permission, jointly with Eberhard von Rosenberg, to appoint reeves and aldermen and exercise high jurisdiction in Schweigern."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
-      "place": "boxberg-town"
-    },
-    {
-      "place": "jagstberg"
+      "person": "Eberhard von Rosenberg"
     },
     {
       "person": "König Siegmund",

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1408-11-11",
   "label": "Uissigheim",
   "entries": [
@@ -37,52 +36,8 @@
         "der Jüngere",
         "zu Boxberg"
       ],
-      "type": "generic",
-      "content": "resided at Boxberg."
-    },
-    {
-      "person": "arnold_boxberg",
-      "personTitle": [
-        "der Jüngere",
-        "zu Boxberg"
-      ],
       "type": "spouse",
       "of": "Christiana von Handschuhsheim"
-    },
-    {
-      "person": "arnold_boxberg",
-      "personTitle": [
-        "der Jüngere",
-        "zu Boxberg"
-      ],
-      "type": "generic",
-      "content": "exchanged goods in Erlenbach and Merchingen with Abbot Heinrich V and the convent of Schöntal Abbey for the abbey’s properties at Buch am Ahorn, See, and Sachsenflur."
-    },
-    {
-      "person": "arnold_boxberg",
-      "personTitle": [
-        "der Jüngere",
-        "zu Boxberg"
-      ],
-      "type": "generic",
-      "content": "held the exchanged Rosenberg goods as fiefs from the Electorate of the Palatinate."
-    },
-    {
-      "person": "arnold_boxberg",
-      "personTitle": [
-        "der Jüngere",
-        "zu Boxberg"
-      ],
-      "type": "generic",
-      "content": "undertook to obtain the fief lord’s consent to the exchange."
-    },
-    {
-      "person": "eberhard_jagstberg",
-      "personTitle": [
-        "zu Jagstberg"
-      ],
-      "type": "generic",
-      "content": "resided at Jagstberg."
     },
     {
       "person": "eberhard_jagstberg",
@@ -96,14 +51,6 @@
         "der Jüngere",
         "zu Boxberg"
       ]
-    },
-    {
-      "person": "Konrad von Rosenberg",
-      "personTitle": [
-        "zu Boxberg"
-      ],
-      "type": "generic",
-      "content": "resided at Boxberg."
     },
     {
       "person": "Konrad von Rosenberg",
@@ -125,26 +72,60 @@
         "der Jüngere",
         "zu Boxberg"
       ],
+      "type": "estate",
+      "estateType": "sold",
+      "propertyType": "estate",
+      "tenure": "fief",
+      "placeIds": [
+        "erlenbach"
+      ],
+      "description": "Exchanged his fief goods in Erlenbach and Merchingen with Schöntal Abbey for the abbey’s fiefs at Buch am Ahorn, See and Sachsenflur; he undertook to obtain the fief lord’s consent."
+    },
+    {
+      "person": "arnold_boxberg",
+      "personTitle": [
+        "der Jüngere",
+        "zu Boxberg"
+      ],
+      "type": "estate",
+      "estateType": "acquired",
+      "propertyType": "estate",
+      "tenure": "fief",
+      "placeIds": [
+        "buch",
+        "sachsenflur"
+      ],
+      "description": "Received the abbey’s goods at Buch am Ahorn, See and Sachsenflur in exchange for his goods at Erlenbach and Merchingen, subject to the fief lord’s consent."
+    },
+    {
+      "person": "arnold_boxberg",
+      "personTitle": [
+        "der Jüngere",
+        "zu Boxberg"
+      ],
       "type": "generic",
-      "content": "sealed the charter, also for Christina von Handschuhsheim because she was unable to seal."
+      "content": "sealed the charter, also for his wife Christina von Handschuhsheim because she could not seal."
     },
     {
       "person": "eberhard_jagstberg",
       "personTitle": [
+        "Edelknecht",
         "zu Jagstberg"
       ],
       "type": "generic",
-      "content": "sealed the charter."
+      "content": "sealed the charter as Arnold’s brother."
     },
     {
       "person": "Konrad von Rosenberg",
       "personTitle": [
+        "Edelknecht",
         "zu Boxberg"
       ],
       "type": "generic",
-      "content": "sealed the charter."
+      "content": "sealed the charter as Arnold’s cousin."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "ballenberg"
@@ -157,9 +138,6 @@
     },
     {
       "place": "erlenbach"
-    },
-    {
-      "place": "jagstberg"
     },
     {
       "person": "König Ruprecht",

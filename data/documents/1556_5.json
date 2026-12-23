@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1556",
   "label": [
     "to review",
@@ -16,6 +15,14 @@
       "english": "Correspondence of the Counts of Hohenlohe-Weikersheim with the lords von Rosenberg, von Rotkirch, and von Redtwitz. Date range: 1556–1562. Extent: 6 documents."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "was the subject of correspondence with the counts of Hohenlohe-Weikersheim during 1556–1562."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "hohenlohe"

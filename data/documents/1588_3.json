@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1588-1626",
   "label": [
     "to review",
@@ -19,6 +18,14 @@
       "english": "Disputes between the Bishopric of Würzburg and Bronnbach Abbey/Baden on the one hand and C. von Rosenberg zu Unterschüpf on the other concerning hunting rights, jurisdiction, etc. at Kupprichhausen."
     }
   ],
+  "facts": [
+    {
+      "subject": "C. von Rosenberg zu Unterschüpf",
+      "type": "generic",
+      "content": "was in a dispute with the Bishopric of Würzburg and Bronnbach Abbey over hunting rights and jurisdiction at Kupprichhausen."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bronnbach"

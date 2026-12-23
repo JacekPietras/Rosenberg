@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1308-05-29",
   "label": "Uissigheim",
   "entries": [
@@ -30,12 +29,17 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Eberhard von Uissigheim"
+      "person": "Hartmann von Uissigheim",
+      "type": "generic",
+      "content": "redistributed vacant prebends and parts of prebends at Neumünster Abbey."
     },
     {
-      "person": "Hartmann von Uissigheim"
+      "person": "Eberhard von Uissigheim",
+      "type": "generic",
+      "content": "redistributed vacant prebends and parts of prebends at Neumünster Abbey."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1465-01-12",
   "label": "Uissigheim",
   "entries": [
@@ -42,6 +41,7 @@
       "content": "swore to observe the inserted deed concerning Maienfels."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "maienfels-castle"

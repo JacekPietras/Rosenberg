@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1528-05-02",
   "label": "Uissigheim",
   "entries": [
@@ -21,10 +20,22 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Arnold von Rosenberg"
+      "person": "Arnold von Rosenberg",
+      "personDeceased": true,
+      "type": "parent",
+      "of": "Hans Thomas von Rosenberg"
     },
+    {
+      "person": "Arnold von Rosenberg",
+      "personDeceased": true,
+      "type": "generic",
+      "content": "together with his son Hans Thoman von Rosenberg, had sold an annual rent to the parish church of Edelfingen for 60 gulden; the church later sold the rent to Ludwig, Count Palatine, retaining a right of repurchase."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "boxberg-town"
     },
@@ -33,9 +44,6 @@
     },
     {
       "place": "edelfingen"
-    },
-    {
-      "person": "Hans Thomas von Rosenberg"
     },
     {
       "person": "Martin von Adelsheim"

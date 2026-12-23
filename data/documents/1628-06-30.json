@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1628-06-30",
   "label": "Uissigheim",
   "entries": [
@@ -13,7 +12,7 @@
       "english": "Letter from Albrecht Christoph von Rosenberg zu Rosenberg zu Waldmannshofen zu Gnetzheim zu Schüpff, to Bishop Philipp Adolf of Würzburg: He explains that he is obliged to secure the marriage portion and money brought to him years earlier by his wife Sibilla, née von Rabenstein, and to assign his wife a noble residence as her widow’s seat. He intended to do this, with the consent of his feudal lord, Margrave Joachim Ernst of Brandenburg, by means of the house and farm at Waldmannshofen. However, since the income from this place is small and its best revenue comes solely from agriculture, which could be acquired only at great expense, he needs further fief lands to secure his wife: namely, the Würzburg bishopric fief lands nearest to Waldmannshofen listed in the missing enclosure. Von Rosenberg asks the bishop, pursuant to the “knightly agreement” of 1461 (partly inserted verbatim), to permit his wife, after his death and for as long as she does not remarry, to hold, use, and enjoy the aforesaid Würzburg fiefs."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Albrecht Christoph von Rosenberg",
       "personTitle": [
@@ -21,8 +20,24 @@
         "zu Rosenberg",
         "zu Schüpf",
         "zu Waldmannshofen"
-      ]
+      ],
+      "type": "spouse",
+      "of": "Sibilla von Rabenstein"
     },
+    {
+      "person": "Albrecht Christoph von Rosenberg",
+      "personTitle": [
+        "zu Gnötzheim",
+        "zu Rosenberg",
+        "zu Schüpf",
+        "zu Waldmannshofen"
+      ],
+      "type": "generic",
+      "content": "asked the Bishop of Würzburg to let his wife Sibilla hold and use Würzburg fiefs after his death if she remained unmarried, to secure her marriage portion and widow’s residence."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Bischof Philipp Adolf",
       "personTitle": [

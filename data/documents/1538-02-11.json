@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1538-02-11",
   "label": "Uissigheim",
   "entries": [
@@ -32,6 +31,14 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Siegmund von Uissigheim",
+      "type": "generic",
+      "content": "had sold Count Georg of Hohenlohe the grazing and driving right at Herrenzimmern that was at issue in the Apfelbach pasture dispute."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Georg von Hohenlohe",
@@ -44,9 +51,6 @@
     },
     {
       "place": "neuhaus"
-    },
-    {
-      "person": "Siegmund von Uissigheim"
     },
     {
       "person": "Walter von Cronberg"

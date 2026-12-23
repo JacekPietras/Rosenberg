@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1561-10-25",
   "label": "Uissigheim",
   "entries": [
@@ -27,10 +26,17 @@
       "personTitle": [
         "Ritter"
       ],
-      "type": "generic",
-      "content": "acknowledged receipt of the purchase price from Elector Friedrich of the Palatinate for surrendering Boxberg and its appurtenances."
+      "type": "estate",
+      "placeIds": [
+        "boxberg-town"
+      ],
+      "estateType": "sold",
+      "propertyType": "estate",
+      "tenure": "unknown",
+      "description": "Ceded Boxberg with its appurtenances to Elector Friedrich II of the Palatinate for 27,000 gulden."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"

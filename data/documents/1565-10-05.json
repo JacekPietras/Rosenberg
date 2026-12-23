@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1565-10-05",
   "label": "Uissigheim",
   "entries": [
@@ -10,15 +9,20 @@
       "english": "note by Dr Thomas [Mayerhöfer], Kanzler: delivery of the canton’s chest containing money and documents in Mgh Castle to Johann von Hördt, acting Komtur of the Mgh commandery, by Albrecht von Rosenberg, Albrecht von Adelsheim, Amtmann zu Krautheim, and Konz Geyer, 5 October 1565\n\nPeriod: 1543–1566"
     }
   ],
+  "facts": [
+    {
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "handed the Odenwald knighthood’s chest containing money and documents to Johann von Hördt for safekeeping at Mergentheim Castle."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Adelsheim",
       "personTitle": [
         "Amtmann zu Krautheim"
       ]
-    },
-    {
-      "person": "Albrecht von Rosenberg"
     },
     {
       "person": "Kunz Geyer"

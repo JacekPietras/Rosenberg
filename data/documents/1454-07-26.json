@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1454-07-26",
   "label": "Uissigheim",
   "entries": [
@@ -25,5 +24,6 @@
       "type": "generic",
       "content": "sold Georg von Nippenburg a sixth share of the lay tithe at Östringen, which Georg received as a fief from Abbot Johann II of Ellwangen."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

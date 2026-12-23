@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1493-03-16",
   "label": [
     "to review",
@@ -24,6 +23,14 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Michael von Rosenberg",
+      "type": "generic",
+      "content": "stood surety for Berthold and Wilhelm von Dürn’s sale of their farm at Pülfringen to Bronnbach Abbey."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Berthold von Dürn"
@@ -33,9 +40,6 @@
     },
     {
       "person": "Heinrich Hund"
-    },
-    {
-      "person": "Michael von Rosenberg"
     },
     {
       "place": "thanne"

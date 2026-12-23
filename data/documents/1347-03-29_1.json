@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1347-03-29",
   "label": "Uissigheim",
   "entries": [
@@ -28,6 +27,7 @@
       "content": "participated in assigning a debt to the village of Viernheim."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Erzbischof Heinrich",

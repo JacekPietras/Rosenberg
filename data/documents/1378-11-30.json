@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1378-11-30",
   "label": "Uissigheim",
   "entries": [
@@ -17,7 +16,8 @@
         "Vizedom zu Amberg"
       ],
       "type": "generic",
-      "content": "paid Ott der Aderzhauser, zu Lengenfeld, compensation for damages he suffered on account of Duke Ruprecht."
+      "content": "paid Ott der Aderzhauser compensation for damage suffered in Duke Ruprecht’s service."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

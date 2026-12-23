@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1381-05-21",
   "place": "Heidelberg",
   "label": "Uissigheim",
@@ -17,18 +16,26 @@
       "english": "Eberhard von Rosenberg, knight, and his brother Arnold von Rosenberg, esquire, declare that, in return for the favor and protection of Ruprecht the Elder, Count Palatine of the Rhine and Duke of Bavaria, and a sum of money paid to them, they have surrendered their share, namely one half, of their castle and town of Boxberg with its appurtenances to him and his heirs as their own property. They have received it back from him as a proper male fief, to be held perpetually by them and their heirs from Ruprecht and his heirs, with the customary obligations of loyalty, oaths and obedience. They may not relinquish it without their lord's or his heirs' consent or cause them harm. If their lord or his heirs should wrong them, and they have first pursued their case before his vassals, they may defend themselves from the castle until the matter is settled, after which they are bound as before. They swear to uphold these terms and append their seals. At their request, the knights Konrad von Rosenberg, their kinsman, and Albrecht von Venningen also append their seals as witnesses and acknowledge doing so. Given at Heidelberg on Tuesday before St Urban's Day, 1381."
     }
   ],
-  "mention": [
-    {
-      "person": "Arnold von Rosenberg"
-    },
-    {
-      "place": "boxberg-town"
-    },
+  "facts": [
     {
       "person": "Eberhard von Rosenberg",
       "personTitle": [
         "Ritter"
+      ],
+      "type": "generic",
+      "content": "with his brother Arnold von Rosenberg, Edelknecht, yielded their half of Boxberg Castle and town to Count Palatine Ruprecht der Ältere and received it back as a fief from him and his heirs."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "person": "Arnold von Rosenberg",
+      "personTitle": [
+        "Edelknecht"
       ]
+    },
+    {
+      "place": "boxberg-town"
     },
     {
       "place": "heidelberg"

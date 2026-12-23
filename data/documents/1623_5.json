@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1623",
   "label": [
     "to review",
@@ -16,6 +15,14 @@
       "english": "Concerning the hunting in the large hospital forest and throughout the entire Üttingshofen territory, which the lords von Rosenberg disputed with the Knightly Teutonic Order; they also obtained a commission from the Imperial Chamber Court at Speyer ad perpetuam rei memoriam, then proposed an amicable settlement, and finally Kurpfalz intervened, whereupon it also protested against this.\n\nDate range: 1623–1628.\n\nExtent: 1 bound file."
     }
   ],
+  "facts": [
+    {
+      "subject": "the Lords von Rosenberg",
+      "type": "generic",
+      "content": "disputed hunting rights in the large hospital forest and on the entire Üttingshofen district with the Teutonic Order, obtained an Imperial Chamber Court commission to record evidence, then proposed an amicable settlement."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

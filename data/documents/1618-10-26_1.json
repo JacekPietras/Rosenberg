@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1618-10-26",
   "label": "Uissigheim",
   "entries": [
@@ -39,6 +38,7 @@
       "content": "received their deceased brother Konrad’s Würzburg fiefs by inheritance."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "buch"

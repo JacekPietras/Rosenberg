@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1618-01-14",
   "label": [
     "to review",
@@ -19,10 +18,15 @@
       "english": "Georg Siegmund von Rosenberg to Rothenburg (recommending Georg Sigmund Glaitter for a parish post)."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Georg Siegmund von Rosenberg"
-    },
+      "person": "Georg Siegmund von Rosenberg",
+      "type": "generic",
+      "content": "recommended Georg Sigmund Glaitter for a parish appointment to Rothenburg."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "rothenburg"
     }

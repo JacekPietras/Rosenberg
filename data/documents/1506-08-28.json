@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1506-08-28",
   "label": "Uissigheim",
   "entries": [
@@ -10,15 +9,20 @@
       "english": "28 August 1506 (Friday after Bartholomew’s Day). Albrecht, Propst und Herr zu Ellwangen, releases his brother, Conrad Thum von Neuburg, Marschall, from the surety he had undertaken for Zaisolph von Rosenberg, Ritter, for an annual rent of 50 gulden, which had belonged hereditarily to the late Neithart von Wolmerßhausen. Seal: Albrecht (seal missing); original parchment."
     }
   ],
-  "mention": [
-    {
-      "place": "neuburg"
-    },
+  "facts": [
     {
       "person": "Zaisolph von Rosenberg",
       "personTitle": [
         "Ritter"
-      ]
+      ],
+      "type": "generic",
+      "content": "was the principal for whom Conrad Thum had guaranteed an annual rent of 50 florins owed to the late Neithart von Wolmershausen; Albrecht of Ellwangen released Conrad from the surety"
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "neuburg"
     }
   ]
 }

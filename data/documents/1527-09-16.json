@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1527-09-16",
   "label": "Uissigheim",
   "entries": [
@@ -29,9 +28,10 @@
         "Richter zu Mergentheim"
       ],
       "type": "generic",
-      "content": "certified with the town court’s judges the proceedings in Melchior Brenner’s claim against Bernhard Eerman and sealed the record."
+      "content": "certified with the town court’s judges the proceedings and judgment in Melchior Brenner’s claim against Bernhard Eerman and sealed the record."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Wolfgang von Bibra",

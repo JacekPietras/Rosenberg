@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1448-09-29",
   "label": "Uissigheim",
   "research": "StAN Ritterorden Urkunden 3646 concerns Cristan Jarstorffer and Agnes selling properties to Nürnberg’s Old Hospital; Pauls von Ussickein is hospital master. No Rosenberg or identified family member appears in the abstract. A connection via the parties or estate requires research in the underlying charter; omission alone is not proof of irrelevance.",
@@ -25,12 +24,17 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Pauls von Uissigheim",
+      "type": "generic",
+      "content": "served as hospital master of the Old Hospital at Nuremberg"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "nuremberg"
-    },
-    {
-      "person": "Pauls von Uissigheim"
     }
   ]
 }

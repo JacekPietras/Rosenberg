@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1504-08-15",
   "place": "Offenburg",
   "label": "Uissigheim",
@@ -11,6 +10,14 @@
       "english": "The King to Alexander (of Zweibrücken-Veldenz), Pfalzgraf bei Rhein and Herzog in Bavaria: (1) About twelve days ago Markgraf Christoph of Baden came to the King at Alpirsbach monastery and asked on behalf of Pfalzgraf Philipp that the Pfalzgraf be allowed to come to the King. The Pfalzgraf also apologized for the present hostility and asked that the war be ended. (2) The King replied to Markgraf Christoph as follows: Because of the great hostility among all the parties to the war, the King cannot permit Pfalzgraf Philipp to come to him. The King cannot believe the Pfalzgrafen apology and desire for peace, since matters plainly stand otherwise and the King was compelled against his will and plans to wage this war. Yet the King has always been inclined toward peace and concord among Christians, all the more toward Pfalzgraf Philipp and his son Herzog Ruprecht, his closest kinsmen. He is nevertheless ready to conclude an immediate truce through 24 April 1505, provided Pfalzgraf Philipp and his son Ruprecht once again submit all these matters (the Bavarian-Palatine succession dispute) to the King's amicable or judicial decision at the next Imperial Diet and provide sufficient written obligation and surety. If they still trust his word, the King is confident that he can bring the matter for Pfalzgraf Philipp, his son Ruprecht, and their two children—who, bound to the King by close kinship, have innocently fallen into this misfortune—to a better amicable or judicial end than Georg Weispeckh (Wispeck), Georg von Rosenberg, or Heinrich Cammerschreiber could force from the King and his brother-in-law Herzog Albrecht von Bayern-Munich by the sword. (3) Markgraf Christoph immediately carried the King's answer to Pfalzgraf Philipp and returned three days ago (12 August) with two of the Pfalzgrafen sons to meet the King, who was then travelling from Strasbourg to Offenburg. Pfalzgraf Philipp complained of the King's displeasure and harshness, which he had not deserved, but finally accepted the King's proposals for himself only, not for his son Herzog Ruprecht, for whom he was not authorized to act in this matter. He nevertheless earnestly urged his son in writing to accept the proposals too and is confident of receiving a positive answer and sending their authorized envoys to the King within eight days to reach a final agreement on the King's terms. (4) Through Markgraf Christoph, Pfalzgraf Philipp asked the King what was meant by the provision that he and his son Ruprecht should again submit to the King's amicable or judicial decision at the next Imperial Diet; he wished to know which matters the King meant by ‘all these matters’. Pfalzgraf Alexander will find the King's answer in a separate enclosed note (see no. 19066). (5) Since in the King's view enough bloodshed has occurred and a truce is acceptable to all parties because it aims at a fair legal settlement, Pfalzgraf Alexander should immediately send his authorized envoys to the King, so that they will be present in about eight days, when the envoys of the Pfalzgraf and his son arrive, to conclude a definitive truce together with the King and the other princes and estates. (6) Markgraf Christoph asked the King on Pfalzgraf Philipp's behalf to release him from providing surety for the amicable or judicial settlement before the King, since he had always honored his written obligations. The King replied that he would be satisfied with this for his own part, but could not promise this for the other parties to the war; he would, however, try to have them waive surety as well. Pfalzgraf Alexander should therefore inform the King of his view on this and instruct his envoys accordingly. Nonetheless, negotiations for peace and a final legal settlement conducted by the Bischof von Würzburg at Frankfurt are to continue, although the King has little hope of them. (7) The King has also written the above to the other princes allied with him in this war: Herzog Albrecht von Bayern-Munich, Markgraf Friedrich of Brandenburg-Ansbach-Bayreuth, the other members of the Swabian League, Landgraf Wilhelm of Hesse, and Herzog Ulrich of Württemberg, and awaits their embassies. Offenburg, 15 August 1504, Roman year 19. Endorsements; the copyist's imitated signatures and the certification by the royal notary Johann Stieber that this copy agrees completely with the original."
     }
   ],
+  "facts": [
+    {
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "was named among the captains whose actions had worsened King Maximilian’s position in the Bavarian-Palatine succession war."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Friedrich",
@@ -19,10 +26,13 @@
       ]
     },
     {
-      "person": "Georg von Rosenberg"
+      "person": "Hans Stieber"
     },
     {
-      "person": "Hans Stieber"
+      "person": "König Maximilian",
+      "personTitle": [
+        "König"
+      ]
     },
     {
       "place": "wurzburg"

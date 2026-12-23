@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1485-04-06",
   "label": "Uissigheim",
   "entries": [
@@ -22,6 +21,7 @@
       "content": "had previously held the eighth of Schloss Schüpf granted to Hans von Rosenberg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Erzbischof Berthold",

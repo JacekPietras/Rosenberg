@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1636",
   "label": "Uissigheim",
   "research": "The Hohenlohe abstract covers reverted Rosenberg fiefs, their cession to Hatzfeld and proposed redemption. 1749-04-18.json explicitly lists former Hohenlohe Rosenberg fiefs transferred to Hatzfeld, with Haltenbergstetten and other Franconian holdings; https://de.wikisource.org/wiki/Beschreibung_des_Oberamts_Gerabronn/Kapitel_B_20 describes the same Hohenlohe-Rosenberg-Hatzfeld succession. No estate is specified in this abstract, so the precise file must be checked to confirm the connection.",
@@ -11,6 +10,14 @@
       "english": "Active fiefs of the lords von Rosenberg, especially concerning the reversion of the fiefs, their cession to Count von Hatzfeld, and the intended repurchase of those fiefs.\n\nDate span: 1636–1663.\n\nExtent: 1 bundle, 1 cm."
     }
   ],
+  "facts": [
+    {
+      "subject": "the lords von Rosenberg",
+      "type": "generic",
+      "content": "were involved in the reversion of their fiefs, their cession to Graf von Hatzfeld, and a planned redemption."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1491-11-14",
   "label": "Uissigheim",
   "entries": [
@@ -37,10 +36,39 @@
   "facts": [
     {
       "person": "Arnold von Rosenberg",
-      "type": "generic",
-      "content": "bought Balthasar Kettel’s share of the village Buch, its Burgstall and a quarter of the court there."
+      "type": "estate",
+      "placeIds": [
+        "buch"
+      ],
+      "estateType": "acquired",
+      "propertyType": "settlement",
+      "tenure": "unknown",
+      "description": "Bought a share of the village of Buch from Balthasar Kettel for 340 gulden."
+    },
+    {
+      "person": "Arnold von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "buch"
+      ],
+      "estateType": "acquired",
+      "propertyType": "castle",
+      "tenure": "unknown",
+      "description": "Bought a share of the Burgstall at Buch from Balthasar Kettel for 340 gulden."
+    },
+    {
+      "person": "Arnold von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "buch"
+      ],
+      "estateType": "acquired",
+      "propertyType": "jurisdiction",
+      "tenure": "unknown",
+      "description": "Bought a quarter of the court at Buch from Balthasar Kettel for 340 gulden."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "buch"

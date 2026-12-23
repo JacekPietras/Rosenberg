@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1438-05-28/1438-09-23",
   "label": "Uissigheim",
   "entries": [
@@ -30,6 +29,7 @@
       "content": "served as a councilor to Count Palatine Otto and took part in the decision between the von Neipperg family and Heilbronn."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Eberhard von Neipperg"

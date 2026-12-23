@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1442",
   "label": "Uissigheim",
   "entries": [
@@ -14,9 +13,10 @@
     {
       "subject": "the von Rosenberg family",
       "type": "generic",
-      "content": "was among the nobility of the Palatinate recognized as accepting the Electorate of the Palatinate as territorial lord at some point during 1442–1666."
+      "content": "was listed among noble families in records of recognition of Palatine territorial sovereignty dated 1442–1666."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "neipperg"

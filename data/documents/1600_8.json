@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1600-1601",
   "label": [
     "to review",
@@ -19,6 +18,14 @@
       "english": "Disputes between Georg Siegmund von Rosenberg and Count Georg Friedrich von Hohenlohe concerning the tithe at Vorbachzimmern."
     }
   ],
+  "facts": [
+    {
+      "person": "Georg Siegmund von Rosenberg",
+      "type": "generic",
+      "content": "disputed with Count Georg Friedrich of Hohenlohe over the tithe at Vorbachzimmern."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Georg Friedrich von Hohenlohe",
@@ -27,7 +34,7 @@
       ]
     },
     {
-      "person": "Georg Siegmund von Rosenberg"
+      "place": "vorbachzimmern"
     }
   ]
 }

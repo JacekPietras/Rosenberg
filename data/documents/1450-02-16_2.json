@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1450-02-16",
   "label": "Uissigheim",
   "entries": [
@@ -45,41 +44,28 @@
   "facts": [
     {
       "person": "Eberhard von Rosenberg",
-      "personTitle": [
-        "der Jüngere"
-      ],
       "type": "kin",
       "of": "Ulrich von Rosenberg",
       "term": "Vetter"
     },
     {
       "person": "Eberhard von Rosenberg",
-      "personTitle": [
-        "der Ältere"
-      ],
       "type": "parent",
-      "of": "Eberhard von Rosenberg",
-      "ofTitle": [
-        "der Jüngere"
-      ]
+      "of": "Eberhard von Rosenberg"
     },
     {
       "person": "Eberhard von Rosenberg",
-      "personTitle": [
-        "der Jüngere"
+      "type": "estate",
+      "placeIds": [
+        "boxberg-town"
       ],
-      "type": "generic",
-      "content": "transferred to his cousin Ulrich von Rosenberg the Boxberg share that his father had held as a 3,000-guilder pledge, in order to redeem the pledge."
-    },
-    {
-      "person": "Eberhard von Rosenberg",
-      "personTitle": [
-        "der Ältere"
-      ],
-      "type": "generic",
-      "content": "had received the Boxberg share as a 3,000-guilder pledge from Ulrich and Jörg von Rosenberg."
+      "estateType": "sold",
+      "propertyType": "estate",
+      "tenure": "unknown",
+      "description": "Transferred to his Vetter Ulrich von Rosenberg the Boxberg share that his father, also named Eberhard von Rosenberg, had held as a 3,000-guilder pledge from Ulrich and Jörg von Rosenberg, to redeem the pledge."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1377-10-26",
   "place": "Burglengenfeld",
   "label": "Uissigheim",
@@ -21,7 +20,8 @@
         "Vizedom zu Amberg"
       ],
       "type": "generic",
-      "content": "recorded a judgment obtained by the abbot of Prüll against Konrad Niezlein concerning property at Alling and unpaid rent."
+      "content": "recorded a judgment obtained by Abbot Hans of Prüll against Konrad Niezlein concerning property at Alling and unpaid rent."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

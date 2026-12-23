@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1333-06-30",
   "label": "Uissigheim",
   "entries": [
@@ -18,18 +17,10 @@
         "Vogt zu Dürn"
       ],
       "type": "generic",
-      "content": "seized Lauda."
-    },
-    {
-      "person": "vogt_zu_Durn",
-      "personTitle": [
-        "Ritter",
-        "Vogt zu Dürn"
-      ],
-      "type": "generic",
-      "content": "attempted to take Werbach, but Hanau and Hohenlohe invoked Balduin’s letter ordering fiefs to remain undisturbed."
+      "content": "reported to Archbishop Baldewin from Würzburg on his mission there with Johann von Riedern, advising him about the contested election of the bishop and their ongoing negotiations."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aschaffenburg"

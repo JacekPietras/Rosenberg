@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1478-02-22",
   "label": "Uissigheim",
   "entries": [
@@ -36,6 +35,23 @@
       "english": "Sale by Michel [I] von Rosenberg, knight, of half the greater and lesser tithes at Bobstadt to Andreas von Grumbach, Komtur of the Teutonic Order at Mergentheim, 1478 [22 February; abstract]."
     }
   ],
+  "facts": [
+    {
+      "person": "Michael von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "bobstadt"
+      ],
+      "estateType": "sold",
+      "propertyType": "tithe",
+      "tenure": "unknown",
+      "description": "Sold half of the great and small tithes at Bobstadt to the Mergentheim commander; the deed bears his seal and those of Arnold and Jörg von Rosenberg."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Andreas von Grumbach",
@@ -51,12 +67,6 @@
     },
     {
       "person": "Georg von Rosenberg"
-    },
-    {
-      "person": "Michael von Rosenberg",
-      "personTitle": [
-        "Ritter"
-      ]
     }
   ]
 }

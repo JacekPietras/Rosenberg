@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1379-11-25",
   "place": "Deidesheim",
   "label": "Uissigheim",
@@ -25,6 +24,7 @@
       "content": "was surety for Adolf of Mainz’s debt to Abraham von Jagstberg and Gottschalk of Mergentheim."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Adolf of Mainz"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1579",
   "label": "Uissigheim",
   "entries": [
@@ -10,9 +9,12 @@
       "english": "Partial account of Albrecht Christoph von Rosenberg’s income and expenditure. Accountant: not named.\n\nTerm: 1579/1580\n\nExtent: 1 booklet"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "was the subject of an account of his income and expenditure for 1579/1580."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

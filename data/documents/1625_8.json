@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1625-1626",
   "label": "Uissigheim",
   "research": "The archive inventories litigation at the Aub cent court, including a 1625–1626 protest by the Rosenberg lordship. The Uissigheim Rosenberg family possessed an Aub quarter share (data/books/ai_2026.json), and 1586_4.json identifies the neighboring Haltenbergstetten line by its brothers and property. The lordship’s court protest at Aub is consistent with those documented rights; the file also contains unrelated cases from 1594–1615, which should not be attributed individually to the family. Collection-level context: this is an archival description of an item within a larger file; it is not a transcription of the item.",
@@ -11,6 +10,14 @@
       "english": "2. protest by the von Rosenberg lordship against a penal mandate issued by the Würzburg regional court at the request of Johann Melchior Mohr of Würzburg in his legal dispute with Hans Armbknecht and the Jew Hirsch, both of Aub, 1625–1626"
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg lordship",
+      "type": "generic",
+      "content": "protested against a penal mandate issued in Johann Melchior Mohr’s lawsuit against Hans Armbknecht and Jud Hirsch of Aub."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aub"

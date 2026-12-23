@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1452-03-21",
   "label": "Uissigheim",
   "entries": [
@@ -30,15 +29,37 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Hans von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "hirschlanden"
+      ],
+      "estateType": "acquired",
+      "propertyType": "settlement",
+      "tenure": "fief",
+      "description": "Received half of Hirschlanden with its appurtenances as a hereditary and castle fief from Count Georg zu Wertheim; his late father had held it."
+    },
+    {
+      "person": "Hans von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "wertheim"
+      ],
+      "estateType": "acquired",
+      "propertyType": "rent",
+      "tenure": "fief",
+      "description": "Received six pounds of Burglehen revenue to be earned at Wertheim; his late father had held it."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Georg zu Wertheim",
       "personTitle": [
         "Graf zu Wertheim"
       ]
-    },
-    {
-      "person": "Hans von Rosenberg"
     },
     {
       "place": "hirschlanden"

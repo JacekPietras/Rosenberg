@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1537",
   "label": "Uissigheim",
   "entries": [
@@ -46,10 +45,11 @@
     {
       "person": "Hans Thomas von Rosenberg",
       "type": "generic",
-      "content": "was a party to negotiations with the former Swabian League or the Pfalzgraf.",
+      "content": "was involved in negotiations with the former Swabian League or the Palatinate.",
       "date": "1537-08"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "katzenelnbogen"

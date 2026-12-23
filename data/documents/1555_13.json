@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1555",
   "label": "Uissigheim",
   "entries": [
@@ -13,10 +12,15 @@
       "english": "Former Swabian League: negotiations at Ulm between the estates of the former Swabian League and Albrecht von Rosenberg concerning the return of Boxberg."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
-    },
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "was in negotiations with the former Swabian League at Ulm concerning the return of Boxberg."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "boxberg-town"
     }

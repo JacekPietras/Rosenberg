@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1558",
   "label": "Uissigheim",
   "entries": [
@@ -768,12 +767,15 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Zaisolph von Rosenberg",
       "personTitle": [
-        "zu Haltenbergstetten"
-      ]
+        "zu Niederstetten"
+      ],
+      "type": "generic",
+      "content": "was particularly concerned in the recorded feudal matters from 1558 and 1563–1570."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

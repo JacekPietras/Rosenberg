@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1401-10-03",
   "label": "Uissigheim",
   "entries": [
@@ -28,25 +27,18 @@
       "personTitle": [
         "Ritter"
       ],
-      "type": "generic",
-      "content": "received the small and great tithes in Lohr as a fief from King Ruprecht."
-    },
-    {
-      "person": "Hans von Rosenberg",
-      "personTitle": [
-        "Ritter"
-      ],
-      "type": "generic",
-      "content": "was enfeoffed by King Ruprecht with the great and small tithes in the village of Lor between Rothenburg an der Tauber and Insingen."
+      "type": "estate",
+      "estateType": "acquired",
+      "propertyType": "tithe",
+      "tenure": "fief",
+      "description": "Received the great and small tithes in the village of Lohr between Rothenburg an der Tauber and Insingen as a fief from King Ruprecht.",
+      "placeIds": [
+        "lohr"
+      ]
     }
   ],
+  "need_fact_review": false,
   "mention": [
-    {
-      "person": "König Ruprecht",
-      "personTitle": [
-        "König"
-      ]
-    },
     {
       "place": "lohr"
     },

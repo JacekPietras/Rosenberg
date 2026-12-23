@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1555",
   "label": "Uissigheim",
   "entries": [
@@ -10,13 +9,23 @@
       "english": "Legal dispute before the Imperial Chamber Court between Zaisolph von Rosenberg or his heirs, on the one side as plaintiffs, and the feudal and ownership heirs of the deceased Albrecht von Rosenberg zu Boxberg (Hans Karius von Rosenberg, Eberhard von Stetten, and Eberhard von Layen, or their heirs), on the other, concerning a claim of 8,000 florins. The claim was made by Zaisolph von Rosenberg against Albrecht von Rosenberg's heirs for compensation owed by the imperial city of Nuremberg for its incursion into the lordship of Haltenbergstetten. Date range: (1555–1562), 1572–1631"
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Albrecht von Rosenberg",
       "personTitle": [
         "zu Boxberg"
-      ]
+      ],
+      "type": "death",
+      "diedBefore": "1563"
     },
+    {
+      "subject": "the heirs of Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "were defendants in a lawsuit brought by Zaisolf von Rosenberg or his heirs over an 8,000-gulden claim arising from Nuremberg’s incursion into Haltenbergstetten; the proceedings span 1555–1562."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Eberhard von Stetten"
     },

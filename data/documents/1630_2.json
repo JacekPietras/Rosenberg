@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1630",
   "label": "Uissigheim",
   "entries": [
@@ -10,10 +9,15 @@
       "english": "Georg Sigmund von Eyb: borrowing 4,000 guilders from Albrecht Christoph von Rosenberg and sale of his share of the tithe at Seckach to Electoral Mainz.\n\nDates: 1630\n\nExtent: 9 items"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
-    },
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "lent 4,000 gulden to Georg Sigmund von Eyb."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "mainz"
     }

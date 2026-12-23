@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1436-10-05",
   "label": "Uissigheim",
   "entries": [
@@ -73,36 +72,37 @@
       "of": "Georg von Rosenberg"
     },
     {
-      "person": "Konrad von Rosenberg",
-      "personTitle": [
-        "Ritter"
+      "person": "arnold_boxberg",
+      "type": "estate",
+      "estateType": "sold",
+      "propertyType": "estate",
+      "tenure": "unknown",
+      "placeIds": [
+        "boxberg"
       ],
-      "type": "title"
+      "description": "Sold his quarter of Boxberg to his sons Ulrich and Jörg for 6,500 gulden, jointly with his wife Christine von Handschuhsheim; Arnold and Christine had previously bought the quarter from Ritter Konrad von Rosenberg."
     },
     {
-      "person": "arnold_boxberg",
+      "person": "Kunz von Rosenberg",
       "type": "generic",
-      "content": "sold their quarter of Boxberg to their sons Ulrich and Jörg von Rosenberg together with his wife Christine von Handschuhsheim."
+      "content": "sealed the sale charter."
     },
     {
-      "person": "Christiana von Handschuhsheim",
+      "person": "Anselm von Rosenberg",
       "type": "generic",
-      "content": "sold their quarter of Boxberg to their sons Ulrich and Jörg von Rosenberg together with her husband Arnold von Rosenberg."
-    },
-    {
-      "person": "arnold_boxberg",
-      "type": "generic",
-      "content": "had previously bought their quarter of Boxberg from Konrad von Rosenberg, Ritter, together with his wife Christine von Handschuhsheim."
-    },
-    {
-      "person": "Christiana von Handschuhsheim",
-      "type": "generic",
-      "content": "had previously bought their quarter of Boxberg from Konrad von Rosenberg, Ritter, together with her husband Arnold von Rosenberg."
+      "content": "sealed the sale charter."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"
+    },
+    {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ]
     }
   ]
 }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1377-07-29",
   "label": "Uissigheim",
   "entries": [
@@ -22,6 +21,7 @@
       "content": "was owed money by Adolf, elect of Mainz, who arranged its repayment."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Adolf of Mainz"

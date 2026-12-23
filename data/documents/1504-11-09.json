@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1504-11-09",
   "label": "Uissigheim",
   "entries": [
@@ -21,10 +20,18 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Philipp von Rosenberg"
-    },
+      "person": "Philipp von Rosenberg",
+      "personTitle": [
+        "erwählter Bischof zu Speyer"
+      ],
+      "type": "generic",
+      "content": "Was authorized by Pope Julius II to receive episcopal consecration after taking the prescribed oath."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "speyer"
     }

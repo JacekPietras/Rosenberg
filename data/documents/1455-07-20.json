@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1455-07-20",
   "label": "Uissigheim",
   "research": "The Nuremberg archival abstract identifies Jorg von Rossenberg by the distinctive office Amtmann zu Bischofsheim and service to the archbishop of Mainz. 1456-02-27.json and 1457-07-24.json repeat that name, office, principal and safe-conduct duty, confirming a continuing official; however, they do not themselves establish his family. The 1458_1.json dispute concerns Georg and Hans von Rosenberg and a farm near Tauberbischofsheim but does not prove that Georg was the official or identify his house. Uissigheim is possible, but a specific family link is still needed.",
@@ -33,13 +32,18 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Georg von Rosenberg",
       "personTitle": [
         "Amtmann zu Bischofsheim"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "granted safe conduct to the Nuremberg merchants traveling to the Frankfurt autumn fair."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "mainz"
     },

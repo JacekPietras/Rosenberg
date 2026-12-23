@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1605-02-09",
   "label": "Uissigheim",
   "research": "The archive names Georg Sigmund von Rosenberg as feoffee with Martin Konrad von Eyb and Joachim Christoph von Seckendorff for the underage sons Albrecht Ludwig and Hans Christoph of Gottfried von Seckendorff. 1605-01-07.json records the same specific guardians and wards and calls Georg Sigmund zu Haltenbergstetten, directly identifying the Uissigheim Rosenberg family. The present abstract lacks his seat, so the cross-document match is material.",
@@ -14,15 +13,20 @@
       "english": "Prince-Bishop Julius zu Wirtzburg enfeoffs Georg Siegmund von Rosenberg, Martin Conrad von Eib, and Joachim Christoph von Seckendorf, as feoffees for the underage sons Albrecht Ludwig and Hans Christoph of the late Gotfried von Seckendorf zu Sugenheim, with properties and rights at Niedern Zenn, Alten Obernbern, Sundernach, Sulzfeldt, and Illeßheim (as in no. 1276). Seal: A.\n\nNote: On the fold: \"Johann Servatius von Diemantstein ss., Johann Burckhardt D. ss., Johann Dechandt ss.\""
     }
   ],
+  "facts": [
+    {
+      "person": "Georg Siegmund von Rosenberg",
+      "type": "generic",
+      "content": "acted as feoffee for the underage sons of the late Gottfried von Seckendorff when Bishop Julius enfeoffed them with properties and rights at Niedern Zenn, Alten Obernbern, Sundernach, Sulzfeld and Illesheim."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Fürstbischof Julius",
       "personTitle": [
         "Fürstbischof zu Würzburg"
       ]
-    },
-    {
-      "person": "Georg Siegmund von Rosenberg"
     },
     {
       "person": "Gotfried von Seckendorf",

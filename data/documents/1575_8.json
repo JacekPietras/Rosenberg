@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1575-1583",
   "label": "Uissigheim",
   "entries": [
@@ -13,15 +12,20 @@
       "english": "Aub: dispute between Konrad von Rosenberg zu Waldmannshofen and the community of Aub (Ochsenfurt district) over the setting of stones and boundary markers. Includes proceedings before the imperial provincial court of Franconia."
     }
   ],
-  "mention": [
-    {
-      "place": "aub"
-    },
+  "facts": [
     {
       "person": "Konrad von Rosenberg",
       "personTitle": [
         "zu Waldmannshofen"
-      ]
+      ],
+      "type": "generic",
+      "content": "was involved in a dispute with the community of Aub over boundary stones and boundary marking."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "aub"
     }
   ]
 }

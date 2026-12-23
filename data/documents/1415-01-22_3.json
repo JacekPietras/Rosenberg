@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1415-01-22",
   "place": "Konstanz",
   "label": "Uissigheim",
@@ -11,10 +10,15 @@
       "english": "He transfers to Arnold and Eberhard von Rosenberg the appointment of Schultheissen and lay judges, as well as high jurisdiction in the village of Schweigern. [At the mandate of the reverend lord Michael de Priest, canon of Wrocław, Ladewig] Further particulars follow."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Arnold von Rosenberg"
-    },
+      "person": "Arnold von Rosenberg",
+      "type": "generic",
+      "content": "received, jointly with Eberhard von Rosenberg, the appointment of the village reeve and aldermen and high jurisdiction in Schweigern."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Eberhard von Rosenberg"
     },

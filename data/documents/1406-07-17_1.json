@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1406-07-17",
   "label": [
     "to review",
@@ -16,10 +15,26 @@
       "english": "Erzbischof Hans agrees that Eberhard von Rosenberg may settle a revocable dower on his wife Anna Bebinberg out of fief property in the castle and territory of Walldürn."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Eberhard von Rosenberg"
+      "person": "Eberhard von Rosenberg",
+      "type": "spouse",
+      "of": "Anna von Bebenburg"
     },
+    {
+      "person": "Eberhard von Rosenberg",
+      "type": "estate",
+      "estateType": "sold",
+      "propertyType": "estate",
+      "tenure": "fief",
+      "placeIds": [
+        "wallduern"
+      ],
+      "description": "Assigned his wife Anne von Bebenburg a revocable dower in fief property in Dürn castle and its district."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "wallduern"
     }

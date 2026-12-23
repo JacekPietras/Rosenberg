@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1514",
   "label": [
     "to review",
@@ -168,10 +167,15 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Georg von Rosenberg"
-    },
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "sent a letter to Duke Ulrich concerning support against the Poor Conrad uprising."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Lorenz of Würzburg"
     },

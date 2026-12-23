@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1557",
   "label": "Uissigheim",
   "entries": [
@@ -10,12 +9,20 @@
       "english": "Disputes and legal proceedings with Zaisolph von Rosenberg concerning the tithe rights at Ermershausen and death duties at Haltenbergstetten.\n\nTerm: 1557–1558\n\nExtent: 1 file."
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "personTitle": [
+        "zu Niederstetten"
+      ],
+      "type": "generic",
+      "content": "was involved in disputes and legal proceedings over the tithe at Ermershausen and death duties at Haltenbergstetten."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "niederstetten"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1577-1578",
   "label": "Uissigheim",
   "entries": [
@@ -13,6 +12,14 @@
       "english": "Copy of a judgment of the Würzburg fief court in the dispute between Philipp, Jakob, Konrad, Hans and Christoph von Rosenberg on the one hand and Wolf, Hans, Jakob and Joachim Wolfskehl on the other, concerning the feudal status of properties of the Rosenberg family there."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "was in dispute with the von Wolfskehl family over the feudal status of Rosenberg family properties."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Christoph von Rosenberg"
@@ -34,6 +41,9 @@
     },
     {
       "place": "rosenberg-town"
+    },
+    {
+      "place": "wolffskeel"
     },
     {
       "place": "wurzburg"

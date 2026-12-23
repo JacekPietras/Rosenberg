@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1588-04-10",
   "label": "Uissigheim",
   "entries": [
@@ -27,6 +26,7 @@
       "content": "waived her inheritance from her parents after they compensated her."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Heinrich von Fleckenstein"

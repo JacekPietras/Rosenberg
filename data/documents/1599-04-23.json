@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1599-04-23",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Widow Agatha von Helmstatt of Waibstadt, née von Massenbach, sells to Widow Maria Agatha von Sternenfels of Kürnbach (\"Kirn-\"), née von Weitershausen, an annuity of 40 florins for 800 florins and pledges a rent deed of the community of Haldenbergstetten, subject to Siegmund von Rosenberg, over 1000 florins dated 24 June 1590 as collateral. Seals and signature: The issuer and her son-in-law Veit von Sternenfels of Ochsenburg\n\nTime span: 1599 (1599 April 23 (May 2))"
     }
   ],
+  "facts": [
+    {
+      "person": "Siegmund von Rosenberg",
+      "type": "generic",
+      "content": "was named as the authority over the community of Haldenbergstetten, whose 1590 rent deed was pledged as collateral in a later annuity transaction."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Agatha von Helmstatt"
@@ -22,9 +29,6 @@
     },
     {
       "place": "niederstetten"
-    },
-    {
-      "person": "Siegmund von Rosenberg"
     },
     {
       "person": "Veit von Sternenfels"

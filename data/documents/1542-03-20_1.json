@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1542-03-20",
   "label": "Uissigheim",
   "entries": [
@@ -26,9 +25,10 @@
     {
       "person": "Juliana von Rosenberg",
       "type": "generic",
-      "content": "was named with her husband Georg von Leutzenbronn as a creditor under a bond from the community of Baldersheim for a principal sum and annual interest."
+      "content": "and her husband Georg von Leutzenbronn were creditors under a bond from the community of Baldersheim for 2,000 florins principal and 100 florins annual interest."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "baldersheim"

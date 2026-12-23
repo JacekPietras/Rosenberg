@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1346-11-10",
   "label": "Uissigheim",
   "entries": [
@@ -20,6 +19,7 @@
       "content": "with the other guardians of Mainz sold Burg Schauenburg and the villages Handschuhsheim and Dossenheim to Friedrich, Heinrich and Wilhelm von Handschuhsheim with right of redemption."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Friedrich von Handschuhsheim"

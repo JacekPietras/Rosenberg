@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1445",
   "label": "Uissigheim",
   "entries": [
@@ -16,10 +15,59 @@
       "personTitle": [
         "der Jüngere"
       ],
-      "type": "generic",
-      "content": "received from Bishop Gottfried of Würzburg a fief comprising one third of the tithe at Osterburken, a share in Bofsheim, a share in Rosenberg Castle, and a share in the village of Espelbach."
+      "type": "estate",
+      "placeIds": [
+        "osterburken"
+      ],
+      "estateType": "acquired",
+      "propertyType": "tithe",
+      "tenure": "fief",
+      "description": "Received a third share of the tithe at Osterburken as a fief from Bishop Gottfried of Würzburg."
+    },
+    {
+      "person": "Hans von Rosenberg",
+      "personTitle": [
+        "der Jüngere"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "boffsheim"
+      ],
+      "estateType": "acquired",
+      "propertyType": "estate",
+      "tenure": "fief",
+      "description": "Received a share of the holding at Bofsheim as a fief from Bishop Gottfried of Würzburg."
+    },
+    {
+      "person": "Hans von Rosenberg",
+      "personTitle": [
+        "der Jüngere"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "rosenberg"
+      ],
+      "estateType": "acquired",
+      "propertyType": "castle",
+      "tenure": "fief",
+      "description": "Received a share of Rosenberg Castle as a fief from Bishop Gottfried of Würzburg."
+    },
+    {
+      "person": "Hans von Rosenberg",
+      "personTitle": [
+        "der Jüngere"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "esselbach"
+      ],
+      "estateType": "acquired",
+      "propertyType": "settlement",
+      "tenure": "fief",
+      "description": "Received a share of the village of Espelbach as a fief from Bishop Gottfried of Würzburg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Gotfried",

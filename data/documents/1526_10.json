@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1526",
   "label": "Uissigheim",
   "entries": [
@@ -20,6 +19,7 @@
       "content": "was the defendant in a process for which the Amtmann zu Tauberzell was to testify."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "herrieden"

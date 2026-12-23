@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1521-04-08",
   "label": "Uissigheim",
   "entries": [
@@ -47,20 +46,6 @@
   ],
   "facts": [
     {
-      "person": "Ludwig von der Pfalz",
-      "personTitle": [
-        "Kurfürst"
-      ],
-      "type": "title"
-    },
-    {
-      "person": "Friedrich von der Pfalz",
-      "personTitle": [
-        "Pfalzgraf"
-      ],
-      "type": "title"
-    },
-    {
       "person": "Hans Melchior von Rosenberg",
       "type": "generic",
       "content": "relinquished his share in Boxberg, its bastion and town, and their appurtenances to his liege lords Elector Ludwig and Count Palatine Friedrich."
@@ -74,17 +59,20 @@
       "person": "Hans Melchior von Rosenberg",
       "type": "generic",
       "content": "held Boxberg, its bastion and town, and their appurtenances as fiefs from Elector Ludwig and Count Palatine Friedrich."
+    },
+    {
+      "person": "Hans Ulrich von Rosenberg",
+      "type": "sibling",
+      "of": "Hans Melchior von Rosenberg"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bartholomäus Hund von Wenkheim"
     },
     {
       "place": "boxberg-town"
-    },
-    {
-      "person": "Hans Ulrich von Rosenberg"
     }
   ]
 }

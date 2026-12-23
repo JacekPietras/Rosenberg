@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1553",
   "label": "Uissigheim",
   "entries": [
@@ -13,14 +12,19 @@
       "english": "Albrecht von Rosenberg zu Boxberg, Ritter (acceptance of the Rothenburg preacher Konrad Hochmut as a preacher in Boxberg)"
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Albrecht von Rosenberg",
       "personTitle": [
         "Ritter",
         "zu Boxberg"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "accepted the Rothenburg preacher Conrad Hochmut as a preacher in Boxberg."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "boxberg-town"
     },

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1509-02-22",
   "label": "Uissigheim",
   "entries": [
@@ -25,6 +24,7 @@
       "content": "sealed the lease of meadows in the Hessbach to men from Bobstadt by the Teutonic Order at Mergentheim."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bobstadt"

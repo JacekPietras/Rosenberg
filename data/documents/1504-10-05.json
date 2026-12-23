@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1504-10-05",
   "place": "Im Feldlager zu Langkampfen bei Kufstein",
   "label": "Uissigheim",
@@ -11,12 +10,17 @@
       "english": "Heinrich Slebusch, the city of Cologne's envoy at the royal court, reports to the city of Cologne: (1) Slebusch has sent no report since Regensburg (15 September). The King has sent mandates to all Imperial cities, reporting on the war and requesting help. The mandate to Cologne has not yet been sent. (2) The next day (16 September) the King left Regensburg and travelled via Munich to Schwaz. Most of the troops are stationed at Rattenberg on the Inn and at Rosenheim. Between them lies Kufstein, where the army is now encamped in four divisions. (3) On Saturday after St Matthew's Day (28 September), the King remained at Schwaz. Slebusch learned that many letters had arrived from Daniel Ruwen (Ruhe, the King's solicitor in Rome). Slebusch approached Dr Collauer, since M. Lang had ridden to Augsburg. They discussed the jubilee money, which is the King's own proper property. Of all the Imperial cities and bishops that have paid the jubilee money, Cologne alone is an exception: to the King's detriment and for the Pope's benefit, the city withholds it from the King. (4) The King is before Kufstein, a very strong fortress, with four divisions. This evening (5 October) he began the bombardment; the guns were mocked. The King is personally in the field every day. (5) Kufstein is among the towns awarded to the King by the arbitration at Augsburg (no. 18630), but the award could not be enforced because Kufstein had meanwhile defected again to the Palatines and admitted 400 men. To warn the other towns supporting the Palatines, the King now intends to capture castle and town of Kufstein, even if he must destroy them to their foundations. The people of Kufstein are not as frightened as those of Ortenburg in Breisgau were. Once he has achieved his aim, he intends to march against Wasserburg, which has also defected from him. (6) Herzogin Elisabeth allegedly died of the red flux (15 September). But Georg von Rosenberg, Wisbeck, and the Bischof of Freising continue the war as maternal uncles and guardians of the surviving children and heirs. But after the deaths of both parents and against the will of the old Pfalzgraf (Philipp), this cannot last long. (7) Herzog Philibert of Savoy, the King's son-in-law, has also died (10 September), to the King's great sorrow for many reasons, especially because of the Swiss. (8) The King has released the 800 Bohemians who, fortunately for them, were his personal prisoners held at Regensburg. He spared their lives with a particular purpose: they were to spread in their homeland the King's reputation and the story of the battle (at Wenzenbach) and the Bohemian losses, since they had been made to inspect the dead on the battlefield. People in Bohemia should know this too, for among the prisoners were defenseless people, over 200 young camp followers scarcely older than sixteen. In the camp at Nieder-Langkamp near Kufstein, 5 October 1504."
     }
   ],
+  "facts": [
+    {
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "served as uncle and guardian of the children and heirs of Duke Georg of Bavaria-Landshut and continued the war after Duchess Elisabeth’s death"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "freising"
-    },
-    {
-      "person": "Georg von Rosenberg"
     }
   ]
 }

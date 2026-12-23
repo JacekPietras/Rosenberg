@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1580-03-23",
   "label": "Uissigheim",
   "entries": [
@@ -14,9 +13,10 @@
     {
       "subject": "the von Rosenberg family",
       "type": "generic",
-      "content": "settled with the von Wolfskeel family what was to be addressed when the latter received allodial property at Rosenberg."
+      "content": "settled with the von Wolfskeel family matters concerning the transfer of allodial properties at Rosenberg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

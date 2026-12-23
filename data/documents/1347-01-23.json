@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1347-01-23",
   "label": "Uissigheim",
   "entries": [
@@ -72,6 +71,7 @@
       "content": "guaranteed for Kraft von Hohenlohe that Katharina and her future husband would make no claim against him concerning Zimmern Castle."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Dietrich von Zimmern"

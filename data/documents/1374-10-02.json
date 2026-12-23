@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1374-10-02",
   "label": "Uissigheim",
   "transcribed": true,
@@ -36,17 +35,10 @@
         "Vizedom zu Amberg"
       ],
       "type": "generic",
-      "content": "acknowledged a loan to the Burggrafen of Nürnberg."
-    },
-    {
-      "person": "vitztum_zu_Heidelberg",
-      "personTitle": [
-        "Vizedom zu Amberg"
-      ],
-      "type": "generic",
-      "content": "acknowledged receiving payment from the citizens of Nürnberg on behalf of the Burggraf zu Nürnberg."
+      "content": "acknowledged receiving 2,500 Nuremberg gulden from the citizens of Nuremberg for the Burggraf of Nuremberg and discharged them of the debt."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "amberg"

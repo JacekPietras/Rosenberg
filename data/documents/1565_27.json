@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1565",
   "label": [
     "to review",
@@ -16,12 +15,17 @@
       "english": "Grain-tithe matters of the lordship of Haltenbergstetten.\n\nDate range: (1508, 1556), 1565, 1575, 1667–1744\n\nContains, among other things: 1. Disputes between Zaisolph von Rosenberg and Hans von Finsterlohe over the boundary between Laudenbach and Neubronn, (1508) 1565"
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "was in dispute with Hans von Finsterlohe over the boundary between Laudenbach and Neubronn."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "niederstetten"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

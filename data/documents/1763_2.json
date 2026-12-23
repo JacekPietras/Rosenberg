@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1763-1798",
   "label": [
     "to review",
@@ -19,6 +18,15 @@
       "english": "Rosenberg\n\nImpairment of the income from the parish benefices in Rosenberg (Buchen district).\n\nContains/Enclosures: Enclosed: decree of execution by Prince Carl von Löwenstein-Wertheim for the distribution of church, parish, and school revenues from 1763."
     }
   ],
+  "facts": [
+    {
+      "subject": "the parish fief revenues at Rosenberg",
+      "type": "generic",
+      "content": "were affected by an order redistributing church, parish and school income.",
+      "date": "1763"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "buchen"

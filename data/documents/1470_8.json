@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1470",
   "label": "Uissigheim",
   "entries": [
@@ -17,9 +16,10 @@
     {
       "person": "Georg von Rosenberg",
       "type": "generic",
-      "content": "was involved in matters concerning Fulda with Mainz and Würzburg."
+      "content": "was the subject of a fragmentary file concerning Fulda, Mainz, and Würzburg"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "fulda-cathedral"

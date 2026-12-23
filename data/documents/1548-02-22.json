@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1548-02-22",
   "label": "Uissigheim",
   "entries": [
@@ -17,13 +16,7 @@
       ]
     }
   ],
-  "facts": [
-    {
-      "person": "Juliana Leutzenbrunnerin",
-      "type": "generic",
-      "content": "received a further annual rent of 100 florins from the chamber revenues for 2,000 florins."
-    }
-  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Juliana von Rosenberg",

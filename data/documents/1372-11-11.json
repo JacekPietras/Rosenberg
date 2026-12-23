@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1372-11-11",
   "label": "Uissigheim",
   "entries": [
@@ -18,6 +17,34 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Eberhard von Uissigheim",
+      "personDeceased": true,
+      "type": "parent",
+      "of": "Kunz von Uissigheim",
+      "ofTitle": [
+        "Edelknecht"
+      ]
+    },
+    {
+      "person": "Kunz von Uissigheim",
+      "personTitle": [
+        "Edelknecht"
+      ],
+      "type": "spouse",
+      "of": "Anna"
+    },
+    {
+      "person": "Kunz von Uissigheim",
+      "personTitle": [
+        "Edelknecht"
+      ],
+      "type": "generic",
+      "content": "with his wife Anne, sold annual rents, vineyards, and other rights at Dienstadt, together with their share of the orchard behind Dienstadt wood, to Ruoker Egen and Elsebet for 103 gulden, excepting their share of the wine tithe."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bischofsheim"
@@ -26,18 +53,9 @@
       "place": "dienstadt"
     },
     {
-      "person": "Eberhard von Uissigheim"
-    },
-    {
       "person": "Heinrich Seman von Königheim",
       "personTitle": [
         "Vogt zu Schweinberg"
-      ]
-    },
-    {
-      "person": "Kunz von Uissigheim",
-      "personTitle": [
-        "Edelknecht"
       ]
     }
   ]

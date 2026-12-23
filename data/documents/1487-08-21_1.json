@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1487-08-21",
   "place": "Nürnberg",
   "label": "Uissigheim",
@@ -17,6 +16,14 @@
       "english": "At the request of Bishop Rudolf (II) of Würzburg, the King and Emperor absolves the brothers and cousins Georg, Arnold and Friedrich von Rosenberg and their helpers and adherents from the Empire’s ban and aggravated ban, proceedings, penalties, and fines, after the Bishop has reached an agreement with them."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "was absolved by Emperor Friedrich of imperial bans, proceedings, penalties and fines after Bishop Rudolf of Würzburg reached an agreement with the family."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Arnold von Rosenberg"

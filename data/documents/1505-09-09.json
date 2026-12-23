@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1505-09-09",
   "label": "Uissigheim",
   "entries": [
@@ -10,10 +9,15 @@
       "english": "Hartmann von Stockheim, Master of the Teutonic Order, writes to Ulrich von Württemberg, Herzog concerning a court day to settle a dispute with Marx Ziegler, a serf of Württemberg, and asks for advice on what he should do in the proceedings against Arnold von Rosenberg.\n\nTerm: 9 September 1505 (Tuesday after the Nativity of Mary)"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Arnold von Rosenberg"
-    },
+      "person": "Arnold von Rosenberg",
+      "type": "generic",
+      "content": "Was a party to a dispute about which Hartmann von Stockheim asked Duke Ulrich of Württemberg for advice."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Hartmann von Stockheim"
     }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1515-10-18",
   "label": "Uissigheim",
   "entries": [
@@ -10,15 +9,20 @@
       "english": "18 October 1515 (Luke), Neuenstein\nAlbrecht von Hohenlohe, Graf grants Philipp von Uissigheim as a man’s fief the properties he inherited from his brother Arnold: one quarter each of Herrenzimmern Castle, the villages and hamlets of Rüsselhausen and Herrenzimmern, the fishing waters in the Aschbach as far as the Tauber, and the right of patronage at Rüsselhausen.\nIssuer’s seal: the issuer.\nOriginal; parchment.\n\n1 seal; remainder.\n\nDate range: 18 October 1515\n\nExtent: 1 charter"
     }
   ],
+  "facts": [
+    {
+      "person": "Philipp von Uissigheim",
+      "type": "generic",
+      "content": "received from Graf Albrecht von Hohenlohe as male fiefs the quarter shares in Herrenzimmern Castle, the villages and hamlets of Rüsselhausen and Herrenzimmern, fishing rights in the Aschbach to the Tauber, and church patronage at Rüsselhausen; he had inherited these holdings from his brother Arnold."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Hohenlohe",
       "personTitle": [
-        "Graf"
+        "Graf von Hohenlohe"
       ]
-    },
-    {
-      "person": "Philipp von Uissigheim"
     }
   ]
 }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1612-11-13",
   "label": [
     "to review",
@@ -19,10 +18,15 @@
       "english": "The Imperial Court of Rottweil (administrator of the governor's office: as in the preceding document, above no. 1428) informs the council of Schweinfurt that Georg Siegmund von Rosenberg had the court at Rottweil enter Veit Ulrich von Masbach into its ban as a guarantor for Grumbach against the now deceased Wolf Ulrich von Knöringen, and orders that the outlaw be given neither lodging nor food or drink, nor otherwise have dealings with anyone."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Georg Siegmund von Rosenberg"
-    },
+      "person": "Georg Siegmund von Rosenberg",
+      "type": "generic",
+      "content": "had Veit Ulrich von Masbach entered into the Rottweil court ban as a guarantor for Grumbach."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "grumbach"
     },

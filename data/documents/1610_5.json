@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1610",
   "place": "Rosenberg",
   "label": "Uissigheim",
@@ -19,6 +18,7 @@
       "content": "had the church at Rosenberg enlarged."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

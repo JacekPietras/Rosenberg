@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1430",
   "label": "Uissigheim",
   "entries": [
@@ -13,6 +12,17 @@
       "english": "Debt instrument the Pfandinhaber Weikersheims and the benachbarten villages, Eberhard von Neipperg, Konrad von Rosenberg zu Bartenstein, Stephan von Adelsheim and Hans von Gemmingen, gegenüber Bishop Johann II. von Würzburg as Lehenherrn 1430 (Q 103);"
     }
   ],
+  "facts": [
+    {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "zu Bartenstein"
+      ],
+      "type": "generic",
+      "content": "Was among the pledgeholders of Weikersheim and neighboring villages who issued a pledge acknowledgment to Bishop Johann II of Würzburg, their feudal lord, in 1430."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Hans",
@@ -25,12 +35,6 @@
     },
     {
       "person": "Hans von Gemmingen"
-    },
-    {
-      "person": "Konrad von Rosenberg",
-      "personTitle": [
-        "zu Bartenstein"
-      ]
     },
     {
       "person": "Stephan von Adelsheim"

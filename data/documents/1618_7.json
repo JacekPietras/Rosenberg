@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1618-1620",
   "label": "Uissigheim",
   "entries": [
@@ -13,13 +12,20 @@
       "english": "Ancillary plaintiffs/applicants/interveners: Georg Christoph von Ehrenberg zu Weckbach, Pleikhard von Helmstatt zu Hinsingen, Electoral Palatine councillor and Vizedom at Neustadt an der Haardt, and Philipp Zandt (von Merl) zu Mönchzell, as guardians of the children of Wolf Albrecht von Ehrenberg, Ernst Dietrich and Maria Agnes von Ehrenberg. Ancillary defendants/interveners: Albrecht Christoph von Rosenberg zu Rosenberg and Waldmannshofen, captain of the Odenwald knightly canton; Hans Philipp von Crailsheim zu Hornberg and Erkenbrechtshausen, Margrave of Brandenburg’s privy councillor; and Christoph Albrecht Voit von Rieneck zu Zellingen, prince-bishopric of Würzburg councillor and official at Schwanberg, as guardians of the children of Hans Rüd von Kollenberg zu Bödigheim, Eberstadt, and Sindolsheim—Wolfgang Albrecht and Valentin Heinrich Rüd von Kollenberg—and Pankraz Christoph Rüd von Kollenberg zu Eubigheim as an interested party.\n\nThe case concerns attachment to secure a debt. In 1617 the interested party promised the plaintiffs to pay debts of 4,216 gulden incurred by his father Christoph Rüd von Kollenberg, but did not keep that promise. The plaintiffs sought attachment of the 4,000-gulden purchase price received by the interested party for selling his share in Bödigheim to the defendant guardianship. The guardians and interested party objected that the claims of Christoph Rüd von Kollenberg’s widow and sister, Sibylla Walburga Greck von Kochendorf and Barbara Rüd von Kollenberg, for dowries brought or promised should be paid first, and that the plaintiffs’ claims were sufficiently secured by transfer of the Rüdt farm at Buchen pledged as collateral. Proceedings before the Reichskammergericht: 1618–1620. The file includes debt acknowledgments by the interested party (1617) and his father (1611).\n\nContents note: Register gives the start of proceedings as 1618."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Albrecht Christoph von Rosenberg",
       "personTitle": [
-        "zu Rosenberg"
-      ]
-    },
+        "Hauptmann des Ritterkantons Odenwald",
+        "zu Rosenberg",
+        "zu Waldmannshofen"
+      ],
+      "type": "generic",
+      "content": "served as a guardian for the children of Hans Rüdt von Collenberg in a debt attachment proceeding."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Barbara Rüd von Kollenberg"
     },

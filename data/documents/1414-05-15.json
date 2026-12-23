@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1414-05-15",
   "label": "Uissigheim",
   "entries": [
@@ -10,12 +9,17 @@
       "english": "Findings of the inquiry by Mainwart, parish priest of Baldoldsheim; Jakob Lochner, Vogt zu Archshofen; Konrad von Wittstadt, called Hagenbach; and Reinhard von Uissigheim, concerning the rights of the Lords of Weinsberg in Hopferstatt.\nParchment; seals: Mainwart, parish priest of Baldoldsheim; Jakob Lochner; Konrad von Wittstadt; Reinhard von Uissigheim.\n\nTerm: 15 May 1414, place of issue not stated\n\nExtent: 1 charter"
     }
   ],
+  "facts": [
+    {
+      "person": "Reinhard von Uissigheim",
+      "type": "generic",
+      "content": "participated in an investigation concerning the rights of the lords of Weinsberg in Hopferstatt."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Konrad von Wittstadt"
-    },
-    {
-      "person": "Reinhard von Uissigheim"
     },
     {
       "place": "weinsberg"

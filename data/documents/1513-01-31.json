@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1513-01-31",
   "label": "Uissigheim",
   "entries": [
@@ -17,6 +16,7 @@
       "content": "served Seivfridt von Rosenberg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Siegfried von Rosenberg"

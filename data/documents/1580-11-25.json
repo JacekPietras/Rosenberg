@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1580-11-25",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,17 @@
       "english": "Jost von Ehenheim zu Hölach's letter of feud renunciation, issued upon his release from prison at Uffenheim, states that at a public church fair at Wallmersbach he not only cut and stabbed the margrave's arms on the caps and sleeves of the musicians hired for the occasion in an open tavern, but also publicly opposed the margrave, his feudal lord, on the open road with drawn weapon and terrible oaths over the margrave's rights of protection over the church fair there. He undertakes: 1) to make a public apology to the margrave or his appointed governors and councillors; 2) to pay all costs, board, and provisions; 3) not to punish or avenge his imprisonment on anyone; 4) immediately to withdraw and abandon the justification he had brought against the margrave before the Imperial Chamber Court in seeking his release; and finally 5) after prior warning, to perform mounted service at his own expense for three months with four armed horses. Sealed by Jost von Ehenheim and, as his sureties, Konrad von Rosenberg zu Waldmannshofen, Lambert Zobel von Giebelstadt zu Messelhausen, and Hans Wernher von Wollmershausen zu Amlishagen.\n\nSealing/authentication: 4 seals attached"
     }
   ],
+  "facts": [
+    {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "zu Waldmannshofen"
+      ],
+      "type": "generic",
+      "content": "stood as surety for Jost von Ehenheim’s feud-renunciation agreement on his release from prison at Uffenheim."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans Wernher von Wollmershausen",
@@ -19,12 +29,6 @@
     },
     {
       "person": "Jost von Ehenheim"
-    },
-    {
-      "person": "Konrad von Rosenberg",
-      "personTitle": [
-        "zu Waldmannshofen"
-      ]
     },
     {
       "person": "Lambert Zobel von Giebelstadt",

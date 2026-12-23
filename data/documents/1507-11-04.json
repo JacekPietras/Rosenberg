@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1507-11-04",
   "label": "Uissigheim",
   "entries": [
@@ -17,7 +16,8 @@
         "Junker"
       ],
       "type": "generic",
-      "content": "sealed Henne Baumer's acknowledgment concerning his appointment as Schultheiß in Soden."
+      "content": "sealed Henne Baumer’s acknowledgment concerning his appointment as Schultheiß in Soden"
     }
-  ]
+  ],
+  "need_fact_review": false
 }

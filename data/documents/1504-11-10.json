@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1504-11-10",
   "label": "Uissigheim",
   "entries": [
@@ -87,8 +86,16 @@
       "person": "Eberhard von Neuhausen",
       "type": "generic",
       "content": "was appointed by Pope Julius II to the Speyer cathedral cantor position vacated by Philipp von Rosenberg’s election."
+    },
+    {
+      "person": "Philipp von Rosenberg",
+      "personTitle": [
+        "Bischof zu Speyer"
+      ],
+      "type": "title"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "speyer"

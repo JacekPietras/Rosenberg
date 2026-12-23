@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1609",
   "label": "Uissigheim",
   "research": "The Wertheim archive identifies fiefs of the lords von Rosenberg in the Schüpfer Grund and Buch am Ahorn and their reversion, 1609–1651. 1497-10-21.json records Arnold von Rosenberg’s half of Buch and quarter court under Wertheim, and data/books/ai_2026.json identifies both Buch and Schüpf as Franconian estate holdings. The paired specific property interests support this house, while the abstract does not enumerate individual later holders.",
@@ -11,6 +10,14 @@
       "english": "Fiefs of the Barons von Rosenberg in the Schüpfer Grund and at Buch am Ahorn, and their reversion to the lord.\n\nDate span: 1609–1651\n\nExtent: 1 file."
     }
   ],
+  "facts": [
+    {
+      "subject": "the Lords von Rosenberg",
+      "type": "generic",
+      "content": "held fiefs in the Schüpfer Grund and at Buch am Ahorn that were subject to reversion to their lord."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "buch"

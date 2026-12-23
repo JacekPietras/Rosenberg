@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1343-03-18",
   "place": "Aschaffenburg",
   "label": "Uissigheim",
@@ -18,9 +17,10 @@
         "Vogt zu Dürn"
       ],
       "type": "generic",
-      "content": "witnessed the accounts of Johannes von Rückingen, Burggraf zu Ronneburg, for his office and the castle."
+      "content": "witnessed Johannes von Rückingen’s accounting for his office and the castle at Ronneburg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aschaffenburg"

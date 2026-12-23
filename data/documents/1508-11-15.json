@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1508-11-15",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,27 @@
       "english": "Lorenz, Bischof zu Würzburg grants Georg von Rosenberg, son of the late Michael von Rosenberg, as a male fief: one third of the great and small tithes at Oberlauda, together with an annual rent of 1 1/2 florins, 2 Malter of grain rent, and 3 Morgen of vineyard in the territory of the town of Lauda. The fiefs had previously been granted by the late Otto, Herzog and subsequently by Philipp, Pfalzgraf and Kurfürst; seal: the issuer.\n\nDate range: 15 November 1508\n\nExtent: original copy; parchment, 1 seal"
     }
   ],
+  "facts": [
+    {
+      "person": "Michael von Rosenberg",
+      "personDeceased": true,
+      "type": "parent",
+      "of": "Georg von Rosenberg"
+    },
+    {
+      "person": "Georg von Rosenberg",
+      "type": "estate",
+      "estateType": "acquired",
+      "propertyType": "estate",
+      "tenure": "fief",
+      "description": "Received from Bishop Lorenz of Würzburg a man fief comprising one third of the great and small tithes at Oberlauda, annual rents in money and produce, and three Morgen of vineyards in Lauda.",
+      "placeIds": [
+        "lauda",
+        "burg-oberlauda"
+      ]
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Lorenz",
@@ -21,13 +41,7 @@
       "place": "burg-oberlauda"
     },
     {
-      "person": "Georg von Rosenberg"
-    },
-    {
       "place": "lauda"
-    },
-    {
-      "person": "Michael von Rosenberg"
     }
   ]
 }

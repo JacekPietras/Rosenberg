@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1526",
   "label": "Uissigheim",
   "entries": [
@@ -20,6 +19,7 @@
       "content": "asked Rothenburg to provide safe conduct for witnesses traveling to Haltenbergstetten."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "niederstetten"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1563",
   "label": "Uissigheim",
   "entries": [
@@ -114,11 +113,5 @@
       ]
     }
   ],
-  "facts": [
-    {
-      "subject": "the von Rosenberg family",
-      "type": "generic",
-      "content": "was the subject of a labor service charter for the Schüpfer Grund communities."
-    }
-  ]
+  "need_fact_review": false
 }

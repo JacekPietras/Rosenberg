@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1604-05-14",
   "label": [
     "to review",
@@ -24,6 +23,15 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Wolfgang von Rosenberg",
+      "type": "generic",
+      "content": "agreed a boundary demarcation in 1537 concerning the Brambach farm; the 1604 settlement confirmed that demarcation.",
+      "date": "1537"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Eberhard von Gemmingen"

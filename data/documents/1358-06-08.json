@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1358-06-08",
   "place": "Miltenberg",
   "label": "Uissigheim",
@@ -11,6 +10,25 @@
       "english": "Archbishop Gerlach announces that he has pledged the sureties named in regest no. 1007 to Count Boppo of Eberstein: Konrad Rüdt, Ritter and Burggraf zu Wildenberg; his brother Eberhard Rüdt, Ritter; Boppe von Adelsheim, Ritter; Wiprecht von Dürn, Ritter; Engelhard von Rosenberg, Ritter; Eberhard Rüdt von Bödigheim, Edelknecht and Amtmann zu Tauberbischofsheim; Konrad von Hartheim, Edelknecht; Steyn von Riedern, Edelknecht; Kunz von Buchen, Edelknecht; and Eberhard von Rosenberg, Edelknecht. They are sureties for 1,600 gulden owed to the count under the agreement concerning Alfeld, and also for the count’s losses in the service of Gerlach and his predecessors. He promises to release the sureties from their obligation without requiring oaths or causing them loss."
     }
   ],
+  "facts": [
+    {
+      "person": "Engelhard von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "generic",
+      "content": "was named as a surety for Archbishop Gerlach’s 1,600-gulden debt to Count Boppo von Eberstein; the archbishop promised to release the sureties from their obligation without requiring oaths or causing them loss."
+    },
+    {
+      "person": "Eberhard von Rosenberg",
+      "personTitle": [
+        "Edelknecht"
+      ],
+      "type": "generic",
+      "content": "was named as a surety for Archbishop Gerlach’s 1,600-gulden debt to Count Boppo von Eberstein; the archbishop promised to release the sureties from their obligation without requiring oaths or causing them loss."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bischofsheim"
@@ -37,18 +55,6 @@
       "person": "Eberhard Rüd von Bödigheim",
       "personTitle": [
         "Edelknecht"
-      ]
-    },
-    {
-      "person": "Eberhard von Rosenberg",
-      "personTitle": [
-        "Edelknecht"
-      ]
-    },
-    {
-      "person": "Engelhard von Rosenberg",
-      "personTitle": [
-        "Ritter"
       ]
     },
     {

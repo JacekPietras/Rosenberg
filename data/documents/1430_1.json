@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1430-1635",
   "label": "Uissigheim",
   "entries": [
@@ -20,6 +19,7 @@
       "content": "were granted first to the Truchsess von Baldersheim family and later to the von Rosenberg family."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aub"

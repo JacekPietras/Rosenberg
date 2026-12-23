@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1504-04-19",
   "place": "Kelheim",
   "label": "Uissigheim",
@@ -11,9 +10,12 @@
       "english": "Heinrich von Wildsberg reports to the mayor and council of Strasbourg: (1) On 20 April, at Herzog Albrecht von Bayern-Munich's request, the mounted troops of the (Swabian League) cities are to move from Kelheim to Munich. (2) Last Wednesday (17 April), Georg von Rosenberg fired artillery from Landshut Castle into the city and then compelled its surrender, because the representatives there of the (Lower Bavarian) estates received no help from the citizens and had to leave Landshut together with some citizens. (3) Wildsberg again requests money and equipment for his mounted troops. Friday at Kelheim, in the camp on the eve of St George's Day, 1504. Your willing servant, Heinrich von Wildsberg."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Georg von Rosenberg"
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "fired artillery from Landshut Castle into the city and forced its surrender."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

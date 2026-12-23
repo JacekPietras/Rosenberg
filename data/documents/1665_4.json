@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1665",
   "label": "Uissigheim",
   "research": "The archive volume expressly concerns the Lords von Rosenberg and Counts von Hatzfeldt and their Odenwald knightly status. The historical account https://www.koeblergerhard.de/ZIER-HP/ZIER-HP-05-2015/AAAKoeblerGerhardStetteninderdeutschenLandesgeschichte20150831-264.htm identifies the Uissigheim Rosenberg lordship passing after extinction in 1632 to Hatzfeld, with its Odenwald knightly status. The abstract links the two houses in that specific institutional context, although the volume dates after extinction.",
@@ -11,6 +10,14 @@
       "english": "Designation of the Lords von Rosenberg and the Counts of Hatzfeldt to the Imperial Knighthood, particularly their membership in the Odenwald knightly canton, and disputes with the knighthood over its assessments.\n\nCoverage period: 1665–1671\n\nExtent: 1 volume"
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg lords",
+      "type": "generic",
+      "content": "were designated to the Imperial Knighthood, including membership in the Odenwald knightly canton, and disputed assessments with the knighthood (records cover 1665–1671)."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

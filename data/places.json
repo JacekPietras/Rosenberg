@@ -12,6 +12,17 @@
     "showOnMap": false
   },
   {
+    "id": "adelhofen",
+    "variations": [
+      "Adelhofen",
+      "Adelhoffen"
+    ],
+    "lat": 49.5351856,
+    "lon": 10.1584748,
+    "category": "village",
+    "description": "The village was an independent parish by 1385. In 1608 the Uffenheim office held bailiwick over 42 of 43 properties; the remaining property belonged to Waldmannshofen manor. Sources: https://www.simmershofen.de/verzeichnis/objekt.php?mandat=169817; coordinates: https://vb2.uni-wuerzburg.de/smw/topographia/index.php/Adelhofen%3A_Bayern%2C_Mittelfranken%2C_Neustadt_a._d._Aisch-Bad_Windsheim%2C_Simmershofen"
+  },
+  {
     "id": "adelsheim",
     "variations": [
       "Adelsheim",
@@ -657,6 +668,19 @@
     "lon": 9.8108
   },
   {
+    "id": "dorlesberg",
+    "variations": [
+      "Dörlesberg",
+      "Dorlispur",
+      "Torlinspur",
+      "Dorlisbur"
+    ],
+    "category": "village",
+    "lat": 49.7125,
+    "lon": 9.50331,
+    "description": "Village in Wertheim, Main-Tauber-Kreis; LEO-BW identifies the historical place as Dörlesberg. Sources: LEO-BW https://www.leo-bw.de/de/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/3923/D%C3%B6rlesberg%2B%2BWertheim%2BTBB ; coordinates from Wikidata geographic location https://www.wikidata.org/wiki/Q1271283"
+  },
+  {
     "id": "dottenheim",
     "category": "village",
     "variations": [
@@ -908,6 +932,20 @@
     "lon": 9.94889
   },
   {
+    "id": "eulschirben",
+    "variations": [
+      "Eulschirben",
+      "Eulschirbenmühle",
+      "Ulschirbin",
+      "Ulscirben",
+      "Aulschirben"
+    ],
+    "category": "village",
+    "lat": 49.69948,
+    "lon": 9.577764,
+    "description": "Historical mill and present Wohnplatz on the Gamburg territory; LEO-BW records it as molendinum Ulscirben in 1245 and says it passed from Bronnbach to the Rosenberg in 1320. Coordinates identify the historical mill site (Wikimedia Commons geolocation). Sources: https://www.leo-bw.de/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/3894/Eulschirben%2BGamburg%2BWerbach%2BTBB ; https://commons.wikimedia.org/wiki/File:Landappbw_322623_1818_M%C3%BChle_Eulschirbenm%C3%BChle_Gamburg_-_Eulschirben.jpg"
+  },
+  {
     "id": "falkenstein",
     "variations": [
       "Falkenstein",
@@ -1136,6 +1174,16 @@
     "description": "The KMZ notes property associated with the Vogt of Lauda but does not identify the holder as a von Rosenberg."
   },
   {
+    "id": "grossrinderfeld",
+    "variations": [
+      "Großrinderfeld"
+    ],
+    "category": "village",
+    "lat": 49.66577,
+    "lon": 9.7333,
+    "description": "Village and municipality in Main-Tauber-Kreis. Sources: Municipality history https://www.grossrinderfeld.de/gemeinde-und-teilorte/geschichte-und-teilorte/grossrinderfeld ; coordinates from Mapcarta https://mapcarta.com/18175952"
+  },
+  {
     "id": "grumbach",
     "variations": [
       "Grumbach",
@@ -1343,6 +1391,16 @@
     "lat": 49.474191,
     "lon": 9.501076,
     "description": "Village in present-day Rosenberg. Nine farmsteads are recorded around 1100, and the von Rosenbergs received fiefs there in the early 14th century."
+  },
+  {
+    "id": "hochhausen",
+    "variations": [
+      "Hochhausen"
+    ],
+    "lat": 49.66213,
+    "lon": 9.63529,
+    "category": "village",
+    "description": "The village was first recorded in 1149. Its late-medieval lords included the von Rosenberg. Bronnbach income documents a mill at Hochhausen in 1311. Sources: https://www.tauberbischofsheim.de/%2CLde/politik-und-verwaltung/stadtportrait/stadtteile/hochhausen-; https://www.leo-bw.de/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/3862/Hochhausen%2B-%2BAltgemeinde~Teilort; https://cisterscapes.eu/wp-content/uploads/2023/08/Bronnbach_Bericht_20201030-komp.pdf#page=36"
   },
   {
     "id": "hohenlohe",
@@ -2330,6 +2388,16 @@
     "showOnMap": false
   },
   {
+    "id": "rettersheim",
+    "variations": [
+      "Rettersheim"
+    ],
+    "category": "village",
+    "lat": 49.80118,
+    "lon": 9.5822,
+    "description": "Village in Triefenstein, Main-Spessart district, Bavaria. Sources: Mapcarta https://mapcarta.com/de/18041624 ; GeoNames https://www.geonames.org/2847973/rettersheim.html"
+  },
+  {
     "id": "riedern",
     "variations": [
       "Riedern",
@@ -2475,6 +2543,17 @@
       "Rotenburch"
     ],
     "showOnMap": false
+  },
+  {
+    "id": "ruchsen",
+    "variations": [
+      "Ruchsen",
+      "Ruchesheim"
+    ],
+    "lat": 49.31889,
+    "lon": 9.37978,
+    "category": "village",
+    "description": "The village is documented as Ruchesheim in the 1321 von Rosenberg charter. It was first mentioned in 750 and is located east of Möckmühl. Sources: https://www.moeckmuehl.de/unsere-stadt/teilorte/ruchsen; https://www.denkmalpflege-bw.de/fileadmin/media/denkmalpflege-bw/denkmale/projekte/bau-und-kunstdenkmalpflege/04_staedtebauliche_denkmalpflege/ortsanalysen/ortsanalyse_moeckmuehl_ruchsen_.pdf#page=2; coordinates: https://mapcarta.com/de/18032714"
   },
   {
     "id": "ruegheim",
@@ -2731,12 +2810,33 @@
     "showOnMap": false
   },
   {
+    "id": "sennfeld",
+    "variations": [
+      "Sennfeld"
+    ],
+    "lat": 49.38042,
+    "lon": 9.38421,
+    "category": "village",
+    "description": "The 1321 charter names the village of Sennfeld in the Buchen/Osterburken area; this is the village now in Adelsheim. The historical gazetteer classifies it as a village and records its late-medieval lordships. Sources: https://www.leo-bw.de/fr/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/5961/Sennfeld%2BStadteil%2Bvon%2BAdelsheim; coordinates: https://mapcarta.com/18011700"
+  },
+  {
     "id": "sickingen",
     "variations": [
       "Sickingen",
       "Sickinger"
     ],
     "showOnMap": false
+  },
+  {
+    "id": "simmringen",
+    "variations": [
+      "Simmringen",
+      "Sumeringen"
+    ],
+    "category": "village",
+    "lat": 49.57944,
+    "lon": 9.90399,
+    "description": "Village in Igersheim, Main-Tauber-Kreis. The official Igersheim history records Sumeringen in 1243 and its sale to Schöntal Abbey in 1295. Coordinates from Mapcarta. Sources: https://www.igersheim.de/start/kommunales-wohnen/simmringen.html ; https://mapcarta.com/18009658"
   },
   {
     "id": "sindolsheim",
@@ -2928,6 +3028,15 @@
     "showOnMap": false
   },
   {
+    "id": "uettingshof",
+    "variations": [
+      "Üttingshof",
+      "Utingen"
+    ],
+    "description": "LEO-BW classifies Üttingshof as a Wohnplatz on the Althausen district and records Hof Utingen in 1320; it distinguishes the site from the uncertain identification with 9th-century Outinga. https://www.leo-bw.de/en-GB/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/3661/%C3%9Cttingshof Coordinates follow the current mapped homestead location (49.47855, 9.71655). https://de.wikipedia.org/wiki/%C3%9Cttingshof",
+    "showOnMap": false
+  },
+  {
     "id": "uffenheim",
     "variations": [
       "Uffenheim",
@@ -2940,12 +3049,13 @@
   {
     "id": "uiffingen",
     "variations": [
-      "Uiffingen"
+      "Uiffingen",
+      "Uffingen"
     ],
     "category": "village",
     "lat": 49.5021269,
     "lon": 9.5935435,
-    "description": "Eberhart von Rosenberg sold the village in 1357; Engelhard von Rosenberg later sold serfs from Uiffingen in 1411."
+    "description": "Eberhart von Rosenberg sold the village in 1357; Engelhard von Rosenberg later sold serfs from Uiffingen in 1411. The 1357 record’s spelling Uffingen is identified as this village by LEO-BW, which records Uiffingen in the Rosenberg lordship in 1357 (https://www.leo-bw.de/en-GB/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/3692/Uiffingen%2BStadt%2BBoxberg%2BTBB)."
   },
   {
     "id": "uissigheim",
@@ -3062,6 +3172,17 @@
     "parent": "unterschuepf"
   },
   {
+    "id": "unterwittstadt",
+    "variations": [
+      "Unterwittstadt",
+      "Nydern Witigstat"
+    ],
+    "category": "village",
+    "lat": 49.41047,
+    "lon": 9.54943,
+    "description": "Village in Ravenstein, Neckar-Odenwald-Kreis; LEO-BW records the 1360 form Nydern Witigstat. Coordinates from Mapcarta. Sources: https://www.leo-bw.de/en-GB/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/6217/Unterwittstadt%2B%2BRavenstein%2BMOS ; https://mapcarta.com/17982410"
+  },
+  {
     "id": "urbach",
     "variations": [
       "Urbach",
@@ -3133,6 +3254,28 @@
     "lon": 13.497181,
     "category": "castle",
     "description": "The Wildenstein held by the Bohemian Rosenbergs, distinct from the Bavarian Burg Wildenstein."
+  },
+  {
+    "id": "vorbachzimmern",
+    "variations": [
+      "Vorbachzimmern",
+      "Vorpachzimmern"
+    ],
+    "lat": 49.42382,
+    "lon": 9.91825,
+    "category": "village",
+    "description": "LEO-BW records Vorpachzimmern in 1309 and describes the settlement as a village; it notes earlier Zimberen in the 9th century. Coordinates follow the OpenStreetMap village node. https://www.leo-bw.de/de/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/3849/Vorbachzimmern%2B%2BNiederstetten%2BTBB https://www.openstreetmap.org/node/279908939"
+  },
+  {
+    "id": "wachbach",
+    "variations": [
+      "Wachbach",
+      "Wachebach"
+    ],
+    "lat": 49.44502,
+    "lon": 9.79037,
+    "category": "village",
+    "description": "LEO-BW records Wachebach in 1045 and documents its shared lordship in 1387; the settlement is described as a village. Coordinates follow the OpenStreetMap village node. https://www.leo-bw.de/en/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/3662/Wachbach%2B-%2BAltgemeinde~Teilort https://www.openstreetmap.org/node/1601551025"
   },
   {
     "id": "wachenheim-an-der-weinstrasse",
@@ -3343,6 +3486,16 @@
     "lon": 9.5177265,
     "parent": "wertheim",
     "description": "The KMZ flags the church for tombs but does not identify a specific von Rosenberg connection."
+  },
+  {
+    "id": "widdern",
+    "variations": [
+      "Widdern"
+    ],
+    "lat": 49.318227,
+    "lon": 9.420505,
+    "category": "city",
+    "description": "City and castle documented by 1307; historic town status and geography documented by LEO-BW (https://www.leo-bw.de/en-GB/detail-gis/-/Detail/details/ORT/labw_ortslexikon/2241/Widdern). Coordinates: historic town center (https://www.outdooractive.com/de/poi/heilbronnerland/historisches-widdern/2786178/)."
   },
   {
     "id": "wildenberg-castle",

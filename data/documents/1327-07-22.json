@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1327-07-22",
   "label": "Uissigheim",
   "entries": [
@@ -22,5 +21,6 @@
       "type": "spouse",
       "of": "Adelheid von Niedeck"
     }
-  ]
+  ],
+  "need_fact_review": false
 }

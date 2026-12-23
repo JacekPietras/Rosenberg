@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1536",
   "label": "Uissigheim",
   "entries": [
@@ -582,9 +581,12 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Hans Thomas von Rosenberg"
+      "person": "Hans Thomas von Rosenberg",
+      "type": "generic",
+      "content": "was involved in a feud with the Swabian League."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

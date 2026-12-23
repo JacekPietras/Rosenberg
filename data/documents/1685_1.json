@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1685",
   "label": "Uissigheim",
   "entries": [
@@ -16,6 +15,20 @@
       "english": "Johann Friedrich Margrave of Brandenburg etc., Elector, in his capacity as Burgrave of Nuremberg enfeoffs Johann Friedrich von Eyb of Vestenberg, as proxy for Count Sebastian von Hatzfeldt und zu Gleichen (who is himself guardian of brothers Franz, Heinrich and Count Anton von Hatzfeldt und zu Gleichen, underage sons of the deceased Heinrich von Hatzfeldt, Imperial Count of Gleichen etc.), with one half of the great and small tithe of the town and parish of Aub as a male fief of the Burgraviate of Nuremberg below the mountains, insofar as the von Rosenberg previously held it as knight’s fiefs. The von Hatzfeld had redeemed the fief from the original heirs. The deceased Count Melchior von Hatzfeldt und zu Gleichen had received the fief pursuant to a fief acknowledgment of July 29, 1640, and then his meanwhile deceased brother Count Hermann von Hatzfeldt and the co-enfeoffed parties pursuant to fief acknowledgments of June 23, 1659 and February 12, 1670. Upon Hermann's death, the fief passed pursuant to a document of July 2, 1675 to his sons Heinrich and Franz (both now deceased) as well as his son Count Sebastian von Hatzfeldt und zu Gleichen; the expectancy of the fief passed to their cousins Adolf Alexander and Melchior Gottfried Baron von Hatzfeldt. With Franz's death (who died February 2, 1685), following Heinrich's earlier death on July 25 / August 5, 1683, Heinrich's sons Franz, Heinrich and Anton became the fief successors. The aforementioned underage von Hatzfeld became fief successors in the manner stated.\n\nSealer: the issuer, who also signs.\n\nOriginal, parchment, seal preserved. -No. 2858.\n\nReg. No. 3007"
     }
   ],
+  "facts": [
+    {
+      "subject": "the Rosenberg allodial heirs",
+      "type": "estate",
+      "placeIds": [
+        "aub"
+      ],
+      "estateType": "sold",
+      "propertyType": "tithe",
+      "tenure": "fief",
+      "description": "The Hatzfeldt family redeemed the half share of the great and small tithes of Aub from them; the fief had previously been held by the von Rosenberg family."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aub"

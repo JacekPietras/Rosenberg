@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1408-06-06",
   "label": "Uissigheim",
   "entries": [
@@ -10,15 +9,20 @@
       "english": "6 June 1408. Burggraf Friedrich von Nürnberg and his lawful wife Elisabeth von Bayern borrow 1,600 gulden from Hans von Rosenberg. The towns of Schwabach, Ansbach, Crailsheim and Gunzenhausen stand surety and are to enter surety at Mergentheim or another town. Dated Wednesday after Pentecost 1408."
     }
   ],
+  "facts": [
+    {
+      "person": "Hans von Rosenberg",
+      "type": "generic",
+      "content": "lent 1,600 gulden to Burgrave Friedrich of Nuremberg and Elisabeth of Bavaria, his wife."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Friedrich",
       "personTitle": [
         "Burggraf von Nürnberg"
       ]
-    },
-    {
-      "person": "Hans von Rosenberg"
     }
   ]
 }

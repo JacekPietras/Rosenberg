@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1423-06-06",
   "label": "Uissigheim",
   "entries": [
@@ -13,6 +12,25 @@
       "english": "Issuer: Bishop Hans von Würzburg. Recipient: the brothers Ecke, Wilhelm, and Peter von Schweigern (Schweigerer). Bishop Johann acknowledges that they lent and paid him 8,400 florins, repayable on the next feast of the Chair of Saint Peter in Schweinfurt, Wertheim, or Lohr. Until repayment of the principal, an annual rent of 840 florins is due at Martinmas in one of those towns. As security the towns of Ebern and Seßlach are pledged to the brothers, who shall hold them as Amtleute and may use them in military conflicts except against the bishop and cathedral chapter. They are also entitled to all annual rents in both districts unless otherwise assigned. The bishop must make up any shortfall if these revenues do not cover the annual interest. To secure performance he provides hostages and sureties under the usual conditions, who must lodge in one of the three towns when required. Repayment and redemption of the pledge are permitted at any time subject to specified deadlines. The bishop, Dean Richard von Maßbach for the cathedral chapter, and the hostages and sureties seal. Hostages: Weiprecht Kotner; Georg von Grumbach; Johann von Münster; Lambert von Seckendorf von Rinhofen genannt; Diether Rüdt; Hamann Echter. Sureties: Burkhard von Seckendorf zu Frankenberg, Ritter; Wilhelm von Grumbach, Ritter; Peter von Stettenberg der Ältere, Ritter; Konrad von Hutten; Herman von Buchenau; Burkhard von Müdesheim; Erkinger von Seinsheim zu Kottenheim; Götz von Berlichingen; Johann Zobel zu Geroldshausen; Konrad von Rosenberg zu Bartenstein; Peter von Stettenberg der Jüngere; Leubold von Seldeneck der Junge; Heinrich Fuchs zu Wallburg; Konrad von Fechenbach; Johann von Hohenheim; Siegfried von Ehenheim, Wild genannt; Konrad von Thüngfeld; Otto von Vestenberg; Hans von Rosenberg der Junge; Johann vom Lichtenstein zu Hohenstein; Beringer Fuchs; Georg Fuchs zu Bimbach; Leonhard von Seinsheim; Jakob Fuchs zu Wonfurt; Raban Hofwart von Kirchheim; Peter Gundelwin; Hans von Wenkheim; Michael von Seinsheim; Kilian von Vestenberg; Albrecht von Wintersloch."
     }
   ],
+  "facts": [
+    {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "zu Bartenstein"
+      ],
+      "type": "generic",
+      "content": "served as a surety for Bishop Johann of Würzburg’s debt to the brothers von Schweigern and the pledge of Ebern and Seßlach."
+    },
+    {
+      "person": "Hans von Rosenberg",
+      "personTitle": [
+        "der Jüngere"
+      ],
+      "type": "generic",
+      "content": "served as a surety for Bishop Johann of Würzburg’s debt to the brothers von Schweigern and the pledge of Ebern and Seßlach."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Hans",
@@ -39,12 +57,6 @@
       "person": "Hans von Lichtenstein"
     },
     {
-      "person": "Hans von Rosenberg",
-      "personTitle": [
-        "der Junge"
-      ]
-    },
-    {
       "person": "Hans von Wenkheim"
     },
     {
@@ -64,12 +76,6 @@
     },
     {
       "person": "Konrad von Hutten"
-    },
-    {
-      "person": "Konrad von Rosenberg",
-      "personTitle": [
-        "zu Bartenstein"
-      ]
     },
     {
       "person": "Lambert von Seckendorf"
@@ -94,6 +100,9 @@
       "personTitle": [
         "Domdekan"
       ]
+    },
+    {
+      "place": "schweigern"
     },
     {
       "place": "schweinfurt"

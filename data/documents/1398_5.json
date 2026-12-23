@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1398/1400",
   "label": "Uissigheim",
   "entries": [
@@ -10,13 +9,24 @@
       "english": "Eberhard von Rosenberg der Ältere renounces a quarter of Rosenberg as a fief. 75"
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Eberhard von Rosenberg",
       "personTitle": [
         "der Ältere"
-      ]
-    },
+      ],
+      "type": "estate",
+      "placeIds": [
+        "rosenberg-town"
+      ],
+      "estateType": "sold",
+      "propertyType": "estate",
+      "tenure": "fief",
+      "description": "Renounced a quarter share of Rosenberg held as a fief."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "rosenberg-town"
     }

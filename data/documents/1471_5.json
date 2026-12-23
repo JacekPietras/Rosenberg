@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1471",
   "label": [
     "to review",
@@ -21,9 +20,37 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Ulrich von Rosenberg"
+      "person": "Ulrich von Rosenberg",
+      "personTitle": [
+        "Amtmann zu Möckmühl"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "maienfels-castle"
+      ],
+      "estateType": "acquired",
+      "propertyType": "estate",
+      "tenure": "fief",
+      "description": "Received a share of Maienfels as a hereditary fief from Count Palatine Friedrich in 1464, after buying the share from its co-holders."
+    },
+    {
+      "person": "Ulrich von Rosenberg",
+      "type": "parent",
+      "of": "Michael von Rosenberg"
+    },
+    {
+      "person": "Michael von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "maienfels-castle"
+      ],
+      "estateType": "acquired",
+      "propertyType": "estate",
+      "tenure": "fief",
+      "description": "Received the Maienfels fief in the same manner as his father Ulrich, according to a marginal note."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

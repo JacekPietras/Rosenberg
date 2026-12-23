@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1368-05-12",
   "place": "Amberg",
   "label": "Uissigheim",
@@ -11,21 +10,28 @@
       "english": "He declares that, should Elisabeth von Seckendorf, wife of Konrad von Rosenberg, Viztum zu Amberg, outlive her husband, she is to have a life interest and maintenance in the fortress and village of Mure. Karlsruhe copybook 464, fol. 118."
     }
   ],
+  "facts": [
+    {
+      "person": "vitztum_zu_Heidelberg",
+      "personTitle": [
+        "Vizedom zu Amberg"
+      ],
+      "type": "spouse",
+      "of": "Elisabeth von Seckendorf"
+    },
+    {
+      "person": "Elisabeth von Seckendorf",
+      "type": "generic",
+      "content": "was to have a life interest and maintenance in the fortress and village of Mauer if she outlived her husband Konrad von Rosenberg."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "amberg"
     },
     {
-      "person": "Elisabeth von Seckendorf"
-    },
-    {
       "place": "mauer"
-    },
-    {
-      "person": "vitztum_zu_Heidelberg",
-      "personTitle": [
-        "Vizedom zu Amberg"
-      ]
     }
   ]
 }

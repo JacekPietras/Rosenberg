@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1365-02-22",
   "place": "aschaffenburg",
   "label": [
@@ -60,6 +59,7 @@
       "content": "sealed the surety agreement."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aschaffenburg"

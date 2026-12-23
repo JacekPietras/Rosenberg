@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1371-07-24",
   "label": "Uissigheim",
   "transcribed": true,
@@ -59,7 +58,7 @@
         "Vizedom zu Amberg"
       ],
       "type": "generic",
-      "content": "received the castle Minneburg with all rights and appurtenances as a redeemable pledge from Pfalzgraf Ruprecht der Ältere, Duke in Bavaria."
+      "content": "received Minneburg with all rights and appurtenances as a redeemable pledge from Ruprecht the Elder for 810 Florentine gulden; the castle was to remain an open house for Ruprecht and his heirs."
     },
     {
       "person": "vitztum_zu_Heidelberg",
@@ -68,27 +67,18 @@
         "Vizedom zu Amberg"
       ],
       "type": "generic",
-      "content": "agreed that Minneburg would be an open house of Pfalzgraf Ruprecht der Ältere and his heirs against everyone."
+      "content": "sealed the pledge charter for Minneburg."
     },
     {
       "person": "vitztum_zu_Heidelberg",
       "personTitle": [
         "Ritter",
         "Vizedom zu Amberg"
-      ],
-      "type": "generic",
-      "content": "sealed the pledge charter for Minneburg at Heidelberg."
-    },
-    {
-      "person": "Hans von Hirschhorn",
-      "personTitle": [
-        "Ritter"
       ],
       "type": "kin",
-      "of": "vitztum_zu_Heidelberg",
+      "of": "Hans von Hirschhorn",
       "ofTitle": [
-        "Ritter",
-        "Vizedom zu Amberg"
+        "Ritter"
       ],
       "term": "Oheim"
     },
@@ -98,17 +88,10 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "sealed as witness, at the request of Konrad von Rosenberg, his charter on the pledge of Minneburg."
-    },
-    {
-      "person": "vitztum_zu_Heidelberg",
-      "personTitle": [
-        "Vizedom zu Heidelberg"
-      ],
-      "type": "generic",
-      "content": "was the beneficiary of Ruprecht’s pledge of the Minneburg house, previously held by Ulrich Landschad."
+      "content": "at Konrad von Rosenberg’s request, sealed as a witness to the pledge charter for Minneburg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "heidelberg"
@@ -118,6 +101,12 @@
     },
     {
       "person": "Ulrich Landschad"
+    },
+    {
+      "person": "vitztum_zu_Heidelberg",
+      "personTitle": [
+        "Vizedom zu Heidelberg"
+      ]
     }
   ]
 }

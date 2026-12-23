@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1580",
   "label": "Uissigheim",
   "entries": [
@@ -13,19 +12,36 @@
       "english": "Petition by Konrad von Rosenberg the Elder zu Waldmannshofen for enfeoffment with the fiefs, originating from Hans Karius von Rosenberg, that became vacant through the death of his brother Philipp Jakob von Rosenberg."
     }
   ],
-  "mention": [
-    {
-      "person": "Hans Karius von Rosenberg"
-    },
+  "facts": [
     {
       "person": "Konrad von Rosenberg",
       "personTitle": [
         "der Ältere",
         "zu Waldmannshofen"
-      ]
+      ],
+      "type": "sibling",
+      "of": "Philipp Jakob von Rosenberg",
+      "ofDeceased": true
     },
     {
-      "person": "Philipp Jakob von Rosenberg"
+      "person": "Philipp Jakob von Rosenberg",
+      "type": "death",
+      "diedBefore": "1581"
+    },
+    {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "zu Waldmannshofen",
+        "der Ältere"
+      ],
+      "type": "generic",
+      "content": "petitioned for enfeoffment with the fiefs of his deceased brother Philipp Jakob von Rosenberg, which had originated with Hans Eucharius von Rosenberg."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "person": "Hans Karius von Rosenberg"
     }
   ]
 }

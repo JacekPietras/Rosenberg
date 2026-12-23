@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1349-09-15",
   "place": "Amorbach",
   "label": [
@@ -20,18 +19,31 @@
       "personTitle": [
         "Ritter"
       ],
-      "type": "generic",
-      "content": "received the Mainz foundation’s half share in Nagelsberg Castle on the Kocher in pledge together with Ludewig Münch and Konrad von Rosenberg, Knecht."
+      "type": "estate",
+      "placeIds": [
+        "nagelsberg-castle"
+      ],
+      "estateType": "acquired",
+      "propertyType": "castle",
+      "tenure": "unknown",
+      "description": "Received the Mainz foundation’s half share in Nagelsberg Castle in pledge with Konrad von Rosenberg and Ludewig Münch for 500 pounds Heller, Frankfurt measure."
     },
     {
       "person": "Konrad von Rosenberg",
       "personTitle": [
         "Knecht"
       ],
-      "type": "generic",
-      "content": "received the Mainz foundation’s half share in Nagelsberg Castle on the Kocher in pledge together with Eberhard von Rosenberg and Ludewig Münch."
+      "type": "estate",
+      "placeIds": [
+        "nagelsberg-castle"
+      ],
+      "estateType": "acquired",
+      "propertyType": "castle",
+      "tenure": "unknown",
+      "description": "Received the Mainz foundation’s half share in Nagelsberg Castle in pledge with Eberhard von Rosenberg and Ludewig Münch for 500 pounds Heller, Frankfurt measure."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "buchen"
@@ -41,9 +53,6 @@
       "personTitle": [
         "Dompropst zu Falkenstein"
       ]
-    },
-    {
-      "person": "Ludwig Mönch"
     },
     {
       "person": "Ludwig Mönch von Rosenberg",

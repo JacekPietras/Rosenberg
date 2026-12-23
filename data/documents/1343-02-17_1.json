@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1343-02-17",
   "place": "Aschaffenburg",
   "label": "Uissigheim",
@@ -18,6 +17,7 @@
       "content": "witnessed the accounts of Konrad, the Mainz cellarer at Dürn."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aschaffenburg"

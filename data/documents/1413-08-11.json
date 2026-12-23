@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1413-08-11",
   "place": "Freising",
   "label": [
@@ -40,6 +39,7 @@
       "content": "approved Hans von Rosenberg’s sale to the city of Nürnberg of an annual rent from the town and fortress of Hilpoltstain."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "freising"

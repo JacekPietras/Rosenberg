@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1537-04-26",
   "label": "Uissigheim",
   "entries": [
@@ -26,9 +25,10 @@
         "Komturamtsverwalter zu Mergentheim"
       ],
       "type": "generic",
-      "content": "pardoned Hans Walch der Junge, who then swore Urfehde."
+      "content": "pardoned Hans Walch der Junge, who then swore an oath of reconciliation."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "unterbalbach"

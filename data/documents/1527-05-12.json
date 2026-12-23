@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1527-05-12",
   "label": "Uissigheim",
   "entries": [
@@ -23,6 +22,7 @@
       "content": "wrote to Rothenburg interceding for Lutz Kutterolf."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Kunz von Rosenberg",

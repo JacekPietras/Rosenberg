@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1620",
   "label": "Uissigheim",
   "entries": [
@@ -13,13 +12,18 @@
       "english": "Albrecht Christoph von Rosenberg zu Waldmannshofen to Rothenburg (on the same matter) (examination and ordination of a clergyman, Giebelstadt)."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Albrecht Christoph von Rosenberg",
       "personTitle": [
         "zu Waldmannshofen"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "wrote to Rothenburg about the examination and ordination of a clergyman at Giebelstadt."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "giebelstadt"
     },

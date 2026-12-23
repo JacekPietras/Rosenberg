@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1366",
   "label": "Uissigheim",
   "entries": [
@@ -20,9 +19,10 @@
         "Vizedom zu Amberg"
       ],
       "type": "generic",
-      "content": "received from Seligenporten Abbey rights against Hilpolt Reykershouer and his property together with Heinrich Töbritzch."
+      "content": "received rights against Hilpolt Reykershouer and his property from Seligenporten Abbey together with Heinrich Töbritzch."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "nuremberg"

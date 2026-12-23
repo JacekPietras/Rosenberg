@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1493-05-09",
   "label": "Uissigheim",
   "entries": [
@@ -40,6 +39,7 @@
       "content": "was party to a dispute with Kunz von Dottenheim over possession of Schloss Schüpf and its appurtenances, decided by Archbishop Berthold of Mainz."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Erzbischof Berthold",

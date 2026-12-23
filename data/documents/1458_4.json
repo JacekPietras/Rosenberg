@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1458",
   "label": "Uissigheim",
   "entries": [
@@ -13,9 +12,12 @@
       "english": "Lehenrevers of the Konrad von Rosenberg 1458 (Q 26-28);"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Konrad von Rosenberg"
+      "person": "Konrad von Rosenberg",
+      "type": "generic",
+      "content": "issued a fief reversal in 1458."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

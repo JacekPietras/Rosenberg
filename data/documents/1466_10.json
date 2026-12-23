@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1466",
   "label": [
     "to review",
@@ -14,6 +13,7 @@
       "english": "[fol. 235v]\n\nTo the same [Hans Mönch von Rosenberg], 100 gulden as an installment, 1466"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans Mönch von Rosenberg"

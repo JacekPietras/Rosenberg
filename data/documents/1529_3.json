@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1529",
   "label": "Uissigheim",
   "entries": [
@@ -42,14 +41,7 @@
       ]
     }
   ],
-  "facts": [
-    {
-      "person": "Hans Thomas von Rosenberg",
-      "type": "generic",
-      "content": "was named among the enemies of the Swabian League subject to measures by the League.",
-      "date": "1529-07"
-    }
-  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Georg",
@@ -62,6 +54,9 @@
     },
     {
       "person": "Hans Thomas von Absberg"
+    },
+    {
+      "person": "Hans Thomas von Rosenberg"
     },
     {
       "place": "heilbronn"

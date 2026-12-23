@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1494",
   "label": "Uissigheim",
   "entries": [
@@ -17,6 +16,7 @@
       "content": "received Palatinate fiefs during the period 1494–1588."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Franz von Sickingen"

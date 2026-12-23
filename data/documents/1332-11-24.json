@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1332-11-24",
   "label": "Uissigheim",
   "entries": [
@@ -164,8 +163,18 @@
       ],
       "type": "generic",
       "content": "witnessed the agreement between the men of Uissigheim and Rudolf IV, Graf von Wertheim."
+    },
+    {
+      "person": "Arnold von Uissigheim",
+      "personTitle": [
+        "Ritter",
+        "der Ältere"
+      ],
+      "type": "generic",
+      "content": "with Arnold von Uissigheim der Jüngere, Heinz, and Eberhard von Uissigheim, swore not to disturb Count Rudolf IV’s safe conduct."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Eberhard Rüd"

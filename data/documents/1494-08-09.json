@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1494-08-09",
   "label": "Uissigheim",
   "entries": [
@@ -17,7 +16,8 @@
         "Junker"
       ],
       "type": "generic",
-      "content": "stood surety for the imprisoned debtor Philipp Zink’s promise to return."
+      "content": "stood surety for the imprisoned debtor Philipp Zink’s promise to return"
     }
-  ]
+  ],
+  "need_fact_review": false
 }

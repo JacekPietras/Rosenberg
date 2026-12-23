@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1565",
   "label": "Uissigheim",
   "entries": [
@@ -12,16 +11,6 @@
   ],
   "facts": [
     {
-      "person": "Marcus Nues",
-      "type": "generic",
-      "content": "acquired Konrad von Velberg’s inheritance in a farm at Sachsenflur jointly with Jos Eberhard."
-    },
-    {
-      "person": "Marcus Nues",
-      "type": "generic",
-      "content": "served Albrecht von Rosenberg."
-    },
-    {
       "person": "Albrecht von Rosenberg",
       "personTitle": [
         "Ritter"
@@ -29,6 +18,7 @@
       "type": "title"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "sachsenflur"

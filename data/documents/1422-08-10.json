@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1422-08-10",
   "label": "Uissigheim",
   "entries": [
@@ -18,13 +17,18 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Konrad von Rosenberg",
       "personTitle": [
         "zu Bartenstein"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "Sealed Kunz Staingroß called von Haun’s Urfehde after release from prison."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Leopold Hans von Seldeneck",
       "personTitle": [

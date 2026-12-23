@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1536",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Hohenlohe against Rosenberg: the excessive service and corvée labor imposed on the subjects at Münster, especially for the parish and early-mass properties there, which the von Rosenberg family orders them to perform.\n\nTerm: 1536.\n\nExtent: items 1–4."
     }
   ],
+  "facts": [
+    {
+      "subject": "the lords von Rosenberg",
+      "type": "generic",
+      "content": "were accused by Hohenlohe of imposing excessive labor service on the subjects of Münster, especially on the parish and early Mass properties."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "hohenlohe"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1482-01-13",
   "label": "Uissigheim",
   "entries": [
@@ -22,6 +21,7 @@
       "content": "received protection for ten years from Elector Philipp of the Palatinate for his people and goods, including the farm and sheep farm at Boxberg, half of Schweigern, Seehof, Windischbuch, Angeltürn, and his shares of Rosenberg and Bofsheim."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boffsheim"

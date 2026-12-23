@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1482-02-24",
   "label": "Uissigheim",
   "entries": [
@@ -10,9 +9,17 @@
       "english": "Sale of another part of Wachbach Castle and village to Martin von Uissigheim by Ludwig von Wiesenbronn gen. [Gebhard], 1482 February 24."
     }
   ],
+  "facts": [
+    {
+      "person": "Martin von Uissigheim",
+      "type": "generic",
+      "content": "acquired a further part of Wachbach Castle and village from Ludwig von Wiesenbronn"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
-      "person": "Martin von Uissigheim"
+      "place": "wachbach"
     }
   ]
 }

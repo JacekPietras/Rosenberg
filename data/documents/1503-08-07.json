@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1503-08-07",
   "label": "Uissigheim",
   "entries": [
@@ -22,15 +21,8 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "was appointed Hauptmann by Philipp, Kurfürst von der Pfalz, and charged with inspecting and improving castles, towns and market towns."
-    },
-    {
-      "person": "Georg von Rosenberg",
-      "personTitle": [
-        "Ritter"
-      ],
-      "type": "generic",
-      "content": "served as a councillor of Philipp, Kurfürst von der Pfalz."
+      "content": "served as a councillor of Elector Philipp and was appointed Hauptmann to inspect and improve castles, cities, and market towns"
     }
-  ]
+  ],
+  "need_fact_review": false
 }

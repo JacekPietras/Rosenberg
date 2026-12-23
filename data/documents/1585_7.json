@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1585-1588",
   "label": [
     "to review",
@@ -16,6 +15,14 @@
       "english": "Collection of original documents and copies.\n\nDate range: 1461–1631\n\nContents, including:\n1. Recesses and agreements adopted at the days of the Imperial Knights, 1461, 1522–1523, 1561–1597 (including a register of the Odenwald canton and a muster roll of the knightly captain von Rosenberg, 1585–1588)"
     }
   ],
+  "facts": [
+    {
+      "subject": "the Rosenberg Ritterhauptmann",
+      "type": "generic",
+      "content": "was named in the Odenwald canton muster roll for 1585–1588."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

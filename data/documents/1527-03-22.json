@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1527-03-22",
   "label": [
     "to review",
@@ -27,6 +26,14 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "served as a mediator in a dispute between Count Georg II of Wertheim and the lords of Hartheim; after mediation failed, he helped issue a ruling."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bernhard von Hartheim"
@@ -41,7 +48,10 @@
       ]
     },
     {
-      "person": "Georg von Rosenberg"
+      "person": "Georg von Wertheim",
+      "personTitle": [
+        "Graf von Wertheim"
+      ]
     },
     {
       "person": "Georg zu Wertheim",

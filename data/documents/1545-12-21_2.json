@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1545-12-21",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,29 @@
       "english": "Neuenstein, 21 December 1545. Albrecht von Hohenlohe, Graf enfeoffs Zaisolph von Rosenberg der Jüngere with one third of the wine tithe and one third of the small tithe at Haltenbergstetten, which he inherited from his deceased father Zaisolph von Rosenberg der Ältere, Ritter; sealed by the issuer.\n\nPeriod: 21 December 1545.\n\nExtent: original; parchment, one seal (damaged)"
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "parent",
+      "of": "Zaisolph von Rosenberg",
+      "ofTitle": [
+        "Ritter"
+      ],
+      "ofDeceased": true
+    },
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "niederstetten"
+      ],
+      "estateType": "acquired",
+      "propertyType": "tithe",
+      "tenure": "fief",
+      "description": "Inherited from his late father, Zaisolf von Rosenberg, Ritter, one third of the wine tithe and one third of the small tithe at Haltenbergstetten."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Hohenlohe",

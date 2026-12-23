@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1339-05-07",
   "place": "Rohrbrunn",
   "label": "Uissigheim",
@@ -19,9 +18,10 @@
         "Vogt zu Dürn"
       ],
       "type": "generic",
-      "content": "was appointed to arbitrate disputes between Archbishop Heinrich and Bishop Otto of Würzburg alongside Konrad Jemerer, with Count Rudolf von Wertheim as chairman if necessary."
+      "content": "was appointed with Konrad Jemerer to arbitrate disputes between Archbishop Heinrich and Bishop Otto of Würzburg, with Count Rudolf von Wertheim as chairman if required."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Otto",

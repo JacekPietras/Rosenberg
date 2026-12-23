@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1356-09-30",
   "label": "Uissigheim",
   "entries": [
@@ -21,21 +20,32 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Arnold von Uissigheim",
       "personTitle": [
         "Vogt zu Schweinberg"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "with Hermann Seman and Heinrich von Uissigheim decided the dispute between Bronnbach Abbey and the people of Dörlesberg over jurisdiction, lodging, and provisions there."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "bronnbach"
+    },
+    {
+      "place": "dorlesberg"
     },
     {
       "person": "Heinrich von Uissigheim"
     },
     {
       "person": "Herman Seman"
+    },
+    {
+      "person": "Herman Seman von Uissigheim"
     },
     {
       "person": "Konrad von Hartheim",

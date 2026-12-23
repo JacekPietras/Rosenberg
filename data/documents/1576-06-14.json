@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1576-06-14",
   "label": "Uissigheim",
   "entries": [
@@ -30,15 +29,20 @@
       ]
     }
   ],
-  "mention": [
-    {
-      "place": "eberstein"
-    },
+  "facts": [
     {
       "person": "Kunz von Rosenberg",
       "personTitle": [
         "zu Waldmannshofen"
-      ]
+      ],
+      "type": "generic",
+      "content": "acted as Philipp Jakob von und zu Rosenberg’s authorized agent in acknowledging the male fiefs listed in item 2 to the Countesses of Eberstein, Manderscheid and Löwenstein, joint rulers of Wertheim."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "eberstein"
     },
     {
       "person": "Philipp Jakob von Rosenberg",

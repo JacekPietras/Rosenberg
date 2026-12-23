@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1544",
   "label": "Uissigheim",
   "entries": [
@@ -13,10 +12,15 @@
       "english": "This chest contains only letters, writings, reports, and records, together with a short summary account of how Herr Hieronymus Paumgartner was captured by Albrecht von Rosenberg and his accomplices on the open imperial highway while His Honour intended to ride from Speyer and back here, treated miserably and dragged back and forth; and of how His Honour gave his oath of renunciation of feud and was finally released from his imprisonment.\n\nContents/inserted notes: 16 fascicles"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
-    },
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "captured and mistreated Hieronymus Baumgartner on the imperial road and later released him after he gave an oath of enmity."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Hieronymus Paungartner"
     },

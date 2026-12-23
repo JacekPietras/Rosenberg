@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1537-09-29",
   "label": [
     "to review",
@@ -19,6 +18,17 @@
       "english": "Wilhelm Burger, holder of the Grumbach vicarage in Würzburg Cathedral, with the consent of Wilhelm von Grumbach zu Rimpar, Domdechant und Lehensherr, exchanges his small benefice house, held in fief from the Würzburg district-count’s office (due: 7.5 Würzburg pfennigs each at Walpurgis and Michaelmas, and 2 Shrovetide chickens), situated between the court of Konrad von Rosenberg zu Marberghausen, Ritter, and that of Ludwig von Hutten zu Ingelfingen, Ritter, for Ludwig von Hutten’s small house at Fordern Franckenberg in Pfaffengasse, held in fief from Ebrach Abbey (due: 4 pounds Heller in Würzburg currency), between the garden of Canon Jakob von Bibra and the court ‘Zu der Borten’. He intends to acquire as a perpetual rent for his vicarage the annual rent of half a gulden payable to the monastery court in Würzburg. Seals: 1. cathedral dean; 2. Wilhelm von Grumbach; 3. Sigmund Fuchs, canon of Würzburg."
     }
   ],
+  "facts": [
+    {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "generic",
+      "content": "held a court at Marberghausen, beside which Wilhelm Burger’s benefice house stood."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "ebrach"
@@ -28,9 +38,6 @@
     },
     {
       "person": "Jakob von Bibra"
-    },
-    {
-      "person": "Konrad von Rosenberg"
     },
     {
       "person": "Ludwig von Hutten"

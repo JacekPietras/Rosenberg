@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1566",
   "label": "Uissigheim",
   "entries": [
@@ -13,13 +12,18 @@
       "english": "Report from the [Tauber-]Bischofsheim district concerning the knight Albrecht von Rosenberg's complaint against the placement of a customs post in Sachsenflur territory."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Albrecht von Rosenberg",
       "personTitle": [
         "Ritter"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "complained about the placement of a toll post on the Sachsenflur district boundary."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "bischofsheim"
     },

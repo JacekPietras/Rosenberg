@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1551",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Partition register between Philipp von Mörle genannt Böhm, Burggraf zu Gelnhausen, and Otto Schenck zu Schweinsberg (II 39) as heir of Christoph von Uissigheim.\n\nDate range: 1551"
     }
   ],
+  "facts": [
+    {
+      "subject": "the estate of Christoph von Uissigheim",
+      "type": "generic",
+      "content": "was divided between Philipp von Mörle gen. Böhm and Otto Schenk von Schweinsberg as Christoph’s heirs."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Christoph von Uissigheim"

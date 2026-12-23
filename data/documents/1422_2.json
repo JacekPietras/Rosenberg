@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1422",
   "label": [
     "to review",
@@ -27,10 +26,15 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Hans von Rosenberg"
-    },
+      "person": "Hans von Rosenberg",
+      "type": "generic",
+      "content": "was a party to a Würzburg regional court case against Schäftersheim monastery concerning a tithe at Tauberrettersheim."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "wurzburg"
     }

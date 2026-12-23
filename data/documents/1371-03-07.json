@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1371-03-07",
   "label": "Uissigheim",
   "entries": [
@@ -18,16 +17,30 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "place": "bronnbach"
+      "person": "Konrad von Uissigheim",
+      "personTitle": [
+        "Edelknecht",
+        "der Ältere"
+      ],
+      "type": "spouse",
+      "of": "Petz"
     },
     {
       "person": "Konrad von Uissigheim",
       "personTitle": [
         "Edelknecht",
         "der Ältere"
-      ]
+      ],
+      "type": "generic",
+      "content": "with his wife Petz, sold their meadows at Dietenhan to Bronnbach Abbey for 108 gulden."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "bronnbach"
     },
     {
       "place": "wertheim"

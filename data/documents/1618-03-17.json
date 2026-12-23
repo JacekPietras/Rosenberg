@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1618-03-17",
   "label": "Uissigheim",
   "entries": [
@@ -14,9 +13,10 @@
     {
       "subject": "the sister’s heirs of Attel von Rosenberg",
       "type": "generic",
-      "content": "received a share of the half County of Leiningen fief at Gerolsheim."
+      "content": "were enfeoffed with a share of half the County of Leiningen at Gerolsheim by Count Palatine Friedrich."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "heidelberg"

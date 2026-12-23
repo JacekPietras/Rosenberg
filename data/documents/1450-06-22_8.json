@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1450-06-22",
   "label": "Uissigheim",
   "research": "StAN Nürnberg 39 Laden 247 identifies Ulrich von Rosenberg as Palatine marshal in the settlement of the Brandenburg–Nürnberg feud, with the same mediators as 1450-06-22_7.json. His office and companions establish the shared role but do not distinguish his family; the surviving seal images may provide further evidence.",
@@ -51,7 +50,24 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Ulrich von Rosenberg",
+      "personTitle": [
+        "Marschall des Pfalzgrafen"
+      ],
+      "type": "generic",
+      "content": "joined the settlement of the feud between Margrave Albrecht of Brandenburg, the city of Nuremberg, and Konrad von Heydegk on behalf of the Roman king"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
+    {
+      "person": "Albrecht",
+      "personTitle": [
+        "Marggraf zu Brandenburg"
+      ]
+    },
     {
       "person": "Albrecht von Brandenburg",
       "personTitle": [
@@ -69,9 +85,6 @@
     },
     {
       "person": "Peter von Talheim"
-    },
-    {
-      "person": "Ulrich von Rosenberg"
     },
     {
       "place": "wurzburg"

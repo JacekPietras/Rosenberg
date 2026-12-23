@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1452-10-02",
   "label": "Uissigheim",
   "entries": [
@@ -66,39 +65,31 @@
     {
       "person": "Ulrich von Rosenberg",
       "type": "generic",
-      "content": "was named as Eberhard von Rosenberg’s next Lehnserbe."
+      "content": "was named as Eberhard von Rosenberg’s next Lehnserbe"
     },
     {
       "person": "Eberhard von Rosenberg",
-      "type": "generic",
-      "content": "sold his quarter of Boxberg to his cousin and next Lehnserbe, Ulrich von Rosenberg."
-    },
-    {
-      "person": "Eberhard von Rosenberg",
-      "type": "generic",
-      "content": "asked Count Palatine Friedrich to enfeoff Ulrich von Rosenberg with the quarter of Boxberg he had sold to him."
+      "type": "estate",
+      "placeIds": [
+        "boxberg-town"
+      ],
+      "estateType": "sold",
+      "propertyType": "unknown",
+      "tenure": "fief",
+      "description": "Sold his quarter of Boxberg to his cousin and next Lehnserbe Ulrich von Rosenberg and asked Count Palatine Friedrich to enfeoff Ulrich with it."
     },
     {
       "person": "Thomas von Rosenberg",
       "type": "generic",
-      "content": "consented to Ulrich von Rosenberg’s enfeoffment with Eberhard von Rosenberg’s quarter of Boxberg."
-    },
-    {
-      "person": "Thomas von Rosenberg",
-      "type": "generic",
-      "content": "served as a surety for Ulrich von Rosenberg’s enfeoffment with Eberhard von Rosenberg’s quarter of Boxberg."
+      "content": "consented to Ulrich von Rosenberg’s enfeoffment with Eberhard von Rosenberg’s quarter of Boxberg and stood surety for it"
     },
     {
       "person": "Georg von Rosenberg",
       "type": "generic",
-      "content": "consented to Ulrich von Rosenberg’s enfeoffment with Eberhard von Rosenberg’s quarter of Boxberg."
-    },
-    {
-      "person": "Georg von Rosenberg",
-      "type": "generic",
-      "content": "served as a surety for Ulrich von Rosenberg’s enfeoffment with Eberhard von Rosenberg’s quarter of Boxberg."
+      "content": "consented to Ulrich von Rosenberg’s enfeoffment with Eberhard von Rosenberg’s quarter of Boxberg and stood surety for it"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"

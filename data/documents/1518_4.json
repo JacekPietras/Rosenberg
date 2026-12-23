@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1518",
   "label": "Uissigheim",
   "transcribed": true,
@@ -19,6 +18,7 @@
       "date": "1517"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Hohenlohe",

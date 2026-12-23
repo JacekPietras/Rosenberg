@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1447-10-24",
   "label": "Uissigheim",
   "entries": [
@@ -21,6 +20,7 @@
       "content": "was a seal witness to the Palatine Count’s grant of tax and service exemptions to Andreas Pellendorfer and his heirs."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans von Gemmingen"

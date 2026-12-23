@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1435-09-18",
   "label": "Uissigheim",
   "entries": [
@@ -30,19 +29,21 @@
     {
       "person": "Ulrich von Rosenberg",
       "type": "generic",
-      "content": "received in a division of property with his brother Kunz the castle fiefs previously held by Kunz."
+      "content": "received, in the division with his brother Kunz, the castle fiefs previously held by Kunz: 20 pounds annually on the Hof at Grevenwinde and 3 pounds from the Bede at Bischofsheim."
     },
     {
       "person": "Ulrich von Rosenberg",
-      "type": "generic",
-      "content": "held castle fiefs at Bischofsheim from Archbishop Dietrich of Mainz."
-    },
-    {
-      "person": "Ulrich von Rosenberg",
-      "type": "generic",
-      "content": "held a fief from Archbishop Dietrich of Mainz consisting of revenue from the cellarer’s office at Dürn."
+      "type": "estate",
+      "estateType": "acquired",
+      "propertyType": "rent",
+      "tenure": "fief",
+      "placeIds": [
+        "wallduern"
+      ],
+      "description": "Received an annual rent of four pounds from the cellarer’s office at Dürn; the archbishop could redeem it for 40 pounds."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bischofsheim"

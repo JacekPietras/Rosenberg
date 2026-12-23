@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1401-03-18",
   "place": "nrnberg",
   "label": "Uissigheim",
@@ -35,22 +34,23 @@
       "personTitle": [
         "der Jüngere"
       ],
-      "type": "generic",
-      "content": "received a quarter of Boxberg Castle from King Ruprecht, acting as Count Palatine."
+      "type": "estate",
+      "placeIds": [
+        "boxberg"
+      ],
+      "estateType": "acquired",
+      "propertyType": "estate",
+      "tenure": "fief",
+      "description": "Received a quarter of Boxberg Castle from King Ruprecht while acting as Count Palatine."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "amberg"
     },
     {
       "place": "boxberg-town"
-    },
-    {
-      "person": "König Ruprecht",
-      "personTitle": [
-        "König"
-      ]
     },
     {
       "place": "nuremberg"

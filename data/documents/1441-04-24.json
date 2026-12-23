@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1441-04-24",
   "label": [
     "to review",
@@ -16,12 +15,15 @@
       "english": "Receipt of Ritter Anselm von Rosenberg for 50 gulden.\n\nRitter Anselm von Rosenberg confirms that Archbishop Dietrich owed him 50 gulden for his service. Paul Heinsberg, the archbishop’s chamber clerk, paid him the money today on the archbishop’s behalf.\n\nAnshelm announces his seal.\n\n— Given on the Monday after the Sunday Quasimodogeniti, 1441."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Anselm von Rosenberg",
       "personTitle": [
         "Ritter"
-      ]
+      ],
+      "type": "generic",
+      "content": "issued a receipt for 50 gulden paid by Paul Heinsberg on behalf of Archbishop Dietrich for his service."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

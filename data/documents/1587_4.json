@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1587",
   "label": "Uissigheim",
   "research": "The archival abstract names Georg Sigmund von Rosenberg with Count Wolfgang in territorial negotiations with Rothenburg, 1587–1590. Neumaier identifies a contemporary Georg Sigmund von Rosenberg zu Haltenbergstetten, brother of Konrad zu Gnötzheim (https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/24829/file/BLB_Neumaier_Odenwald_Reichsritterschaft.PDF#page=34); this distinctive name and relevant region favor the Uissigheim Rosenberg identification, though the abstract omits his seat.",
@@ -11,18 +10,25 @@
       "english": "Territorial disputes and negotiations between Count Wolfgang and Georg Siegmund von Rosenberg and the mayor and council of Rothenburg ob der Tauber.\n\nTerm: 1587–1590\n\nExtent: 1 volume"
     }
   ],
-  "mention": [
-    {
-      "person": "Georg Siegmund von Rosenberg"
-    },
-    {
-      "place": "rothenburg"
-    },
+  "facts": [
     {
       "person": "Wolfgang von Rosenberg",
       "personTitle": [
         "Graf von Rosenberg"
-      ]
+      ],
+      "type": "generic",
+      "content": "was involved with Georg Siegmund von Rosenberg in territorial disputes and negotiations with the mayor and council of Rothenburg ob der Tauber."
+    },
+    {
+      "person": "Georg Siegmund von Rosenberg",
+      "type": "generic",
+      "content": "was involved with Count Wolfgang von Rosenberg in territorial disputes and negotiations with the mayor and council of Rothenburg ob der Tauber."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "rothenburg"
     }
   ]
 }

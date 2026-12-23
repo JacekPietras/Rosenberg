@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1522-1532",
   "label": "Uissigheim",
   "entries": [
@@ -20,9 +19,11 @@
         "Amtmann zu Schwabach"
       ],
       "type": "generic",
-      "content": "ordered the house to be repaired and reoccupied within a month."
+      "content": "ordered the house in dispute to be repaired and reoccupied within a month.",
+      "date": "1522"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "brandenburg"

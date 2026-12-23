@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1541-10-30",
   "label": "Uissigheim",
   "entries": [
@@ -10,10 +9,15 @@
       "english": "Philipp, elected Abt von Fulda to the burgrave and master builder at Friedberg: he has sent his envoys Karl von Trümbach, Amtmann zu [Burg-]Haun, and Christoph von Uissigheim to negotiate with them [concerning the Jew Schlomo].\n\nFormal description: paper, copy (1568)\n\nAdditional information: Judaica"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Christoph von Uissigheim"
-    },
+      "person": "Christoph von Uissigheim",
+      "type": "generic",
+      "content": "was sent as an envoy by the elected abbot of Fulda to negotiate with the burgrave and master builder of Friedberg concerning Schlomo."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "fulda-cathedral"
     }

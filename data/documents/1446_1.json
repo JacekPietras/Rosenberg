@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1446",
   "label": "Uissigheim",
   "entries": [
@@ -35,17 +34,16 @@
         "Ganerbe zu Schüpf"
       ],
       "type": "title"
-    },
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Albrecht von Hohenlohe",
       "personTitle": [
         "Graf"
-      ],
-      "type": "generic",
-      "content": "wrote to Georg and Arnold von Rosenberg and the other co-heirs at Schüpf."
-    }
-  ],
-  "mention": [
+      ]
+    },
     {
       "person": "Friedrich Zobel"
     },

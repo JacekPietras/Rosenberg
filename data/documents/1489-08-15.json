@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1489-08-15",
   "label": "Uissigheim",
   "entries": [
@@ -17,7 +16,8 @@
     {
       "person": "Hieronymus von Rosenberg",
       "type": "generic",
-      "content": "sealed the release oath of Wendel Nikel von Filchpeck."
+      "content": "sealed Wendel Nikel von Filchpeck’s release oath"
     }
-  ]
+  ],
+  "need_fact_review": false
 }

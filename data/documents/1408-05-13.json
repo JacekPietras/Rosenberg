@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1408-05-13",
   "label": "Uissigheim",
   "entries": [
@@ -64,6 +63,7 @@
       "content": "sealed the donation."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bronnbach"

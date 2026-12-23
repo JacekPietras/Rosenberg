@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1509-02-25",
   "label": "Uissigheim",
   "entries": [
@@ -13,16 +12,23 @@
       "english": "Caspar von Stetten zu Cochenstetten and Anna von Rosenberg, his wife, sell to the worthy Herr Conrad Gast, currently vicar at Cingelsau, their meadow, formerly a lake, and meadows at Geissbach for 25 florins, in the presence of their servant Hans Heffner, the Schultheiss Jorg Abelein zu Gurenberg, and Hans Reinhart von Geisshoff. Seals: Caspar von Stetten and, for his wife, Konrad von Stetten zu Cochenstetten, her brother-in-law. Issued in 1509 on Sunday Invocavit."
     }
   ],
-  "mention": [
-    {
-      "person": "Anna von Rosenberg"
-    },
+  "facts": [
     {
       "person": "Caspar von Stetten",
       "personTitle": [
         "zu Kocherstetten"
-      ]
+      ],
+      "type": "spouse",
+      "of": "Anna von Rosenberg"
     },
+    {
+      "person": "Anna von Rosenberg",
+      "type": "generic",
+      "content": "sold her meadow and meadows at Geissbach with her husband Caspar von Stetten."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Konrad von Stetten",
       "personTitle": [

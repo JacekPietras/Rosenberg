@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1601-02",
   "label": "Uissigheim",
   "entries": [
@@ -16,6 +15,14 @@
       "english": "Village ordinance of Edelfingen issued by Marquart Freiherr von Eck und Hungersbach, privy councillor and governor of Grand Master Maximilian of Austria; the brothers Albrecht Christoph and Georg Siegmund von Rosenberg zu Waldmannshofen zu Haltenbergstetten zu Gnötzheim zu Schüpf; and Georg Ludwig von Hutten zu Birkenfeld, Vogt zu Mosbach, and Johann Weiprecht [von und] zu Büdingen, Vogt zu Bretten, both Electoral Palatine councillors and guardians of the children of the late Georg Sigmund von und zu Adelsheim und Wachbach, as village lords, 1601 February 4/14 [Qu. 78: copies; Qu. 86: copy of incipit and explicit]."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg brothers Albrecht Christoph and Georg Siegmund",
+      "type": "generic",
+      "content": "acted as village lords in the Edelfingen village ordinance issued on 4/14 February 1601."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht Christoph von Rosenberg",
@@ -49,6 +56,9 @@
     },
     {
       "place": "mosbach-st-juliana"
+    },
+    {
+      "place": "wachbach"
     }
   ]
 }

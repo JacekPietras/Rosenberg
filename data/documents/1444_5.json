@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1444",
   "label": "Uissigheim",
   "entries": [
@@ -10,9 +9,12 @@
       "english": "Tuesday after Jubilate; Martin von Uissigheim – Weyprechtzimmern.\nSeal: Martin von Uissigheim.\n\nTerm: 1444\n\nExtent: 1 document"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Martin von Uissigheim"
+      "person": "Martin von Uissigheim",
+      "type": "generic",
+      "content": "Sealed the 1444 document, as recorded in its archival description."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

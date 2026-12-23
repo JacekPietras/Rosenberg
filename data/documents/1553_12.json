@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1553-1562",
   "label": "Uissigheim",
   "entries": [
@@ -13,10 +12,15 @@
       "english": "Disputes with Stephan von Adelsheim and Albrecht von Rosenberg over hunting and fishing rights near Boxberg and Königshofen.\n\nContents/inserted notes: includes, among other things, the examination of Jakob Ort of Heidelberg concerning a penal mandate against Stephan von Adelsheim with the assistance of the Würzburg chancery clerk Leonhard Eyninger; correspondence with Albrecht von Rosenberg concerning fishing rights in the Umpfer, hunting on the Mohlberg (?) near Königshofen and Sachsenflur, the shepherd at Dörntal farm (municipality of Altheim), the tithe at Sachsenflur, and the erection of a pillory at Unterschüpf; reward for the services of the Mainz official Petrus Haubenreis(s)er(n) in the dispute between the count of Hanau and the (Pfaffen-?)Hausen office (Jossgrund)"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
-    },
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "was involved in disputes and correspondence over fishing rights in the Umpfer, hunting near Königshofen and Sachsenflur, a shepherd at Dörntal, the tithe at Sachsenflur, and a pillory at Unterschüpf."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "boxberg-town"
     },

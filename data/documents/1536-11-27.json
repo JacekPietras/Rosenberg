@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1536-11-27",
   "label": [
     "to review",
@@ -16,6 +15,14 @@
       "english": "Konrad, Bischof von Würzburg, enfeoffs Hans Gains von Rosenberg with the specified goods and revenues at Burkheim, Rosenberg, Bronnacker, Bofsheim, and Esselbach.\n\nTerm: 27 November 1536 (issued on Monday after Catherine’s day and the birth of Christ, 1536)."
     }
   ],
+  "facts": [
+    {
+      "person": "Hans Gains von Rosenberg",
+      "type": "generic",
+      "content": "was enfeoffed by the Bishop of Würzburg with named properties and revenues at Burkheim, Rosenberg, Bronnacker, Bofsheim, and Esselbach."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Konrad",
@@ -31,6 +38,9 @@
     },
     {
       "place": "rosenberg-town"
+    },
+    {
+      "place": "wurzburg"
     }
   ]
 }

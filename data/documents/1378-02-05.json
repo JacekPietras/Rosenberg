@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1378-02-05",
   "label": "Uissigheim",
   "entries": [
@@ -31,6 +30,7 @@
       "content": "was a surety for Adolf of Mainz’s debt to Wolf and Hans von Neuenstein for their share of Burg Neufels and for Wolf’s service."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Adolf of Mainz"

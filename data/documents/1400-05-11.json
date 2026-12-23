@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1400-05-11",
   "place": "ohne Ort",
   "label": "Uissigheim",
@@ -11,13 +10,18 @@
       "english": "Rudolf von Zeysekeim and Diether von Hentschusheim, knights, and Arnold von Rosenberg, squire, declare that they cannot reach agreement in Count Palatine Rupert III's dispute concerning Richenpach with Hilprant von Thüngen and his brothers-in-law, the forest masters of Geylnhusen, as to whether the latter three are to inherit the dower that the late Gernolt von Richenbach assigned to his wife there. The Count Palatine is therefore to summon his vassals of the lordship of Bolanden and, if these are insufficient, the further number of nearby vassals required, to a court day at Heidelberg or Weinheim."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Arnold von Rosenberg",
       "personTitle": [
         "Edelknecht"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "declared with Rudolf von Zeysekeim and Diether von Hentschusheim that they could not agree in the dispute over whether the heirs of Gernolt von Richenbach should inherit his widow’s Wittum at Richenbach."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "heidelberg"
     },

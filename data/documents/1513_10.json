@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1513",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,17 @@
       "english": "Letter from Philipp von Uissigheim, Vogt, and Ludwig Kunz von Hutten to Michael II von Wertheim, Graf concerning the Palatine subjects at Üttingen and Kembach who are to pay the personal tax (Leibs-Bede).\n\nPeriod: undated, 1513\n\nExtent: 7 leaves"
     }
   ],
+  "facts": [
+    {
+      "person": "Philipp von Uissigheim",
+      "personTitle": [
+        "Vogt"
+      ],
+      "type": "generic",
+      "content": "wrote to Count Michael II von Wertheim with Ludwig Cunz von Hutten about the Palatine subjects in Üttingen and Kembach who were to pay the personal tax."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Ludwig Kunz von Hutten"
@@ -17,13 +27,7 @@
     {
       "person": "Michael von Wertheim",
       "personTitle": [
-        "Graf"
-      ]
-    },
-    {
-      "person": "Philipp von Uissigheim",
-      "personTitle": [
-        "Vogt"
+        "Graf von Wertheim"
       ]
     }
   ]

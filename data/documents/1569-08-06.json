@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1569-08-06",
   "label": "Uissigheim",
   "entries": [
@@ -29,6 +28,7 @@
       "ofDeceased": true
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Christoph von Handschuhsheim"

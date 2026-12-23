@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1433-11-28",
   "label": "Uissigheim",
   "entries": [
@@ -21,6 +20,7 @@
       "ofDeceased": true
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Erzbischof Konrad",

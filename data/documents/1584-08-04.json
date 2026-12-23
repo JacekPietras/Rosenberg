@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1584-08-04",
   "label": "Uissigheim",
   "entries": [
@@ -44,16 +43,32 @@
   ],
   "facts": [
     {
-      "subject": "the brothers and cousins von Rosenberg",
+      "subject": "the von Rosenberg family",
       "type": "generic",
-      "content": "divided goods they had held jointly with their deceased cousins Konrad the Elder, Philipp Jakob and Hans Christoph."
+      "content": "divided goods jointly held with their deceased cousins Konrad the Elder, Philipp Jakob and Hans Christoph."
+    },
+    {
+      "person": "Konrad von Rosenberg",
+      "type": "sibling",
+      "of": "Albrecht Christoph von Rosenberg"
+    },
+    {
+      "person": "Konrad von Rosenberg",
+      "type": "sibling",
+      "of": "Georg Siegmund von Rosenberg"
+    },
+    {
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "sibling",
+      "of": "Georg Siegmund von Rosenberg"
     },
     {
       "person": "Konrad von Rosenberg",
       "type": "kin",
       "of": "Konrad von Rosenberg",
       "ofTitle": [
-        "der Ältere"
+        "der Ältere",
+        "zu Waldmannshofen"
       ],
       "ofDeceased": true,
       "term": "Vetter"
@@ -73,23 +88,74 @@
       "term": "Vetter"
     },
     {
-      "person": "Konrad von Rosenberg",
-      "type": "sibling",
-      "of": "Albrecht Christoph von Rosenberg"
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "kin",
+      "of": "Konrad von Rosenberg",
+      "ofTitle": [
+        "der Ältere",
+        "zu Waldmannshofen"
+      ],
+      "ofDeceased": true,
+      "term": "Vetter"
     },
     {
-      "person": "Konrad von Rosenberg",
-      "type": "sibling",
-      "of": "Georg Siegmund von Rosenberg"
-    }
-  ],
-  "mention": [
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "kin",
+      "of": "Philipp Jakob von Rosenberg",
+      "ofDeceased": true,
+      "term": "Vetter"
+    },
+    {
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "kin",
+      "of": "Hans Christoph von Rosenberg",
+      "ofDeceased": true,
+      "term": "Vetter"
+    },
+    {
+      "person": "Georg Siegmund von Rosenberg",
+      "type": "kin",
+      "of": "Konrad von Rosenberg",
+      "ofTitle": [
+        "der Ältere",
+        "zu Waldmannshofen"
+      ],
+      "ofDeceased": true,
+      "term": "Vetter"
+    },
+    {
+      "person": "Georg Siegmund von Rosenberg",
+      "type": "kin",
+      "of": "Philipp Jakob von Rosenberg",
+      "ofDeceased": true,
+      "term": "Vetter"
+    },
+    {
+      "person": "Georg Siegmund von Rosenberg",
+      "type": "kin",
+      "of": "Hans Christoph von Rosenberg",
+      "ofDeceased": true,
+      "term": "Vetter"
+    },
     {
       "person": "Konrad von Rosenberg",
       "personTitle": [
         "der Ältere",
         "zu Waldmannshofen"
-      ]
+      ],
+      "type": "death",
+      "diedBefore": "1584"
+    },
+    {
+      "person": "Philipp Jakob von Rosenberg",
+      "type": "death",
+      "diedBefore": "1584"
+    },
+    {
+      "person": "Hans Christoph von Rosenberg",
+      "type": "death",
+      "diedBefore": "1584"
     }
-  ]
+  ],
+  "need_fact_review": false
 }

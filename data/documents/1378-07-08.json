@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1378-07-08",
   "label": "Uissigheim",
   "entries": [
@@ -14,9 +13,10 @@
     {
       "person": "Eberhard von Rosenberg",
       "type": "generic",
-      "content": "had held pledged property, rents, people and courts in the Odenwald that Konrad Rüdt redeemed from him."
+      "content": "had previously held pledged property, rents, people, and court rights in the Odenwald that Konrad Rüdt redeemed for Archbishop Adolf."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Adolf of Mainz"

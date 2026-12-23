@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1588",
   "label": "Uissigheim",
   "research": "The addressee Ursula von Lentersheim née Rosenberg corresponds to the widow of Hans Wolf von Lentersheim in 1582-08-23_1.json and 1582-08-23_2.json. The project family account data/books/ai_2026.json lists Ursula, wife of Hans Wolf von Lentersheim, among the Uissigheim family; the marriage name and contemporary date provide the identifying link, although this letter does not name her husband.",
@@ -14,6 +13,17 @@
       "english": "Julius von Seckendorf an (S-G) to Ursula von Lentersheim née von Rosenberg concerning the interest on 1,000 florins of principal owed by Pauls Martin von Lichtenstein."
     }
   ],
+  "facts": [
+    {
+      "person": "Ursula von Lentersheim",
+      "personTitle": [
+        "née von Rosenberg"
+      ],
+      "type": "generic",
+      "content": "was the addressee of Julius von Seckendorf’s letter concerning interest due on 1,000 florins of principal."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Julius von Seckendorf"

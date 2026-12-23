@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1578-01-15",
   "label": "Uissigheim",
   "entries": [
@@ -25,10 +24,18 @@
         "Ritter"
       ],
       "personDeceased": true,
-      "type": "generic",
-      "content": "his estate in the Schüpfer Grund, including the castle at Niederschüpf and Mainz, Würzburg and Hohenlohe fiefs, was sold to Albrecht von Dienheim, who assumed 29,560 Gulden of his debts."
+      "type": "estate",
+      "placeIds": [
+        "unterschuepf",
+        "unterschuepf-wasserschloss"
+      ],
+      "estateType": "sold",
+      "propertyType": "estate",
+      "tenure": "fief",
+      "description": "His estate in the Schüpfer Grund, including Schloss Niederschüpf and Würzburg and Hohenlohe fiefs, was sold to Albrecht von Dienheim, who assumed 29,560 florins of his debts."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Agnes von Leyen"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1607-1607",
   "label": "Uissigheim",
   "entries": [
@@ -13,13 +12,26 @@
       "english": "Records of the Mainz government: Körner, a former Benedictine monk who had left his monastery, had a concubine and four children, and was appointed by Junker Albrecht Christoph von Rosenberg as acting pastor and patron at Hemsbach (town of Osterburken, Neckar-Odenwald district, Baden-Württemberg), is not accepted by Würzburg as the local ordinary. The Electorate of Mainz, as territorial lord, has him expelled from the place and punishes the peasants who had given him shelter at night."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Albrecht Christoph von Rosenberg",
       "personTitle": [
         "Junker"
-      ]
+      ],
+      "type": "generic",
+      "content": "as patron at Hemsbach appointed Körner as acting pastor; Würzburg rejected him as the local ordinary, and Electoral Mainz expelled him."
     },
+    {
+      "person": "Albrecht Christoph von Rosenberg",
+      "personTitle": [
+        "Junker"
+      ],
+      "type": "generic",
+      "content": "held the patronage of the parish at Hemsbach."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "mainz"
     },

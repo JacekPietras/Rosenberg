@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1414",
   "label": "Uissigheim",
   "entries": [
@@ -18,12 +17,17 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Arnold von Rosenberg",
+      "type": "generic",
+      "content": "entered into an agreement with Albrecht von Hohenlohe concerning redemption of the lakes at Aldersheim and Beringsheim."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Hohenlohe"
-    },
-    {
-      "person": "Arnold von Rosenberg"
     },
     {
       "person": "Götz von Berlichingen"

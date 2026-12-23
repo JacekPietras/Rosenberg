@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1408-09-28",
   "label": "Uissigheim",
   "entries": [
@@ -23,6 +22,7 @@
       "content": "ordered the city of Dinkelsbühl to give the tax to Konrad von Rosenberg der Alte."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "König Ruprecht",

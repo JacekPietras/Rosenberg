@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1408-07-15",
   "place": "Heidelberg",
   "label": "Uissigheim",
@@ -12,15 +11,31 @@
       "english": "He enfeoffs Ulrich von Rosenberg and his heirs in perpetuity with one quarter of Rosenberg Castle and the forecourt there. Ulrich von Rosenberg promises never to cause harm to the Palatinate from his share of Rosenberg."
     }
   ],
+  "facts": [
+    {
+      "person": "Ulrich von Rosenberg",
+      "type": "estate",
+      "estateType": "acquired",
+      "propertyType": "estate",
+      "tenure": "fief",
+      "placeIds": [
+        "rosenberg"
+      ],
+      "description": "Received one quarter of Rosenberg Castle and its forecourt in perpetuity as a fief."
+    },
+    {
+      "person": "Ulrich von Rosenberg",
+      "type": "generic",
+      "content": "promised never to harm the Palatinate through his share of Rosenberg."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "heidelberg"
     },
     {
       "place": "rosenberg-town"
-    },
-    {
-      "person": "Ulrich von Rosenberg"
     }
   ]
 }

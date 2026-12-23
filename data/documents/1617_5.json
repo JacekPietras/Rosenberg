@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1617-1650",
   "label": [
     "to review",
@@ -19,12 +18,18 @@
       "english": "Authenticated copy of an extract from the rent and fief book of the newly built princely Julier Hospital at Röttingen, revised.\n\nContents note: Contains: (1) description of the farm and its lands at Holzhausen, etc.; (2) agreement between Konrad von Rosenberg and the hospital concerning the farm at Holzhausen, 1578; (3) hereditary homage obligations and related proceedings; (4) complete division of the whole farm holding at Holzhausen, 1650."
     }
   ],
+  "facts": [
+    {
+      "person": "Konrad von Rosenberg",
+      "type": "generic",
+      "content": "was party to an agreement with the hospital at Röttingen concerning the farm at Holzhausen.",
+      "date": "1578"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "holtzhusen"
-    },
-    {
-      "person": "Konrad von Rosenberg"
     },
     {
       "place": "roettingen"

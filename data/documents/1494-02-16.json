@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1494-02-16",
   "label": "Uissigheim",
   "entries": [
@@ -25,14 +24,10 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "helped settle the dispute between Schwäbisch Hall and Hans von Aschhausen."
-    },
-    {
-      "person": "Michael von Rosenberg",
-      "type": "generic",
-      "content": "helped settle the dispute between Schwäbisch Hall and Hans von Aschhausen and sealed the settlement."
+      "content": "declared with Jörg von Vellberg, Martin von Adelsheim, Martin von Sickingen, and Michael von Rosenberg that the dispute between Schwäbisch Hall and Hans von Aschhausen was settled after hearing the parties; Michael sealed the declaration"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Martin von Adelsheim"
@@ -42,6 +37,9 @@
       "personTitle": [
         "Amtmann"
       ]
+    },
+    {
+      "person": "Michael von Rosenberg"
     }
   ]
 }

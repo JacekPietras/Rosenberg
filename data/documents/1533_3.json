@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1533",
   "label": "Uissigheim",
   "entries": [
@@ -46,16 +45,17 @@
     {
       "person": "Hans Thomas von Rosenberg",
       "type": "generic",
-      "content": "was involved in a dispute with Kurpfalz over Boxberg.",
+      "content": "was involved in a dispute with the Palatinate over Boxberg.",
       "date": "1534-08"
     },
     {
       "person": "Hans Thomas von Rosenberg",
       "type": "generic",
-      "content": "was the subject of mediation between himself and Kurpfalz.",
+      "content": "was the subject of mediation between himself and the Palatinate.",
       "date": "1534-12"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"

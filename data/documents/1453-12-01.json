@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1453-12-01",
   "label": "Uissigheim",
   "research": "The Stuttgart regest names Ulrich von Rosenberg, Vogt zu Möckmühl, as a sealer. The same office connects him to 1451-11-01_1.json, the companion charter 1453-12-03.json and the exchange of houses with the Möckmühl chapter in 1458-01-02.json. Bauer, Die Herrn von Rosenberg (1872), p. 187, identifies the Amtmann through that particular exchange with Ulrich, Jörg’s brother and a co-purchaser of a Boxberg quarter. The purchase and family are independently documented in 1436-10-05.json and 1447-05-01.json. This supports Uissigheim over Mönch despite both houses’ regional ties. Bauer’s linkage of the officeholder to the Boxberg buyer is inferential, and 1460-11-11.json and 1460_1.json distinguish two Schüpf holders called Ulrich, so the exact parentage of the officeholder remains open. https://archive.org/details/zeitschriftfurdi9185unse/page/439/mode/1up https://www.landesarchiv-bw.de/plink/?f=4-1723838",
@@ -11,12 +10,15 @@
       "english": "Countess Margarethe renounces the morning gift of 10,000 florins promised to her by her husband.\n\nDate range: 1 December 1453 (Saturday after Saint Andrew's Day).\n\nSeal description: Impressed.\n\nSealers: The issuer; Abbot Wolf of Hirsau; Johann von Westernach, provost of Stuttgart; Albrecht von Venningen; Martin Göler von Ravensburg, Vogt zu Löwenstein; Ulrich von Rosenberg, Vogt zu Möckmühl."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Ulrich von Rosenberg",
       "personTitle": [
         "Vogt zu Möckmühl"
-      ]
+      ],
+      "type": "generic",
+      "content": "sealed Countess Margarethe’s renunciation of the 10,000 gulden morning gift promised by her husband"
     }
-  ]
+  ],
+  "need_fact_review": false
 }

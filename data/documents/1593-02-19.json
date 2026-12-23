@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1593-02-19",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Count Palatine Friedrich enfeoffs Hans Philipp von Helmstatt and the children of Otto von Rosenberg's sister with the portion of the half County of Leiningen at Gerolsheim. Seal: Issuer\n\nDate range: 1593 (February 19/29, 1593 Heidelberg)"
     }
   ],
+  "facts": [
+    {
+      "subject": "the sister’s children of Attel von Rosenberg",
+      "type": "generic",
+      "content": "were enfeoffed with a share of half the County of Leiningen at Gerolsheim by Count Palatine Friedrich."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans Philipp von Helmstatt"

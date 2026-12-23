@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1531",
   "label": "Uissigheim",
   "entries": [
@@ -49,6 +48,7 @@
       "content": "submitted a petition to the Reichstag."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "nuremberg"

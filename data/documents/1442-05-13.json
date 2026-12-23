@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1442-05-13",
   "label": "Uissigheim",
   "entries": [
@@ -45,6 +44,7 @@
       "content": "acknowledged receipt from the city of Nuremberg of 99 florins awarded to him by Margrave Albrecht of Brandenburg and Ritter Wilhelm von Rechberg as arbitrators."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht",

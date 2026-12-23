@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1640",
   "label": "Uissigheim",
   "entries": [
@@ -16,10 +15,25 @@
       "english": "Inventory of all privately owned castles, villages, subjects, rents, properties, tithes, woods, fields, meadows, vineyards, and all rights and privileges held and enjoyed as property in the four bailiwicks of Haltenbergstetten, Rosenberg, Unterschüpf and Waldmannshofen, inherited from the late Albrecht Christoph von Rosenberg, and subsequently sold and transferred as property on 22 August 1640 to the most reverend prince Francisco, Bishop of Bamberg and Würzburg, and his brothers.\n\nDate span: 1640.\n\nExtent: 1 volume, fols. 1–90."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
-    },
+      "person": "Albrecht Christoph von Rosenberg",
+      "personDeceased": true,
+      "type": "estate",
+      "placeIds": [
+        "niederstetten",
+        "rosenberg-town",
+        "unterschuepf",
+        "waldmannshofen"
+      ],
+      "estateType": "sold",
+      "propertyType": "estate",
+      "tenure": "allodial",
+      "description": "His privately owned properties and rights in the four bailiwicks were sold and transferred to Bishop Franz von Hatzfeld and his brothers on 22 August 1640."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "niederstetten"
     },

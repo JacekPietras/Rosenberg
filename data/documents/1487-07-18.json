@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1487-07-18",
   "label": "Uissigheim",
   "entries": [
@@ -36,5 +35,6 @@
       "type": "generic",
       "content": "ratified and confirmed the preceding agreement with her husband Hans Besserer."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

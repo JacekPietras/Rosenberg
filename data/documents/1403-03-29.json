@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1403-03-29",
   "place": "Miltenberg",
   "label": [
@@ -17,13 +16,18 @@
       "english": "Archbishop Johan of Mainz takes Eberhard von Rosenberg der Jüngere into his service as a paid servant and assistant.\n\n[A full regest and an image of the source will be added here at a later date. The people, places, and things mentioned have already been fully indexed.]"
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Eberhard von Rosenberg",
       "personTitle": [
         "der Jüngere"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "was taken on by Archbishop Johan of Mainz as a paid servant and helper."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Erzbischof Hans",
       "personTitle": [

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1500",
   "label": "Uissigheim",
   "entries": [
@@ -10,17 +9,22 @@
       "english": "Graf Michael borrowed a principal sum of 1,000 gulden from Anna Hofstetter, widow of Eberhard Geisel, pledging the village of Hasloch for 50 gulden in interest; the record also concerns arrears in interest payments.\n\nDates: 1500–1504.\n\nContents include correspondence between Anna and Katharina Geisel and Philipp von Uissigheim, Vogt zu Wertheim, and an intercession by Bishop Lorenz of Würzburg with Uissigheim.\n\nExtent: 7 documents."
     }
   ],
+  "facts": [
+    {
+      "person": "Philipp von Uissigheim",
+      "personTitle": [
+        "Vogt zu Wertheim"
+      ],
+      "type": "generic",
+      "content": "was involved in correspondence and intercession concerning a 1,000-gulden loan secured on the village of Hasloch and unpaid interest."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Lorenz",
       "personTitle": [
         "Bischof zu Würzburg"
-      ]
-    },
-    {
-      "person": "Philipp von Uissigheim",
-      "personTitle": [
-        "Vogt zu Wertheim"
       ]
     },
     {

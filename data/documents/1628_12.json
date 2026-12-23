@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1628-1631",
   "label": "Uissigheim",
   "entries": [
@@ -13,6 +12,14 @@
       "english": "File in the case of Albrecht Christoph and Georg Siegmund von Rosenberg against the Bishopric of Würzburg and Bronnbach Abbey, in the public interest, concerning the citation to the Peace of Augsburg and the (Counter-)Reformation at Kupprichhausen."
     }
   ],
+  "facts": [
+    {
+      "subject": "Albrecht Christoph and Georg Siegmund von Rosenberg",
+      "type": "generic",
+      "content": "were in proceedings against the Bishopric of Würzburg and Bronnbach Abbey concerning the Counter-Reformation at Kupprichhausen."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht Christoph von Rosenberg"

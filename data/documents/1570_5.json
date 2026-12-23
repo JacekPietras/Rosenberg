@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1570",
   "label": [
     "to review",
@@ -16,12 +15,17 @@
       "english": "Hohenlohe against Hatzfeldt: the Schultheiß of Münster captured by Zaisolph von Rosenberg and the sand excavation at Pfitzingen. Dates: 1570. Extent: items 1–10."
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "was reported to have captured the Schultheiß of Münster; the record also concerned sand digging at Pfitzingen."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "hohenlohe"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

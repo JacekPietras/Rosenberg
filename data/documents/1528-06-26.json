@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1528-06-26",
   "label": "Uissigheim",
   "entries": [
@@ -21,14 +20,12 @@
   ],
   "facts": [
     {
-      "person": "Ludwig von der Pfalz",
-      "personTitle": [
-        "Kurfürst"
-      ],
+      "subject": "Boxberg town moat",
       "type": "generic",
-      "content": "received Boxberg’s city moat from the municipality subject to certain reservations."
+      "content": "was transferred by the municipality to Elector Ludwig V of the Palatinate subject to certain reservations."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"

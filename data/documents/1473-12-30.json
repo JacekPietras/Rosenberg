@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1473-12-30",
   "label": "Uissigheim",
   "entries": [
@@ -14,7 +13,8 @@
     {
       "person": "Michael von Rosenberg",
       "type": "generic",
-      "content": "sealed Zererhennes von Seligenstadt der Jüngere's Urfehde."
+      "content": "sealed Zererhennes von Seligenstadt der Jüngere’s Urfehde"
     }
-  ]
+  ],
+  "need_fact_review": false
 }

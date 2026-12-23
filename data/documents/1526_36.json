@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1526",
   "label": "Uissigheim",
   "entries": [
@@ -13,9 +12,12 @@
       "english": "Zaisolph von Rosenberg to Margrave Casimir: sending additional articles."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Zaisolph von Rosenberg"
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "sent additional articles to Markgraf Casimir."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

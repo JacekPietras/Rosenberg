@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1547",
   "label": "Uissigheim",
   "entries": [
@@ -27,9 +26,17 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Christoph von Uissigheim",
+      "type": "generic",
+      "content": "was ordered by the Prince-Abbot of Fulda to arrange measures for the security of Hammelburg."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
-      "person": "Christoph von Uissigheim"
+      "place": "fulda-cathedral"
     }
   ]
 }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1446",
   "label": "Uissigheim",
   "entries": [
@@ -20,10 +19,17 @@
   "facts": [
     {
       "person": "Anselm von Rosenberg",
-      "type": "generic",
-      "content": "also acquired the same tax revenue in turn and received a charter for it from Gotfried Schenk von Limpurg."
+      "type": "estate",
+      "placeIds": [
+        "prosselsheim"
+      ],
+      "estateType": "acquired",
+      "propertyType": "rent",
+      "tenure": "other",
+      "description": "Acquired the pledged revenues from the Bede of Prosselsheim by exchange and received a written confirmation from Bishop Gottfried Schenk von Limpurg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Gotfried Schenk von Limpurg",

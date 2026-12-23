@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1527",
   "label": "Uissigheim",
   "entries": [
@@ -23,6 +22,7 @@
       "content": "wrote to Rothenburg in the same matter as folio 284."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Kunz von Rosenberg",

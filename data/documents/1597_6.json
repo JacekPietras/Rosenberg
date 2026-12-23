@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1597",
   "label": "Uissigheim",
   "entries": [
@@ -18,10 +17,15 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
-    },
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "attended the wedding of Johanna Henriette von Oettingen and Friedrich Magnus von Erbach at Schillingsfürst."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "erbach"
     }

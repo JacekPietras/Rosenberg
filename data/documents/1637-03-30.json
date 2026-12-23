@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1637-03-30",
   "label": "Uissigheim",
   "entries": [
@@ -13,6 +12,15 @@
       "english": "Agreement between the collegiate church of St. Burkhard near Würzburg and the Counts and Lords von Hatzfeld concerning the tithe at Waldmannshofen, with the ratification of Bishop Franz of Bamberg and Würzburg, dated 31 March 1637; the earlier agreement in the case involving the lords von Rosenberg, dated 5 August 1585, is attached. Sealers: Adolf Hundt von Saulheim and others; Alexander Schott von Memmelsdorf, dean, senior canon and chapter of St. Burkhard, and others. Authenticated by Johannes Stöer, notary at Würzburg; Franziskus, Bishop of Bamberg and Würzburg.\n\nSealing/authentication: three seals in wooden cases."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "had an agreement with the Chapter of St. Burkhard concerning the tithe at Waldmannshofen; a copy was attached to the later Hatzfeldt agreement.",
+      "date": "1585-08-05"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Adolf Hund"

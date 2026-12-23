@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1582-08-23",
   "label": "Uissigheim",
   "entries": [
@@ -13,12 +12,29 @@
       "english": "Ursula von Lentersheim, née von Rosenberg, widow of the late Hans Wolfgang von Lentersheim zu Altenmuhr, concludes a treaty concerning marriage property and morning gift with the said Hans Wolf's feudal successors, namely Wolf Christoph, Brandenburg official at Uffenheim, and his brother Georg Erkinger von Lentersheim.\n\nSealing/authentication: 5 seals (of formerly 7) attached (only remnants of seals 1, 2, and 4; seals 3 and 5 in wooden cases), with an inscribed tag."
     }
   ],
+  "facts": [
+    {
+      "person": "Hans Wolfgang von Lentersheim",
+      "personDeceased": true,
+      "type": "spouse",
+      "of": "Ursula von Lentersheim",
+      "ofTitle": [
+        "née von Rosenberg"
+      ]
+    },
+    {
+      "person": "Ursula von Lentersheim",
+      "personTitle": [
+        "née von Rosenberg"
+      ],
+      "type": "generic",
+      "content": "made an agreement with the feudal successors of her deceased husband Hans Wolf concerning her marriage portion and morning gift."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Georg Erkinger von Lentersheim"
-    },
-    {
-      "person": "Hans Wolfgang von Lentersheim"
     },
     {
       "place": "uffenheim"

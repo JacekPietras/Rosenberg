@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1413-10-16",
   "label": "Uissigheim",
   "entries": [
@@ -52,18 +51,10 @@
         "Schultheiß zu Nürnberg"
       ],
       "type": "generic",
-      "content": "recorded Eberhard Eck’s bequest of his tithe at Heroldsberg to the New Hospital with the Nuremberg aldermen, on the testimony of Eckhard Neydung and Cristan Coler."
-    },
-    {
-      "person": "schultheiss_zu_nurnberg",
-      "personTitle": [
-        "Ritter",
-        "Schultheiß zu Nürnberg"
-      ],
-      "type": "generic",
-      "content": "recorded with the Nürnberg aldermen Eberhard Eck’s bequest of his tithe at Heroldsberg to the New Hospital."
+      "content": "recorded with the Nürnberg aldermen Eberhard Eck’s bequest of his tithe at Heroldsberg to the New Hospital for the holding of memorial masses, on the testimony of Eckhard Neydung and Cristan Coler."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "nuremberg"

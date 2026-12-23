@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1496-11-04",
   "label": "Uissigheim",
   "entries": [
@@ -31,6 +30,7 @@
       "content": "as provost of St. German in Speyer invested Albert Gerstner as parish priest of Mörsch."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bernhard von Eberstein",

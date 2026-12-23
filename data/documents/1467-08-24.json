@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1467-08-24",
   "label": "Uissigheim",
   "entries": [
@@ -25,7 +24,8 @@
     {
       "person": "Georg von Rosenberg",
       "type": "generic",
-      "content": "sold specified rents from his estate at Impfingen to the parish church there for 228 guilders."
+      "content": "sold specified rents from his farm at Impfingen to the parish church there for 228 gulden."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

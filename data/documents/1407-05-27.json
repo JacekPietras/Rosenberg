@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1407-05-27",
   "label": "Uissigheim",
   "entries": [
@@ -10,21 +9,33 @@
       "english": "Konrad von Uissigheim, Heinrich Brun, parish priest of Werbach, and Friedrich Wirsing, parish priest of Impfingen, arbitrate a dispute between Bronnbach Monastery and Hans and Götz von Rosenberg over the tithe at Hochhausen.\n\nTerm: 27 May 1407 (“Given in the year of the Lord 1407, on the next Friday after the feast of the Body of our Lord”).\n\nSeal description: Three seals.\n\nSealers: Konrad von Uissigheim; Heinrich Brun, parish priest of Werbach; Friedrich Wirsing, parish priest of Impfingen."
     }
   ],
+  "facts": [
+    {
+      "person": "Hans von Rosenberg",
+      "type": "generic",
+      "content": "was involved, with Götz von Rosenberg, in a dispute with Bronnbach Abbey over the tithe at Hochhausen."
+    },
+    {
+      "person": "Götz von Rosenberg",
+      "type": "generic",
+      "content": "was involved, with Hans von Rosenberg, in a dispute with Bronnbach Abbey over the tithe at Hochhausen."
+    },
+    {
+      "person": "Konrad von Uissigheim",
+      "type": "generic",
+      "content": "served as an arbitrator in the dispute between Bronnbach Abbey and Hans and Götz von Rosenberg over the tithe at Hochhausen."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bronnbach"
     },
     {
-      "person": "Götz von Rosenberg"
-    },
-    {
-      "person": "Hans von Rosenberg"
-    },
-    {
       "person": "Heinrich Brunn"
     },
     {
-      "person": "Konrad von Uissigheim"
+      "place": "hochhausen"
     }
   ]
 }

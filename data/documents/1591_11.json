@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1591-1612",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Feudal matters and vassal services of the Lords von Rosenberg, spanning 1569–1603, 1612, and 1630–1631. The volume contains: summonses to render service issued by the Markgraf von Brandenburg-Ansbach (1591–1599 and 1612); One volume."
     }
   ],
+  "facts": [
+    {
+      "subject": "the Lords von Rosenberg",
+      "type": "generic",
+      "content": "were summoned by the Margrave of Brandenburg-Ansbach to render feudal service."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "brandenburg"

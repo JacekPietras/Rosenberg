@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1235",
   "label": "Uissigheim",
   "entries": [
@@ -25,15 +24,20 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Konrad von Uissigheim",
+      "type": "generic",
+      "content": "witnessed Boppo II, Count of Wertheim's donation of the parish at Eschenbach to the Teutonic Order."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Boppe von Wertheim",
       "personTitle": [
         "Graf von Wertheim"
       ]
-    },
-    {
-      "person": "Konrad von Uissigheim"
     },
     {
       "person": "Siboto von Lauda"

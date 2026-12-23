@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1574-09-17",
   "label": "Uissigheim",
   "entries": [
@@ -28,13 +27,34 @@
   "facts": [
     {
       "person": "Zaisolph von Rosenberg",
-      "type": "generic",
-      "content": "bought tithes and other rights at Niederstetten, Vorbachzimmern and Wermutshausen from the Neumünster chapter; the sale proceeds were lent to the Bishop zu Würzburg."
+      "type": "estate",
+      "placeIds": [
+        "niederstetten"
+      ],
+      "estateType": "acquired",
+      "propertyType": "tithe",
+      "tenure": "unknown",
+      "description": "Bought tithes in Niederstetten, Vorbachzimmern, and Wermutshausen from the Neumünster chapter."
+    },
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "niederstetten"
+      ],
+      "estateType": "acquired",
+      "propertyType": "right",
+      "tenure": "unknown",
+      "description": "Bought other rights in Niederstetten, Vorbachzimmern, and Wermutshausen from the Neumünster chapter."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "niederstetten"
+    },
+    {
+      "place": "vorbachzimmern"
     },
     {
       "place": "wurzburg"

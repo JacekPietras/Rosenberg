@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1625",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,20 @@
       "english": "Miscellaneous privileges and feudal matters of the Lords von Rosenberg (mostly certified copies).\n\nTerm: 1559, 1577, 1593, 1604, 1625 (1661).\n\nContains: 3. fols. 6–24, enfeoffment of the Lords von Rosenberg with their formerly Palatine quarter of Aub by the Bishop of Würzburg, 1625 (1661);\n\nExtent: 1 volume, fols. 1–60."
     }
   ],
+  "facts": [
+    {
+      "subject": "the Lords von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "aub"
+      ],
+      "estateType": "acquired",
+      "propertyType": "settlement",
+      "tenure": "fief",
+      "description": "The Bishop of Würzburg enfeoffed them with the quarter of Aub they had previously held from the Electorate of the Palatinate."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aub"

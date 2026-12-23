@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1559-02-14",
   "label": "Uissigheim",
   "entries": [
@@ -29,9 +28,10 @@
         "zu Boxberg"
       ],
       "type": "generic",
-      "content": "bought a quarter of the small and great tithe at Epplingen from Wendel Doberse, acting for his wife Margarethe von Dottenheim, and Elisabeth von Dottenheim."
+      "content": "bought from Wendel Doberse, acting for his wife Margarethe von Dottenheim, and Elisabeth von Dottenheim their quarter of the small and great tithe at Epplingen, with appurtenances, for 550 gulden."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"

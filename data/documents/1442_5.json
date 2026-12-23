@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1442",
   "label": [
     "to review",
@@ -16,12 +15,17 @@
       "english": "Draft letter from Konrad von Weinsberg to Ulrich von Rosenberg.\n\nTerm: 1442\n\nExtent: 1 sheet"
     }
   ],
+  "facts": [
+    {
+      "person": "Ulrich von Rosenberg",
+      "type": "generic",
+      "content": "was the addressee of a draft letter from Konrad von Weinsberg."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Konrad von Weinsberg"
-    },
-    {
-      "person": "Ulrich von Rosenberg"
     }
   ]
 }

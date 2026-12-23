@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1437",
   "label": "Uissigheim",
   "entries": [
@@ -20,17 +19,14 @@
   "facts": [
     {
       "person": "Anselm von Rosenberg",
-      "type": "generic",
-      "content": "lent Bishop Johann von Brunn a further 200 florins, which were added to the earlier 6,000-florin sum."
-    },
-    {
-      "person": "Anselm von Rosenberg",
       "personTitle": [
         "Ritter"
       ],
-      "type": "title"
+      "type": "generic",
+      "content": "Lent Bishop Johann von Brunn a further 200 gulden, added to the 6,000-gulden pledge sum secured on Amt Prosselsheim for the Rosenberg family."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "brunn"

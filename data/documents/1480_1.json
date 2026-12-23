@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1480",
   "label": "Uissigheim",
   "entries": [
@@ -17,6 +16,7 @@
       "content": "sold Hans Glaz his eighth share in the tithe at Hohenstadt and his estate at Rosenberg for 200 florins."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "hohenstadt"

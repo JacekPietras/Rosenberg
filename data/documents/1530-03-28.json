@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1530-03-28",
   "label": "Uissigheim",
   "entries": [
@@ -19,5 +18,6 @@
       "type": "generic",
       "content": "sealed the Massenheim land and boundary book."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

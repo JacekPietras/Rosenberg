@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1370-05-01",
   "label": "Uissigheim",
   "entries": [
@@ -18,21 +17,50 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Richtze von Uissigheim",
+      "personTitle": [
+        "die Alte"
+      ],
+      "type": "parent",
+      "of": "Eberhard von Uissigheim",
+      "ofTitle": [
+        "der Ältere"
+      ]
+    },
+    {
+      "person": "Richtze von Uissigheim",
+      "personTitle": [
+        "die Alte"
+      ],
+      "type": "generic",
+      "content": "with the consent of her son Eberhard von Uissigheim der Ältere, sold her properties, rents, dues, vineyards, court rights, tithes, and other rights at Dienstadt to Rutker Egen and Alsbet for 230 pounds Heller."
+    },
+    {
+      "person": "Eberhard von Uissigheim",
+      "personTitle": [
+        "der Ältere"
+      ],
+      "type": "generic",
+      "content": "consented to his mother Richtze von Uissigheim’s sale of her properties at Dienstadt and stood as surety."
+    },
+    {
+      "person": "Konrad von Uissigheim",
+      "personTitle": [
+        "Edelknecht"
+      ],
+      "type": "generic",
+      "content": "as bailiff of Wickersheim, stood as a surety for Richtze von Uissigheim’s sale of her properties at Dienstadt."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bischofsheim"
     },
     {
       "place": "dienstadt"
-    },
-    {
-      "person": "Eberhard von Uissigheim",
-      "personTitle": [
-        "der Ältere"
-      ]
-    },
-    {
-      "person": "Konrad von Uissigheim"
     },
     {
       "person": "Richtze von Uissigheim",

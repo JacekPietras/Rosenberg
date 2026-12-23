@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1613",
   "label": "Uissigheim",
   "entries": [
@@ -29,11 +28,12 @@
   ],
   "facts": [
     {
-      "subject": "the von Rosenberg family’s fiefs in Franconia",
+      "subject": "the von Rosenberg family’s imperial fiefs in Franconia",
       "type": "generic",
       "content": "were the subject of an inquiry by the Imperial Chamber in 1613."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1494",
   "label": "Uissigheim",
   "entries": [
@@ -13,13 +12,18 @@
       "english": "Georg von Ehenheim zu Geyern and Brauneck sells one third of the bailiwick at Welbhausen (Uffenheim district) to Andreas, abbot, and Michelsberg monastery at Bamberg for 700 Rhenish florins, because of financial need. First seal: the seller; second seal: Erasmus von Rosenberg, Amtmann zu Uffenheim. Endorsements: R 1 L CC N 5."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Erasmus von Rosenberg",
       "personTitle": [
         "Amtmann zu Uffenheim"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "Sealed Jörg von Ehenheim’s sale to Michelsberg Abbey of one third of the Vogtei at Welbhausen."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Georg von Ehenheim"
     },

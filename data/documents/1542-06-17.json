@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1542-06-17",
   "label": "Uissigheim",
   "entries": [
@@ -24,12 +23,17 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "was a party to the dispute with Bronnbach Abbey over rights in Kupprichhausen, which the abbot appealed after a Mainz court judgment."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bronnbach"
-    },
-    {
-      "person": "Georg von Rosenberg"
     },
     {
       "place": "kupprichhausen"

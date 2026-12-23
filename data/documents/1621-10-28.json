@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1621-10-28",
   "label": "Uissigheim",
   "entries": [
@@ -21,9 +20,9 @@
     },
     {
       "person": "Hans Georg von Seckendorf",
-      "personDeceased": true,
       "type": "spouse",
-      "of": "Brigitta von Rosenberg"
+      "of": "Brigitta von Rosenberg",
+      "ofDeceased": true
     },
     {
       "person": "Albrecht Christoph von Rosenberg",
@@ -37,7 +36,7 @@
     {
       "person": "Georg Siegmund von Rosenberg",
       "personTitle": [
-        "zu Haltenbergstetten"
+        "zu Niederstetten"
       ],
       "type": "generic",
       "content": "advised the parties in the marriage agreement."
@@ -48,6 +47,7 @@
       "content": "was mentioned in the marriage agreement in connection with an inheritance."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Anna Maria von Gemmingen",

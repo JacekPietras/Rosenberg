@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1593-01-01",
   "label": "Uissigheim",
   "entries": [
@@ -25,6 +24,7 @@
       "content": "served as an arbitrator in the marriage contract between Wolf von Hardheim and Maria Elisabetha von Hedersdorff."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Thüngen"
@@ -54,7 +54,10 @@
       "person": "Melchior von Thüngen"
     },
     {
-      "person": "Philipp Ernst von Berlichingen"
+      "person": "Philipp Ernst von Berlichingen",
+      "personTitle": [
+        "zu Sennfeld"
+      ]
     },
     {
       "place": "thanne"

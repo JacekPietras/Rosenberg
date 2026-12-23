@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1607-04-30",
   "label": "Uissigheim",
   "entries": [
@@ -13,10 +12,15 @@
       "english": "Consent letter of Margrave Joachim Ernst for Albrecht Christoph von Rosenberg to accept his wife’s dower at Waldmannshofen.\n\nSealing/authentication: 1 seal."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
-    },
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "received a margrave’s consent for his wife to accept her dower at Waldmannshofen."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "waldmannshofen"
     }

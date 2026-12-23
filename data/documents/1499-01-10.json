@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1499-01-10",
   "label": "Uissigheim",
   "entries": [
@@ -22,9 +21,10 @@
     {
       "person": "Friedrich von Rosenberg",
       "type": "generic",
-      "content": "was asked by Vinzenz Johann von Brunn to seal the quittance concerning the settlement of Brunn’s claims against Kurfürst Philipp von der Pfalz."
+      "content": "sealed at Vinzenz Johann von Brunn’s request the quittance releasing Elector Philipp of the Palatinate from Brunn’s claims after payment of 250 gulden"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "brunn"

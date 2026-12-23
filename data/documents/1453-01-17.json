@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1453-01-17",
   "label": "Uissigheim",
   "entries": [
@@ -17,6 +16,7 @@
       "content": "swore a bond concerning gold rings and jewels he had taken from his sister von Rosenberg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

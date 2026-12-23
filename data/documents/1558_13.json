@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1558-1563",
   "label": "Uissigheim",
   "entries": [
@@ -13,10 +12,15 @@
       "english": "Transfer of the fiefs of the Rüdt von Collenberg and the von Tottenheim in the Schüpfer Grund to Albrecht von Rosenberg; the archbishopric of Mainz’s allodial properties and revenues there.\n\nTerm: 1558–1563."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
-    },
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "was the recipient of fiefs formerly held by the Rüdt von Collenberg and von Tottenheim in the Schüpfergrund; the inventory also concerns Mainz’s allodial property and revenues there."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "dottenheim"
     },

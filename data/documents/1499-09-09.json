@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1499-09-09",
   "label": "Uissigheim",
   "entries": [
@@ -62,6 +61,7 @@
       "content": "joined in confirming the privileges granted to the iron miners at Selzach, subject to their annual services and dues to the episcopal treasury at Lack."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "fraunberg"

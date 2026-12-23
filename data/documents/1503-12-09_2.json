@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1503-12-09",
   "place": "Ingolstadt",
   "label": "Uissigheim",
@@ -11,15 +10,20 @@
       "english": "Ritter Ludwig von Hutten to the cathedral canon Peter von Aufseß: (1) Hutten opened Aufseß's letter to Siegmund von Thüngen in his absence, since Thüngen had ridden with the funeral procession of the late Herzog Georg von Bayern-Landshut to learn what the Lower Bavarian estates would decide at their assembly there. (2) Hutten forwards some reports from Thüngen to Aufseß, who should read them and present them to their lord, Bischof Lorenz von Würzburg. (3) According to hearsay, the Lower Bavarian estates and common people favor Herzog Ruprecht (von der Pfalz), but the assembly will decide. (4) Bischof (Gabriel) von Eichstätt has recalled his men from here. The Lower Bavarian councillors did send Georg von Rosenberg to ask the bishop to let his men remain until after Herzog Georg's funeral, held today in Landshut, but the bishop wanted them home. Hutten thinks this short delay would not have harmed the Bischof von Eichstätt with the King, while the councillors greatly resent the bishop's not waiting this little while before recalling his men. Saturday after the Conception of Mary, in the third year. Signed: Ludwig von Hutten, knight."
     }
   ],
+  "facts": [
+    {
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "was sent by the Bavarian councillors to ask Bishop Gabriel of Eichstätt to keep his people until Duke Georg’s funeral; the bishop declined"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Lorenz",
       "personTitle": [
         "Bischof von Würzburg"
       ]
-    },
-    {
-      "person": "Georg von Rosenberg"
     },
     {
       "place": "hutten"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1520",
   "label": "Uissigheim",
   "entries": [
@@ -37,6 +36,7 @@
       "content": "sealed Jakob Hürtzel’s Urfehde."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Georg von Limpurg"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1456-1462",
   "label": [
     "to review",
@@ -16,12 +15,15 @@
       "english": "13. Correspondence with Ulrich von Rosenberg, Amtmann zu Möckmühl, 1456–1462: eleven items."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Ulrich von Rosenberg",
       "personTitle": [
         "Amtmann zu Möckmühl"
-      ]
+      ],
+      "type": "generic",
+      "content": "was the subject of eleven pieces of correspondence from 1456 to 1462."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

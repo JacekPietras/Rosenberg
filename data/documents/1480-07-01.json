@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1480-07-01",
   "label": "Uissigheim",
   "entries": [
@@ -18,18 +17,32 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Walpurga von Rosenberg",
+      "type": "generic",
+      "content": "sold the Betzwiesen farm near Schweinberg to Count Wilhelm zu Wertheim for 240 florins with her husband Jörg von Hardheim and their son Eberhard"
+    },
+    {
+      "person": "Georg von Hartheim",
+      "type": "spouse",
+      "of": "Walpurga von Rosenberg"
+    },
+    {
+      "person": "Walpurga von Rosenberg",
+      "type": "parent",
+      "of": "Eberhard von Hartheim"
+    },
+    {
+      "person": "Georg von Hartheim",
+      "type": "parent",
+      "of": "Eberhard von Hartheim"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "burg-schweinberg"
-    },
-    {
-      "person": "Eberhard von Hartheim"
-    },
-    {
-      "person": "Georg von Hartheim"
-    },
-    {
-      "person": "Walpurga von Rosenberg"
     },
     {
       "person": "Wilhelm zu Wertheim",

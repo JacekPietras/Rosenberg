@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1511-02-24",
   "label": "Uissigheim",
   "entries": [
@@ -87,6 +86,42 @@
       "english": "Sale of part of the wine tithe at Oberbalbach and Deubach to Wolfgang von Eisenhofen, Landkomtur zu Freiburg, and Burkhard von Seckendorf[-Aberdar], Komtur zu Virnsberg, by Friedrich von Rosenberg zu Boxberg, 24 February 1511 [abstract]."
     }
   ],
+  "facts": [
+    {
+      "person": "Friedrich von Rosenberg",
+      "personTitle": [
+        "zu Boxberg"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "oberbalbach",
+        "deubach"
+      ],
+      "estateType": "sold",
+      "propertyType": "tithe",
+      "tenure": "unknown",
+      "description": "Sold the inherited wine tithes at Oberbalbach and Deubach with a right of redemption to the Teutonic Order."
+    },
+    {
+      "person": "Zaisolph von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "generic",
+      "content": "stood surety for Friedrich von Rosenberg’s sale of the wine tithes at Oberbalbach and Deubach."
+    },
+    {
+      "person": "Leonhard von Rosenberg",
+      "type": "generic",
+      "content": "stood surety for Friedrich von Rosenberg’s sale of the wine tithes at Oberbalbach and Deubach."
+    },
+    {
+      "person": "Lorenz von Rosenberg",
+      "type": "generic",
+      "content": "stood surety for Friedrich von Rosenberg’s sale of the wine tithes at Oberbalbach and Deubach."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bischofsheim"
@@ -101,34 +136,16 @@
       "place": "deubach"
     },
     {
-      "person": "Friedrich von Rosenberg",
-      "personTitle": [
-        "zu Boxberg"
-      ]
-    },
-    {
       "person": "Georg von Rosenberg"
     },
     {
       "person": "Hans von Rosenberg"
     },
     {
-      "person": "Leonhard von Rosenberg"
-    },
-    {
-      "person": "Lorenz von Rosenberg"
-    },
-    {
       "place": "oberbalbach"
     },
     {
       "place": "virnsberg"
-    },
-    {
-      "person": "Zaisolph von Rosenberg",
-      "personTitle": [
-        "Ritter"
-      ]
     }
   ]
 }

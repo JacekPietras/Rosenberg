@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1556-02-22",
   "label": "Uissigheim",
   "entries": [
@@ -22,20 +21,18 @@
     {
       "person": "Albrecht von Rosenberg",
       "type": "spouse",
-      "of": "Rufina Stieber"
+      "of": "Rufina von Rosenberg"
     },
     {
-      "person": "Rufina Stieber",
+      "person": "Rufina von Rosenberg",
       "type": "generic",
-      "content": "held a debt for which Moritz von Liebenstein and five other nobles stood surety."
+      "content": "was named in a 2,000-gulden principal and 100-gulden annual interest surety obligation; Moritz von Liebenstein and five other nobles stood surety."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "liebenstein-castle"
-    },
-    {
-      "person": "Rufina von Rosenberg"
     },
     {
       "person": "Wolfgang von Hartheim"

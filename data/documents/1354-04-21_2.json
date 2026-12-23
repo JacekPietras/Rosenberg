@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1354-04-21",
   "place": "Aschaffenburg",
   "label": [
@@ -17,16 +16,21 @@
       "english": "Archbishop Gerlach of Mainz extends an agreement with Eberhard von Rosenberg at Aschaffenburg.\n\nAt Aschaffenburg, the agreement made on 20 January between the archbishop and Ritter Eberhard von Rosenberg, Vogt zu Wildenberg, through Counts Adolf and Johann of Nassau, Ulrich, lord of Hanau, and Ritter Konrad Rüdt, burgrave of Starkenburg (see regest no. 61), is extended until 24 June."
     }
   ],
-  "mention": [
-    {
-      "place": "aschaffenburg"
-    },
+  "facts": [
     {
       "person": "Eberhard von Rosenberg",
       "personTitle": [
         "Ritter",
         "Vogt zu Wildenberg"
-      ]
+      ],
+      "type": "generic",
+      "content": "agreed with Archbishop Gerlach of Mainz to extend their contract until 24 June."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "aschaffenburg"
     },
     {
       "person": "Erzbischof Gerlach",

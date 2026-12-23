@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1424-02-22",
   "label": "Uissigheim",
   "entries": [
@@ -18,6 +17,17 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Kunz von Rosenberg",
+      "personTitle": [
+        "zu Bartenstein"
+      ],
+      "type": "generic",
+      "content": "served as a surety and sealed the cathedral chapter’s redeemable sale of the Steinkirchen oblation and its tithes to Wilhelm von Stetten and his wife Margrete."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Andreas Voit",
@@ -27,12 +37,6 @@
     },
     {
       "place": "kocherstetten-marienkirche"
-    },
-    {
-      "person": "Kunz von Rosenberg",
-      "personTitle": [
-        "zu Bartenstein"
-      ]
     },
     {
       "place": "michelfeld"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1413-01-18",
   "label": "Uissigheim",
   "entries": [
@@ -13,15 +12,20 @@
       "english": "Rr Hans von Rosenberg, Schultheiß zu Nuremberg, and the lay judges of the city of Nüremberg certify, with reference to the city court charter of 1412 December 10, that Vlrich Haller der Jüngere and his lawful wife Frau Kathrey, daughter of Peter Valtzner, renounced their paternal and maternal inheritance, as well as the inheritance after Herdegen and Hans Valtzner, to the same extent as stated in the inserted marriage contract of Hans Tucher der Jüngere dated 1409 June 16, after Herdegen Valtzner had bought from the city of Vorcheim an annual perpetual rent of 100 florins and bequeathed it to them. Witnesses: the lords Sebold Pfintzing and Peter Schopper."
     }
   ],
-  "mention": [
-    {
-      "place": "nuremberg"
-    },
+  "facts": [
     {
       "person": "schultheiss_zu_nurnberg",
       "personTitle": [
         "Schultheiß zu Nürnberg"
-      ]
+      ],
+      "type": "generic",
+      "content": "With the Nürnberg aldermen, certified that Ulrich Haller the Younger and his wife had made the specified inheritance renunciation."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "nuremberg"
     }
   ]
 }

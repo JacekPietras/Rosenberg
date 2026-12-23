@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1347-05-26",
   "label": "Uissigheim",
   "entries": [
@@ -17,9 +16,10 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "was a Mainz co-guardian on whose behalf Nikolaus von dem Steine and Johann von Randeck received customs revenue at Ehrenfels."
+      "content": "was a Mainz co-guardian on whose behalf Nikolaus von dem Steine and Johann von Randeck received 155 pounds Heller in customs revenue at Ehrenfels for the archbishop and his church."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans von Bellersheim"

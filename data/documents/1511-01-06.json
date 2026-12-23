@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1511-01-06",
   "label": [
     "to review",
@@ -16,9 +15,12 @@
       "english": "Hans von Rosenberg gives a bond to Duke Ulrich of Württemberg in respect of his appointment, for 3 pounds for 60 florins.\n\nPeriod: 1511 January 6 (Epiphany)"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Hans von Rosenberg"
+      "person": "Hans von Rosenberg",
+      "type": "generic",
+      "content": "Issued a service acknowledgment to Duke Ulrich of Württemberg for an appointment paying three pounds against 60 gulden."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

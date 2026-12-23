@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1557-05-08",
   "label": "Uissigheim",
   "entries": [
@@ -30,10 +29,15 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
-    },
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "fulfilled his feudal duty through Frederick von Ratzenberg, the authorized Amtmann of Wertheim, because he was prevented from doing so in person."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "boxberg-town"
     },

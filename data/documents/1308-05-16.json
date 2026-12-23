@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1308-05-16",
   "label": "Uissigheim",
   "entries": [
@@ -19,6 +18,17 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Konrad von Uissigheim",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "generic",
+      "content": "witnessed Gottfried von Schlüsselberg’s renunciation of the tithe at Beilstein in favor of Triefenstein Abbey."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Gotfried Fechenbach"
@@ -31,12 +41,6 @@
     },
     {
       "person": "Konrad Rüd",
-      "personTitle": [
-        "Ritter"
-      ]
-    },
-    {
-      "person": "Konrad von Uissigheim",
       "personTitle": [
         "Ritter"
       ]

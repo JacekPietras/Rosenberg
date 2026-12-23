@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1486-06-24",
   "place": "–",
   "label": "Uissigheim",
@@ -11,10 +10,20 @@
       "english": "King Friedrich grants Archbishop Berthold of Mainz a commission to settle the dispute of Bishop Rudolph (II) of Würzburg with the brothers and cousins Georg, Arnold and Friedrich von Rosenberg and their maternal aunt Kunigunde Besserer over the estate left by the suicide Anselm von Rosenberg, and orders the parties not to proceed violently against one another."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Anselm von Rosenberg"
+      "person": "Anselm von Rosenberg",
+      "type": "death",
+      "diedBefore": "1486-06-24"
     },
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "Georg, Arnold, and Friedrich contested Bishop Rudolf’s claim to the estate of the late Anselm von Rosenberg; the king commissioned Archbishop Berthold of Mainz to settle the dispute and ordered the parties not to use force"
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Arnold von Rosenberg"
     },

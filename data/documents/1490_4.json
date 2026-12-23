@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1490",
   "label": "Uissigheim",
   "entries": [
@@ -30,13 +29,16 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Georg von Rosenberg",
       "personTitle": [
         "Edelknecht",
         "zu Boxberg"
-      ]
+      ],
+      "type": "generic",
+      "content": "sealed the document."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

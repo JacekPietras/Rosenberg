@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1346-10-25",
   "label": "Uissigheim",
   "entries": [
@@ -18,9 +17,10 @@
         "Vogt zu Dürn"
       ],
       "type": "generic",
-      "content": "with the other guardians of Mainz promised Johann and Friedrich von Salza completion of the purchase of their inherited share of castle and town Salza."
+      "content": "with the other guardians of Mainz promised Johann and Friedrich von Salza completion of the purchase of their inherited share of Salza Castle and town before the next St. Walpurgis Day."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "falkenstein"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1378-1383",
   "label": [
     "Uissigheim",
@@ -33,23 +32,21 @@
     {
       "person": "Hans von Rosenberg",
       "type": "generic",
-      "content": "was surety for Adolf of Mainz’s debt to Albrecht von Stetenberg."
+      "content": "served as a surety for Archbishop Adolf of Mainz’s debt of 1,400 gold gulden to Albrecht von Stetenberg."
     },
     {
       "person": "Götz von Rosenberg",
       "type": "generic",
-      "content": "was surety for Adolf of Mainz’s debt to Albrecht von Stetenberg."
+      "content": "served as a surety for Archbishop Adolf of Mainz’s debt of 1,400 gold gulden to Albrecht von Stetenberg."
     },
     {
       "person": "Eberhard von Rosenberg",
       "type": "generic",
-      "content": "was surety for Adolf of Mainz’s debt to Albrecht von Stetenberg."
+      "content": "served as a surety for Archbishop Adolf of Mainz’s debt of 1,400 gold gulden to Albrecht von Stetenberg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
-    {
-      "person": "Adolf of Mainz"
-    },
     {
       "person": "Albrecht in Bischofsheim"
     },

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1511-06-06",
   "label": "Uissigheim",
   "entries": [
@@ -17,9 +16,10 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "had held an eighth of Schloss Schipff as a man fief, which passed to Jorgen von Tottenheim and later returned to the Archbishopric of Mainz."
+      "content": "had owned an eighth share of Schloss Schipff, which passed to Jorgen von Tottenheim."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Adel von Dottenheim"

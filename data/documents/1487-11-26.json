@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1487-11-26",
   "label": "Uissigheim",
   "entries": [
@@ -20,7 +19,8 @@
         "Amtmann zu Grünsfeld"
       ],
       "type": "generic",
-      "content": "sealed the sale of a rent from an estate at Sächsenheim to the Tückelhausen charterhouse."
+      "content": "sealed at the sellers’ request the sale of an annual rent of two Malter of rye, charged on a farm at Sächsenheim, to the Tückelhausen charterhouse"
     }
-  ]
+  ],
+  "need_fact_review": false
 }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1565-1565",
   "label": "Uissigheim",
   "entries": [
@@ -13,13 +12,26 @@
       "english": "Complaint by the knight Albrecht von Rosenberg to Archbishop Daniel of Mainz concerning disputes with Elector Friedrich of the Palatinate over a parish fief at Schweigern and the contested sheep farm between the shepherd from Dörntal farm and the Helmsthein farm and its subjects at Hohenstadt (Buchen district). (14 leaves). Contents include a copy of Elector Friedrich's letter to Rosenberg."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Albrecht von Rosenberg",
       "personTitle": [
         "Ritter"
-      ]
+      ],
+      "type": "generic",
+      "content": "complained to Archbishop Daniel of Mainz about a dispute with Elector Friedrich of the Palatinate over a parish fief at Schweigern."
     },
+    {
+      "person": "Albrecht von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "generic",
+      "content": "complained about disputed sheep grazing between the Dörntal shepherd, the Helmstheim farm, and his subjects at Hohenstadt."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "buchen"
     },

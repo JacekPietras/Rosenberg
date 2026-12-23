@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1492-11-13",
   "label": "Uissigheim",
   "entries": [
@@ -31,6 +30,7 @@
       "content": "confirmed the indulgence granted by Roman cardinals for the church at Oos, limiting it to 40 days."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Ludwig",

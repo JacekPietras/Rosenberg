@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1532",
   "label": "Uissigheim",
   "entries": [
@@ -13,6 +12,7 @@
       "english": "Copybook compiled by the notaries Georg Schleenrieth and Gabriel Gallenmeyer.\n\nContents: p. 110: Settlement between Christoph von Rosenberg and Philipp von Wolffskeel concerning the marriage portion of Veronika von Rosenberg née von Wolffskeel, 1532."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Christoph von Rosenberg"

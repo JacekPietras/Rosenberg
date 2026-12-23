@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1618",
   "label": "Uissigheim",
   "entries": [
@@ -29,19 +28,61 @@
     },
     {
       "person": "Albrecht Christoph von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "waldmannshofen-castle"
+      ],
+      "estateType": "kept",
+      "propertyType": "office",
+      "tenure": "fief",
+      "description": "Held half of the chaplaincy at Waldmannshofen Castle as a fief."
+    },
+    {
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "guelchsheim"
+      ],
+      "estateType": "kept",
+      "propertyType": "estate",
+      "tenure": "fief",
+      "description": "Held two farms at Gülchsheim as fiefs."
+    },
+    {
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "guelchsheim"
+      ],
+      "estateType": "kept",
+      "propertyType": "tithe",
+      "tenure": "fief",
+      "description": "Held the tithe at Gülchsheim as a fief."
+    },
+    {
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "steinach"
+      ],
+      "estateType": "kept",
+      "propertyType": "rent",
+      "tenure": "fief",
+      "description": "Held revenues from a property at Steinach below Brauneck as a fief."
+    },
+    {
+      "person": "Albrecht Christoph von Rosenberg",
       "type": "generic",
-      "content": "received the Waldmannshofen chapel, farms and associated rents and tithes as Mannlehen after division with his brothers Konrad and Georg Siegmund."
+      "content": "held revenues from a farm at Geiselheim as a fief."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "guelchsheim"
     },
     {
       "place": "steinach"
-    },
-    {
-      "place": "waldmannshofen"
     },
     {
       "place": "waldmannshofen-castle"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1591-1624",
   "label": "Uissigheim",
   "entries": [
@@ -10,10 +9,15 @@
       "english": "Cases of insult and defamation involving the lords von Rosenberg and their relatives.\n\nDate range: (1551) 1552, 1591–1624\n\nContents: 1. fols. 1–178, legal dispute before the Imperial Chamber Court between Dr. Friedrich Prenniger zu Rothenburg, Syndicus as plaintiff and Georg Siegmund von Rosenberg for insult, 1591–1624;\n\nExtent: 1 volume, fols. 1–443"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Georg Siegmund von Rosenberg"
-    },
+      "person": "Georg Siegmund von Rosenberg",
+      "type": "generic",
+      "content": "was involved in an Imperial Chamber Court dispute over insult with Dr. Friedrich Prenniger, syndicus of Rothenburg."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "rosenberg-town"
     },

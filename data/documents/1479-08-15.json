@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1479-08-15",
   "label": "Uissigheim",
   "entries": [
@@ -30,16 +29,12 @@
       "of": "Elisabeth Wolfskelin"
     },
     {
-      "person": "Thomas von Rosenberg",
-      "type": "death",
-      "diedBefore": "1479-08-16"
-    },
-    {
-      "person": "Eberhard Haselbaum",
+      "person": "Elisabeth Wolfskelin",
       "type": "generic",
-      "content": "settled the dispute over the so-called Heiligen Gut at Buch together with Hans Meffrise, between the tenants of Mathern von Grumbach and the widow Elisabeth Wolfskelin on one side and the tenants of Endris Kettel von Bretzingen on the other."
+      "content": "Was one side in the dispute over the Heiligen Gut at Buch, representing the tenants of Mathern von Grumbach together with the tenants of the late Thomas von Rosenberg; Eberhard Haselbaum and Johann Meffrise settled the dispute."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bretzingen"

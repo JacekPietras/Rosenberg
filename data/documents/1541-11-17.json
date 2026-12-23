@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1541-11-17",
   "label": "Uissigheim",
   "research": "The archival regest names Wolfgang von Rosenberg as commander at Virnsberg and Wilhelm Halber von Hergern as Mergentheim commander. Wolfgang of Mergentheim in 1532-04-20.json is a possible Uissigheim candidate, but the shared name and Order context do not establish that the Virnsberg officeholder is the same man. Further evidence linking the offices or their seals is needed.",
@@ -25,15 +24,20 @@
       ]
     }
   ],
-  "mention": [
-    {
-      "place": "virnsberg"
-    },
+  "facts": [
     {
       "person": "Wolfgang von Rosenberg",
       "personTitle": [
-        "Komtur"
-      ]
+        "Komtur zu Virnsberg"
+      ],
+      "type": "generic",
+      "content": "had Christoffel Merckle imprisoned for adultery with the commander’s cook, unauthorized departure, and taking keys entrusted to him as baker."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "virnsberg"
     }
   ]
 }

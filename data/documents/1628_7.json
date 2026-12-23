@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1628-1629",
   "label": "Uissigheim",
   "entries": [
@@ -13,6 +12,14 @@
       "english": "Act of the Würzburg chancery concerning the complaint by the von Rosenberg brothers of Waldmannshofen against the Bishop of Würzburg for violating the Peace of Augsburg through an attempted forcible return of the Rosenbergs’ Protestant subjects in Aub to the Catholic faith"
     }
   ],
+  "facts": [
+    {
+      "subject": "the Rosenberg brothers",
+      "type": "generic",
+      "content": "sued the Bishop of Würzburg over attempted forcible conversion of their Protestant subjects in Aub."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aub"

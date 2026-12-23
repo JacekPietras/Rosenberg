@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1346-09-14",
   "place": "Eltville",
   "label": "Uissigheim",
@@ -28,6 +27,7 @@
       "content": "was elected a guardian of the archbishop and the Mainz church, with authority to collect its revenues."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aschaffenburg"

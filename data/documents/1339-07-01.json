@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1339-07-01",
   "place": "Olm [Nieder-Olm]",
   "label": [
@@ -17,6 +16,19 @@
       "english": "Count Georii von Veldenz conducts the fief dispute at Nieder-Olm between Archbishop Heinrich of Mainz, Kraft von Hohenlohe, and Ulrich von Hanau.\n\nUlrich, lord of Bickenbach, was appointed arbitrator by Archbishop Heinrich, with the proper judgment of the archbishop’s and his see’s men, in the dispute with Lords Kraft von Hohenlohe and Ulrich von Hanau over the fiefs that, in his view, had reverted upon the death of Count Lodewig von Rieneck.\n\nThe archbishop, through his appointed advocate, Sir Konrad Schenk von Erbach, maintained that the proceedings had been properly conducted, and supported this by the testimony of the (stern) knights Gotfrid Stahil von Biegen, Hans Marschalk von Waldeck, Johann von dem Steine, Philippese von Wunnenberg, Buosche von Schornsheim, Dilmanne and Conrade von Rüdesheim, ..."
     }
   ],
+  "facts": [
+    {
+      "person": "Eberhard von Rosenberg",
+      "type": "generic",
+      "content": "witnessed the judgment in the fief dispute between Archbishop Heinrich of Mainz and Kraft von Hohenlohe and Ulrich von Hanau."
+    },
+    {
+      "subject": "Burg Bartenstein",
+      "type": "generic",
+      "content": "was included in the fiefs claimed by the archbishopric of Mainz in its dispute with Kraft von Hohenlohe and Ulrich von Hanau."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bickenbach"
@@ -35,6 +47,9 @@
     },
     {
       "person": "Kraft von Hohenlohe"
+    },
+    {
+      "place": "mainz"
     },
     {
       "place": "rieneck"

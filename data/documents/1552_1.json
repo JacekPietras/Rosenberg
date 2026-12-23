@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1552",
   "label": "Uissigheim",
   "entries": [
@@ -42,6 +41,14 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "was the subject of negotiations with Margrave Albrecht the Younger of Brandenburg in October 1553."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht",
@@ -49,9 +56,6 @@
         "Marggraf zu Brandenburg",
         "der Jüngere"
       ]
-    },
-    {
-      "person": "Albrecht von Rosenberg"
     },
     {
       "place": "heidelberg"

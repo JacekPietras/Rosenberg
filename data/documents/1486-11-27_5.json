@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1486-11-27",
   "place": "Andernach",
   "label": "Uissigheim",
@@ -11,6 +10,14 @@
       "english": "King Friedrich declares the brothers and cousins Georg, Arnold and Friedrich von Rosenberg and their hired and retained servants, because of their unlawful feud against the imperial councillor Bishop Rudolf II of Würzburg, his chapter, see, and subjects, to be open enemies of King and Empire, having thereby incurred the imperial ban and the other penalties provided for, especially in the ten-year Frankfurt peace. He orders all imperial subjects to execute the ban."
     }
   ],
+  "facts": [
+    {
+      "subject": "Georg, Arnold, and Friedrich von Rosenberg",
+      "type": "generic",
+      "content": "Were declared under imperial ban for their unlawful feud against Bishop Rudolf of Würzburg, the cathedral chapter, the bishopric, and its subjects; the king ordered execution of the ban."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Arnold von Rosenberg"

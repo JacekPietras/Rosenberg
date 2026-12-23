@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1490",
   "label": "Uissigheim",
   "entries": [
@@ -13,17 +12,25 @@
       "english": "The preceding file (Q 37) contains a 1490 charter of Margrave Friedrich IV of Brandenburg-Ansbach concerning the settlement reached by his councillors in the grazing dispute between the subjects of Adelhofen, the Auernhofen shepherd, and Konrad von Rosenberg zu Waldmannshofen (folio 103r and following; also Q 31)."
     }
   ],
-  "mention": [
-    {
-      "person": "Friedrich",
-      "personTitle": [
-        "Marggraf zu Brandenburg"
-      ]
-    },
+  "facts": [
     {
       "person": "Konrad von Rosenberg",
       "personTitle": [
         "zu Waldmannshofen"
+      ],
+      "type": "generic",
+      "content": "was involved in a dispute over driving and grazing rights between Adelhofen’s subjects, the shepherd at Auernhofen, and himself"
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "adelhofen"
+    },
+    {
+      "person": "Friedrich",
+      "personTitle": [
+        "Marggraf zu Brandenburg"
       ]
     }
   ]

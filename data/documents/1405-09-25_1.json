@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1405-09-25",
   "label": "Uissigheim",
   "entries": [
@@ -21,6 +20,14 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Reinhard von Uissigheim",
+      "type": "generic",
+      "content": "served as a surety and sealed the sale of a meadow at Wachbach by Beringer Reich and his son Friedrich to the Teutonic Order."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "adelsheim"
@@ -32,7 +39,7 @@
       ]
     },
     {
-      "person": "Reinhard von Uissigheim"
+      "place": "wachbach"
     }
   ]
 }

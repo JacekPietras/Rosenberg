@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1585-08-31",
   "label": "Uissigheim",
   "research": "The source explicitly identifies Georg Siegmund von Rosenberg zu Haltenbergstetten and his seal. The 1582_2.json fief names Georg Siegmund at the same seat jointly with his brothers and cousins and ties them to Waldmannshofen, identifying the Uissigheim family.",
@@ -11,12 +10,14 @@
       "english": "31 August; Georg Siegmund von Rosenberg zu Haltenbergstetten.\nSeal: Georg Siegmund von Rosenberg.\n\nTerm: 31 August 1585\n\nExtent: 1 document"
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Georg Siegmund von Rosenberg",
       "personTitle": [
         "zu Haltenbergstetten"
-      ]
+      ],
+      "type": "title"
     }
-  ]
+  ],
+  "need_fact_review": false
 }

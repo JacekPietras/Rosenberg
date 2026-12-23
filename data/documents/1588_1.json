@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1588",
   "label": "Uissigheim",
   "entries": [
@@ -12,21 +11,34 @@
   ],
   "facts": [
     {
-      "person": "Wolfgang Dietrich Rüd",
+      "person": "Wolfgang Dietrich Rüd von Kollenberg",
       "personDeceased": true,
       "type": "spouse",
-      "of": "Felizitas von Rosenberg"
+      "of": "Felizitas Rüd von Kollenberg",
+      "ofTitle": [
+        "née von Rosenberg"
+      ]
     },
     {
-      "person": "Felizitas von Rosenberg",
+      "person": "Felizitas Rüd von Kollenberg",
+      "personTitle": [
+        "née von Rosenberg"
+      ],
       "type": "generic",
-      "content": "sought recognition of the Rüdt allodial heirs’ claims to funds invested by Wolf Dietrich in Schloss Collenberg and sought a widow’s residence.",
+      "content": "petitioned for recognition of the Rüdt allodial heirs’ claims to funds invested in Collenberg Castle and for a widow’s residence.",
       "date": "1603"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
+      "person": "Felizitas von Rosenberg"
+    },
+    {
       "place": "kollenberg"
+    },
+    {
+      "person": "Wolfgang Dietrich Rüd"
     }
   ]
 }

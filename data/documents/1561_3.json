@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1561",
   "label": "Uissigheim",
   "entries": [
@@ -17,6 +16,7 @@
       "content": "made an agreement with Elector Friedrich of the Palatinate to transfer Schloss, town and Amt Boxberg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"

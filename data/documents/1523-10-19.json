@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1523-10-19",
   "label": [
     "to review",
@@ -16,6 +15,17 @@
       "english": "Kunz von Rosenberg’s oath of reconciliation.\n\nKunz von Rosenberg zu Gnötzheim confirms by this letter: After he had been publicly declared and proclaimed an enemy and violator of the public peace by the Swabian League, and had harbored, provisioned, sheltered, ridden with, aided, and supported those who damaged the League in violation of the public peace, the League’s estates, as punishment, burned and destroyed his castles and residences at Waldmannshofen, Gnötzheim, and Dietenhofen and seized his goods. At his request and that of other lords and friends, those goods were then returned to him in their present condition and value, in exchange for payment of 1,000 Rhenish gulden as compensation for the damage suffered by the League. He was also graciously released from his cares and readmitted to the League’s favor. He accepted all this to his full satisfaction and with humble thanks, and in response to the grace shown him has undertaken and bound himself—and hereby does so by this letter—that neither he nor his heirs will ever avenge or punish the League’s estates, any or all of them, or those answerable to them, their descendants or heirs, for the attack, destruction of his castles and residences, seizure of his goods or their use, or anything done personally to him in the process, either in person or through another acting for him. He may not and will not bring a claim on that account or for the use of the goods that was retained, in or out of court. Further, for the rest of his life, he may not and will not undertake or have undertaken any hostile act against the League’s estates for any reason, nor harbor or support anyone in any way to commit a hostile act against them; instead, he must protect the League’s estates from harm and promote their benefit. If, beyond the punishment he has now finally forgiven, Kunz has any claim against the estates or their people, he will pursue it only through legal process before the ordinary courts, in the places and courts to which each belongs under the law of the Holy Roman Empire, and will not harass or burden them in foreign courts.\n\nKunz has pledged on his faith, in place of an oath, to keep all this inviolably. To attest to it, he announces that he will publicly attach his seal to this letter and sign it in his own hand. He asked Lorenz von Rosenberg, Amtmann zu Möckmühl, and Bernhard von Thüngen, Amtmann zu Rothenfels, his cousins, to attach their seals to this letter as confirmation; they agree, provided this causes no harm to them or their heirs.\n\nGiven on the Monday after St Gall’s Day, 1523."
     }
   ],
+  "facts": [
+    {
+      "person": "Kunz von Rosenberg",
+      "personTitle": [
+        "zu Gnötzheim"
+      ],
+      "type": "generic",
+      "content": "had his castles and seats at Waldmannshofen, Gnötzheim, and Dietenhofen burned and destroyed and his property seized by the Swabian League; his property was restored after he paid 1,000 Rhenish gulden and was readmitted to the League’s favor."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bernhard von Thüngen",
@@ -25,12 +35,6 @@
     },
     {
       "place": "gnoetzheim"
-    },
-    {
-      "person": "Kunz von Rosenberg",
-      "personTitle": [
-        "zu Gnötzheim"
-      ]
     },
     {
       "person": "Lorenz von Rosenberg",

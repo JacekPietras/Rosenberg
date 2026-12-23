@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1585-11-16",
   "label": "Uissigheim",
   "entries": [
@@ -35,26 +34,33 @@
   ],
   "facts": [
     {
-      "subject": "Stefan Rüdt and the brothers von Rosenberg",
+      "person": "Konrad von Rosenberg",
+      "type": "sibling",
+      "of": "Albrecht Christoph von Rosenberg"
+    },
+    {
+      "person": "Konrad von Rosenberg",
+      "type": "sibling",
+      "of": "Georg Siegmund von Rosenberg"
+    },
+    {
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "sibling",
+      "of": "Georg Siegmund von Rosenberg"
+    },
+    {
+      "person": "Konrad von Rosenberg",
       "type": "generic",
-      "content": "made an agreement to settle various neighboring disputes."
+      "content": "made an agreement with Albrecht Christoph and Georg Siegmund von Rosenberg and Stefan Rüdt to settle various neighboring disputes."
     }
   ],
+  "need_fact_review": false,
   "mention": [
-    {
-      "person": "Albrecht Christoph von Rosenberg"
-    },
     {
       "place": "boedigheim-kreuzkirche"
     },
     {
-      "person": "Georg Siegmund von Rosenberg"
-    },
-    {
       "place": "kollenberg"
-    },
-    {
-      "person": "Konrad von Rosenberg"
     },
     {
       "place": "sindolsheim"

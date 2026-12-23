@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1433-02-27",
   "label": "Uissigheim",
   "transcribed": true,
@@ -29,16 +28,8 @@
         "zu Bartenstein"
       ],
       "type": "generic",
-      "content": "released Konrad Mayer from imprisonment at Göppingen together with Anna von Achelfingen, at the request of the Vogt Ülrich Schulthais, the judges of Göppingen and other honorable people."
-    },
-    {
-      "person": "Konrad von Rosenberg",
-      "personTitle": [
-        "Junker",
-        "zu Bartenstein"
-      ],
-      "type": "generic",
-      "content": "was Fürmünder of Anna von Achelfingen and her children."
+      "content": "released Konrad Mayer from imprisonment at Göppingen jointly with Anna von Achelfingen, at the request of Vogt Ulrich Schulthais and the Göppingen judges."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

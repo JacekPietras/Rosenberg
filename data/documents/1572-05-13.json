@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1572-05-13",
   "label": "Uissigheim",
   "entries": [
@@ -19,9 +18,10 @@
     {
       "person": "Balthasar von Rosenberg",
       "type": "generic",
-      "content": "held the share of the County of Leiningen fief at Gerolsheim for his wife Attala von Ingelheim and her sisters."
+      "content": "held the village of Gerolsheim as a fief on behalf of his wife Attala von Ingelheim and her sisters."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Barbara von Ingelheim"

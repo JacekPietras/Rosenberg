@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1591",
   "label": "Uissigheim",
   "entries": [
@@ -10,9 +9,20 @@
       "english": "2. Folios 34–42: Brawl between Albrecht von Dienheim of Unterschüpf and subjects of the Rosenberg family at Oberschüpf, 1591."
     }
   ],
+  "facts": [
+    {
+      "subject": "the Rosenberg family’s subjects at Oberschüpf",
+      "type": "generic",
+      "content": "were involved in a brawl with Albrecht von Dienheim zu Unterschüpf."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
-      "person": "Albrecht von Dienheim"
+      "person": "Albrecht von Dienheim",
+      "personTitle": [
+        "zu Unterschüpf"
+      ]
     },
     {
       "place": "oberschuepf"

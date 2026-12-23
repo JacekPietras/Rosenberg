@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1448",
   "label": "Uissigheim",
   "transcribed": true,
@@ -64,11 +63,12 @@
   ],
   "facts": [
     {
-      "person": "Georg von Rosenberg",
+      "person": "Georg Mudener von Rosenberg",
       "type": "generic",
       "content": "was named among the parties in a feud."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bickenbach"

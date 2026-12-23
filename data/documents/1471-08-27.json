@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1471-08-27",
   "label": "Uissigheim",
   "entries": [
@@ -17,9 +16,10 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "was among the heirs in a dispute over a house in Heidelberg."
+      "content": "was named as one of the heirs in a dispute over a house in Heidelberg; the court rejected the defendants’ objection that the heirs were incomplete"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Eberhard von Gemmingen",

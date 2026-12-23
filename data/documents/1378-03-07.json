@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1378-03-07",
   "label": "Uissigheim",
   "entries": [
@@ -30,6 +29,7 @@
       "diedBefore": "1378-03-08"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Adolf of Mainz"

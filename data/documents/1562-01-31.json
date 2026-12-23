@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1562-01-31",
   "label": "Uissigheim",
   "entries": [
@@ -25,6 +24,7 @@
       "term": "Schwager"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bischofsheim"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1382-02-17",
   "label": "Uissigheim",
   "transcribed": true,
@@ -39,14 +38,6 @@
       "personTitle": [
         "der Alte"
       ],
-      "type": "generic",
-      "content": "had sold a tithe to Bronnbach Monastery jointly with his wife Anna."
-    },
-    {
-      "person": "Eberhard von Rosenberg",
-      "personTitle": [
-        "der Alte"
-      ],
       "type": "spouse",
       "of": "Anna"
     },
@@ -56,12 +47,7 @@
         "der Alte"
       ],
       "type": "generic",
-      "content": "sealed the undertaking concerning the tithe."
-    },
-    {
-      "person": "Anna",
-      "type": "generic",
-      "content": "sealed the undertaking concerning the tithe."
+      "content": "promised, jointly with his wife Anna, to free the tithe sold to Bronnbach Monastery from any feudal obligation, or otherwise compensate the monastery if it could not be freed."
     },
     {
       "person": "Eberhard von Rosenberg",
@@ -69,76 +55,10 @@
         "der Alte"
       ],
       "type": "generic",
-      "content": "promised, jointly with his wife Anna, to free the tithe sold to Bronnbach Monastery from any feudal obligation by giving the lords of the fief other allodial property as a fief."
-    },
-    {
-      "person": "Eberhard von Rosenberg",
-      "personTitle": [
-        "der Alte"
-      ],
-      "type": "generic",
-      "content": "promised, jointly with his wife Anna, to assign Bronnbach Monastery a perpetual grain rent on their free allodial property against the tithe if the tithe could not be freed from the fief."
-    },
-    {
-      "person": "Eberhard von Rosenberg",
-      "personTitle": [
-        "der Alte"
-      ],
-      "type": "generic",
-      "content": "agreed, jointly with his wife Anna, to repay Bronnbach Monastery the money received for the tithe if the grain rent could not be assigned to satisfy the monastery."
-    },
-    {
-      "person": "Eberhard von Rosenberg",
-      "personTitle": [
-        "der Alte"
-      ],
-      "type": "generic",
-      "content": "agreed, jointly with his wife Anna, that their sureties would perform Einlager at Wertheim at their expense if the repayment was not made."
-    },
-    {
-      "person": "Rudolf",
-      "personTitle": [
-        "Abt"
-      ],
-      "type": "generic",
-      "content": "bought a tithe from Eberhard von Rosenberg and his wife Anna together with the convent of Bronnbach Monastery."
-    },
-    {
-      "person": "Knebel Stetenberg von Husen",
-      "type": "generic",
-      "content": "served as surety for Eberhard von Rosenberg and Anna."
-    },
-    {
-      "person": "Knebel Stetenberg von Husen",
-      "type": "generic",
-      "content": "sealed the letter as surety."
-    },
-    {
-      "person": "Friedrich Stetenberg",
-      "type": "generic",
-      "content": "served as surety for Eberhard von Rosenberg and Anna."
-    },
-    {
-      "person": "Friedrich Stetenberg",
-      "type": "generic",
-      "content": "sealed the letter as surety."
-    },
-    {
-      "person": "Peter Stetenberg",
-      "type": "sibling",
-      "of": "Friedrich Stetenberg"
-    },
-    {
-      "person": "Peter Stetenberg",
-      "type": "generic",
-      "content": "served as surety for Eberhard von Rosenberg and Anna."
-    },
-    {
-      "person": "Peter Stetenberg",
-      "type": "generic",
-      "content": "sealed the letter as surety."
+      "content": "agreed, jointly with his wife Anna, to repay the money received for the tithe if they could not otherwise satisfy Bronnbach Monastery."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bronnbach"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1555",
   "label": "Uissigheim",
   "entries": [
@@ -13,10 +12,15 @@
       "english": "Reports and correspondence from the Margrave's War between Margrave Albrecht Alcibiades and the Franconian League; collected file (June 1555). Contains, among other items: complaint by Siegmund von Wirsberg zu Glashütten (Bayreuth district) against the Franconian League over the looting of his noble residence at Glashütten; settlement of the feud between the Swabian League and Albrecht von Rosenberg (1555)."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
-    },
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "was involved in the settlement of the feud with the Swabian League."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Siegmund von Wirsberg"
     }

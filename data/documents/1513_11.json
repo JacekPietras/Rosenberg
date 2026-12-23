@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1513",
   "label": "Uissigheim",
   "research": "The full finding aid for Wertheim G-Rep. 102 Nr. 2443 lists the 1513 hunting letter among 38 pieces of Philipp von Uissigheim's official correspondence and drafts. It does not give the hunting ground or identify the claimant (https://www.landesarchiv-bw.de/plink/?f=7-307615). Neubrunn was transferred from the Teutonic Order to Mainz in 1484 (https://www.historisches-unterfranken.uni-wuerzburg.de/staedte/staedte-results.php?stadt=151). In January 1514 its Amtsverweser Philipp Bischerim, acting for Johann Küchenmeister, settled a separate local dispute at the request of the Wertheim Vogt (1514-01-16.json). The 1512 Neubrunn–Kembach dispute and 1513 correspondence about dues from Palatine subjects in Kembach document further dealings across jurisdictions (1512_5.json and 1513_10.json). An official matter between Neubrunn and Wertheim is the best-supported reading, though the scope of the hunting right remains open. Philipp's distinct Rosenberg suretyship (1510-08-19.json) provides no link to this particular hunting matter. The finding aid supplies no scan of the letter.\n\nReassessment: Elmar Weiß treats Neubrunn's acquisition by Mainz in 1483 as an example of its territorial policy near Wertheim (Freiburger Diözesan-Archiv 96, https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/22816/file/BLB_Freiburger_Dioezesan_Archiv_96_1976.pdf#page=18). The 1290 protection charter separately defines the Teutonic master's hunting rights around Prozelten and recognizes an existing right in the order's Hochberg forest (https://www.leo-bw.de/de/web/guest/detail-gis/-/Detail/details/DOKUMENT/labw_wub/4887/). It gives an example of an institutional right and a defined hunting ground in the predecessor territory, but it is too early and too specific to locate the hunt in the 1513 letter. The letter abstract still leaves the land, claimants and object of the complaint unidentified, so neither a family attribution nor a deletion proposal is supported.\n\nThird review: checked the Mainz side against the Mainzer Regierungsarchiv, Löwenstein 412/93, which covers disputes with Wertheim from 1462 to 1538 but provides no separate inventory of the 1513 hunt (https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++D2C31654-820F-48A2-9B0D-B0C0DE1CFA10). A later archival example shows that a Mainz–Wertheim hunting letter could concern a joint invitation at Prozelten or competing rights on the frontier, so the phrase wegen der Jagd does not establish a dispute or its parties (Robert Meier, https://www.oelangguth-stiftung.de/index.php/geschichte/archiv-geschichten/109-jagd-wilderei-und-ein-zaunbau-im-spessart). The Karlsruhe Reichskammergericht inventory independently locates Neubrunn on a later disputed route between Wertheim and Wenkheim (https://www.landesarchiv-bw.de/sixcms/media.php/120/DRUCK_Reichskammergericht_Karlsruhe_V59-3.pdf#page=79). Neither comparator identifies the 1513 place or the right at issue. The item itself or a dated counterpart remains necessary for a proposal.",
@@ -11,13 +10,18 @@
       "english": "Letters addressed to Philipp von Uissigheim, Vogt and court judge at Wertheim, and his drafts.\n\nDates: 1499, 1500, 1503, 1504, 1506, 1508–1523, and undated.\n\nContents include: the official at Neubrunn concerning hunting (1513)"
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Philipp von Uissigheim",
       "personTitle": [
         "Vogt"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "was the addressee of a letter from the Amtmann of Neubrunn concerning hunting"
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "wertheim"
     }

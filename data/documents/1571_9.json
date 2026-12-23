@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1571-1572",
   "label": "Uissigheim",
   "entries": [
@@ -13,18 +12,23 @@
       "english": "Disputes over tithes between the Würzburg cathedral territory (Röttingen district and the bailiff of Laudenbach) and Zaisolph von Rosenberg zu Haltenbergstetten in the Laudenbach district."
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "personTitle": [
+        "zu Haltenbergstetten"
+      ],
+      "type": "generic",
+      "content": "was in tithe disputes with the Würzburg cathedral territory at Laudenbach."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "roettingen"
     },
     {
       "place": "wurzburg"
-    },
-    {
-      "person": "Zaisolph von Rosenberg",
-      "personTitle": [
-        "zu Haltenbergstetten"
-      ]
     }
   ]
 }

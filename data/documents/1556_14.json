@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1556",
   "label": "Uissigheim",
   "entries": [
@@ -13,13 +12,24 @@
       "english": "Files of the Würzburg Secret Chancellery concerning the complaint of the Jew Seligmann zu Haigerlach, holder of Balthasar von Wernau's tithe claim on the greater tithe at Schillingstadt, which Albrecht von Rosenberg zu Boxberg holds hereditarily, concerning this tithe before the Imperial Court at Rottweil."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Albrecht von Rosenberg",
       "personTitle": [
         "zu Boxberg"
-      ]
-    },
+      ],
+      "type": "estate",
+      "placeIds": [
+        "schillingstadt"
+      ],
+      "estateType": "kept",
+      "propertyType": "tithe",
+      "tenure": "unknown",
+      "description": "Held the tithe hereditarily; Seligmann sued over the tithe’s rent rights."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "schillingstadt"
     },

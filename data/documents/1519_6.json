@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1519-1522",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Miscellaneous: the counts of Wertheim's rights of protection and defense over Bronnbach Abbey (including disputes over Kupprichhausen); religious practice at Bronnbach Abbey; occupation of the abbey; sheep grazing in the district of Höhefeld; witch trials in Freudenberg; boundary disputes with Bronnbach Abbey.\n\nDate range: 1519–1787\n\nIncludes, among other things: Correspondence between Count Georg II of Wertheim and the lords von Rosenberg concerning disputes between the Rosenbergs and Bronnbach Abbey over the Rosenbergs' claims to Kupprichhausen and the organization of a proceeding before Mainz to settle the differences (1519–1522)"
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "had claims to Kupprichhausen disputed by Bronnbach Abbey, and Count Georg II of Wertheim corresponded about settling the dispute."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bronnbach"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1498-04-18",
   "label": "Uissigheim",
   "entries": [
@@ -17,12 +16,16 @@
         "Junker"
       ],
       "type": "generic",
-      "content": "was asked by Heinrich Hawgh, Schultheiß, and the village court assessors of Unterschüpf to seal a power of attorney for Hans Bezinger in a dispute over the Üttingshof."
+      "content": "was asked by Heinrich Hawgh, the Schultheiß, and the Unterschüpf village court assessors to seal a power of attorney for Hans Bezinger in their dispute over the Üttingshof."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Balthasar Stieber"
+    },
+    {
+      "place": "uettingshof"
     },
     {
       "place": "unterschuepf"

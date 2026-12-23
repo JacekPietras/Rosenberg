@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1551-06-01",
   "label": "Uissigheim",
   "entries": [
@@ -13,6 +12,17 @@
       "english": "Ritter Valten von Münster, Jorg Ludwig von Sainßhaim, and Sebastian von Lichtenstein arbitrate between the heirs of the late Ritter Ludwig von Hutten—Kunz von Hutten zu Fördern Franckenbergk; Endres vom Stain zum Alttenstain, on behalf of his wife Sabina née von Hutten; and Margareta née von Hutten, widow of Casimir von Seckendorf—on one side, and, on the other side, Zaisolph von Rosenberg zu Haldermanstetten. They rule that the former must pay the latter 2,000 gulden by the Feast of St. Peter’s Chair [22 February] 1552 on account of his still outstanding guardianship account, and hand over all documents and registers due to him, thereby settling his claims. Ludwig von Hutten and Lorenz von Rosenberg zu Rosenbergk had been Zaysolf’s guardians; after the former’s death, several accounts remained to be rendered, which the ward had demanded from the heirs. However, the heirs, like Lorenz, declared themselves not responsible. An arbitral tribunal comprising Reichart von der Kere, canon of Würtzburgk; Ritter Conrad von Baumelbergk; Ritter Valten von Münster; Wolf von Vhelbergk; Jorg Ludwig von Sainßheim; and Sebastian von Lichtenstein had failed, since Zaysolf would not accept less than 3,000 gulden, while the heirs intended to pay no more than 1,500 gulden.\nSeals: 1. party A 1; 2. party A 2; 3. party A 3; 4. Zaisolph von Rosenberg; 5. Kunz von Hutten; 6. Mertin von Rottenhan, Hofmeister zu Würtzburg (for Margaretha von Seckendorf); 7. Endres vom Stain zum Alttenstain."
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "personTitle": [
+        "zu Niederstetten"
+      ],
+      "type": "generic",
+      "content": "was awarded 2,000 florins and documents due on his guardianship account by arbitrators settling his dispute with the heirs of Ludwig von Hutten."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Casimir von Seckendorf"
@@ -49,12 +59,6 @@
     },
     {
       "place": "wurzburg"
-    },
-    {
-      "person": "Zaisolph von Rosenberg",
-      "personTitle": [
-        "zu Haltenbergstetten"
-      ]
     }
   ]
 }

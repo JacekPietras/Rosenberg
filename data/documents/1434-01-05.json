@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1434-01-05",
   "label": "Uissigheim",
   "entries": [
@@ -34,16 +33,6 @@
       "of": "Agnes von Rosenberg"
     },
     {
-      "person": "Peter von Gauangelloch",
-      "type": "death",
-      "diedBefore": "1434-01-06"
-    },
-    {
-      "person": "Eberhard von Gauangelloch",
-      "type": "death",
-      "diedBefore": "1434-01-06"
-    },
-    {
       "person": "Eberhard von Gauangelloch",
       "personDeceased": true,
       "type": "parent",
@@ -53,17 +42,15 @@
       ]
     },
     {
-      "person": "Agnes von Rosenberg",
-      "type": "generic",
-      "content": "sold their rents at Reihen to Diether von Venningen der Ältere and his wife Elisabeth jointly with Diether von Gauangelloch der Jüngere."
+      "person": "Eberhard von Gauangelloch",
+      "type": "death",
+      "diedBefore": "1434-01-05"
     },
     {
-      "person": "Diether von Gauangelloch",
-      "personTitle": [
-        "der Jüngere"
-      ],
+      "person": "Agnes von Rosenberg",
       "type": "generic",
-      "content": "sold their rents at Reihen to Diether von Venningen der Ältere and his wife Elisabeth jointly with Agnes von Rosenberg."
+      "content": "sold her rents at Reihen jointly with Diether von Gauangelloch the Younger to Dieter von Venningen the Elder and his wife Else for 20 pounds and 10 shillings Heller."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1559-1568",
   "label": [
     "to review",
@@ -19,12 +18,17 @@
       "english": "Records of the Würzburg Secret Chancery concerning repayment of capital sums lent to the Bishopric of Würzburg by Bernhard von Liebenstein, Hans Philipp von Knöringen, Hans von Fulbach, Albrecht von Crailsheim, Helena von Rosenberg, Ludwig von Mansbach, Friedrich and Martin Zoller vom Brandt, Lukas von Trubenbach, and others.\n\nTerm: 1559–1568."
     }
   ],
+  "facts": [
+    {
+      "person": "Helena von Rosenberg",
+      "type": "generic",
+      "content": "was among those who lent capital to the Bishopric of Würzburg for which repayment was recorded."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bernhard von Liebenstein"
-    },
-    {
-      "person": "Helena von Rosenberg"
     },
     {
       "place": "wurzburg"

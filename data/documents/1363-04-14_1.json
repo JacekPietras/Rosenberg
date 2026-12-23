@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1363-04-14",
   "label": [
     "Uissigheim",
@@ -23,32 +22,7 @@
       "english": "Archbishop Gerlach, with the consent of Dean Rudolf and the entire cathedral chapter, made the following agreement with Johann von Salza, canon of Würzburg, his sister Frau Else, and her husband, the knight Wilhelm von Mosbach. Concerning the purchase by Gerlach's predecessor of their share of the castle and town of Langensalza (Salza), he will pay the 8,000 small florins owed for the purchase within four years to Johann, his heirs, trustees, or anyone he designates, and to Else, Wilhelm, and their heirs: 1,000 florins on 6 January (the Epiphany) 1364; 2,000 florins on 6 January in each of the next three years; and a final 1,000 florins on 6 January in the fourth year. Payment is to be made to Johann at Wertheim or Würzburg, as he chooses. If Johann has died or is out of the country, the Würzburg canons Hans Schenk von Erbach and Eberhard von Mosbach, either one of them, or a person appointed by the creditors after their deaths, shall receive the money and issue a receipt. If the archbishop misses a payment deadline, then at the creditors' request his sureties named below must immediately send a servant and a horse each to an inn at Wertheim, where they are to perform compulsory residence at the archbishop's expense until he pays. If a surety dies or leaves the country, the archbishop must appoint another within four weeks of being notified; otherwise the remaining sureties must perform the obligation until this is done. Any servant or horse of a surety that leaves during the compulsory residence must immediately be replaced. The archbishop promises to release the sureties from their guarantee without loss. If a due payment remains unpaid for fourteen days after 6 January and the sureties are summoned, the [Edel]knecht Ruprecht Stetinberg, archiepiscopal official at Gamburg and Külsheim, and the archiepiscopal burghers of Külsheim must surrender two-thirds of the archiepiscopal castle of Gamburg and all of the castle and town of Külsheim to the creditors and swear allegiance to them until payment; income the creditors receive from Gamburg and Külsheim is not deducted from the debt. If both castles are lost, they are to receive the castle and town of [Tauber-]Bischofsheim; the same applies if only one is lost, but in that case the other reverts to the archbishop. If Ruprecht dies during the four years, the archbishop shall appoint one of the three knights Dietrich von Homburg, Dietrich von Thüngen, or Eberhard Schenk von Roßberg as official at Gamburg and Külsheim. The official may be removed only with the creditors' consent; he and the burghers of Külsheim must swear to fulfill all obligations to the creditors. The cathedral chapter, official Ruprecht Stetinberg, burghers of Külsheim, and the archbishop's sureties seal with the archbishop. The sureties are Count Eberhard von Wertheim; Götz von Rieneck; Gotfried von Hohenlohe; Hans Schenk von Erbach and Eberhard von Hirschhorn, canons of Würzburg; the knights Dietrich von Homburg, Dietrich von Thüngen, Konrad Rüdt, burgrave of Wildenberg, and his brother Eberhard Rüdt; Boppe von Adelsheim; Eberhard Schenk von Roßberg; Wiprecht von Dürn; Konrad von Hartheim; Hans von Rosenberg; Ludwig Mönch von Hainstadt; Hans von Riedern; and the Edelknechte Eberhard Rüdt von Bödigheim, Herman Seman von Königheim, Eberhard von Rosenberg, and Steyn von Riedern."
     }
   ],
-  "facts": [
-    {
-      "person": "Hans von Rosenberg",
-      "personTitle": [
-        "Ritter"
-      ],
-      "type": "generic",
-      "content": "served as surety for Archbishop Gerlach’s debt to Hans von Salza."
-    },
-    {
-      "person": "Eberhard von Rosenberg",
-      "personTitle": [
-        "Edelknecht"
-      ],
-      "type": "generic",
-      "content": "served as surety for Archbishop Gerlach’s debt to Hans von Salza."
-    },
-    {
-      "person": "Eberhard Rüd",
-      "type": "sibling",
-      "of": "Konrad Rüd",
-      "ofTitle": [
-        "Burggraf zu Wildenberg"
-      ]
-    }
-  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bischofsheim"
@@ -72,6 +46,9 @@
       ]
     },
     {
+      "person": "Eberhard Rüd"
+    },
+    {
       "person": "Eberhard Rüd von Bödigheim",
       "personTitle": [
         "Edelknecht"
@@ -88,6 +65,12 @@
     },
     {
       "person": "Eberhard von Mosbach"
+    },
+    {
+      "person": "Eberhard von Rosenberg",
+      "personTitle": [
+        "Edelknecht"
+      ]
     },
     {
       "person": "Eberhard von Wertheim",
@@ -120,9 +103,18 @@
       ]
     },
     {
+      "person": "Hans von Rosenberg"
+    },
+    {
       "person": "Herman Seman von Königheim",
       "personTitle": [
         "Edelknecht"
+      ]
+    },
+    {
+      "person": "Konrad Rüd",
+      "personTitle": [
+        "Burggraf zu Wildenberg"
       ]
     },
     {

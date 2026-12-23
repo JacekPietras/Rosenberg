@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1458-01-02",
   "label": [
     "to review",
@@ -24,12 +23,15 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Ulrich von Rosenberg",
       "personTitle": [
         "Amtmann"
-      ]
+      ],
+      "type": "generic",
+      "content": "Exchanged houses at Möckmühl with the local collegiate church; the Palatine Elector Friedrich confirmed the exchange."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

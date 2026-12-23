@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1491-05-01",
   "label": "Uissigheim",
   "entries": [
@@ -41,9 +40,10 @@
         "der Jüngere"
       ],
       "type": "generic",
-      "content": "sealed Hans Uffinger and his wife’s rent grant at Sachsenflur for two anniversaries."
+      "content": "sealed Hans Uffinger and his wife’s rent grant at Sachsenflur for the provision of two anniversaries."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "sachsenflur"

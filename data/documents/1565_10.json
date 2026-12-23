@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1565",
   "label": "Uissigheim",
   "entries": [
@@ -15,10 +14,10 @@
     {
       "person": "Albrecht Christoph von Rosenberg",
       "type": "generic",
-      "content": "had his estate divided, with a one-ninth share assigned to the Helmstatt line.",
-      "date": "1648"
+      "content": "had his estate divided, with a one-ninth share assigned to the Helmstatt line."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "heilbronn"

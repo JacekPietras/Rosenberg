@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1510",
   "label": "Uissigheim",
   "entries": [
@@ -16,6 +15,14 @@
       "english": "Consultations by members of the dissolved Swabian League concerning disputes over the League’s expulsion of the von Rosenberg family from Boxberg Castle and the sale of the Rosenberg family’s inherited property to Elector Palatine Ludwig by the Rhine, as well as the feud of Hans Thomas von Rosenberg against the Elector Palatine.\n\nDate range: 1536–1545\n\nExtent: 1 bundle"
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "was discussed in connection with its expulsion from Boxberg Castle by the Swabian League, the sale of its hereditary property to Ludwig, Count Palatine by Rhine, and Hans Thomas von Rosenberg’s feud against the Count Palatine."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"

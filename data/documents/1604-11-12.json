@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1604-11-12",
   "label": "Uissigheim",
   "research": "The imperial order names Georg Sigmund von Rosenberg zu Haltenbergstetten as guardian for Gottfried von Seckendorff’s children and widow Katharina née Rosenberg. The 1603-02-22.json bond expressly identifies Gottfried as Georg Sigmund’s brother-in-law, while 1582_2.json identifies Georg Siegmund and his Uissigheim kin at Haltenbergstetten. These direct kinship and seat details distinguish the family.",
@@ -14,21 +13,31 @@
       "english": "At the request of Dr. jur. utr. Conrad Fabri and pursuant to a decision of the Imperial Chamber Court (RKG), presided over by Count Johann Georg von Hohenzollern and Sigmaringen, Emperor Rudolf II appoints Georg Siegmund von Rosenberg zu Haldenbergstetten, Martin Conrad von Eyb zu Dörzbach, and Joachim Christoph von Seckendorf zu Vhlstatt as guardians of the children Albert Ludwig (\"six years old\") and Hans Christoph (\"five years old\"), and of Katharina, née von Rosenberg, widow of Gotfried von Seckendorf zu Ober- und Unternzenn, who died on 25 February 1604. Seal: A.\n\nNotes: On the fold: \"Lic. Schweickhardt Kegele Verwalter, subs\". On the fold: \"Engelbertus Knöller, Iudicii Imperialis Camerae Protonotarius subs\"."
     }
   ],
-  "mention": [
+  "facts": [
+    {
+      "person": "Gotfried von Seckendorf",
+      "type": "death",
+      "diedOn": "1604-02-25"
+    },
+    {
+      "person": "Gotfried von Seckendorf",
+      "personDeceased": true,
+      "type": "spouse",
+      "of": "Katharina von Rosenberg"
+    },
     {
       "person": "Georg Siegmund von Rosenberg",
       "personTitle": [
-        "zu Haltenbergstetten"
-      ]
-    },
-    {
-      "person": "Gotfried von Seckendorf"
-    },
+        "zu Niederstetten"
+      ],
+      "type": "generic",
+      "content": "was appointed guardian of the children and widow of Gottfried von Seckendorf."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Joachim Christoph von Seckendorf"
-    },
-    {
-      "person": "Katharina von Rosenberg"
     }
   ]
 }

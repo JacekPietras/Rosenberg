@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1629-1630",
   "label": [
     "to review",
@@ -19,6 +18,14 @@
       "english": "Rosenberg. Disputes between the subjects of Georg Siegmund von Rosenberg zu Lengenrieden (Tauberbischofsheim district) and the Würzburg village of Heckfeld (Tauberbischofsheim district) over the tithe on Heckfeld's lands and the boundary between the two districts."
     }
   ],
+  "facts": [
+    {
+      "subject": "the subjects of Georg Siegmund von Rosenberg zu Lengenrieden",
+      "type": "generic",
+      "content": "were in disputes with the Würzburg village of Heckfeld over tithes on Heckfeld’s district and the boundary between the two districts."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bischofsheim"

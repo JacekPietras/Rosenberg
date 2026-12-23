@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1494-09-07",
   "label": "Uissigheim",
   "entries": [
@@ -22,7 +21,7 @@
     {
       "subject": "those of Boxberg named as helpers in the peace agreement",
       "type": "generic",
-      "content": "were among the helpers expected to maintain peace between Count Johann von Wertheim and Jörg Hund von Wenkheim."
+      "content": "were among the helpers required to maintain peace between Count Johann von Wertheim and Jörg Hund von Wenkheim"
     }
   ],
   "guesses": [
@@ -32,6 +31,7 @@
       "content": "may refer to the von Rosenberg family, as the archival description itself notes this identification as uncertain."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"

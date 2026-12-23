@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1330-04-24",
   "label": "Uissigheim",
   "transcribed": true,
@@ -31,8 +30,14 @@
         "Ritter",
         "Vogt zu Dürn"
       ],
-      "type": "generic",
-      "content": "notified Wolfram, Bishop zu Würzburg, of his enfeoffment with rights at Nagelsberg Castle."
+      "type": "estate",
+      "placeIds": [
+        "nagelsberg-castle"
+      ],
+      "estateType": "acquired",
+      "propertyType": "estate",
+      "tenure": "fief",
+      "description": "Received from Konrad, Abbot of Comburg, the rights Otto Resche had held at Nagelsberg Castle and in the woods and vineyards he cultivated, except the share belonging to Otto’s son."
     },
     {
       "person": "vogt_zu_Durn",
@@ -40,17 +45,14 @@
         "Ritter",
         "Vogt zu Dürn"
       ],
-      "type": "generic",
-      "content": "received as a fief from Konrad, Abbot of Comburg, the rights that Otto Resche, Ritter, had held at Nagelsberg Castle and in the woods and vineyards he cultivated, except the share belonging to Otto Resche's son."
-    },
-    {
-      "person": "vogt_zu_Durn",
-      "personTitle": [
-        "Ritter",
-        "Vogt zu Dürn"
+      "type": "estate",
+      "placeIds": [
+        "nagelsberg-castle"
       ],
-      "type": "generic",
-      "content": "received as a fief from Konrad, Abbot of Comburg, the share of Nagelsberg Castle that Arnold von Tierbach had bought from Konrad Flach."
+      "estateType": "acquired",
+      "propertyType": "castle",
+      "tenure": "fief",
+      "description": "Received as a fief the part of Nagelsberg Castle held by Arnold von Tierbach, who had bought it from Konrad Flach; Eberhard granted the corresponding feudal right to the bishop."
     },
     {
       "person": "vogt_zu_Durn",
@@ -62,21 +64,10 @@
       "content": "sealed the letter."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
-      "person": "Bischof Wolfram",
-      "personTitle": [
-        "Bischof zu Würzburg"
-      ]
-    },
-    {
       "place": "comburg-stiftskirche"
-    },
-    {
-      "person": "Konrad",
-      "personTitle": [
-        "Abt zu Comburg"
-      ]
     },
     {
       "place": "nagelsberg-castle"

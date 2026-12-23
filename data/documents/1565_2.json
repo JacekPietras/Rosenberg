@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1565",
   "label": "Uissigheim",
   "entries": [
@@ -12,15 +11,20 @@
   ],
   "facts": [
     {
-      "subject": "the Waldmannshofen estate of Konrad von Rosenberg",
-      "type": "generic",
-      "content": "was recorded in a ledger of its revenues renewed in 1565."
+      "person": "Konrad von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "waldmannshofen",
+        "waldmannshofen-castle"
+      ],
+      "estateType": "kept",
+      "propertyType": "estate",
+      "tenure": "unknown",
+      "description": "Kept a ledger of Waldmannshofen and its revenues, renewed and recorded in 1565."
     }
   ],
+  "need_fact_review": false,
   "mention": [
-    {
-      "person": "Konrad von Rosenberg"
-    },
     {
       "place": "waldmannshofen"
     }

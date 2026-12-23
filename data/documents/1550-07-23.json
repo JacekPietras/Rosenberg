@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1550-07-23",
   "label": "Uissigheim",
   "entries": [
@@ -25,9 +24,10 @@
         "zu Rosenberg"
       ],
       "type": "generic",
-      "content": "deposited a sealed chest containing a debt instrument for safekeeping with the mayor and council of Gmünd alongside Hans Marx von Bubenhofen and Martin and Hans Konrad von Adelsheim."
+      "content": "deposited a sealed chest containing a debt instrument for 10,000 gulden principal with the mayor and council of Gmünd for safekeeping."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans Konrad von Adelsheim",

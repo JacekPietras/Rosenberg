@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1342-02-15",
   "place": "Aschaffenburg",
   "label": "Uissigheim",
@@ -25,16 +24,9 @@
       ],
       "type": "generic",
       "content": "was present during the accounting of the archiepiscopal cellarer at Aschaffenburg."
-    },
-    {
-      "person": "vogt_zu_Durn",
-      "personTitle": [
-        "Vogt zu Dürn"
-      ],
-      "type": "generic",
-      "content": "received the accounts of Peter, cellarer at Bischofsheim, with Konrad Rüdt and other officials."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aschaffenburg"

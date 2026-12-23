@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1558-07-14",
   "label": "Uissigheim",
   "entries": [
@@ -30,9 +29,12 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "was the subject of efforts by Duke Christoph of Württemberg and Landgrave Philipp of Hesse to reach an amicable settlement of his dispute."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

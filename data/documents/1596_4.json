@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1596",
   "label": "Uissigheim",
   "entries": [
@@ -31,6 +30,7 @@
       "content": "owned Dürrhof as an allodial property."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

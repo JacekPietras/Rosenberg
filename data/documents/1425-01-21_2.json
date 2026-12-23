@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1425-01-21",
   "label": "Uissigheim",
   "entries": [
@@ -18,18 +17,26 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Eberhard von Uissigheim",
       "personTitle": [
         "Junker"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "was involved in the dispute over irrigation rights between the Carthusians at Grünau and him concerning his mill at Massenbach and their rent holding at Böttigheim."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Heinrich Brunn",
       "personTitle": [
         "Domdekan"
       ]
+    },
+    {
+      "place": "hochhausen"
     },
     {
       "place": "uissigheim"

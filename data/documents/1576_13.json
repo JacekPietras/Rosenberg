@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1576-1585",
   "label": "Uissigheim",
   "entries": [
@@ -13,6 +12,17 @@
       "english": "Co-plaintiffs/applicants/interveners: Eberhard Friedrich von Grumbach zu Burggrumbach; Konrad von Grumbach zu Rimpar, prince-bishop of Würzburg's official at Karlstadt; Hans Fuchs von Dornheim zu Wiesentheid, prince-bishop of Würzburg's official at Klingenberg; and Sebastian Truchseß von Baldersheim zu Aub, guardians of the underage son of Karl von Grumbach zu Estenfeld, Hans Wilhelm von Grumbach (Karl von Grumbach zu Estenfeld, defendant in the first and plaintiff in the second instance)\nCo-defendants/interveners: Konrad von Rosenberg zu Waldmannshofen; Joachim von Seckendorf zu Ullstadt and Langenfeld, official at Colmberg; Wolf Lochinger von und zu Archshofen; and Georg Siegmund von Adelsheim zu Wachbach and Bernhard von Hutten zu Vorderfrankenberg, guardians of the underage children of Hans Sebastian von und zu Bieberehren—Sophia, Margaretha, Dorothea, and Magdalena von Bieberehren (Konrad von Rosenberg, Hans Sebastian von Bieberehren, Joachim von Seckendorf, and Wolf Lochinger von Archshofen, plaintiffs in the first and defendants in the second instance)\nProcurators for the plaintiffs: Dr. Paul Haffner (1573); Dr. Johann Augspurger (1577); (Dr. Johann) Brentzlin (1582); Lic. Jakob Erhardt (1583); (Dr. Malachias) Ramminger (1585)\nProcurators for the defendants: Dr. Stephan Neudorffer (1576); Dr. Johann Michael Vaius (1580)\nSubject of the case (contemporary): appellatio\nSubject of the case (modern): debt claim arising from suretyship;\nMatter in the first and second instances: Konrad von Rosenberg, Hans Sebastian von Bieberehren, Joachim von Seckendorf, and Wolf Lochinger von Archshofen paid 600 florins in principal and interest as sureties for a claim by Hans Georg von Berlichingen against Hessel von Grumbach. In summer 1562 they petitioned the Imperial Provincial Court of the Duchy of Franconia against Karl von Grumbach, his brother's allodial heir, for reimbursement. Carl denied being subject, as a member of the Franconian Imperial Knights, to the court's jurisdiction, and argued chiefly that he was not his brother's sole allodial heir: his brothers-in-law, including Johann Onuphrius Baron von Schwarzenberg, and his sisters in Friesland were also heirs and had brought a complaint before the royal Spanish governor in Friesland; contrary to the marriage contract, the widow Barbara von Seckendorf had taken possession of her brother-in-law's cash and movable property on the basis of a dubious will (see file nos. 6133 and 6640); and Bishop Friedrich von Würzburg ultimately refused to enfeoff him with Rambach. The provincial court first required the defendant to prove Karl von Grumbach's possession of his brother's property, and then ordered him to pay. The appeal to the prince-bishop's court and chancery court was unsuccessful.\nThe plaintiff claimed to possess no allodial property, only fiefs of Hessel von Grumbach.\nInstances: 1. Imperial Provincial Court of the Duchy of Franconia at Würzburg, 1562\n2. Prince-bishop's Court and Chancery Court at Würzburg, 1570\n3. Imperial Chamber Court, 1576–1626 (1576–1585)\n\n\nContents/filing notes: Register, start of proceedings: 1576\nLower courts:\nFranconia, Duchy—provincial court under the prince-bishop of Würzburg\nFriesland, province of the Netherlands—governor\nWürzburg (independent city)—prince-bishop's court and chancery court"
     }
   ],
+  "facts": [
+    {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "zu Waldmannshofen"
+      ],
+      "type": "generic",
+      "content": "paid 600 florins in principal and interest as surety for Hans Georg von Berlichingen’s claim against Hessel von Grumbach, then sought reimbursement with the other guarantors from Carl von Grumbach as allodial heir; the appeal against the reimbursement order was unsuccessful."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Barbara von Seckendorf"
@@ -30,7 +40,10 @@
       "person": "Eberhard Friedrich von Grumbach"
     },
     {
-      "person": "Georg Siegmund von Adelsheim"
+      "person": "Georg Siegmund von Adelsheim",
+      "personTitle": [
+        "zu Wachbach"
+      ]
     },
     {
       "place": "grumbach"
@@ -52,12 +65,6 @@
     },
     {
       "person": "Konrad von Grumbach"
-    },
-    {
-      "person": "Konrad von Rosenberg",
-      "personTitle": [
-        "zu Waldmannshofen"
-      ]
     },
     {
       "place": "schwarzenberg"

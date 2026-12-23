@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1454",
   "label": [
     "to review",
@@ -14,15 +13,20 @@
       "english": "[fol. 234v]\n\nUlrich von Rosenberg the Younger, 3 pounds of rent as a castle fief at Bischofsheim, 1454"
     }
   ],
-  "mention": [
-    {
-      "place": "bischofsheim"
-    },
+  "facts": [
     {
       "person": "Ulrich von Rosenberg",
       "personTitle": [
         "der Jüngere"
-      ]
+      ],
+      "type": "generic",
+      "content": "held a three-pound castle fief at Bischofsheim in 1454."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "bischofsheim"
     }
   ]
 }

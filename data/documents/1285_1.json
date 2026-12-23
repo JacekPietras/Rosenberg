@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1285",
   "label": "Uissigheim",
   "transcribed": true,
@@ -37,6 +36,7 @@
       ]
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Boppe von Wertheim",

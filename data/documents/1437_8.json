@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1437",
   "label": "Uissigheim",
   "entries": [
@@ -13,16 +12,20 @@
   "facts": [
     {
       "person": "Ulrich von Rosenberg",
-      "type": "generic",
-      "content": "sold Hans Rüdt von Bödigheim zu Eberstadt a quarter share of the tithe at Sindolsheim."
+      "type": "estate",
+      "placeIds": [
+        "sindolsheim"
+      ],
+      "estateType": "sold",
+      "propertyType": "tithe",
+      "tenure": "unknown",
+      "description": "Sold a quarter share of the tithe at Sindolsheim to Hans Rüdt von Bödigheim zu Eberstadt."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
-      "person": "Hans Rüd von Bödigheim",
-      "personTitle": [
-        "zu Eberstadt"
-      ]
+      "person": "Hans Rüd von Bödigheim"
     },
     {
       "place": "sindolsheim"

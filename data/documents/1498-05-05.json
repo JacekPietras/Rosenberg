@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1498-05-05",
   "place": "Freiburg",
   "label": "Uissigheim",
@@ -11,10 +10,15 @@
       "english": "On Saturday after the Finding of the Cross, the Imperial Assembly first heard the report from the Archbishop of Mainz, Berthold, on the Worms matter. A copy of Arnold von Rosenberg’s written rejection of the settlement agreed by the Assembly before Mid-Lent (25 March) in his dispute with Konrad von Dottenheim is sent to King Maximilian, together with the Assembly’s corresponding advice of 24 April. The four committee members handling Lübeck’s case report that execution of the imperial ban against Danzig and Elbing cannot be waived, since that would leave a right already obtained unenforced; but Lübeck should not suffer harm as a result. Lübeck’s secretary therefore proposed postponing enforcement for one year, during which Lübeck would try to remove all its goods and ships from Prussia. This is the only arrangement Lübeck can accept, although it fears attack by the King of Poland if enforcement proceeds, since he intends to protect and support Danzig. The Assembly considers Danzig and Elbing indirectly subject to the Empire and thus to the Chamber Court through the Teutonic Master, even though both cities have turned away from him as their immediate lord and submitted to the King of Poland."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Arnold von Rosenberg"
-    },
+      "person": "Arnold von Rosenberg",
+      "type": "generic",
+      "content": "sent the King a written rejection of the report decided by the Imperial Assembly in his dispute with Konrad von Tottenheim."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "König Maximilian",
       "personTitle": [

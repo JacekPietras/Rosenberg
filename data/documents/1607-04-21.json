@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1607-04-21",
   "label": "Uissigheim",
   "entries": [
@@ -15,6 +14,14 @@
       "person": "Pleikard von Helmstatt",
       "type": "spouse",
       "of": "Anna Margaretha von Liebenstein"
+    },
+    {
+      "person": "Albrecht von Liebenstein",
+      "personTitle": [
+        "zu Liebenstein"
+      ],
+      "type": "spouse",
+      "of": "Margaretha von Rosenberg"
     },
     {
       "person": "Margaretha von Rosenberg",
@@ -46,18 +53,30 @@
       "term": "Onkel"
     },
     {
+      "person": "Albrecht Christoph von Rosenberg",
+      "personTitle": [
+        "zu Gnötzheim",
+        "zu Haltenbergstetten",
+        "zu Schüpf",
+        "zu Waldmannshofen"
+      ],
+      "type": "sibling",
+      "of": "Georg Siegmund von Rosenberg",
+      "ofTitle": [
+        "zu Gnötzheim",
+        "zu Haltenbergstetten",
+        "zu Schüpf",
+        "zu Waldmannshofen"
+      ]
+    },
+    {
       "person": "Anna Margaretha von Liebenstein",
       "type": "generic",
       "content": "renounced her paternal inheritance while reserving claims to her maternal inheritance."
     }
   ],
+  "need_fact_review": false,
   "mention": [
-    {
-      "person": "Albrecht von Liebenstein",
-      "personTitle": [
-        "zu Liebenstein"
-      ]
-    },
     {
       "place": "bischofsheim"
     },

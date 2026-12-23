@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1536",
   "label": "Uissigheim",
   "entries": [
@@ -46,10 +45,11 @@
     {
       "person": "Hans Thomas von Rosenberg",
       "type": "generic",
-      "content": "was a party to the king’s mediation between him and the Palatinate.",
+      "content": "was the subject of mediation by the king between him and the Palatinate.",
       "date": "1536-11"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "brandenburg"

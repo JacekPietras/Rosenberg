@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1570",
   "label": "Uissigheim",
   "entries": [
@@ -13,15 +12,20 @@
       "english": "Letter from the Brandenburg government at Ansbach to the Würzburg cathedral provost's office concerning the unauthorized removal of a tithe belonging to that office, leased by the community of Martinsheim, from the Martinsheim district by Zaisolph von Rosenberg and others; complaint by the community against him."
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "was accused of unlawfully taking a tithe belonging to Würzburg Cathedral in Martinsheim, which the community had leased."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "brandenburg"
     },
     {
       "place": "wurzburg"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

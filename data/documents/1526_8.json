@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1526",
   "label": "Uissigheim",
   "entries": [
@@ -17,7 +16,8 @@
     {
       "person": "Zaisolph von Rosenberg",
       "type": "generic",
-      "content": "sent Markgraf Casimir a list of his damages."
+      "content": "sent Margrave Casimir a list of his damages."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

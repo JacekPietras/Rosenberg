@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1347-06-25",
   "label": "Uissigheim",
   "entries": [
@@ -23,9 +22,10 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "with the other guardians of Mainz pledged the farm at Bracht to Alung, son of Volpracht Rudinges, and his wife Else."
+      "content": "with the other guardians of Mainz pledged the farm at Bracht, occupied by Konrad Hobemann, and its appurtenances and dues to Alung and his wife Else for a 100-mark debt."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bellersheim"

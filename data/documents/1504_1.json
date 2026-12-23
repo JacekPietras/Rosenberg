@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1504",
   "label": "Uissigheim",
   "entries": [
@@ -10,12 +9,15 @@
       "english": "Contracts, bonds, etc. under Bishop Philipp von Rosenberg.\n\nDuration: 1504-1513\n\nExtent: 264 sheets"
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Philipp von Rosenberg",
       "personTitle": [
         "Bischof"
-      ]
+      ],
+      "type": "generic",
+      "content": "the record collection contains contracts and debt instruments from his episcopate, 1504–1513"
     }
-  ]
+  ],
+  "need_fact_review": false
 }

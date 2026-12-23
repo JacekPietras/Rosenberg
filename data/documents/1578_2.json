@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1578",
   "label": "Uissigheim",
   "entries": [
@@ -19,13 +18,23 @@
   "facts": [
     {
       "person": "Hans Christoph von Rosenberg",
+      "type": "kin",
+      "of": "Rudolf von Zeiskam",
+      "term": "Schwager"
+    },
+    {
+      "person": "Hans Christoph von Rosenberg",
       "type": "generic",
-      "content": "served as a guardian and surety for the five children of the late Rudolf von Zeiskam in a sale of an annuity to Ludwig von Hirschhorn zu Hirschhorn."
+      "content": "served with Georg Dietrich von Bödigheim and Heinrich von Fleckenstein as guardian and surety for the five children of his deceased brother-in-law Rudolf von Zeiskam in a sale of an annuity to Ludwig von Hirschhorn."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boedigheim-kreuzkirche"
+    },
+    {
+      "person": "Georg Dietrich von Bödigheim"
     },
     {
       "place": "heidelberg"

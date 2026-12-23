@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1450-04-16",
   "place": "Wiener Neustadt",
   "label": [
@@ -17,15 +16,20 @@
       "english": "King Frederick permits Ulrich von Rosenberg to establish in the village of Berolzheim a court with a judge and lay judges for civil disputes and criminal jurisdiction, but not for blood jurisdiction."
     }
   ],
+  "facts": [
+    {
+      "person": "Ulrich von Rosenberg",
+      "type": "generic",
+      "content": "received permission from King Friedrich to establish a village court at Berolzheim, excluding blood jurisdiction."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "König Friedrich",
       "personTitle": [
         "König"
       ]
-    },
-    {
-      "person": "Ulrich von Rosenberg"
     }
   ]
 }

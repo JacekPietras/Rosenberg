@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1348-03-02",
   "label": "Uissigheim",
   "entries": [
@@ -35,23 +34,19 @@
         "Amtmann zu Grünsfeld"
       ],
       "type": "generic",
-      "content": "witnessed the transfer of the pledged fields and vineyards to Aschaffenburg collegiate church."
-    },
-    {
-      "person": "Engelhard von Rosenberg",
-      "personTitle": [
-        "Amtmann zu Grünsfeld"
-      ],
-      "type": "generic",
-      "content": "heard the Heimbürgen and lay judges of Impfingen swear that the collateral was of equal or greater value than the vineyards granted to Konrad Otte and Jutta."
+      "content": "as bailiff of Grünsfeld, witnessed the transfer of the pledged fields and vineyards to Aschaffenburg collegiate church and heard the Heimbürgen and lay judges of Impfingen swear that the collateral was worth at least as much as the vineyards granted to Konrad Otte and Jutta."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aschaffenburg"
     },
     {
       "place": "bischofsheim"
+    },
+    {
+      "place": "grunsfeld"
     }
   ]
 }

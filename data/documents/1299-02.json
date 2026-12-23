@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1299-02",
   "label": "Uissigheim",
   "entries": [
@@ -23,6 +22,7 @@
       ]
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bobstadt"

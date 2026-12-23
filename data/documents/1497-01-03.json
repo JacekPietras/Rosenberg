@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1497-01-03",
   "label": "Uissigheim",
   "entries": [
@@ -23,15 +22,19 @@
       "personTitle": [
         "Ritter"
       ],
-      "type": "generic",
-      "content": "entered an agreement with Philipp von Weinsberg and Luithardt von Rosenberg concerning game, flax, sheep grazing, and related disputes."
+      "type": "parent",
+      "of": "Luithardt von Rosenberg"
     },
     {
-      "person": "Luithardt von Rosenberg",
+      "person": "Erasmus von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
       "type": "generic",
-      "content": "entered an agreement with Philipp von Weinsberg and Erasmus von Rosenberg concerning game, flax, sheep grazing, and related disputes."
+      "content": "entered with his son Luithardt into a settlement with Philipp von Weinsberg der Ältere concerning hunting, flax in the Gollach and sheep grazing in the Gülchsheim district."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "guelchsheim"

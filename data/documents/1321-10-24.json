@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1321-10-24",
   "place": "Würzburg",
   "label": "Uissigheim",
@@ -31,97 +30,34 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "exchanged rents at Rosenberg Castle in Syndoltsheim for two thirds of the tithe at Ruchsheim with Seligenthal Monastery."
+      "content": "exchanged eleven pounds Heller in rents at Rosenberg Castle for two thirds of the tithe at Ruchsheim, held jointly with his nephews Eberhard and Wiprecht von Rosenberg."
     },
     {
       "person": "Eberhard von Rosenberg",
-      "type": "kin",
-      "of": "Arnold von Rosenberg",
-      "term": "Bruderssohn"
-    },
-    {
-      "person": "Wiprecht von Rosenberg",
-      "type": "kin",
-      "of": "Arnold von Rosenberg",
-      "term": "Bruderssohn"
-    },
-    {
-      "person": "Eberhard von Rosenberg",
-      "type": "sibling",
-      "of": "Wiprecht von Rosenberg"
-    },
-    {
-      "person": "Eberhard von Rosenberg",
-      "type": "generic",
-      "content": "held two thirds of the tithe at Ruchsheim as a fief from Count Ruprecht von Dürn."
-    },
-    {
-      "person": "Wiprecht von Rosenberg",
-      "type": "generic",
-      "content": "held two thirds of the tithe at Ruchsheim as a fief from Count Ruprecht von Dürn."
-    },
-    {
-      "person": "Ruprecht von Dürn",
       "personTitle": [
-        "Graf von Dürn"
+        "Edelknecht"
       ],
-      "type": "generic",
-      "content": "held two thirds of the tithe at Ruchsheim as a fief from the Bishopric of Würzburg."
-    },
-    {
-      "subject": "Seligenthal Monastery",
-      "type": "generic",
-      "content": "received the two thirds of the wine tithe at Ruchsheim as its property from the Bishopric of Würzburg."
-    },
-    {
-      "person": "Arnold von Rosenberg",
-      "personTitle": [
+      "type": "kin",
+      "of": "Arnold von Rosenberg",
+      "ofTitle": [
         "Ritter"
       ],
-      "type": "generic",
-      "content": "granted the revenues at Rosenberg Castle in Syndoltsheim as a fief to Count Ruprecht von Dürn."
-    },
-    {
-      "person": "Eberhard von Rosenberg",
-      "type": "generic",
-      "content": "granted the revenues at Rosenberg Castle in Syndoltsheim as a fief to Count Ruprecht von Dürn."
-    },
-    {
-      "person": "Wiprecht von Rosenberg",
-      "type": "generic",
-      "content": "granted the revenues at Rosenberg Castle in Syndoltsheim as a fief to Count Ruprecht von Dürn."
-    },
-    {
-      "person": "Ruprecht von Dürn",
-      "personTitle": [
-        "Graf von Dürn"
-      ],
-      "type": "generic",
-      "content": "received the revenues at Rosenberg Castle in Syndoltsheim as a fief from the Rosenbergs and granted them onward as a fief to the Bishopric of Würzburg."
-    },
-    {
-      "person": "Eberhard von Rosenberg",
-      "personTitle": [
-        "Edelknecht"
-      ],
-      "type": "title"
+      "term": "Bruderssohn"
     },
     {
       "person": "Wiprecht von Rosenberg",
       "personTitle": [
         "Edelknecht"
       ],
-      "type": "title"
-    },
-    {
-      "person": "Gotfried",
-      "personTitle": [
-        "Bischof zu Würzburg"
+      "type": "kin",
+      "of": "Arnold von Rosenberg",
+      "ofTitle": [
+        "Ritter"
       ],
-      "type": "generic",
-      "content": "confirmed the exchange between Seligenthal and the Rosenbergs and appropriated the Ruchsheim tithe to Seligenthal Monastery."
+      "term": "Bruderssohn"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Gotfried",
@@ -131,6 +67,12 @@
     },
     {
       "place": "rosenberg-town"
+    },
+    {
+      "person": "Ruprecht von Dürn",
+      "personTitle": [
+        "Graf von Dürn"
+      ]
     },
     {
       "place": "sindolsheim"

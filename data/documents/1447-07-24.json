@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1447-07-24",
   "place": "Heidelberg",
   "label": [
@@ -17,18 +16,24 @@
       "english": "Hesse von Leiningen, Graf, Hofmeister to Ludwig, Kurfürst, and the Palatine councillors Konrad von Rosenberg, Ritter, Swicker von Sickingen, Ritter, Master Bartholomäus, professor of canon law, Hans von Laudemberg, professor of civil law, Master Hans Ernst, licentiate in Holy Scripture, Heinrich von Fleckenstein, Konrad von Lengenfelt, and Friedrich von Massenbach, having examined the testimony presented by Hans Rubsamen, declare that he is a true successor to the letter no. h 412 and that Jakob, Markgraf should answer him according to the terms of the earlier judgment."
     }
   ],
+  "facts": [
+    {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "Rat des Pfalzgrafen",
+        "Ritter"
+      ],
+      "type": "generic",
+      "content": "took part in a council decision confirming, after review of testimony, that Hans Rubsamen was a rightful descendant named in an earlier charter and directing Magister Jakob to answer according to the prior judgment."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "heidelberg"
     },
     {
       "person": "Heinrich von Fleckenstein"
-    },
-    {
-      "person": "Konrad von Rosenberg",
-      "personTitle": [
-        "Ritter"
-      ]
     },
     {
       "person": "Swicker von Sickingen",

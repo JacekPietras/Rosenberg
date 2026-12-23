@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1583-05-03",
   "label": "Uissigheim",
   "entries": [
@@ -13,8 +12,12 @@
   "facts": [
     {
       "person": "Anna Maria von Rosenberg",
+      "personTitle": [
+        "Burggräfin"
+      ],
       "type": "death",
       "diedOn": "1583-04-25"
     }
-  ]
+  ],
+  "need_fact_review": false
 }

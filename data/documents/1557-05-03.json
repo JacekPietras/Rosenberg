@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1557-05-03",
   "label": "Uissigheim",
   "entries": [
@@ -30,22 +29,35 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Albrecht von Rosenberg",
       "personTitle": [
         "Ritter",
         "zu Boxberg"
-      ]
+      ],
+      "type": "kin",
+      "of": "Hans Thomas von Rosenberg",
+      "ofDeceased": true,
+      "term": "Vetter"
     },
+    {
+      "person": "Albrecht von Rosenberg",
+      "personTitle": [
+        "Ritter",
+        "zu Boxberg"
+      ],
+      "type": "generic",
+      "content": "issued a feudal acknowledgment for male fiefs and properties inherited from his deceased cousin Hans Thomas von Rosenberg; the acknowledgment omitted the farm at Dorf Buch and specified three quarters of the court at Buchen."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "buch"
     },
     {
       "place": "buchen"
-    },
-    {
-      "person": "Hans Thomas von Rosenberg"
     }
   ]
 }

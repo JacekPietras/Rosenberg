@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1568-1597",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Hunting matters of the lords von Rosenberg and the counts von Hatzfeldt.\n\nTerm: 1532, 1551–1569, 1586–1597, 1619–1662.\n\nContents: 4. disputes between Rosenberg on one side and Finsterlohe, Berlichingen, the Amtmänner at Creglingen; 59"
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "was involved in hunting disputes with the von Finsterlohe, von Berlichingen, and others."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "berlichingen"

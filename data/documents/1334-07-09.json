@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1334-07-09",
   "label": "Uissigheim",
   "entries": [
@@ -32,14 +31,6 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "incurred expenses on Balduin’s business at Amöneburg, Geismar, and Fritzlar."
-    },
-    {
-      "person": "Eberhard von Rosenberg",
-      "personTitle": [
-        "Ritter"
-      ],
-      "type": "generic",
       "content": "traveled to Amöneburg with the dean of St. Marien in Erfurt, Wylhelm von Saulheim, and Wernher, chaplain to Archbishop Baldewin."
     },
     {
@@ -56,9 +47,10 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "was reimbursed for his expenses by the cellarer Ludwig in Amöneburg on behalf of the lord of Mainz."
+      "content": "was reimbursed for his documented expenses by the cellarer Ludwig in Amöneburg on behalf of the lord of Mainz."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "mainz"

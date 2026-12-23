@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1355-08-24",
   "label": "Uissigheim",
   "entries": [
@@ -35,14 +34,10 @@
     {
       "person": "Hans von Rosenberg",
       "type": "generic",
-      "content": "held the parish of Eichel for many years without priestly ordination or a dispensation."
-    },
-    {
-      "person": "Hans von Rosenberg",
-      "type": "generic",
-      "content": "later resigned the parish of Eichel."
+      "content": "had held the parish of Eichel for many years without priestly ordination or a dispensation and later resigned it."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "eichel"

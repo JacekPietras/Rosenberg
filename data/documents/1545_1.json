@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1545",
   "label": "Uissigheim",
   "entries": [
@@ -48,9 +47,12 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Hans Albrecht von Rosenberg"
+      "person": "Hans Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "was involved in monetary claims against the Swabian League."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

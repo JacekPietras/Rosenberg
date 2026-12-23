@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1505-05-04",
   "label": "Uissigheim",
   "entries": [
@@ -13,10 +12,15 @@
       "english": "Notification from Arnold von Rosenberg to Bishop Georg regarding a court session summoned to Würzburg by Hans von Schwarzenberg."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Arnold von Rosenberg"
-    },
+      "person": "Arnold von Rosenberg",
+      "type": "generic",
+      "content": "was notified by the bishop of Bamberg about a court day set for him by Johann von Schwarzenberg at Würzburg."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Hans von Schwarzenberg"
     },

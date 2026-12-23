@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1472-06-05",
   "label": "Uissigheim",
   "entries": [
@@ -17,6 +16,7 @@
       "of": "Heinrich Bamst"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "fulda-cathedral"

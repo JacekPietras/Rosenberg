@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1371-02-07",
   "label": "Uissigheim",
   "entries": [
@@ -23,9 +22,10 @@
         "Vizedom zu Amberg"
       ],
       "type": "generic",
-      "content": "was to receive 500 florins for the Duke’s horse on Georgi."
+      "content": "was owed 500 florins for the duke’s horse, payable on St. George’s Day."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "amberg"

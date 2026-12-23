@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1389-01-19",
   "label": [
     "to review",
@@ -16,15 +15,25 @@
       "english": "Notice of fief by Engelhard von Rosenberg.\n\nQuittance of Engelhard von Rosenberg and his son Eberhard—Rosenberg debts. [a]\n\nEngelhard von Rosenberg and his son Eberhard (Ebirhhard), also in the name of their heirs, acknowledge that their ‘dear gracious lord’ Archbishop Adolf [of Mainz] has reached a final settlement with them concerning all debts, costs, interest (damages), losses, provisions, lost stallions and horses, pledged castle or man’s fiefs, and other matters, even those dating from the archbishop’s predecessors. All claims are settled as of today. All documents containing any claims or demands are hereby invalid. The Rosenbergs hold only 20 pounds of rent at Boxberg, six pounds at Bischofsheim, and four pounds charged on the cellarer’s office at Dürn as Mainz fiefs; Engelhard has disclosed this to the archbishop. The Rosenbergs announce their seals.\n\n— Dated Tuesday immediately following Saint Anthony the Confessor’s Day, 1389.\n\nFootnote: [a] The German heading was added by another hand."
     }
   ],
+  "facts": [
+    {
+      "person": "Engelhard von Rosenberg",
+      "type": "generic",
+      "content": "Together with his son Eberhard, reported to Archbishop Adolf that their outstanding claims were settled and that the Rosenbergs held as Mainz fiefs 20 pounds at Boxberg, six pounds at Bischofsheim, and four pounds at the cellar in Dürn."
+    },
+    {
+      "person": "Engelhard von Rosenberg",
+      "type": "parent",
+      "of": "Eberhard von Rosenberg"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bischofsheim"
     },
     {
       "place": "boxberg-town"
-    },
-    {
-      "person": "Engelhard von Rosenberg"
     },
     {
       "person": "Erzbischof Adolf",

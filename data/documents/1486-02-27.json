@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1486-02-27",
   "label": "Uissigheim",
   "entries": [
@@ -13,13 +12,11 @@
   "facts": [
     {
       "person": "Erasmus von Rosenberg",
-      "personTitle": [
-        "Amtmann zu Uffenheim"
-      ],
       "type": "generic",
-      "content": "was appointed by Margraves Friedrich and Sigmund of Brandenburg."
+      "content": "was appointed Amtmann zu Uffenheim by the brothers Margraves Friedrich and Sigmund of Brandenburg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Friedrich of Brandenburg"

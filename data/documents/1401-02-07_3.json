@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1401-02-07",
   "place": "Nürnberg",
   "label": "Uissigheim",
@@ -11,6 +10,18 @@
       "english": "The same is written to Arnold von Rosenberg der Ältere, Vogt zu Lauda."
     }
   ],
+  "facts": [
+    {
+      "person": "Arnold von Rosenberg",
+      "personTitle": [
+        "Amtmann zu Lauda",
+        "der Ältere"
+      ],
+      "type": "generic",
+      "content": "was sent the king’s order to comply with the instructions of the royal agents appointed to raise and allocate money."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Arnold von Rosenberg",

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1609-1610",
   "label": "Uissigheim",
   "research": "The file identifies Brigitta née Rosenberg as widow remarried to Hans Joachim von Seckendorff zu Jochsberg. The 1610-04-12.json charter names the same couple and seat; 1628_9.json expressly calls Hans Joachim zu Jochsberg brother-in-law of Albrecht Christoph von und zu Rosenberg. The shared spouse and kinship support the Uissigheim attribution, while the 1628 abstract does not itself spell out how the brother-in-law relationship arose.",
@@ -14,17 +13,27 @@
       "english": "Consent sought from the most gracious princely lordship by Hans Joachim von Seckendorf zu Jochsberg to endow his current wife widow Brigitta von Seckendorf, née von Rosenberg, with a dower of 3,000 florins, brought by her as marriage portion, on Jochsberg Castle and all its subjects, appurtenances, and dependencies."
     }
   ],
+  "facts": [
+    {
+      "person": "Hans Joachim von Seckendorf",
+      "personTitle": [
+        "zu Jochspurg"
+      ],
+      "type": "spouse",
+      "of": "Brigitta von Rosenberg"
+    },
+    {
+      "person": "Brigitta von Rosenberg",
+      "type": "generic",
+      "content": "brought a 3,000-florin dowry to her marriage; her husband sought consent to secure a dower for her on Jochsberg Castle and its appurtenances."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Brigitta von Rosenberg",
       "personTitle": [
         "von Seckendorf"
-      ]
-    },
-    {
-      "person": "Hans Joachim von Seckendorf",
-      "personTitle": [
-        "zu Jochspurg"
       ]
     },
     {

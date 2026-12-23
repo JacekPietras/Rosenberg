@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1381-05-25",
   "label": "Uissigheim",
   "transcribed": true,
@@ -42,23 +41,26 @@
   ],
   "facts": [
     {
-      "person": "vogt_zu_Lauda",
+      "person": "Eberhard von Rosenberg",
       "personTitle": [
         "Ritter"
       ],
       "type": "sibling",
-      "of": "arnold_brother_of_vogt_zu_Lauda"
+      "of": "Arnold von Rosenberg",
+      "ofTitle": [
+        "Edelknecht"
+      ]
     },
     {
-      "person": "Hans von Hirschhorn",
+      "person": "vitztum_zu_Heidelberg",
       "personTitle": [
-        "Ritter"
-      ],
-      "type": "kin",
-      "of": "vitztum_zu_Heidelberg",
-      "ofTitle": [
         "Ritter",
         "Vizedom zu Heidelberg"
+      ],
+      "type": "kin",
+      "of": "Hans von Hirschhorn",
+      "ofTitle": [
+        "Ritter"
       ],
       "term": "swager"
     },
@@ -69,16 +71,7 @@
         "Vizedom zu Heidelberg"
       ],
       "type": "generic",
-      "content": "held a quarter of Boxberg Castle and town as a fief from the three Counts Palatine Ruprecht."
-    },
-    {
-      "person": "vitztum_zu_Heidelberg",
-      "personTitle": [
-        "Ritter",
-        "Vizedom zu Heidelberg"
-      ],
-      "type": "generic",
-      "content": "made his quarter of Boxberg an open house for the three Counts Palatine Ruprecht."
+      "content": "held a quarter of Boxberg Castle and town as a fief from the three Counts Palatine Ruprecht and made it an open house for them for their lifetimes."
     },
     {
       "person": "vitztum_zu_Heidelberg",
@@ -96,7 +89,7 @@
         "Vizedom zu Heidelberg"
       ],
       "type": "generic",
-      "content": "excepted the Bishop zu Würzburg, his brothers-in-law of Hirschhorn, and his kinsmen bearing the same helmet from the open-house grant."
+      "content": "excepted the Bishop of Würzburg, his brothers-in-law von Hirschhorn, and his kinsmen bearing the same helmet from the open-house grant."
     },
     {
       "person": "vitztum_zu_Heidelberg",
@@ -113,9 +106,18 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "co-sealed the Boxberg charter at Konrad’s request."
+      "content": "at Konrad’s request, co-sealed the Boxberg charter."
+    },
+    {
+      "person": "Eberhard von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "generic",
+      "content": "with his brother Arnold von Rosenberg, Edelknecht, made their half of Boxberg an open house for the elder and younger Counts Palatine Ruprecht for their lifetimes."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"

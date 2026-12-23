@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1517-08-28",
   "label": "Uissigheim",
   "entries": [
@@ -10,9 +9,12 @@
       "english": "Hans Melchior von Rosenberg issues a reverse to Duke Ulrich of Württemberg concerning his appointment and the wording “u, 5 Pfund mit 100 fl.” (unclear in the source).\n\nDate: 28 August 1517 (Pelagius)"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Hans Melchior von Rosenberg"
+      "person": "Hans Melchior von Rosenberg",
+      "type": "generic",
+      "content": "acknowledged his appointment by Duke Ulrich of Württemberg and its terms."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

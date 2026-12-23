@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1504",
   "label": [
     "to review",
@@ -16,15 +15,20 @@
       "english": "Feud between Graf Erasmus von Wertheim and Georg von Rosenberg, and correspondence concerning it between Asmus and his relatives, Grafen Ludwig and Michael II von Wertheim, as well as the Teutonic Order’s master at Mergentheim.\n\nDate range: 1501–1504.\n\nContents: Kaiser Maximilian’s mandate imposing the Imperial ban on Georg von Rosenberg (1504)"
     }
   ],
+  "facts": [
+    {
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "Was involved in a feud with Count Asmus of Wertheim; the file includes Emperor Maximilian’s mandate placing him under the imperial ban."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Erasmus von Wertheim",
       "personTitle": [
         "Graf von Wertheim"
       ]
-    },
-    {
-      "person": "Georg von Rosenberg"
     },
     {
       "person": "Michael von Wertheim"

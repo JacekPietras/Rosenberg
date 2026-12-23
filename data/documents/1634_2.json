@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1634",
   "label": "Uissigheim",
   "research": "The archive abstract identifies Veronica Susanna née Wolfskeel, a Rosenberg widow, as owner of a share of Münster. 1749-04-18.json records half Münster among the Rosenberg fiefs and allodial property acquired by Hatzfeld from the Rosenberg heirs in 1640, alongside Haltenbergstetten and Schüpf; the distinctive shared property and chronology support the Uissigheim house. The abstract does not identify her husband or the precise tenure of her share.",
@@ -11,6 +10,14 @@
       "english": "Negotiations with Hohenlohe-Weikersheim concerning the quartering of Swedish troops of Count Palatine Christian of Birkenfeld in the share of Münster belonging to the widowed Veronica Susanna von Rosenberg, née v. Wolfskeel.\n\nDate span: 1634.\n\nExtent: 1 file."
     }
   ],
+  "facts": [
+    {
+      "person": "Veronica Susanna von Rosenberg",
+      "type": "generic",
+      "content": "owned a share of Münster that was the subject of negotiations with Hohenlohe-Weikersheim over quartering Swedish troops."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "hohenlohe"

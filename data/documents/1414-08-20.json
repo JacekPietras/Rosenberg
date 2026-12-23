@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1414-08-20",
   "place": "Nürnberg",
   "label": "Uissigheim",
@@ -19,35 +18,10 @@
         "Schultheiß zu Nürnberg"
       ],
       "type": "generic",
-      "content": "certified with the Schöpfen of Nürnberg that Ulrich Haller and Peter Volkmeyr had acquired mills at Nürnberg, Werde and Snyglingen from the burgraves Hans and Friedrich and had agreed on two shares for Ulrich and one for Peter."
-    },
-    {
-      "person": "Hans",
-      "personTitle": [
-        "Burggraf zu Nürnberg"
-      ],
-      "type": "sibling",
-      "of": "Friedrich",
-      "ofTitle": [
-        "Burggraf zu Nürnberg"
-      ]
-    },
-    {
-      "person": "Eberhard Schürstab",
-      "type": "generic",
-      "content": "witnessed Hans von Rosenberg and the Schöpfen of Nürnberg’s certification of Ulrich Haller and Peter Volkmeyr’s shares in the mills."
-    },
-    {
-      "person": "Andres Volkmeyr",
-      "type": "generic",
-      "content": "witnessed Hans von Rosenberg and the Schöpfen of Nürnberg’s certification of Ulrich Haller and Peter Volkmeyr’s shares in the mills."
-    },
-    {
-      "person": "Gerhard Zollner",
-      "type": "generic",
-      "content": "witnessed Hans von Rosenberg and the Schöpfen of Nürnberg’s certification of Ulrich Haller and Peter Volkmeyr’s shares in the mills."
+      "content": "certified with the Nürnberg Schöffen the buyers’ agreed shares in four mills purchased from the Burgraves of Nürnberg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "nuremberg"

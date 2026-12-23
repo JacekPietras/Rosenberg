@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1612",
   "label": [
     "to review",
@@ -16,6 +15,14 @@
       "english": "Brandenburg and Hohenlohe against Georg Siegmund von Rosenberg: a dispute between the community of Rimbach and Rosenberg subjects at Neubronn concerning a meadow and small wood in Degelbronn's district.\n\nDates: 1612\n\nExtent: items 1–3."
     }
   ],
+  "facts": [
+    {
+      "subject": "Georg Siegmund von Rosenberg and his subjects at Neubronn",
+      "type": "generic",
+      "content": "were involved in a dispute with the community of Rimbach over a meadow and small woodland on the Degelbronn district."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "brandenburg"

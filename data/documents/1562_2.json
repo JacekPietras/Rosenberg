@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1562",
   "label": "Uissigheim",
   "entries": [
@@ -10,10 +9,15 @@
       "english": "The former possessions of the extinct Lords von Rosenberg.\n\nDuration: (1562-1635) 1651-1661\n\nContains: Among others: fragments regarding claims of the allodial heirs, seizure of Palatine fiefs in Aub, Rosenberg and other locations, witness examinations concerning properties and rights in Rosenberg, inventory of Electoral Palatinate fiefs held by Albrecht von Rosenberg."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
-    },
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "was named in records of the former possessions of the extinct Lords von Rosenberg, including an inventory of his Electoral Palatinate fiefs."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "aub"
     },

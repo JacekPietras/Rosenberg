@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1592",
   "label": "Uissigheim",
   "entries": [
@@ -20,6 +19,7 @@
       "content": "was in dispute with Stephan Rüdt and the Archbishopric of Mainz over a quarter of the tithe income from deserted Mettelheim."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "kollenberg"

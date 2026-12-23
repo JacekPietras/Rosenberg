@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1322-12-28",
   "label": "Uissigheim",
   "entries": [
@@ -99,6 +98,7 @@
       "content": "sealed the charter for Jutta von Uissigheim's sale of an annual rent to Bronnbach Abbey."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bronnbach"

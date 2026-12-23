@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1570-1577",
   "label": "Uissigheim",
   "entries": [
@@ -13,15 +12,20 @@
       "english": "Neumünster Abbey (Würzburg). Claim by Zaisolph von Rosenberg zu Haltenbergstetten to a tithe from the fiefholder of Neumünster Abbey (the City of Würzburg) at Ebertsbronn (municipality of Wermutshausen, district of Bad Mergentheim)."
     }
   ],
-  "mention": [
-    {
-      "place": "wurzburg"
-    },
+  "facts": [
     {
       "person": "Zaisolph von Rosenberg",
       "personTitle": [
-        "zu Haltenbergstetten"
-      ]
+        "zu Niederstetten"
+      ],
+      "type": "generic",
+      "content": "claimed a tithe from a Neumünster Abbey vassal at Ebertsbronn."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "wurzburg"
     }
   ]
 }

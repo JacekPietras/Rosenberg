@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1338-03-08",
   "label": "Uissigheim",
   "entries": [
@@ -29,15 +28,35 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Konrad von Uissigheim",
+      "personTitle": [
+        "Ritter",
+        "der Jüngere"
+      ],
+      "type": "spouse",
+      "of": "Alhaid von Aschhausen",
+      "ofDeceased": true
+    },
+    {
+      "person": "Alhaid von Aschhausen",
+      "type": "generic",
+      "content": "sold her share of the mill at Hochhausen to Bronnbach Abbey."
+    },
+    {
+      "person": "Friedrich von Uissigheim",
+      "type": "generic",
+      "content": "stood surety for Alhaid von Aschhausen’s sale of her share of the mill at Hochhausen to Bronnbach Abbey."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bronnbach"
     },
     {
-      "person": "Friedrich von Uissigheim"
-    },
-    {
-      "person": "Konrad von Uissigheim"
+      "place": "hochhausen"
     }
   ]
 }

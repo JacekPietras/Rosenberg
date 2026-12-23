@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1563-03-09",
   "label": "Uissigheim",
   "entries": [
@@ -20,9 +19,10 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "arbitrated an inheritance dispute among heirs of the Seckendorf, Thüngen, and Adelsheim families together with five other knights."
+      "content": "arbitrated an inheritance dispute among the heirs of the Seckendorf, Thüngen and Adelsheim families together with five other knights."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "adelsheim"

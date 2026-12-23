@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1436",
   "label": "Uissigheim",
   "entries": [
@@ -24,8 +23,14 @@
       ],
       "type": "generic",
       "content": "pledged Schloss and Amt Brassoldshaim, its associated villages, and the local Zent to Apel von Stein in an undated bond for 10,000 florins."
+    },
+    {
+      "subject": "The von Rosenberg family",
+      "type": "generic",
+      "content": "Historian Lorenz Fries believed the 1436 pledge of Prosselsheim Castle and Amt to Apel von Stein never took effect because Prosselsheim remained in the family’s hands."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Anselm von Rosenberg"

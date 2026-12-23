@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1578-1722",
   "label": "Uissigheim",
   "entries": [
@@ -13,6 +12,14 @@
       "english": "Complaint by the Counts of Hohenlohe-Langenburg against the Würzburg bishopric and its feudal vassals, the brothers von Rosenberg, for refusing to permit redemption of the seven villages formerly sold to that bishopric with a right of redemption by Ulrich and Albrecht von Hohenlohe and Konrad von Weinsberg: Gaukönigshofen, Tauberrettersheim, Neubronn, Rinderfeld, Oberndorf, Streichental, and Warmutshausen (Werrnbrechtshausen)."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg brothers",
+      "type": "generic",
+      "content": "were involved in a lawsuit brought by the Counts of Hohenlohe-Langenburg against Würzburg over refused permission to redeem seven villages."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Hohenlohe"

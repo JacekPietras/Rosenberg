@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1481-03-12",
   "label": "Uissigheim",
   "entries": [
@@ -36,8 +35,25 @@
     },
     {
       "person": "Georg von Rosenberg",
-      "type": "generic",
-      "content": "pledged his village Schillingstadt, half held as a Palatinate fief and half as allodial property, to Elector Philipp of the Palatinate."
+      "type": "estate",
+      "placeIds": [
+        "schillingstadt"
+      ],
+      "estateType": "sold",
+      "propertyType": "settlement",
+      "tenure": "fief",
+      "description": "Pledged half of his village of Schillingstadt, held as a Palatine fief, to Elector Philipp for a 1,000-gulden loan repayable within six years."
+    },
+    {
+      "person": "Georg von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "schillingstadt"
+      ],
+      "estateType": "sold",
+      "propertyType": "settlement",
+      "tenure": "allodial",
+      "description": "Pledged half of his village of Schillingstadt, held as allodial property, to Elector Philipp for a 1,000-gulden loan repayable within six years."
     },
     {
       "person": "Arnold von Rosenberg",
@@ -50,6 +66,7 @@
       "content": "sealed Georg von Rosenberg’s pledge of Schillingstadt."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "schillingstadt"

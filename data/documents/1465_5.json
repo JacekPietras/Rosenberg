@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1465",
   "label": [
     "to review",
@@ -16,6 +15,7 @@
       "english": "Herr Ruprecht, Count of Solms, sacristan; Rabe von Liebenstein; Dam von Praunheim; Hans Mönch von Rosenberg; Johan Specht; canons of Mainz, 250 gulden at Lahnstein, 1465.\nTheoderich."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans Mönch von Rosenberg"

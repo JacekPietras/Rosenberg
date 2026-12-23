@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1585",
   "label": "Uissigheim",
   "entries": [
@@ -17,6 +16,7 @@
       "content": "made an agreement with Stefan Rüdt von Bödigheim to settle disputes over livestock passage, grazing, hunting and the new-clearing tithe at Sindolsheim."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht Christoph von Rosenberg"

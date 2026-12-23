@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1425-02-14",
   "label": "Uissigheim",
   "entries": [
@@ -27,10 +26,82 @@
       "personTitle": [
         "zu Bartenstein"
       ],
+      "type": "estate",
+      "placeIds": [
+        "rosenberg"
+      ],
+      "estateType": "sold",
+      "propertyType": "castle",
+      "tenure": "unknown",
+      "description": "Sold his share of Rosenberg Castle to Kunz von Rosenberg the Elder of Reichelsburg for 4,000 gulden."
+    },
+    {
+      "person": "Kunz von Rosenberg",
+      "personTitle": [
+        "zu Bartenstein"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "rosenberg-town"
+      ],
+      "estateType": "sold",
+      "propertyType": "settlement",
+      "tenure": "unknown",
+      "description": "Sold his share of Rosenberg town to Kunz von Rosenberg the Elder of Reichelsburg for 4,000 gulden."
+    },
+    {
+      "person": "Kunz von Rosenberg",
+      "personTitle": [
+        "zu Bartenstein"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "boffsheim",
+        "sindolsheim"
+      ],
+      "estateType": "sold",
+      "propertyType": "tithe",
+      "tenure": "unknown",
+      "description": "Sold the tithes at Bofsheim and Sindolsheim to Kunz von Rosenberg the Elder of Reichelsburg as part of the 4,000-gulden sale."
+    },
+    {
+      "person": "Kunz von Rosenberg",
+      "personTitle": [
+        "zu Bartenstein"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "hohenstadt"
+      ],
+      "estateType": "sold",
+      "propertyType": "estate",
+      "tenure": "unknown",
+      "description": "Sold half of the farm at Hohenstadt to Kunz von Rosenberg the Elder of Reichelsburg as part of the 4,000-gulden sale."
+    },
+    {
+      "person": "Kunz von Rosenberg",
+      "personTitle": [
+        "zu Bartenstein"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "hirschlanden"
+      ],
+      "estateType": "sold",
+      "propertyType": "settlement",
+      "tenure": "unknown",
+      "description": "Sold half of the village of Hirschlanden to Kunz von Rosenberg the Elder of Reichelsburg as part of the 4,000-gulden sale."
+    },
+    {
+      "person": "Kunz von Rosenberg",
+      "personTitle": [
+        "zu Bartenstein"
+      ],
       "type": "generic",
-      "content": "sold his share in Rosenberg Castle and town, tithes at Neckarzimmern, Diedesheim, Bofsheim, and Sindolsheim, half the farm at Hohenstadt, and half of Hirschlanden to Kunz von Rosenberg der Ältere zu Reigelsberg for 4,000 gulden."
+      "content": "also sold the wine tithes at Neckarzimmern and Diedesheim to Kunz von Rosenberg the Elder of Reichelsburg as part of the 4,000-gulden sale."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boffsheim"

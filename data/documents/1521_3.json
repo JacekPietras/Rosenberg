@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1521",
   "label": "Uissigheim",
   "entries": [
@@ -10,9 +9,12 @@
       "english": "In 1521 Abbot Erhard purchases from Hans von Rosenberg one third of the great and small tithes at Sindringen for 600 gulden, as well as a farm and a mill there for the same sum."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Hans von Rosenberg"
+      "person": "Hans von Rosenberg",
+      "type": "generic",
+      "content": "sold Abbot Erhard one third of the great and small tithes at Sindringen, together with a farm and mill there, for 1,200 florins."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

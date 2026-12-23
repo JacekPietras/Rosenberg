@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1468",
   "label": [
     "to review",
@@ -37,22 +36,6 @@
   ],
   "facts": [
     {
-      "person": "Kraft von Hohenlohe",
-      "personTitle": [
-        "Graf von Hohenlohe",
-        "Graf zu Ziegenhain"
-      ],
-      "type": "title"
-    },
-    {
-      "person": "Albrecht von Hohenlohe",
-      "personTitle": [
-        "Graf von Hohenlohe",
-        "Graf zu Ziegenhain"
-      ],
-      "type": "title"
-    },
-    {
       "person": "Georg von Rosenberg",
       "type": "generic",
       "content": "gave aid to Kraft von Hohenlohe and Albrecht von Hohenlohe, Counts of Hohenlohe and Ziegenhain, against those von Berlichingen and others."
@@ -88,12 +71,19 @@
       "content": "kept one of two identically worded slips cut apart from each other, of which the Counts of Hohenlohe kept the other."
     }
   ],
+  "need_fact_review": false,
   "mention": [
+    {
+      "person": "Albrecht von Hohenlohe"
+    },
     {
       "place": "berlichingen"
     },
     {
       "place": "hohenlohe"
+    },
+    {
+      "person": "Kraft von Hohenlohe"
     }
   ]
 }

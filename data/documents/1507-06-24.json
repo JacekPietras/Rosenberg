@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1507-06-24",
   "label": "Uissigheim",
   "entries": [
@@ -18,27 +17,13 @@
       ]
     }
   ],
-  "facts": [
-    {
-      "person": "schultheiss_zu_oggersheim",
-      "personTitle": [
-        "Schultheiß zu Oggersheim"
-      ],
-      "type": "spouse",
-      "of": "Margaretha Dentz"
-    },
-    {
-      "person": "schultheiss_zu_oggersheim",
-      "personTitle": [
-        "Schultheiß zu Oggersheim"
-      ],
-      "type": "generic",
-      "content": "bought the freehold farm at Duttweiler with his wife Margaretha Dentz from Philipp, Kurfürst von der Pfalz, for themselves and their heirs."
-    }
-  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "duttweiler"
+    },
+    {
+      "person": "Michael Rosenberg"
     },
     {
       "place": "neustadt-an-der-weinstrasse"

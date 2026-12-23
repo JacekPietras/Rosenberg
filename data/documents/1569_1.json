@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1569",
   "label": [
     "to review",
@@ -16,6 +15,14 @@
       "english": "Claim for the Hohenlohe fiefs by the von Rosenberg lords after the death of Count Ludwig Casimir von Hohenlohe-Neuenstein. Dates: 1569. Extent: 4 documents."
     }
   ],
+  "facts": [
+    {
+      "subject": "the lords von Rosenberg",
+      "type": "generic",
+      "content": "petitioned for their Hohenlohe fiefs after the death of Count Ludwig Casimir of Hohenlohe-Neuenstein."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "hohenlohe"

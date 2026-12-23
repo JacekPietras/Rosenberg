@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1411-02-14",
   "label": "Uissigheim",
   "entries": [
@@ -25,6 +24,7 @@
       "content": "sealed Kunz Rosenkrancz’s settlement with the Marschalken zu Pappenheim, before whom the issuer and sureties bound themselves by oath."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Haubt Marschalk von Pappenheim"

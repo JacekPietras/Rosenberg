@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1439-09-04",
   "label": "Uissigheim",
   "entries": [
@@ -20,42 +19,23 @@
     {
       "person": "Arnold von Rosenberg",
       "type": "generic",
-      "content": "declared feud against Peter von Stedenberg and Hans Schelme to Count Reinhard of Hanau."
+      "content": "declared feud against Peter von Stedenberg and Hans Schelme to Count Reinhard von Hanau."
     },
     {
       "person": "Ulrich von Rosenberg",
       "type": "generic",
-      "content": "declared feud against Peter von Stedenberg and Hans Schelme to Count Reinhard of Hanau."
+      "content": "declared feud against Peter von Stedenberg and Hans Schelme to Count Reinhard von Hanau."
     },
     {
       "person": "Eberhard von Rosenberg",
       "type": "generic",
-      "content": "declared feud against Peter von Stedenberg and Hans Schelme to Count Reinhard of Hanau."
+      "content": "declared feud against Peter von Stedenberg and Hans Schelme to Count Reinhard von Hanau."
     },
     {
       "person": "Georg von Rosenberg",
       "type": "generic",
-      "content": "declared feud against Peter von Stedenberg and Hans Schelme to Count Reinhard of Hanau."
-    },
-    {
-      "person": "Arnold von Rosenberg",
-      "type": "generic",
-      "content": "was in a feud with Peter von Stedenberg and Hans Schelmes."
-    },
-    {
-      "person": "Eberhard von Rosenberg",
-      "type": "generic",
-      "content": "was in a feud with Peter von Stedenberg and Hans Schelmes."
-    },
-    {
-      "person": "Ulrich von Rosenberg",
-      "type": "generic",
-      "content": "was in a feud with Peter von Stedenberg and Hans Schelmes."
-    },
-    {
-      "person": "Georg von Rosenberg",
-      "type": "generic",
-      "content": "was in a feud with Peter von Stedenberg and Hans Schelmes."
+      "content": "declared feud against Peter von Stedenberg and Hans Schelme to Count Reinhard von Hanau."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

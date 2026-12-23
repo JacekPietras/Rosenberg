@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1413-04-27",
   "label": "Uissigheim",
   "entries": [
@@ -33,10 +32,20 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Hans von Rosenberg"
-    },
+      "person": "schultheiss_zu_nurnberg",
+      "personTitle": [
+        "Ritter",
+        "Schenk von Leutershausen",
+        "Schultheiß zu Nürnberg"
+      ],
+      "type": "generic",
+      "content": "Co-sealed Peter Süppel the Younger’s oath of reconciliation (Urfehde) on his release from prison."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "nuremberg"
     }

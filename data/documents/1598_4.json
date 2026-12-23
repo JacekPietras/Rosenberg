@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1598-1599",
   "label": "Uissigheim",
   "research": "The debt file identifies lender Amalie von Sickingen née von Rosenberg zu Crailsheim. 1595-09-12.json names Amalie, widow von Sickingen née Rosenberg, and her sisters Felicitas Rüdt and Anna Susanna von Wollmershausen in a disposition of Bofsheim rights. The same married and birth names, widowhood and family estate support Uissigheim.",
@@ -14,6 +13,14 @@
       "english": "Repayment of the loan of 4,000 gulden called in at Crailsheim by Amalie von Sickingen, née von Rosenberg."
     }
   ],
+  "facts": [
+    {
+      "person": "Amalie von Sickingen",
+      "type": "generic",
+      "content": "called in a 4,000-gulden loan for repayment."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Amalie von Rosenberg",

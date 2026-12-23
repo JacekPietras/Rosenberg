@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1525",
   "label": "Uissigheim",
   "entries": [
@@ -23,6 +22,7 @@
       "content": "wrote to Rothenburg concerning the estate of Michel Ulsamer, which Michel’s brother claimed."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rothenburg"

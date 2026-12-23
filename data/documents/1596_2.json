@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1596",
   "label": "Uissigheim",
   "entries": [
@@ -1103,9 +1102,20 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "sued Archbishop Wolfgang of Mainz with the Abbot of Schöntal Abbey over the tithe at Osterburken."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
+      "person": "Erzbischof Wolfgang",
+      "personTitle": [
+        "Erzbischof zu Mainz"
+      ]
     },
     {
       "place": "mainz"

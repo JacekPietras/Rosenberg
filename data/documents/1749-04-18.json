@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1749-04-18",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "On 18 April 1749, Bishop Friedrich Karl of Bamberg and Würzburg enfeoffs Count Karl Friedrich von Hatzfeldt, both for himself and as representative of the Prince of Hatzfeldt and Count Johann Anton von Hatzfeldt, with: (1) the fiefs that reverted to Würzburg after the extinction of the Lords von Rosenberg: the villages of Neubronn and Oberndorf; Haltenbergstetten Castle and market town, with its right of patronage; half of Münster; Ermershausen; half of Dreischwingen farm; Retzbacher farm; Eulenhof; a quarter of the large and small tithes at Wildentierbach; the villages of Rinderfeld, Wermutshausen, and Streichental; the tithe at Ebertsbronn; half the tithe at Vorbachzimmern, together with a water residence; half the fief of the chaplaincy at Waldmannshofen Castle; two farms at Gülchsheim; an annuity at Niedersteinach; annuities from a farm at Geiselheim; the tithe at Gülchsheim; and estates and annuities at Baldersheim; (2) the Rosenberg allodial estates bought from the Rosenberg heirs in 1640 and granted as fiefs to the Bishopric of Würzburg: estates, annuities, interest payments, rights, and privileges at Haltenbergstetten, Wolkersfelden, Vorbachzimmern, Wermutshausen, Rinderfeld, Dreischwingen, Münster, Unterschüpf, Oberschüpf, Lengenrieden, Sachsenflur, Angeltürn, Uiffingen, and Waldmannshofen; (3) the Hohenlohe fiefs of the Lords von Rosenberg ceded by Hohenlohe and granted as fiefs to the Bishopric of Würzburg: shares in the wine and small tithes at Haltenbergstetten, half the right of collation and the parochial fief at Oberbalbach, and a share at Edelfingen; (4) half of Vorbachzimmern, the Rosenberg house at Aub, and the hamlets of Wieset and Hohenweiler. Sealer: the issuer.\n\nTerm: 18 April 1749\n\nExtent: Original; parchment booklet; one seal."
     }
   ],
+  "facts": [
+    {
+      "subject": "the former fiefs and allodial properties of the Lords von Rosenberg",
+      "type": "generic",
+      "content": "were re-enfeoffed to Count Karl Friedrich von Hatzfeldt and his principals after the Rosenberg family became extinct; they included holdings at Haltenbergstetten, Aub, Waldmannshofen, Gülchsheim, Unterschüpf, Oberschüpf, Sachsenflur, and other named places."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aub"
@@ -49,6 +56,9 @@
     },
     {
       "place": "unterschuepf"
+    },
+    {
+      "place": "vorbachzimmern"
     },
     {
       "place": "waldmannshofen"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1346-11-30",
   "place": "Mainz",
   "label": "Uissigheim",
@@ -18,9 +17,10 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "with the other guardians of Mainz pledged the church’s share of castle and town Rieneck and half of Burg Bartenstein to Hencze, Bertold and Johans von Grumbach."
+      "content": "with the other guardians of Mainz pledged the church’s share of Rieneck Castle and town and half of Partenstein Castle to Hencze, Bertold, and Johans von Grumbach for 1,600 small gulden."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Berthold von Grumbach"
@@ -51,9 +51,6 @@
     },
     {
       "place": "rieneck"
-    },
-    {
-      "place": "schloss-bartenstein"
     }
   ]
 }

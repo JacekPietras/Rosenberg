@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1444-10-14",
   "label": "Uissigheim",
   "entries": [
@@ -16,25 +15,17 @@
       "personTitle": [
         "Ritter"
       ],
-      "type": "generic",
-      "content": "pledged his quarter share of Schloss Schadeck, together with the forest and rent at Amorbach, to Kunz Landschade von Steinach."
-    },
-    {
-      "person": "Konrad von Rosenberg",
-      "personTitle": [
-        "Ritter"
-      ],
-      "type": "generic",
-      "content": "held a third of Schloss Schadeck."
+      "type": "kin",
+      "of": "Kunz Landschad von Steinach",
+      "term": "Vetter"
     },
     {
       "person": "Kunz von Rosenberg",
       "personTitle": [
         "Ritter"
       ],
-      "type": "kin",
-      "of": "Kunz Landschad von Steinach",
-      "term": "Vetter"
+      "type": "generic",
+      "content": "pledged his quarter share of Schloss Schadeck, together with the forest and half of the rent at Amorbach, to his cousin Contz Landschad von Steinach."
     },
     {
       "person": "Konrad von Rosenberg",
@@ -43,12 +34,18 @@
       ],
       "type": "kin",
       "of": "Kunz von Rosenberg",
-      "ofTitle": [
+      "term": "Vetter"
+    },
+    {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
         "Ritter"
       ],
-      "term": "Vetter"
+      "type": "generic",
+      "content": "held a third share of Schloss Schadeck."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Kunz Landschad"

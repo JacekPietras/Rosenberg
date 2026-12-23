@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1498-03-13",
   "label": "Uissigheim",
   "entries": [
@@ -45,6 +44,7 @@
       "content": "received a quittance documenting the transaction."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"

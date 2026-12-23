@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1383-02-25",
   "label": "Uissigheim",
   "transcribed": true,
@@ -42,14 +41,7 @@
       ],
       "type": "generic",
       "content": "was named by Abbot Albrecht of Ellwangen as umpire (gemainer man) for the gathering of testimony in the dispute between Dietrich der Gir (Geyer) and Hämel Streiff over the tithe at Östringen."
-    },
-    {
-      "person": "Konrad von Rosenberg",
-      "personTitle": [
-        "Ritter"
-      ],
-      "type": "generic",
-      "content": "was designated as a Lehnsmann (lehenman) of Abbot Albrecht of Ellwangen."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

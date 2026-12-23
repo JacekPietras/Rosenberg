@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1491-10-01",
   "label": "Uissigheim",
   "entries": [
@@ -20,6 +19,7 @@
       "content": "was party to a dispute with Philipp der Ältere, Herr zu Weinsberg, over a Riethwasen near Gülchsheim, decided by Elector Berthold of Mainz."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Berthold",

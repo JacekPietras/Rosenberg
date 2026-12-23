@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1534",
   "label": "Uissigheim",
   "entries": [
@@ -46,10 +45,11 @@
     {
       "person": "Hans Thomas von Rosenberg",
       "type": "generic",
-      "content": "released Jakob Truchseß von Waldburg from his custody.",
+      "content": "released Jakob Truchsess von Waldburg from his custody.",
       "date": "1534-01"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Jakob Truchsess"

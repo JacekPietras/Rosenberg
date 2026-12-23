@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1389-01-19",
   "place": "Bischofsheim [Tauber]",
   "label": [
@@ -17,12 +16,23 @@
       "english": "Archbishop Adolf of Mainz augments a fief for Engelhard von Rosenberg.\n\nLetter issued to Engelhard von Rosenberg—as Engelhard von Rosenberg’s fief has been augmented by 4 pounds from the Dürn cellarer’s office. [a]\n\n[Archbishop] Adolf [of Mainz] acknowledges the loyal services that his ‘dear faithful’ Engelhard von Rosenberg has rendered and is yet to render to him and his see. Therefore, and by special grace, he augments a fief for Engelhard and his heirs by four pounds in Dürn currency, charged on the archiepiscopal cellarer’s office at Dürn (Duren, Dhurn). The archbishop instructs the cellarer to pay four pounds each year at Martinmas [11 November]. Engelhard and his successors are to render service for the fief with ‘faithful pledges, oaths, and services,’ according to the law and custom governing a man’s fief. Mainz may redeem the fief at any time by paying 40 pounds. Engelhard must then demonstrate and surrender four pounds of allodial property, which is to lie near other Mainz holdings, in order henceforth to hold it as a Mainz man’s fief under the same conditions.\n\n— Dated at Bischofsheim on the Tuesday immediately following Saint Anthony the Confessor’s Day, 1389.\n\nSource note: [a] The German heading was added by another hand."
     }
   ],
+  "facts": [
+    {
+      "person": "Engelhard von Rosenberg",
+      "type": "estate",
+      "estateType": "acquired",
+      "propertyType": "rent",
+      "tenure": "fief",
+      "description": "Received a fief for himself and his heirs yielding four pounds in Dürn currency annually from the archiepiscopal cellar at Dürn, held as a man fief in return for service.",
+      "placeIds": [
+        "wallduern"
+      ]
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bischofsheim"
-    },
-    {
-      "person": "Engelhard von Rosenberg"
     },
     {
       "person": "Erzbischof Adolf",

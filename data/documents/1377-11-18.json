@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1377-11-18",
   "label": "Uissigheim",
   "entries": [
@@ -19,9 +18,10 @@
     {
       "person": "Diether von Helmstatt",
       "type": "generic",
-      "content": "was elected abbot of Odernheim by its monks."
+      "content": "was elected abbot of Odernheim by its monks; whether the Rosenberg designation identifies a member of the target family remains uncertain."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Adolf von Mainz"

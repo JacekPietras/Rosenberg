@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1370-02-20",
   "label": "Uissigheim",
   "entries": [
@@ -13,6 +12,16 @@
       "english": "Wilhelm von Raitenbuch, territorial judge in the County of Hirsperch, issues the Abbot and monastery of Chastel (represented by H. Ott der Nörtweiner, prior there) a court record in which, following the monastery’s suit against Chunrad the provost of Nidernpuchvelt (also called Chunrad der Puchvelder), a property there is awarded to the monastery. The defendant offered an oath to prove his possession, while the plaintiff offered documentary proof by purchase deed and court deed; the purchase deed was then read before the territorial court. The plaintiff’s advocate: H. Hainrich von Strutperch. The defendant’s advocate: Dietrich der Hilprant von Erespach. Order of protection to Pfalzgraf Ruprecht, Stefan der Ältere and all his sons, the Burggraf von Nürnberg, H. Konrad von Rosenberg, Vitztum zu Amberch, Hainrich the Töbrisch, Schultheiss zu dem Newnmarcht, all officials of the named lords, and the respective territorial judge. Territorial court seal.\n\nNotes: reference: Unterbuchfeld B. Neumarkt."
     }
   ],
+  "facts": [
+    {
+      "person": "vitztum_zu_Heidelberg",
+      "personTitle": [
+        "Vizedom zu Amberg"
+      ],
+      "type": "title"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "kastl-oberpfalz"

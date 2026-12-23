@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1507",
   "label": "Uissigheim",
   "entries": [
@@ -17,12 +16,10 @@
   ],
   "facts": [
     {
-      "person": "schultheiss_zu_oggersheim",
-      "personTitle": [
-        "Schultheiß zu Oggersheim"
-      ],
+      "person": "Michael Rosenberg",
       "type": "generic",
-      "content": "paid the Palatinate 80 gulden toward accrued rents."
+      "content": "paid the Palatinate 80 gulden toward 300 gulden of accrued rent"
     }
-  ]
+  ],
+  "need_fact_review": false
 }

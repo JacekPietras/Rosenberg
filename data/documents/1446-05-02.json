@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1446-05-02",
   "label": "Uissigheim",
   "entries": [
@@ -19,29 +18,148 @@
   ],
   "facts": [
     {
-      "person": "Kunz von Rosenberg",
-      "type": "generic",
-      "content": "held a quarter share of the castle, town, and Amt Röttingen, redeemable."
-    },
-    {
-      "person": "Kunz von Rosenberg",
-      "type": "generic",
-      "content": "transferred his quarter share of the castle, town, and Amt Röttingen to Ulrich von Rosenberg."
+      "person": "Conzen von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "burg-brattenstein"
+      ],
+      "estateType": "kept",
+      "propertyType": "castle",
+      "tenure": "other",
+      "description": "Held a quarter share of Röttingen Castle, town, and Amt subject to a right of repurchase."
     },
     {
       "person": "Ulrich von Rosenberg",
-      "type": "generic",
-      "content": "acquired one quarter of the castle, town, and Amt Röttingen from the widow of Heinrich von Sickingen and another quarter from Kunz von Rosenberg, thereby acquiring half; he pledged that half to Anselm von Rosenberg, Ritter."
+      "type": "estate",
+      "placeIds": [
+        "burg-brattenstein"
+      ],
+      "estateType": "acquired",
+      "propertyType": "castle",
+      "tenure": "other",
+      "description": "Obtained a quarter share from the widow of Heinrich von Sickingen and another quarter from Conzen von Rosenberg, bringing his share to one half."
+    },
+    {
+      "person": "Ulrich von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "burg-brattenstein"
+      ],
+      "estateType": "sold",
+      "propertyType": "castle",
+      "tenure": "other",
+      "description": "Pledged his half share of Röttingen to Anselm von Rosenberg."
     },
     {
       "person": "Anselm von Rosenberg",
       "personTitle": [
         "Ritter"
       ],
-      "type": "generic",
-      "content": "pledged the half share of the castle, town, and Amt Röttingen to Peter von Stettenberg and Bernhard von Ehenheim."
+      "type": "estate",
+      "placeIds": [
+        "burg-brattenstein"
+      ],
+      "estateType": "sold",
+      "propertyType": "castle",
+      "tenure": "other",
+      "description": "Pledged the half share of Röttingen to Peter von Stettenberg and Bernhard von Ehenheim for 5,000 gulden, 2,500 gulden each, with the consent of Bishop Gottfried and the cathedral chapter."
+    },
+    {
+      "person": "Conzen von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "roettingen"
+      ],
+      "estateType": "kept",
+      "propertyType": "settlement",
+      "tenure": "other",
+      "description": "Held a quarter share of Röttingen Castle, town, and Amt subject to a right of repurchase."
+    },
+    {
+      "person": "Ulrich von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "roettingen"
+      ],
+      "estateType": "acquired",
+      "propertyType": "settlement",
+      "tenure": "other",
+      "description": "Obtained a quarter share from the widow of Heinrich von Sickingen and another quarter from Conzen von Rosenberg, bringing his share to one half."
+    },
+    {
+      "person": "Ulrich von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "roettingen"
+      ],
+      "estateType": "sold",
+      "propertyType": "settlement",
+      "tenure": "other",
+      "description": "Pledged his half share of Röttingen to Anselm von Rosenberg."
+    },
+    {
+      "person": "Anselm von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "roettingen"
+      ],
+      "estateType": "sold",
+      "propertyType": "settlement",
+      "tenure": "other",
+      "description": "Pledged the half share of Röttingen to Peter von Stettenberg and Bernhard von Ehenheim for 5,000 gulden, 2,500 gulden each, with the consent of Bishop Gottfried and the cathedral chapter."
+    },
+    {
+      "person": "Conzen von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "roettingen"
+      ],
+      "estateType": "kept",
+      "propertyType": "office",
+      "tenure": "other",
+      "description": "Held a quarter share of Röttingen Castle, town, and Amt subject to a right of repurchase."
+    },
+    {
+      "person": "Ulrich von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "roettingen"
+      ],
+      "estateType": "acquired",
+      "propertyType": "office",
+      "tenure": "other",
+      "description": "Obtained a quarter share from the widow of Heinrich von Sickingen and another quarter from Conzen von Rosenberg, bringing his share to one half."
+    },
+    {
+      "person": "Ulrich von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "roettingen"
+      ],
+      "estateType": "sold",
+      "propertyType": "office",
+      "tenure": "other",
+      "description": "Pledged his half share of Röttingen to Anselm von Rosenberg."
+    },
+    {
+      "person": "Anselm von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "roettingen"
+      ],
+      "estateType": "sold",
+      "propertyType": "office",
+      "tenure": "other",
+      "description": "Pledged the half share of Röttingen to Peter von Stettenberg and Bernhard von Ehenheim for 5,000 gulden, 2,500 gulden each, with the consent of Bishop Gottfried and the cathedral chapter."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bernhard von Ehenheim"

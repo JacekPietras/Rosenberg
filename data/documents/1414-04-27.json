@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1414-04-27",
   "label": "Uissigheim",
   "entries": [
@@ -26,14 +25,19 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Hans von Rosenberg",
+      "person": "schultheiss_zu_nurnberg",
       "personTitle": [
         "Ritter",
-        "Schultheiß"
-      ]
-    },
+        "Schultheiß zu Nürnberg"
+      ],
+      "type": "generic",
+      "content": "issued a court letter with the Nürnberg Schöffen recording that Fricz von München and his wife Anna waived their claims to a farm at Poppenwind against the Old Hospital in Nürnberg for an annual payment."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "nuremberg"
     }

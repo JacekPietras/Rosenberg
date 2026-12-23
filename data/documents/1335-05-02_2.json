@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1335-05-02",
   "place": "Junker",
   "label": "Uissigheim",
@@ -18,9 +17,10 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "witnessed and sealed Engelhard von Weinsberg’s promise to Archbishop Baldewin concerning Weinsberg Castle."
+      "content": "witnessed Engelhard von Weinsberg’s promise to Archbishop Baldewin concerning Weinsberg Castle."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Eberhard Rüd"

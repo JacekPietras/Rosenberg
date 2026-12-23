@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1595-09-01",
   "label": "Uissigheim",
   "entries": [
@@ -17,6 +16,7 @@
       "content": "acknowledged receipt of 3,000 florins from Albrecht Christoph von Rosenberg for allodial property sold to him at Rosenberg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht Christoph von Rosenberg"

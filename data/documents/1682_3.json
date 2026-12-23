@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1682",
   "label": [
     "to review",
@@ -19,6 +18,15 @@
       "english": "Bound composite file: extract from an unnamed chronicle concerning the period of Würzburg Bishop Wolfram von Grumbach (1322–1333), before 1800; extract from a contract between Wenzel, Reinhard, and Wiprecht von Wolffskeel concerning livestock driving, 1517; marriage contract between Johann Gurt von Schöneck and Maria von der Leyen, 1578; agreement as in A 1; proposal for distribution of the share in Rottenbauer belonging to the late Hans von Wolffskeel, 1596; settlement between Hans Erhard, Julius Albrecht, and Hans Friedrich von Wolffskeel and the widow Susanna von Wolffskeel, née Truchseß von Baldersheim, concerning Philipp von Wolffskeel’s estate, 1623; agreement as in B 19, p. 15; copy of the inventory of the estate of Albrecht von und zu Liebenstein, 1638, prepared by the notary Johann Christoph Wolffskeel in Heilbronn in 1648; settlement between Hans Erhard, Julius Albrecht, and Maria Magdalena von Wolffskeel, née Schenk von Siemau, and Anna Maria von Wolffskeel concerning support for the latter, 1643; agreement between Julius Albrecht and Philipp Erhard von Wolffskeel and Albrecht Christoph von Lochinger concerning the distribution of funds, with receipts, 1652; Hans Erhard, Julius Albrecht von Wolffskeel, and Albrecht Christoph von Lochinger state why, in an inheritance settlement with the von Rosenberg, they accepted a rather small sum, 1653; petition by Eva Elisabeth Greck von Kochendorf, née Landschad von Steinach, to the Prince-Bishop of Würzburg for the enfeoffment of Anna Juliana von Wolffskeel, née Landschad von Steinach, with one eighth of Üttingen, 1653; correspondence of the von Wolffskeel with the Prince-Bishop of Würzburg concerning Sellenberg and the Älbertshausen rent, 1659; Julius Albrecht von Wolffskeel sells revenues at Üngershausen to the Juliusspital in Würzburg to repay a debt and delivers wine and grain, 1662; Hans Siegmund von Wolffskeel sells to the Juliusspital in Würzburg, to repay a debt, the great crop and grain tithe in the Hattenhausen district and one quarter of Geroldshausen with appurtenances, excluding the district court jurisdiction, church and school patronage rights, and other rights, 1662; lawsuit by Augusta Juliana Auer von Herrnkirchen, née von Wolffskeel, and co-plaintiffs before the Imperial Chamber Court for recovery of her paternal inheritance, 1769–1772; minutes of a meeting held by several lords von Wolffskeel (duties owed by the subjects of Üttingen and Walldorf, receipt of fiefs, etc.), 1673; two sets of minutes of meetings of the Princely Würzburg feudal court (enfeoffment of the von Wolffskeel), 1674; agreement between Philipp Erhard, Johann Christoph der Jüngere, and Alexander Dietrich, all von Wolffskeel, concerning the future preparation of marriage contracts for their wives, 1674; agreement as in B 19, p. 83; interim settlement between Johann Christoph der Ältere and Johann Christoph der Jüngere von Wolffskeel to resolve their differences, 1681; Johann Christoph der Jüngere assumes debts from Hans Siegmund von Wolffskeel (two copies); agreement as in B 19, p. 93."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "reached an inheritance settlement with members of the von Wolffskeel family in 1653; those parties later explained why they accepted a relatively small sum.",
+      "date": "1653"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Liebenstein",

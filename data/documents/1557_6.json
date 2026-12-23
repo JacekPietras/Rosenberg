@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1557",
   "label": [
     "to review",
@@ -19,13 +18,20 @@
       "english": "Record of the Würzburg secret chancery concerning Christoph von Massbach’s request that his wife Eva von Rosenberg be granted lifetime use of his share of the tithe at Gochsheim."
     }
   ],
+  "facts": [
+    {
+      "person": "Christoph von Maßbach",
+      "type": "spouse",
+      "of": "Eva von Rosenberg"
+    },
+    {
+      "person": "Eva von Rosenberg",
+      "type": "generic",
+      "content": "was the subject of her husband Christoph von Maßbach’s request for permission to use his share of the Gochsheim tithe for her lifetime."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
-    {
-      "person": "Christoph von Maßbach"
-    },
-    {
-      "person": "Eva von Rosenberg"
-    },
     {
       "place": "gochsheim-st-michael"
     },

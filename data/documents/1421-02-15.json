@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1421-02-15",
   "label": "Uissigheim",
   "entries": [
@@ -33,17 +32,22 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Reinhard von Uissigheim",
+      "personTitle": [
+        "Vogt zu Geilsheim"
+      ],
+      "type": "generic",
+      "content": "sealed the bequest by Götz Rücker von Geilsheim and his wife Kunne to the Mergentheim hospital."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans von Frankenstein",
       "personTitle": [
         "Komtur"
-      ]
-    },
-    {
-      "person": "Reinhard von Uissigheim",
-      "personTitle": [
-        "Vogt zu Geilsheim"
       ]
     }
   ]

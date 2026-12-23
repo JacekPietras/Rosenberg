@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1533-02-15",
   "label": "Uissigheim",
   "entries": [
@@ -26,6 +25,7 @@
       "content": "sealed on Katharina von Helmstatt’s behalf the record confirming her and Philipp von Liebenstein’s renunciation of her Helmstatt inheritance."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Elisabeth von Ingelheim"

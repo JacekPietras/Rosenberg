@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1372-03-19",
   "label": "Uissigheim",
   "transcribed": true,
@@ -21,9 +20,28 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Eberhard von Uissigheim",
+      "personTitle": [
+        "der Jüngere"
+      ],
+      "type": "parent",
+      "of": "Kunz von Uissigheim"
+    },
+    {
+      "person": "Konrad von Uissigheim",
+      "type": "generic",
+      "content": "at the request of Kunz, son of Eberhard von Uissigheim der Jüngere, Count Eberhard von Wertheim freed the woods near Dörlesberg and associated rent for Bronnbach Abbey from all dues and tenure rights."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bronnbach"
+    },
+    {
+      "place": "dorlesberg"
     },
     {
       "person": "Eberhard von Wertheim",

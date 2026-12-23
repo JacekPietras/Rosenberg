@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1495-1508",
   "label": "Uissigheim",
   "entries": [
@@ -20,16 +19,17 @@
         "zu Boxberg"
       ],
       "type": "generic",
-      "content": "was named as a surety by Philipp Truchseß von Rieneck in an arbitration concerning revenues at Ober- and Unterleinach; the von Erthal parties objected that Georg was powerful and difficult to seize because of his fortified seat at Boxberg.",
+      "content": "was named as a surety by Philipp Truchseß von Rieneck in an arbitration over revenues at Ober- and Unterleinach; the von Erthal parties objected that his fortified seat at Boxberg made him difficult to seize",
       "date": "1493"
     },
     {
       "person": "Arnold von Rosenberg",
       "type": "generic",
-      "content": "was under the ban when named as a surety by Philipp Truchseß von Rieneck in an arbitration concerning revenues at Ober- and Unterleinach.",
+      "content": "was under the ban when Philipp Truchseß von Rieneck named him as a surety in an arbitration over revenues at Ober- and Unterleinach",
       "date": "1493"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"

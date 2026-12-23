@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1517-06-04",
   "label": "Uissigheim",
   "entries": [
@@ -16,13 +15,27 @@
       "english": "Sale of the bailiwick and lower jurisdiction of Üttingshof to Grand Master Dietrich von Cleen by Hans Thomas von Rosenberg zu Boxberg, Ritter, 1517 [4 June; abstract]"
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Hans Thomas von Rosenberg",
       "personTitle": [
-        "Ritter",
-        "zu Boxberg"
-      ]
+        "zu Boxberg",
+        "Ritter"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "uettingshof"
+      ],
+      "estateType": "sold",
+      "propertyType": "jurisdiction",
+      "tenure": "unknown",
+      "description": "Sold the bailiwick and lower court jurisdiction at Üttingshof to Grand Master Dietrich von Cleen."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "uettingshof"
     }
   ]
 }

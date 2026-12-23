@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1571",
   "label": [
     "to review",
@@ -16,9 +15,20 @@
       "english": "Fief of the von Rosenberg lords, disputes over tithes, and boundary-marking of the castle district at Vorbachzimmern. Dates: 1571–1575. Extent: 5 documents."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "was involved in fief matters, tithe disputes, and boundary marking in the Vorbachzimmern castle district during 1571–1575."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"
+    },
+    {
+      "place": "vorbachzimmern"
     }
   ]
 }

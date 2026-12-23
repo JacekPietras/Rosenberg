@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1401-04-24",
   "place": "Eltville",
   "label": [
@@ -17,15 +16,20 @@
       "english": "Archbishop Johan of Mainz arranges repayment of his debt to Johan Hofwart, a Mainz cathedral canon.\n\nArchbishop Johan of Mainz owes 2,500 Rhenish gulden to Johan Hofwart (Hoffwarten), canon of Mainz and provost of Eichstätt (Einstete, Eynstete), and to the children and heirs of his late brother, Ritter Eberhard Hofwart. They had lent him the money in cash.\n\nWith the consent of his ‘dear devoted ones,’ Dean Eberhard and the Mainz cathedral chapter, the archbishop hereby pledges to them half of the Mainz castle of Krautheim (Crutheim), with all its lordships and revenues, except for what he and the see have pledged to the lords of the hospital. The pledgees may use and enjoy the revenues of this half of the castle until the 2,500 gulden are repaid.\n\nIn the year when the archbishop and his see intend to repay the creditors the 2,500 gulden, they must notify them orally and in writing a quarter of a year before Saint Peter’s Day [29 June]. Payment is then to be made, at the creditors’ choice, in Buchen, Möckmühl (Megmolen), or Neuenstadt (Nuwenstad), which belongs to the lords of Weinsberg, during the period from 14 days before Saint Peter’s Day to 14 days after it. Once payment is made, the half castle reverts to the archbishop and his see. If the creditors wish to recover their money, the same notice periods and payment places apply.\n\nAs security, the archbishop provides guarantors, whom the creditors may summon to fulfill the lodging obligation if payment is not made. They are [a] Arnold von Rosenberg the Elder, citizen of Adelsheim; Ulrich von Rosenberg the Elder; Heinrich Rüdt (Rudde); Eberhard Rüd von Kollenberg; Gotze von Aschhausen (Aschuse); Herolt von Aschhausen; Sifrid von Hoßheim (Hoßh); Bernger von Adelsheim (Alctzh) the Younger; Rabe (Rafe) von Neuenstein (Nuwenstein); Hans von Neuenstein (Nuwenstein); and Eberhard von Gemmingen (Gemyngen) the Younger.\n\nWhen summoned orally or in writing, each guarantor must within 14 days send a horse and a servant to one of the three named towns, to a public inn assigned to them, and remain there continuously under the lodging obligation until the outstanding money is paid. Servants who become unavailable and horses unfit for service must, after notice, be replaced within eight days by servants and horses of at least equal quality.\n\nIf a guarantor dies or leaves the country before the debt is paid, the archbishop must make up the deficiency within four weeks after being urged to do so. Otherwise, the other guarantors must remain under the lodging obligation.\n\nThe archbishop promises his guarantors to release them amicably from their obligation and hold them harmless.\n\nAny claims the archbishop had against the creditors up to this day are hereby settled.\n\nThe creditors are to swear, like other officials, to protect and defend the property.\n\nThe pledged half of the castle remains an open castle for the archbishop and his see. The people of Mainz may enter and leave it to defend themselves against any opponent.\n\nIf the archbishop, with the cathedral chapter’s consent, wishes to levy a general tax or due, the creditors must permit it and not oppose it.\n\nIf repairs to the castle are needed, the pledgees must coordinate with the current burgrave of Miltenberg.\n\nThe creditors also assume payment of the tower guards, gatekeepers, and watchmen.\n\nDean Eberhard, etc., announces the chapter’s seal. The guarantors acknowledge their duties and promise to be good guarantors. They all announce that they will attach their seals beside those of the archbishop and cathedral chapter.\n\n— Dated at Eltville, on the very Sunday when ‘Jubilate’ is sung ... 1341.\n\nFootnote: [a] The guarantors’ names appear at the end of the letter."
     }
   ],
-  "mention": [
-    {
-      "place": "adelsheim"
-    },
+  "facts": [
     {
       "person": "Arnold von Rosenberg",
       "personTitle": [
         "der Ältere"
-      ]
+      ],
+      "type": "generic",
+      "content": "was named among Archbishop Johan of Mainz’s sureties for the archbishop’s debt to Domherr Johan Hofwart and the heirs of his late brother Eberhard."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "adelsheim"
     },
     {
       "person": "Bernger von Adelsheim",

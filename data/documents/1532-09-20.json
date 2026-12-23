@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1532-09-20",
   "label": "Uissigheim",
   "entries": [
@@ -30,43 +29,27 @@
   ],
   "facts": [
     {
+      "person": "Hans von Rosenberg",
+      "type": "generic",
+      "content": "was reported by Abbot Marcus of Bronnbach to have demanded a tax from the people of Büringhausen; the guardians of Michael, Count of Wertheim, asked him to waive it."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "bronnbach"
+    },
+    {
       "person": "Marcus",
       "personTitle": [
         "Abt zu Bronnbach"
-      ],
-      "type": "title"
-    },
-    {
-      "person": "Hans von Rosenberg",
-      "type": "generic",
-      "content": "was reported by Abbot Marcus of Bronnbach to have demanded a Schatzung from the people of Büringhausen."
-    },
-    {
-      "person": "Hans von Rosenberg",
-      "type": "generic",
-      "content": "was asked by the guardians of Michael von Wertheim to waive the Schatzung of the people of Büringhausen."
-    },
-    {
-      "subject": "Büringhausen",
-      "type": "generic",
-      "content": "was a village belonging to the Kloster Bronnbach."
-    },
-    {
-      "subject": "Kloster Bronnbach",
-      "type": "generic",
-      "content": "stood with its goods under the protection of the guardians of Michael von Wertheim and of the County of Wertheim."
+      ]
     },
     {
       "person": "Michael von Wertheim",
       "personTitle": [
-        "Graf zu Wertheim"
-      ],
-      "type": "title"
-    }
-  ],
-  "mention": [
-    {
-      "place": "bronnbach"
+        "Graf von Wertheim"
+      ]
     },
     {
       "place": "wertheim"

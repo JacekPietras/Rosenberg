@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1450-06-22",
   "label": [
     "to review",
@@ -35,6 +34,17 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Ulrich von Rosenberg",
+      "personTitle": [
+        "Marschall"
+      ],
+      "type": "generic",
+      "content": "confirmed the settlement between Duke Albrecht of Austria and the city of Rottweil concerning the Hohenberg feud"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Gotfried",
@@ -44,9 +54,6 @@
     },
     {
       "person": "Peter von Talheim"
-    },
-    {
-      "person": "Ulrich von Rosenberg"
     }
   ]
 }

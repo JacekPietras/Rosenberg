@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1535-01-29",
   "label": "Uissigheim",
   "entries": [
@@ -40,6 +39,7 @@
       "content": "mediated the dispute between the Teutonic Order and Stephan von Adelsheim and Franz Rüdt von Bödigheim concerning rights at Wachbach."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"
@@ -61,6 +61,9 @@
     },
     {
       "person": "Stephan von Adelsheim"
+    },
+    {
+      "place": "wachbach"
     },
     {
       "person": "Walter von Cronberg"

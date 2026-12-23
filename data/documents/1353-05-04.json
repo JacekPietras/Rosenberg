@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1353-05-04",
   "place": "Würzburg",
   "label": "Uissigheim",
@@ -15,68 +14,7 @@
   ],
   "facts": [
     {
-      "person": "Albrecht",
-      "personTitle": [
-        "Bischof zu Würzburg"
-      ],
-      "type": "generic",
-      "content": "issued the union statute with the cathedral chapter for the protection of the church's privileges, and promised to defend the canons and clergy adhering to it."
-    },
-    {
-      "person": "Heinrich von Hohenlohe",
-      "personTitle": [
-        "Propst"
-      ],
-      "type": "generic",
-      "content": "joined the bishop and chapter in the union statute for the protection of the church's privileges."
-    },
-    {
-      "person": "Heinrich von Hohenlohe",
-      "type": "sibling",
-      "of": "Albrecht"
-    },
-    {
-      "person": "Heinrich von Reinstein",
-      "personTitle": [
-        "Dekan des Domkapitels"
-      ],
-      "type": "generic",
-      "content": "joined the bishop and chapter in the union statute and was one of the six commissaries."
-    },
-    {
-      "person": "Hans Schenk von Erbach",
-      "personTitle": [
-        "Archidiakon"
-      ],
-      "type": "generic",
-      "content": "was named one of the six commissaries with full power to supplement and declare the statute of union of the Würzburg cathedral chapter."
-    },
-    {
       "person": "Hans von Rosenberg",
-      "personTitle": [
-        "Domherr"
-      ],
-      "type": "generic",
-      "content": "was named one of the six commissaries with full power to supplement and declare the statute of union of the Würzburg cathedral chapter."
-    },
-    {
-      "person": "Engelhard von Bebenburg",
-      "personTitle": [
-        "Domherr"
-      ],
-      "type": "generic",
-      "content": "was named one of the six commissaries with full power to supplement and declare the statute of union of the Würzburg cathedral chapter."
-    },
-    {
-      "person": "Ernst von Ristenhusen",
-      "personTitle": [
-        "Domherr"
-      ],
-      "type": "generic",
-      "content": "was named one of the six commissaries with full power to supplement and declare the statute of union of the Würzburg cathedral chapter."
-    },
-    {
-      "person": "Friedrich von Kastel",
       "personTitle": [
         "Domherr"
       ],
@@ -84,9 +22,19 @@
       "content": "was named one of the six commissaries with full power to supplement and declare the statute of union of the Würzburg cathedral chapter."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "arnstein-maria-sondheim"
+    },
+    {
+      "person": "Engelhard von Bebenburg"
+    },
+    {
+      "person": "Hans Schenk von Erbach"
+    },
+    {
+      "person": "Heinrich von Hohenlohe"
     },
     {
       "place": "wurzburg"

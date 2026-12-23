@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1349-09-15",
   "place": "Amorbach",
   "label": "Uissigheim",
@@ -18,9 +17,10 @@
     {
       "person": "Eberhard von Rosenberg",
       "type": "generic",
-      "content": "permitted the Archbishopric of Mainz to redeem Nagelsberg Castle."
+      "content": "permitted the Archbishopric of Mainz to redeem Nagelsberg Castle for 400 pounds Heller."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "mainz"

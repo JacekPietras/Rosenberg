@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1519-02-23",
   "label": "Uissigheim",
   "entries": [
@@ -21,24 +20,41 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Hans Ulrich von Rosenberg",
       "personTitle": [
         "zu Boxberg"
-      ]
+      ],
+      "type": "estate",
+      "placeIds": [
+        "schillingstadt"
+      ],
+      "estateType": "sold",
+      "propertyType": "settlement",
+      "tenure": "unknown",
+      "description": "Sold his half of the village to his brothers-in-law Wolf and Lienhard von Dürn for 800 gulden, subject to redemption."
     },
     {
-      "person": "Leonhard von Dürn",
-      "personTitle": [
-        "Amtmann zu Wildenberg"
-      ]
+      "person": "Hans Ulrich von Rosenberg",
+      "type": "kin",
+      "of": "Wolfgang von Dürn",
+      "term": "Schwager"
     },
+    {
+      "person": "Hans Ulrich von Rosenberg",
+      "type": "kin",
+      "of": "Leonhard von Dürn",
+      "ofTitle": [
+        "Amtmann zu Wildenberg"
+      ],
+      "term": "Schwager"
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "schillingstadt"
-    },
-    {
-      "person": "Wolfgang von Dürn"
     }
   ]
 }

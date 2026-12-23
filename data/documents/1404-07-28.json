@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1404-07-28",
   "label": "Uissigheim",
   "entries": [
@@ -33,5 +32,6 @@
       "type": "generic",
       "content": "sold their property in Großgartach to Odenheim Abbey jointly with her husband Eberhard von Menzingen, Ritter."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

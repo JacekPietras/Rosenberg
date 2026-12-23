@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1378-04-17",
   "label": "Uissigheim",
   "entries": [
@@ -24,9 +23,10 @@
         "Vizedom zu Amberg"
       ],
       "type": "generic",
-      "content": "granted Jobs Tezzel pardon, in Duke Ruprecht’s name, for capturing Haymeran [?] the Alhart and taking him to Lauf."
+      "content": "granted Jobs Tezzel pardon, in Duke Ruprecht’s name, for capturing Haymeran the Alhart and taking him to Lauf."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "nuremberg"

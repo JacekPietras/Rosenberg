@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1559-1564",
   "label": [
     "to review",
@@ -16,12 +15,17 @@
       "english": "6. fols. 149–217, lawsuit before the Imperial Chamber Court between Dr Amandus Wolf zu Speyer as plaintiff and Zaisolph von Rosenberg over unpaid remuneration, 1559–1564"
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "was involved in a lawsuit concerning unpaid salary."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Wolfgang zu Speyer"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1380",
   "label": "Uissigheim",
   "research": "The archival regest names Katharina, widow of Conz von Uissigheim, and their son Arnold in a settlement with Gerlach von Hohenlohe. The Uissigheim name and the 1375-05-18.json Eberhard and Gutend of Uissigheim are leads, but do not establish that this Conz and Arnold belong to the Rosenberg-related line. Searches of project variants and the archive citation did not establish the necessary identity; the digitized original and seals remain potential evidence.",
@@ -30,18 +29,28 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Kunz von Uissigheim",
+      "personDeceased": true,
+      "type": "spouse",
+      "of": "Katharina von Uissigheim"
+    },
+    {
+      "person": "Katharina von Uissigheim",
+      "type": "parent",
+      "of": "Arnold von Uissigheim"
+    },
+    {
+      "person": "Katharina von Uissigheim",
+      "type": "generic",
+      "content": "with her son Arnold acknowledged that other letters found in their possession, apart from the one for 136 florins, should not harm Gerlach von Hohenlohe; both sealed the acknowledgement."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
-      "person": "Arnold von Uissigheim"
-    },
-    {
       "person": "Gerlach von Hohenlohe"
-    },
-    {
-      "person": "Katharina von Uissigheim"
-    },
-    {
-      "person": "Kunz von Uissigheim"
     }
   ]
 }

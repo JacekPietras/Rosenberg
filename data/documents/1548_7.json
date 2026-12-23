@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1548",
   "label": [
     "to review",
@@ -16,10 +15,15 @@
       "english": "marriage contracts from 1538 and 1548, including that of Otto Schenk von Schweinsberg and Barbara von Uissigheim"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Barbara von Uissigheim"
-    },
+      "person": "Otto Schenk von Schweinsberg",
+      "type": "spouse",
+      "of": "Barbara von Uissigheim"
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Otto Schenk"
     }

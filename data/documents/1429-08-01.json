@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1429-08-01",
   "label": "Uissigheim",
   "entries": [
@@ -49,6 +48,7 @@
       "content": "sold to Eberhard von Hardheim all rents and interest she held in Königheim, Eiersheim, Rinderfeld, and Schweinberg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "burg-schweinberg"

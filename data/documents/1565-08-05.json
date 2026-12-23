@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1565-08-05",
   "label": "Uissigheim",
   "entries": [
@@ -13,13 +12,18 @@
       "english": "Konrad von Rosenberg zu Waldmannshofen sends Hans Jörg von Schönborn, Komtur of the Order of St John at Rothenburg, a hunting dog that he had previously given him and that had returned to him."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Konrad von Rosenberg",
       "personTitle": [
         "zu Waldmannshofen"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "sent Hans Jörg von Schönborn, a Johanniter commander at Rothenburg, a hunting dog that had previously been given to him and returned."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "rothenburg"
     }

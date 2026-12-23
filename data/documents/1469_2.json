@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1469",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Confirmation charter by Bishop Rudolf of Würzburg concerning the perpetual Mass founded by Wilhelm von Dottenheim, Michel, Georg, and Arnold von Rosenberg, and Andreas Blümlein in the chapel at Sachsenflur, a filial church belonging to the parish of Schüpf.\n\nTerm: 1469.\n\nExtent: one charter."
     }
   ],
+  "facts": [
+    {
+      "subject": "Wilhelm von Tottenheim and Michel, Georg, and Arnold von Rosenberg",
+      "type": "generic",
+      "content": "Founded an perpetual Mass at the chapel in Sachsenflur, a dependency of the Schüpf parish; Bishop Gottfried Schenk of Limpurg confirmed the foundation."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Arnold von Rosenberg"
@@ -22,6 +29,12 @@
     },
     {
       "person": "Georg von Rosenberg"
+    },
+    {
+      "person": "Gotfried Schenk of Limpurg",
+      "personTitle": [
+        "Bischof"
+      ]
     },
     {
       "person": "Michael von Rosenberg"

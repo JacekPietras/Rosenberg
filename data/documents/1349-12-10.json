@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1349-12-10",
   "place": "Bingen",
   "label": "Uissigheim",
@@ -15,9 +14,10 @@
     {
       "person": "Eberhard von Rosenberg",
       "type": "generic",
-      "content": "was assigned Burg Schadeck and revenue at Amorbach by Kuno von Falkenstein; if deprived of them, he was to hold a fifth share of Lahnstein and Miltenberg as security for the church’s debt to him."
+      "content": "was assigned Burg Schadeck and revenues at Amorbach by Kuno von Falkenstein; if deprived of them, he was to hold a fifth share of Lahnstein and Miltenberg as security for the church’s debt to him."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aschaffenburg"

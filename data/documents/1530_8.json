@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1530",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "“Copies of bonds, feud oaths, and reconciliations against the Swabian League, etc.” Place of publication: Augsburg; year of publication: [c. 1530]; publisher: [Otmar] (printed).\n\nDate range: circa 1530\n\nContains: Bonds by Götz von Berlichingen, Pangratz von Aufsess, Wilhelm von Völlberg, Konrad von Rosenberg, Melchior von Sparneck, Herr, Hans von Sparnck, Franz Rüd, Wolf Heinrich von Aufsess with Hans Georg von Aufsess, Fritz Hofmann, Symon Lzinis, Rüdiger Stützel von Mergentheim, Christof von Sparneck, Götz von Sparneck, and Sebastian von Sparneck.\n\nExtent: 1 volume, 1 cm (printed)."
     }
   ],
+  "facts": [
+    {
+      "person": "Konrad von Rosenberg",
+      "type": "generic",
+      "content": "was named in a printed collection of reconciliations with the Swabian League; his identity within the Rosenberg families is uncertain."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Franz Rüd"
@@ -18,7 +25,7 @@
       "person": "Götz von Berlichingen"
     },
     {
-      "person": "Konrad von Rosenberg"
+      "place": "rosenberg-town"
     }
   ]
 }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1626-01-05",
   "label": "Uissigheim",
   "entries": [
@@ -13,6 +12,14 @@
       "english": "Counter-reversal by Albrecht Christoph von Rosenberg, for himself and his brother Georg Sigmund, concerning one half of the large and small tithe of the town and the entire territory of Aub, with all appurtenances."
     }
   ],
+  "facts": [
+    {
+      "subject": "Albrecht Christoph and Georg Siegmund von Rosenberg",
+      "type": "generic",
+      "content": "acknowledged their joint fief of half the great and small tithes of Aub and its whole district."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht Christoph von Rosenberg"

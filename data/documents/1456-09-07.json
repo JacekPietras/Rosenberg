@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1456-09-07",
   "label": "Uissigheim",
   "entries": [
@@ -20,9 +19,10 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "had previously held the half share of Röttingen Castle, town, and district which Bishop Johann of Würzburg pledged to Sigmund von Schwarzenberg for 2,000 Rhenish guilders, redeemable within five years."
+      "content": "had previously held the half share of Röttingen Castle, town, and district which Bishop Johann of Würzburg pledged to Sigmund von Schwarzenberg for 2,000 Rhenish gulden, redeemable within five years"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Hans",

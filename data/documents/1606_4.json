@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1606",
   "label": "Uissigheim",
   "research": "The archive abstract names Georg Sigmund von Rosenberg zu Haltenbergstetten in 1606 Weikersheim correspondence. Neumaier identifies the same distinctive name and seat within the Uissigheim Rosenberg house (https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/24829/file/BLB_Neumaier_Odenwald_Reichsritterschaft.PDF#page=34); the boundary instructions are part of the correspondence file.",
@@ -11,13 +10,18 @@
       "english": "Correspondence of the councilor and steward at Weikersheim with Georg Siegmund von Rosenberg zu Haltenbergstetten. Includes instructions for negotiations with Rothenburg ob der Tauber concerning the disputed boundaries of Münster and Lichtel.\n\nDate: 1606\n\nExtent: 7 documents."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Georg Siegmund von Rosenberg",
       "personTitle": [
-        "zu Haltenbergstetten"
-      ]
-    },
+        "zu Niederstetten"
+      ],
+      "type": "generic",
+      "content": "was involved in correspondence and instructed negotiations with Rothenburg over the disputed districts of Münster and Lichtel."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "rothenburg"
     }

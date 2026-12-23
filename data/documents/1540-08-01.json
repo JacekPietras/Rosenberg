@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1540-08-01",
   "label": "Uissigheim",
   "entries": [
@@ -31,10 +30,17 @@
     },
     {
       "person": "Anna von Rosenberg",
-      "type": "generic",
-      "content": "bought an annual rent from the wine tithe at Schweigern with her husband Wolf von Stetten from Elector Ludwig V of the Palatinate."
+      "type": "estate",
+      "placeIds": [
+        "schweigern"
+      ],
+      "estateType": "acquired",
+      "propertyType": "rent",
+      "tenure": "unknown",
+      "description": "With her husband Wolf von Stetten, acquired an annual rent of 35 gulden from half the wine tithe at Schweigern from Elector Ludwig V for 700 gulden."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "schweigern"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1603",
   "label": "Uissigheim",
   "entries": [
@@ -10,9 +9,12 @@
       "english": "Private correspondence of Albrecht Christoph von Rosenberg, mainly with Franconian nobles.\n\nDate range: 1603–1631\n\nExtent: 1 folder"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "conducted private correspondence, mainly with Franconian nobles."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

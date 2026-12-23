@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1595-12-21",
   "label": "Uissigheim",
   "research": "The Bamberg archival abstract names Georg Sigmund von Rosenberg zu Haltenbergstetten among sureties seeking adjudication of a 1588 loan to Konrad von Grumbach; 1586-08-08.json records the same holder’s Haltenbergstetten enfeoffment. The castle and specific personal name establish the Uissigheim Rosenberg family. The catalog dates the instrument 21 December 1595 (11 December 1595), with the original dating Thursday, 11 December. These are the Gregorian and Julian dates for the same day.",
@@ -14,15 +13,21 @@
       "english": "Notarial instrument concerning a requisition addressed to E. von Weitershausen. The notary Jakob Bausbach, citizen of Schweinfurt, authenticates the requisition of November 20, 1595 (U 270a), after being summoned by the instrument’s issuers to Bromberg Castle to deliver it to Eberhardt von Weittershausen genannt Riechwein, who lived there. He did not receive the notary; instead, he had the requisition collected by a nursemaid named Anna from Heilbronn and sent word that he would answer in two months. The inserted requisition (U 270a) was issued by Caspar vom Stein zu Nordtheim, Konrad Voit von Rieneck zu Laudenbach, Georg Siegmund von Rosenberg zu Haltenbergstetten, Hans Adam von Fronhouen zu Herrenberchtheim and Georg Friedrich von Thüngen zu Bucholdt, also for his brother Hans Bernhard, and their associates. They demanded that Eberhard von Weittershausen name three princes under the Imperial Chamber Court rules, from whom they would select a judge to decide whether they remained liable as guarantors for the 12,000 florins he had lent Konrad von Grumbach in 1588. They said he had recently demanded payment despite evidence that he had accepted the Bibergau estate bought from Konrad in satisfaction of the debt, completed the sale in August 1592 and renounced all warranty. Witnesses to authentication: Hans Zenkker der Jüngere zu Haltenbergstetten and Michel Bomgcken zu Eßklingen."
     }
   ],
-  "mention": [
-    {
-      "person": "Georg Friedrich von Thüngen"
-    },
+  "facts": [
     {
       "person": "Georg Siegmund von Rosenberg",
       "personTitle": [
         "zu Haltenbergstetten"
-      ]
+      ],
+      "type": "generic",
+      "content": "was one of the guarantors who asked Eberhard von Weitershausen to name three princes for selection of a judge to decide whether they remained liable for the 12,000-florin loan he made to Konrad von Grumbach. They asserted that the Bibergau estate had been accepted in payment and the sale completed.",
+      "date": "1595-11-20"
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "person": "Georg Friedrich von Thüngen"
     },
     {
       "place": "heilbronn"

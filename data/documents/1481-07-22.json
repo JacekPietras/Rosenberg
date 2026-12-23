@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1481-07-22",
   "label": "Uissigheim",
   "entries": [
@@ -34,6 +33,7 @@
       "content": "reached the compensation agreement with Stefan von Bibra in 1481, although the copybook gives the year as 1491."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

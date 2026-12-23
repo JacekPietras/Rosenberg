@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1564",
   "label": [
     "to review",
@@ -19,13 +18,18 @@
       "english": "Records of the Würzburg chancery concerning Knight Albrecht von Rosenberg's petition to Duke Johann Friedrich the Middle of Saxony for intercession with the Bishop of Würzburg for personal protection."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Albrecht von Rosenberg",
       "personTitle": [
         "Ritter"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "asked Duke Johann Friedrich the Middle of Saxony to intercede with the Bishop of Würzburg for personal protection."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "wurzburg"
     }

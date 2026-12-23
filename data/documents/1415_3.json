@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1415",
   "label": "Uissigheim",
   "research": "The abstract identifies Kunz von Rosenberg zu Bocksberg and the 1415 Limpurg sale of half of Haldenbergstetten. 1794_2.json independently describes the same purchaser, Boxberg seat, year, seller and castle transaction. The 1415-04-28.json charter names Kunz the younger at Boxberg and his wife Else, documenting the Boxberg family in the same year; the specific identity and transaction support Uissigheim.",
@@ -11,13 +10,25 @@
       "english": "An old letter of acknowledgment found in the Limpurg archive, issued by Kunz von Rosenberg zu Bocksberg concerning the half-town and castle of Haldenbergstetten sold to him by Limpurg in 1415.\n\nTerm: 1794."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Kunz von Rosenberg",
       "personTitle": [
         "zu Boxberg"
+      ],
+      "type": "estate",
+      "estateType": "acquired",
+      "propertyType": "estate",
+      "tenure": "unknown",
+      "description": "A 1794 archival description records an old feudal acknowledgment concerning the half town and castle of Haltenbergstetten, which Limpurg had sold to him in 1415.",
+      "placeIds": [
+        "niederstetten",
+        "niederstetten-schloss"
       ]
-    },
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "limpurg"
     },

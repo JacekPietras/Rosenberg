@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1501",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Kraft and Hans von Hohenlohe sell the five villages to Asmus and Zaisolph von Rosenberg (later copy).\n\nDate range: 1501.\n\nExtent: 1 document."
     }
   ],
+  "facts": [
+    {
+      "subject": "Asmus and Zeisolf von Rosenberg",
+      "type": "generic",
+      "content": "Bought five villages from Kraft and Johann von Hohenlohe, according to a later copy."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Erasmus von Rosenberg"

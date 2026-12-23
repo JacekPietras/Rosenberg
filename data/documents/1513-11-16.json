@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1513-11-16",
   "label": "Uissigheim",
   "entries": [
@@ -15,6 +14,12 @@
       "person": "Siegfried von Rosenberg",
       "type": "generic",
       "content": "sealed Getzen Hen’s Urfehde."
+    },
+    {
+      "person": "Siegfried von Rosenberg",
+      "type": "generic",
+      "content": "sealed Getzen Hen’s Urfehde."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

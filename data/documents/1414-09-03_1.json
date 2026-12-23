@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1414-09-03",
   "label": "Uissigheim",
   "entries": [
@@ -22,6 +21,7 @@
       ]
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "nuremberg"

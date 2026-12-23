@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1700",
   "label": "Uissigheim",
   "research": "The archive volume explicitly concerns the Odenwald knight-canton status and tax disputes of the lords von Rosenberg and their Hatzfeldt successors. Neumaier documents the Hatzfeld acquisition of the former Rosenberg estates and resulting disputes about payment to the Odenwald canton (https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/13009/file/BLB_Neumaier_Bauland.pdf#page=95). This specific estate succession and tax question identify the Uissigheim Rosenberg family despite the later date of the volume.",
@@ -11,6 +10,14 @@
       "english": "Classification of the lords of Rosenberg or the counts of Hatzfeldt as members of the Imperial Knighthood, especially membership in the Odenwald Knight Canton, and disputes with the knighthood over knightly taxes.\n\nDate range: 1700–1710\n\nExtent: one volume."
     }
   ],
+  "facts": [
+    {
+      "subject": "the lords von Rosenberg",
+      "type": "generic",
+      "content": "were represented in the Imperial Knighthood and were involved in disputes over assessments by the Odenwald knight canton."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1414-07-12",
   "label": "Uissigheim",
   "entries": [
@@ -105,5 +104,6 @@
       "type": "generic",
       "content": "confirmed Anna Quetrer’s transfer of her house at the Weinmarkt to Albrecht and Elisabeth Lilgenpaum."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

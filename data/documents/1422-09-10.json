@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1422-09-10",
   "place": "Nürnberg",
   "label": [
@@ -17,12 +16,17 @@
       "english": "Likewise, following a complaint by Duke Heinrich of Bavaria against Thomas von Rosenberg, as well as Erhart and Wilhelm Dottenheim."
     }
   ],
+  "facts": [
+    {
+      "person": "Thomas von Rosenberg",
+      "type": "generic",
+      "content": "Was the subject of Duke Heinrich of Bavaria’s complaint referenced in a later imperial outlawry declaration."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "nuremberg"
-    },
-    {
-      "person": "Thomas von Rosenberg"
     },
     {
       "person": "Wilhelm Dottenheim"

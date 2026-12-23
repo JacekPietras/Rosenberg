@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1525-1529",
   "label": "Uissigheim",
   "entries": [
@@ -13,15 +12,20 @@
       "english": "Volume 11: disputes between the city of Rothenburg and Zaisolph von Rosenberg, Ritter, concerning the damage each side inflicted on the other during the Peasants' War."
     }
   ],
-  "mention": [
-    {
-      "place": "rothenburg"
-    },
+  "facts": [
     {
       "person": "Zaisolph von Rosenberg",
       "personTitle": [
         "Ritter"
-      ]
+      ],
+      "type": "generic",
+      "content": "was involved in disputes with the city of Rothenburg over damage each side inflicted during the Peasants’ War."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "rothenburg"
     }
   ]
 }

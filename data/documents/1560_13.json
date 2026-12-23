@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1560",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Monday after the Conversion of Paul; Adam Volck in Obereichelsheim as feoffee of Elichin von Eicholzheim, née von Rosenberg: tithes from Seckach; seal: Gilg Senft."
     }
   ],
+  "facts": [
+    {
+      "person": "Elichin von Rosenberg",
+      "type": "generic",
+      "content": "was represented by Adam Volck of Obereichelsheim as fief holder of the tithes at Seckach."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Elichin von Rosenberg",

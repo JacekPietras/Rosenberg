@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1534",
   "label": "Uissigheim",
   "entries": [
@@ -42,12 +41,17 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Hans Thomas von Rosenberg",
+      "type": "generic",
+      "content": "was named in the correspondence and papers among Landgrave Philipp’s records."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Adam von Thüngen"
-    },
-    {
-      "person": "Hans Thomas von Rosenberg"
     },
     {
       "person": "Hans von Bellersheim"

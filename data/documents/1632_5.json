@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1632",
   "label": [
     "to review",
@@ -16,6 +15,14 @@
       "english": "Escheat and determination of the fiefs of the Lords von Rosenberg\n\nDates: 1632\n\nExtent: 1 booklet, folios 1–18 and unnumbered leaves"
     }
   ],
+  "facts": [
+    {
+      "subject": "the lords von Rosenberg",
+      "type": "generic",
+      "content": "had their fiefs recorded as lapsed in 1632."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

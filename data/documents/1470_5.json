@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1470",
   "label": "Uissigheim",
   "entries": [
@@ -14,20 +13,19 @@
     {
       "person": "Georg von Rosenberg",
       "type": "generic",
-      "content": "robbed Frankfurt citizens Hans von Ergersheim, Hartmann Becker and Walter Schwarzenberg who were returning from the Emperor."
-    },
-    {
-      "person": "Michael von Rosenberg",
-      "type": "generic",
-      "content": "robbed Frankfurt citizens Hans von Ergersheim, Hartmann Becker and Walter Schwarzenberg who were returning from the Emperor."
+      "content": "robbed the Frankfurt citizens Hans von Ergersheim, Hartmann Becker, and Walter Schwarzenberg returning from the Emperor, together with Michael von Rosenberg"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht",
       "personTitle": [
         "Marggraf zu Brandenburg"
       ]
+    },
+    {
+      "person": "Michael von Rosenberg"
     },
     {
       "person": "Walter Schwarzenberg"

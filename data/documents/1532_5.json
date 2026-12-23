@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1532-1539",
   "label": "Uissigheim",
   "entries": [
@@ -21,6 +20,7 @@
       "date": "1536"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "nuremberg"

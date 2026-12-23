@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1562",
   "label": "Uissigheim",
   "research": "The archival notices name Count Ludwig Kasimir von Hohenlohe as plaintiff and Zeisolf von Rosenberg as defendant in possession proceedings. The 1558 award in 1558-07-21_2.json names the same count as zu Hohenlohe-Neuenstein and his adversary as Zaisolf zu Haltenbergstetten, settling a series of possession and use disputes over local hunting, tithes, boundaries and pasture. In 1569_8.json a Zaisolf von Rosenberg petitioned Count Eberhard for renewal of his fiefs after Ludwig Kasimir’s death. The specific pairing of parties, chronology and continuing estate relationship strongly support the Franconian Haltenbergstetten line. The judicial catalogue gives no property, so the specific right disputed in these files remains unknown.",
@@ -17,6 +16,14 @@
       "english": "Hohenlohe against Rosenberg: judicial proceedings between Count Ludwig Casimir von Hohenlohe and Zaisolph von Rosenberg concerning disturbances of possession."
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "was defendant in a suit brought by Count Ludwig Casimir of Hohenlohe concerning interference with possession during 1562–1584."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "hohenlohe"
@@ -29,9 +36,6 @@
     },
     {
       "place": "rosenberg-town"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

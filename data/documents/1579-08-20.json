@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1579-08-20",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Count Palatine Ludwig enfeoffs Hans Philipp von Helmstatt for himself and the niece-children of Attels von Rosenberg with the portion of the half-County of Leiningen at Gerolsheim. Sealer: Issuer\n\nDate: 1579 (August 20, 1579 Heidelberg)"
     }
   ],
+  "facts": [
+    {
+      "subject": "the sister’s children of Attels von Rosenberg",
+      "type": "generic",
+      "content": "were enfeoffed with a share of the half-County of Leiningen at Gerolsheim by Count Palatine Ludwig, together with Hans Philipp von Helmstatt."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans Philipp von Helmstatt"

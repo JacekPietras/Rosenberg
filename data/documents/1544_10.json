@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1544",
   "label": "Uissigheim",
   "entries": [
@@ -848,11 +847,22 @@
   ],
   "facts": [
     {
-      "subject": "the Rosenberg sellers and their co-participants",
+      "person": "Michael von Rosenberg",
       "type": "generic",
-      "content": "sold their shares in Gräffingen and Hachtel at Ahorn and rents and dues at Uiffingen in a 1544 deed."
+      "content": "sold his share in Gräffingen and Hachtel near Ahorn by Boxberg, as well as rents and dues at Uiffingen, in a 1544 deed."
+    },
+    {
+      "person": "Elisabetha von Rosenberg",
+      "type": "generic",
+      "content": "sold her share in Gräffingen and Hachtel near Ahorn by Boxberg, as well as rents and dues at Uiffingen, in a 1544 deed."
+    },
+    {
+      "person": "Ursula von Rosenberg",
+      "type": "generic",
+      "content": "sold her share in Gräffingen and Hachtel near Ahorn by Boxberg, as well as rents and dues at Uiffingen, in a 1544 deed."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"
@@ -861,13 +871,7 @@
       "place": "kupprichhausen"
     },
     {
-      "person": "Michael von Rosenberg"
-    },
-    {
       "place": "uiffingen"
-    },
-    {
-      "person": "Ursula von Rosenberg"
     }
   ]
 }

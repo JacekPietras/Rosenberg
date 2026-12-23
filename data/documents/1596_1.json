@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1596",
   "label": "Uissigheim",
   "entries": [
@@ -180,6 +179,14 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "was in disputes with Electoral Mainz over tithes and other rights in Buch am Ahorn and Bremen (records cover 1596–1597)."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "brehmen"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1429-07-14",
   "label": "Uissigheim",
   "entries": [
@@ -29,10 +28,15 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Anselm von Rosenberg"
-    },
+      "person": "Anselm von Rosenberg",
+      "type": "generic",
+      "content": "held half of Eubigheim and his share of the vineyard and small tithe at Gamburg as fiefs from Count Johann von Wertheim."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "eubigheim"
     },

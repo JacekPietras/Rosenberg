@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1579",
   "label": "Uissigheim",
   "entries": [
@@ -10,9 +9,12 @@
       "english": "Partial account of Georg Siegmund von Rosenberg’s income and expenditure. Accounting period: Bartholomei 1579–1580;\nAccountant: Albrecht Waltmann, bailiff.\n\nTerm: 1579/1580\n\nExtent: 1 booklet"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Georg Siegmund von Rosenberg"
+      "person": "Georg Siegmund von Rosenberg",
+      "type": "generic",
+      "content": "had his income and expenditure recorded in an account for the accounting period 1579–1580."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

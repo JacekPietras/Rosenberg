@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1361-03-19",
   "label": "Uissigheim",
   "entries": [
@@ -43,9 +42,10 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "became a Burglehenmann in return for payment and relinquished his rights and ownership in the farm at Gerolzheim."
+      "content": "received 100 florins, became a Burglehenmann, and relinquished his rights and ownership in a farm; the two archival records disagree whether it was at Gerolzheim or Berolzheim."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Philipp von Bickenbach"

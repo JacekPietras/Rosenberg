@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1590-1606",
   "label": "Uissigheim",
   "entries": [
@@ -13,13 +12,59 @@
       "english": "(Co-)plaintiffs/applicants/interveners: Margrave Georg Friedrich of Brandenburg-Ansbach and Brandenburg-Kulmbach; the heirs of Konrad von Rosenberg der Ältere zu Waldmannshofen, namely Franz von und zu Sickingen and Hans Wernher von Wollmershausen zu Amlishagen and Burleswagen (called Burleschwaben in the file), also acting for their wives Amalia and Anna Rosina von Rosenberg; Felizitas von Rosenberg, widow of Wolf Christoph Rüdt; Christoph von Seckendorf, margravial Brandenburg councillor and official at Creglingen; and Christoph von Dacheröden zu Oberlauda and Obermelsendorf (called Melgendorf in the file), Teutonic master’s court marshal at Mergentheim, as guardians of Regina Rosina von Rosenberg, daughter of Konrad von Rosenberg der Jüngere and now wife of Georg Eyrich von Erthal. Also included were Sigmund Truchseß von Baldersheim zu Aub; Georg Siegmund von Adelsheim zu Adelsheim and Wachbach, princely episcopal councillor of Würzburg and official at Reichelsburg (called Reigersberg in the file) and Röttingen; and Hans Christoph von Berlichingen, princely episcopal official at Heidingsfeld, as guardians of Georg Truchseß von Baldersheim, the minor son of Sebastian Truchseß von Baldersheim, together with their subjects at Gülchsheim.\n\n(Co-)defendant/intervener: Bishop Julius of Würzburg.\n\nPlaintiffs’ procurators: Dr. Johann Grönberger (1570); Dr. Konrad Fabri and Dr. Johann Philipp Hirter (1604). Defendants’ procurators: Dr. Johann Michael Vaius and Dr. Heinrich Stemler (1587).\n\nContemporary subject: *mandatum de relaxando arresto*, concerning the church revenues seized at Gülchsheim. Modern subject: religious dispute.\n\nThe plaintiffs seek the lifting of the seizure imposed on the most lucrative church revenues at Gülchsheim. Since the Treaty of Passau, the local community had appointed pastors of the Augsburg Confession; without the confiscated revenues it would be difficult to continue supporting a preacher with adequate means of subsistence. The seizure was therefore an impermissible attempt to prevent the plaintiffs’ subjects from continuing their traditional religious practice. The defendant bishop claims not only high criminal jurisdiction, hereditary protection over all people and property, and ecclesiastical and land-court jurisdiction, but also the sole right of patronage at Gülchsheim. Whenever a pastor left office, a Catholic cleric was immediately presented by the bishop as ordinary and by the Ritterstift of St Burkard as collator, examined by the episcopal councillors, and, if found qualified, invested as pastor: Johann Molitor in 1536, Israel Vischer in 1552, and Paul Molitor (also called Müller) in 1568, who changed confession shortly before his death at the end of February 1588. At the request of two delegates from Gülchsheim, M. Valentin Simon was most recently assigned there; the community, however, accepted the Lutheran Georg Vischer instead and installed him in possession of the parish revenues (see also order no. 599). The plaintiffs emphasize that Gülchsheim, with its high jurisdiction, was subject to the cent court of Aub, held jointly by the High Diocese and the Rosenberg and Truchseß von Baldersheim families; that the defendant bishop had only four subjects there; and that since 1547 a total of thirteen pastors of the Augsburg Confession had been accepted.\n\nProceedings: Imperial Chamber Court, 1590–1607 (recorded span 1590–1606).\n\nThe file contains extracts from pleadings in a suit brought by the defendant bishop against the plaintiff margraves concerning the parish of Gülchsheim, 1590–1591 (see order no. 599) (Q 7, 8).\n\nFile note: register records the start of proceedings as 1590."
     }
   ],
+  "facts": [
+    {
+      "person": "Franz von Sickingen",
+      "personTitle": [
+        "zu Sickingen"
+      ],
+      "type": "spouse",
+      "of": "Amalie von Rosenberg"
+    },
+    {
+      "person": "Hans Wernher von Wollmershausen",
+      "personTitle": [
+        "zu Amlishagen"
+      ],
+      "type": "spouse",
+      "of": "Anna Rosina von Rosenberg"
+    },
+    {
+      "person": "Wolfgang Christoph Rüd",
+      "personDeceased": true,
+      "type": "spouse",
+      "of": "Felizitas von Rosenberg",
+      "ofDeceased": true
+    },
+    {
+      "person": "Wolfgang Christoph Rüd",
+      "type": "death",
+      "diedBefore": "1590"
+    },
+    {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "der Jüngere"
+      ],
+      "type": "parent",
+      "of": "Regina Rosina von Rosenberg"
+    },
+    {
+      "person": "Georg Eyrich von Erthal",
+      "type": "spouse",
+      "of": "Regina Rosina von Rosenberg",
+      "ofTitle": [
+        "von Erthal"
+      ]
+    },
+    {
+      "subject": "the Rosenberg family heirs",
+      "type": "generic",
+      "content": "were co-plaintiffs in a suit against Bishop Julius of Würzburg concerning seized church revenues at Gülchsheim; they argued that the town belonged to the jointly held Aub cent court and that its parish had long appointed pastors of the Augsburg Confession."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
-    {
-      "person": "Amalie von Rosenberg"
-    },
-    {
-      "person": "Anna Rosina von Rosenberg"
-    },
     {
       "place": "aub"
     },
@@ -45,15 +90,6 @@
       "place": "erthal"
     },
     {
-      "person": "Felizitas von Rosenberg"
-    },
-    {
-      "person": "Franz von Sickingen",
-      "personTitle": [
-        "zu Sickingen"
-      ]
-    },
-    {
       "person": "Georg Friedrich",
       "personTitle": [
         "Marggraf zu Brandenburg"
@@ -75,26 +111,11 @@
       "person": "Hans Christoph von Berlichingen"
     },
     {
-      "person": "Hans Wernher von Wollmershausen",
-      "personTitle": [
-        "zu Amlishagen"
-      ]
-    },
-    {
       "person": "Konrad von Rosenberg",
       "personTitle": [
         "der Ältere",
         "zu Waldmannshofen"
       ]
-    },
-    {
-      "person": "Konrad von Rosenberg",
-      "personTitle": [
-        "der Jüngere"
-      ]
-    },
-    {
-      "person": "Regina Rosina von Rosenberg"
     },
     {
       "place": "reichelsburg-aub"
@@ -115,7 +136,7 @@
       ]
     },
     {
-      "person": "Wolfgang Christoph Rüd"
+      "place": "wachbach"
     },
     {
       "place": "wurzburg"

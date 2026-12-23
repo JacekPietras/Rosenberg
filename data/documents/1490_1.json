@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1490",
   "label": "Uissigheim",
   "entries": [
@@ -36,27 +35,21 @@
     {
       "person": "Georg von Rosenberg",
       "type": "generic",
-      "content": "established a Burgfrieden at Schrozberg with Martin von Adelsheim between Konrad von Berlichingen and Eberhard von Schrozberg."
-    },
-    {
-      "person": "Martin von Adelsheim",
-      "type": "generic",
-      "content": "established a Burgfrieden at Schrozberg with Jörg von Rosenberg between Konrad von Berlichingen and Eberhard von Schrozberg."
+      "content": "established a castle peace at Schrozberg between Konrad von Berlichingen and Eberhard von Schrozberg with Martin von Adelsheim."
     },
     {
       "person": "Georg von Rosenberg",
       "type": "generic",
-      "content": "sealed the charter."
-    },
-    {
-      "person": "Martin von Adelsheim",
-      "type": "generic",
-      "content": "sealed the charter."
+      "content": "sealed the charter establishing the castle peace."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Konrad von Berlichingen"
+    },
+    {
+      "person": "Martin von Adelsheim"
     }
   ]
 }

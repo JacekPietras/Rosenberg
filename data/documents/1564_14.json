@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1564",
   "label": "Uissigheim",
   "entries": [
@@ -13,10 +12,15 @@
       "english": "A letter sent by Duke Albrecht V of Bavaria from Munich to the Bishop of Würzburg, concerning Wilhelm von Grumbach and his letter to Lieutenant Knight Sebastian Schertlin, as well as Albrecht von Rosenberg's departure from Saxon service."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
-    },
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "left Saxon service, according to a letter from Duke Albrecht V of Bavaria to the Bishop of Würzburg."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Wilhelm von Grumbach"
     },

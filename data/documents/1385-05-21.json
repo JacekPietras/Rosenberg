@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1385-05-21",
   "place": "Sinsheim",
   "label": [
@@ -31,16 +30,9 @@
       ],
       "type": "generic",
       "content": "attended and sealed the agreement between the town and abbey of Sinsheim concerning property in the town’s district."
-    },
-    {
-      "person": "Kunz Mönch von Rosenberg",
-      "personTitle": [
-        "Vogt auf dem Steinsberg"
-      ],
-      "type": "generic",
-      "content": "served as arbitrator in an agreement between the monastery and the town of Sinsheim."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "heidelberg"

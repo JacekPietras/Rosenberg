@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1413-07-07",
   "label": "Uissigheim",
   "entries": [
@@ -26,6 +25,7 @@
       "content": "sealed an agreement between Hans Kircher and Haupt, Marschall von Pappenheim, before whom Hans Kircher bound himself by oath."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Haubt Marschalk von Pappenheim"

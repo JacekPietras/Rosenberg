@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1570-12-22",
   "label": "Uissigheim",
   "entries": [
@@ -10,9 +9,17 @@
       "english": "22 December: Albrecht von Rosenberg—Neidlingen, Assumstadt, Oberschüpf, Klepsau, Ailringen, rents in the Mulfingen district, Unterschüpf, Schweigern, Oberbalbach, Edelfingen, and Sachsenflur. Seal: Albrecht von Rosenberg. Dates: 22 December 1570."
     }
   ],
+  "facts": [
+    {
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "was named in a document associated with Neidlingen, Assamstadt, Oberschüpf, Klepsau, Ailringen, rents in the Mulfingen district, Unterschüpf, Schweigern, Oberbalbach, Edelfingen and Sachsenflur."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
-      "person": "Albrecht von Rosenberg"
+      "place": "assamstadt"
     },
     {
       "place": "edelfingen"

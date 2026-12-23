@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1389-01-18",
   "label": "Uissigheim",
   "entries": [
@@ -12,15 +11,9 @@
   ],
   "facts": [
     {
-      "person": "vogt_zu_Lauda",
-      "personDeceased": true,
+      "person": "Eberhard von Rosenberg",
       "type": "spouse",
       "of": "Elisabeth von Erligheim"
-    },
-    {
-      "person": "vogt_zu_Lauda",
-      "type": "death",
-      "diedBefore": "1389-01-19"
     },
     {
       "person": "Heinrich von Erligheim",
@@ -35,38 +28,26 @@
     {
       "person": "Heinrich von Erligheim",
       "type": "death",
-      "diedBefore": "1389-01-19"
+      "diedBefore": "1389-01-18"
     },
     {
-      "person": "Heinrich von Erligheim",
-      "personTitle": [
-        "Ritter"
-      ],
-      "personDeceased": true,
+      "person": "Elisabeth von Erligheim",
       "type": "generic",
-      "content": "had taken Bensheim Castle as a pledge from Archbishop Adolf von Mainz."
+      "content": "received her inherited share and rents from the pledge on Bensheim Castle from Archbishop Adolf von Mainz."
     },
     {
-      "person": "arnold_brother_of_vogt_zu_Lauda",
+      "person": "Arnold von Rosenberg",
       "type": "kin",
       "of": "Elisabeth von Erligheim",
       "term": "Schwager"
     },
     {
-      "person": "Elisabeth von Erligheim",
+      "person": "Arnold von Rosenberg",
       "type": "generic",
-      "content": "was paid her inherited share and rents from the pledge on Bensheim Castle by Archbishop Adolf von Mainz."
-    },
-    {
-      "person": "Thame Knebel",
-      "personTitle": [
-        "Ritter",
-        "Schultheiß zu Oppenheim"
-      ],
-      "type": "spouse",
-      "of": "Kunigunde"
+      "content": "sealed the agreement concerning Bensheim Castle at Else von Erligheim’s request."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Erzbischof Adolf",

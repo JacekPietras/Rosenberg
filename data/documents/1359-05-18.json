@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1359-05-18",
   "label": "Uissigheim",
   "entries": [
@@ -17,6 +16,7 @@
       "content": "sealed the sale of meadows at Bonfeld and Dromarsfeld by Johann von Binau and his wife Ysengret to Gerung von Helmstatt."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Gerung von Helmstatt"

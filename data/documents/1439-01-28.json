@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1439-01-28",
   "place": "Ansbach",
   "label": "Uissigheim",
@@ -18,6 +17,7 @@
       "content": "served Margrave Albrecht of Brandenburg for ten years."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht",

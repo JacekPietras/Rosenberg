@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1519",
   "label": "Uissigheim",
   "entries": [
@@ -18,9 +17,12 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Siegmund von Uissigheim"
+      "person": "Siegmund von Uissigheim",
+      "type": "generic",
+      "content": "issued a receipt for the purchase price at Herrenzimmern."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

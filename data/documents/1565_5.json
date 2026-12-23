@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1565",
   "label": "Uissigheim",
   "entries": [
@@ -42,10 +41,15 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
-    },
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "was named in Landgrave Philipp’s political correspondence for 1565; the catalogue does not specify the matter."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Georg Friedrich",
       "personTitle": [

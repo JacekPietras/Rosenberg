@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1607-04-21",
   "label": "Uissigheim",
   "entries": [
@@ -20,12 +19,15 @@
       "person": "Margaretha von Rosenberg",
       "type": "parent",
       "of": "Anna Margaretha von Liebenstein"
+    },
+    {
+      "person": "Albrecht von Liebenstein",
+      "type": "parent",
+      "of": "Anna Margaretha von Liebenstein"
     }
   ],
+  "need_fact_review": false,
   "mention": [
-    {
-      "person": "Albrecht von Liebenstein"
-    },
     {
       "place": "boennigheim"
     },

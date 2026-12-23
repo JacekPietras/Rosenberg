@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1354-11-07",
   "label": "Uissigheim",
   "entries": [
@@ -35,67 +34,10 @@
     {
       "person": "Eberhard von Rosenberg",
       "type": "generic",
-      "content": "held as a pledge from Mainz the people and goods on the Odenwald."
-    },
-    {
-      "person": "Konrad Rüd",
-      "personTitle": [
-        "Burggraf zu Starkenburg"
-      ],
-      "type": "generic",
-      "content": "redeemed for Mainz the goods and people on the Odenwald that had been pledged to Eberhard von Rosenberg."
-    },
-    {
-      "person": "Konrad Rüd",
-      "personTitle": [
-        "Burggraf zu Starkenburg"
-      ],
-      "type": "generic",
-      "content": "received the castle and office of Wildenberg until he had been repaid 700 guilders for redeeming the pledged assets."
-    },
-    {
-      "person": "Eberhard von Rosenberg",
-      "type": "generic",
-      "content": "held as a pledge from Mainz the people, goods, rents, and courts on the Odenwald."
-    },
-    {
-      "person": "Konrad Rüd",
-      "personTitle": [
-        "Amtmann zu Starkenburg"
-      ],
-      "type": "generic",
-      "content": "redeemed for Mainz the goods, rents, people, and courts on the Odenwald that had been pledged to Eberhard von Rosenberg for 800 small guilders."
-    },
-    {
-      "person": "Konrad Rüd",
-      "personTitle": [
-        "Amtmann zu Starkenburg"
-      ],
-      "type": "generic",
-      "content": "received the castle and office of Wildenberg until the archbishop repaid the 700 guilders he had paid to redeem the pledged assets."
-    },
-    {
-      "person": "Eberhard von Rosenberg",
-      "type": "generic",
-      "content": "held people and property in the Odenwald as a pledge from the Mainz foundation."
-    },
-    {
-      "person": "Konrad Rüd",
-      "personTitle": [
-        "Burggraf zu Starkenberg"
-      ],
-      "type": "generic",
-      "content": "redeemed people and property in the Odenwald that the Mainz foundation had pledged to Eberhard von Rosenberg."
-    },
-    {
-      "person": "Konrad Rüd",
-      "personTitle": [
-        "Burggraf zu Starkenberg"
-      ],
-      "type": "generic",
-      "content": "was entrusted with the house and office of Wildenberg by Archbishop Gerlach of Mainz until he received payment for redeeming the people and property pledged to Eberhard von Rosenberg."
+      "content": "released the people, property, rents, and courts on the Odenwald that Mainz had pledged to him for 800 small guilders when Konrad Rüdt redeemed them for 700."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Erzbischof Gerlach",
@@ -107,6 +49,18 @@
       "person": "König Karl",
       "personTitle": [
         "König"
+      ]
+    },
+    {
+      "person": "Konrad Rüd",
+      "personTitle": [
+        "Amtmann zu Starkenburg"
+      ]
+    },
+    {
+      "person": "Konrad Rüd",
+      "personTitle": [
+        "Burggraf zu Starkenberg"
       ]
     },
     {

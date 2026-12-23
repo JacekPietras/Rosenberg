@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1565-02-07",
   "label": "Uissigheim",
   "entries": [
@@ -61,9 +60,10 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "made an agreement with Archbishop Daniel of Mainz concerning high and tithe jurisdiction, homage, service, travel and taxation in the Schüpfergrund villages and hamlets held as fiefs from Mainz."
+      "content": "made an agreement with Archbishop Daniel of Mainz concerning jurisdiction, homage, service, travel, and taxation in the Schüpfergrund villages and hamlets held as Mainz fiefs."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "mainz"

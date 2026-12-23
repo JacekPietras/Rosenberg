@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1453-09-06",
   "label": "Uissigheim",
   "entries": [
@@ -22,6 +21,7 @@
       "content": "transferred her rights in the estate of her late sister von Rosenberg to her brother Hanns."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

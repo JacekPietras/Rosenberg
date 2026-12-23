@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1349-09-28",
   "label": "Uissigheim",
   "entries": [
@@ -31,6 +30,7 @@
       "content": "served as an arbitrator in a dispute between Herman, lord of Lybesperg, and Walthe and Endriz von Hardheim."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Eberhard Rüd von Bödigheim"

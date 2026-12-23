@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1578-08-04",
   "label": "Uissigheim",
   "entries": [
@@ -14,12 +13,13 @@
     {
       "person": "Konrad von Rosenberg",
       "personTitle": [
-        "zu Haltenbergstetten"
+        "zu Niederstetten"
       ],
       "type": "generic",
       "content": "agreed with the Hohenlohe counts on a procedure for collecting tithes, rents and dues disputed before the Imperial Chamber Court while the case remained undecided."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Anna von Hohenlohe",

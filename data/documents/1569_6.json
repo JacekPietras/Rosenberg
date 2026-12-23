@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1569-1742",
   "label": [
     "to review",
@@ -19,6 +18,14 @@
       "english": "Claimed hunting rights of the Rüdt von und zu Bödigheim and Baron von Bettendorf zu Eubigheim in the territories of Gerolzheim and (Oster-)Burken, as well as hunting by the Teutonic Order as pledge lord of the Hatzfeld town of Rosenberg and by the Counts von Löwenstein-Wertheim in the district of Rosenberg. (400 leaves).\n\nContents and enclosure notes: Contains: (1) Reports from the Amorbach district office and the Buchen and (Oster-)Burken stewardships to the Mainz government concerning hunting by the Barons Rüdt von Bödigheim, the Electoral Palatinate general von Bettendorf as owner of Eubigheim, and the Teutonic Order in the territory of Berolzheim, with extracts from the agreement between Kurmainz and the Counts von Rosenberg concerning hunting, as well as the shepherd of Dörntal's driving of sheep onto Hohenstadt (1596) and an extract from the Berolzheim land register (1693); (2) reports from the steward at (Oster-)Burken concerning hunting by the Counts von Hatzfeld as successors in the fief in the Rosenberg district (1721–1727); (3) report from the chief district official at (Tauber-)Bischofsheim and the (Oster-)Burken stewardship concerning the communal hunt claimed by the widow Anna Maria, Baroness von Bettendorf, née von Franckenstein, for herself and her two sons at Eubigheim in the territory of Königheim and at Berolzheim, and the driven hunt by the Counts von Löwenstein-Wertheim (1731); includes extracts from agreements between Kurmainz and Count Ludwig von Stollberg concerning Königheim (1569), a hunting dispute between the Electoral steward at Külsheim and Alexander von Riedern (1579), an extract from an agreement between Kurmainz and Baron von Wi(x)chsenstein concerning hunting at Königheim (1601), and a copy of a report about hunting in the territory of Königheim by Baron von Wallendorf, the Prince-Bishop of Würzburg's official at Jagstberg (1678)."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "was referenced in hunting-rights disputes in Berolzheim and other areas, including an excerpt from an agreement between Kurmainz and the counts von Rosenberg concerning hunting."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bischofsheim"

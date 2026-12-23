@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1483-08-10",
   "label": "Uissigheim",
   "entries": [
@@ -34,14 +33,24 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Erasmus von Rosenberg",
       "personTitle": [
         "Amtmann zu Uffenheim",
         "Ritter"
-      ]
+      ],
+      "type": "generic",
+      "content": "received from Provost Albrecht I of Ellwangen a fief comprising half of the church patronage at Gründelhardt, half tithes there and at Stetten dem Weiler, Brunzenberg, den Fichten, Banzenweiler and Greifenberg; his wife Anastasia had brought these holdings to him."
     },
+    {
+      "person": "Erasmus von Rosenberg",
+      "type": "spouse",
+      "of": "Anastasia"
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "stetten"
     }

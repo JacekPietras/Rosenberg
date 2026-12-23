@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1507",
   "label": "Uissigheim",
   "entries": [
@@ -10,9 +9,12 @@
       "english": "Saturday after St. Vitus; Siegmund von Uissigheim — tithes in Herrenzimmern.\nSeal: Siegmund von Uissigheim.\n\nDate range: 1507\n\nExtent: 1 charter"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Siegmund von Uissigheim"
+      "person": "Siegmund von Uissigheim",
+      "type": "generic",
+      "content": "held tithes in Herrenzimmern."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1583-02-25/1585-09-16",
   "label": [
     "to review",
@@ -19,12 +18,17 @@
       "english": "Counterpart instrument by Hans Christoph von Rosenberg (Anthon von der Gablenz) concerning his appointment by Archbishop Wolfgang as Amtmann zu Tauberbischofsheim; the text was later amended, on 16 September 1585, as a draft for Anthon von der Gablenz’s counterpart instrument of appointment as Amtmann."
     }
   ],
+  "facts": [
+    {
+      "person": "Hans Christoph von Rosenberg",
+      "type": "generic",
+      "content": "was appointed Amtmann of Tauberbischofsheim by Archbishop Wolfgang."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bischofsheim"
-    },
-    {
-      "person": "Hans Christoph von Rosenberg"
     }
   ]
 }

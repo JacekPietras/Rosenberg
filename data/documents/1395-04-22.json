@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1395-04-22",
   "place": "Mergentheim",
   "label": [
@@ -17,13 +16,18 @@
       "english": "Archbishop Konrad of Mainz owes Eberhard von Rosenberg the Younger 50 gulden for services rendered and expected in the future.\n\n[Archbishop] Konrad [of Mainz] owes Eberhard (Ebirharde) von Rosenberg the Younger 50 gulden for services rendered and expected in the future. The archbishop or the Mainz see will pay the money on the coming Michaelmas [29 September]. The archbishop announces his seal.\n\n— Dated at Mergentheim on the Thursday after Quasimodo Sunday ... [13]95.\n\nJo Cassel."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Eberhard von Rosenberg",
       "personTitle": [
         "der Jüngere"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "was owed 50 gulden by Archbishop Konrad of Mainz for services already performed and expected in the future."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Erzbischof Konrad",
       "personTitle": [

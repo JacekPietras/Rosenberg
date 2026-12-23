@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1533-06-07",
   "label": "Uissigheim",
   "entries": [
@@ -18,6 +17,14 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Martin von Uissigheim",
+      "type": "generic",
+      "content": "served as a canon of Würzburg Cathedral and helped mediate a dispute between Comburg Abbey and Schenk Erasmus of Limpurg over small game hunting rights."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Konrad",
@@ -29,13 +36,13 @@
       "place": "comburg-stiftskirche"
     },
     {
+      "person": "Erasmus of Limpurg"
+    },
+    {
       "person": "Erasmus Schenk von Limpurg"
     },
     {
       "person": "Friedrich von Schwarzenberg"
-    },
-    {
-      "person": "Martin von Uissigheim"
     },
     {
       "place": "wurzburg"

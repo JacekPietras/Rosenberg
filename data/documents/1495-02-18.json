@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1495-02-18",
   "label": "Uissigheim",
   "entries": [
@@ -46,6 +45,7 @@
       "content": "sealed the deed documenting the settlement."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "edelfingen"

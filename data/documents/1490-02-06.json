@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1490-02-06",
   "label": "Uissigheim",
   "entries": [
@@ -31,6 +30,7 @@
       "content": "helped decide a dispute over labor obligations owed to the parish church at Impfingen."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bartholomäus Hund"

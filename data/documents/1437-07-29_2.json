@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1437-07-29",
   "label": "Uissigheim",
   "entries": [
@@ -28,6 +27,7 @@
       "content": "stood surety for Johannes zu Würzburg, Bischof in the sale of Würzburg’s tenants, properties, and revenues to Hans Rieter."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Balthasar von Wenkheim"

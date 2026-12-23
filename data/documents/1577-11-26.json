@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1577-11-26",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Konrad von Rosenberg d.Ä., Philipp Jakob von Rosenberg, Konrad von Rosenberg d.J., Hans Christoph von Rosenberg - Oberbalbach;\nSeal the vier von Rosenberg.\n\nContains: Contains: Letter Philipp Jakob to seinen brother Conrad - Power of attorney zur Beleihung (Schr. entnommen, soll bei the records eingegliedert werden)."
     }
   ],
+  "facts": [
+    {
+      "person": "Philipp Jakob von Rosenberg",
+      "type": "generic",
+      "content": "wrote to his brother Konrad, granting him authority to receive an enfeoffment."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans Christoph von Rosenberg"
@@ -28,9 +35,6 @@
     },
     {
       "place": "oberbalbach"
-    },
-    {
-      "person": "Philipp Jakob von Rosenberg"
     },
     {
       "place": "rosenberg-town"

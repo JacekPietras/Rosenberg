@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1534",
   "label": "Uissigheim",
   "entries": [
@@ -50,6 +49,7 @@
       "date": "1534-05"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "absberg"

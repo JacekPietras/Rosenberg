@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1531-02-23",
   "label": "Uissigheim",
   "entries": [
@@ -17,6 +16,7 @@
       "content": "sealed Johann von Stockheim’s sale of a quarter of the tithe at Stockheim, part of the Hesselnmühle, and a quarter of a farm to the Hanau-Münzenberg guardianship."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans von Stockheim"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1424-04-25",
   "label": "Uissigheim",
   "transcribed": true,
@@ -71,13 +70,6 @@
     },
     {
       "person": "Eberhard von Seinsheim",
-      "personTitle": [
-        "Meister Deutsches Ordens in Deutschen und welschen Landen"
-      ],
-      "type": "title"
-    },
-    {
-      "person": "Eberhard von Seinsheim",
       "type": "generic",
       "content": "granted Reinhard von Uissigheim a term for payment for Zimmern Castle until the next St. Peter's Chair day."
     },
@@ -87,6 +79,7 @@
       "content": "owed Eberhard von Seinsheim payment for Zimmern Castle."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Dietrich Geyer"

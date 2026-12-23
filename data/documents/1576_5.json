@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1576",
   "label": "Uissigheim",
   "entries": [
@@ -12,11 +11,12 @@
   ],
   "facts": [
     {
-      "subject": "Philipp Jakob, Konrad and Zeisolf von Rosenberg and their brothers and cousins",
+      "person": "Philipp Jakob von Rosenberg",
       "type": "generic",
-      "content": "were involved in inheritance disputes with the Wolfskeel family, who claimed to be the allodial heirs of Hans Carius von Rosenberg."
+      "content": "disputed with the Wolfskeel family, together with Konrad, Zaisolph and additional brothers and cousins, over the Wolfskeels’ claim to be Hans Karius von Rosenberg’s allodial heirs."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans Karius von Rosenberg"
@@ -26,9 +26,6 @@
     },
     {
       "person": "Konrad von Rosenberg"
-    },
-    {
-      "person": "Philipp Jakob von Rosenberg"
     },
     {
       "place": "wolffskeel"

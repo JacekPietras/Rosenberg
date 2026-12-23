@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1393-05-05",
   "label": "Uissigheim",
   "entries": [
@@ -29,6 +28,7 @@
       "content": "was named as a protector for the judgment in favor of Reinbot Streckfuß."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bischofsheim"

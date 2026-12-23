@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1606",
   "label": "Uissigheim",
   "research": "The archive title explicitly names Georg Sigmund von Rosenberg and the tithes associated with Haltenbergstetten. Neumaier identifies him zu Haltenbergstetten as one of the last Franconian brothers (https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/24829/file/BLB_Neumaier_Odenwald_Reichsritterschaft.PDF#page=34). This is an estate register spanning 1606–1637 rather than a single 1606 charter.",
@@ -11,13 +10,19 @@
       "english": "Tithe booklet or register of all tithes belonging to the lord of Haltenbergstetten and to my ... Junker Georg Siegmund von Rosenberg.\n\nDate span: 1606–1637\n\nExtent: 1 booklet."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Georg Siegmund von Rosenberg",
       "personTitle": [
-        "Junker"
-      ]
-    },
+        "Junker",
+        "zu Haltenbergstetten"
+      ],
+      "type": "generic",
+      "content": "was named as owner of tithes in a tithe register covering 1606–1637."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "niederstetten"
     }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1486-06-24",
   "place": "-",
   "label": "Uissigheim",
@@ -11,10 +10,20 @@
       "english": "King Friedrich orders Bishop Rudolf II of Würzburg to hand over to him the estate of Anselm von Rosenberg, who died by suicide, or to reach an amicable settlement with him concerning it."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Anselm von Rosenberg"
+      "person": "Anselm von Rosenberg",
+      "type": "death",
+      "diedBefore": "1486-06-24"
     },
+    {
+      "subject": "the estate of Anselm von Rosenberg",
+      "type": "generic",
+      "content": "King Friedrich ordered Bishop Rudolf of Würzburg to surrender the estate or settle the matter amicably"
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Bischof Rudolf",
       "personTitle": [

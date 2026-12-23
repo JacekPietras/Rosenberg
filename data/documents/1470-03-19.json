@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1470-03-19/1470-04-21",
   "label": "Uissigheim",
   "entries": [
@@ -84,6 +83,7 @@
       "content": "had become an ally of Count Palatine Friedrich in the conflict against the Rosenbergs."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "ballenberg"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1514",
   "label": "Uissigheim",
   "entries": [
@@ -30,6 +29,14 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Lorenz von Rosenberg",
+      "type": "generic",
+      "content": "sealed Bernhart and Hans von Berlichingen’s sale of rents and tithes at Nagelsberg to Albrecht von Hohenlohe."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Hohenlohe"
@@ -42,9 +49,6 @@
     },
     {
       "person": "Hans von Berlichingen"
-    },
-    {
-      "person": "Lorenz von Rosenberg"
     },
     {
       "place": "nagelsberg-castle"

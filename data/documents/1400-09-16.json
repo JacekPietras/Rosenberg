@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1400-09-16",
   "place": "Kitzingen",
   "label": "Uissigheim",
@@ -29,63 +28,10 @@
         "der Alte"
       ],
       "type": "generic",
-      "content": "was named one of the five honourable persons who were to collect the tax and bede levied in the diocese of Würzburg and apply it to the diocese's debts, for the twelve years of the alliance."
-    },
-    {
-      "person": "Gerhard",
-      "personTitle": [
-        "Bischof zu Würzburg"
-      ],
-      "type": "generic",
-      "content": "agreed with the chapter and with the counts, lords, knights and squires of the diocese on a tax to repay the diocese's debts, to be collected by five appointed persons for twelve years."
-    },
-    {
-      "person": "Rudolf von Wertheim",
-      "personTitle": [
-        "Graf von Wertheim",
-        "Statthalter des Domdechanten"
-      ],
-      "type": "generic",
-      "content": "agreed with the bishop on the tax for the diocese's debts and sealed the letter for the chapter."
-    },
-    {
-      "person": "Eberhard von Sauwenshein",
-      "personTitle": [
-        "Ritter"
-      ],
-      "type": "generic",
-      "content": "was named one of the five persons appointed to collect and apply the tax and bede of the diocese of Würzburg to its debts for twelve years, and swore to keep the agreement."
-    },
-    {
-      "person": "Wilhelm von Thüngen",
-      "personTitle": [
-        "Ritter"
-      ],
-      "type": "generic",
-      "content": "was named one of the five persons appointed to collect and apply the tax and bede of the diocese of Würzburg to its debts for twelve years, and swore to keep the agreement."
-    },
-    {
-      "person": "Eberhard von Salczberg",
-      "personTitle": [
-        "Vogt"
-      ],
-      "type": "generic",
-      "content": "was named one of the five persons appointed to collect and apply the tax and bede of the diocese of Würzburg to its debts for twelve years, and swore to keep the agreement."
-    },
-    {
-      "person": "Karl von Stein",
-      "type": "generic",
-      "content": "was named one of the five persons appointed to collect and apply the tax and bede of the diocese of Würzburg to its debts for twelve years, and swore to keep the agreement."
-    },
-    {
-      "person": "Arnold von Rosenberg",
-      "personTitle": [
-        "der Alte"
-      ],
-      "type": "generic",
-      "content": "was named one of the five persons appointed to collect and apply the tax and bede of the diocese of Würzburg to its debts for twelve years, and swore to keep the agreement."
+      "content": "was appointed one of five persons to collect the tax and bede of the Würzburg diocese and apply it to the diocese’s debts; he swore to keep the agreement."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Gerhard",
@@ -94,9 +40,21 @@
       ]
     },
     {
+      "person": "Rudolf von Wertheim",
+      "personTitle": [
+        "Graf von Wertheim"
+      ]
+    },
+    {
       "person": "Steyn von Rosenberg",
       "personTitle": [
         "der Ältere"
+      ]
+    },
+    {
+      "person": "Wilhelm von Thüngen",
+      "personTitle": [
+        "Ritter"
       ]
     },
     {

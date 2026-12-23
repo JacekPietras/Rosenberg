@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1461-08-27",
   "label": "Uissigheim",
   "entries": [
@@ -17,9 +16,10 @@
     {
       "person": "Ulrich von Rosenberg",
       "type": "generic",
-      "content": "was named among the members of the lower union of Franconia who made an agreement with the princes, knights, and other members listed in the charter."
+      "content": "was named among the knights and other members of the lower union of Franconia in its agreement with the listed princes and lords"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "arnstein-maria-sondheim"

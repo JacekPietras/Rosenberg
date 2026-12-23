@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1330",
   "label": "Uissigheim",
   "entries": [
@@ -16,5 +15,6 @@
       "type": "spouse",
       "of": "Anna von Rosenberg"
     }
-  ]
+  ],
+  "need_fact_review": false
 }

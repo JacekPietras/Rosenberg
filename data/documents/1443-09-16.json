@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1443-09-16",
   "label": "Uissigheim",
   "entries": [
@@ -13,10 +12,17 @@
   "facts": [
     {
       "person": "Konrad von Rosenberg",
-      "type": "generic",
-      "content": "held patronage rights to the benefice at St. Catherine’s altar in Haltenbergstetten in alternation with the Bishop zu Würzburg, as owner of Haltenbergstetten Castle."
+      "type": "estate",
+      "estateType": "kept",
+      "propertyType": "patronage",
+      "tenure": "unknown",
+      "placeIds": [
+        "niederstetten-schloss"
+      ],
+      "description": "Held the right of patronage to the benefice at St. Catherine’s altar in Haltenbergstetten in alternation with the Bishop of Würzburg, as owner of Haltenbergstetten Castle."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Gotfried Schenk von Limpurg"
@@ -29,6 +35,9 @@
     },
     {
       "place": "oberstetten"
+    },
+    {
+      "place": "vorbachzimmern"
     },
     {
       "place": "wurzburg"

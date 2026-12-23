@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1631-06-24",
   "label": "Uissigheim",
   "entries": [
@@ -22,7 +21,8 @@
     {
       "person": "Albrecht Christoph von Rosenberg",
       "type": "generic",
-      "content": "bought two farms at Neidelbach with their appurtenances from the guardians of Wilderich von Walderdorff’s children."
+      "content": "bought two farms at Neidelbach with appurtenances from the guardians of Wilderich von Walderdorff’s children."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

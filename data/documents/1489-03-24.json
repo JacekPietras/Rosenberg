@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1489-03-24",
   "label": "Uissigheim",
   "entries": [
@@ -36,5 +35,6 @@
       "type": "generic",
       "content": "sealed Hans Märsch der Ältere von Einsingen’s sale of land to Georg Werner of Ulm."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1502-02-14",
   "label": "Uissigheim",
   "entries": [
@@ -13,12 +12,15 @@
       "english": "A: Pauls Maier of Paulushofen.\nS: Ritter Hieronymus von Rosenberg.\nPauls Maier of Paulushofen sells two woodland plots near Mantlach to Bischof Gabriel E. in payment of his debts (creditor named).\n\nAnnotations: XXIX; letter J (struck through); Hirsperg, drawer 1, no. 49."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Hieronymus von Rosenberg",
       "personTitle": [
         "Ritter"
-      ]
+      ],
+      "type": "generic",
+      "content": "Sealed Pauls Maier’s sale of two forest parcels near Manntlach to the bishop of Eichstätt in satisfaction of debts."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

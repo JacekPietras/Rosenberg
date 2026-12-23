@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1486",
   "place": "–",
   "label": "Uissigheim",
@@ -11,6 +10,14 @@
       "english": "The King and Emperor informs Georg, Arnold and Friedrich von Rosenberg that he revokes the commission he granted to Archbishop Berthold of Mainz in the dispute over the goods left by Anselm von Rosenberg, because after careful deliberation he has found that these goods belong solely to him as King and to the Holy Roman Empire. If they believe they have claims to the estate, they are to assert them under penalty only in legal proceedings against him (the King and Emperor), not against Bishop Rudolf; he will then give them a proper answer."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "was told by Emperor Friedrich to bring claims concerning Anselm von Rosenberg’s estate only before the Emperor, who had withdrawn the commission and claimed the estate for himself and the Empire."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Anselm von Rosenberg"

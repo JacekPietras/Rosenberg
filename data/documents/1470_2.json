@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1470",
   "label": "Uissigheim",
   "entries": [
@@ -12,14 +11,12 @@
   ],
   "facts": [
     {
-      "person": "Rudolf von Würzburg",
-      "personTitle": [
-        "Bischof"
-      ],
+      "person": "Michael von Rosenberg",
       "type": "generic",
-      "content": "was in feud with Michel, Arnold and Jorge von Rosenberg."
+      "content": "was in feud with Bishop Rudolf of Würzburg together with Arnold and Georg von Rosenberg"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Arnold von Rosenberg"
@@ -32,9 +29,6 @@
     },
     {
       "person": "Georg von Rosenberg"
-    },
-    {
-      "person": "Michael von Rosenberg"
     }
   ]
 }

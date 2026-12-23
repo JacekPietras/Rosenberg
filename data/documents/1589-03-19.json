@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1589-03-19",
   "label": "Uissigheim",
   "research": "The buyers’ deed names Konrad von Rosenberg zu Gnötzheim zu Schüpf. 1582_10.json identifies Konrad zu Gnötzheim as the brother of Zaisolf’s sons Albrecht Christoph and Georg Siegmund, with heirs and guardians claiming rights at Unterschüpf and Boxberg. The matching personal seat and associated estate support Uissigheim.",
@@ -19,16 +18,21 @@
       "english": "Melchior Stein, widower; Hanns Marck and his wife Apolonia Rebin; Georg Rab and Michael Guttenberger, as guardians of the children of Martin Döllinger, namely Friedrich Albrecht and Maria Döllinger; Philipp Vogel and his wife Susanna Rebin of Uffenheim; Martin Wertter and his wife Anna Döllinger; and Lienhard Schör and his wife Ursula Döllinger of Iphofen sell Konrad von Rosenberg zu Guetzheim zu Schupff their half of the fourth part of the large and small tithes at Bullenheim for 950 florins. — Sealers: Georg Schuepf, mayor of Rothenburg; the mayor and council of Iphofen; and Nikolaus Groetsch, Electoral Brandenburg Kastner and acting official at Uffenheim.\n\nSeals/authentication: 3 seals, 1 seal detached.\n\nSealers: Schuepf, Groetsch."
     }
   ],
-  "mention": [
-    {
-      "place": "brandenburg"
-    },
+  "facts": [
     {
       "person": "Konrad von Rosenberg",
       "personTitle": [
         "zu Gnötzheim",
         "zu Schüpf"
-      ]
+      ],
+      "type": "generic",
+      "content": "bought the sellers’ half of one quarter of the great and small tithes at Bullenheim for 950 florins."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "brandenburg"
     },
     {
       "place": "rothenburg"

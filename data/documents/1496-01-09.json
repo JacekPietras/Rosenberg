@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1496-01-09",
   "label": "Uissigheim",
   "entries": [
@@ -29,10 +28,15 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Friedrich von Rosenberg"
-    },
+      "person": "Friedrich von Rosenberg",
+      "type": "generic",
+      "content": "permitted Hans Rudolff zu Boxberg to settle in Mergentheim"
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Hans Rudolf zu Boxberg"
     }

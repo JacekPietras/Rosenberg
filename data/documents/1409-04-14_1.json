@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1409-04-14",
   "label": "Uissigheim",
   "entries": [
@@ -28,24 +27,16 @@
   ],
   "facts": [
     {
-      "person": "Ruprecht",
-      "personTitle": [
-        "König"
-      ],
-      "type": "generic",
-      "content": "ordered the city of Schweinfurt to give the tax to [arnold_boxberg] der Jüngere."
-    }
-  ],
-  "mention": [
-    {
       "person": "Arnold von Rosenberg",
       "personTitle": [
         "der Jüngere"
-      ]
-    },
-    {
-      "place": "boxberg-town"
-    },
+      ],
+      "type": "generic",
+      "content": "was to receive the annual tax from the city of Schweinfurt by order of King Ruprecht."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "heidelberg"
     },

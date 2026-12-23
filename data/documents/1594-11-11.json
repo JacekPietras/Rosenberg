@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1594-11-11",
   "label": "Uissigheim",
   "entries": [
@@ -12,11 +11,12 @@
   ],
   "facts": [
     {
-      "subject": "the sister’s children of Attel von Rosenberg",
+      "subject": "the sister’s children of Attels von Rosenberg",
       "type": "generic",
-      "content": "received a share of the half County of Leiningen fief at Gerolsheim."
+      "content": "received a share of the half-County of Leiningen fief at Gerolsheim."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans Philipp von Helmstatt"

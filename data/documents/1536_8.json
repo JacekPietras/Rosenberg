@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1536-1544",
   "label": [
     "to review",
@@ -19,6 +18,17 @@
       "english": "(Co-)plaintiff/applicant/intervenor: Walter von Cronberg, administrator of the office of Grand Master in Prussia and master of the Teutonic Order in German and Italian lands (Lorenz Thüring and Jecklin Kißling, defendants in the first instance).\n(Co-)defendant/intervenor: Simon Müller, citizen of Rothenburg ob der Tauber (plaintiff in the first instance), and the mayor and council of the imperial city of Rothenburg ob der Tauber.\nPlaintiff’s procurators: Lic. Valentin Gottfried (1537); Dr Adam Werner von Themar (1537).\nDefendant’s procurators: Lic. Ludwig Hirter (1527); Dr Simeon Engelhardt (1539).\nContemporary subject of dispute: appeal.\nModern subject: dispute over jurisdiction over Teutonic Order servants.\nFirst instance: Simon Müller sued Lorenz Düring and Jäcklin Kißling, the clerk and stable boy of the local Teutonic Komtur Wolfgang von Rosenberg, before the mayor and council of Rothenburg because they had killed one of his pigs by throwing stones in the Order’s courtyard. The German master demanded that the proceedings be removed, but the Teutonic servants were nevertheless ordered to answer the complaint. The German master appealed to the Imperial Chamber Court because remission had been refused: the Order’s house at Rothenburg shared in the Teutonic Order’s privileges, under which jurisdiction over its servants, laborers, and household workers belonged solely to the Komtur. The opposing party argued that the appeal did not lie with the Imperial Chamber Court because the amount in dispute was below 50 florins, the offense had occurred inside Rothenburg’s walls, and the opposing side had not proved that the plaintiff’s exemption privileges in Rothenburg also applied to laypersons in the Komtur’s service; in the city itself, at Detwang, Reutsachsen, Hemmendorf, and elsewhere in the city’s rural jurisdiction, they were subject like other persons associated with or dependent on the Teutonic Order to the high and low jurisdiction of the imperial city.\nInstances: 1. mayor and council of the imperial city of Rothenburg (1536); 2. Imperial Chamber Court (1537–1544).\nDeclaration of Emperor Charles V of 1541 concerning King Ruprecht’s exemption privilege for the Teutonic Order (Q 31).\n\nContents notes: process register begins 1537.\nPrevious instance: Rothenburg ob der Tauber (imperial city; now Ansbach district), mayor and council."
     }
   ],
+  "facts": [
+    {
+      "person": "Wolfgang von Rosenberg",
+      "personTitle": [
+        "Komtur zu Rothenburg"
+      ],
+      "type": "generic",
+      "content": "was involved in a dispute over whether the town court or the Teutonic Order had jurisdiction over his servants after one of them killed a townsman’s pig."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "König Ruprecht",
@@ -31,12 +41,6 @@
     },
     {
       "person": "Walter von Cronberg"
-    },
-    {
-      "person": "Wolfgang von Rosenberg",
-      "personTitle": [
-        "Komtur"
-      ]
     }
   ]
 }

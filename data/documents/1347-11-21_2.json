@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1347-11-21",
   "place": "Nürnberg",
   "label": "Uissigheim",
@@ -19,14 +18,12 @@
   ],
   "facts": [
     {
-      "person": "vogt_zu_Durn",
-      "personTitle": [
-        "Vogt zu Dürn"
-      ],
+      "person": "Eberhard von Rosenberg",
       "type": "generic",
-      "content": "had held imperial dependent peasants in the Odenwald and on the Kocher on behalf of the empire."
+      "content": "held imperial dependent peasants in the Odenwald and on the Kocher on behalf of the empire; the source copies disagree whether his office was at Dürn or Walldürn."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Kraft von Hohenlohe"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1347",
   "label": "Uissigheim",
   "entries": [
@@ -12,11 +11,12 @@
   ],
   "facts": [
     {
-      "subject": "An unidentified von Rosenberg",
+      "subject": "the von Rosenberg",
       "type": "generic",
       "content": "was present at the settlement of Gerlach Sledorn’s accounts."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Eberhard von Rosenberg"

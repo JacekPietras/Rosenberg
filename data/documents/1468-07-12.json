@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1468-07-12",
   "label": "Uissigheim",
   "entries": [
@@ -25,9 +24,10 @@
     {
       "subject": "the von Rosenberg family",
       "type": "generic",
-      "content": "held Fritz Zobel von Guttenberg’s share of Schüpf Castle as a pledge when he consented to the castle opening agreement with the Archbishop of Mainz."
+      "content": "held Fritz Zobel von Guttenberg’s share of Schüpf Castle as a pledge; Fritz consented to the castle opening agreement with the Archbishop of Mainz."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Erzbischof Adolf",

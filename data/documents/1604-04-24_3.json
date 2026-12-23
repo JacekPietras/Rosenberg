@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1604-04-24",
   "label": "Uissigheim",
   "entries": [
@@ -13,10 +12,15 @@
       "english": "Acknowledgment by Albrecht Christoph von Rosenberg, acting as feudal representative for the two brothers Georg Albrecht and Philipp Ludwig von Seckendorf (‘Seckendorf’) Aberdar of Sugenheim, concerning various fief properties and estates at Ezelheim (‘Etzelheim’)."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
-    },
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "acted as feudal representative for Georg Albrecht and Philipp Ludwig von Seckendorf in an acknowledgment concerning their fiefs and properties at Ezelheim."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Georg Albrecht von Seckendorf"
     },

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1330",
   "label": "Uissigheim",
   "entries": [
@@ -14,9 +13,10 @@
     {
       "person": "Eberhard von Rosenberg",
       "type": "generic",
-      "content": "received a command from Wolfram, Bishop zu Würzburg."
+      "content": "received an order from Wolfram, Bishop of Würzburg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Wolfram",

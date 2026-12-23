@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1504-11",
   "place": "sine loco",
   "label": "Uissigheim",
@@ -11,9 +10,12 @@
       "english": "The anonymous author of the history and deeds of Wilwolt von Schaumburg—probably Ludwig von Eyb the Younger (d. 1521)—judges the Bavarian-Palatine War as follows: The Bavarian War is still fresh in memory and produced nothing worthwhile. As a warning to posterity, let it be told how foolishly Duke Ruprecht's (of the Palatinate) party acted. The Duke entrusted the conduct of the war to a Bavarian (Jörg Wisbeck, Georg von Rosenberg, Adam von Törring), who had never in his life properly seen, much less conducted, a major war. Although Duke Jörg of Bavaria-Landshut had appointed Herr Wilwolt von Schaumburg Oberbefehlshaber for wartime for life, they denied him this honour and preferred to ruin the cause according to their own judgment. Wilwolt had conquered Friesland (for Saxony) with little money. The Palatine captains, by contrast, thought of nothing but the treasury tower (in Landshut), with its 1,200,000 Rhenish florins and barrels of pearls and jewels, also worth about 300,000 Rhenish florins. They squandered all of it, together with the provisions, supplies, guns, and powder available in abundance, within a year, along with the whole land, worth half a kingdom. They recruited so many troops (especially Bohemians) that they could wage war against the entire Holy Empire. Had the King of the Romans not defeated the Bohemians and driven these guests away, they would have threatened Bavaria more than its enemies did. The Bohemians would have subdued towns, castles, villages, and all Bavaria, and threatened the whole Roman Empire. Instead of making the most capable man (=Wilwolt) captain, the captains had to submit to the King's judgment and lost everything—their treasure and most of their land and people."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Georg von Rosenberg"
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "was named among the captains entrusted with conducting the war by Duke Ruprecht."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

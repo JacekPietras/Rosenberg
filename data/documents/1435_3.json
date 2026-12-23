@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1435",
   "label": "Uissigheim",
   "entries": [
@@ -60,10 +59,15 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Anselm von Rosenberg"
-    },
+      "person": "Anselm von Rosenberg",
+      "type": "generic",
+      "content": "Was one of the parties to a 1435 arbitration over water rights at Breitenau."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Eberhard von Riedern"
     },

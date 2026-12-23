@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1535",
   "label": "Uissigheim",
   "entries": [
@@ -49,5 +48,6 @@
       "content": "was the subject of further negotiations toward an agreement with the upperland cities.",
       "date": "1539-01"
     }
-  ]
+  ],
+  "need_fact_review": false
 }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1750",
   "label": [
     "to review",
@@ -19,6 +18,14 @@
       "english": "Enclosures to a memorandum by the Eichstätt delegation concerning the high jurisdiction claimed by Electoral Bavaria over Eichstätt localities (copies).\n\nNotes on contents: Printed item: *Species facti* concerning the noble localities of the von Rosenberg and Hirnheim families in the Jettenhofen district."
     }
   ],
+  "facts": [
+    {
+      "subject": "the estates of the lords von Rosenberg and von Hirnheim",
+      "type": "generic",
+      "content": "were described in a printed case concerning the high jurisdiction claimed by Bavaria over noble territories in the Jettenhofen district."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

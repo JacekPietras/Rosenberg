@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1558",
   "label": "Uissigheim",
   "research": "The 1558 item in the Haltenbergstetten-Laudenbach court files names Georg Beyel of Oberstetten as house servant of Zaisolf von Rosenberg and mentions a quarrel at a castle (https://www.landesarchiv-bw.de/plink/?f=3-75071). The contemporary 1558 settlement expressly names Zaisolf of Haltenbergstetten (1558-07-21_2.json), and Oberstetten is a neighboring locality of Niederstetten (https://www.niederstetten.de/stadtinfo-wirtschaft/daten-fakten). The distinctive name, date and local household and court context strongly support the Uissigheim Rosenberg attribution. The regest leaves the castle unnamed, and the later items concern separate matters.",
@@ -11,15 +10,20 @@
       "english": "Criminal cases, settlements of feuds, and other cent court matters, chiefly in the lordship of Haltenbergstetten.\n\nTerm: 1558, 1670–1705, 1729, 1746.\n\nContains: 1. Georg Beyel of Oberstetten’s settlement of feud, a servant of Zaisolph von Rosenberg (quarrel in the castle, threats), 1558; 2. wanted notices from external chanceries and offices, 1660, 1680, 1690, 1700–1705, 1729; 3. protest by the Niederstetten court against the lordship’s appointment of cent court jurors, 160; 4. appointment of Ernst Hammer of Dreischwingen as knacker, 1746.\n\nExtent: 1 file."
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "was Georg Beyel’s master; Beyel served as his house servant and settled a feud after a quarrel at a castle and threats."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "niederstetten"
     },
     {
       "place": "oberstetten"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

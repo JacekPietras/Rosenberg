@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1624",
   "label": [
     "to review",
@@ -19,6 +18,7 @@
       "english": "Petition by Adam Bender of Oberwöllstadt to Archbishop Johann Schweickard seeking the release of his daughter from serfdom; she had married Lorenz Banzen of Hirschlanden, a place under the jurisdiction of the Rosenberg barons.\n\nContents and enclosures: the Archbishop's instruction to the Krautheim revenue office."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "hirschlanden"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1563-10-28",
   "label": [
     "to review",
@@ -16,10 +15,15 @@
       "english": "Request by Eberhard von Stetten to Emperor Ferdinand for the grant of a high court; disputes between Hohenlohe and Stetten over high-court jurisdiction at Kocherstetten, Mäusdorf, Vogelsberg, and Lasbach; proceedings before the feudal court in Würzburg; Hohenlohe’s appeal to the Imperial Chamber Court; grant of judicial rights as a hereditary Hohenlohe male fief.\n\nContents: Item 29: agreement between Albrecht von Rosenberg, as mediator, and Eberhard von Stetten concerning the Stetten high court"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
-    },
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "mediated an agreement with Eberhard von Stetten concerning the Stetten high court."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Eberhard von Stetten"
     },

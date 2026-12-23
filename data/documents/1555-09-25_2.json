@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1555-09-25",
   "label": "Uissigheim",
   "entries": [
@@ -13,13 +12,18 @@
       "english": "Albrecht von Rosenberg zu Boxberg confirms to the mayor and council of the city of Nuremberg receipt of their share of the 39,000 florins that the estates of the former eleven-year Swabian League were to pay him within three months in accordance with King Ferdinand's arbitration award of 14 June 1555. Sealer (and signatory): the issuer."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Albrecht von Rosenberg",
       "personTitle": [
         "zu Boxberg"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "confirmed receipt from Nuremberg of its share of the 39,000 gulden settlement payment owed under King Ferdinand’s arbitration award of 14 June 1555."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "nuremberg"
     }

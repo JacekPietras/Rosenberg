@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1365-03-08",
   "label": "Uissigheim",
   "entries": [
@@ -45,43 +44,21 @@
   ],
   "facts": [
     {
-      "person": "Berthold von Zwingenberg",
-      "type": "generic",
-      "content": "was held prisoner by Kraft von Hohenlohe the Elder and his heirs and was not to be released without their will and word."
-    },
-    {
-      "person": "Berthold von Zwingenberg",
-      "type": "generic",
-      "content": "undertook to present himself at Lichteneck [?] by the coming Weißer Sonntag and, when summoned by Kraft von Hohenlohe, within fourteen days [?]."
-    },
-    {
-      "person": "Berthold von Zwingenberg",
-      "type": "generic",
-      "content": "swore on the saints to keep his undertaking and sealed it."
-    },
-    {
-      "person": "Berthold von Zwingenberg",
-      "personTitle": [
-        "Edelknecht"
-      ],
-      "type": "title"
-    },
-    {
-      "person": "Kraft von Hohenlohe",
-      "personTitle": [
-        "der Alte"
-      ],
-      "type": "title"
-    },
-    {
       "person": "Eberhard von Rosenberg",
       "type": "generic",
       "content": "had his house named as the place where Kraft von Hohenlohe could summon Berthold von Zwingenberg."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "person": "Kraft von Hohenlohe",
+      "personTitle": [
+        "der Ältere"
+      ]
     },
     {
-      "person": "Wiprecht von Dürn",
-      "type": "generic",
-      "content": "sealed Berthold von Zwingenberg’s undertaking at his request."
+      "person": "Wiprecht von Dürn"
     }
   ]
 }

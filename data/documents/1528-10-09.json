@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1528-10-09",
   "label": "Uissigheim",
   "entries": [
@@ -40,6 +39,7 @@
       "content": "requested that Rothenburg’s mayor and council authenticate the charter of 7 April 1516 concerning disputes between the House of Mergentheim and the Rosenberg brothers."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

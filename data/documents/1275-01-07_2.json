@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1275-01-07",
   "label": "Uissigheim",
   "entries": [
@@ -18,10 +17,15 @@
       "english": "Bishop Berthold [von Sternberg] of Würzburg, with the consent of his cathedral chapter, incorporates into Stift Haug (the church of St. John at Houge) in Würzburg the parish church at Versbach (Verspach), whose right of patronage the Stift already holds. The parish church's revenues are to supplement the prebendal income of the canons, which has fallen sharply because of war and unrest. The Stift must, however, appoint a permanent vicar for the parish church and provide him with sufficient income to meet the payments due from him to the bishop and archdeacon. Seals: the bishop (1) and cathedral chapter (2). Witnesses: Manegold von Neuburg, cathedral provost; Heinrich von Sternberg, cathedral provost of Bamberg; Herman von Sternberg, archdeacon; Hartmann von Heldrungen, provost of the Stift at Ansbach ; Konrad [von Theilheim], cathedral cantor; Rudolf [von Hürnheim], cathedral scholaster; Werner von Tannenberg and Magister Gregor, archdeacons; Arnold [von Spiesheim], cathedral custodian; Friedrich [von Homburg], cathedral porter; cathedral canons Simon von Schlitz, Ludwig von Homburg, Arnold von Uissigheim, Heinrich von Wechmar, [Friedrich] von Stollberg, Wolfram von Leinach, and Albert von Löwenstein; the dean of Stift Neumünster; Servatius, its scholaster; and Dieter [von Gamburg], its cantor. Notes: summaries (15th and 18th centuries). Authentication: two seals, slightly damaged, hanging from red and white and red and green wool threads. The witnesses are also listed again, with the variant Konrad [von Thalheim]. Authentication: two seals hanging from red and white and red and green wool threads, both slightly damaged."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Arnold von Uissigheim"
-    },
+      "person": "Arnold von Uissigheim",
+      "type": "generic",
+      "content": "was a canon of Würzburg Cathedral."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Berthold von Sternberg",
       "personTitle": [

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1556",
   "label": [
     "to review",
@@ -16,9 +15,12 @@
       "english": "Letter from Albrecht von Rosenberg. Drafts of letters to Albrecht.\n\nTerm: 1556–1560\n\nExtent: 7 documents."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "wrote and received letters, with drafts of letters addressed to him, during 1556–1560."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

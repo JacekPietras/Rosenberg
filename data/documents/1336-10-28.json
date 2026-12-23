@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1336-10-28",
   "place": "Nürnberg",
   "label": "Uissigheim",
@@ -12,6 +11,18 @@
       "english": "Emperor Ludwig prohibits claims or demands against those settled at Mergentheim who are accused of attacking his chamber servants, the Jews, since he has reserved judgment in this matter to himself."
     }
   ],
+  "facts": [
+    {
+      "person": "Arnold von Uissigheim",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "generic",
+      "content": "led the persecution of Jews in Franconia.",
+      "date": "1336-07"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "nuremberg"

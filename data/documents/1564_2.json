@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1564",
   "label": "Uissigheim",
   "entries": [
@@ -78,10 +77,20 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "arrived in Gotha to meet Duke Johann Friedrich of Saxony."
     },
+    {
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "called a meeting of the Odenwald knighthood at Miltenberg."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "brandenburg"
     },

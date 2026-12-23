@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1562-11-09",
   "label": "Uissigheim",
   "entries": [
@@ -24,6 +23,14 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "subject": "Unterschüpf",
+      "type": "generic",
+      "content": "was granted market rights and a coat of arms by Emperor Ferdinand at Albrecht von Rosenberg’s request."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Rosenberg"

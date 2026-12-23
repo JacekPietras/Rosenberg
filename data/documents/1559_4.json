@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1559",
   "label": "Uissigheim",
   "entries": [
@@ -12,12 +11,12 @@
   ],
   "facts": [
     {
-      "subject": "the lords von Rosenberg",
+      "subject": "the Lords von Rosenberg",
       "type": "generic",
-      "content": "drove their sheep from Sachsenflur to the Tauber across Edelfingen territory.",
-      "date": "1560"
+      "content": "drove sheep from Sachsenflur to the Tauber across Edelfingen territory."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "edelfingen"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1409-02-15",
   "place": "Heidelberg",
   "label": "Uissigheim",
@@ -11,14 +10,25 @@
       "english": "Konrad von Rosenberg the Younger acknowledges owing 491 florins: 300 pounds of hellers for the king’s subjects who had been pledged from the Empire to his ancestors and whom the king has redeemed, 50 florins for oats, and the remainder for his pay from Lombardy, Nuremberg, Heidelberg, and other matters and debts. The king promises payment at Martinmas. As to Conrad’s claim concerning a farm, the king will investigate it and do what is due."
     }
   ],
+  "facts": [
+    {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "der Jüngere"
+      ],
+      "type": "generic",
+      "content": "was owed 491 gulden by King Ruprecht for the royal subjects pledged to his ancestors, oats, and pay for service at Lamparth, Nuremberg and Heidelberg, among other matters; the king promised payment at Martinmas and agreed to investigate Konrad’s claim concerning a farm."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "heidelberg"
     },
     {
-      "person": "Konrad von Rosenberg",
+      "person": "König Ruprecht",
       "personTitle": [
-        "der Jüngere"
+        "König"
       ]
     },
     {

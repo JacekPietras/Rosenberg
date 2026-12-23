@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1226-09-30",
   "label": [
     "to review",
@@ -16,6 +15,24 @@
       "english": "Archbishop Siegfried II declares that he has settled his boundary dispute with Bronnbach Abbey.\n\nArchbishop Siegfried II declares that, at the petition of his vicedominus Konrad and Heinrich, he has settled his dispute with Bronnbach Abbey concerning the boundaries of a wood in his village of Külsheim, as those representatives had determined the boundaries under oath. He further commands that the termini communitatis remain there.\n\nWitnesses: Provost Gerboto, Dean Cristan, Reinolt, provost of St Severus in Erfurt, Lutheger, provost of Rasdorf, Domherr Albert von Kugelnberg at Mainz, Rudolf, dean of Cimmerin, Burchart, priest of Grünsfeld, and Gernot, priest of Hausen. Laymen: Friedrich von Rannenberg, Heinrich Vitzthum von Rudincheim, Gottfried von Kugelnberg, and Diether von Heidebach."
     }
   ],
+  "facts": [
+    {
+      "person": "Arnold von Uissigheim",
+      "type": "parent",
+      "of": "Eberhard von Uissigheim"
+    },
+    {
+      "person": "Arnold von Uissigheim",
+      "type": "generic",
+      "content": "served as a castleman of Gamburg."
+    },
+    {
+      "person": "Eberhard von Uissigheim",
+      "type": "generic",
+      "content": "served as a castleman of Gamburg."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bronnbach"

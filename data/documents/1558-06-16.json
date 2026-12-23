@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1558-06-16",
   "label": "Uissigheim",
   "entries": [
@@ -30,6 +29,17 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Kunz von Rosenberg",
+      "personTitle": [
+        "zu Waldmannshofen"
+      ],
+      "type": "generic",
+      "content": "was named among the sealers of the marital settlement and property provisions made by Helfant von Giech for his wife Eva."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "ebrach"
@@ -43,12 +53,6 @@
     },
     {
       "person": "Georg Voit"
-    },
-    {
-      "person": "Kunz von Rosenberg",
-      "personTitle": [
-        "zu Waldmannshofen"
-      ]
     }
   ]
 }

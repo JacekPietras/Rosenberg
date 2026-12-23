@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1451-06-23",
   "label": "Uissigheim",
   "entries": [
@@ -38,8 +37,14 @@
   "facts": [
     {
       "person": "Erasmus von Rosenberg",
-      "type": "generic",
-      "content": "issued a Revers concerning the quarter of Rosenberg Castle and its outer bailey."
+      "type": "estate",
+      "placeIds": [
+        "rosenberg-town"
+      ],
+      "estateType": "acquired",
+      "propertyType": "castle",
+      "tenure": "fief",
+      "description": "The quarter of Rosenberg Castle and its outer bailey, previously held by Eberhard von Rosenberg der Ältere as a Mannlehen from the Palatinate."
     },
     {
       "person": "Eberhard von Rosenberg",
@@ -47,9 +52,10 @@
         "der Ältere"
       ],
       "type": "generic",
-      "content": "had previously held the quarter of Rosenberg Castle and its outer bailey from the Palatinate as a Mannlehen."
+      "content": "had previously held a quarter of Rosenberg Castle and its outer bailey from the Palatinate as a Mannlehen"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

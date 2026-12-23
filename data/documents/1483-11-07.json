@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1483-11-07",
   "label": "Uissigheim",
   "entries": [
@@ -31,6 +30,7 @@
       "content": "attended proceedings concerning the inheritance of Bernhard von Talheim before Elector Philipp of the Palatinate."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bernhard Schenk"

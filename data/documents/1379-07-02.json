@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1379-07-02",
   "label": "Uissigheim",
   "entries": [
@@ -19,16 +18,30 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Anna von Rosenberg"
+      "person": "Anna von Rosenberg",
+      "type": "parent",
+      "of": "Hans Pahl von Grünsfeld",
+      "ofTitle": [
+        "Edelknecht",
+        "der Ältere"
+      ]
     },
     {
       "person": "Hans Pahl von Grünsfeld",
       "personTitle": [
         "Edelknecht",
         "der Ältere"
-      ]
+      ],
+      "type": "generic",
+      "content": "resigned the tithe at Großrinderfeld to its feudal lord because his mother Anna von Rosenberg had sold it to the Charterhouse."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "grossrinderfeld"
     },
     {
       "place": "wertheim"

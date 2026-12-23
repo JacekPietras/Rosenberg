@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1545",
   "label": "Uissigheim",
   "entries": [
@@ -13,12 +12,17 @@
       "english": "War records: Nördlingen and the Swabian League; claims by Hans Thomas von Rosenberg concerning Boxberg."
     }
   ],
+  "facts": [
+    {
+      "person": "Hans Thomas von Rosenberg",
+      "type": "generic",
+      "content": "was the subject of military records concerning his claims over Bocksberg."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"
-    },
-    {
-      "person": "Hans Thomas von Rosenberg"
     }
   ]
 }

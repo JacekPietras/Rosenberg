@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1607",
   "label": [
     "to review",
@@ -22,13 +21,18 @@
       "english": "Letter from Konrad von Rosenberg der Jüngere to Conrad Diener, councilor of Würzburg.\n\nDate span: 1607\n\nExtent: 1 document."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Konrad von Rosenberg",
       "personTitle": [
         "der Jüngere"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "wrote to Conrad Diener, a Würzburg councillor."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "wurzburg"
     }

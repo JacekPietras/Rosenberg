@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1553-02-23",
   "label": "Uissigheim",
   "entries": [
@@ -29,9 +28,10 @@
     {
       "person": "Albrecht von Rosenberg",
       "type": "generic",
-      "content": "received an Erblehnrevers from unnamed residents of Boxberg concerning two freeholds granted to them there."
+      "content": "received hereditary feudal acknowledgments from unnamed residents of Boxberg concerning two freeholds he had granted them there."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"

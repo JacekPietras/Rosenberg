@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1409-05-01",
   "label": "Uissigheim",
   "entries": [
@@ -24,14 +23,28 @@
       "english": "On the feast of Saints Philip and James, Arnold von Rosenberg der Ältere zu Schüpf, and his wife Elisabeth sell all his properties and rents at Oberdiepach and Crispenhoven, as well as a saltworks at Niedernhall, to the monastery for 26 gulden."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Arnold von Rosenberg",
       "personTitle": [
         "der Ältere",
         "zu Schüpf"
-      ]
+      ],
+      "type": "spouse",
+      "of": "Elisabeth von Rosenberg"
     },
+    {
+      "person": "Arnold von Rosenberg",
+      "personTitle": [
+        "der Ältere",
+        "zu Schüpf"
+      ],
+      "type": "generic",
+      "content": "Jointly with his wife Elisabeth, sold goods and dues at Oberdippach, Crispenhofen, and Niedernhall, including two salt works, to Schöntal Abbey for 26 gulden."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "schoental-monastery"
     }

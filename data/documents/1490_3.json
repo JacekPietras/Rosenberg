@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1490",
   "label": "Uissigheim",
   "entries": [
@@ -17,6 +16,7 @@
       "content": "acknowledged eight parts of Schüpf as a fief from Archbishop Berthold of Mainz."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Erzbischof Berthold",

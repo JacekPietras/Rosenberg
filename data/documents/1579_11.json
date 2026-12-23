@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1579",
   "label": "Uissigheim",
   "entries": [
@@ -13,15 +12,20 @@
       "english": "Akt the Würzburger geheimen Kanzlei, betrifft Irrungen between Konrad von Rosenberg zu Waldmannshofen and dem Deutschmeister to Mergentheim, dessen Überweiter etliche subject tenants of the ersteren to Brehmen (Baden) with Zins and rent übernommen habe"
     }
   ],
-  "mention": [
-    {
-      "place": "brehmen"
-    },
+  "facts": [
     {
       "person": "Konrad von Rosenberg",
       "personTitle": [
         "zu Waldmannshofen"
-      ]
+      ],
+      "type": "generic",
+      "content": "was in dispute with the Teutonic Master at Mergentheim over an officer’s assumption of several of Konrad’s tenant subjects at Brehmen together with their dues."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "brehmen"
     }
   ]
 }

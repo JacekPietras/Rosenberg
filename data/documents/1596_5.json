@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1596",
   "label": "Uissigheim",
   "entries": [
@@ -10,10 +9,15 @@
       "english": "Agreement between Archbishop Wolfgang of Mainz and Albrecht Christoph von Rosenberg on settling hunting and driving disputes in the Rosenberg office"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
-    },
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "made an agreement with Archbishop Wolfgang of Mainz to settle hunting and driving disputes in the Amt Rosenberg."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Erzbischof Wolfgang",
       "personTitle": [

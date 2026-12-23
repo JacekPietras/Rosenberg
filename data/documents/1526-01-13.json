@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1526-01-13",
   "label": "Uissigheim",
   "entries": [
@@ -17,9 +16,10 @@
     {
       "person": "Kunz von Rosenberg",
       "type": "generic",
-      "content": "wrote to Rothenburg interceding for Hintersassen at Ohrenbach."
+      "content": "wrote to Rothenburg interceding for its subjects at Ohrenbach."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rothenburg"

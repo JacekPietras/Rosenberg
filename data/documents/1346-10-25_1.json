@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1346-10-25",
   "label": "Uissigheim",
   "entries": [
@@ -31,17 +30,10 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "with the other guardians, sold Viernheim to Hans, reeve of Weinheim."
-    },
-    {
-      "person": "Eberhard von Rosenberg",
-      "personTitle": [
-        "Ritter"
-      ],
-      "type": "generic",
-      "content": "with the other guardians of Mainz sold the village of Viernheim with right of redemption to Johann genannt Schultheiß of Weinheim."
+      "content": "with the other guardians, sold the village of Viernheim with right of redemption to Johann gen. Schultheiß of Weinheim for 1,200 pounds Heller."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans von Bellersheim",

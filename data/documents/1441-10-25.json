@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1441-10-25",
   "label": "Uissigheim",
   "entries": [
@@ -10,10 +9,15 @@
       "english": "Letter from Konrad von Weinsberg to Eberhard von Rosenberg"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Eberhard von Rosenberg"
-    },
+      "person": "Eberhard von Rosenberg",
+      "type": "generic",
+      "content": "received a letter from Konrad von Weinsberg."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Konrad von Weinsberg"
     }

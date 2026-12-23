@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1598-1604",
   "label": "Uissigheim",
   "research": "The Bronnbach monastery lawsuit concerns disputed patronage, tithe, bailiwick and service rights at Kupprichhausen against the brothers von Rosenberg. 1591_7.json and 1592_6.json describe Bronnbach litigation over these same Kupprichhausen rights against Konrad von Rosenberg zu Schüpf/Unterschüpf. The overlapping dispute and specific place connect these unnamed brothers to the Uissigheim estate, though this inventory does not identify each brother.",
@@ -14,6 +13,14 @@
       "english": "Suit by Bronnbach Abbey against the Archbishopric of Mainz and the brothers von Rosenberg concerning disputed rights at Kupprichhausen, including the bailiwick, tithe, labor services, fiefs, and appointment of the chaplain."
     }
   ],
+  "facts": [
+    {
+      "subject": "the brothers von Rosenberg",
+      "type": "generic",
+      "content": "were sued by Bronnbach Abbey and the Archbishopric of Mainz over disputed rights at Kupprichhausen, including bailiwick, tithes, labor services, fiefs and appointment of the chaplain."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bronnbach"

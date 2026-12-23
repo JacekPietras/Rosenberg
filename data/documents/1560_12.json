@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1560",
   "label": "Uissigheim",
   "entries": [
@@ -10,12 +9,15 @@
       "english": "Dispute over a game-driving hunt on the Mergentheim territory between the Teutonic Order and Albrecht von Rosenberg zu Boxberg concerning a slain wild boar."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Albrecht von Rosenberg",
       "personTitle": [
         "zu Boxberg"
-      ]
+      ],
+      "type": "generic",
+      "content": "was involved in a dispute with the Teutonic Order over a game drive on Mergentheim territory and a slain wild boar."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

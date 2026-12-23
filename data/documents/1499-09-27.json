@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1499-09-27",
   "label": "Uissigheim",
   "transcribed": true,
@@ -37,7 +36,7 @@
         "Hofmeister"
       ],
       "type": "generic",
-      "content": "was one of the four appointed, fully empowered deputies, regents and councillors of Philipp, Administrator zu Freysing, Pfalzgraf bei Rhein and Herzog in Bayern."
+      "content": "was one of four appointed and fully empowered deputies, regents and councillors of Philipp, Administrator of Freising."
     },
     {
       "person": "Michael von Rosenberg",
@@ -45,17 +44,10 @@
         "Hofmeister"
       ],
       "type": "generic",
-      "content": "granted Georg von Welsperg as a fief half a farm at Zell under Welsperg, half a holding at Winkel behind Schloss Welsperg, and a holding at Toblach, jointly with Hans von Lamberg, Domdekan zu Freising, Ruprecht Auer, Domherr, and Warmund von Fraunberg zum Huebenstein."
-    },
-    {
-      "person": "Hans von Lamberg",
-      "personTitle": [
-        "Domdekan zu Freising"
-      ],
-      "type": "generic",
-      "content": "sealed the grant of the fief to Georg von Welsperg with his appended seal, under which the other three regents also bound themselves."
+      "content": "granted Georg von Welsperg, with the other regents, several fiefs including half a farm at Zell, half a holding at Winkel and a holding at Toblach."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "fraunberg"
@@ -65,9 +57,6 @@
     },
     {
       "place": "schloss-hubenstein"
-    },
-    {
-      "place": "schloss-welsperg"
     },
     {
       "place": "toblach"

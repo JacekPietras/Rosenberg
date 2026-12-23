@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1598-12-08",
   "label": [
     "to review",
@@ -19,18 +18,60 @@
       "english": "Regest no. 22: The imperial notary Johannes Frobenius von Statt Urnen, now residing at Creilßheim, records at Hombergk Castle on the Jagst, in the old women’s chamber, the will of the bedridden Ursula von Lentersheim, née von Rosenberg, with the following provisions. Her sons and sons-in-law are to arrange a funeral befitting her rank. She endows 400 fl, the annual interest (20 fl) to be distributed among poor people. Her daughters Anna, widow of von Seckendorff zu Vhlstat; Helena von Creilßheim; and Barbara Elchin von Eyb are each to receive 25 fl, from which each is to have an armband made. The unmarried Maria von Watzendorf, who cared for the testatrix, is to receive 10 fl. Her son-in-law Hans Philipp von Creilßheim zu Homburgk is to receive 100 fl for his expenses, including the funeral; the heirs themselves are to pay for mourning clothes and shrouds. The division among her daughters of the movable property made two years earlier at Onolzbach is to remain in force, except for a cypress chest with linen and silverware. That chest and its contents, as well as the testatrix’s bed, go to her daughter Helena von Crailßheim. The four daughters are to divide the existing silverware among themselves; Amaley von Venningen is to be compensated by her sisters in money, initially in the form of interest from a non-callable capital bond. The testatrix’s set of table beakers is to pass intact to Helena von Creilßheim, who is to compensate her sisters with other silverware. If Amaley von Venningen’s daughter, Margareta Magdalena, married to a Nothafft, persists in the dissolute life and conduct she has begun and continues to be disobedient to her husband and otherwise troublesome, she is to be excluded from the inheritance; if she improves, she is to receive her mother’s share after the testatrix’s death. If she dies childless, her share is to pass to the testatrix’s other daughters or their heirs. Witnesses: (1) Hans Werner von Wolmershaußen zu Amlishagen; (2) Hans Wolf Fuchs zu Domheim, Burleschwaben und Naidenfeld; (3) Dr. jur. utr. Sebastian Dietterich zu Schwebischen Hall; (4) Johann Hetzner, Pfarrer zu Hengstfeldt; (5) Friedrich Wiedeman, Pfarrer zu Gronningen; (6) Balthasar Schur, Pfarrer zu Homburgk; and (7) Georg Baumeister, Vogt there. Signature: A."
     }
   ],
+  "facts": [
+    {
+      "person": "Ursula von Rosenberg",
+      "personTitle": [
+        "von Lentersheim"
+      ],
+      "type": "parent",
+      "of": "Anna von Seckendorf"
+    },
+    {
+      "person": "Ursula von Rosenberg",
+      "personTitle": [
+        "von Lentersheim"
+      ],
+      "type": "parent",
+      "of": "Helena von Creilßheim"
+    },
+    {
+      "person": "Ursula von Rosenberg",
+      "personTitle": [
+        "von Lentersheim"
+      ],
+      "type": "parent",
+      "of": "Barbara Elchin von Eyb"
+    },
+    {
+      "person": "Ursula von Rosenberg",
+      "personTitle": [
+        "von Lentersheim"
+      ],
+      "type": "parent",
+      "of": "Amaley von Venningen"
+    },
+    {
+      "person": "Amaley von Venningen",
+      "type": "parent",
+      "of": "Margaretha Magdalena Nothafft"
+    },
+    {
+      "person": "Ursula von Rosenberg",
+      "personTitle": [
+        "von Lentersheim"
+      ],
+      "type": "generic",
+      "content": "made a will endowing 400 florins, with 20 florins annual interest to be distributed among poor people, and assigning legacies and movable property among her daughters."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "amlishagen"
     },
     {
       "place": "seckendorff"
-    },
-    {
-      "person": "Ursula von Rosenberg",
-      "personTitle": [
-        "von Lentersheim"
-      ]
     }
   ]
 }

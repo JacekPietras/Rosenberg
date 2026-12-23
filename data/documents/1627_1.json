@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1627",
   "label": "Uissigheim",
   "research": "The Ludwigsburg file includes the 1628 commission to divide Edelfingen subjects held jointly by the Teutonic Order, Rosenberg and Adelsheim. 1601-02_1.json records the Edelfingen village ordinance made by brothers Albrecht Christoph and Georg Sigmund von Rosenberg with the Teutonic Order and Adelsheim guardians, explicitly naming their Franconian seats. 1623_4.json identifies the same three parties’ Edelfingen division proceedings. This specific joint jurisdiction identifies the family; the separate Talheim commission is not individually attributed.",
@@ -11,6 +10,15 @@
       "english": "Imperial commission to Heinrich von Metternich, Bavarian councillor and governor at Heidelberg, dean of the collegiate church at Wimpfen im Tal and canon of Worms, and Dr. iur. Kaspar Stolzenkampf, Bavarian councillor, as subdelegates of Electoral Bavaria, to divide the subjects at Edelfingen formerly held jointly by the Teutonic Order at Mergentheim on one side and the von Rosenberg and von Adelsheim families on the other, 22 September 1628 [regest and excerpt from the Mergentheim treasury account]; imperial commission to the same Bavarian subdelegates to divide the subjects at Talheim formerly held in the Ganerbschaft jointly by the Teutonic Order, Hans Ludwig von Frauenberg zu Talheim, and Anna Rosina von Venningen née von Talheim, widow [of Johann Dietrich von Venningen], 28 September 1628 [regest].\n\nDate range: 1627–1641."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "held subjects jointly with the Teutonic Order and von Adelsheim family at Edelfingen; an imperial commission ordered their division on 22 September 1628.",
+      "date": "1628-09-22"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "adelsheim"

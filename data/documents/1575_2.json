@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1575",
   "label": "Uissigheim",
   "entries": [
@@ -23,7 +22,21 @@
         "zu Waldmannshofen"
       ],
       "type": "generic",
-      "content": "was permitted by Count Konrad of Castell to assign his wife lifelong use of one third of the tithe at Adelhofen and to secure 600 Gulden for his daughter and granddaughter."
+      "content": "was permitted by Count Konrad of Castell to assign his wife lifelong use of one third of the tithe at Adelhofen, held as a Rittermann fief, beginning at his death."
+    },
+    {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "zu Waldmannshofen"
+      ],
+      "type": "generic",
+      "content": "was permitted to charge his fief heirs with paying 600 gulden to his daughter and granddaughter after his wife’s death under the stated conditions."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "adelhofen"
     }
   ]
 }

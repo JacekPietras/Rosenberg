@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1502",
   "label": "Uissigheim",
   "entries": [
@@ -10,15 +9,20 @@
       "english": "Correspondence between Graf Erasmus von Wertheim, Georg von Rosenberg, and Pfalzgraf Philipp bei Rhein concerning the proceedings before the Electoral Palatinate to settle their feud.\n\nDate range: 1502."
     }
   ],
+  "facts": [
+    {
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "Corresponded with Count Asmus of Wertheim and Count Palatine Philipp concerning proceedings before the Palatinate to settle their feud."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Erasmus von Wertheim",
       "personTitle": [
         "Graf von Wertheim"
       ]
-    },
-    {
-      "person": "Georg von Rosenberg"
     }
   ]
 }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1619",
   "label": "Uissigheim",
   "entries": [
@@ -10,10 +9,15 @@
       "english": "Miscellaneous letters to Count Georg Friedrich of Hohenlohe-Weikersheim.\n\nDate range: 1604–1619\n\nContains: 3. Forwarding of a letter by Albrecht Christoph von Rosenberg.\n\nExtent: 3 letters"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
-    },
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "forwarded a letter to Count Georg Friedrich of Hohenlohe-Weikersheim."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Georg Friedrich von Hohenlohe",
       "personTitle": [

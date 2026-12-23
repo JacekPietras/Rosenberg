@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1346-09-23",
   "label": "Uissigheim",
   "entries": [
@@ -20,6 +19,7 @@
       "content": "with the other guardians of Mainz acknowledged a debt to Konrad genannt zu Löwenstein of Frankfurt on behalf of the archbishop and the church."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans von Bellersheim"

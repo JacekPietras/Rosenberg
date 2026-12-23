@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1423-02-06",
   "label": "Uissigheim",
   "entries": [
@@ -13,6 +12,17 @@
       "english": "Erkinger von Seinsheim zu Westerndorf [= Wässerndorf] and his wife Barbara sell their properties, serfs, rents, and dues at Gelchsheim to Eberhard Rude, Komtur zu Würzburg, for 37 Rhenish florins. Seal 1 = witness 1; seal 2 = witness 2; seal 3: Reinhard von Uissigheim, Amtmann zu Gelchsheim. Sealing/authentication: three attached seals."
     }
   ],
+  "facts": [
+    {
+      "person": "Reinhard von Uissigheim",
+      "personTitle": [
+        "Amtmann zu Gelchsheim"
+      ],
+      "type": "generic",
+      "content": "sealed Erkinger von Seinsheim and Barbara’s sale of their goods, serfs, rents and dues at Gelchsheim to Eberhard Rüde, Komtur zu Würzburg, for 37 gulden."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Eberhard Rüd",
@@ -22,12 +32,6 @@
     },
     {
       "person": "Erkinger von Seinsheim"
-    },
-    {
-      "person": "Reinhard von Uissigheim",
-      "personTitle": [
-        "Amtmann zu Gelchsheim"
-      ]
     }
   ]
 }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1394-11-15",
   "label": "Uissigheim",
   "entries": [
@@ -44,6 +43,7 @@
       "content": "issued a feudal acknowledgment to Archbishop Konrad of Mainz."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Erzbischof Konrad",

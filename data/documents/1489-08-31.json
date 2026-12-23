@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1489-08-31",
   "label": "Uissigheim",
   "entries": [
@@ -28,9 +27,10 @@
         "zu Uissigheim"
       ],
       "type": "generic",
-      "content": "sat among the Palatinate court judges and councillors deciding a dispute over the Forsthube at Kaiserslautern."
+      "content": "sat among the Palatine court judges and councillors deciding a dispute over the Forsthube at Kaiserslautern."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bernhard zu Eberstein",

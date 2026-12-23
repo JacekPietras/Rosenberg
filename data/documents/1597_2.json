@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1597",
   "label": "Uissigheim",
   "entries": [
@@ -492,6 +491,14 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg lords",
+      "type": "generic",
+      "content": "disputed with Electoral Mainz, Würzburg, and Bronnbach Abbey over lordship and parish appointment at Kupprichhausen."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bronnbach"

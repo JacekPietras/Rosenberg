@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1566",
   "label": "Uissigheim",
   "entries": [
@@ -82,16 +81,11 @@
     {
       "person": "Albrecht von Rosenberg",
       "type": "generic",
-      "content": "was sentenced to death for participating in the Grumbach disputes and insulting Elector August of Saxony through defamatory writings.",
+      "content": "was sentenced to death in May for participating in the Grumbach disputes and insulting Elector August of Saxony through defamatory writings.",
       "date": "1566-05"
-    },
-    {
-      "person": "Albrecht von Rosenberg",
-      "type": "generic",
-      "content": "was in the emperor’s custody.",
-      "date": "1566-06"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "grumbach"

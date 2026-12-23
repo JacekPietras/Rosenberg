@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1720-09-12",
   "label": "Uissigheim",
   "research": "The archive describes a Niederndorf subfief from the estate of Ober-Melsendorf and identifies earlier successive owners as von Rosenberg and von Dachenrod. 1575_4.json names the specific Obermelsendorf knightly estate transferred to the brothers Konrad, Albrecht Christoph and Georg Sigmund von Rosenberg and its later sale; 1593-03-25.json identifies Christoph von Dachröden as holder of Obermelsendorf. The same estate and succession link the earlier Rosenberg holders to the Uissigheim Rosenberg family, although the 1720 abstract supplies no names or dates for their tenure.",
@@ -14,6 +13,14 @@
       "english": "Fief charter of the Bishop of Würzburg Johann Philipp Franz for Hannibal Friedrich v. Crailsheim concerning the tithe at Niederndorf near Burgebrach. (The owners of the Ober-Melsendorf estate—the von Rosenberg family, then von Dachenrod, then Arnold Graf von Huyn and Cleven Freiherr von Amsterode and Wachtendumb—granted individual parcels as subfiefs to other families, including von Crailsheim; most recently, after Wolf Bernhard’s death, to his son Crafft von Crailsheim. The aforementioned count, however, had sold it to the Würzburg chapter six generations earlier.)\nDated 12 September 1720."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "formerly held the Ober-Melsendorf estate and granted individual portions as subfiefs to other families, including the von Crailsheim."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

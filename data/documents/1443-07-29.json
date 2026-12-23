@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1443-07-29",
   "label": "Uissigheim",
   "entries": [
@@ -26,14 +25,15 @@
   ],
   "facts": [
     {
+      "person": "Hans von Rosenberg",
+      "type": "sibling",
+      "of": "Konrad von Rosenberg"
+    },
+    {
       "person": "Konrad von Rosenberg",
       "type": "generic",
-      "content": "inherited the estate at Tauberrettersheim from his brother Johann and sold it to Stefan von Leuzenbronn, then relinquished his rights so the Neumünster chapter could enfeoff the buyer."
+      "content": "inherited the estate at Tauberrettersheim from his brother Johann and sold it to Stefan von Leuzenbronn; he relinquished his rights so the Neumünster chapter could enfeoff the buyer."
     }
   ],
-  "mention": [
-    {
-      "person": "Hans von Rosenberg"
-    }
-  ]
+  "need_fact_review": false
 }

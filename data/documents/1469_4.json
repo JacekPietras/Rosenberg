@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1469",
   "label": [
     "Uissigheim",
@@ -13,6 +12,14 @@
       "english": "In the same year mentioned above, Adolf, Erzbischof zu Mainz, Rudolf, Bischof zu Würzburg, and Friedrich, Pfalzgraf bei Rhein and Herzog zu Bayern, who was Philipp’s guardian, assembled troops with the help of the townspeople of the realm and laid siege to Boxberg Castle, which belonged to Georg von Rosenberg, Arnold von Rosenberg, and Michael von Rosenberg. Highway robbers and the most wicked plunderers habitually took refuge there. Almost heedless of their salvation, they defied imperial orders and impiously disturbed the common peace of the realm. They robbed travelers indiscriminately of their possessions and committed previously unheard-of crimes against the Lord’s priests. With sacrilegious hands they castrated ministers of the Church by cutting off their genitals. Some of the victims died in unbearable pain. They then devised iron instruments secured by cleverly concealed locks. With these they squeezed the testicles of clergy and laymen alike and compelled the wretches to come wherever they ordered, since only the robbers could open the locks. By these deeds and many other evils of the same kind, they earned lasting infamy and made themselves liable to certain punishment in the world below, for they sinned gravely and set others an example of wrongdoing. If a sin can be forgiven only when what was taken is returned, who could suppose that these robbers and bandits would escape eternal damnation? They wrongfully plunder whatever they can, return nothing, and die without making restitution. In the following year the siege tightened. The princes mentioned above pressed the attack on the castle and finally stormed and captured it. Sixty nobles had gathered inside to defend it, and all fled. The siege had lasted twenty-one days, during which the besiegers kept battering the castle fiercely with cannon and siege engines without pause. The captured castle was later returned to the Rosenbergs on certain conditions. These events took place in the following year on Maundy Thursday. From there the princes moved their army to Schüpf, a rather well-fortified castle, besieged it for eight days, and finally razed it to the ground on the octave of Easter."
     }
   ],
+  "facts": [
+    {
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "had his castle at Boxberg besieged by the archbishop of Mainz, the bishop of Würzburg, and the Count Palatine; it was captured the following year and later restored to the Rosenbergs under conditions"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Arnold von Rosenberg"
@@ -33,7 +40,7 @@
       ]
     },
     {
-      "person": "Georg von Rosenberg"
+      "place": "mainz"
     },
     {
       "person": "Michael von Rosenberg"
@@ -43,6 +50,9 @@
     },
     {
       "place": "rosenberg-town"
+    },
+    {
+      "place": "wurzburg"
     }
   ]
 }

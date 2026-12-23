@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1486-11-27",
   "place": "Andernach",
   "label": "Uissigheim",
@@ -11,6 +10,14 @@
       "english": "King Friedrich imposes the imperial ban on Jörg, Arnold, and Friedrich von Rosenberg and orders assistance in favor of Bishop Rudolf of Würzburg."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "was placed under the imperial ban by King Friedrich, who ordered support for Bishop Rudolf of Würzburg."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Arnold von Rosenberg"

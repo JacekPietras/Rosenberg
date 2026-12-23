@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1624",
   "label": [
     "to review",
@@ -16,6 +15,14 @@
       "english": "Complaints by the lords von Rosenberg and neighboring nobles about their lordships being heavily burdened with troops of General Count Tilly.\n\nDate range: (1624) 1625.\n\nExtent: 1 file."
     }
   ],
+  "facts": [
+    {
+      "subject": "the Lords von Rosenberg",
+      "type": "generic",
+      "content": "complained that troops of General Count Tilly heavily burdened their lordships (records cover 1624–1625)."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

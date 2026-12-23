@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1599",
   "label": "Uissigheim",
   "entries": [
@@ -10,10 +9,15 @@
       "english": "Folios 35–66: Co-suretyship by Albrecht Christoph von Rosenberg for a loan made by Dietrich von Ehrenberg to Georg Philipp von Berlichingen, 1599–1601."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
-    },
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "stood as co-surety for a loan made by Dietrich von Ehrenberg to Georg Philipp von Berlichingen."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Georg Philipp von Berlichingen"
     }

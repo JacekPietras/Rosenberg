@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1553-05-15",
   "label": "Uissigheim",
   "entries": [
@@ -13,15 +12,27 @@
       "english": "Brandenburg feudal letter ?? for Kunz von Rosenberg concerning Waldmannshofen Castle and village. Sealer: Kunz von Rosenberg zu Walckmeßhofen\n\nSealing/authentication: 1 seal in a wooden capsule without lid"
     }
   ],
-  "mention": [
-    {
-      "place": "brandenburg"
-    },
+  "facts": [
     {
       "person": "Kunz von Rosenberg",
       "personTitle": [
         "zu Waldmannshofen"
-      ]
+      ],
+      "type": "estate",
+      "placeIds": [
+        "waldmannshofen",
+        "waldmannshofen-castle"
+      ],
+      "estateType": "kept",
+      "propertyType": "estate",
+      "tenure": "fief",
+      "description": "A Brandenburg feudal letter concerned Waldmannshofen Castle and village."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "brandenburg"
     },
     {
       "place": "waldmannshofen"

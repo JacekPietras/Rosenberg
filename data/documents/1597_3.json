@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1597-1599",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Disputes between Electoral Mainz or Seligental Abbey and Rosenberg concerning the appointment of the parish of Hemsbach and the use of the barren Grieß boundary"
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "was in disputes with Electoral Mainz and Seligental Abbey over appointment to the parish of Hemsbach and use of the barren Grieß district."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "mainz"

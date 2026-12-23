@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1536",
   "label": [
     "to review",
@@ -19,10 +18,15 @@
       "english": "Copy of a letter from Eberhard von Württemberg, Graf to his father-in-law Johann, Burggraf, 1413; alchemist: letter from the widow of Hans Schönsteiner zum Schönstein, 1464 (or 1564); copy of a philosophical letter by Albrecht Achilles, Markgraf on imperial ban and proscription in his time, concerning Kitzingen, Ulm, Passau, and Bamberg and the punishment of nobles (Georg von Rosenberg, who cut off a priest’s testicles); copy of a letter from Maximilian, Kaiser to Georg Friedrich, Markgraf concerning Wolfgang Adam von Seckendorf’s complaint about the incursion into his estate at Crottendorf, 16th century."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Georg von Rosenberg"
-    },
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "was accused in a copied letter of having castrated a priest; the source does not identify this person’s branch or date the alleged act."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Wolfgang Adam von Seckendorf"
     }

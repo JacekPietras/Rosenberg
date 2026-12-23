@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1604-04-24",
   "label": [
     "to review",
@@ -19,10 +18,15 @@
       "english": "Acknowledgment by Albrecht von Rosenberg, acting as feudal representative for the two underage brothers Georg Albrecht and Philipp Ludwig von Seckendorf Aberdar, concerning the high court and village of Sugenheim, a tithe at Rüdern, two farms, and a smallholding house at Hürfeld (‘Hürnfeld’)."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
-    },
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "acted as feudal representative for the underage brothers Georg Albrecht and Philipp Ludwig von Seckendorff concerning a high court, a village, a tithe, two farms and a smallholding house."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Georg Albrecht von Seckendorf"
     },

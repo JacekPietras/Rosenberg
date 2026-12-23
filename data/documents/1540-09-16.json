@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1540-09-16/1545-07-05",
   "label": "Uissigheim",
   "entries": [
@@ -28,6 +27,17 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Martin von Uissigheim",
+      "personTitle": [
+        "Domherr"
+      ],
+      "type": "generic",
+      "content": "was elected and confirmed as provost of Neumünster Abbey by Bishop Konrad von Bibra; the confirmation was recorded under Konrad’s successor Melchior Zobel."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Melchior Zobel",
@@ -39,12 +49,6 @@
       "person": "Konrad von Bibra",
       "personTitle": [
         "Bischof"
-      ]
-    },
-    {
-      "person": "Martin von Uissigheim",
-      "personTitle": [
-        "Domherr"
       ]
     },
     {

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1463-1473",
   "label": "Uissigheim",
   "entries": [
@@ -13,12 +12,17 @@
       "english": "Correspondence of Margrave respectively Elector Albrecht Achilles of Brandenburg concerning matters of the Franconian territories -- (\"The fifth March book / Franconian book in LXXI and LXXII\")\n\nContains among others: Georg von Rosenberg, Placker and conversion of a neck trial into a regional court through Hans von Seckendorf (fol. 13vff); Provision of mercenaries in the Turkish War; Actions with Bavaria, particularly regarding Hohenstatt, including copy of the treaty between Albrecht and Duke Ludwig of Bavaria at Prague 1463; Prisoner at Heideck; Bamberg affair"
     }
   ],
+  "facts": [
+    {
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "was identified in the archival description as a Placker (raider) in correspondence concerning the Franconian lands."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "brandenburg"
-    },
-    {
-      "person": "Georg von Rosenberg"
     },
     {
       "person": "Hans von Seckendorf"

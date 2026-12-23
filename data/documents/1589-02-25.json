@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1589-02-25",
   "label": "Uissigheim",
   "entries": [
@@ -13,17 +12,16 @@
   "facts": [
     {
       "person": "Balthasar von Rosenberg",
-      "personDeceased": true,
       "type": "spouse",
-      "of": "Attalia von Ingelheim"
+      "of": "Attalia"
     },
     {
       "person": "Balthasar von Rosenberg",
-      "personDeceased": true,
       "type": "generic",
-      "content": "held the Gerolsheim fief for his wife Attala von Ingelheim and her sisters."
+      "content": "had held the Gerolsheim fief for his wife Attala and her sisters."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans of Ingelheim"

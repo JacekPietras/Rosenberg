@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1591-10-18",
   "label": "Uissigheim",
   "research": "The archive identifies Ursula née von Sternfels as widow of Philipp Jakob von Rosenberg and describes her usufruct at Bofsheim passing to Bernhard von Sternfels. The combination of Philipp Jakob, Bofsheim, and Ursula’s specific widowhood identifies the Uissigheim Rosenberg house: see data/books/ai_2026.json for Philipp Jakob and Bofsheim and the relevant Bofsheim records. The grant itself is a later copy.",
@@ -14,15 +13,48 @@
       "english": "Copy of a charter of Bernhard von Sternenfels concerning the usufruct of the village of Bofsheim, which passed to him after the death of Ursula von Rosenberg, née von Sternfels, widow of Philipp Jakob von Rosenberg."
     }
   ],
+  "facts": [
+    {
+      "person": "Philipp Jakob von Rosenberg",
+      "personDeceased": true,
+      "type": "spouse",
+      "of": "Ursula von Rosenberg",
+      "ofTitle": [
+        "von Sternfels"
+      ],
+      "ofDeceased": true,
+      "date": "1591"
+    },
+    {
+      "person": "Philipp Jakob von Rosenberg",
+      "type": "death",
+      "diedBefore": "1591-10-18"
+    },
+    {
+      "person": "Ursula von Rosenberg",
+      "personTitle": [
+        "von Sternfels"
+      ],
+      "type": "death",
+      "diedBefore": "1591-10-18"
+    },
+    {
+      "person": "Ursula von Rosenberg",
+      "personTitle": [
+        "von Sternfels"
+      ],
+      "personDeceased": true,
+      "type": "generic",
+      "content": "held the usufruct of the village of Bofsheim, which passed to Bernhard von Sternfels after her death."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bernhard von Sternenfels"
     },
     {
       "place": "boffsheim"
-    },
-    {
-      "person": "Philipp Jakob von Rosenberg"
     },
     {
       "person": "Ursula von Sternenfels",

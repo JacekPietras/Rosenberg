@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1381-05-25",
   "place": "Germersheim",
   "label": "Uissigheim",
@@ -11,16 +10,21 @@
       "english": "Konrad von Rosenberg, Ritter, Vizedom zu Heidelberg, surrenders one quarter of Boxberg as a fief to Ruprecht the Elder, the Younger, and the Youngest. Karlsruhe copybook 532b, fol. 139; Stuttgart Palatine copybook 34."
     }
   ],
-  "mention": [
-    {
-      "place": "boxberg-town"
-    },
+  "facts": [
     {
       "person": "vitztum_zu_Heidelberg",
       "personTitle": [
         "Ritter",
         "Vizedom zu Heidelberg"
-      ]
+      ],
+      "type": "generic",
+      "content": "gave up to the elder, younger, and youngest Counts Palatine Ruprecht his quarter of Boxberg, which he held as their fief."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "boxberg-town"
     }
   ]
 }

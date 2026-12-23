@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1497-10-21",
   "label": "Uissigheim",
   "entries": [
@@ -18,10 +17,21 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Arnold von Rosenberg"
-    },
+      "person": "Arnold von Rosenberg",
+      "type": "estate",
+      "estateType": "acquired",
+      "propertyType": "estate",
+      "tenure": "fief",
+      "description": "Issued Count Michel of Wertheim a feudal acknowledgment for the previously listed fiefs and for half the village of Buch, a quarter share of its court, and a farm there.",
+      "placeIds": [
+        "buch"
+      ]
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "buch"
     }

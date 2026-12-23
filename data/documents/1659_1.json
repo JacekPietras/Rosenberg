@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1659",
   "label": "Uissigheim",
   "entries": [
@@ -21,17 +20,20 @@
       "subject": "the former von Rosenberg estates at Waldmannshofen, Schön and the Schwal",
       "type": "generic",
       "content": "passed as fiefs to the Hatzfeldt successors after the death of Albrecht Christoph von Rosenberg."
+    },
+    {
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "death",
+      "diedBefore": "1660"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht",
       "personTitle": [
         "Marggraf zu Brandenburg"
       ]
-    },
-    {
-      "person": "Albrecht Christoph von Rosenberg"
     },
     {
       "place": "nuremberg"

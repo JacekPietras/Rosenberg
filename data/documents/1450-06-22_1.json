@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1450-06-22",
   "place": "Bamberg",
   "label": "Uissigheim",
@@ -41,9 +40,10 @@
         "Marschall"
       ],
       "type": "generic",
-      "content": "attested a settlement between Duke Albrecht VI of Austria and the city of Rottweil together with the other named persons."
+      "content": "attested the settlement between Duke Albrecht VI of Austria and the city of Rottweil."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Gotfried",

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1552-03-23",
   "label": [
     "to review",
@@ -144,6 +143,7 @@
       ]
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "fulda-cathedral"

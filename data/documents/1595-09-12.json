@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1595-09-12",
   "label": "Uissigheim",
   "entries": [
@@ -34,10 +33,17 @@
     },
     {
       "person": "Amalie von Sickingen",
-      "type": "generic",
-      "content": "ceded her claims to Bofsheim to her sisters Felicitas Rüdt and Anna Susanna von Wollmershausen."
+      "type": "estate",
+      "placeIds": [
+        "boffsheim"
+      ],
+      "estateType": "sold",
+      "propertyType": "right",
+      "tenure": "unknown",
+      "description": "Ceded her claims to the village of Bofsheim to her sisters Felicitas Rüdt and Anna Susanna von Wollmershausen."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Amalie von Rosenberg",

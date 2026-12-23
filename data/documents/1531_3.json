@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1531",
   "label": "Uissigheim",
   "entries": [
@@ -50,6 +49,7 @@
       "date": "1532-01"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "katzenelnbogen"

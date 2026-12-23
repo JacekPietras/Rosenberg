@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1596",
   "label": "Uissigheim",
   "research": "The archive abstract describes Konrad von Rosenberg as co-heir at Uffingen together with Wolf von Stetten and a von Thünheim née von Leyer in a labor dispute. Cramer identifies Konrad von Rosenberg as one of the contemporary Uiffingen co-heirs and discusses the Schüpf ecclesiastical administration (https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/26673/file/BLB_Cramer_Die_ersten_ev._Pfarrer.pdf#page=73). The specific co-heir status and place favor the Franconian holder.",
@@ -14,9 +13,17 @@
       "english": "Documents concerning the rebellion at Uffingen against the co-heirs there, Konrad von Rosenberg, Wolfgang von Stetten and R. von Thünheim, née von Leyer, over compulsory labor services."
     }
   ],
+  "facts": [
+    {
+      "person": "Konrad von Rosenberg",
+      "type": "generic",
+      "content": "was one of the co-heirs targeted by a rebellion at Uffingen over compulsory labor services."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
-      "person": "Konrad von Rosenberg"
+      "place": "uiffingen"
     },
     {
       "person": "Wolfgang von Stetten"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1390-07-23",
   "label": [
     "to review",
@@ -16,12 +15,23 @@
       "english": "Götz von Uissigheim reports receiving fiefs at Tauberbischofsheim from Elect Konrad of Mainz.\n\nAlso, a letter of Gotze von Ussickheim, stating that he holds from the Mainz church as a fief two pounds of heller yielding income at the Bremen mill in Bischofsheim, the red chambers in Gamburg, the fields situated on the ‘Ried’ and ‘Haferad,’ and a vineyard there.\n\nGötz von Uissigheim (Ussickheim) reports that he received as fiefs from Konrad, elected archbishop and administrator of the Mainz see, two pounds of heller at the Bremen mill in Bischofsheim, the red chambers in Gamburg Castle, the fields lying on the Ried and Haferad, and a vineyard on the Ried, and that he swore the fealty oath according to law and custom.\n\nHe announces his seal.\n\n— Dated on the day after the Blessed Virgin Mary’s day ... 1390."
     }
   ],
+  "facts": [
+    {
+      "person": "Götz von Uissigheim",
+      "type": "estate",
+      "estateType": "acquired",
+      "propertyType": "estate",
+      "tenure": "fief",
+      "description": "Reported receiving as Mainz fiefs two pounds Heller at Tauberbischofsheim, the red chambers at Gamburg Castle, and fields and a vineyard at the locations named in the source; he took the customary feudal oath.",
+      "placeIds": [
+        "bischofsheim"
+      ]
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bischofsheim"
-    },
-    {
-      "person": "Götz von Uissigheim"
     },
     {
       "person": "Konrad of Mainz"

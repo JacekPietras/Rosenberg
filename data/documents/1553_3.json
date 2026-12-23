@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1553",
   "label": "Uissigheim",
   "entries": [
@@ -19,11 +18,8 @@
   "facts": [
     {
       "person": "Kunz von Rosenberg",
-      "personTitle": [
-        "zu Waldmannshofen"
-      ],
       "type": "generic",
-      "content": "received as Mannlehen from Bishop Melchior of Würzburg half the chaplaincy at Schloss Waldmannshofen, farms at Gülchsheim, rents at Steinach and Geisselheim, and the tithe at Gülchsheim."
+      "content": "received as Mannlehen from Bishop Melchior of Würzburg half the chaplaincy at Schloss Waldmannshofen, two farms at Gülchsheim, rents from Steinach and Geisselheim, and the tithe at Gülchsheim."
     },
     {
       "person": "Erasmus von Rosenberg",
@@ -32,10 +28,10 @@
       ],
       "personDeceased": true,
       "type": "sibling",
-      "of": "Kunz von Rosenberg",
-      "ofDeceased": true
+      "of": "Kunz von Rosenberg"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Melchior",

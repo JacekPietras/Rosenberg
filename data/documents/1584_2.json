@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1584",
   "label": "Uissigheim",
   "entries": [
@@ -17,6 +16,11 @@
     }
   ],
   "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "death",
+      "diedBefore": "1585"
+    },
     {
       "person": "Zaisolph von Rosenberg",
       "personDeceased": true,
@@ -46,11 +50,23 @@
       "of": "Georg Siegmund von Rosenberg"
     },
     {
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "sibling",
+      "of": "Georg Siegmund von Rosenberg"
+    },
+    {
       "person": "Konrad von Rosenberg",
-      "type": "generic",
-      "content": "received a quarter of Aub as a Mannlehen from Count Palatine Johann Casimir for himself and his two brothers."
+      "type": "estate",
+      "placeIds": [
+        "aub"
+      ],
+      "estateType": "acquired",
+      "propertyType": "settlement",
+      "tenure": "fief",
+      "description": "Received one quarter of Aub as a male fief for himself and his two brothers."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aub"

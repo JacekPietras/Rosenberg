@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1326-12-18",
   "label": "Uissigheim",
   "entries": [
@@ -28,6 +27,17 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Arnold von Uissigheim",
+      "personTitle": [
+        "von Talheim"
+      ],
+      "type": "generic",
+      "content": "sealed the charter."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Arnold von Uissigheim",

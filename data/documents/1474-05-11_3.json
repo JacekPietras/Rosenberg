@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1474-05-11",
   "label": "Uissigheim",
   "entries": [
@@ -13,15 +12,20 @@
       "english": "Andreas Virnhaber of Nuremberg, cleric in the diocese of Bamberg and notary, certifies that the dispute between Lord Ulrich von Lentersheim, Teutonic Grand Master (master of the German Order in the German and Italian lands), on one side, and Martin von Uissigheim on the other, was heard before Lord Albrecht, Count of Hohenlohe and Ziegenhain, and his councillors at Öhringen. Present were Andreas, the mayor and council of Weikersheim, Lord Johann Kreig, chaplain at Neuhaus, Arndt Kreis von Lindenfels, Amtmann zu Gelchsheim, and Master Heinrich Glantz of Ebern, Ulrich von Lentersheim's authorized advocate. The dispute concerned the Asbach in the Markelsheim district and grazing rights near Rüsselshausen. During the hearing the parties produced two charters, transcribed verbatim. The first, issued on 1 October 1423 by Reinhard von Uissigheim, stipulated that the Teutonic Order had bought Herrenzimmern Castle with certain reservations: the fishery in the Asbach in the Markelsheim district below Rüsselhausen, among other things, was excluded from the sale. The second charter, issued on 9 October 1410 by Albrecht von Hohenlohe, records that he transferred to the Teutonic Order Herrenzimmern Castle, which the Order had bought from Wortwin von Zimmern, subject to certain conditions.\n\nDate: 11 May 1474.\n\nSeal description: one seal.\n\nEndorsements: two on the reverse.\n\nSealer: the town of Weikersheim."
     }
   ],
+  "facts": [
+    {
+      "person": "Martin von Uissigheim",
+      "type": "generic",
+      "content": "Was one side in a dispute with the Teutonic Grand Master Ulrich von Lentersheim over the Asbach at Markelsheim and cattle-grazing rights at Rüsselshausen; the matter was heard before Count Albrecht of Hohenlohe and his council."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Hohenlohe",
       "personTitle": [
         "Graf von Hohenlohe"
       ]
-    },
-    {
-      "person": "Martin von Uissigheim"
     },
     {
       "place": "neuhaus"

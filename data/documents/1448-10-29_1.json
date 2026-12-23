@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1448-10-29",
   "label": "Uissigheim",
   "entries": [
@@ -16,10 +15,33 @@
   "facts": [
     {
       "person": "Georg von Rosenberg",
-      "type": "generic",
-      "content": "sold his and his wife Margaretha’s shares in Eubigheim Castle and village with their appurtenances."
+      "type": "spouse",
+      "of": "Margaretha"
+    },
+    {
+      "person": "Georg von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "eubigheim"
+      ],
+      "estateType": "sold",
+      "propertyType": "castle",
+      "tenure": "unknown",
+      "description": "Sold his and his wife Margaretha’s shares in Eubigheim Castle with its appurtenances."
+    },
+    {
+      "person": "Georg von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "eubigheim"
+      ],
+      "estateType": "sold",
+      "propertyType": "settlement",
+      "tenure": "unknown",
+      "description": "Sold his and his wife Margaretha’s shares in the village of Eubigheim with its appurtenances."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "eubigheim"

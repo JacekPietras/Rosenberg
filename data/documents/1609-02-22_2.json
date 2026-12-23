@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1609-02-22",
   "label": "Uissigheim",
   "research": "The Neuenstein archive names Georg Sigmund von Rosenberg zu Haltenbergstetten as recipient of Count Wolfgang’s interest obligation. 1586-08-08.json identifies that same Georg Sigmund as holder of Haltenbergstetten, a documented Franconian seat (data/books/ai_2026.json).",
@@ -11,13 +10,18 @@
       "english": "Interest obligation of Count Wolfgang II of Hohenlohe to Georg Siegmund von Rosenberg zu Haltenbergstetten, secured on income from his county.\n\nDate: 1609 (22 February 1609). Seal description: attached seal missing.\nWitnesses: none.\nSealer: Count Wolfgang II of Hohenlohe."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Georg Siegmund von Rosenberg",
       "personTitle": [
         "zu Haltenbergstetten"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "received an interest obligation from Count Wolfgang II of Hohenlohe, secured on revenues from the count’s territory."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Wolfgang von Hohenlohe",
       "personTitle": [

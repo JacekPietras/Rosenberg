@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1456-08-05",
   "label": [
     "to review",
@@ -24,15 +23,20 @@
       ]
     }
   ],
-  "mention": [
-    {
-      "person": "Hans von Liebenstein"
-    },
+  "facts": [
     {
       "person": "Ulrich von Rosenberg",
       "personTitle": [
         "Amtmann zu Möckmühl"
-      ]
+      ],
+      "type": "generic",
+      "content": "made a new settlement between Count Ulrich V of Helfenstein and Walter von Urbach with Count Ulrich of Helfenstein the Younger and Hans von Liebenstein."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "person": "Hans von Liebenstein"
     },
     {
       "person": "Walter von Urbach"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1470-01-23",
   "label": "Uissigheim",
   "entries": [
@@ -25,10 +24,14 @@
         "zu Boxberg"
       ],
       "type": "generic",
-      "content": "and Klaus Mager reached a settlement with the city of Schwäbisch Hall ending their feud; prisoners were to be released and claims for levies, provisioning, and arson damages annulled."
+      "content": "was party to Albrecht of Brandenburg’s settlement ending his feud with Klaus Mager and Schwäbisch Hall; prisoners were to be released, claims for levies and damages annulled, and Georg agreed to refrain from attacking the city for five years"
     }
   ],
+  "need_fact_review": false,
   "mention": [
+    {
+      "person": "Albrecht of Brandenburg"
+    },
     {
       "place": "brandenburg"
     },

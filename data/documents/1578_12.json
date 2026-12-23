@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1578-1800",
   "label": [
     "to review",
@@ -19,6 +18,15 @@
       "english": "Correspondence between the Electoral Palatines and the Kurmainz government to settle disputes in the Schüpfergrund. (88 leaves).\n\nContents and enclosure notes: Contains a complaint concerning Electoral Palatine innovations at Sachsenflur (ecclesiastical affairs, forestry rights, meadows, toll, and the small castle); a copy of the chaplaincy revenues sequestered by the Electoral Palatinate in 1755 (1764); extracts from Hatzfeld land registers concerning properties in the territory of Schweigern; and an extract from the Heidelberg settlement between Count Ludwig of the Electoral Palatinate and the lords von Rosenberg (1578). Enclosed: hand-coloured plan “Delineatio des Uiffinger und Gräffinger Distrikts” (47 × 59 cm), showing Uiffingen and Gräffingen, the Hagen and Middle Mills, and the surrounding villages of Bocksberg, Wölchingen, Angeltürn, Schillingstadt, Berolzheim, Eubigheim, Buch am Ahorn, Kupprichshausen, and Epplingen."
     }
   ],
+  "facts": [
+    {
+      "subject": "the Lords von Rosenberg",
+      "type": "generic",
+      "content": "reached a settlement with Count Ludwig of the Electoral Palatinate concerning disputes in the Schüpfergrund, recorded in the Heidelberg settlement.",
+      "date": "1578"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"

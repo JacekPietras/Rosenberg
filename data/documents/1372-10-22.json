@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1372-10-22",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,17 @@
       "english": "Konrad von Rosenberg, Vizedom zu Arnberg, and Gebhard, the Landgrave's clerk, redeem the village of Helmprechtsberg from Ludwig Schrenckh von Reicheneck for the count palatine for 60 pounds of Regensburg pfennigs. Extract from Geöffnete Archive 1,1,38."
     }
   ],
+  "facts": [
+    {
+      "person": "vitztum_zu_Heidelberg",
+      "personTitle": [
+        "Vizedom zu Amberg"
+      ],
+      "type": "generic",
+      "content": "with Gebhard the land-scribe, redeemed the village of Helmprechtsberg for the Count Palatine from Ludwig Schrenck von Reicheneck for 60 pounds of Regensburg pfennigs."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Konrad von Rosenberg",

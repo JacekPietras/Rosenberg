@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1375-03-25",
   "label": "Uissigheim",
   "entries": [
@@ -49,6 +48,7 @@
       "content": "witnessed the property sale."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bronnbach"

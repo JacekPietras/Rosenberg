@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1495-10-21",
   "label": "Uissigheim",
   "entries": [
@@ -30,6 +29,7 @@
       "content": "sealed the marriage contract between Asmus von Riedern and the daughter of Hans Stiber zu Aisch."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bischofsheim"

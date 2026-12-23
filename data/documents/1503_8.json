@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1503",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Letter from Philipp von Uissigheim to Graf Michael II von Wertheim concerning complaints by the subjects in Lauda against Ludwig von Hutten.\n\nDate range: 1503.\n\nContents: Also includes a letter from Uissigheim to Konrad von Hutten and a letter from Konrad von Hutten to Graf Michael II von Wertheim."
     }
   ],
+  "facts": [
+    {
+      "person": "Philipp von Uissigheim",
+      "type": "generic",
+      "content": "Wrote to Count Michael II of Wertheim about complaints by Lauda subjects against Ludwig von Hutten; the file also contains letters to and from Konrad von Hutten."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Konrad von Hutten"
@@ -25,9 +32,6 @@
       "personTitle": [
         "Graf von Wertheim"
       ]
-    },
-    {
-      "person": "Philipp von Uissigheim"
     },
     {
       "place": "uissigheim"

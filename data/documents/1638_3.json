@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1638",
   "label": "Uissigheim",
   "entries": [
@@ -17,6 +16,7 @@
       "content": "was the subject of a planned takeover by Georg Friedrich von Hohenlohe-Langenburg, Graf after the family became extinct."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "edelfingen"

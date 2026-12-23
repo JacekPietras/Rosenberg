@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1470-1472",
   "label": "Uissigheim",
   "entries": [
@@ -20,6 +19,7 @@
       "content": "was in feud with Mainz and Würzburg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "mainz"

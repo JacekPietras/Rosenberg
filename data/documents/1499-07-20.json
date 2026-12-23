@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1499-07-20",
   "place": "Konstanz",
   "label": "to review",
@@ -13,6 +12,14 @@
       "english": "Siegfried von Rosenberg writes to Hans von Rain. On Wednesday after St Margaret’s Day (17 July), King Maximilian had the banner of the Holy Roman Empire raised on the field outside Constance, reviewed the troops and arranged the companies for battle. They remained in this formation facing the Swiss that day and the next (18 July). The cavalry numbered 2,500; no one in the German nation had ever seen so many fully equipped, armored cuirassiers. The infantry numbered 7,500, and all the artillery was well arranged. On Thursday (18 July) the king wanted to give battle, but the Swabian League opposed him after a captured Swiss said, in response to the king’s questions, that the Swiss numbered 15,000. On Friday (19 July) there was a skirmish in which 15 Swiss were killed, as well as one Palatine foot soldier and perhaps five horses on the king’s side. Rosenberg asks that, as agreed with his lords in Frankfurt, three florins monthly from his pay be paid at home to his maid. Constance, Saturday after St Margaret’s Day 1499. Signed Seifrit von Rosenberg. Endorsement: Siegfried von Rosenberg writes to Hans von Ryn about the three florins to be paid monthly to his maid."
     }
   ],
+  "facts": [
+    {
+      "person": "Sifried von Rosenberg",
+      "type": "generic",
+      "content": "Wrote to Hans von Rain about the Roman king’s military preparations and the events of the campaign against the Swiss."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "König Maximilian",

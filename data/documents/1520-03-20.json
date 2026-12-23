@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1520-03-20",
   "label": "Uissigheim",
   "entries": [
@@ -23,6 +22,7 @@
       "content": "issued a feudal acknowledgment concerning Schloss, village, and court of Waldmannshofen."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "gnoetzheim"

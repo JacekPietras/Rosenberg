@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1502",
   "label": "Uissigheim",
   "entries": [
@@ -10,15 +9,20 @@
       "english": "Proceedings between Graf Erasmus von Wertheim and Georg von Rosenberg before the Electoral Palatinate.\n\nDate range: undated, 1502.\n\nContents: Letter from the judge of the Franconian regional court to Graf Erasmus von Wertheim concerning Georg von Rosenberg’s complaint against Graf Asmus (1502); a letter of feud from Graf Erasmus von Wertheim to the pastor of Üpfingen (draft, undated); judgment of Kurfürst Philipp of the Palatinate (undated).\n\nExtent: 4 leaves."
     }
   ],
+  "facts": [
+    {
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "brought a complaint against Count Asmus von Wertheim before the Palatine court; related records include correspondence and a judgment"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Erasmus von Wertheim",
       "personTitle": [
         "Graf von Wertheim"
       ]
-    },
-    {
-      "person": "Georg von Rosenberg"
     }
   ]
 }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1398",
   "label": "Uissigheim",
   "entries": [
@@ -14,9 +13,15 @@
     {
       "person": "Konrad von Rosenberg",
       "type": "generic",
-      "content": "received five of the seven villages sold by the Counts of Hohenlohe to Konrad von Weinsberg in 1398."
+      "content": "acquired five of the seven villages previously sold by the Counts of Hohenlohe to Konrad von Weinsberg."
+    },
+    {
+      "person": "Konrad von Rosenberg",
+      "type": "generic",
+      "content": "transferred those five villages to the Würzburg cathedral chapter as manorial fiefs."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Hohenlohe"

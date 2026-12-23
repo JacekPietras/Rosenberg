@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1500-12-06",
   "label": "Uissigheim",
   "entries": [
@@ -22,7 +21,7 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "accepted the decision of Pfalzgraf Ludwig, Ruprecht, and Friedrich in his dispute with Philipp Stumpf von Schweinsberg over damages."
+      "content": "accepted the decision of the Palatine counts Ludwig, Ruprecht, and Friedrich in his dispute with Philipp Stumpf von Schweinsberg over damages; Philipp was to pay him 200 gulden on St. Lucia’s Day"
     },
     {
       "person": "Erasmus von Rosenberg",
@@ -35,7 +34,8 @@
     {
       "person": "Leonhard von Rosenberg",
       "type": "generic",
-      "content": "was authorized by his father Erasmus to receive and acknowledge the settlement payment."
+      "content": "was authorized by his father Erasmus to receive and acknowledge the 200 gulden settlement payment due on St. Lucia’s Day"
     }
-  ]
+  ],
+  "need_fact_review": false
 }

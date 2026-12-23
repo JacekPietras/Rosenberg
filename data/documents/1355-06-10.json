@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1355-06-10",
   "label": "Uissigheim",
   "entries": [
@@ -17,6 +16,7 @@
       "content": "witnessed Emperor Charles IV's grants of privileges to the citizens of Regensburg at Nuremberg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Erzbischof Ernst",

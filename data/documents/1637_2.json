@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1637",
   "label": "Uissigheim",
   "entries": [
@@ -43,11 +42,28 @@
       "date": "1584"
     },
     {
-      "subject": "the Hatzfeldt family",
-      "type": "generic",
-      "content": "was required to deliver 40 measures of grain annually for the Waldmannshofen tithe, later reduced to 30 after the village burned and only six tenants remained."
+      "person": "Konrad von Rosenberg",
+      "personDeceased": true,
+      "type": "sibling",
+      "of": "Albrecht Christoph von Rosenberg",
+      "ofDeceased": true
+    },
+    {
+      "person": "Konrad von Rosenberg",
+      "personDeceased": true,
+      "type": "sibling",
+      "of": "Georg Siegmund von Rosenberg",
+      "ofDeceased": true
+    },
+    {
+      "person": "Albrecht Christoph von Rosenberg",
+      "personDeceased": true,
+      "type": "sibling",
+      "of": "Georg Siegmund von Rosenberg",
+      "ofDeceased": true
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Adolf Hund"

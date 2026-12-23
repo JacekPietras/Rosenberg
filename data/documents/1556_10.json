@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1556",
   "label": "Uissigheim",
   "entries": [
@@ -60,13 +59,18 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Albrecht von Rosenberg",
       "personTitle": [
         "Ritter"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "was the subject of negotiations by Duke Christoph of Württemberg for an amicable settlement of his dispute over the lordship of Boxberg."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "boxberg-town"
     }

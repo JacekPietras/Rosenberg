@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1629",
   "label": [
     "to review",
@@ -66,6 +65,14 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg lords",
+      "type": "generic",
+      "content": "pursued claims against Würzburg in three Imperial Chamber Court mandates following the Edict of Restitution."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

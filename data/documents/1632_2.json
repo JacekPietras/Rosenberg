@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1632",
   "label": "Uissigheim",
   "research": "The abstract concerns the fallen Hohenlohe fiefs and the Edelfingen share transferred to Hatzfeld. 1601-02_1.json names Albrecht Christoph and Georg Sigmund von Rosenberg zu Waldmannshofen, Haltenbergstetten and Schüpf as Edelfingen village lords, while 1627_1.json documents the subsequent division of the same jurisdiction. These specific property interests identify the Uissigheim Rosenberg family.",
@@ -11,6 +10,14 @@
       "english": "Transfer of the escheated Hohenlohe fiefs of the Lords von Rosenberg, except for the right of patronage over the parish of Edelfingen, to General Field Marshal Count Melchior von Hatzfeld in settlement of Hohenlohe’s quartering debts; correspondence between Senior Council member Krauß at Ingelfingen and Court Councillor Zeller at Langenburg about the possibility of recovering the Hatzfeld share of Edelfingen after the Hatzfeld princes die out.\n\nDates: 1632–1643, 1659, 1735, 1794\n\nExtent: 1 bundle, items 1–156"
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "had their lapsed Hohenlohe fiefs transferred to Graf Melchior von Hatzfeld in settlement of Hohenlohe quartering debts, except for the patronage of Edelfingen parish."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "edelfingen"

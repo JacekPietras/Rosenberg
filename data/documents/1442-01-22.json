@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1442-01-22",
   "label": [
     "to review",
@@ -16,6 +15,17 @@
       "english": "Redemption and renewed pledging of the Würzburg chapter’s toll at Ochsenfurt.\n\nJtel Hiltmar, senior canon, acting on behalf of a dean, and the Würzburg cathedral chapter confirm that, with their consent, the former bishop Johann of Würzburg had pledged the old chapter toll at Ochsenfurt to Konrad von Rosenberg of Partenstein and Katherin Schetzlerin, widow of Hans Suppan, and their heirs, for 1,000 Rhenish gulden, subject to redemption. The cathedral chapter redeemed the toll for that sum and recovered the pledge charter.\n\nThe chapter has now pledged the toll to Ritter Georg von Bebenburg and his wife Else for 1,000 gulden, a sum it owed the knight. Redemption is possible by paying the amount at Schweinfurt or Königsberg. The toll must then be released without delay. Ritter Jorge is permitted to pledge it onward, provided Würzburg guarantees the right of redemption.\n\nThe cathedral chapter undertakes to observe the foregoing agreements firmly and without breach. They announce the chapter seal.\n\n— Given on the feast of St Peter’s Chair, 1442."
     }
   ],
+  "facts": [
+    {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "zu Bartenstein"
+      ],
+      "type": "generic",
+      "content": "had held the old collegiate customs toll at Ochsenfurt, jointly with Katherin Schetzlerin and their heirs, as a redeemable pledge from Bishop Johann of Würzburg for 1,000 gulden; the cathedral chapter redeemed the pledge and recovered its charter in 1442."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Hans",
@@ -28,9 +38,6 @@
       "personTitle": [
         "Ritter"
       ]
-    },
-    {
-      "person": "Konrad von Rosenberg"
     },
     {
       "place": "partenstein"

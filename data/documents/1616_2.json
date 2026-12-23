@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1616",
   "label": [
     "to review",
@@ -16,10 +15,15 @@
       "english": "The murder committed between Adolzhausen and Haltenbergstetten of Peter Beyer and his son by the son of Wendell Keydel (Keidel) and the son of Jakob Göz, all from Adolzhausen, and Albrecht von Rosenberg’s related intervention with Count Ludwig Kasimir of Hohenlohe.\n\nDate range: 1616\n\nExtent: 1 bundle, 0.5 cm"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
-    },
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "intervened with Count Ludwig Casimir of Hohenlohe over the murder of Peter Beyer and his son between Adolzhausen and Haltenbergstetten."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Ludwig Casimir von Hohenlohe",
       "personTitle": [

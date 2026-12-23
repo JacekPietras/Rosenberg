@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1581",
   "label": "Uissigheim",
   "entries": [
@@ -17,7 +16,7 @@
         "Bischof zu Würzburg"
       ],
       "type": "generic",
-      "content": "confirmed a charter issued by Friedrich zu Würzburg, Bischof, at the request of Konrad von Rosenberg der Ältere, zu Waldmannshofen."
+      "content": "confirmed a charter issued by Bishop Friedrich of Würzburg at the request of Konrad von Rosenberg der Ältere zu Waldmannshofen."
     },
     {
       "person": "Konrad von Rosenberg",
@@ -26,9 +25,10 @@
         "zu Waldmannshofen"
       ],
       "type": "generic",
-      "content": "requested Julius zu Würzburg, Bischof, to confirm a charter issued by Friedrich zu Würzburg, Bischof."
+      "content": "asked Bishop Julius of Würzburg to confirm a charter issued by Bishop Friedrich."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Friedrich",

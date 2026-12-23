@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1401-03-18",
   "place": "Nürnberg",
   "label": "Uissigheim",
@@ -11,6 +10,23 @@
       "english": "As Pfalzgraf, Konrad von Rosenberg, son of Konrad von Rosenberg, Vizedom zu Amberg, enfeoffs a quarter of Boxberg Castle."
     }
   ],
+  "facts": [
+    {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "son of Konrad von Rosenberg, Vizedom zu Amberg"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "boxberg"
+      ],
+      "estateType": "acquired",
+      "propertyType": "castle",
+      "tenure": "fief",
+      "description": "Received a quarter of Boxberg Castle as a fief from Count Palatine Konrad."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"

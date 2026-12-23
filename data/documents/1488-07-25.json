@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1488-07-25",
   "label": "Uissigheim",
   "entries": [
@@ -37,20 +36,19 @@
         "der Ältere"
       ],
       "type": "generic",
-      "content": "stood surety and sealed Philipp von Riedern and his sons’ sale of tithes and rents, including income from the Lohmühle at Wölchingen, to Schöntal monastery."
-    },
-    {
-      "person": "Konrad von Rosenberg",
-      "type": "generic",
-      "content": "stood surety and sealed Philipp von Riedern and his sons’ sale of tithes and rents, including income from the Lohmühle at Wölchingen, to Schöntal monastery."
+      "content": "stood surety with Konrad von Rosenberg and other named sureties for Philipp von Riedern the Elder and his sons’ sale of tithes, a storehouse, and rents at Oberwittstadt, Wölchingen, Schwabhausen, and Unterwittstadt to Schöntal monastery"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans von Wertheim",
       "personTitle": [
         "Graf von Wertheim"
       ]
+    },
+    {
+      "person": "Konrad von Rosenberg"
     },
     {
       "person": "Philipp von Riedern",
@@ -60,6 +58,9 @@
     },
     {
       "place": "schoental-monastery"
+    },
+    {
+      "place": "unterwittstadt"
     },
     {
       "person": "Veit von Riedern"

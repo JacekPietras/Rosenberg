@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1407-07-28",
   "label": [
     "Uissigheim",
@@ -29,6 +28,7 @@
       "content": "was named among Frankfurt’s enemies in a draft declaration concerning the Städtekrieg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans von Liebenstein"

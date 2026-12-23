@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1553",
   "label": "Uissigheim",
   "entries": [
@@ -294,13 +293,18 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Albrecht von Rosenberg",
       "personTitle": [
         "Ritter"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "was in a dispute with Elector Friedrich II of the Palatinate over the lordship of Boxberg; Duke Christoph of Württemberg’s negotiations sought an amicable settlement."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "boxberg-town"
     }

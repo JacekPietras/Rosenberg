@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1572",
   "label": "Uissigheim",
   "entries": [
@@ -13,9 +12,17 @@
       "english": "Oppression of subjects at Laudenbach and Vorbachzimmern by Zaisolph von Rosenberg over arrears in payment for grain sold."
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "was accused of oppressing subjects at Laudenbach and Vorbachzimmern over late payment for grain he had sold."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
-      "person": "Zaisolph von Rosenberg"
+      "place": "vorbachzimmern"
     }
   ]
 }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1418-02-22",
   "label": "Uissigheim",
   "entries": [
@@ -14,12 +13,19 @@
     {
       "person": "Kunz von Rosenberg",
       "personTitle": [
-        "zu Röttingen"
+        "gesessen zu Röttingen"
       ],
-      "type": "generic",
-      "content": "sold Reigelsberg Castle, which he had bought from Konrad von Weinsberg, to Konrad von Rosenberg der Ältere for 7,000 gulden."
+      "type": "estate",
+      "placeIds": [
+        "reichelsburg-aub"
+      ],
+      "estateType": "sold",
+      "propertyType": "castle",
+      "tenure": "unknown",
+      "description": "Sold Reigelsberg Castle, previously bought from Konrad von Weinsberg, to Konrad von Rosenberg the Elder for 7,000 gulden."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Konrad von Rosenberg",

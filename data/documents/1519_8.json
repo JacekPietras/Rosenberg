@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1519",
   "label": "Uissigheim",
   "entries": [
@@ -27,6 +26,14 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Siegmund von Uissigheim",
+      "type": "generic",
+      "content": "sold his castle at Herrenzimmern with its forecourt and settlement, and the village of Rüsselhausen, to Georg von Hohenlohe."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Christoph von Uissigheim"
@@ -39,9 +46,6 @@
     },
     {
       "place": "nagelsberg-castle"
-    },
-    {
-      "person": "Siegmund von Uissigheim"
     },
     {
       "place": "wittstadt"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1555",
   "label": "Uissigheim",
   "entries": [
@@ -10,15 +9,20 @@
       "english": "Imperial Diet at Augsburg, Volume II\n\nContents: Petition for reduction and remission of imperial taxes (including a counter-report by the estates of the Franconian Circle against a defamatory pamphlet by Count Philipp von Henneberg) - Duke Wolfgang von Anhalt against Duke Heinrich von Braunschweig - Election of abbot in St. Andrew's Monastery at Cambrai - Lawsuit by Count Ludwig the Elder of Oettingen against his two sons Wolfgang and Friedrich - Widow von Henneberg against Count Wilhelm von Henneberg - St. Mary's Church at Altenstettin against the Count of Honstein over the village of Hohenseligauw - Simon Wolde and the city of Stolp against the Duke of Pomerania - Complaint by the hereditary marshal von Pappenheim - Duke Ottheinrich of the Palatinate against the court chamber at Rottweil - Meissen against Henneberg over session rights - Arrears of salary of Imperial Chamber Court assessor Dr. Jakob von Landsberg - Brothers Bonaden of Mülhausen against Mayor Sebastian Rodemann and Duke Heinrich von Braunschweig - Archbishop against the city of Magdeburg - Albrecht von Rosenberg against the Swabian League - Complaint by the master sign-painter of the entire craft of dyers(?) and color-makers in Munich, Eichstätt, Nuremberg, Ulm, Nördlingen, Rothenburg, Dinkelsbühl, Weißenburg and Braunau - Philipp Berchtolt against Margrave Albrecht of Brandenburg-Kulmbach regarding an annuity deed to Lienhart Wescheimer 1537 - Restoration of Count Everhart to the County of Tecklenburg-Lingen - Elector of Basel against the Swiss Confederates - The twelve sworn mounted couriers of the Imperial Chamber Court - Count Palatine Ottheinrich - City of Schweinfurt against the Franconian Circle - Georg Oesterreicher against the city of Augsburg - Palatinate against Bavaria over session rights and precedence - Widow Radigunde von Truppach against the Franconian Circle.\n\nIn Jülich-Berg II 241 \"Opinions\" 1555"
     }
   ],
+  "facts": [
+    {
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "was involved in a case against the Swabian League at the Diet of Augsburg."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht",
       "personTitle": [
         "Marggraf zu Brandenburg"
       ]
-    },
-    {
-      "person": "Albrecht von Rosenberg"
     },
     {
       "place": "meissen"

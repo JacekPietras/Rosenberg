@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1536",
   "label": [
     "to review",
@@ -19,9 +18,12 @@
       "english": "Diet of the League at Augsburg, concerning Hans von Rosenberg."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Hans von Rosenberg"
+      "person": "Hans von Rosenberg",
+      "type": "generic",
+      "content": "was the subject of proceedings at the Swabian League assembly in Augsburg."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

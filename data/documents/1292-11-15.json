@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1292-11-15",
   "label": "Uissigheim",
   "entries": [
@@ -13,13 +12,20 @@
   "facts": [
     {
       "person": "Konrad von Uissigheim",
+      "personTitle": [
+        "Ritter"
+      ],
       "type": "generic",
       "content": "witnessed the confirmation of the donation to the convent at Gerlachsheim."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Gotfried von Hohenlohe"
+    },
+    {
+      "place": "hochhausen"
     },
     {
       "person": "Mathilde von Wertheim",

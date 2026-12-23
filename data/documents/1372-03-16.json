@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1372-03-16",
   "label": "Uissigheim",
   "entries": [
@@ -45,14 +44,50 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Konrad von Uissigheim",
+      "type": "kin",
+      "of": "Konrad von Uissigheim",
+      "ofTitle": [
+        "Edelknecht"
+      ],
+      "term": "Bruders Sohn"
+    },
+    {
+      "subject": "the von Uissigheim family",
+      "type": "estate",
+      "placeIds": [
+        "dorlesberg"
+      ],
+      "estateType": "sold",
+      "propertyType": "land",
+      "tenure": "unknown",
+      "description": "Konrad von Uissigheim, genannt von Rannenberg, and his brother’s son Konrad von Uissigheim jointly sold woodland above Botenmühle near Dörlesberg, in the Külsheim mark, for 2 gulden and 5 shillings Heller."
+    },
+    {
+      "subject": "the von Uissigheim family",
+      "type": "estate",
+      "placeIds": [
+        "dorlesberg"
+      ],
+      "estateType": "sold",
+      "propertyType": "rent",
+      "tenure": "unknown",
+      "description": "Konrad von Uissigheim, genannt von Rannenberg, and his brother’s son Konrad von Uissigheim jointly sold rents and dues from a meadow below the woodland for 9½ gulden."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bronnbach"
     },
     {
+      "place": "dorlesberg"
+    },
+    {
       "person": "Konrad von Uissigheim",
       "personTitle": [
-        "Edelknecht",
         "genannt of Rannenberg",
         "genannt von Rannenberg"
       ]

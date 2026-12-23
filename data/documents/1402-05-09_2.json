@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1402-05-09",
   "place": "Amberg",
   "label": "Uissigheim",
@@ -11,12 +10,17 @@
       "english": "King Ruprecht orders the city of Schweinfurt to pay its next due imperial tax to Arnold von Rosenberg."
     }
   ],
+  "facts": [
+    {
+      "person": "Arnold von Rosenberg",
+      "type": "generic",
+      "content": "was to receive the next due imperial tax from the city of Schweinfurt by order of King Ruprecht."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "amberg"
-    },
-    {
-      "person": "Arnold von Rosenberg"
     },
     {
       "person": "König Ruprecht",

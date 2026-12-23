@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1641",
   "label": [
     "to review",
@@ -19,6 +18,14 @@
       "english": "Various original documents and copies concerning the Schüpfergrund (authenticated in 1795). (38 folios).\n\nContents: 5. petition from the community of Unterschüpf to Count Hermann von Hatzfeld (1641) concerning the sale of the Rosenberg inherited estates"
     }
   ],
+  "facts": [
+    {
+      "subject": "the Rosenberg heirs",
+      "type": "generic",
+      "content": "were the subject of a petition by the community of Unterschüpf to Count Hermann von Hatzfeld concerning the sale of their inherited estates."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

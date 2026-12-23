@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1434",
   "label": [
     "Uissigheim",
@@ -23,6 +22,7 @@
       "content": "participated in a tournament at Nuremberg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans von Hirschhorn"

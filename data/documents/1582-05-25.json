@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1582-05-25",
   "label": "Uissigheim",
   "entries": [
@@ -12,23 +11,21 @@
   ],
   "facts": [
     {
-      "person": "Georg Hindenmeier",
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "zu Gnötzheim"
+      ],
       "type": "generic",
-      "content": "served as bailiff at Gnötzheim for the von Rosenberg family and protested on Konrad von Rosenberg’s behalf against the removal of a court sign from Georg Weidenmüller’s house at Niederrimbach."
+      "content": "through his bailiff Georg Hindenmeier protested the removal of a jurisdictional marker from Georg Weidenmüller’s house at Niederrimbach by Brandenburg officials."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "brandenburg"
     },
     {
       "place": "gnoetzheim"
-    },
-    {
-      "person": "Konrad von Rosenberg",
-      "personTitle": [
-        "zu Gnötzheim"
-      ]
     },
     {
       "place": "roettingen"

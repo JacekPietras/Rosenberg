@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1504-10-08",
   "place": "Kufstein",
   "label": "Uissigheim",
@@ -11,9 +10,20 @@
       "english": "Copy of a written message shot by the King's men with arrows into the town and castle at Kufstein for the Palatine forces: (1) Hieronymus Coller (Keller), the King's chief provost marshal, informs the citizens and everyone else in Kufstein that their captains have betrayed and sold them today by intending to expose them and their Bohemians to the King's punishment and the assault. (2) Keller urges them on his oath to prevent this, so that they do not pay with their blood for the King's gunpowder through their arrogant reliance on the castle's strength. The Pfalzgraf (Philipp) and the young children (Ottheinrich and Philipp) with him have reached an agreement with the King, and only Georg von Rosenberg and his followers are pursuing their arrogance against them and the wretched Bohemians, just as Jörg Wispeck has done, who undertakes nothing for their rescue beyond letters and words. Keller thus wishes to have answered for their deaths, before them and all Germans and Bohemians, as common duty, honor, and conscience require, and before God, since the King has delivered them to him for punishment. Kufstein, 8 October 1504."
     }
   ],
+  "facts": [
+    {
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "Was described in a copied proclamation as acting with his followers at Kufstein after the Palatine count had reached an agreement with King Maximilian."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
-      "person": "Georg von Rosenberg"
+      "person": "König Maximilian",
+      "personTitle": [
+        "König"
+      ]
     }
   ]
 }

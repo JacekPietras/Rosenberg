@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1553",
   "label": [
     "to review",
@@ -16,6 +15,7 @@
       "english": "Appointment of Philipp Schuler and Wolfgang Heber as registrars. Registration of the files of the Teutonic Order, the von Stetten family, and the von Rosenberg family held in the archive at Neuenstein. Date range: 1553–1610. Extent: 8 documents."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

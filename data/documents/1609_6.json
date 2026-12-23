@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1609",
   "label": "Uissigheim",
   "research": "The receipt identifies Georg Sigmund von Rosenberg zu Haltenbergstetten as borrowing for the Seckendorff guardianship at Ober- and Unterzenn. 1604-11-12.json names Georg Sigmund at the same seat as guardian of the children and widow of Gottfried von Seckendorff; 1603-02-22.json identifies Gottfried as his brother-in-law. These specific seat and guardianship connections support Uissigheim.",
@@ -11,13 +10,18 @@
       "english": "Interim receipt by Georg Siegmund von Rosenberg zu Haltenbergstetten to the Odenwald canton for receipt of a 1,000-florin loan for the Seckendorf guardianship at Ober- and Unterzenn. Haltenbergstetten, 20 March 1609. Original paper copy with the issuer’s paper seal.\n\nDate span: 1609\n\nExtent: 1 document."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Georg Siegmund von Rosenberg",
       "personTitle": [
         "zu Haltenbergstetten"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "issued an interim receipt to the Odenwald canton for a 1,000-florin loan for the Seckendorf guardianship at Ober- and Unterzenn."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "niederstetten"
     },

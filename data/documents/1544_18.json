@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1544",
   "label": "Uissigheim",
   "research": "The German archival contents list identifies copies of Michael von Rosenberg's 1544 sale of Oberschüpf Castle to Eberhard Rüdt von Collenberg. The parallel contents list in 1544_16.json identifies the same conveyance as a half share of the castle. In 1561-02-27.json Eberhard sells his share of the Oberschüpf castle site and other Schüpfergrund rights to Albrecht von Rosenberg zu Boxberg. The copies directly document the Uissigheim Rosenberg family's disposition of its Oberschüpf property within the larger Dottenheim fief lawsuit.",
@@ -14,6 +13,20 @@
       "english": "Judicial records in the case of Baroness Maria Elisabetha von Sternfeld, née von Seyfried, co-heir in the Schüpfergrund alongside the Barons von Hoheneck and von Gemmingen, plaintiff before the feudal court and the Imperial Chamber Court at Wetzlar, against Prince Karl von Leiningen, his subordinate government at Miltenberg, and the Amt Schüpf, defendants, concerning the Dottenheim fief in the Schüpfergrund. (447 folios).\n\nContents: copies of the 1544 deed of sale of Oberschüpf Castle by Michael von Rosenberg to Eberhard Rüd von Kollenberg"
     }
   ],
+  "facts": [
+    {
+      "person": "Michael von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "oberschuepf-castle"
+      ],
+      "estateType": "sold",
+      "propertyType": "castle",
+      "tenure": "unknown",
+      "description": "Sold Oberschüpf Castle to Eberhard Rüdt von Collenberg in 1544."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "dottenheim"
@@ -23,9 +36,6 @@
     },
     {
       "place": "gemmingen"
-    },
-    {
-      "person": "Michael von Rosenberg"
     },
     {
       "place": "oberschuepf"

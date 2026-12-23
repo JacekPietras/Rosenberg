@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1470",
   "label": [
     "to review",
@@ -16,9 +15,12 @@
       "english": "Conz Maurer.\n\nSeal: Friedrich von Rosenberg.\n\nTerm: 1470.\n\nExtent: one charter."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Friedrich von Rosenberg"
+      "person": "Friedrich von Rosenberg",
+      "type": "generic",
+      "content": "sealed a salary receipt for Conz Maurer"
     }
-  ]
+  ],
+  "need_fact_review": false
 }

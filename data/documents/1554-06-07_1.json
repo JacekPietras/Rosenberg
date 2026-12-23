@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1554-06-07",
   "label": "Uissigheim",
   "entries": [
@@ -37,6 +36,7 @@
       "content": "waived claims against Landgraf Philipp of Hessen for damage caused by the confederates in Boxberg and its associated properties."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"

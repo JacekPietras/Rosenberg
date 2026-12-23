@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1592-1627",
   "label": "Uissigheim",
   "research": "The complaint expressly identifies Konrad von Rosenberg zu Unterschüpf in a dispute over Bronnbach subjects and service at Kupprichhausen. 1582_10.json identifies the Uissigheim heir Konrad zu Gnötzheim and associates the family with Unterschüpf and Boxberg; 1591_7.json concerns Konrad zu Schüpf and the same monastery rights at Kupprichhausen. The connected subject and estate support attribution.",
@@ -14,18 +13,23 @@
       "english": "Lawsuit by the High Foundation of Würzburg and Bronnbach Abbey against the Archbishopric of Mainz, its officials at Bischofsheim and Krautheim, and Konrad von Rosenberg zu Unterschüpf, concerning the arrest of subjects of the said abbey at Kupprichhausen in Bischofsheim, on the grounds that they had refused to perform compulsory labor."
     }
   ],
+  "facts": [
+    {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "zu Unterschüpf"
+      ],
+      "type": "generic",
+      "content": "was sued by Würzburg and Bronnbach Abbey over the arrest of the abbey’s subjects at Kupprichhausen for refusing compulsory labor."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bischofsheim"
     },
     {
       "place": "bronnbach"
-    },
-    {
-      "person": "Konrad von Rosenberg",
-      "personTitle": [
-        "zu Unterschüpf"
-      ]
     },
     {
       "place": "kupprichhausen"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1559",
   "label": "Uissigheim",
   "entries": [
@@ -10,15 +9,20 @@
       "english": "Hohenlohe against Rosenberg: 85 guilders, which Zaisolph von Rosenberg refuses to contribute, in the distribution of the stock there, for hay removed at Münster, without throwing in grain and wine.\n\nTerm: 1559.\n\nExtent: items 1–4."
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "refused to pay 85 gulden relating to hay removed from Münster when the local stores were distributed."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "hohenlohe"
     },
     {
       "place": "rosenberg-town"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

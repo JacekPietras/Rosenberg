@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1561",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Agreement between Hohenlohe and Rosenberg concerning the schultheiß Asmus Dilling, whom Rosenberg imprisoned at Haltenbergstetten."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "was in a dispute with Hohenlohe over Schultheiß Asmus Dilling of Ebertsbronn, whom the Rosenbergs had imprisoned at Haltenbergstetten."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "hohenlohe"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1570",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,22 @@
       "english": "Countess Anna von Hohenlohe issues an obligation to Albrecht von Adelsheim for a remaining debt of 10,000 florins from the purchase of Schrozberg. Seals include Anna von Hohenlohe, née von Solms; Albrecht and Wolfgang von Hohenlohe; Philipp von Gemmingen zu Guttenberg; Philipp von Neipperg; Friedrich von Gemmingen zu Grumbach; Konrad von Rosenberg zu Waldmannshofen; Jakob von Rosenberg; Eberhard Wolfskeel zu Alkertshausen; and Wolf Wolfskeel zu Reichenberg. Dates: 1570."
     }
   ],
+  "facts": [
+    {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "zu Waldmannshofen"
+      ],
+      "type": "generic",
+      "content": "sealed Countess Anna of Hohenlohe’s debt instrument to Albrecht von Adelsheim for 10,000 gulden still owed."
+    },
+    {
+      "person": "Jakob von Rosenberg",
+      "type": "generic",
+      "content": "sealed Countess Anna of Hohenlohe’s debt instrument to Albrecht von Adelsheim for 10,000 gulden still owed."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Adelsheim"
@@ -30,15 +45,6 @@
       "person": "Friedrich von Gemmingen",
       "personTitle": [
         "zu Grumbach"
-      ]
-    },
-    {
-      "person": "Jakob von Rosenberg"
-    },
-    {
-      "person": "Konrad von Rosenberg",
-      "personTitle": [
-        "zu Waldmannshofen"
       ]
     },
     {

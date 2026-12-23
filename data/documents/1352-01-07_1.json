@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1352-01-07",
   "label": "Uissigheim",
   "entries": [
@@ -31,6 +30,7 @@
       "content": "was included in the peace agreement."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aschaffenburg"

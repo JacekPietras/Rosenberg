@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1544",
   "label": "Uissigheim",
   "entries": [
@@ -42,6 +41,14 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "was the subject of a meeting scheduled at Donauwörth for the former Swabian League estates."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht",
@@ -54,9 +61,6 @@
       "personTitle": [
         "Marggraf zu Brandenburg"
       ]
-    },
-    {
-      "person": "Albrecht von Rosenberg"
     },
     {
       "place": "brandenburg"

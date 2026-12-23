@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1562-1577",
   "label": "Uissigheim",
   "entries": [
@@ -13,12 +12,17 @@
       "english": "Aub. Tithe claim by Konrad von Rosenberg for two morgens of arable land held in fief by the parish of Aub in the Waldmannshofen territory."
     }
   ],
+  "facts": [
+    {
+      "person": "Konrad von Rosenberg",
+      "type": "generic",
+      "content": "claimed from the parish of Aub a tithe on two Morgen of titheable fields in the Waldmannshofen district."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aub"
-    },
-    {
-      "person": "Konrad von Rosenberg"
     },
     {
       "place": "waldmannshofen"

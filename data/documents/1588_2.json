@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1588",
   "label": "Uissigheim",
   "entries": [
@@ -19,8 +18,15 @@
       ],
       "type": "generic",
       "content": "stood surety for Hans von Lichtenstein’s 1,000-Gulden loan from Friedrich Schenk von Limpurg."
+    },
+    {
+      "person": "Konrad von Rosenberg",
+      "type": "generic",
+      "content": "was to pay interest on and repay Hans von Lichtenstein’s 1,000-Gulden loan after Lichtenstein’s death, as a guarantor.",
+      "date": "1591"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "brandenburg"
@@ -30,6 +36,9 @@
     },
     {
       "person": "Hans von Lichtenstein"
+    },
+    {
+      "place": "lichtenstein"
     },
     {
       "person": "Pauls Martin von Lichtenstein"

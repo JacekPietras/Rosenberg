@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1558-02-22",
   "label": "Uissigheim",
   "entries": [
@@ -29,16 +28,12 @@
       "of": "Konrad von Rosenberg"
     },
     {
-      "person": "Philipp Jakob von Rosenberg",
+      "subject": "Philipp Jakob and Konrad von Rosenberg",
       "type": "generic",
-      "content": "acknowledged the return of a sealed chest and debt instrument from the mayor and council of Gmünd, acting in place of his deceased father Lorenz."
-    },
-    {
-      "person": "Konrad von Rosenberg",
-      "type": "generic",
-      "content": "acknowledged the return of a sealed chest and debt instrument from the mayor and council of Gmünd, acting in place of his deceased father Lorenz."
+      "content": "acknowledged the return from the mayor and council of Gmünd of a sealed chest containing a 10,000-florin debt instrument, acting in place of their deceased father Lorenz."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "adelsheim"

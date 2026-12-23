@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1516-04-07",
   "label": "Uissigheim",
   "entries": [
@@ -28,13 +27,6 @@
   ],
   "facts": [
     {
-      "person": "Hans Nothaft",
-      "personTitle": [
-        "Komtur der Deutsch-Ordens-Kommende Mergentheim"
-      ],
-      "type": "title"
-    },
-    {
       "person": "Georg von Rosenberg",
       "personTitle": [
         "Vogt zu Heidelberg"
@@ -51,6 +43,7 @@
       "content": "settled disputes between the Mergentheim commandery of the Teutonic Order and the Rosenberg brothers concerning boundaries at Boxberg, Wölchingen, and Bobstadt, the Hesbach forest, and other neighboring matters jointly with Georg von Rosenberg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bobstadt"

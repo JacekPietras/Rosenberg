@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1463-08-14",
   "label": "Uissigheim",
   "entries": [
@@ -14,22 +13,37 @@
     {
       "person": "Konrad von Rosenberg",
       "personTitle": [
-        "Ritter"
+        "Ritter",
+        "der Ältere"
       ],
-      "personDeceased": true,
       "type": "parent",
       "of": "Friedrich von Rosenberg"
     },
     {
       "person": "Konrad von Rosenberg",
       "personTitle": [
-        "Ritter"
+        "Ritter",
+        "der Ältere"
       ],
-      "personDeceased": true,
       "type": "parent",
-      "of": "Konrad von Rosenberg"
+      "of": "Konrad von Rosenberg",
+      "ofTitle": [
+        "der Jüngere"
+      ]
+    },
+    {
+      "subject": "Friedrich von Rosenberg and Konrad von Rosenberg",
+      "type": "estate",
+      "estateType": "acquired",
+      "propertyType": "estate",
+      "tenure": "fief",
+      "description": "The brothers received from Bishop Johann of Würzburg fiefs comprising tithes at Ebertsbronn, Merclbach, and Berchtheim, and the villages of Rinderfeld, Neubronn, Wermutshausen, Streichental, and Oberndorf.",
+      "placeIds": [
+        "rinderfeld"
+      ]
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Hans",

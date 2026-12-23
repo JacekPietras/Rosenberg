@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1502-02-22",
   "label": "Uissigheim",
   "entries": [
@@ -21,6 +20,7 @@
       ]
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Dorothea von Rieneck",

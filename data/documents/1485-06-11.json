@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1485-06-11",
   "label": "Uissigheim",
   "entries": [
@@ -25,9 +24,10 @@
         "zu Uissigheim"
       ],
       "type": "generic",
-      "content": "served among the judges and councillors deciding the inheritance dispute between Simon Leibfried von Heppenheim and Philipp von Bödigheim."
+      "content": "served among the court judges and councillors deciding the inheritance dispute between Simon Leibfried von Heppenheim and Philipp von Bödigheim"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "gemmingen"

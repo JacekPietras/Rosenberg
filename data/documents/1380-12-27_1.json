@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1380-12-27",
   "label": "Uissigheim",
   "transcribed": true,
@@ -68,6 +67,7 @@
       "content": "sealed the oath of the citizens of Mergentheim to the Teutonic Order at the citizens' request."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Konrad Rüd"

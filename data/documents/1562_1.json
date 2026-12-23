@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1562-1566",
   "label": "Uissigheim",
   "entries": [
@@ -14,9 +13,10 @@
     {
       "person": "Albrecht von Rosenberg",
       "type": "generic",
-      "content": "pursued a claim against the Elector of Saxony and the Bishop zu Würzburg."
+      "content": "pursued a claim against the Elector of Saxony and the Bishop of Würzburg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "fulda-cathedral"

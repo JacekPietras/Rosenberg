@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1398-12-19",
   "label": [
     "to review",
@@ -16,14 +15,29 @@
       "english": "Archbishop Johan of Mainz enfeoffs Ritter Arnold von Rosenberg with half of the castle and town of Oberschüpf and half of the villages of Unterschüpf and Uiffingen.\n\nArchbishop Johan of Mainz acknowledges the faithful service that Ritter Arnold von Rosenberg der Ältere has rendered to him and the Mainz chapter, and is to render in the future.\n\nFor this reason and as a special favor, by this charter he enfeoffs Arnold with half of Oberschüpf Castle, half of the village with its appurtenances and everything within the boundary belonging to that half; likewise half of Unterschüpf with its appurtenances within the boundary, including a farm with its appurtenances that Arnold bought from Kunz Mertin; likewise half of the village of Uiffingen with its appurtenances and everything within the boundary belonging to that half; and also five acres of arable land and five acres of meadow between Schweigern and Unterschüpf, as he has held the property until now.\n\nRitter Arnold has sworn the fealty oath and promises to be faithful and loyal, and to serve the fief held by male heirs with true promises, oaths, services, and obligations, as the law and custom governing such fiefs require.\n\nThe archbishop has granted Arnold and his heirs the favor that, should Arnold and his direct male heirs die, the fiefs thereby falling vacant will be regranted to the eldest member of Arnold’s lineage of knightly rank, and thereafter always to the eldest knight of the lineage, until the knightly rank or the lineage comes to an end. The archbishop announces his seal.\n\n— Dated on the Thursday immediately before the feast of St Thomas the Apostle, 1398.\n\nA counter-charter was issued in the same form on the same day."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Arnold von Rosenberg",
       "personTitle": [
         "Ritter",
         "der Ältere"
+      ],
+      "type": "estate",
+      "estateType": "acquired",
+      "propertyType": "estate",
+      "tenure": "fief",
+      "description": "Received from Archbishop John of Mainz a fief comprising half of Oberschüpf Castle and village, half of Unterschüpf with a farm, half of Uiffingen, and five Morgen each of fields and meadows between Schweigern and Unterschüpf.",
+      "placeIds": [
+        "oberschuepf",
+        "oberschuepf-castle",
+        "unterschuepf",
+        "uiffingen",
+        "schweigern"
       ]
-    },
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Erzbischof Hans",
       "personTitle": [

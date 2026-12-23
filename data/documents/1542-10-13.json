@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1542-10-13",
   "label": "Uissigheim",
   "entries": [
@@ -14,9 +13,10 @@
     {
       "person": "Balthasar von Rosenberg",
       "type": "generic",
-      "content": "received Gerolsheim near Lambsheim as a Mannlehen from Erasmus von Straßburg, Landgraf im Elsaß, also on behalf of Philipp and Jakob von Fleckenstein, Anna von Fleckenstein, and Johann and Philipp von Helmstadt."
+      "content": "received the village of Gerolsheim near Lambsheim as a male fief from Erasmus von Straßburg, also on behalf of members of the Fleckenstein and Helmstatt families."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Anna von Fleckenstein"
@@ -25,7 +25,13 @@
       "person": "Barbara von Ingelheim"
     },
     {
+      "place": "fleckenstein"
+    },
+    {
       "person": "Hans von Helmstatt"
+    },
+    {
+      "place": "helmstatt"
     },
     {
       "person": "Jakob von Fleckenstein"

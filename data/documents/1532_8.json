@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1532",
   "label": "Uissigheim",
   "entries": [
@@ -30,12 +29,15 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Wolfgang von Rosenberg",
       "personTitle": [
         "Hauskomtur zu Mergentheim"
-      ]
+      ],
+      "type": "generic",
+      "content": "sealed Martin Schader’s deed to Schäftersheim Abbey concerning field properties and an annual rent."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

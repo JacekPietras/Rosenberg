@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1662-03-04",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "4 March 1662. Johann Philipp, archbishop of Mainz and bishop of Würzburg, enfeoffs Count Hermann von Hatzfeldt with: 1. the fiefs that reverted to Würzburg after the extinction of the lords of Rosenberg (as in U 42); 2. the estates and rents at Eisickheim purchased by Philipp Christoph von Adelsheim in 1638; 3. the Rosenberg allodial estates purchased from the Rosenberg heirs in 1640 and granted as fiefs to the bishopric of Würzburg (estates, rents, interest, tithes, rights and privileges at Haltenbergstetten, Wolkersfelden, Vorbachzimmern, Wermutshausen, Rinderfeld, Dreischwinger, Münster, Unterschüpf, Oberschüpf, Lengerrieden, Sachsenflur, Angeltürn, Uiffingen, Buch am Ahorn, Waldmannshofen, Rosenberg, Dörrhof, Osterburken, Eußickheim, Gieß, Hirschlanden, Hohenstadt, Sindolsheim, Altheim, Neidelsbach, Brehmen, Unterbalbach, Arnoldesfelden and Seckach); 4. the Hohenlohe fiefs of the lords of Rosenberg ceded by Hohenlohe and granted as fiefs to the bishopric of Würzburg (shares of the wine and small tithes at Haltenbergstetten, half the right of collation and the parish fief at Oberbalbach, and a share at Edelfingen); 5. half of Vorbachzimmern and the Rosenberg house at Aub. Seal: the issuer.\n\nTerm: 4 March 1662\n\nExtent: original; parchment; booklet, 1 sheet (detached)"
     }
   ],
+  "facts": [
+    {
+      "subject": "the former Rosenberg estates",
+      "type": "generic",
+      "content": "were granted as fiefs to Graf Hermann von Hatzfeld, including former fiefs and allodial goods, revenues, tithes, rights and jurisdictions at the listed settlements."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aub"
@@ -73,6 +80,9 @@
     },
     {
       "place": "unterschuepf"
+    },
+    {
+      "place": "vorbachzimmern"
     },
     {
       "place": "waldmannshofen"

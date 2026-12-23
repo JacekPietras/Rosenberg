@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1367-10-06",
   "label": "Uissigheim",
   "entries": [
@@ -17,6 +16,7 @@
       "content": "agreed with the dean of Mainz on Tyle Knorr’s and his brother’s claims for military pay and horse expenses."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "mainz"

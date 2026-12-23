@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1368",
   "label": "Uissigheim",
   "entries": [
@@ -1092,12 +1091,23 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Anna von Rosenberg",
+      "type": "generic",
+      "content": "sold the tithe at Großrinderfeld to the Charterhouse at Großrinderfeld."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Anna von Rosenberg",
       "personTitle": [
         "Pahl von Grünsfeld"
       ]
+    },
+    {
+      "place": "grossrinderfeld"
     }
   ]
 }

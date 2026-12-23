@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1563",
   "label": [
     "to review",
@@ -16,6 +15,14 @@
       "english": "Judicial proceedings, 1563–1590, in Graf Ludwig Casimir von Hohenlohe-Neuenstein’s case against Sebastian and Hans von Crailsheim and their associates over hunting rights around Kirchberg. The file concerns hunts by the von Crailsheim family at Crippelberg and a hare net seized from them by Hohenlohe. At Hornberg, Crailsheim arrested two Kirchberg citizens; after an Imperial Chamber Court mandate they were released, Crailsheim was charged the resulting court costs, ordered to refrain from future seizures, and required to provide surety. Both sides were permitted formally to submit evidence and pleadings about the hunts and net. The records include the original protest by the von Rosenberg as captain of the knights against the confiscation; Hohenlohe’s response and petitions; the mandate and its service; reports and pleadings; witness questions and examination instructions; the Crailsheim submissions and objections; and agreements concerning the stream and millrace above Horn Mill, the fishing water called the Old Castle, sale of Hornberg-vogt properties in the Kirchberg district, boundary stones and communal rights, division of Hornberg and Märklingen, grazing rights on Sulzberg, the small lake at Beuhel, livestock damage penalties, and other disputes over subjects’ properties (1560). Other enclosures include the castle peace agreement between Graf Palatine Otto and Adam von Hundt concerning jointly held Hornberg Castle, judgments concerning two detained subjects, Crailsheim’s surety, objections to the sufficiency of sureties, and cost schedules. The file contains items 1–94 and measures 6 cm. The file also contains the Hohenlohe petition for a mandate and citation; the mandate and its formal service; the report on the Kirchberg hunt; the Crailsheim notice of compliance with the order, with their stated grounds for making seizures; Hohenlohe’s further responses, petitions, protests, witness questions, and objections; the names of the commissioners; the Hohenlohe deputy’s original instructions for the witness examination; the Crailsheim proof and confirmation brief and its objections to witnesses; a petition to extend the deadline for producing guardianship documents; copies of the judgment, surety instruments, and objections to the sufficiency of surety; and both sides’ cost schedules. The file’s catalogue number covers items 1–94 and the papers occupy 6 cm."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "was involved in a protest by an unnamed Rosenberg, as captain of the knighthood, against the confiscation of a hare net in a hunting-rights dispute."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "hohenlohe"

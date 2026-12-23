@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1426-06-16",
   "place": "Neustadt an der Aisch",
   "label": "Uissigheim",
@@ -36,6 +35,7 @@
       "content": "pledged to observe the truce mediated by the archbishop of Mainz and the Bishop zu Würzburg between the nobles and the city of Nuremberg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Hans",

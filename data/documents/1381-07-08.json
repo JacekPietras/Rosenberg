@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1381-07-08",
   "label": "Uissigheim",
   "entries": [
@@ -22,5 +21,6 @@
       "type": "generic",
       "content": "confirmed a judgment at the Landschranne at Lengenfeld in Friedrich Stöckel’s lawsuit against Wydem Rudel concerning fields at Saltendorf."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

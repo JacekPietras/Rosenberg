@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1790",
   "label": "Uissigheim",
   "entries": [
@@ -13,18 +12,20 @@
   "facts": [
     {
       "person": "Kunz von Rosenberg",
-      "personTitle": [
-        "zu Haltenbergstetten"
+      "type": "estate",
+      "placeIds": [
+        "niederstetten",
+        "niederstetten-schloss"
       ],
-      "type": "generic",
-      "content": "bought half the castle and market of Haltenbergstetten from Conrad von Limpurg in 1415, retaining repurchase or re-entry rights.",
+      "estateType": "acquired",
+      "propertyType": "estate",
+      "tenure": "unknown",
+      "description": "Purchased half of the castle and market of Haltenbergstetten from Conrad von Limpurg subject to a repurchase or re-entry right.",
       "date": "1415"
     }
   ],
+  "need_fact_review": false,
   "mention": [
-    {
-      "person": "Konrad von Limpurg"
-    },
     {
       "place": "limpurg"
     },

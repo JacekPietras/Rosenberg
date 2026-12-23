@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1370-12-09",
   "label": "Uissigheim",
   "entries": [
@@ -18,6 +17,18 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Konrad von Uissigheim",
+      "personTitle": [
+        "der Jüngere",
+        "von Rannenberg"
+      ],
+      "type": "generic",
+      "content": "consented to Wolz Bagna’s sale to Bronnbach Abbey of a meadow with watering rights at Kembach, which Wolz held from him as a hereditary fief."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bronnbach"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1445",
   "label": "Uissigheim",
   "entries": [
@@ -19,14 +18,10 @@
   ],
   "facts": [
     {
-      "person": "Kunz von Rosenberg",
+      "person": "Konrad von Rosenberg",
       "type": "generic",
-      "content": "received Amt Karlburg as a pledge from the cathedral chapter; the chapter redeemed it some years later."
+      "content": "Received Amt Karlburg as a pledge from the cathedral chapter, which redeemed it some years later."
     }
   ],
-  "mention": [
-    {
-      "person": "Konrad von Rosenberg"
-    }
-  ]
+  "need_fact_review": false
 }

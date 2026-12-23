@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1436-01-28",
   "label": "Uissigheim",
   "entries": [
@@ -33,18 +32,16 @@
         "zu Bartenstein"
       ],
       "type": "generic",
-      "content": "received half of Riedbach village and its toll as a fief from the Bishop zu Würzburg."
+      "content": "was enfeoffed by Bishop Johann of Würzburg with half of Riedbach village and its toll."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Hans",
       "personTitle": [
         "Bischof zu Würzburg"
       ]
-    },
-    {
-      "place": "wurzburg"
     }
   ]
 }

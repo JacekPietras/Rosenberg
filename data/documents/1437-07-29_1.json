@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1437-07-29",
   "label": "Uissigheim",
   "entries": [
@@ -127,6 +126,7 @@
       "content": "was named as a sealer of Johann zu Würzburg, Bischof’s charter selling properties and revenues to Hans Rieter."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Balthasar von Wenkheim"

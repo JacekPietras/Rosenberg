@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1424-08-09",
   "label": [
     "to review",
@@ -19,9 +18,17 @@
       "english": "Reynboth Streckfuss and his wife Barbara von Rosenberg have granted Hans von Creilsheim, called Gaumann, the former’s uncle, a life interest in properties that had fallen to Reinbot Streckfuss and Hans von Crailsheim from the late Elsbet, Kathrin, and Adelheid, Reinbot’s sisters: one farm at Grueningen and two shares in one property at Trinspach, one at Klein-Almersband, and one at Helmshofen. After their deaths the couple renounce all claims to these for themselves and their heirs. Both spouses seal. Given on the eve of Saint Lawrence’s day, 1424."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Barbara von Rosenberg"
+      "person": "Reinboth Streckfuss",
+      "type": "spouse",
+      "of": "Barbara von Rosenberg"
+    },
+    {
+      "person": "Barbara von Rosenberg",
+      "type": "generic",
+      "content": "renounced with her husband Reinboth Streckfuss any claims to specified inherited property after their deaths, for themselves and their heirs."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

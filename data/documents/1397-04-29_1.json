@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1397-04-29",
   "label": "Uissigheim",
   "entries": [
@@ -23,41 +22,17 @@
   ],
   "facts": [
     {
-      "person": "arnold_boxberg",
+      "person": "Arnold von Rosenberg",
       "type": "sibling",
-      "of": "eberhard_jagstberg"
+      "of": "Eberhard von Rosenberg"
     },
     {
-      "person": "arnold_boxberg",
+      "person": "Arnold von Rosenberg",
       "type": "generic",
-      "content": "was granted by King Wenceslas the right to appoint a Schultheiß and Schöffen in Schweigern."
-    },
-    {
-      "person": "arnold_boxberg",
-      "type": "generic",
-      "content": "was granted by King Wenceslas the right to hold a Halsgericht and maintain Stock und Galgen in Schweigern."
-    },
-    {
-      "person": "arnold_boxberg",
-      "type": "generic",
-      "content": "was granted by King Wenceslas the right to judge in Schweigern according to customary court practice."
-    },
-    {
-      "person": "eberhard_jagstberg",
-      "type": "generic",
-      "content": "was granted by King Wenceslas the right to appoint a Schultheiß and Schöffen in Schweigern."
-    },
-    {
-      "person": "eberhard_jagstberg",
-      "type": "generic",
-      "content": "was granted by King Wenceslas the right to hold a Halsgericht and maintain Stock und Galgen in Schweigern."
-    },
-    {
-      "person": "eberhard_jagstberg",
-      "type": "generic",
-      "content": "was granted by King Wenceslas the right to judge in Schweigern according to customary court practice."
+      "content": "was jointly granted with his brother Eberhard von Rosenberg the rights in Schweigern to appoint a Schultheiß and Schöffen, hold a Halsgericht, maintain Stock und Galgen, and judge according to customary court practice."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "schweigern"

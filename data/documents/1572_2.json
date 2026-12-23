@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1572",
   "label": "Uissigheim",
   "entries": [
@@ -20,9 +19,10 @@
     {
       "person": "Friedrich von Rosenberg",
       "type": "generic",
-      "content": "sealed the deed for Rudolf von Zaiskam’s sale of an annuity to Ludwig von Hirschhorn zu Hirschhorn."
+      "content": "sealed Rudolf von Zaiskam’s deed selling an annual rent to Ludwig von Hirschhorn."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "hirschhorn"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1506-12-27",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,20 @@
       "english": "Hans von Rosenberg acknowledges that he has received from Archbishop Jacob of Mainz the farm at Buchen with its appurtenances, which the late Friedrich von Dürn called von Rieperg had held as a fief and which then came to the ancestors and father of A., as a male fief and has sworn the feudal oath. The letter of enfeoffment of the same day is inserted.\n\nSealer: A. (missing)."
     }
   ],
+  "facts": [
+    {
+      "person": "Hans von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "buchen"
+      ],
+      "estateType": "acquired",
+      "propertyType": "land",
+      "tenure": "fief",
+      "description": "Received the farm at Buchen with its appurtenances as a male fief from Archbishop Jacob of Mainz; the fief had passed through his ancestors and father."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "buchen"
@@ -22,9 +35,6 @@
     },
     {
       "person": "Friedrich von Dürn"
-    },
-    {
-      "person": "Hans von Rosenberg"
     }
   ]
 }

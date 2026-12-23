@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1384-05-15",
   "label": "Uissigheim",
   "entries": [
@@ -27,6 +26,7 @@
       "content": "was surety for Adolf of Mainz’s debt to Ulrich von Hohenlohe on behalf of the church of Speyer."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "adelsheim"

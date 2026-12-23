@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1531-09-04",
   "label": "Uissigheim",
   "entries": [
@@ -51,9 +50,10 @@
     {
       "person": "Hans von Rosenberg",
       "type": "generic",
-      "content": "joined Wolf von Gemmingen, Albrecht von Adelsheim, Eberhard von Gemmingen, and Karl von Zandt in mediating a settlement over hunting rights in the Kochendorf forest and on the Reichertsberg."
+      "content": "joined the named arbitrators in mediating a settlement over hunting rights in the Kochendorf forest and on the Reichertsberg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Adelsheim",

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1511-04-04",
   "label": "Uissigheim",
   "entries": [
@@ -21,15 +20,22 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Friedrich von Rosenberg",
+      "type": "generic",
+      "content": "Sealed the rent instrument concerning the Pfalholz held by Hans Volk and Elisabeth von Babstadt from the Teutonic Order."
+    },
+    {
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "Sealed the rent instrument concerning the Pfalholz held by Hans Volk and Elisabeth von Babstadt from the Teutonic Order."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Elisabeth of Bobstadt"
-    },
-    {
-      "person": "Friedrich von Rosenberg"
-    },
-    {
-      "person": "Georg von Rosenberg"
     },
     {
       "place": "neuhaus"

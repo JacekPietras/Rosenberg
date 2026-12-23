@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1307-07-10",
   "label": "Uissigheim",
   "entries": [
@@ -28,10 +27,14 @@
   "facts": [
     {
       "person": "Konrad von Uissigheim",
+      "personTitle": [
+        "Ritter"
+      ],
       "type": "generic",
-      "content": "served as one of the five chosen arbitrators settling Boppo von Eberstein's claims against Countess Kunigunde of Wertheim over the sixth part of Wertheim."
+      "content": "served as one of the five arbitrators who settled Boppo von Eberstein’s claims against Countess Kunigunde of Wertheim over the sixth part of Wertheim."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Boppe von Eberstein"
@@ -59,6 +62,9 @@
     },
     {
       "place": "wertheim"
+    },
+    {
+      "place": "widdern"
     },
     {
       "place": "wurzburg"

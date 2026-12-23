@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1406-03-26",
   "label": "Uissigheim",
   "entries": [
@@ -14,9 +13,10 @@
     {
       "person": "Hans von Rosenberg",
       "type": "generic",
-      "content": "issued a quittance to Burgrave Friedrich von Nuremberg for 150 gulden."
+      "content": "issued a quittance to Burgrave Friedrich of Nuremberg for 150 gulden."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Friedrich",

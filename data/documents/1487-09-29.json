@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1487-09-29",
   "label": "Uissigheim",
   "entries": [
@@ -16,6 +15,14 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "subject": "The von Rosenberg family",
+      "type": "generic",
+      "content": "Issued a confirmation concerning 350,000 gulden; the archival description gives no further terms."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

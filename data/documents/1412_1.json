@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1412",
   "label": "Uissigheim",
   "entries": [
@@ -20,6 +19,7 @@
       "content": "issued a feud letter to Wertwein Stumpf von Aspach."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans von Schwarzburg"

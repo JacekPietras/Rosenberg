@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1536",
   "label": [
     "to review",
@@ -19,9 +18,12 @@
       "english": "League negotiations at Lauingen concerning Albrecht von Rosenberg’s sworn reconciliation."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "was the subject of proceedings concerning his oath of reconciliation."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

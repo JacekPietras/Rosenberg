@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1550",
   "label": "Uissigheim",
   "entries": [
@@ -13,15 +12,20 @@
       "english": "Letter from Christoph Siegmund von Wirsberg zu Lanzendorf and Neudrossenfeld concerning a loan of 1,000 guilders for Konrad von Rosenberg zu Haltenbergstetten, west of Rothenburg"
     }
   ],
-  "mention": [
-    {
-      "person": "Christoph Siegmund von Wirsberg"
-    },
+  "facts": [
     {
       "person": "Konrad von Rosenberg",
       "personTitle": [
-        "zu Haltenbergstetten"
-      ]
+        "zu Niederstetten"
+      ],
+      "type": "generic",
+      "content": "was the subject of a 1,000-gulden loan described in a letter from Christoph Sigmund von Wirsberg."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "person": "Christoph Siegmund von Wirsberg"
     },
     {
       "place": "rothenburg"

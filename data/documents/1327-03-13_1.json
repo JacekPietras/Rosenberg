@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1327-03-13",
   "label": "Uissigheim",
   "entries": [
@@ -31,6 +30,19 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Arnold von Uissigheim",
+      "type": "spouse",
+      "of": "Alhus"
+    },
+    {
+      "person": "Arnold von Uissigheim",
+      "type": "generic",
+      "content": "with his wife Alhus transferred four morgens of vineyard at Dietenhan to the five sisters of Riedern in return for an annual rent of ten pfennigs, fifteen eggs, and one Shrovetide chicken."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Arnold von Uissigheim",

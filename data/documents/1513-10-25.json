@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1513-10-25",
   "label": "Uissigheim",
   "entries": [
@@ -14,9 +13,10 @@
     {
       "person": "Siegfried von Rosenberg",
       "type": "generic",
-      "content": "sealed Peter Rutzer’s thanks and receipt for a postwar gift."
+      "content": "sealed Peter Rutzer’s thanks and receipt for a postwar gift of 22 gulden"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "gelnhausen"

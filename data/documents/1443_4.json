@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1443",
   "label": [
     "to review",
@@ -24,9 +23,12 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Konrad von Rosenberg"
+      "person": "Konrad von Rosenberg",
+      "type": "generic",
+      "content": "Wrote to Peter Veilsförfer, Amtmann zu Erlach, concerning the redemption of the seven villages."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

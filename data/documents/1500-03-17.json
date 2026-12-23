@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1500-03-17",
   "label": "Uissigheim",
   "entries": [
@@ -21,6 +20,14 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Reinhard von Uissigheim",
+      "type": "generic",
+      "content": "Had previously sold fiefs at Oberlauda to Friedrich von Riedern; these later passed through the Palatine to Elector Philipp."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "burg-oberlauda"
@@ -45,9 +52,6 @@
     },
     {
       "person": "Philipp von Dürn"
-    },
-    {
-      "person": "Reinhard von Uissigheim"
     },
     {
       "person": "Sebastian von Adelsheim"

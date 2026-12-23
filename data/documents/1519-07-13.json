@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1519-07-13",
   "label": [
     "to review",
@@ -16,12 +15,17 @@
       "english": "Deed of sale from Gabriel von Stetten to Georg von Rosenberg for certain revenues from his fief at Künzelsau, for 100 Rhenish gulden, with the right of redemption (copy, paper).\n\nDate range: 13 July 1519 (on Tuesday after the Nativity of Our Lady)"
     }
   ],
+  "facts": [
+    {
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "was the buyer of certain revenues from Gabriel von Stetten’s fief at Künzelsau for 100 Rhenish gulden, subject to redemption."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Gabriel von Stetten"
-    },
-    {
-      "person": "Georg von Rosenberg"
     }
   ]
 }

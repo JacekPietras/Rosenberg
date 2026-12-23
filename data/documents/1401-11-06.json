@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1401-11-06",
   "label": [
     "to review",
@@ -16,13 +15,18 @@
       "english": "Archbishop Johan of Mainz appoints Edelknecht Friedrich von Riedern as his Amtmann at Tauberbischofsheim.\n\nArchbishop Johan of Mainz owes his ‘beloved and loyal’ Edelknecht Friedrich von Riedern, his Amtmann at Tauberbischofsheim, 1,100 gold gulden, payable to Friedrich, his wife Anne, or their heirs.\n\nBy this charter he therefore appoints Friedrich Amtmann at Bischofsheim on the same terms under which the archbishop’s ‘nephew’, Count Hans von Wertheim, had held the office. The archbishop may not remove Friedrich from office until the money is repaid. The archbishop must make repayment within the period beginning fourteen days before and ending fourteen days after the Feast of the Chair of St Peter (22 February), but must give notice of the intention to redeem a quarter-year beforehand. If Friedrich wants his money back, he must likewise give notice a quarter-year before the feast. Half of what Friedrich has cultivated in the year of redemption belongs to the archbishop and his see.\n\nIf the archbishop and his see default on payment, Friedrich may demand payment from the guarantors orally or in writing. At the creditors’ choice, the guarantors must then enter residence with one servant and one horse at a public inn in Wertheim, Tauberbischofsheim, Lauda, or Mergentheim, at the archbishop’s expense, until the debt is paid. If residence is not permitted in one of those four towns, the guarantors must enter residence at another place assigned to them. If a guarantor dies, leaves the territory, or becomes impoverished, the archbishop must provide a replacement of at least equal standing within a month. If he does not, the other guarantors must remain in residence until he does. A guarantor must replace any servant or horse lost. The guarantors may not excuse one another or plead that a guarantor was not summoned to enter residence for a year and a day.\n\nThe archbishop promises his guarantors to release them amicably from their obligation and keep them harmless.\n\nAny possible damage to this charter shall not affect its continuing validity. The archbishop promises neither to act nor to have anyone act against the foregoing agreement and announces his seal. The guarantors promise to act as proper guarantors and likewise announce their seals.\n\nThe guarantors are the knights Peter von Stettenberg and Konrad von Hartheim; Heintz Stump von Königheim; Eberhard von Grumbach zu Risenhusen; Gotze von Aschhausen; Hans Clinghard; Reinhard von Hartheim; Fritze Stettenberg; Arnold von Rosenberg der Alte; Eberhard von Grumbach zu Uissigheim; and Fritze Huttener.\n\nDated on the day of St Leonard the Confessor, 1401."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Arnold von Rosenberg",
       "personTitle": [
-        "der Alte"
-      ]
-    },
+        "der Ältere"
+      ],
+      "type": "generic",
+      "content": "served as a surety for Archbishop Johan of Mainz’s debt to Friedrich von Riedern and his wife Anne."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "bischofsheim"
     },

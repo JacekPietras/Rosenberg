@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1451-08-15",
   "label": "Uissigheim",
   "entries": [
@@ -30,6 +29,11 @@
   "facts": [
     {
       "person": "Georg von Rosenberg",
+      "type": "sibling",
+      "of": "Ulrich von Rosenberg"
+    },
+    {
+      "person": "Georg von Rosenberg",
       "type": "generic",
       "content": "stood as a hostage securing Count Philipp von Katzenelnbogen’s debt to Anna Riedern, along with the other named guarantors."
     },
@@ -44,6 +48,7 @@
       "content": "stood as a hostage securing Count Philipp von Katzenelnbogen’s debt to Anna Riedern, along with the other named guarantors."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "adelsheim"

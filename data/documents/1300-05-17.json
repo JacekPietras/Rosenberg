@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1300-05-17",
   "label": "Uissigheim",
   "entries": [
@@ -59,8 +58,14 @@
       "personTitle": [
         "der Jüngere"
       ],
-      "type": "generic",
-      "content": "sold a Hube at Uissigheim to Bronnbach Abbey together with Konrad von Rosenberg."
+      "type": "estate",
+      "estateType": "sold",
+      "propertyType": "land",
+      "tenure": "unknown",
+      "placeIds": [
+        "uissigheim"
+      ],
+      "description": "a Hube jointly with Konrad von Rosenberg to Bronnbach Abbey."
     },
     {
       "person": "Konrad von Uissigheim",
@@ -77,6 +82,7 @@
       "diedBefore": "1300-05-18"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bronnbach"

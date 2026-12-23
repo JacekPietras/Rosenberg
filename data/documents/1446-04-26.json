@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1446-04-26",
   "label": "Uissigheim",
   "entries": [
@@ -20,13 +19,9 @@
       "person": "Eberhard von Rosenberg",
       "type": "generic",
       "content": "was placed under ban by the Hofgericht after Margarethe von Thüngen’s complaint."
-    },
-    {
-      "person": "Friedrich von Rosenberg",
-      "type": "generic",
-      "content": "was placed under ban by the Hofgericht after Margarethe von Thüngen’s complaint."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Eberhard Rüd",

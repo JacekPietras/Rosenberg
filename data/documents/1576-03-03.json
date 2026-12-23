@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1576-03-03",
   "label": "Uissigheim",
   "entries": [
@@ -18,8 +17,17 @@
       "ofTitle": [
         "von Wirsberg"
       ]
+    },
+    {
+      "person": "Sophia von Rosenberg",
+      "personTitle": [
+        "von Wirsberg"
+      ],
+      "type": "generic",
+      "content": "renounced her paternal and maternal inheritance."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Philipp Voit von Rieneck"

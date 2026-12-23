@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1441",
   "label": "Uissigheim",
   "entries": [
@@ -10,13 +9,18 @@
       "english": "Letter from Eberhard von Rosenberg der Ältere to Konrad von Weinsberg."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Eberhard von Rosenberg",
       "personTitle": [
         "der Ältere"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "Wrote to Konrad von Weinsberg."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Konrad von Weinsberg"
     }

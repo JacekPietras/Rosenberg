@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1596-1597",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Lower court disputes between Electoral Mainz and Rosenberg, including arrest of the bailiff Thomas Heckmann at Buch am Ahorn by the lower court of Tauberbischofsheim"
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "was involved in lower-court jurisdiction disputes with Electoral Mainz; the records include the arrest of the bailiff at Buch am Ahorn."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bischofsheim"

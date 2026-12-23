@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1609-02-22",
   "label": "Uissigheim",
   "entries": [
@@ -24,10 +23,17 @@
   "facts": [
     {
       "person": "Albrecht Christoph von Rosenberg",
-      "type": "generic",
-      "content": "bought the great and small tithes at Hirschlanden from Johann Friedrich Schenk and Philipp Ernst von Berlichingen, who acted for their principals."
+      "type": "estate",
+      "placeIds": [
+        "hirschlanden"
+      ],
+      "estateType": "acquired",
+      "propertyType": "tithe",
+      "tenure": "unknown",
+      "description": "Bought the great and small tithes at Hirschlanden for 3,000 gulden."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans Friedrich Schenk"
@@ -39,7 +45,10 @@
       "place": "hirschlanden"
     },
     {
-      "person": "Philipp Ernst von Berlichingen"
+      "person": "Philipp Ernst von Berlichingen",
+      "personTitle": [
+        "zu Sennfeld"
+      ]
     }
   ]
 }

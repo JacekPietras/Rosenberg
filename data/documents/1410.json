@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1410",
   "label": "Uissigheim",
   "research": "The Hohenlohe archive describes only an account and seal of Conz von Rosenberg, without identifying his office, family, or transaction. The label-range script and searches for Conz/Kunz and Hohenlohe locate several contemporary Uissigheim bearers, but do not identify this one; other houses remain possible. The images at https://www.landesarchiv-bw.de/plink/?f=3-194343 may supply further identifying details. No proposal pending examination of the account and seal.",
@@ -30,9 +29,12 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Kunz von Rosenberg"
+      "person": "Kunz von Rosenberg",
+      "type": "generic",
+      "content": "was the subject of an account for the year 1410; the attached seal is his."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

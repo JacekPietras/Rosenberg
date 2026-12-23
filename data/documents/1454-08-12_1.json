@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1454-08-12",
   "label": "Uissigheim",
   "entries": [
@@ -55,9 +54,10 @@
     {
       "person": "Elisabeth von Rosenberg",
       "type": "generic",
-      "content": "sold the villages of Wilferdingen and Darmsbach with her stepson Gompolt von Giltlingen to Margrave Bernhard II of Baden."
+      "content": "sold with her stepson Gompolt von Gültlingen their villages of Wilferdingen and Darmsbach with all appurtenances to Margrave Bernhard II of Baden for 1,765 Rhenish florins."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "gueltlingen"

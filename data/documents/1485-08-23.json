@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1485-08-23",
   "label": "Uissigheim",
   "entries": [
@@ -17,9 +16,10 @@
         "zu Uissigheim"
       ],
       "type": "generic",
-      "content": "served among the court judges and councillors deciding the dispute between Erhart von Remchingen and Friedrich von Flörsheim."
+      "content": "served among the court judges and councillors who decided the dispute between Erhart von Remchingen and Friedrich von Flörsheim."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Friedrich von Fleckenstein",

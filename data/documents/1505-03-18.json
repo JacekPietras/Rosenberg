@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1505-03-18",
   "label": "Uissigheim",
   "entries": [
@@ -21,10 +20,21 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Hans von Rosenberg"
-    },
+      "person": "Hans von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "heidelberg"
+      ],
+      "estateType": "sold",
+      "propertyType": "house",
+      "tenure": "unknown",
+      "description": "The Elector confiscated his Heidelberg house after Hans joined the opposing side in the war and granted it to Siegmund Hess, his wife, and their heirs."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "heidelberg"
     }

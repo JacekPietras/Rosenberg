@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1531-07-11",
   "label": "Uissigheim",
   "entries": [
@@ -16,5 +15,6 @@
       "type": "generic",
       "content": "paid the fees for receiving the fiefs."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

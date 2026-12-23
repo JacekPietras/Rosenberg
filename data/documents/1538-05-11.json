@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1538-05-11",
   "label": "Uissigheim",
   "entries": [
@@ -17,9 +16,10 @@
         "Ausfaut zu Alzey"
       ],
       "type": "generic",
-      "content": "was involved in a dispute with the Kämmerer von Worms, called von Dalberg, concerning their agreement of 1507 March 17."
+      "content": "settled his dispute with the Kämmerer von Worms, called von Dalberg, over their 1507 agreement: serfs could move freely between their respective lands and marry without hindrance."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "alzey"

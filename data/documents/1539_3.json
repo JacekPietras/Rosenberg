@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1539",
   "label": [
     "to review",
@@ -16,6 +15,14 @@
       "english": "Copies concerning fiefs of the von Dienheim family\n\nDate: 1539–1606\n\nContains, among other items: division of the Rosenberg inheritance (1539)"
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "was the subject of an inheritance division in 1539."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "dienheim"

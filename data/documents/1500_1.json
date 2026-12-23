@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1500",
   "label": "Uissigheim",
   "entries": [
@@ -20,10 +19,11 @@
     {
       "person": "Albrecht von Rosenberg",
       "type": "generic",
-      "content": "repurchased grain tithes and rents in Assamstadt.",
+      "content": "repurchased the grain tithes and rents in Assamstadt.",
       "date": "1554"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "assamstadt"

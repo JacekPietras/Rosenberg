@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1436-11-07",
   "label": [
     "to review",
@@ -19,15 +18,30 @@
       "english": "Court record of Georg von Bebenburg, steward to Bishop Johann of Würzburg, who holds court at Westerndorf with the councillors Appel von Lichtenstein, Albrecht Truchsess zu Wetzhausen, Ritter Caspar von Bibra, Appel von Stein, Balthasar von Wenkeim, Heinrich von Hutten, and Georg von Seinsheim. Erkinger von Seinsheim zu Wiesenbrunn appears for himself and his daughter Katharina concerning half of the tithe at Hengstvelt, which her husband Reinbot Streckfuss had assigned to Barbara von Rosenberg in hereditary right. Katharina is said to be Barbara's legitimate daughter and to have inherited the said tithe. Peter Tanner zu Törzbach is disputing her inheritance, and at the Würzburg regional court Erkinger had sued for the said tithe. Peter Tanner states that his late father Weiprecht Tanner had bought this tithe from Reinbot Streckfuss and his wife Barbara von Rosenberg and possessed it without objection until his death; Peter produces the deed of sale, with a receipt and Barbara von Rosenberg's release of her life annuity. The tithe is awarded to Peter Tanner.\nIssued on the Wednesday before St Martin's Day, 1436."
     }
   ],
+  "facts": [
+    {
+      "person": "Reinbot Streckfuss",
+      "type": "spouse",
+      "of": "Barbara von Rosenberg"
+    },
+    {
+      "person": "Barbara von Rosenberg",
+      "type": "parent",
+      "of": "Katharina"
+    },
+    {
+      "person": "Barbara von Rosenberg",
+      "type": "generic",
+      "content": "had been assigned half of the tithe at Hengstvelt by her husband Reinbot as hereditary property; her daughter Katharina claimed it as an inheritance, but the court awarded it to Peter Tanner based on his father’s purchase from Reinbot and Barbara and Barbara’s release of her life annuity."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht Truchsess",
       "personTitle": [
         "zu Wetzhausen"
       ]
-    },
-    {
-      "person": "Barbara von Rosenberg"
     },
     {
       "person": "Bischof Hans",

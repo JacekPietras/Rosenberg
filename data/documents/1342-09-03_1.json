@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1342-09-03",
   "place": "bensheim",
   "label": "Uissigheim",
@@ -34,45 +33,10 @@
         "Vogt zu Dürn"
       ],
       "type": "generic",
-      "content": "spent money at a meeting in Bensheim with friends of Count Palatine Ruprecht, together with Heinrich Bavar and other friends of the Archbishop of Mainz."
-    },
-    {
-      "person": "vogt_zu_Durn",
-      "personTitle": [
-        "Ritter",
-        "Vogt zu Dürn"
-      ],
-      "type": "generic",
-      "content": "had meeting expenses that Jakob, the cellarer at Starkenberg, was to pay on behalf of him and his companions."
-    },
-    {
-      "person": "vogt_zu_Durn",
-      "personTitle": [
-        "Ritter",
-        "Vogt zu Dürn"
-      ],
-      "type": "generic",
-      "content": "spent 30 shillings Heller at a meeting in Bensheim with friends of Count Palatine Ruprecht, together with the Archbishop of Mainz’s notary and other friends of the archbishop."
-    },
-    {
-      "person": "vogt_zu_Durn",
-      "personTitle": [
-        "Ritter",
-        "Vogt zu Dürn"
-      ],
-      "type": "generic",
-      "content": "had meeting expenses that Jakob, the cellarer at Starkenburg, was to pay on his behalf."
-    },
-    {
-      "person": "vogt_zu_Durn",
-      "personTitle": [
-        "Ritter",
-        "Vogt zu Dürn"
-      ],
-      "type": "generic",
-      "content": "attended a meeting at Bensheim with friends of Count Palatine Ruprecht, with Heinrich Bavarus and other friends of the archbishop of Mainz."
+      "content": "spent 30 shillings Heller at a meeting in Bensheim with Count Palatine Ruprecht’s friends and other friends of the Archbishop of Mainz; Jakob, cellarer at Starkenburg, was to pay the expense."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "mainz"

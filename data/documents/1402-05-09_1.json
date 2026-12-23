@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1402-05-09",
   "label": "Uissigheim",
   "entries": [
@@ -33,6 +32,7 @@
       "content": "was designated by King Ruprecht to receive Schweinfurt’s next annual tax."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "amberg"

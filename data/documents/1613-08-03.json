@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1613-08-03",
   "label": "Uissigheim",
   "research": "The Nuremberg archive identifies Georg Sigmund von Rosenberg with Martin Konrad von Eyb and Joachim Christoph von Seckendorff as guardians of Hans Christoph, son of late Gottfried von Seckendorff zu Ober- and Unternzenn. 1605-01-07.json identifies the same guardians and children and explicitly calls Georg Sigmund zu Haltenbergstetten, a Franconian estate documented by 1586-08-08.json.",
@@ -14,12 +13,20 @@
       "english": "Georg Siegmund von Rosenberg, Martin Konrad von Ayb, and Joachim Christoph von Seckendorf, acting on behalf of their ward Hans Christoph, son of the late Gotfried von Seckendorf zu Obern- und Untern Zenn, together with Hans Wolfgang von Seckendorf zu Obern Zenn, reach an agreement with the mayor and council of the imperial city of Windtsheim concerning the reciprocal collection of departure taxes: only when resident subjects move into or out of the city are two gulden to be paid for every 100 florins; no departure tax is to be collected in cases involving the countryside. Seals and signatures: A 1, A 2, A 3, A 4, and the city of Windsheim."
     }
   ],
+  "facts": [
+    {
+      "person": "Georg Siegmund von Rosenberg",
+      "type": "generic",
+      "content": "acted as guardian for Hans Christoph von Seckendorff in an agreement with Windsheim concerning the collection of departure taxes."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
-      "person": "Georg Siegmund von Rosenberg"
+      "person": "Gotfried von Seckendorf"
     },
     {
-      "person": "Gotfried von Seckendorf"
+      "person": "Hans Christoph von Seckendorf"
     },
     {
       "person": "Hans Wolfgang von Seckendorf"

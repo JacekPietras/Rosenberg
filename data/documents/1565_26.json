@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1565",
   "label": "Uissigheim",
   "research": "The German archival abstract for the later Dottenheim fief lawsuit explicitly includes an extract of the 1565 Zent agreement between Archbishop Daniel of Mainz and Albrecht von Rosenberg, plus an extract of Archbishop Wolfgang’s 1593 tax letter to Konrad von Rosenberg, indexed separately in 1593_6.json under the same call number. The corresponding full-agreement abstract in 1565_19.json identifies the Schüpfergrund, Oberschüpf Castle and associated Mainz fiefs. Those parties and rights identify the Uissigheim house. Michael von Rosenberg’s 1544 sale belongs to the separate file described in 1544_16.json.",
@@ -14,10 +13,15 @@
       "english": "Judicial records in the case of Baroness Maria Elisabetha von Sternfeld, née von Seyfried, co-heir in the Schüpfergrund alongside the Barons von Hoheneck and von Gemmingen, plaintiff before the feudal court and the Imperial Chamber Court at Wetzlar, against Prince Karl von Leiningen, his subordinate government at Miltenberg, and the Amt Schüpf, defendants, concerning the Dottenheim fief in the Schüpfergrund. (447 folios).\n\nContents: an excerpt from the Zent agreement between Archbishop Daniel of Mainz and Albrecht von Rosenberg (1565)"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
-    },
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "was party to a 1565 Zent agreement with Archbishop Daniel of Mainz."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "dottenheim"
     },

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1442-01-24",
   "place": "Eschenbach",
   "label": "Uissigheim",
@@ -20,9 +19,10 @@
     {
       "person": "Thomas von Rosenberg",
       "type": "generic",
-      "content": "witnessed an agreement by which Elisabeth von Heideck received sums secured on Röttingen and her children’s tithes at Gollhofen, in return relinquishing holdings and rights in Aub to her children."
+      "content": "witnessed an agreement under which Elisabeth von Heideck received sums secured on Röttingen and her children’s tithes at Gollhofen, in return for relinquishing holdings and rights in Aub to her children."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aub"

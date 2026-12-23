@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1588-01-22",
   "label": "Uissigheim",
   "entries": [
@@ -30,10 +29,18 @@
   "facts": [
     {
       "subject": "Konrad, Albrecht, Christoph and Georg Siegmund von Rosenberg",
-      "type": "generic",
-      "content": "accepted the Zentordnung issued for the Amt Boxberg for their five fief villages of Dainbach, Sachsenflur, Epplingen, Bobstadt and Schillingstadt."
+      "type": "estate",
+      "placeIds": [
+        "sachsenflur",
+        "schillingstadt"
+      ],
+      "estateType": "kept",
+      "propertyType": "settlement",
+      "tenure": "fief",
+      "description": "Accepted Count Palatine Johann Casimir’s Zentordnung for their five fief villages of Dainbach, Sachsenflur, Epplingen, Bobstadt and Schillingstadt."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Rosenberg"

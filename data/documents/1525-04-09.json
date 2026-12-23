@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1525-04-09",
   "label": "Uissigheim",
   "entries": [
@@ -20,6 +19,7 @@
       "content": "wrote to Eberhard Geyer concerning the peasants’ camp near Mergentheim and their plundering of the nuns of Scheftersheim."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Eberhard Geyer"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1558-10-06",
   "label": "Uissigheim",
   "entries": [
@@ -10,13 +9,18 @@
       "english": "Count Philipp zu Nassau-Saarbrücken, Knight Albrecht von Rosenberg, and Johann Ryprecht, Burggraf zu Gelnhausen, mediate on behalf of the first-named represented by Jörge von Schönborn, Amtmann zu Weilburg, and Johann Kolb, in the disputes between Reinhard von Isenburg-Büdingen and the Riedesela zu Eisenbach concerning the bailiwick of Herchenrod, located between Lichenrod, Rodmoln, Mons, and Saltz, in conjunction with Friedrich v. Brandt and Adolf Rau as representatives of Isenburg and Riedesel. Sealer: The three mediators, Friedrich von Brandt, Amtmann zu Büdingen, Adolf Rau v. Holzhausen zu Nordeck, Amtmann zu Trimberg, Count Reinhard von Isenburg, Volpert, Herman, and Adolf Herman von Riedesel."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Albrecht von Rosenberg",
       "personTitle": [
         "Ritter"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "mediated a dispute between Reinhard von Isenburg-Büdingen and the Riedesel von Eisenbach concerning the Pflege Herchenrod."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "gelnhausen"
     },

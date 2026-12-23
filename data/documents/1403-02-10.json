@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1403-02-10",
   "label": "Uissigheim",
   "entries": [
@@ -18,13 +17,18 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Arnold von Rosenberg",
       "personTitle": [
         "der Jüngere"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "Bought from his cousin Reinhart von Uissigheim a meadow called der Boden at Uissigheim on the Maßenbach, its mill and associated rents for 105 Rhenish gulden."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Reinhard von Uissigheim"
     },

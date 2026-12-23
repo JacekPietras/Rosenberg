@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1449-1490",
   "label": "Uissigheim",
   "entries": [
@@ -17,9 +16,10 @@
     {
       "person": "Erasmus von Rosenberg",
       "type": "generic",
-      "content": "helped settle the feud between Clausen von Bernheim and Rothenburg together with Johann, Lord of Schwarzenberg, and Hans von Leonrod."
+      "content": "helped settle the feud between Clausen von Bernheim and the von Rothenburg together with Johann, Lord of Schwarzenberg, and Hans von Leonrod."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "brandenburg"

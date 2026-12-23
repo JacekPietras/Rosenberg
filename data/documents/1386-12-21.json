@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1386-12-21",
   "label": "Uissigheim",
   "transcribed": true,
@@ -16,76 +15,12 @@
   ],
   "facts": [
     {
-      "person": "Karl von Hesseburg",
-      "personTitle": [
-        "Dekan des Domkapitels"
-      ],
-      "type": "generic",
-      "content": "issued the chapter's letter confirming the arbitration with the Johanniter house at Würzburg."
-    },
-    {
-      "person": "Konrad von Bibra",
-      "personTitle": [
-        "Baillivus in Franken",
-        "Komtur zu Wizzense"
-      ],
-      "type": "generic",
-      "content": "issued the Johanniter's letter confirming the arbitration with the cathedral chapter at Würzburg."
-    },
-    {
-      "person": "Hans Mercklin",
-      "personTitle": [
-        "Komtur"
-      ],
-      "type": "generic",
-      "content": "was commander of the Johanniter house at Würzburg and sealed the Johanniter's letter."
-    },
-    {
-      "person": "Konrad von Gerchsheim",
-      "personTitle": [
-        "Dekan des Stifts Neumünster"
-      ],
-      "type": "generic",
-      "content": "was umpire in the arbitration between the cathedral chapter and the Johanniter house at Würzburg."
-    },
-    {
-      "person": "Arnold von Sparneck",
-      "personTitle": [
-        "Domherr"
-      ],
-      "type": "generic",
-      "content": "was arbitrator for the cathedral chapter in the dispute with the Johanniter house at Würzburg."
-    },
-    {
-      "person": "Nicolaus von Malkes",
-      "personTitle": [
-        "Domherr"
-      ],
-      "type": "generic",
-      "content": "was arbitrator for the cathedral chapter in the dispute with the Johanniter house at Würzburg."
-    },
-    {
-      "person": "Friedrich Zürn",
-      "personTitle": [
-        "Kustos"
-      ],
-      "type": "generic",
-      "content": "was arbitrator for the Johanniter house in the dispute with the cathedral chapter at Würzburg."
-    },
-    {
-      "person": "Nicolaus Danyel",
-      "personTitle": [
-        "Sangmeister"
-      ],
-      "type": "generic",
-      "content": "was arbitrator for the Johanniter house in the dispute with the cathedral chapter at Würzburg."
-    },
-    {
       "subject": "The von Rosenberg family",
       "type": "generic",
-      "content": "were to give the Johanniter, their heirs or their successors who hold or acquire Boxberg a letter confirming the annual rent of ten pounds of Heller and four Malter of wheat due on the house and town of Boxberg to the cathedral chapter."
+      "content": "Were to provide the Johanniter with a letter confirming the annual rent of ten pounds of Heller and four Malter of wheat due on Boxberg to the Würzburg cathedral chapter."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"

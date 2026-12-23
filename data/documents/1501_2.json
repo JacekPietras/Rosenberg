@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1501-1501",
   "label": "Uissigheim",
   "entries": [
@@ -22,5 +21,6 @@
       "type": "generic",
       "content": "was involved in a feud with Claus von Bernheim."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

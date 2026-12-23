@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1468",
   "label": "Uissigheim",
   "entries": [
@@ -29,12 +28,17 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "was associated with a service obligation and horses owed to HEE von Berlichingen."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "berlichingen"
-    },
-    {
-      "person": "Georg von Rosenberg"
     },
     {
       "person": "Wilhelm von Dottenheim"

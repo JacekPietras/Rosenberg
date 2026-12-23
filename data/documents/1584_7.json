@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1584",
   "label": "Uissigheim",
   "entries": [
@@ -10,13 +9,29 @@
       "english": "4. Acknowledgment by Ludwig Holzmann, village mayor at Waldmannshofen, and the community concerning a testamentary endowment by the late Konrad von Rosenberg der Ältere for the poor of Waldmannshofen, 1584."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Konrad von Rosenberg",
       "personTitle": [
-        "der Ältere"
-      ]
+        "der Ältere",
+        "zu Waldmannshofen"
+      ],
+      "type": "death",
+      "diedBefore": "1584"
     },
+    {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "der Ältere",
+        "zu Waldmannshofen"
+      ],
+      "personDeceased": true,
+      "type": "generic",
+      "content": "established a testamentary endowment for the poor of Waldmannshofen."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "waldmannshofen"
     }

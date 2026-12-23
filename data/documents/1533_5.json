@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1533",
   "label": [
     "to review",
@@ -16,13 +15,20 @@
       "english": "Proceedings in the case of Hans Christoph von Berlichingen, Vogt auf dem Frauenberg zu Würzburg, against Jörg and Albrecht von Rosenberg concerning interference with the tithe and the tithes on newly cleared land at Hüngheim.\n\nTerm: 1533–1541."
     }
   ],
+  "facts": [
+    {
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "was a party to a legal case brought by Hans Christoph von Berlichingen concerning tithes and novalia at Hüngheim."
+    },
+    {
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "was a party to a legal case brought by Hans Christoph von Berlichingen concerning tithes and novalia at Hüngheim."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
-    {
-      "person": "Albrecht von Rosenberg"
-    },
-    {
-      "person": "Georg von Rosenberg"
-    },
     {
       "person": "Hans Christoph von Berlichingen",
       "personTitle": [

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1564",
   "label": "Uissigheim",
   "entries": [
@@ -10,12 +9,17 @@
       "english": "Relations with Hohenlohe-Weikersheim. Date range: 1556–1569, 1586, 1660–1671, 1709–1741. Contains: 2. letters from the bailiff and rent collector at Creglingen to Zaisolph von Rosenberg concerning cows seized by Hohenlohe at Ebertsbronn, 1564."
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "was the addressee of a letter from the Creglingen Amtmann and Kastner concerning cows seized by Hohenlohe at Ebertsbronn."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "hohenlohe"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

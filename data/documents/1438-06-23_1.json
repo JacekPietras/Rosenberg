@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1438-06-23",
   "label": "Uissigheim",
   "entries": [
@@ -25,9 +24,10 @@
     {
       "person": "Ulrich von Rosenberg",
       "type": "generic",
-      "content": "entered into a marriage agreement with Anna von Kronberg, daughter of the late Walther; their marriage was to take place after she reached fifteen."
+      "content": "entered into a marriage agreement with Anna von Kronberg, daughter of the late Walther; the marriage was to take place after she reached fifteen. Her uncle Frank the Younger was to provide 3,000 gulden from her paternal inheritance, which Ulrich was to match; she retained her rights to funds secured on Heppenheim and to inheritance from her brothers."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Anna von Cronberg"

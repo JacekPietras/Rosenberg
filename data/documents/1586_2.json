@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1586",
   "label": "Uissigheim",
   "research": "The Würzburg archive records the transfer by brothers Conrad and Albrecht von Rosenberg of their Haltenbergstetten shares to their brother Georg Sigmund, followed by a request for his enfeoffment. 1586-08-08.json records Georg Siegmund receiving Haltenbergstetten castle and market, identifying the Franconian property and family (data/books/ai_2026.json).",
@@ -14,21 +13,110 @@
       "english": "Conrad and Albrecht von Rosenberg, who transferred to their brother Georg Siegmund von Rosenberg their share of Haltenbergstetten Castle and market town, one third of the tithe at Haltenbergstetten, half of the village of Münster, the hamlet of Ermershausen, half of the Dreischwingen farm, the farm at Rebach and the Haldenhof, one quarter of the tithe at Wildentierbach, the villages of Rinderfeld, Wermutshausen, and Streichental, the tithe at Ebertsbronn, and half of the tithe at Vorbachzimmern together with the water house there, ask Bishop Julius Echter von Mespelbrunn of Würzburg to enfeoff their brother with them."
     }
   ],
+  "facts": [
+    {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "zu Waldmannshofen"
+      ],
+      "type": "sibling",
+      "of": "Georg Siegmund von Rosenberg"
+    },
+    {
+      "person": "Albrecht von Rosenberg",
+      "type": "sibling",
+      "of": "Georg Siegmund von Rosenberg"
+    },
+    {
+      "person": "Georg Siegmund von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "niederstetten-schloss"
+      ],
+      "estateType": "acquired",
+      "propertyType": "castle",
+      "tenure": "fief",
+      "description": "Received his brothers’ share of Haltenbergstetten Castle as a fief."
+    },
+    {
+      "person": "Georg Siegmund von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "niederstetten"
+      ],
+      "estateType": "acquired",
+      "propertyType": "settlement",
+      "tenure": "fief",
+      "description": "Received his brothers’ share of the market town of Haltenbergstetten as a fief."
+    },
+    {
+      "person": "Georg Siegmund von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "niederstetten"
+      ],
+      "estateType": "acquired",
+      "propertyType": "tithe",
+      "tenure": "fief",
+      "description": "Received one third of the tithe at Haltenbergstetten as a fief."
+    },
+    {
+      "person": "Georg Siegmund von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "rinderfeld"
+      ],
+      "estateType": "acquired",
+      "propertyType": "settlement",
+      "tenure": "fief",
+      "description": "Received the fief rights associated with Rinderfeld, together with the villages of Wermutshausen and Streichental."
+    },
+    {
+      "person": "Georg Siegmund von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "vorbachzimmern"
+      ],
+      "estateType": "acquired",
+      "propertyType": "tithe",
+      "tenure": "fief",
+      "description": "Received half of the tithe at Vorbachzimmern as a fief."
+    },
+    {
+      "person": "Georg Siegmund von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "vorbachzimmern"
+      ],
+      "estateType": "acquired",
+      "propertyType": "building",
+      "tenure": "fief",
+      "description": "Received the water house at Vorbachzimmern with the half tithe."
+    },
+    {
+      "person": "Georg Siegmund von Rosenberg",
+      "type": "generic",
+      "content": "received his brothers’ other fiefs, including half the village of Münster, the hamlet of Ermershausen, half the Dreischwingen farm, the Rebach farm, Haldenhof, a quarter tithe at Wildentierbach and the tithe at Ebertsbronn; his brothers asked Bishop Julius to enfeoff him with them."
+    },
+    {
+      "person": "Georg Siegmund von Rosenberg",
+      "type": "generic",
+      "content": "was to receive the fiefs that had fallen to the Rosenberg family upon the death of Konrad von Rosenberg zu Waldmannshofen."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
-    {
-      "person": "Albrecht von Rosenberg"
-    },
-    {
-      "person": "Georg Siegmund von Rosenberg"
-    },
-    {
-      "person": "Konrad von Rosenberg"
-    },
     {
       "place": "niederstetten"
     },
     {
       "place": "rinderfeld"
+    },
+    {
+      "place": "rosenberg-town"
+    },
+    {
+      "place": "vorbachzimmern"
     },
     {
       "place": "wurzburg"

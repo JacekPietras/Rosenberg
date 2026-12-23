@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1561-03-14",
   "label": "Uissigheim",
   "entries": [
@@ -32,10 +31,17 @@
       "personTitle": [
         "Ritter"
       ],
-      "type": "generic",
-      "content": "granted Jakob Mührien the Dottenheim farmstead at Unterschüpf for an annual rent, having bought it from Eberhard Rüdt von Collenberg."
+      "type": "estate",
+      "placeIds": [
+        "unterschuepf"
+      ],
+      "estateType": "acquired",
+      "propertyType": "estate",
+      "tenure": "fief",
+      "description": "Bought a Dottenheim farmstead at Unterschüpf from Eberhard Rüdt von Collenberg and granted it to Jakob Mührien for annual rent."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "dottenheim"

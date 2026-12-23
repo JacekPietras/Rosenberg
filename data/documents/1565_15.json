@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1565",
   "label": "Uissigheim",
   "entries": [
@@ -13,13 +12,18 @@
       "english": "Defense submitted by Albrecht von Rosenberg, Ritter, to the emperor against the serious accusations brought by the Elector of Saxony and the Prince-Bishop of Würzburg, particularly in connection with the Grumbach disputes.\n\nContains: Various attached documents from 1553–1564 (copies)."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Albrecht von Rosenberg",
       "personTitle": [
         "Ritter"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "submitted a defense to the emperor against serious accusations by the Elector of Saxony and the Prince-Bishop of Würzburg, particularly concerning the Grumbach disputes."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "grumbach"
     },

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1513",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Elisabeth von Hohenlohe acknowledges that she has received 2,000 florins from Philipp von Seinsheim; issued in 1513, St. Peter’s Day. Seals: Elisabeth von Hohenlohe, Albrecht and Georg von Hohenlohe, Friedrich von Limpurg, Jörg Truchseß zu Aub, Marcus von Berlichingen, Philipp von Biberehrn, Conz von Finsterlohr, Siegmund von Uissigheim, Weiprecht von Finsterlohr, and Stephan Zobel.\n\nPeriod: 1513\n\nExtent: 1 charter"
     }
   ],
+  "facts": [
+    {
+      "person": "Siegmund von Uissigheim",
+      "type": "generic",
+      "content": "sealed Elisabeth von Hohenlohe’s acknowledgment of a 2,000 florin payment."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Hohenlohe"
@@ -34,9 +41,6 @@
     },
     {
       "person": "Philipp von Seinsheim"
-    },
-    {
-      "person": "Siegmund von Uissigheim"
     },
     {
       "person": "Stephan Zobel"

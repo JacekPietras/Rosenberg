@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1509-03-15",
   "label": "Uissigheim",
   "entries": [
@@ -21,6 +20,17 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Philipp von Rosenberg",
+      "personTitle": [
+        "Generalvikar des Bischofs von Speyer"
+      ],
+      "type": "generic",
+      "content": "Sealed the confirmation of a new benefice at the parish church in Magstadt."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Philipp von Rosenberg",

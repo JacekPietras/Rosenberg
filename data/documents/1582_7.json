@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1582",
   "label": "Uissigheim",
   "entries": [
@@ -10,9 +9,12 @@
       "english": "Partial account of the income and expenditure of Georg Siegmund von Rosenberg. Accounting period: the Feast of the Chair of St. Peter to Michaelmas. Accountant: Albrecht Waltmann, bailiff.\n\nDates: 1582\n\nExtent: 1 booklet."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Georg Siegmund von Rosenberg"
+      "person": "Georg Siegmund von Rosenberg",
+      "type": "generic",
+      "content": "was the subject of an account of income and expenditure."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

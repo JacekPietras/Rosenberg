@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1538",
   "label": "Uissigheim",
   "entries": [
@@ -22,10 +21,17 @@
       "personTitle": [
         "Ritter"
       ],
-      "type": "generic",
-      "content": "received half of the fiefs at Baldersheim as Mannlehen from Bishop Konrad of Würzburg, subject to Hans von Riedern’s pending legal claim."
+      "type": "estate",
+      "placeIds": [
+        "baldersheim"
+      ],
+      "estateType": "acquired",
+      "propertyType": "estate",
+      "tenure": "fief",
+      "description": "Received one half of the fief holdings at Baldersheim as a male fief, subject to Hans von Riedern’s pending claim."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "baldersheim"

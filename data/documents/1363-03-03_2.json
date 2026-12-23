@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1363-03-03",
   "label": "Uissigheim",
   "entries": [
@@ -13,29 +12,11 @@
   "facts": [
     {
       "person": "Eberhard von Rosenberg",
-      "personTitle": [
-        "Kleriker der Würzburger Diözese"
-      ],
       "type": "generic",
-      "content": "took possession of the parish church of Kocherthürn before receiving priestly ordination."
-    },
-    {
-      "person": "Urban V",
-      "personTitle": [
-        "Papst"
-      ],
-      "type": "generic",
-      "content": "cleansed Eberhard von Rosenberg of the canonical irregularity arising from his taking possession of the parish church of Kocherthürn before ordination."
-    },
-    {
-      "person": "Urban V",
-      "personTitle": [
-        "Papst"
-      ],
-      "type": "generic",
-      "content": "ordered Eberhard von Rosenberg to leave the parish church of Kocherthürn."
+      "content": "was absolved by Pope Urban V of the irregularity caused by taking possession of the parish church of Kocherthürn before priestly ordination, but was ordered to leave the church."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "wurzburg"

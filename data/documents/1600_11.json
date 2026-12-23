@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1600",
   "label": "Uissigheim",
   "research": "Both photograph citations refer to the same Ansbach map no. 586 described in 1600_7.json. The fuller description identifies an Ebertsbronn/Wermutshausen boundary dispute and explicitly identifies the Rosenberg arms with the male line extinct in 1632, consistent with the Uissigheim Rosenberg house. The map itself supplies the stronger family evidence beyond this abbreviated catalogue title.",
@@ -23,6 +22,14 @@
       "english": "Rep. 126, Principality of Ansbach, maps and plans no. 586.\n\nContains/includes: “Disputes with those of Rosenberg” (unknown), (c. 1600)."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "was involved in unspecified disputes recorded in an unidentified plan around 1600."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

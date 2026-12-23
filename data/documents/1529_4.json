@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1529",
   "label": "Uissigheim",
   "entries": [
@@ -13,10 +12,15 @@
       "english": "A file volume from the middle of the sixteenth century, entitled ‘Groß gebrochen L. Report book concerning various affairs between Mainz and the Palatinate. NB miscellanea.’\n\nContents: arbitration awards, letters, etc. concerning disputes between Konrad von Dottenheim and Hans von Rosenberg over Oberschüpf, Kupprichhausen, Lengenrieden, and Uiffingen, and report on the transfer of Sachsenflur and Dainbach to the Electoral Palatinate (1529) (folios 113–120)"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Hans von Rosenberg"
-    },
+      "person": "Hans von Rosenberg",
+      "type": "generic",
+      "content": "was involved in a dispute with Konrad von Tottenheim over Oberschüpf, Kupprichhausen, Lengenrieden and Uiffingen."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Konrad von Dottenheim"
     },

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1482-08-16",
   "label": "Uissigheim",
   "entries": [
@@ -22,14 +21,10 @@
     {
       "person": "Georg von Rosenberg",
       "type": "generic",
-      "content": "helped settle a dispute between Michael and Arnold von Rosenberg over the division of their inherited property at Schüpf, Schillingstadt, Boxberg, Rosenberg and elsewhere."
-    },
-    {
-      "person": "Konrad von Rosenberg",
-      "type": "generic",
-      "content": "helped settle a dispute between Michael and Arnold von Rosenberg over the division of their inherited property at Schüpf, Schillingstadt, Boxberg, Rosenberg and elsewhere."
+      "content": "mediated with Wilhelm Rüdt, Kilian von Berlichingen, and Jörg Hund in the inheritance division dispute between Michael and Arnold von Rosenberg over property at Schüpf, Schillingstadt, Boxberg, Rosenberg, and elsewhere"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Arnold von Rosenberg"

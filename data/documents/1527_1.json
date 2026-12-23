@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1527",
   "label": "Uissigheim",
   "entries": [
@@ -19,16 +18,28 @@
   "facts": [
     {
       "person": "Gerhard von Rosenberg",
+      "type": "death",
+      "diedBefore": "1528"
+    },
+    {
+      "person": "Gerhard von Rosenberg",
       "personDeceased": true,
       "type": "parent",
       "of": "Kunz von Rosenberg"
     },
     {
       "person": "Kunz von Rosenberg",
-      "type": "generic",
-      "content": "received one quarter of the city of Aub as a hereditary man fief from Pfalzgraf Ludwig after inheriting it from his deceased father Gerhard."
+      "type": "estate",
+      "placeIds": [
+        "aub"
+      ],
+      "estateType": "acquired",
+      "propertyType": "settlement",
+      "tenure": "fief",
+      "description": "Received one quarter of the city as an hereditary male fief, previously held by his deceased father Gerhard."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aub"

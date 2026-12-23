@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1621",
   "label": "Uissigheim",
   "entries": [
@@ -12,11 +11,12 @@
   ],
   "facts": [
     {
-      "subject": "the von Rosenberg family and Johann Christoph von Adelsheim",
+      "subject": "the von Rosenberg family",
       "type": "generic",
-      "content": "asked for soldiers quartered at Edelfingen to be removed from their subjects and for their subjects not to be burdened by them."
+      "content": "petitioned for soldiers quartered at Edelfingen to be removed from their subjects and for their subjects not to be burdened by them."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "edelfingen"

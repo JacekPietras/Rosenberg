@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1496-12-21",
   "label": "Uissigheim",
   "entries": [
@@ -25,9 +24,10 @@
     {
       "person": "Philipp von Rosenberg",
       "type": "generic",
-      "content": "served as canon of St. German and Mauritius in Speyer and dean of the collegiate foundation at Ettlingen."
+      "content": "served as canon of St. German and Mauritius in Speyer and dean of the collegiate foundation at Ettlingen; Margrave Christoph presented Johannes Molitoris to him"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "speyer"

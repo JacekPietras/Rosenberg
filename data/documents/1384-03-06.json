@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1384-03-06",
   "label": "Uissigheim",
   "entries": [
@@ -34,13 +33,11 @@
         "Edelknecht"
       ],
       "type": "generic",
-      "content": "was surety for Adolf of Mainz’s debt and pledge of Burg Herbolzheim to Berthold Golern von Ravensburg."
+      "content": "was a surety for Archbishop Adolf of Mainz’s debt of 4,000 gulden and pledge of Herbolzheim Castle to Berthold Golern von Ravensburg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
-    {
-      "person": "Adolf of Mainz"
-    },
     {
       "place": "aschaffenburg"
     },
@@ -60,6 +57,12 @@
       "person": "Egen Seman",
       "personTitle": [
         "Vogt zu Bischofsheim"
+      ]
+    },
+    {
+      "person": "Erzbischof Adolf",
+      "personTitle": [
+        "Erzbischof zu Mainz"
       ]
     },
     {

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1424-10-05",
   "label": "Uissigheim",
   "entries": [
@@ -18,6 +17,17 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Kunz von Rosenberg",
+      "personTitle": [
+        "zu Bartenstein"
+      ],
+      "type": "generic",
+      "content": "consented to Heinz Johann von Bolzhausen’s sale of five and a half Morgen of fields and meadows belonging to the farm at Bolzhausen."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans Truchsess von Baldersheim",
@@ -27,12 +37,6 @@
     },
     {
       "person": "Heinrich von Sickingen"
-    },
-    {
-      "person": "Kunz von Rosenberg",
-      "personTitle": [
-        "zu Bartenstein"
-      ]
     },
     {
       "place": "roettingen"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1551-08-01",
   "label": "Uissigheim",
   "entries": [
@@ -18,13 +17,18 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Albrecht von Rosenberg",
       "personTitle": [
         "zu Schüpf"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "was party to a dispute with Bronnbach Abbey concerning lordship in Kupprichhausen, decided by Bishop Melchior of Würzburg’s councillors."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Bischof Melchior",
       "personTitle": [

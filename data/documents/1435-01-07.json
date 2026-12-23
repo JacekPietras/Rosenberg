@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1435-01-07",
   "label": [
     "to review",
@@ -23,9 +22,10 @@
         "Vizedom"
       ],
       "type": "generic",
-      "content": "held that the village of Falcz belonged to the jurisdiction of the district court of Amberg rather than Sultzpach."
+      "content": "held that the village of Falcz belonged to the jurisdiction of the district court of Amberg rather than Sulzbach."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "amberg"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1448",
   "label": [
     "to review",
@@ -16,9 +15,12 @@
       "english": "Castle fief concerning Kunz von Rosenberg’s six pounds in money, for the year 1448."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Kunz von Rosenberg"
+      "person": "Kunz von Rosenberg",
+      "type": "generic",
+      "content": "was associated with a six-pound money fief described as a castle fief."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

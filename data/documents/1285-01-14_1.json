@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1285-01-14",
   "label": "Uissigheim",
   "entries": [
@@ -135,6 +134,7 @@
       "content": "witnessed Rudolf, Graf von Wertheim's sale of four farms at Kirschfurt to the church of Aschaffenburg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aschaffenburg"

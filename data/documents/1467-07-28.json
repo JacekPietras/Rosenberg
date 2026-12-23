@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1467-07-28",
   "label": "Uissigheim",
   "entries": [
@@ -25,9 +24,10 @@
     {
       "person": "Georg von Rosenberg",
       "type": "generic",
-      "content": "received the former Stecher estate at Impfingen as freehold from Count Philipp of Rieneck and enfeoffed him with his quarter share of the tithe at Bobstadt."
+      "content": "received the former Stecher farm at Impfingen as freehold from Count Philipp von Rieneck and gave him Georg’s quarter share of the tithe at Bobstadt as a fief"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bobstadt"

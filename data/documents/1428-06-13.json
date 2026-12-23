@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1428-06-13",
   "label": "Uissigheim",
   "entries": [
@@ -30,10 +29,27 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Hans von Rosenberg"
+      "person": "Konrad von Rosenberg",
+      "type": "kin",
+      "of": "Hans von Rosenberg",
+      "term": "Vetter"
     },
+    {
+      "person": "Konrad von Rosenberg",
+      "type": "estate",
+      "estateType": "acquired",
+      "propertyType": "estate",
+      "tenure": "fief",
+      "description": "Bought from his cousin Cuntz von Rosenberg zu Bartenstein the half share at Hirschlanden; the property was held as a man fief from Count Johann of Wertheim.",
+      "placeIds": [
+        "hirschlanden"
+      ]
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Hans von Wertheim",
       "personTitle": [
@@ -42,9 +58,6 @@
     },
     {
       "place": "hirschlanden"
-    },
-    {
-      "person": "Konrad von Rosenberg"
     },
     {
       "person": "Kunz von Rosenberg",

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1468",
   "label": [
     "to review",
@@ -14,9 +13,12 @@
       "english": "[fol. 235v]\n\nTo the same [Erasmus von Rosenberg], 200 gulden as an installment of his debt, 1468"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Erasmus von Rosenberg"
+      "person": "Erasmus von Rosenberg",
+      "type": "generic",
+      "content": "was associated with a 200-gulden installment recorded in 1468 as being toward his debt; the entry does not identify the payer or the debt."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

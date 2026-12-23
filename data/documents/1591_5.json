@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1591",
   "label": [
     "to review",
@@ -16,12 +15,17 @@
       "english": "Complaint by Konrad von Rosenberg to the Hohenlohe rent official Ludwig Schewermann at Weikersheim about overdue deliveries of tithes at Queckbronn.\n\nTerm: 1591.\n\nExtent: 1 document."
     }
   ],
+  "facts": [
+    {
+      "person": "Konrad von Rosenberg",
+      "type": "generic",
+      "content": "complained to Hohenlohe’s rent official at Weikersheim about overdue tithe deliveries at Queckbronn."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "hohenlohe"
-    },
-    {
-      "person": "Konrad von Rosenberg"
     }
   ]
 }

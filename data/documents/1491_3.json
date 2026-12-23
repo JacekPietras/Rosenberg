@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1491-1614",
   "label": "Uissigheim",
   "entries": [
@@ -14,9 +13,10 @@
     {
       "person": "Erasmus von Rosenberg",
       "type": "generic",
-      "content": "provided a written acknowledgment concerning the Uffenheim hunt in 1491 amid disputes over hunting rights at Waldmannshofen between Brandenburg and Rosenberg."
+      "content": "issued a Revers concerning the Uffenheim hunt amid disputes over hunting rights at Waldmannshofen between Brandenburg and Rosenberg"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "brandenburg"

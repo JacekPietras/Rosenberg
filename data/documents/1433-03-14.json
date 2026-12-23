@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1433-03-14",
   "label": "Uissigheim",
   "entries": [
@@ -29,6 +28,7 @@
       "content": "received from Abbot Gotfried of Comburg all the property formerly held by Kunz Lecher."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Gotfried",

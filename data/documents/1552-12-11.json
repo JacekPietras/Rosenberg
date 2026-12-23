@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1552-12-11",
   "label": "Uissigheim",
   "entries": [
@@ -30,9 +29,12 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Hans Karius von Rosenberg"
+      "person": "Hans Karius von Rosenberg",
+      "type": "generic",
+      "content": "issued a feudal acknowledgment to Count Michel concerning the male and castle fiefs listed in referenced item no. 5."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

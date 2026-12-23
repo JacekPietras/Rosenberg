@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1582",
   "label": "Uissigheim",
   "entries": [
@@ -19,10 +18,17 @@
   "facts": [
     {
       "subject": "the brothers von Rosenberg",
-      "type": "generic",
-      "content": "received fiefs at Waldmannshofen, Schön and in the Schwal from the Burgraviate of Nuremberg."
+      "type": "estate",
+      "placeIds": [
+        "waldmannshofen"
+      ],
+      "estateType": "acquired",
+      "propertyType": "estate",
+      "tenure": "fief",
+      "description": "Konrad, Albrecht Christoph, and Georg Siegmund von Rosenberg were enfeoffed with holdings at Waldmannshofen, Schön, and in the Schwal."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht Christoph von Rosenberg"

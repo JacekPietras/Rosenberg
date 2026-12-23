@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1364-10-07",
   "label": "Uissigheim",
   "entries": [
@@ -23,6 +22,7 @@
       "content": "issued the monastery of Kastel a record of the judgment of the Landschranne at Lengfeld awarding it the Mittermül and Görenmül near Wesenacker."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "amberg"

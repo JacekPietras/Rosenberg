@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1603-1729",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,7 @@
       "english": "Accounts of the houses of Zeppenfeld, Haltenbergstetten, Unterschüpfen, and Rosenberg, as well as accounts of the chief overseers Gottschalk and Fuxius."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "niederstetten"

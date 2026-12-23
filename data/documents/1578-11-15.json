@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1578-11-15",
   "label": [
     "Uissigheim",
@@ -17,10 +16,15 @@
       "english": "Veronika von Zeißkheim certifies that, on the occasion of her marriage to Dietrich Hayden, her relatives and guardians Andreas Fuchs von Bubach zu Mörn, Wilhelm Kranz von Geispolzheim, Hans von Fleckenstein, Georg Dietrich von Bodickheim, Hans Christoph von Rosenberg, Dieter Kämmerer von Worn, called von Dalberg, Konrad Kott von Wartenberg, and Wilhelm von Löwenstein paid her a marriage portion of 1,000 florins at 15 batzen per florin, in return for which she renounced all claims to the inheritance of her parents and brother.\n\nSeals and announcement of the seals: Dietrich Hayden (with signature), Hans Kaspar Rot von Schreckenstein zu Welwart, Landvogt zu Höchstädt, Hans von Vestenberg zu Fronberg."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Hans Christoph von Rosenberg"
-    },
+      "person": "Hans Christoph von Rosenberg",
+      "type": "generic",
+      "content": "was among Veronika von Zeißkheim’s relatives and guardians who paid her a 1,000-gulden marriage portion in exchange for her renunciation of inheritance claims."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Hans von Fleckenstein"
     },

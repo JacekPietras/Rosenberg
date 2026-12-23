@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1562-1581",
   "label": "Uissigheim",
   "entries": [
@@ -13,15 +12,20 @@
       "english": "Proceedings in the case of Zaisolph von Rosenberg against Veit von Lichtenstein zu Ippesheim concerning 4,000 Rhenish florins and the disputed boundary between Ippesheim and Gnötzheim, 1562–1581."
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "was involved in proceedings against Veit von Lichtenstein concerning a 4,000-Rhenish-gulden claim and a boundary dispute between Ippesheim and Gnötzheim."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "gnoetzheim"
     },
     {
       "person": "Veit von Lichtenstein"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

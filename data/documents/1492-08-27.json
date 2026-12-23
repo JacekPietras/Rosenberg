@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1492-08-27",
   "label": [
     "Uissigheim",
@@ -33,170 +32,17 @@
       ]
     }
   ],
-  "facts": [
-    {
-      "person": "Gotfried von Stockheim",
-      "personDeceased": true,
-      "type": "sibling",
-      "of": "Kuno von Stockheim"
-    },
-    {
-      "person": "Eberhard von Stockheim",
-      "personDeceased": true,
-      "type": "sibling",
-      "of": "Kuno von Stockheim"
-    },
-    {
-      "person": "Gotfried von Stockheim",
-      "type": "death",
-      "diedBefore": "1492-08-28"
-    },
-    {
-      "person": "Eberhard von Stockheim",
-      "type": "death",
-      "diedBefore": "1492-08-28"
-    },
-    {
-      "person": "Wilhelm Weyse",
-      "type": "death",
-      "diedBefore": "1492-08-28"
-    },
-    {
-      "person": "Wilhelm Weyse",
-      "personDeceased": true,
-      "type": "parent",
-      "of": "Hans Weyse"
-    },
-    {
-      "person": "Philipp von Stockheim",
-      "personTitle": [
-        "der Ältere"
-      ],
-      "type": "kin",
-      "of": "Kuno von Stockheim",
-      "term": "Vetter"
-    },
-    {
-      "person": "Gotfried von Stockheim",
-      "personDeceased": true,
-      "type": "kin",
-      "of": "Michael von Rosenberg",
-      "ofTitle": [
-        "Amtmann zu Grünsfeld und Lauda"
-      ],
-      "term": "Schwager"
-    },
-    {
-      "person": "Kuno von Stockheim",
-      "type": "generic",
-      "content": "acted for himself and as guardian (furmonder) of the children of his late brothers Gotfried and Eberhard von Stockheim in the arbitration with Philipp von Stockheim der Ältere over the castle at Heldenbergen."
-    },
-    {
-      "person": "Philipp von Stockheim",
-      "personTitle": [
-        "der Ältere"
-      ],
-      "type": "generic",
-      "content": "was in dispute with Kuno von Stockheim and the children of Kuno's late brothers Gotfried and Eberhard over the gatekeeper at the castle at Heldenbergen and over the division of the castle and the oak forest, and settled it through four arbitrators."
-    },
-    {
-      "person": "Philipp von Stockheim",
-      "personTitle": [
-        "der Ältere"
-      ],
-      "type": "generic",
-      "content": "chose Ruprecht von Buches and Hermann von Howyszel as his arbitrators."
-    },
-    {
-      "person": "Kuno von Stockheim",
-      "type": "generic",
-      "content": "chose Hermann von Carben and Gotfried von Waldenstein as arbitrators, together with Werner von Waldenstein, Wiprecht von Rosenbach and Johann Weyse."
-    },
-    {
-      "person": "Wernher von Waldenstein",
-      "type": "generic",
-      "content": "was stepfather (Stiefvater) of the children of Gotfried von Stockheim and acted on their behalf in the arbitration over the castle at Heldenbergen."
-    },
-    {
-      "person": "Wiprecht von Rosenberg",
-      "type": "generic",
-      "content": "was stepfather (Stiefvater) of the children of Eberhard von Stockheim and acted on their behalf in the arbitration over the castle at Heldenbergen."
-    },
-    {
-      "person": "Hans Weyse",
-      "type": "generic",
-      "content": "acted on behalf of the children of Eberhard von Stockheim and Johann's sister in the arbitration over the castle at Heldenbergen."
-    },
-    {
-      "person": "Michael von Rosenberg",
-      "personTitle": [
-        "Amtmann zu Grünsfeld und Lauda"
-      ],
-      "type": "generic",
-      "content": "was asked and summoned as guardian (furmonder), Pfleger and nehester of the surviving children of Gotfried von Stockheim, his Schwager, to the arbitration over the castle at Heldenbergen."
-    },
-    {
-      "person": "Michael von Rosenberg",
-      "personTitle": [
-        "Amtmann zu Grünsfeld und Lauda"
-      ],
-      "type": "generic",
-      "content": "was present, inspected the matters, and helped the four arbitrators to settle and conclude the arbitration over the castle at Heldenbergen."
-    },
-    {
-      "person": "Michael von Rosenberg",
-      "personTitle": [
-        "Amtmann zu Grünsfeld und Lauda"
-      ],
-      "type": "generic",
-      "content": "declared, together with the other parties, that they had chosen the four arbitrators and would abide by their decision, on behalf of the children of Gotfried von Stockheim."
-    },
-    {
-      "person": "Ruprecht von Buches",
-      "personTitle": [
-        "Amtmann zu Wonnecken"
-      ],
-      "type": "generic",
-      "content": "served as arbitrator chosen by Philipp von Stockheim der Ältere in the dispute over the castle at Heldenbergen and sealed the two arbitration charters."
-    },
-    {
-      "person": "Herman von Howyszel",
-      "type": "generic",
-      "content": "served as arbitrator chosen by Philipp von Stockheim der Ältere in the dispute over the castle at Heldenbergen and sealed the two arbitration charters."
-    },
-    {
-      "person": "Herman von Carben",
-      "type": "generic",
-      "content": "served as arbitrator chosen by Kuno von Stockheim and the guardians of the Stockheim children in the dispute over the castle at Heldenbergen and sealed the two arbitration charters."
-    },
-    {
-      "person": "Gotfried von Waldenstein",
-      "type": "generic",
-      "content": "served as arbitrator chosen by Kuno von Stockheim and the guardians of the Stockheim children in the dispute over the castle at Heldenbergen and sealed the two arbitration charters."
-    },
-    {
-      "person": "Philipp von Stockheim",
-      "personTitle": [
-        "der Junge"
-      ],
-      "type": "generic",
-      "content": "was to be notified, together with the community at Heldenbergen, as an adjoining owner of the measuring and division of the forest at Heldenbergen."
-    },
-    {
-      "person": "Philipp von Stockheim",
-      "personTitle": [
-        "der Ältere"
-      ],
-      "type": "generic",
-      "content": "was assigned the whole middle house in the castle at Heldenbergen together with the cellar beneath it, in the division of the castle."
-    },
-    {
-      "person": "Kuno von Stockheim",
-      "type": "generic",
-      "content": "was chosen as the first building master (buwemeyster) of the Stockheim co-owners of the castle at Heldenbergen, to arrange the gatehouse and the hiring of a gatekeeper."
-    }
-  ],
+  "need_fact_review": false,
   "mention": [
+    {
+      "person": "Eberhard von Stockheim"
+    },
+    {
+      "person": "Gotfried von Stockheim"
+    },
+    {
+      "person": "Kuno von Stockheim"
+    },
     {
       "person": "Michael von Rosenberg",
       "personTitle": [
@@ -205,7 +51,22 @@
       ]
     },
     {
+      "person": "Philipp von Stockheim",
+      "personTitle": [
+        "der Ältere"
+      ]
+    },
+    {
+      "person": "Philipp von Stockheim",
+      "personTitle": [
+        "der Jüngere"
+      ]
+    },
+    {
       "place": "stockheim"
+    },
+    {
+      "person": "Wiprecht von Rosenberg"
     }
   ]
 }

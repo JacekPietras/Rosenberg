@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1575",
   "label": "Uissigheim",
   "entries": [
@@ -10,18 +9,40 @@
       "english": "Sale of the Obermelsendorf knightly estate transferred by Christoph Siegmund von Wirsberg to his brothers-in-law Konrad, Albrecht Christoph, and Georg Siegmund von Rosenberg. Term: (1575), 1581–1595."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
+      "person": "Christoph Siegmund von Wirsberg",
+      "type": "kin",
+      "of": "Konrad von Rosenberg",
+      "term": "Schwager"
     },
     {
-      "person": "Christoph Siegmund von Wirsberg"
+      "person": "Christoph Siegmund von Wirsberg",
+      "type": "kin",
+      "of": "Albrecht Christoph von Rosenberg",
+      "term": "Schwager"
     },
     {
-      "person": "Georg Siegmund von Rosenberg"
+      "person": "Christoph Siegmund von Wirsberg",
+      "type": "kin",
+      "of": "Georg Siegmund von Rosenberg",
+      "term": "Schwager"
     },
     {
-      "person": "Konrad von Rosenberg"
+      "person": "Konrad von Rosenberg",
+      "type": "generic",
+      "content": "received the Obermelsendorf knightly estate from his brother-in-law Christoph Sigmund von Wirsberg."
+    },
+    {
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "received the Obermelsendorf knightly estate from his brother-in-law Christoph Sigmund von Wirsberg."
+    },
+    {
+      "person": "Georg Siegmund von Rosenberg",
+      "type": "generic",
+      "content": "received the Obermelsendorf knightly estate from his brother-in-law Christoph Sigmund von Wirsberg."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

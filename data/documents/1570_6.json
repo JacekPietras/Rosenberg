@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1570",
   "label": "Uissigheim",
   "entries": [
@@ -10,10 +9,15 @@
       "english": "Commission in the case of Saxony and Würzburg against Albrecht von Rosenberg, concerning a criminal accusation. Dates: 1570. Extent: 1 bundle."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
-    },
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "was the subject of a criminal accusation in a commission case brought by Saxony and Würzburg."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "wurzburg"
     }

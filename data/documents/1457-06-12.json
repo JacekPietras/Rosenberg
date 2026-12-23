@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1457-06-12",
   "label": "Uissigheim",
   "entries": [
@@ -14,9 +13,10 @@
     {
       "person": "Ulrich von Rosenberg",
       "type": "generic",
-      "content": "helped Count Philipp von Katzenelnbogen mediate a settlement between Count Diether of Isenburg-Büdingen and the opposing party in a dispute over the pledge of Friedberg."
+      "content": "mediated with Count Philipp von Katzenelnbogen a settlement in the dispute between Count Diether of Isenburg-Büdingen and the opposing party over the Friedberg pledge."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Dietrich von Rosenberg"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1366-07-03",
   "place": "Neumarkt in der Oberpfalz",
   "label": "Uissigheim",
@@ -29,7 +28,8 @@
         "Vizedom zu Amberg"
       ],
       "type": "generic",
-      "content": "issued a court record in the dispute between Brother Johann Messinger of Seligenporten and Paul Reykershofer concerning a property at Alfershausen."
+      "content": "issued a court record in the dispute between Brother Johann Messinger of Seligenporten and Paul Reykershofer over property at Alfershausen."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

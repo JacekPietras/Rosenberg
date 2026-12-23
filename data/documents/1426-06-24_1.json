@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1426-06-24",
   "label": "Uissigheim",
   "entries": [
@@ -32,37 +31,18 @@
       "of": "Anna von Rosenberg"
     },
     {
-      "person": "Eberhard von Gauangelloch",
-      "personTitle": [
-        "Ritter"
-      ],
-      "type": "generic",
-      "content": "sold, with his wife Anna von Rosenberg, one third of the great tithe at Kirchhausen to Eberhard von Seinsheim, Deutschmeister, and the Teutonic Order."
-    },
-    {
-      "person": "Eberhard von Gauangelloch",
-      "personTitle": [
-        "Ritter"
-      ],
-      "type": "generic",
-      "content": "sold, with his wife Anna von Rosenberg, a farm at Kirchhausen with all rights and revenues to Eberhard von Seinsheim, Deutschmeister, and the Teutonic Order."
-    },
-    {
       "person": "Anna von Rosenberg",
       "type": "generic",
-      "content": "sold, with her husband Eberhard von Gauangelloch, one third of the great tithe at Kirchhausen to Eberhard von Seinsheim, Deutschmeister, and the Teutonic Order."
-    },
-    {
-      "person": "Anna von Rosenberg",
-      "type": "generic",
-      "content": "sold, with her husband Eberhard von Gauangelloch, a farm at Kirchhausen with all rights and revenues to Eberhard von Seinsheim, Deutschmeister, and the Teutonic Order."
-    },
+      "content": "sold, jointly with her husband Eberhard von Gauangelloch, one third of the great tithe and a farm with all rights and revenues at Kirchhausen to the Teutonic Order for 910 gulden."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Eberhard von Seinsheim",
       "personTitle": [
         "Deutschmeister"
-      ],
-      "type": "title"
+      ]
     }
   ]
 }

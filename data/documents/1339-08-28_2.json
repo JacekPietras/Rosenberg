@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1339-08-28",
   "place": "Aschaffenburg",
   "label": "Uissigheim",
@@ -26,17 +25,9 @@
       ],
       "type": "generic",
       "content": "was chosen by Archbishop Heinrich to gather evidence in the Rieneck inheritance dispute and report it to the arbitrators at Aschaffenburg."
-    },
-    {
-      "person": "vogt_zu_Durn",
-      "personTitle": [
-        "Ritter",
-        "Vogt zu Dürn"
-      ],
-      "type": "generic",
-      "content": "was chosen by Archbishop Heinrich to investigate evidence in the Rieneck inheritance dispute and present it to the 18 arbitrators."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aschaffenburg"

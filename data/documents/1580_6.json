@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1580",
   "label": "Uissigheim",
   "research": "The German archival abstract names Georg Sigmund von Rosenberg and Vogt Albrecht Waltmann in the 1580–1581 account. The preceding partial account in 1579_4.json has the same officer and account holder, and 1579_3.json explicitly names Waltmann preparing the joint Haltenbergstetten accounts for Georg Sigmund and his brother Albrecht Christoph. In 1581_2.json Waltmann keeps Albrecht Christoph’s accounts from the same February 1581 feast at which the present account ends. 1582_10.json identifies both brothers as sons of Zaisolf. The consecutive accounts, shared bailiff, and named Franconian seat establish the attribution.",
@@ -11,9 +10,12 @@
       "english": "Partial account of the income and expenditure of Georg Siegmund von Rosenberg. Accounting period: St. Bartholomew's Day 1580 to the Feast of the Chair of St. Peter 1581. Accountant: Albrecht Waltmann, bailiff.\n\nDates: 1580/1581\n\nExtent: 1 booklet."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Georg Siegmund von Rosenberg"
+      "person": "Georg Siegmund von Rosenberg",
+      "type": "generic",
+      "content": "had his income and expenditure recorded in an account for the period from St. Bartholomew’s Day 1580 to the Feast of the Chair of St. Peter 1581."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

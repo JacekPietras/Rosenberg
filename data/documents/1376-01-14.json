@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1376-01-14",
   "label": "Uissigheim",
   "entries": [
@@ -18,6 +17,35 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Konrad von Uissigheim",
+      "personTitle": [
+        "der Ältere"
+      ],
+      "personDeceased": true,
+      "type": "spouse",
+      "of": "Petrisa von Dachsbach"
+    },
+    {
+      "person": "Petrisa von Dachsbach",
+      "type": "generic",
+      "content": "as widow of Konrad von Uissigheim der Ältere, sold serfs belonging to their holdings in the named villages, including Uissigheim, to Bronnbach Abbey for 55 pounds Heller."
+    },
+    {
+      "person": "Arnold von Uissigheim",
+      "personDeceased": true,
+      "type": "parent",
+      "of": "Konrad von Uissigheim Sohn des verstorbenen Arnold"
+    },
+    {
+      "person": "Eberhard von Uissigheim",
+      "personDeceased": true,
+      "type": "parent",
+      "of": "Konrad von Uissigheim Sohn des verstorbenen Eberhard"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bronnbach"
@@ -27,6 +55,9 @@
     },
     {
       "place": "gutenberg"
+    },
+    {
+      "place": "hochhausen"
     },
     {
       "place": "höhefeld"
@@ -41,16 +72,7 @@
       ]
     },
     {
-      "person": "Konrad von Uissigheim",
-      "personTitle": [
-        "der Ältere"
-      ]
-    },
-    {
       "place": "lindelbach"
-    },
-    {
-      "person": "Petrisa von Dachsbach"
     },
     {
       "place": "uissigheim"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1465-10-08",
   "label": [
     "to review",
@@ -30,15 +29,20 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "Was a party to a feud with Simon von Stetten and his son; the bishop’s arbitration ended the feud without mutual compensation and required release of prisoners."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Fürstbischof Hans",
       "personTitle": [
         "Fürstbischof zu Würzburg"
       ]
-    },
-    {
-      "person": "Georg von Rosenberg"
     },
     {
       "person": "Herman von Hornberg"

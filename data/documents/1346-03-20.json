@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1346-03-20",
   "label": "Uissigheim",
   "entries": [
@@ -26,14 +25,10 @@
     {
       "person": "Agnes von Rosenberg",
       "type": "generic",
-      "content": "was the widow of a brother of Eberhard Rüdt."
-    },
-    {
-      "person": "Agnes von Rosenberg",
-      "type": "generic",
-      "content": "inherited the property from her late mother."
+      "content": "was the widow of a brother of Eberhard Rüdt and had inherited the property from her late mother."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bischofsheim"

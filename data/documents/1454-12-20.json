@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1454-12-20",
   "label": "Uissigheim",
   "entries": [
@@ -29,9 +28,10 @@
     {
       "person": "Konrad von Rosenberg",
       "type": "generic",
-      "content": "was named as a sealer of the charter concerning the endowment of the parish benefice at Wermutshausen."
+      "content": "was named as a sealer of the charter concerning the endowment of the parish benefice at Wermutshausen; his seal was missing."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Gotfried",

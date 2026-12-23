@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1556",
   "label": [
     "to review",
@@ -16,6 +15,14 @@
       "english": "Correspondence of Count Ludwig Casimir von Hohenlohe-Neuenstein with the Lords von Rosenberg.\n\nTerm: 1556–1562\n\nExtent: 1 file."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "was the subject of correspondence with Count Ludwig Casimir of Hohenlohe-Neuenstein during 1556–1562."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Ludwig Casimir von Hohenlohe",

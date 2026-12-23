@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1548",
   "label": "Uissigheim",
   "entries": [
@@ -10,15 +9,20 @@
       "english": "Marriage contract drawn up by Philipp, Fürstabt between Otto Schenk zu Schweinsberg and Barbara, daughter of Christoph von Uissigheim.\n\nDate range: 1548"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Christoph von Uissigheim"
+      "person": "Christoph von Uissigheim",
+      "type": "parent",
+      "of": "Barbara von Uissigheim"
     },
     {
       "person": "Otto Schenk",
       "personTitle": [
         "zu Schweinsberg"
-      ]
+      ],
+      "type": "spouse",
+      "of": "Barbara von Uissigheim"
     }
-  ]
+  ],
+  "need_fact_review": false
 }

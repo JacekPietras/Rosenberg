@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1436-07-06",
   "label": "Uissigheim",
   "entries": [
@@ -17,6 +16,7 @@
       "content": "declared a feud against Johann von Milwald and his supporters on behalf of Count Johann von Katzenelnbogen with other named men."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans von Katzenelnbogen",

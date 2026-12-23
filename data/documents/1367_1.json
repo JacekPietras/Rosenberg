@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1367",
   "label": "Uissigheim",
   "entries": [
@@ -10,16 +9,7 @@
       "english": "Charles IV. commands Count Ludwig of Oettingen not to be persuaded by the Count of Katzenelnbogen and Konrad von Rosenberg to take possession of Eberstein Castle."
     }
   ],
-  "facts": [
-    {
-      "person": "Ludwig von Oettingen",
-      "personTitle": [
-        "Graf"
-      ],
-      "type": "generic",
-      "content": "was ordered by Karl IV not to let the Count of Katzenelnbogen and Konrad von Rosenberg persuade him to take Eberstein Castle."
-    }
-  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "eberstein"

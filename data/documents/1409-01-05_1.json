@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1409-01-05",
   "label": "Uissigheim",
   "research": "The letter reports Kunz taking part in a group appeal at the Frankfurt tournament in late 1408. Its printed full text (Schneider, p. 110, https://archive.org/details/10328306bsb/page/n557/mode/1up) gives no seat, office or individually stated kinship for Kunz. The Mönch proposal rests on repeated direct associations. In 1395 the Steinsberg Vogt Kunz Münch was a joint recipient of the Schadeck pledge with Eberhard von Neipperg and Johann and Eberhard von Hirschhorn (1395-08-14.json). In 1406 a Kunz Münch stood royal surety with both Hirschhorns, Eberhard von Neipperg and Schenken of Erbach (1406-09-30_1.json). The 1408 Herbolzheim reverse names Johann von Hirschhorn and brothers Konrad and Ruprecht Münch as former joint holders, and the 1413 Magenheim redemption again names a Kunz Münch among the joint holders with Hans von Hirschhorn and Eberhard von Neipperg (1408-05-02.json, 1413-05-01.json). There is competing family evidence. The Klingenberg Kunz had a brother Hans whose earlier wife Elsbeth was Haupt Marschall’s sister (1399-03-21.json, 1422-12-14.json, 1442-10-01.json). The collective address to Haupt as their Oheim does not establish Kunz’s exact relationship. The Obrigheim Kunz and Henne also had Schenk Eberhard der Ältere seal their 1410 Vetzer settlement (1410-12-11.json), giving a real Erbach connection. Multiple direct dealings with the same Hirschhorn and Neipperg figures favor Mönch, with meaningful uncertainty. Herald Hans Königsberg’s account confirms that brothers Johann and Eberhard von Hirschhorn sent him to Ulrich; it identifies Cuntz Berge as the second herald and leaves the nobleman in the group appeal unidentified (Lersner, Chronica II.1, p. 243, https://publikationen.ub.uni-frankfurt.de/files/10019/chronica_01a.pdf#page=260). Thomas Zotz cites the associated Frankfurt correspondence under Reichssachen I 1111 (https://www.mgh-bibliothek.de/dokumente/a/a097856.pdf#page=28).",
@@ -26,6 +25,14 @@
       "english": "Hans von Hirschhorn, Ritter, writes to Ulrich Muhrer von Flügelsberg about the alleged capture and ransom of his uncle Haubt Marschalk von Pappenheim. Ulrich said he had long been the marshal's enemy and that his servant captured Haupt without Ulrich's knowledge. Hans is certain there will be no proof that Ulrich was Haupt's enemy or had lawfully declared against him, as an honorable nobleman should. Hans has been told that the servant captured Haupt dishonorably, when Haupt had no reason to expect it, and delivered him to the addressee, who imprisoned him, ransomed him, and deprived him of his property. At the Frankfurt tournament Hans and his brother sent a herald to Ulrich over the unlawful capture and demanded that he appear before König Ruprecht or Pfalzgraf Johann, their lords, or on appointed days before three, five, seven, or nine of their friends. They were to determine whether Ulrich had captured and ransomed Haupt honorably; if so, no one would be his enemy, but if not, he would owe compensation. The herald returned with Ulrich's reply that he could not answer the Hirschhorns because he had already settled his dispute with Haubt Marschalk von Pappenheim and received a letter from him, and expected Hans and his brother to honor that settlement. At the Frankfurt dance, Eberhard von Eberstein, Graf, Schenk Eberhard and Schenk Konrad, lords of Erbach, Konrad and Philipp von Frankenstein, Eberhard and Hans von Neipperg, Kunz von Rosenberg, Hans von Hirschhorn, and his brother again had Ulrich approached. They asked him to submit the matter to the princes, lords, knights, and squires present at Frankfurt; or to the Franconian and Swabian knights and squires present; or to one of Burkhard von Seckendorf, Swicker von Gundelfingen, Ulrich von Alfingen, or Werner Notthafft as umpire; or to König Ruprecht or Pfalzgraf Johann and their councillors or a panel of people. Ulrich von Murach rejected all these proposals. Hans describes further unsuccessful attempts to have the question of honor and reputation decided before the king or his son. Ulrich responded abusively and made a formal declaration of enmity. Hans again calls on him to appear before the king, the proper judge for such matters, whose councillors should decide after hearing both parties. If the councillors find that the capture and ransom were carried out honorably and lawfully, Haupt must bear the loss; otherwise Ulrich must make amends. If Ulrich refuses, Hans will bring his complaint before the Roman king, princes, lords, knights, and squires. If Ulrich, whom Hans does not regard as an honorable man, continues his defamatory accusations after judgment, Hans will defend his honor. Ulrich must not suppress this letter: Hans has a copy to show to princes, lords, knights, and squires."
     }
   ],
+  "facts": [
+    {
+      "person": "Kunz von Rosenberg",
+      "type": "generic",
+      "content": "joined the request for Ulrich von Murach to submit the dispute with Hans vom Hirschhorn and Haupt Marschall von Pappenheim to a hearing or arbitration."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bernhard von Eberstein",
@@ -89,9 +96,6 @@
     },
     {
       "person": "Konrad von Frankenstein"
-    },
-    {
-      "person": "Kunz von Rosenberg"
     },
     {
       "place": "pappenheim"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1496",
   "label": "Uissigheim",
   "entries": [
@@ -23,9 +22,88 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "received Würzburg Mannlehen from Bishop Lorenz including the chapel fief at Waldmannshofen, farms and tithes at Gülchsheim, income at Steinach and Geiselheim, tithes at Sindolsheim and Bofsheim, and the villages Neubrunn and Oberndorf."
+      "content": "received from Bishop Lorenz of Würzburg half of the chapel fief at Schloss Waldmannshofen."
+    },
+    {
+      "person": "Erasmus von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "guelchsheim"
+      ],
+      "estateType": "acquired",
+      "propertyType": "estate",
+      "tenure": "fief",
+      "description": "Received two fief farms at Gülchsheim, occupied by Mathes Hertlein and Lorenz Ecke."
+    },
+    {
+      "person": "Erasmus von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "steinach"
+      ],
+      "estateType": "acquired",
+      "propertyType": "rent",
+      "tenure": "fief",
+      "description": "Received an annual rent of one gulden and one Fastnacht chicken from a holding at Steinach below Brauneck."
+    },
+    {
+      "person": "Erasmus von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "guelchsheim"
+      ],
+      "estateType": "acquired",
+      "propertyType": "tithe",
+      "tenure": "fief",
+      "description": "Received the whole tithe at Gülchsheim."
+    },
+    {
+      "person": "Erasmus von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "sindolsheim"
+      ],
+      "estateType": "acquired",
+      "propertyType": "tithe",
+      "tenure": "fief",
+      "description": "Received half of the great and small tithes at Sindolsheim."
+    },
+    {
+      "person": "Erasmus von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "boffsheim"
+      ],
+      "estateType": "acquired",
+      "propertyType": "tithe",
+      "tenure": "fief",
+      "description": "Received the whole tithe at Bofsheim."
+    },
+    {
+      "person": "Erasmus von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "generic",
+      "content": "also received the villages of Neubrunn and Oberndorf and dues from a holding at Geiselheim."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Lorenz",
@@ -50,6 +128,9 @@
     },
     {
       "place": "waldmannshofen"
+    },
+    {
+      "place": "waldmannshofen-castle"
     },
     {
       "place": "wurzburg"

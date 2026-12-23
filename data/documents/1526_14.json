@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1526",
   "label": "Uissigheim",
   "entries": [
@@ -20,6 +19,7 @@
       "content": "presented noble witnesses in the process, whose testimony Rothenburg refused to accept solely on an Edelmann’s word."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rothenburg"

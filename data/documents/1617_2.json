@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1617",
   "label": "Uissigheim",
   "entries": [
@@ -10,15 +9,21 @@
       "english": "Letters to Albrecht Christoph von Rosenberg (also to den Vogt zu Waldmannshofen).\n\nDate range: (1617–1621), 1622\n\nContents: Includes, among other things: (1) Kussel, a Jewish merchant at Aub, pledges a gold chain belonging to Hans Georg Zobel von Giebelstadt, with a copy of Zobel’s letter to Kussel, (1617–1621), 1622; (2) Albrecht Schütz, guardian-bailiff of the Marschälle von Ebnet at Weingartsgereuth, and Bernhard Körber, guardian-bailiff at Bierbaum: sale of fish, 1622; (3) Georg Siegmund von Rosenberg, 1622.\n\nExtent: 1 file"
     }
   ],
+  "facts": [
+    {
+      "person": "Georg Siegmund von Rosenberg",
+      "type": "generic",
+      "content": "was named in the correspondence filed in the collection.",
+      "date": "1622"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht Christoph von Rosenberg"
     },
     {
       "place": "aub"
-    },
-    {
-      "person": "Georg Siegmund von Rosenberg"
     },
     {
       "person": "Hans Georg Zobel von Giebelstadt"

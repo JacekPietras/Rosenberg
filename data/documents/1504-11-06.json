@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1504-11-06",
   "place": "Rosenheim",
   "label": "Uissigheim",
@@ -11,9 +10,12 @@
       "english": "The King of the Romans to the subjects of the late Duke Georg of Bavaria with whom he is at war: (1) The King has learned of a letter from counts, lords, knights, and squires with whom he is in feud. It was reportedly issued under the seals of Count Johann zum Leichtenberg, Johann Herr zu Weytmul, Jörg Wispekh, Mang von Habsperg, Georg von Rosenberg, Adam von Törringen, Sigmund von Tingen, and Kaspar von Wallenfells. The letter addresses the King's and Duke Albrecht's adherents and reproaches the King for not conducting the war as is customary in the German nation. (2) The King replies: For many centuries no German has made war against his king. Through this war, the enemy rulers and captains bring shame upon the King and the German nation among foreigners. It would be no wonder if he punished them beyond the law of war as a deterrent. Wars have always occurred, but the Palatines wage this one against God, honour, equity, and law, in an unheard-of manner, contrary to Christian nature, like Turks and heathens. There are no laws for the case of subjects disobeying their sovereign and the court and making themselves judges, as is now happening. (3) The captains and rulers misled Elector Palatine Philipp, his late son Ruprecht, and Ruprecht's innocent orphans as follows. After Duke Georg of Bavaria died, the King enfeoffed the brothers Albrecht and Wolfgang with the deceased's lands, to which they were next of kin. Although Elector Palatine Ruprecht demanded not the fief but only (Duke Georg's personal) property, and the King had summoned both parties before him for a court day, the captains persuaded Ruprecht to disregard all the King's conciliatory measures and orders and to act against the public peace. Ruprecht invaded the fief, captured several towns, castles, and places, and expelled the territorial government. Some of the King's men were killed; others had to serve the rebels. The King's judgment was ignored, and the property and sovereignty of the King and Empire were gravely violated. Therefore the King placed Duke Ruprecht and his adherents under the ban. As Roman King and member of the League of St George, he had to act against Ruprecht, Elector Palatine Philipp, and their followers. (5) Elector Palatine Philipp has meanwhile returned to obedience to the King, but the captains and rulers will not; they continue the unjust war and are also ruining the young sons. They wish to become their guardians without right. By possessing Burghausen Castle they hope to achieve this for their own benefit, challenging the King as supreme guardian, the Elector Palatine as natural guardian, and other related estates of the Empire. (6) The captains and rulers further claim in their letter that the King had beheaded some people without cause. This presumably means Hans Pienzenauer and his company. Pienzenauer, however, forgot his oath of allegiance and betrayed the King; his men had promised to withdraw when Kufstein was captured, but went to Pienzenauer in the castle and joined his treason, for which the King rightly punished them. (7) The captains and rulers pretend that the King (Wladislaw) of Hungary intends to help them. Not a word of this is true. The King of Hungary does not wish to ruin the House of Bavaria and forbade the Bohemians to set out and help the rebels; he also offered to assist in making peace. Against his prohibition, the Bohemians were induced by money to leave Bohemia. (8) The King advises the late Duke Georg's subjects not to allow the war to continue, not to obey the rulers and captains, and to protect themselves from harm; he will graciously assist them. They should obey only the King, Elector Palatine Philipp, and the other estates of the Empire as their closest friends. 6 November 1504, Roman 19, Hungarian 15."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Georg von Rosenberg"
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "sealed a letter from the captains and governors at war with Emperor Maximilian criticizing his conduct of the war"
     }
-  ]
+  ],
+  "need_fact_review": false
 }

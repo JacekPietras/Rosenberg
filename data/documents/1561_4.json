@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1561",
   "label": "Uissigheim",
   "entries": [
@@ -13,10 +12,17 @@
   "facts": [
     {
       "subject": "the von Rosenberg family",
-      "type": "generic",
-      "content": "held a fief of Limpurg at Sachsenflur."
+      "type": "estate",
+      "placeIds": [
+        "sachsenflur"
+      ],
+      "estateType": "kept",
+      "propertyType": "estate",
+      "tenure": "fief",
+      "description": "Held a fief of Limpurg at Sachsenflur."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "limpurg"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1555-07-04",
   "label": "Uissigheim",
   "entries": [
@@ -28,10 +27,17 @@
         "Ritter",
         "zu Boxberg"
       ],
-      "type": "generic",
-      "content": "sold his rights in a quarter of Bretzingen to Wolf von Hardheim and his heirs."
+      "type": "estate",
+      "placeIds": [
+        "bretzingen"
+      ],
+      "estateType": "sold",
+      "propertyType": "right",
+      "tenure": "unknown",
+      "description": "Sold all rights and privileges in his quarter of Bretzingen to Wolf von Hardheim and his heirs for 1,500 gulden."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bretzingen"

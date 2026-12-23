@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1550",
   "label": [
     "to review",
@@ -16,10 +15,15 @@
       "english": "Miscellaneous fragments with and without reference to places and persons of the County of Hohenlohe.\n\nDate range: c. 1550–1825\n\nContents: material of uncertain provenance, often copied and fragmentary, probably gathered from writing offices, registries, archives, private households, libraries, or other collections and sources, ranging from official administrative writing to lyrical effusions. It includes an anonymous memorial address for a deceased mother, memoranda (mostly without author), private correspondence, a commentary on Hohenlohe land law, a wanted notice, an account of a storm in Rudolstadt, a fragment of a letter to Albrecht von Rosenberg, handwritten excerpts from newspaper articles, and a circular letter to the urban and rural clergy of the lands of Reuss-Plauen.\n\nExtent: 1 folder, 2.5 cm"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
-    },
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "was the addressee of a fragmentary letter included in a miscellany of records from about 1550 to 1825."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "hohenlohe"
     }

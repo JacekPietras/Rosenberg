@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1550",
   "label": "Uissigheim",
   "entries": [
@@ -17,6 +16,7 @@
       "content": "contested taxation matters with the Teutonic Order at Edelfingen."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "adelsheim"

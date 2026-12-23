@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1542-12-14",
   "label": "Uissigheim",
   "research": "The archival regest names Wolfgang von Rosenberg as commander at Virnsberg in a church presentation matter. The distinctive office matches 1542-03-15_1.json and the Bavarian imperial-court inventory (https://www.gda.bayern.de/fileadmin/user_upload/PDFs_fuer_Publikationen/Archivinventare/50-07-D-RKG-Inventar_Online-Druckfassung.pdf). Wolfgang, Mergentheim Hauskomtur and a Uissigheim member in data/books/ai_2026.json, is a possible candidate, but the available abstracts do not establish a career link or his ancestry. No proposal without more specific evidence.",
@@ -31,12 +30,20 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Wolfgang von Rosenberg",
+      "personTitle": [
+        "Komtur zu Virnsberg"
+      ],
+      "type": "generic",
+      "content": "was commander when the Teutonic House at Virnsberg granted Johannes Weick the parish of Ermprechtshouen."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "virnsberg"
-    },
-    {
-      "person": "Wolfgang von Rosenberg"
     }
   ]
 }

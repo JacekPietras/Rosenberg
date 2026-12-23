@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1567",
   "label": [
     "to review",
@@ -16,6 +15,14 @@
       "english": "Hohenlohe against Rothenburg: Rothenburg letters concerning the tithe at Weldingsfelden disputed between Hohenlohe and Rosenberg, on whose commutation payment Rothenburg imposed an attachment on its subjects at Rosenberg's request; also declarations and subsequently agreed contractual measures concerning the agreement concluded in 1473 over sheep-driving rights to Erkartshof.\n\nDuration: 1567\n\nExtent: Qu. 1–3"
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "was involved in a dispute with Hohenlohe over a tithe at Weldingsfelden; Rothenburg attached payment proceeds at the Rosenbergs’ request."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "hohenlohe"

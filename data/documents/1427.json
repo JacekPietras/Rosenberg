@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1427",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Saturday after the Feast of the Division of the Twelve Apostles; Hans Pfohel der Ältere acting as guardian of Reinhard von Uissigheim’s son — Weyprechtzimmern; seal: Hans Pfohel.\n\nDate: 1427.\n\nExtent: 1 charter."
     }
   ],
+  "facts": [
+    {
+      "subject": "The son of Reinhard von Uissigheim",
+      "type": "generic",
+      "content": "Was represented by Hans Pfohel the Elder as guardian in a record concerning Weyprechtzimmern."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Reinhard von Uissigheim"

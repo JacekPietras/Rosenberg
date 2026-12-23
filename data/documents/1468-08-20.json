@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1468-08-20",
   "label": "Uissigheim",
   "entries": [
@@ -28,20 +27,14 @@
     {
       "person": "Erasmus von Rosenberg",
       "type": "generic",
-      "content": "and the other two von Rosenberg men named in the document seized and held Wilhelm Sützel after Wilhelm had captured Hans Truchseß."
-    },
-    {
-      "person": "Arnold von Rosenberg",
-      "type": "generic",
-      "content": "and the other two von Rosenberg men named in the document seized and held Wilhelm Sützel after Wilhelm had captured Hans Truchseß."
-    },
-    {
-      "person": "Michael von Rosenberg",
-      "type": "generic",
-      "content": "and the other two von Rosenberg men named in the document seized and held Wilhelm Sützel after Wilhelm had captured Hans Truchseß."
+      "content": "took Wilhelm Sützel into custody and held him prisoner together with Arnold and Michael von Rosenberg after Wilhelm had captured Hans Truchseß"
     }
   ],
+  "need_fact_review": false,
   "mention": [
+    {
+      "person": "Arnold von Rosenberg"
+    },
     {
       "person": "Bischof Rudolf",
       "personTitle": [
@@ -52,7 +45,7 @@
       "person": "Hans Truchsess"
     },
     {
-      "place": "rosenberg-town"
+      "person": "Michael von Rosenberg"
     },
     {
       "place": "waldmannshofen"

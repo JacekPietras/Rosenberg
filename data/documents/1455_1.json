@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1455",
   "label": "Uissigheim",
   "entries": [
@@ -13,10 +12,14 @@
   "facts": [
     {
       "person": "Georg von Rosenberg",
+      "personTitle": [
+        "Amtmann zu Bischofsheim"
+      ],
       "type": "generic",
-      "content": "served as bailiff of Tauberbischofsheim and was named as an official to whom a legal case could be referred."
+      "content": "Was named as an official to whom the city court could refer a legal case against a Bischofsheim citizen."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bischofsheim"

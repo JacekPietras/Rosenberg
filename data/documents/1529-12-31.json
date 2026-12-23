@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1529-12-31",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,17 @@
       "english": "power of attorney from the Odenwald canton for Zaisolph von Rosenberg, Ritter, and Bernhard von Hartheim, Amtmann zu Tauberbischofsheim, as the canton’s representatives to negotiate at Schweinfurt concerning the mounted service against France demanded by the emperor, 31 December 1529 [contemporary copy]\n\nDate range: 1526–1543"
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "generic",
+      "content": "was appointed with Bernhard von Hardheim as an authorized representative of the Odenwald canton to negotiate the emperor’s demand for mounted military service against France."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bernhard von Hartheim",
@@ -19,12 +29,6 @@
     },
     {
       "place": "schweinfurt"
-    },
-    {
-      "person": "Zaisolph von Rosenberg",
-      "personTitle": [
-        "Ritter"
-      ]
     }
   ]
 }

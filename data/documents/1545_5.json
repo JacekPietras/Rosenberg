@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1545",
   "label": "Uissigheim",
   "entries": [
@@ -42,10 +41,15 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
-    },
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "was included in correspondence and related records among the Landgrave’s files."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Bernhard Paungartner"
     },

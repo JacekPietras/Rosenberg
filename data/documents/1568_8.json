@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1568-1570",
   "label": "Uissigheim",
   "entries": [
@@ -13,10 +12,27 @@
       "english": "Correspondence between Friedrich von Sternberg zu Callenberg, his father Hans von Sternberg zu Schenkenau, his brother Hans Ludwig, and his brother-in-law Zaisolph von Rosenberg zu Haldenbergstetten concerning Friedrich von Sternberg's killing of Wilhelm von Lichtenstein."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Friedrich von Sternberg"
+      "person": "Zaisolph von Rosenberg",
+      "personTitle": [
+        "zu Haltenbergstetten"
+      ],
+      "type": "kin",
+      "of": "Friedrich von Sternberg",
+      "term": "Schwager"
     },
+    {
+      "person": "Zaisolph von Rosenberg",
+      "personTitle": [
+        "zu Haltenbergstetten"
+      ],
+      "type": "generic",
+      "content": "corresponded with Fritz von Sternberg and his family concerning Fritz’s killing of Wilhelm von Lichtenstein."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Hans von Sternberg",
       "personTitle": [
@@ -25,12 +41,6 @@
     },
     {
       "person": "Wilhelm von Lichtenstein"
-    },
-    {
-      "person": "Zaisolph von Rosenberg",
-      "personTitle": [
-        "zu Haltenbergstetten"
-      ]
     }
   ]
 }

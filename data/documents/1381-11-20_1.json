@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1381-11-20",
   "label": "Uissigheim",
   "entries": [
@@ -49,6 +48,7 @@
       "content": "sealed the sale of fishing rights at Theuern on the Vils by Ulrich Wolntzhofer and Philipp Reich to Hans der Kastner der Ältere."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "amberg"

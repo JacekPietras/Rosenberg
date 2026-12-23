@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1679-06-20",
   "label": [
     "to review",
@@ -19,6 +18,7 @@
       "english": "Description of the four hides at Willanzheim, their appurtenances, holders, and the dues owed from them.\nIssuer: the chancery of the lordship of Schwarzenberg.\nRecipient: Ebrach Abbey.\n\nSealing/authentication: the issuer; no seal specified."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "ebrach"

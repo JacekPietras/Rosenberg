@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1456-05-08",
   "label": "Uissigheim",
   "entries": [
@@ -16,10 +15,17 @@
   "facts": [
     {
       "person": "Ulrich von Rosenberg",
-      "type": "generic",
-      "content": "received from Bishop Johann of Würzburg a redeemable pledge of 50 florins of perpetual rent from the city of Röttingen for 1,000 florins."
+      "type": "estate",
+      "placeIds": [
+        "roettingen"
+      ],
+      "estateType": "acquired",
+      "propertyType": "rent",
+      "tenure": "other",
+      "description": "Received from Bishop Johann von Würzburg a redeemable pledge of 50 gulden of perpetual rent from the city of Röttingen for 1,000 gulden."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Hans",

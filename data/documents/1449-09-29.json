@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1449-09-29",
   "label": [
     "to review",
@@ -16,6 +15,14 @@
       "english": "Sale [of his share] of the castle site at Eckersmühlen, with a smallholding, to Paul von Üffigheim, Spitalmeister zu Nürnberg, by Christian Jarsdörfer and his wife Agnes, 29 September 1449 [abstract]."
     }
   ],
+  "facts": [
+    {
+      "person": "Pauls von Uissigheim",
+      "type": "generic",
+      "content": "served as hospital master of the Old Hospital at Nuremberg"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "nuremberg"

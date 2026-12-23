@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1402-01-03",
   "place": "Nürnberg",
   "label": "Uissigheim",
@@ -34,6 +33,7 @@
       "content": "was to perform Einlager as a guarantor."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "König Ruprecht",

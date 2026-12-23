@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1357-01-31",
   "label": "Uissigheim",
   "transcribed": true,
@@ -23,124 +22,49 @@
   "facts": [
     {
       "person": "Eberhard von Rosenberg",
-      "personTitle": [
-        "der Ältere"
-      ],
       "personDeceased": true,
       "type": "spouse",
-      "of": "margaretha_von_thungen"
-    },
-    {
-      "person": "Eberhard von Wertheim",
-      "personTitle": [
-        "Graf von Wertheim",
-        "Junker"
-      ],
-      "type": "spouse",
-      "of": "Katharina"
+      "of": "Margaretha von Thüngen"
     },
     {
       "person": "Eberhard von Rosenberg",
-      "personTitle": [
-        "der Jüngere"
-      ],
       "type": "generic",
-      "content": "bought the village of Uffingen jointly with [margaretha_von_thungen] from Eberhard Graf von Wertheim, and Katherine."
-    },
-    {
-      "person": "margaretha_von_thungen",
-      "type": "generic",
-      "content": "bought the village of Uffingen jointly with Eberhard von Rosenberg der Jüngere from Eberhard Graf von Wertheim, and Katherine."
+      "content": "with Margaretha von Thüngen, bought the village of Uffingen and its appurtenances, the people and rights at Schweigern except the sellers’ church patronage and Mannlehen, and their people in the stated region from Count Eberhard von Wertheim and his wife Katherine for 1,400 florins; the sellers retained a ten-year right of repurchase, and the buyers agreed to hold the property as fief and not raise the customary Bede."
     },
     {
       "person": "Eberhard von Rosenberg",
-      "personTitle": [
-        "der Jüngere"
-      ],
       "type": "generic",
-      "content": "bought the people and rights at Schweigern jointly with [margaretha_von_thungen] from Eberhard Graf von Wertheim, and Katherine."
+      "content": "sealed the deed with a pendant seal."
     },
     {
-      "person": "margaretha_von_thungen",
+      "person": "Margaretha von Thüngen",
       "type": "generic",
-      "content": "bought the people and rights at Schweigern jointly with Eberhard von Rosenberg der Jüngere from Eberhard Graf von Wertheim, and Katherine."
-    },
-    {
-      "person": "Eberhard von Rosenberg",
-      "personTitle": [
-        "der Jüngere"
-      ],
-      "type": "generic",
-      "content": "bought Schweigern jointly with [margaretha_von_thungen], subject to the sellers’ retained church-patronage and Mannlehen rights."
-    },
-    {
-      "person": "Eberhard von Rosenberg",
-      "personTitle": [
-        "der Jüngere"
-      ],
-      "type": "generic",
-      "content": "granted Eberhard Graf von Wertheim, and Katherine a ten-year right to redeem Uffingen and the Schweigern property."
-    },
-    {
-      "person": "Eberhard von Wertheim",
-      "personTitle": [
-        "Graf von Wertheim",
-        "Junker"
-      ],
-      "type": "generic",
-      "content": "could redeem the property each year within fourteen days before or after Cathedra Petri during the ten-year term."
-    },
-    {
-      "person": "Eberhard von Rosenberg",
-      "personTitle": [
-        "der Jüngere"
-      ],
-      "type": "generic",
-      "content": "was to hold the purchased property as a fief from Eberhard Graf von Wertheim, and Katherine."
-    },
-    {
-      "person": "margaretha_von_thungen",
-      "type": "generic",
-      "content": "was to hold the purchased property as a fief from Eberhard Graf von Wertheim, and Katherine."
-    },
-    {
-      "person": "Eberhard von Rosenberg",
-      "personTitle": [
-        "der Jüngere"
-      ],
-      "type": "generic",
-      "content": "agreed with [margaretha_von_thungen] not to exact higher Bede from the people than the Wertheim lordship had customarily demanded."
-    },
-    {
-      "person": "margaretha_von_thungen",
-      "type": "generic",
-      "content": "agreed with Eberhard von Rosenberg der Jüngere not to exact higher Bede from the people than the Wertheim lordship had customarily demanded."
-    },
-    {
-      "person": "Eberhard von Rosenberg",
-      "personTitle": [
-        "der Jüngere"
-      ],
-      "type": "generic",
-      "content": "sealed the document with a pendant seal."
-    },
-    {
-      "person": "margaretha_von_thungen",
-      "type": "generic",
-      "content": "sealed the document with a pendant seal."
-    },
-    {
-      "person": "Eberhard von Rosenberg",
-      "personTitle": [
-        "der Ältere"
-      ],
-      "type": "death",
-      "diedBefore": "1357-02-01"
+      "content": "sealed the deed with a pendant seal."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "buchen"
+    },
+    {
+      "person": "Eberhard von Rosenberg",
+      "personTitle": [
+        "der Ältere"
+      ]
+    },
+    {
+      "person": "Eberhard von Rosenberg",
+      "personTitle": [
+        "der Jüngere"
+      ]
+    },
+    {
+      "person": "Eberhard von Wertheim",
+      "personTitle": [
+        "Graf von Wertheim",
+        "Junker"
+      ]
     },
     {
       "place": "lauda"
@@ -150,6 +74,9 @@
     },
     {
       "place": "thuengen"
+    },
+    {
+      "place": "uiffingen"
     },
     {
       "place": "wertheim"

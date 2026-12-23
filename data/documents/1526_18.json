@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1526",
   "label": "Uissigheim",
   "entries": [
@@ -20,6 +19,7 @@
       "content": "told Rothenburg that he had not assisted Adam von Thüngen."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Adam von Thüngen"

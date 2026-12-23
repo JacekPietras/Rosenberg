@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1436",
   "label": [
     "to review",
@@ -16,6 +15,14 @@
       "english": "Draft letter from Konrad von Weinsberg to Karl Truchseß called Grener, Ulrich von Rosenberg, Diether von Berlichingen, and Hans and Dieter von Frauenberg: the addressees had captured Konrad von Weinsberg’s men at Kochendorf. He reports the damage and asks that they be released.\n\nDates: 1436.\n\nExtent: 1 document."
     }
   ],
+  "facts": [
+    {
+      "person": "Ulrich von Rosenberg",
+      "type": "generic",
+      "content": "was captured at Kochendorf by Konrad von Weinsberg’s men, who held him with the latter’s people."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Diether von Berlichingen"
@@ -25,9 +32,6 @@
     },
     {
       "person": "Konrad von Weinsberg"
-    },
-    {
-      "person": "Ulrich von Rosenberg"
     }
   ]
 }

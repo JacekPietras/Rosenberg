@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1532-01-08",
   "label": [
     "to review",
@@ -16,6 +15,22 @@
       "english": "Archbishop Albrecht approves the agreement that the Swabian League had made with Hans Georg von Aschhausen.\n\nArchbishop Albrecht of Mainz, etc., confirms that the estates of the Swabian League had formerly seized and damaged Hans Georg von Aschhausen’s castle at Aschhausen. They had also taken his estates because he had harbored notorious violators of the public peace and enemies of the League, contrary to the public peace of the Holy Roman Empire, and had himself acted against the League’s estates.\n\nNow, after his death, at the request of Hans Georg’s widow and the guardians of his children, namely Lorenz von Rosenberg and Hans von Berlichingen, the League’s estates have reached an agreement with them. The League’s estates returned the aforementioned properties to them, all according to an instrument beginning: ‘We, Barbara von Aschhausen, née von Rosenberg, widow, Lorenz von Rosenberg zu Rosenberg, and Hans von Berlichingen zu Schrozberg, guardians of his surviving sons and children, etc., confirm, etc., dated the thirtieth of July 1531…’\n\nThe widow and guardians petitioned the archbishop to approve this agreement and instrument as territorial lord and liege lord.\n\nThe archbishop grants their request and approves everything by this letter as territorial prince and liege lord, provided this causes no harm to his and his see’s property, authority, or rights.\n\nThe archbishop announces that he will attach his seals to this letter.\n\nGiven on Saturday after the Feast of the Holy Innocents, 1532."
     }
   ],
+  "facts": [
+    {
+      "person": "Lorenz von Rosenberg",
+      "personTitle": [
+        "zu Rosenberg"
+      ],
+      "type": "generic",
+      "content": "served as a guardian of the children of the deceased Hans Georg von Aschhausen in their settlement with the Swabian League over restored property."
+    },
+    {
+      "person": "Barbara von Rosenberg",
+      "type": "generic",
+      "content": "née von Aschhausen, was the widow of Hans Georg von Aschhausen and joined the settlement concerning restoration of his confiscated property."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Erzbischof Albrecht",
@@ -25,12 +40,6 @@
     },
     {
       "person": "Hans von Berlichingen"
-    },
-    {
-      "person": "Lorenz von Rosenberg",
-      "personTitle": [
-        "zu Rosenberg"
-      ]
     },
     {
       "place": "rosenberg-town"

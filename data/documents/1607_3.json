@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1607",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Folios 365–378: Indemnity letters for the Herren von Rosenberg in connection with their assumption of suretyships, 1607–1609."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg lords",
+      "type": "generic",
+      "content": "received indemnity letters in connection with their assumption of suretyships (records cover 1607–1609)."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

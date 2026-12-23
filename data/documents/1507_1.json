@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1507",
   "label": "Uissigheim",
   "entries": [
@@ -16,17 +15,75 @@
       "english": "Margrave Friedrich of Brandenburg, etc., in his capacity as Burgrave of Nuremberg, enfeoffs Leonhard von Rosenberg, his Amtmann zu Uffenheim, with the following properties held as male fiefs, which he inherited from his late brother, Knight Hieronymus (Jero-) von Rosenberg: castle, village, court, and bailiwick of Waldmannshofen, to the extent that market and tithe rights extend there; the forest at Schön (zu der Schon); the villages of Burggriesbach (-pach) and Schmellnricht (Smelmriet, also known as Nidern Rewt), including appurtenances; the meadow in the Swall of approximately 6 tagwerk. Linhart and his heirs are to assume the customary fief duties. The rights of the lord paramount, the Burgraviate of Nuremberg, and third parties remain hereby unaffected.-\n\nSealer: The issuer.- On Friday after Saint Michael's Day of the holy archangel, Ansbach.\n\nOriginal document, parchment, seal appended. - No. 776.\n\nRegister No. 823"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Friedrich",
+      "person": "Leonhard von Rosenberg",
+      "type": "sibling",
+      "of": "Hieronymus von Rosenberg",
+      "ofDeceased": true
+    },
+    {
+      "person": "Hieronymus von Rosenberg",
       "personTitle": [
-        "Marggraf zu Brandenburg"
-      ]
+        "Ritter"
+      ],
+      "type": "death",
+      "diedBefore": "1508"
     },
     {
       "person": "Leonhard von Rosenberg",
       "personTitle": [
         "Amtmann zu Uffenheim"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "waldmannshofen-castle"
+      ],
+      "estateType": "acquired",
+      "propertyType": "castle",
+      "tenure": "fief",
+      "description": "Inherited from his late brother Hieronymus and received as a Mannlehen Waldmannshofen Castle and its appurtenances."
+    },
+    {
+      "person": "Leonhard von Rosenberg",
+      "personTitle": [
+        "Amtmann zu Uffenheim"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "waldmannshofen"
+      ],
+      "estateType": "acquired",
+      "propertyType": "settlement",
+      "tenure": "fief",
+      "description": "Inherited from his late brother Hieronymus and received Waldmannshofen village and its appurtenances as a Mannlehen."
+    },
+    {
+      "person": "Leonhard von Rosenberg",
+      "personTitle": [
+        "Amtmann zu Uffenheim"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "waldmannshofen"
+      ],
+      "estateType": "acquired",
+      "propertyType": "jurisdiction",
+      "tenure": "fief",
+      "description": "Inherited from his late brother Hieronymus and received the court and Vogtei at Waldmannshofen as a Mannlehen."
+    },
+    {
+      "person": "Leonhard von Rosenberg",
+      "type": "generic",
+      "content": "also received as Mannlehen the wood at Schön, the villages of Burggriesbach and Schmellnricht, and a meadow of about six Tagewerk in the Swall"
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "person": "Friedrich",
+      "personTitle": [
+        "Marggraf zu Brandenburg"
       ]
     },
     {

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1473-04-09",
   "place": "heidelberg",
   "label": "Uissigheim",
@@ -13,25 +12,16 @@
   ],
   "facts": [
     {
-      "person": "Eberhard von Gemmingen",
-      "type": "generic",
-      "content": "served as household steward to Count Palatine Friedrich."
-    },
-    {
       "person": "Georg von Rosenberg",
       "type": "generic",
-      "content": "was accused by Count Palatine Friedrich of ambushing his steward Eberhard von Gemmingen near Heilbronn while he was riding to Gochsen."
-    },
-    {
-      "person": "Friedrich von der Pfalz",
-      "personTitle": [
-        "Pfalzgraf"
-      ],
-      "type": "generic",
-      "content": "wrote to Heilbronn about Jörg von Rosenberg’s attack on his steward Eberhard von Gemmingen near Gochsen."
+      "content": "was accused by Count Palatine Friedrich of ambushing his steward Eberhard von Gemmingen near Heilbronn while Eberhard rode to Gochsen."
     }
   ],
+  "need_fact_review": false,
   "mention": [
+    {
+      "person": "Eberhard von Gemmingen"
+    },
     {
       "place": "heidelberg"
     },

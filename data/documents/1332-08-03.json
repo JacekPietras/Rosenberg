@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1332-08-03",
   "label": "Uissigheim",
   "entries": [
@@ -24,9 +23,10 @@
     {
       "person": "Hartmann Groschlag von Dieburg",
       "type": "generic",
-      "content": "sought permission from Balduin of Trier to endow his wife Grete with a widow’s provision on the Mainz fiefs at Dieburg held by him, his brother, and their joint heirs."
+      "content": "sought permission to endow his wife Grete, daughter of Eberhard von Rosenberg, with a widow’s provision on the Mainz fiefs held by him, his brother, and their coheirs at Dieburg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "mainz"

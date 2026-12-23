@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1429-09-11",
   "label": "Uissigheim",
   "entries": [
@@ -26,24 +25,22 @@
       ]
     }
   ],
-  "facts": [
-    {
-      "person": "Eberhard von Hartheim",
-      "type": "generic",
-      "content": "sold to Count Palatine Otto von Mosbach all rents and interest at Königheim, Eiersheim, Schweinberg, and Rinderfeld that he had bought from Anna von Rosenberg."
-    },
-    {
-      "person": "Hans von Rosenberg",
-      "type": "spouse",
-      "of": "Anna von Rosenberg"
-    }
-  ],
+  "need_fact_review": false,
   "mention": [
+    {
+      "person": "Anna von Rosenberg"
+    },
     {
       "place": "burg-schweinberg"
     },
     {
+      "person": "Eberhard von Hartheim"
+    },
+    {
       "place": "eiersheim"
+    },
+    {
+      "person": "Hans von Rosenberg"
     },
     {
       "place": "koenigheim"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1491",
   "label": "Uissigheim",
   "entries": [
@@ -21,7 +20,8 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "was the buyer of four farmsteads and two Sölden at der Obern Rind unter dem Resperg, which Wilhelm Schlenk von Geyern asked Duke Albrecht IV to grant to him as fiefs."
+      "content": "was the buyer of four farmsteads and two Sölden at der Obern Rind unter dem Resperg; Wilhelm Schlenk von Geyern asked Duke Albrecht IV to enfeoff him with them."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

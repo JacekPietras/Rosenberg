@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1564",
   "label": [
     "to review",
@@ -16,6 +15,14 @@
       "english": "Correspondence of the lords von Rosenberg with their advocate Eobaldus Sylvius in Speyer.\n\nDuration: 1564–1575\n\nExtent: 1 volume"
     }
   ],
+  "facts": [
+    {
+      "subject": "the lords von Rosenberg",
+      "type": "generic",
+      "content": "corresponded with their advocate Eobaldus Sylvius of Speyer from 1564 to 1575."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

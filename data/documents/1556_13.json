@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1556-1567",
   "label": "Uissigheim",
   "entries": [
@@ -13,6 +12,14 @@
       "english": "Receipts from Ursula von Rosenberg, née von Auerbach, Barbara von Reitzenstein, née Closen, and Sigmund Schmograw, Pfleger zu Wernberg, for paid loan interest and debts."
     }
   ],
+  "facts": [
+    {
+      "person": "Ursula von Rosenberg",
+      "type": "generic",
+      "content": "issued receipts concerning paid loan interest and debts."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Ursula von Auerbach",

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1526",
   "label": "Uissigheim",
   "entries": [
@@ -13,12 +12,20 @@
       "english": "Town clerk Thomas Zweifel to Albrecht von Adelsheim zu Schrozberg: dispute with Zaisolph von Rosenberg."
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "was involved in a dispute with Thomas Zweifel, Rothenburg’s town clerk."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Adelsheim"
     },
     {
-      "person": "Zaisolph von Rosenberg"
+      "place": "rothenburg"
     }
   ]
 }

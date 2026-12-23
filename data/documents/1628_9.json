@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1628-1631",
   "label": "Uissigheim",
   "entries": [
@@ -13,19 +12,27 @@
       "english": "The feudal lord’s consent sought by Hans Joachim von Seckendorf zu Jochsberg for a principal sum of 2,500 florins owed to his brother-in-law Albrecht Christoph von und zu Rosenberg; how this consent was granted for three years against the tithes at Kraft and Windersbach, but was subsequently deemed expired when the aforementioned von Rosenberg refused to join the Seckendorff bankruptcy proceedings pending before the Imperial Court"
     }
   ],
-  "mention": [
-    {
-      "person": "Albrecht Christoph von Rosenberg",
-      "personTitle": [
-        "zu Rosenberg"
-      ]
-    },
+  "facts": [
     {
       "person": "Hans Joachim von Seckendorf",
       "personTitle": [
         "zu Jochspurg"
-      ]
+      ],
+      "type": "kin",
+      "of": "Albrecht Christoph von Rosenberg",
+      "term": "Schwager"
     },
+    {
+      "person": "Albrecht Christoph von Rosenberg",
+      "personTitle": [
+        "zu Rosenberg"
+      ],
+      "type": "generic",
+      "content": "was owed 2,500 gulden by his Schwager Hans Joachim von Seckendorff; feudal consent for a three-year pledge of the tithes at Kraft and Windersbach was later held to have expired."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "rosenberg-town"
     },

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1358-04-30",
   "label": "Uissigheim",
   "entries": [
@@ -17,6 +16,7 @@
       "content": "was to receive chickens from Heinz Walthers Sohn under the division of Helmstadt between Wiprecht and Raban von Helmstatt."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "helmstatt"

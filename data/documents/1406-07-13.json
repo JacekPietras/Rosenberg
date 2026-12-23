@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1406-07-13",
   "label": "Uissigheim",
   "entries": [
@@ -13,6 +12,17 @@
       "english": "Prince-Bishop Hans von Würzburg grants Kunz von Rosenberg der Jüngere three loads of wine annually for the duration of the fief held by both parties. Sealer: the grantor."
     }
   ],
+  "facts": [
+    {
+      "person": "Kunz von Rosenberg",
+      "personTitle": [
+        "der Jüngere"
+      ],
+      "type": "generic",
+      "content": "Was granted three wagonloads of wine annually for the duration of the mutual fief relationship by the Bishop of Würzburg."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Fürstbischof Hans",
@@ -21,10 +31,7 @@
       ]
     },
     {
-      "person": "Kunz von Rosenberg",
-      "personTitle": [
-        "der Jüngere"
-      ]
+      "place": "wurzburg"
     }
   ]
 }

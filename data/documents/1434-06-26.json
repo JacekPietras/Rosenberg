@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1434-06-26",
   "label": [
     "to review",
@@ -24,9 +23,26 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "generic",
+      "content": "served with Friedrich von Flersheim as a councillor of Ludwig, Count Palatine, and decided the settlement between Count Johann von Wertheim, the Würzburg chapter and Michel, Herr zu Schwarzenberg."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "arnstein-maria-sondheim"
+    },
+    {
+      "person": "Hans von Wertheim",
+      "personTitle": [
+        "Graf von Wertheim"
+      ]
     },
     {
       "person": "Hans zu Wertheim",
@@ -39,12 +55,6 @@
     },
     {
       "person": "Konrad von Hutten"
-    },
-    {
-      "person": "Konrad von Rosenberg",
-      "personTitle": [
-        "Ritter"
-      ]
     },
     {
       "place": "schwarzenberg"

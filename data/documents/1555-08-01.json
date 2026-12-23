@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1555-08-01",
   "label": "Uissigheim",
   "entries": [
@@ -41,18 +40,56 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
+      "person": "Albrecht von Rosenberg",
+      "type": "kin",
+      "of": "Philipp von Rosenberg",
+      "term": "Vetter"
     },
+    {
+      "person": "Albrecht von Rosenberg",
+      "type": "kin",
+      "of": "Jakob von Rosenberg",
+      "term": "Vetter"
+    },
+    {
+      "person": "Albrecht von Rosenberg",
+      "type": "kin",
+      "of": "Konrad von Rosenberg",
+      "term": "Vetter"
+    },
+    {
+      "person": "Albrecht von Rosenberg",
+      "type": "kin",
+      "of": "Hans von Rosenberg",
+      "term": "Vetter"
+    },
+    {
+      "person": "Albrecht von Rosenberg",
+      "type": "kin",
+      "of": "Karius von Rosenberg",
+      "term": "Vetter"
+    },
+    {
+      "person": "Albrecht von Rosenberg",
+      "type": "kin",
+      "of": "Zaisolph von Rosenberg",
+      "term": "Vetter"
+    },
+    {
+      "subject": "Albrecht and his Rosenberg cousins",
+      "type": "generic",
+      "content": "renounced further claims against the former Swabian League and especially the city of Nuremberg after arbitration over the burning of Boxberg Castle and the Nuremberg incursion into Haldermannstetten."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "boxberg-town"
     },
     {
       "person": "Hans Karius von Rosenberg"
-    },
-    {
-      "person": "Konrad von Rosenberg"
     },
     {
       "place": "niederstetten"
@@ -62,9 +99,6 @@
     },
     {
       "person": "Philipp Jakob von Rosenberg"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1337-05-26",
   "place": "Frankfurt [am Main]",
   "label": "Uissigheim",
@@ -18,6 +17,7 @@
       "content": "had the pledge sum increased by Emperor Ludwig for the imperial and royal people previously pledged to him in Roigheim, Bödigheim, Eicholzheim and Osterburken and the other Eigenleute of the same Schultheißenamt."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boedigheim-kreuzkirche"

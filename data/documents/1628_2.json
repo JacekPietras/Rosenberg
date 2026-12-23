@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1628",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Disputes between the Bishop of Würzburg and the brothers Albrecht Christoph and Georg Siegmund von Rosenberg concerning Würzburg’s demand for the appointment of a Catholic priest to the Hohenlohe fief of the Oberbalbach parish.\n\nDate range: 1628.\n\nExtent: 2 documents."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg brothers Albrecht Christoph and Georg Siegmund",
+      "type": "generic",
+      "content": "disputed with the Bishop of Würzburg over the demanded appointment of a Catholic priest to the Oberbalbach parish, held as a Hohenlohe fief."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht Christoph von Rosenberg"

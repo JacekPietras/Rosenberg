@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1350-06-18",
   "place": "eltville",
   "label": "Uissigheim",
@@ -22,13 +21,9 @@
       "person": "Eberhard von Rosenberg",
       "type": "generic",
       "content": "held the fishery at Amorbach by virtue of his office."
-    },
-    {
-      "person": "Eberhard von Rosenberg",
-      "type": "generic",
-      "content": "held the fishery in the Amorbach district by virtue of his office."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "buch"

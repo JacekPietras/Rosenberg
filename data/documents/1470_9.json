@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1470",
   "label": "Uissigheim",
   "entries": [
@@ -22,5 +21,6 @@
       "type": "generic",
       "content": "owed the bishopric 215 florins; an authenticated copy of a document recording the debt was held under letter R."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

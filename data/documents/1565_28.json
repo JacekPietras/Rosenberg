@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1565",
   "label": "Uissigheim",
   "research": "The archive abstract contains a copy of Albrecht von Rosenberg’s 1565 correspondence with Stefan Rüdt about the Helmstheim boundary and identifies Hohenstadt and Sindolsheim on the accompanying plan. Cramer records that Albrecht von Rosenberg held Hohenstadt in this period (https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/26673/file/BLB_Cramer_Die_ersten_ev._Pfarrer.pdf#page=79). The name, period and particular boundary context support the Franconian Albrecht, though ownership of the disputed parcel itself should be checked.",
@@ -14,10 +13,15 @@
       "english": "Report by the official at Amorbach to Archbishop Wolfgang concerning the boundary dispute between Helmstheim farm, located in the district of Buchen and bordering Sindolsheim, and Stefan Rüdt von Bödigheim, who demands an inspection and the setting of boundary stones. (61 leaves).\n\nContents and enclosure notes: Contains correspondence between Archbishop Wolfgang, his official at Amorbach, and Stefan Rüdt von Bödigheim and Collenberg concerning cleared fields; correspondence between Stefan Rüdt and Albrecht von Rosenberg concerning the boundary dispute (copy of a 1565 exchange). Enclosed: a (schematic) plan of the Helmstheim territory (41 × 33 cm), showing Helmstheim farm, Hohenstadt, and the boundary stones set and unilaterally removed by Rüdt/Rosenberg."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
-    },
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "corresponded with Stefan Rüdt von Bödigheim concerning a boundary dispute involving the Helmstheimer farm and Hohenstadt."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "buchen"
     },

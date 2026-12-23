@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1602-1620",
   "label": [
     "to review",
@@ -19,6 +18,14 @@
       "english": "Partition agreement of Georg Eyrich von Erthal and his wife Regina Kunegunda, née von Rosenberg, concerning the estates at Elfershausen, Gochsheim, Kissingen and Leutzendorf, among his three sons Hans Christoph, Albrecht Dietrich and Georg Wilhelm von Erthal.\n\nContains/includes: also contains: renunciation of inheritance by Cristina Susanna von Erthal (married to a Truchseßin von Wetzhausen), Clara Eva von Erthal (married to Mörstein zu Biebersfeldt), Sophia Juliana von Erthal (married to von Schrottenberg), and Anna Barbara von Erthal (married to Johann Gottfried Freiherr von Knörringen)."
     }
   ],
+  "facts": [
+    {
+      "person": "Georg Eyrich von Erthal",
+      "type": "spouse",
+      "of": "Regina Kunegunda von Rosenberg"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht Dietrich von Erthal"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1485",
   "label": "Uissigheim",
   "entries": [
@@ -22,10 +21,18 @@
       "personTitle": [
         "Ritter"
       ],
-      "type": "generic",
-      "content": "received half of Schloss, village, court and Vogtei of Waldmannshofen as a fief of the Burggrafschaft Nürnberg from Margrave Albrecht of Brandenburg, having purchased it from Reinhard Truchseß von Baldersheim."
+      "type": "estate",
+      "estateType": "acquired",
+      "propertyType": "estate",
+      "tenure": "fief",
+      "description": "Received from Margrave Albrecht of Brandenburg a fief of half of the castle, village, court, and Vogtei at Waldmannshofen, with appurtenances, after buying the share from Reinhard Truchseß von Baldersheim.",
+      "placeIds": [
+        "waldmannshofen",
+        "waldmannshofen-castle"
+      ]
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht",

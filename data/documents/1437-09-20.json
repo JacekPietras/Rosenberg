@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1437-09-20",
   "label": "Uissigheim",
   "entries": [
@@ -26,6 +25,17 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "zu Bartenstein"
+      ],
+      "type": "generic",
+      "content": "served as a judge in the Würzburg episcopal court case ordering Eitel Voit von Rieneck to pay damages for harm caused to Nuremberg envoys at Heidingsfeld."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Hans",
@@ -38,12 +48,6 @@
     },
     {
       "person": "Georg von Seinsheim"
-    },
-    {
-      "person": "Konrad von Rosenberg",
-      "personTitle": [
-        "zu Bartenstein"
-      ]
     },
     {
       "person": "Kunz von Bebenburg"

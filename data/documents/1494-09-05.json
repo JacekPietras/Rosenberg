@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1494-09-05",
   "place": "Löwen",
   "label": "Uissigheim",
@@ -11,10 +10,15 @@
       "english": "King Maximilian declares the summons against Cunz von Tattenhein void and refers Arnold von Rosenberg, who appealed to the king against a judgment of the Archbishop of Mainz, back to the court of Mainz. At Löwen, Friday after St Giles’s Day, 1494."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Arnold von Rosenberg"
-    },
+      "person": "Arnold von Rosenberg",
+      "type": "generic",
+      "content": "appealed to the king against a judgment of the Archbishop of Mainz; the king referred him back to the Mainz court."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "König Maximilian",
       "personTitle": [

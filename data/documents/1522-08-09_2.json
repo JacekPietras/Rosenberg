@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1522-08-09",
   "label": "Uissigheim",
   "entries": [
@@ -21,12 +20,20 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Balthasar von Rosenberg",
       "personTitle": [
         "Junker"
-      ]
+      ],
+      "type": "generic",
+      "content": "sealed the agreement concerning legal relations in Waldenhausen between the village communities and Graf von Wertheim."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "wertheim"
     }
   ]
 }

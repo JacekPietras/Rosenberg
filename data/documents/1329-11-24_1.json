@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1329-11-24",
   "label": "Uissigheim",
   "entries": [
@@ -12,28 +11,24 @@
   ],
   "facts": [
     {
-      "person": "Kraft von Hohenlohe",
-      "personTitle": [
-        "Graf von Hohenlohe"
-      ],
-      "type": "generic",
-      "content": "concluded a Burgfrieden at Nagelsberg with [vogt_zu_Durn]."
-    },
-    {
       "person": "vogt_zu_Durn",
       "personTitle": [
         "Vogt zu Dürn"
       ],
       "type": "generic",
-      "content": "concluded a Burgfrieden at Nagelsberg with Kraft von Hohenlohe."
+      "content": "concluded a Burgfrieden at Nagelsberg with Kraft von Hohenlohe; both sealed it."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
-      "place": "nagelsberg-castle"
+      "person": "Kraft von Hohenlohe",
+      "personTitle": [
+        "Graf von Hohenlohe"
+      ]
     },
     {
-      "place": "wallduern"
+      "place": "nagelsberg-castle"
     }
   ]
 }

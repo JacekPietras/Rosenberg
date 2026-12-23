@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1531-07-11",
   "label": "Uissigheim",
   "entries": [
@@ -14,7 +13,8 @@
     {
       "person": "Georg von Rosenberg",
       "type": "generic",
-      "content": "was enfeoffed by Bishop Weygand von Bamberg with the Bamberg chapter’s fief."
+      "content": "was enfeoffed by Bishop Weygand of Bamberg with a fief of the Bamberg chapter."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

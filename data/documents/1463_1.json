@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1463",
   "label": "Uissigheim",
   "entries": [
@@ -14,9 +13,10 @@
     {
       "person": "Anselm von Rosenberg",
       "type": "generic",
-      "content": "had previously held the half share for which Dietrich von Berlichingen received a fief from Archbishop Diether of Mainz."
+      "content": "had previously held the half-share for which Dietrich von Berlichingen received a fief from Archbishop Diether of Mainz"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Dietrich von Berlichingen"

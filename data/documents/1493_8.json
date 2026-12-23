@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1493",
   "label": [
     "to review",
@@ -24,10 +23,15 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Georg von Rosenberg"
-    },
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "Received a letter from Kraft von Hohenlohe in 1493."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Kraft von Hohenlohe",
       "personTitle": [

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1513",
   "label": "Uissigheim",
   "entries": [
@@ -21,15 +20,19 @@
     {
       "person": "Hans von Rosenberg",
       "type": "generic",
-      "content": "sold rights, serfs, and other things at Lauda, Maibach, Königshofen, Herbfeld, and elsewhere to the bishopric."
+      "content": "sold rights, serfs, and other property at Lauda, Maibach, Königshofen, Herbfeld, and elsewhere to the Würzburg foundation"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "koenigshofen"
     },
     {
       "place": "lauda"
+    },
+    {
+      "place": "wurzburg"
     }
   ]
 }

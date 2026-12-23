@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1478-03-11",
   "label": "Uissigheim",
   "entries": [
@@ -17,15 +16,14 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "mediated with Hans von Aschhausen and Georg von Rosenberg a settlement between Hans and Konrad von Rosenberg concerning Schloss Rosenberg and its appurtenances."
-    },
-    {
-      "person": "Georg von Rosenberg",
-      "type": "generic",
-      "content": "mediated with Asmus von Rosenberg and Hans von Aschhausen a settlement between Hans and Konrad von Rosenberg concerning Schloss Rosenberg and its appurtenances."
+      "content": "mediated with Hans von Aschhausen and Georg von Rosenberg a settlement between Hans and Konrad von Rosenberg concerning their claims to Schloss Rosenberg, its buildings and lands, and related obligations"
     }
   ],
+  "need_fact_review": false,
   "mention": [
+    {
+      "person": "Georg von Rosenberg"
+    },
     {
       "person": "Hans von Rosenberg"
     },

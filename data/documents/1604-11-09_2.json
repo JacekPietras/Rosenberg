@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1604-11-09",
   "label": "Uissigheim",
   "entries": [
@@ -13,10 +12,15 @@
       "english": "Record no. 3: Joachim Christoph von Seckendorf, Georg Siegmund von Rosenberg, Martin Conrad von Eyb, and Albrecht Christoph von Rosenberg, acting as guardians of the children of the late Gotfried von Seckendorf, agree on the guardianship: Martin Conrad replaces his brother Georg Friedrich von Eyb, who had first been proposed. In addition, the widow will remain with the children for the rest of this year, but asks to be told what arrangements are to be made afterward. The notary Hans Müller is commissioned, with Georg Müller and Hans Walch of Undernaltenbern, to draw up the estate inventory as witnesses. The estate is to be distributed as stipulated in the marriage agreement. After the inventory, the bailiff is to take charge of storing the weapons and equipment again, and is also to prepare a list of outstanding debts. For the widow's maintenance, the farm field at Obernzenn and 12 Tagwerk of meadow are to be assigned to her; she is also to receive another farm in fief in return for 40 Malter of grain, an arrangement the bailiff is to make. Seals and signatures: first, A 2; second, A 3; third, A 1; fourth, A 4. Done ...\n\nNotes: See record 75."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
-    },
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "agreed with the other guardians of Gotfried von Seckendorf’s children on guardianship arrangements and the widow’s provision."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Georg Siegmund von Rosenberg"
     },

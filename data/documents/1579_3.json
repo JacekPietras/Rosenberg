@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1579",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "General account of the Haltenbergstetten lordship for the brothers Albrecht Christoph and Georg Siegmund von Rosenberg.\nAccounting period: Bartholomei 1579–1580; accountant: Albrecht Waltmann, bailiff.\n\nTerm: 1579/1580\n\nExtent: 1 booklet"
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg brothers Albrecht Christoph and Georg Siegmund",
+      "type": "generic",
+      "content": "were the subjects of a joint account for the lordship of Haltenbergstetten for the accounting period 1579/1580."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht Christoph von Rosenberg"

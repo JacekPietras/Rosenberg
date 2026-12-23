@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1518-02-02",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Counts Georg II and Michael II of Wertheim acknowledge that they have received 2,000 Rhenish gold gulden from Georg Krick in return for annual interest of 100 gulden, payable each year at Candlemas in Aschaffenburg or Gemünden. If Krick or his heirs suffer loss because of late payment of interest, they shall be compensated for that loss, together with the principal and interest. If payments are in arrears, Krick’s servants may, after giving notice, lodge at an inn in Aschaffenburg or Gemünden. If a surety dies, a replacement shall be appointed within 14 days. Either party may terminate the agreement by giving six months’ notice before Candlemas. If payments are in arrears, Krick may obtain satisfaction in any manner from the Counts or their descendants and subjects, or from the sureties. The Count Georg’s seal and the seals of the jointly liable sureties are announced: Veltin Schenk zu Erbach, Philipp Echter zu Erbach, Lorenz von Rosenberg, Leonhard von Dürn, Philipp von Berlingen, Heinz Rüdt von Bödigheim, Eustachius von Thüngen, and Philipp Echter von Mespelbrunn.\n\nDate: 2 February 1518 (Monday after Candlemas)\n\nSeal description: Seals missing.\n\nAnnotation: “Georg Krick’s principal bond for 2,000 gulden in gold. Paid off.”"
     }
   ],
+  "facts": [
+    {
+      "person": "Lorenz von Rosenberg",
+      "type": "generic",
+      "content": "Was among the self-debtor guarantors for the Wertheim counts’ 2,000-gulden loan from Georg Krick, bearing annual interest of 100 gulden."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aschaffenburg"
@@ -24,13 +31,13 @@
       "person": "Leonhard von Dürn"
     },
     {
-      "person": "Lorenz von Rosenberg"
-    },
-    {
       "person": "Michael of Wertheim"
     },
     {
       "place": "thuengen"
+    },
+    {
+      "place": "wertheim"
     }
   ]
 }

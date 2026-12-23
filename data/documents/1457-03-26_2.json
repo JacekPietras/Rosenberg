@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1457-03-26",
   "label": "Uissigheim",
   "research": "The archival abstract identifies Stephan von der Thann and his wife Margaretha von Uissigheim as sellers of a farm and extensive dues, including at Uissigheim; 1457-03-26_1.json is the notarial copy. Uissigheim’s historical connection with the early Rosenbergs of the Uissigheim house does not establish this later woman’s kinship or that the particular goods were their family’s rights. Her seal and the full charter are useful leads; unresolved.",
@@ -19,6 +18,22 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Stephan von Thanne",
+      "personTitle": [
+        "Edelknecht"
+      ],
+      "type": "spouse",
+      "of": "Margaretha von Thanne"
+    },
+    {
+      "person": "Margaretha von Thanne",
+      "type": "generic",
+      "content": "sold with her husband Stephan von Thanne their farm at Uissigheim and their named goods, rents and payments in the listed localities to Bronnbach Abbey for 1,153 gulden."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bischofsheim"
@@ -33,19 +48,19 @@
       "place": "eiersheim"
     },
     {
+      "place": "eulschirben"
+    },
+    {
       "person": "Georg von Thüngen"
+    },
+    {
+      "place": "hochhausen"
     },
     {
       "person": "Kunz von Thanne"
     },
     {
       "person": "Margaretha von Uissigheim"
-    },
-    {
-      "person": "Stephan von Thanne",
-      "personTitle": [
-        "Edelknecht"
-      ]
     },
     {
       "place": "uissigheim"

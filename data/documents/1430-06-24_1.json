@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1430-06-24",
   "label": "Uissigheim",
   "entries": [
@@ -39,5 +38,6 @@
       ],
       "type": "title"
     }
-  ]
+  ],
+  "need_fact_review": false
 }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1339-08-28",
   "place": "Aschaffenburg",
   "label": "Uissigheim",
@@ -27,6 +26,7 @@
       "content": "was appointed a counselor for Archbishop Heinrich of Mainz to prevent disputes under the alliance with the Palatinate."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aschaffenburg"

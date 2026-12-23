@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1562",
   "label": [
     "to review",
@@ -16,6 +15,14 @@
       "english": "Correspondence concerning dealings between the County of Wertheim and the Provostry of Holzkirchen at Remlingen over disputed revenues, hunting and woodcutting in the Holzkirchen district, and noncompliance with the 1561 agreement. The file spans 1562–1577. It includes, chiefly, correspondence from 1562–1564 between officials of the County of Wertheim and Philipp Georg von Schweinberg, Propst zu Holzkirchen; letters from Johann Wolfgang Schott, provost of Holzkirchen, and Hans Weymer, its administrator, to the holders of the County of Wertheim concerning a meeting, outstanding revenues from Dertingen and Heidenfeld, and other complaints (1570, 1576); and a 1577 letter from Graf Ludwig III von Löwenstein-Wertheim asking the provost to come to Wertheim."
     }
   ],
+  "facts": [
+    {
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "was involved in correspondence between Wertheim and Holzkirchen over income, hunting, timber cutting, and disputes about the 1561 agreement."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "dertingen"

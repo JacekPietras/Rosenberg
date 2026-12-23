@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1458-11-14",
   "label": [
     "to review",
@@ -24,15 +23,20 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Philipp von Rosenberg",
+      "type": "generic",
+      "content": "Authenticated, with Georg von Hartheim, an inserted deed dated 14 March 1423 concerning Konz, Reinhard, and Werner von Hartheim."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Georg von Hartheim"
     },
     {
       "person": "Kunz von Hartheim"
-    },
-    {
-      "person": "Philipp von Rosenberg"
     },
     {
       "person": "Reinhard von Hartheim"

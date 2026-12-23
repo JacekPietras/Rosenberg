@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1354-07-13",
   "label": "Uissigheim",
   "research": "The Wertheim archival abstract names Heinrich von Uissigheim as surety for the Wertheim–Rieneck marriage settlement. In 1332-11-24.json Heinrich is a brother of Arnold the younger, in the same Wertheim circle as Wiprecht and Eberhard von Rosenberg. A local historical study describes the Rosenbergs as a branch of the Uissigheim family, but the 1354 abstract does not establish that this surety is the same Heinrich or specify his kinship (https://uissigheim.de/wp-content/uploads/2023/10/ARNOLD-VON-UISSIGHEIM.pdf). No family classification is secure.",
@@ -19,6 +18,14 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Heinrich von Uissigheim",
+      "type": "generic",
+      "content": "stood surety for Eberhard, Count of Wertheim, and Katherin’s promise of a morning gift and annual payments to Grete, daughter of Gerhard, Count of Rieneck."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Arnold von Talheim"
@@ -40,9 +47,6 @@
     },
     {
       "place": "hartheim"
-    },
-    {
-      "person": "Heinrich von Uissigheim"
     },
     {
       "person": "Herman Seman"

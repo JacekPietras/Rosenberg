@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1415-01-29",
   "label": "Uissigheim",
   "entries": [
@@ -12,14 +11,15 @@
   ],
   "facts": [
     {
-      "person": "schultheiss_zu_nurnberg",
+      "person": "Hans von Rosenberg",
       "personTitle": [
         "Ritter"
       ],
       "type": "generic",
-      "content": "brought a complaint against Balthasar von Maspach, Domherr zu Wirezpurg and Propst des Stifts zu Onelspach, concerning the village and peasants of Lohr and its tithe."
+      "content": "brought a claim against Balthasar von Maspach concerning the village, peasants, and tithe of Lohr; the court held the claim could not harm Balthasar because it had not been served according to custom."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Engelhard von Eberstein",

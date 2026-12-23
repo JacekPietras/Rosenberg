@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1347-06-11",
   "place": "Nidda",
   "label": "Uissigheim",
@@ -18,9 +17,10 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "with the other guardians of Mainz agreed to pay Johann von Hanstein for his service at Burg Salza during the current war."
+      "content": "with the other guardians of Mainz agreed to pay Johann von Hanstein for his service at Burg Salza during the current war and to compensate his expenses and men."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans von Bellersheim"

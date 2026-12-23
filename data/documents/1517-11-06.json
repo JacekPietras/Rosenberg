@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1517-11-06",
   "label": [
     "to review",
@@ -16,6 +15,23 @@
       "english": "Wolff Horn’s oath of reconciliation.\n\nI, Wolff Horn: Ritter Georg von Rosenberg zu Boxberg, my ‘most gracious and dear lord’, had me taken prisoner at Boxberg for an offense of my own making. At that time I had helped rob and dispossess Lorentz Reuschlin, a subject and citizen of Miltenberg belonging to my ‘most gracious lord’, the most reverend, illustrious, and high-born Prince and Lord Albrecht, Archbishop of Mainz and Magdeburg, Elector and Primate, etc., Administrator of Halberstadt, Margrave of Brandenburg, Duke of Stettin, Pomerania, the Kashubians and Wends, Burgrave of Nuremberg and Prince of Rügen. The robbery took place on an open road, without lawful cause and without regard for my honor, contrary to natural law, the proclaimed public peace, the Golden Bulls, and the royal reform.\n\nThe secular councillors of my most gracious lord therefore had good reason to have me punished according to proper law. At the request of Georg von Rosenberg and many other noble lords, my most gracious lord graciously released me from prison on conditions.\n\nBy this letter, on my true faith in place of a personal oath, I promise my most gracious lord and his successors that for all time I will not personally avenge, oppose, or seek retribution against the subjects, allies, lands, or people of the see, clerical or lay, on account of my imprisonment, its circumstances, or anything else that has happened before, is happening now, or may happen in future; nor will I incite others to do so in any way. I also renounce all pleas, remedies, privileges of ecclesiastical or secular courts, pardons, liberties, territorial law, safe conduct, customs, and usages, and anything else that might obstruct or resist my most gracious lord, His Electoral Grace, his sees, successors, subjects, allies, lands, and people under this instrument. I promise to observe all this truly, consistently, firmly, and inviolably.\n\nI have therefore sworn with fingers extended to God and the saints. To attest to this, I asked Ritter Philipp von Berlichingen der Ältere and Hans Melchior von Rosenberg, my ‘dear lords’, to attach their inherited seals to this letter on my behalf, confirming all the foregoing provisions, points, and articles. They agreed, provided this causes no harm to them or their heirs.\n\nGiven Friday after All Saints’ Day, 1517."
     }
   ],
+  "facts": [
+    {
+      "person": "Georg von Rosenberg",
+      "personTitle": [
+        "Ritter",
+        "zu Boxberg"
+      ],
+      "type": "generic",
+      "content": "imprisoned Wolff Horn at Boxberg and later petitioned for his conditional release."
+    },
+    {
+      "person": "Hans Melchior von Rosenberg",
+      "type": "generic",
+      "content": "sealed Wolff Horn’s oath of reconciliation at his request."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"
@@ -28,16 +44,6 @@
       "personTitle": [
         "Erzbischof zu Mainz"
       ]
-    },
-    {
-      "person": "Georg von Rosenberg",
-      "personTitle": [
-        "Ritter",
-        "zu Boxberg"
-      ]
-    },
-    {
-      "person": "Hans Melchior von Rosenberg"
     },
     {
       "place": "nuremberg"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1566",
   "label": "Uissigheim",
   "entries": [
@@ -14,10 +13,10 @@
     {
       "person": "Albrecht von Rosenberg",
       "type": "generic",
-      "content": "was arrested at the Diet of Augsburg for his involvement in the Grumbach disputes and was later released.",
-      "date": "1571"
+      "content": "was arrested at the Diet of Augsburg for his involvement in the Grumbach disputes and was later released; the catalogue gives no release date."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "grumbach"

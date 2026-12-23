@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1529-08-18",
   "label": "Uissigheim",
   "entries": [
@@ -20,6 +19,7 @@
       "content": "served as a mediator in the marriage agreement between Ulrich Ulner von Dieburg and Margarethe von Dalberg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans von Ingelheim"

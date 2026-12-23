@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1568",
   "label": [
     "to review",
@@ -16,12 +15,23 @@
       "english": "Two letters: (1) Friedrich von Rosenberg to Counts Kraft and Albrecht von Hohenlohe, 1568; (2) Moritz, Landgrave of Hesse, to Count Wolfgang von Hohenlohe, 1601. Dates: 1568, 1601. Extent: 2 documents."
     }
   ],
+  "facts": [
+    {
+      "person": "Friedrich von Rosenberg",
+      "type": "generic",
+      "content": "wrote to Counts Kraft and Albrecht of Hohenlohe in 1568."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
+    {
+      "person": "Albrecht of Hohenlohe"
+    },
     {
       "person": "Albrecht von Hohenlohe"
     },
     {
-      "person": "Friedrich von Rosenberg"
+      "person": "Kraft of Hohenlohe"
     },
     {
       "person": "Kraft von Hohenlohe"

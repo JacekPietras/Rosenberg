@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1407-05-19",
   "label": "Uissigheim",
   "transcribed": true,
@@ -37,24 +36,12 @@
   ],
   "facts": [
     {
-      "person": "Hans Hertenberger",
-      "personTitle": [
-        "vicarier in dem stifft zum Nuwenmunster zu Wirtzpurg"
-      ],
-      "type": "generic",
-      "content": "was awarded possession (Nutzgewere) by the Landgericht of the Duchy of Franconia of the goods of Hans Brotselder and Katherin Sinrich at Eysleuen[?]."
-    },
-    {
       "person": "Arnold von Rosenberg",
       "type": "generic",
-      "content": "was named among those appointed as Schirmer and Helfer of Hans Hertenberger for the goods adjudged to him."
-    },
-    {
-      "subject": "all members of the family von Rosenberg",
-      "type": "generic",
-      "content": "were named together with Arnold von Rosenberg as Schirmer and Helfer of Hans Hertenberger for the goods adjudged to him."
+      "content": "Was named as one of the protectors and helpers for Hans Hertenberger regarding the goods awarded to him by the Landgericht."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans Truchsess"

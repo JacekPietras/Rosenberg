@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1453",
   "label": "Uissigheim",
   "entries": [
@@ -14,9 +13,10 @@
     {
       "person": "Ursula von Rosenberg",
       "type": "generic",
-      "content": "was involved in an adultery case with Gebhard Pruben at Boxberg."
+      "content": "was named in an adultery case involving Gebhard Pruben at Boxberg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"

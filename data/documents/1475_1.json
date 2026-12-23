@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1475-1481",
   "label": "Uissigheim",
   "entries": [
@@ -17,9 +16,10 @@
     {
       "person": "Friedrich von Rosenberg",
       "type": "generic",
-      "content": "conducted a feud against Bishop Rudolf of Würzburg with Georg Arnold."
+      "content": "was involved with Georg Arnold von Rosenberg in a feud against Bishop Rudolf of Würzburg"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Rudolf",

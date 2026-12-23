@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1510-1541",
   "label": "Uissigheim",
   "entries": [
@@ -13,18 +12,23 @@
       "english": "Jurisdiction over the cent (court district) on der Hart, half belonging to Röttingen, the other half to Creglingen (margravial). Correspondence between Würzburg and Zaisolph von Rosenberg zu Haltenbergstetten regarding the jurisdictional affiliation of the village of Münster (Württemberg)"
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "personTitle": [
+        "zu Haltenbergstetten"
+      ],
+      "type": "generic",
+      "content": "Corresponded with Würzburg about whether Münster belonged to the Hart cent, divided between Röttingen and Creglingen."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "roettingen"
     },
     {
       "place": "wurzburg"
-    },
-    {
-      "person": "Zaisolph von Rosenberg",
-      "personTitle": [
-        "zu Haltenbergstetten"
-      ]
     }
   ]
 }

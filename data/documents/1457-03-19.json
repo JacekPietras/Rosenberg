@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1457-03-19",
   "label": [
     "to review",
@@ -37,34 +36,22 @@
   ],
   "facts": [
     {
-      "person": "Kraft von Hohenlohe",
-      "personTitle": [
-        "Graf",
-        "zu Ziegenhain"
-      ],
-      "type": "title"
+      "person": "Hans von Rosenberg",
+      "type": "generic",
+      "content": "was owed 30 gulden from his annual rent by Count Kraft von Hohenlohe, due on the preceding St. Martin’s day"
     },
     {
       "person": "Hans von Rosenberg",
       "type": "generic",
-      "content": "acknowledged that Graf Kraft von Hohenlohe had remained owing him part of his Gült on the last-passed St. Martin's day."
+      "content": "received the 30 gulden from Count Kraft von Hohenlohe and released the count and his heirs from the debt"
     },
     {
       "person": "Hans von Rosenberg",
       "type": "generic",
-      "content": "acknowledged that Graf Kraft von Hohenlohe had paid and settled the outstanding Gült with him on the date of the charter."
-    },
-    {
-      "person": "Hans von Rosenberg",
-      "type": "generic",
-      "content": "declared Graf Kraft von Hohenlohe and all his heirs quit, free and released of the paid sum, for himself and all his heirs."
-    },
-    {
-      "person": "Hans von Rosenberg",
-      "type": "generic",
-      "content": "had his own seal pressed onto the charter."
+      "content": "sealed the receipt with his own seal"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "hohenlohe"

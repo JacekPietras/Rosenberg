@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1520-07-27",
   "label": "Uissigheim",
   "entries": [
@@ -23,9 +22,12 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Balthasar von Rosenberg"
+      "person": "Balthasar von Rosenberg",
+      "type": "generic",
+      "content": "served as a sealer of Appollonia von Ramberg’s instrument."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

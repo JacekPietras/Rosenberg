@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1467",
   "label": "Uissigheim",
   "entries": [
@@ -17,7 +16,8 @@
     {
       "person": "Georg von Rosenberg",
       "type": "generic",
-      "content": "was in feud with the city of Windsheim."
+      "content": "was in feud with the city of Windsheim"
     }
-  ]
+  ],
+  "need_fact_review": false
 }

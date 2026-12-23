@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1554",
   "label": "Uissigheim",
   "entries": [
@@ -42,9 +41,12 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "had an insurance certificate listed among the documents in Landgrave Philipp’s papers."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1502-05-19",
   "label": "Uissigheim",
   "entries": [
@@ -18,6 +17,7 @@
       ]
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Erasmus von Wertheim",

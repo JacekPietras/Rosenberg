@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1493-08-18",
   "label": "Uissigheim",
   "entries": [
@@ -24,5 +23,6 @@
       "type": "generic",
       "content": "was appointed with Peter Brechtel to examine the parties and record their rights in a wine tithe dispute between Klingenmünster and Wilhelm and Friedrich vom Stein."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

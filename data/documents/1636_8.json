@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1636-1638",
   "label": "Uissigheim",
   "entries": [
@@ -13,6 +12,14 @@
       "english": "Negotiations concerning the enfeoffment by the margraves of Brandenburg of the Waldmannshofen knightly estate, which had reverted from the von Rosenberg family, to the counts of Hatzfeld.\nContents include property assessments, reports on negotiations, and copies of the contracts drawn up."
     }
   ],
+  "facts": [
+    {
+      "subject": "the Waldmannshofen knightly estate of the von Rosenberg family",
+      "type": "generic",
+      "content": "reverted to the feudal lord and was the subject of negotiations for enfeoffment to the Counts von Hatzfeld."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "brandenburg"

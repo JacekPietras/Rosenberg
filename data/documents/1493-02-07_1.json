@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1493-02-07",
   "label": "Uissigheim",
   "entries": [
@@ -20,6 +19,7 @@
       "content": "as provost of St. German in Speyer confirmed the endowment of the early Mass at Malsch."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "speyer"

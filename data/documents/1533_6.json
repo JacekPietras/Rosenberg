@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1533",
   "label": "Uissigheim",
   "entries": [
@@ -10,17 +9,22 @@
       "english": "Agreement of the three Würzburg councillors, namely Friedrich von Schwarzenberg der Ältere, Freiherr, Martin von Uissigheim, Domherr zu Würzburg, and Doctor Georg Farner (draft or copy).\n\nTerm: 1533.\n\nExtent: 1 document."
     }
   ],
+  "facts": [
+    {
+      "person": "Martin von Uissigheim",
+      "personTitle": [
+        "Domherr zu Würzburg"
+      ],
+      "type": "generic",
+      "content": "was one of three Würzburg councillors involved in a contract preserved in draft or copy."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Friedrich von Schwarzenberg",
       "personTitle": [
         "der Ältere"
-      ]
-    },
-    {
-      "person": "Martin von Uissigheim",
-      "personTitle": [
-        "Domherr zu Würzburg"
       ]
     },
     {

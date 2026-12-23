@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1503-12-22",
   "label": "Uissigheim",
   "entries": [
@@ -22,6 +21,7 @@
       "content": "was enfeoffed with the Fackenmühle on the Haun by Johann, Abt von Fulda, together with Philipp von Rosenberg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans",

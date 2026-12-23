@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1565",
   "label": "Uissigheim",
   "research": "The Archive NRW catalogue dates the court file to 1821-1842. The date 1565 refers to Konrad von Rosenberg's Waldmannshofen ledger cited in its description.",
@@ -18,6 +17,7 @@
       "content": "was described in an extract from his 1565 ledger included in later proceedings."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "guelchsheim"

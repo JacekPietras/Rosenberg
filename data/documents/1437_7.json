@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1437",
   "label": "Uissigheim",
   "entries": [
@@ -13,12 +12,17 @@
       "english": "Arbitration charter of Fürstbischof Johann [II] von Würzburg and Markgraf Friedrich von Brandenburg between Eberhard von Seinsheim, Deutschordensmeister, Erkinger von Seinsheim zu Kottenheim, Engelhard von Seinsheim zu Wässerndorf, Ludwig von Seinsheim, and Eberhard von Uissigheim on one side, and Hans von Grumbach, canon of Würzburg, and Georg, Erhard, Stefan, Wilhelm, and Friedrich von Grumbach on the other, concerning various disputes. Contents/notes: Note: no original charter; see Gemeinbuch III, fol. 63."
     }
   ],
+  "facts": [
+    {
+      "person": "Eberhard von Uissigheim",
+      "type": "generic",
+      "content": "was a party to the arbitration between the Seinsheim family and Johann von Grumbach and his brothers."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Eberhard von Seinsheim"
-    },
-    {
-      "person": "Eberhard von Uissigheim"
     },
     {
       "person": "Engelhard von Seinsheim"
@@ -52,6 +56,9 @@
     },
     {
       "person": "Ludwig von Seinsheim"
+    },
+    {
+      "place": "seinsheim"
     },
     {
       "person": "Stephan von Grumbach"

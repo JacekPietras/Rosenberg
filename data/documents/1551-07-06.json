@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1551-07-06",
   "label": "Uissigheim",
   "entries": [
@@ -25,7 +24,8 @@
         "zu Rosenberg"
       ],
       "type": "generic",
-      "content": "deposited a sealed chest containing a debt instrument for 30,000 Gulden and two surety letters on the House of Bavaria with the mayor and council of Gmünd for safekeeping."
+      "content": "deposited a sealed chest containing a 30,000-gulden debt instrument and two surety letters on the House of Bavaria with the mayor and council of Gmünd for safekeeping."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

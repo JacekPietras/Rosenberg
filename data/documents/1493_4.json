@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1493",
   "label": "Uissigheim",
   "entries": [
@@ -14,9 +13,10 @@
     {
       "person": "Michael von Rosenberg",
       "type": "generic",
-      "content": "was involved in disputes with Hans von Wagenbach and Hans von Helmstatt over the House of Wagenbach, Hans von Wagenbach’s paternal inheritance, during 1493–1495."
+      "content": "was involved in disputes with Hans von Wagenbach and Hans von Helmstatt over the House of Wagenbach and Hans von Wagenbach’s paternal inheritance during 1493–1495"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans von Helmstatt"

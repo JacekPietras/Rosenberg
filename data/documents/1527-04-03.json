@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1527-04-03",
   "label": "Uissigheim",
   "entries": [
@@ -18,10 +17,21 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Christoph von Rosenberg"
-    },
+      "person": "Christoph von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "hirschlanden"
+      ],
+      "estateType": "kept",
+      "propertyType": "settlement",
+      "tenure": "fief",
+      "description": "Acknowledged one half of the village of Hirschlanden and its appurtenances as a male fief."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "hirschlanden"
     }

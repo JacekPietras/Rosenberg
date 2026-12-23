@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1426-02-27",
   "label": "Uissigheim",
   "transcribed": true,
@@ -31,17 +30,6 @@
   ],
   "facts": [
     {
-      "person": "Wilhelm von Rechberg",
-      "type": "kin",
-      "of": "Walter von Cronberg",
-      "term": "Schwager"
-    },
-    {
-      "person": "Wilhelm von Rechberg",
-      "type": "generic",
-      "content": "declared himself, with his Knechte, an enemy of Archbishop Eberhard of Salzburg, his land and his people, on account of Walter von Cronberg."
-    },
-    {
       "person": "Kunz von Rosenberg",
       "personTitle": [
         "zu Bartenstein"
@@ -56,54 +44,19 @@
         "zu Bartenstein"
       ],
       "type": "generic",
-      "content": "declared himself, with his Knechte, an enemy of Archbishop Eberhard of Salzburg, his land and his people, on account of Walter von Cronberg."
-    },
+      "content": "declared himself and his Knechte enemies of Archbishop Eberhard of Salzburg, his land, and his people because of Walter von Cronberg; Kunz and his companions pledged their honor to uphold this."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Hans von Hirschhorn",
       "personTitle": [
         "der Junge"
-      ],
-      "type": "kin",
-      "of": "Walter von Cronberg",
-      "term": "Schwager"
+      ]
     },
     {
-      "person": "Hans von Hirschhorn",
-      "personTitle": [
-        "der Junge"
-      ],
-      "type": "generic",
-      "content": "declared himself, with his Knechte, an enemy of Archbishop Eberhard of Salzburg, his land and his people, on account of Walter von Cronberg."
-    },
-    {
-      "person": "Karl von Thüngen",
-      "personTitle": [
-        "zu Ruszenberge"
-      ],
-      "type": "kin",
-      "of": "Walter von Cronberg",
-      "term": "Schwager"
-    },
-    {
-      "person": "Karl von Thüngen",
-      "personTitle": [
-        "zu Ruszenberge"
-      ],
-      "type": "generic",
-      "content": "declared himself, with his Knechte, an enemy of Archbishop Eberhard of Salzburg, his land and his people, on account of Walter von Cronberg."
-    },
-    {
-      "person": "Wilhelm von Rechberg",
-      "type": "generic",
-      "content": "sealed the letter to Archbishop Eberhard of Salzburg."
-    },
-    {
-      "person": "Hans von Hirschhorn",
-      "personTitle": [
-        "der Junge"
-      ],
-      "type": "generic",
-      "content": "sealed the letter to Archbishop Eberhard of Salzburg."
+      "person": "Karl von Thüngen"
     }
   ]
 }

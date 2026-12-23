@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1561",
   "label": "Uissigheim",
   "entries": [
@@ -13,10 +12,15 @@
       "english": "Inheritance charters and agreements between Friedrich, Count Palatine of the Rhine, and Albrecht von Rosenberg concerning Boxberg Castle and town."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
-    },
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "was party to inheritance charters and agreements with Count Palatine Friedrich concerning Boxberg Castle and town."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "boxberg-town"
     }

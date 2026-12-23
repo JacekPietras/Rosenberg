@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1362-12-20",
   "label": "Uissigheim",
   "research": "The archival abstract names Cuntz von Uissigheim as recipient, without a Rosenberg name or a stated relationship. 1372-11-11.json names a Kunz son of Eberhard and wife Anne, while 1346-04-25.json names a Kunz brother of Erkinger; the present abstract supplies no identifying relationship to choose between them or establish a Rosenberg kinship. Uissigheim alone is insufficient.",
@@ -19,6 +18,17 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Kunz von Uissigheim",
+      "personTitle": [
+        "Edelknecht"
+      ],
+      "type": "generic",
+      "content": "received from Gotfried von Rieneck, with Count Gerhard’s consent, the properties burdened with the duty to maintain the perpetual light at the parish church in Unterwittighausen."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Gerhard von Rieneck",
@@ -28,12 +38,6 @@
     },
     {
       "person": "Gotfried von Rieneck"
-    },
-    {
-      "person": "Kunz von Uissigheim",
-      "personTitle": [
-        "Edelknecht"
-      ]
     }
   ]
 }

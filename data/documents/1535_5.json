@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1535",
   "label": "Uissigheim",
   "entries": [
@@ -46,16 +45,16 @@
     {
       "person": "Hans Thomas von Rosenberg",
       "type": "generic",
-      "content": "was involved in mediation with Ulm.",
+      "content": "was involved in mediation and negotiations with Ulm.",
       "date": "1535-07"
     },
     {
       "person": "Hans Thomas von Rosenberg",
       "type": "generic",
-      "content": "participated in negotiations with Ulm.",
-      "date": "1535-11"
+      "content": "was involved in negotiations with Ulm from September through November 1535."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "mainz"

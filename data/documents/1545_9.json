@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1545",
   "label": "Uissigheim",
   "entries": [
@@ -17,13 +16,11 @@
         "Vizedom zu Neustadt"
       ],
       "type": "generic",
-      "content": "received Burg Winzingen at Haardt when the elector renewed the fief there previously granted to his father."
+      "content": "received the Haardt Castle after the elector renewed there the fief previously granted to his father, because Wolfsberg Castle had been demolished."
     }
   ],
+  "need_fact_review": false,
   "mention": [
-    {
-      "place": "burg-winzingen"
-    },
     {
       "place": "haardt"
     }

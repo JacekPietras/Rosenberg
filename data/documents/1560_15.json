@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1560",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "The file concerns arson and feuds carried out by Asmus Dilling, the Hohenlohe Schultheiß zu Ebertsbronn, his sons Hans, Jakob, Asmus, and Martin, and their accomplices against Zaisolph von Rosenberg and his subjects. It also contains a document from Würzburg dated 31 May 1561: Friedrich, Bischof zu Würzburg mediates disputes between Graf Ludwig Casimir von Hohenlohe and Zaisolph von Rosenberg over Rosenberg’s arrest of Schultheiß Asmus Dilling at Ebertsbronn. The document is an original on parchment with one seal. The volume comprises folios 1–306 and unnumbered leaves."
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "was in conflict with Asmus Dilling of Ebertsbronn and his sons; in 1561 Bishop Friedrich of Würzburg mediated his dispute with Count Ludwig Casimir of Hohenlohe over Zaisolph’s arrest of Dilling."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Friedrich",
@@ -31,9 +38,6 @@
     },
     {
       "place": "wurzburg"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

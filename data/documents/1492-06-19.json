@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1492-06-19",
   "label": "Uissigheim",
   "entries": [
@@ -29,9 +28,10 @@
         "zu Essingen"
       ],
       "type": "generic",
-      "content": "sealed Anna von Waldenfels’s sale of three morgen of meadow at Gochsen to Eberhard von Gemmingen."
+      "content": "sealed Anna von Waldenfels’s sale of three morgen of meadow at Gochsen to Eberhard von Gemmingen"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Eberhard von Gemmingen"

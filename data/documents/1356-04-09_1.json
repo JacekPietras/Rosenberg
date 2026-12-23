@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1356-04-09",
   "label": "Uissigheim",
   "entries": [
@@ -91,15 +90,7 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "transferred his serfs in Mergentheim to the Teutonic Order."
-    },
-    {
-      "person": "Konrad von Rosenberg",
-      "personTitle": [
-        "Ritter"
-      ],
-      "type": "generic",
-      "content": "transferred his serfs in Mergentheim to the Teutonic Order."
+      "content": "with his brother Konrad, transferred their serfs in Mergentheim to the Teutonic Order out of friendship for their brother-in-law Philipp von Bickenbach."
     },
     {
       "person": "Engelhard von Rosenberg",
@@ -118,6 +109,7 @@
       "content": "sealed the transaction."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Philipp von Bickenbach",

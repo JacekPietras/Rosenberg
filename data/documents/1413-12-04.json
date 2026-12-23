@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1413-12-04",
   "place": "Lodi",
   "label": "Uissigheim",
@@ -11,10 +10,15 @@
       "english": "The Amman office at Schweinfurt is revocably transferred to Arnold von Rosenberg. KU. w. v."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Arnold von Rosenberg"
-    },
+      "person": "Arnold von Rosenberg",
+      "type": "generic",
+      "content": "was provisionally appointed to the office of Amman at Schweinfurt, subject to revocation."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "schweinfurt"
     }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1529",
   "label": "Uissigheim",
   "entries": [
@@ -14,10 +13,11 @@
     {
       "person": "Hans Thomas von Rosenberg",
       "type": "generic",
-      "content": "may have abducted Jakob von Waldburg while Jakob was returning from church to his lodging at Dôle; the source presents this attribution as probable.",
+      "content": "may have abducted Jakob von Waldburg, who was taken to an unknown French castle; the archival description marks his involvement as probable.",
       "date": "1529-06-11"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans Thomas von Rosenberg"

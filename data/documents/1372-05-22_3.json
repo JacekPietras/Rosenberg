@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1372-05-22",
   "place": "Dieburg",
   "label": [
@@ -18,12 +17,22 @@
       "english": "Konrad Rabenolt, Archbishop Johann’s Vogt at Dieburg, has assumed obligations as guarantor.\n\nKonrad Rabenolt, Vogt zu Dieburg, declares that he is guarantor for Kunz Münch and Frau Anna, and Eberhard von Rosenberg and Frau Anna, and their heirs, in place of the late Ritter Dietrich von Hattenheim and on the same terms, for an annuity of 100 gulden redeemable for 1,000 gulden, as stated in the deed they hold from the Archbishop of Mainz.\n\nGiven at Dieburg in 1372 on the Saturday immediately after Pentecost."
     }
   ],
+  "facts": [
+    {
+      "person": "Eberhard von Rosenberg",
+      "type": "spouse",
+      "of": "Anna"
+    },
+    {
+      "person": "Eberhard von Rosenberg",
+      "type": "generic",
+      "content": "was a beneficiary with his wife Anna and their heirs of the 100-gulden rent redeemable for 1,000 gulden for which Konrad Rabenolt stood surety in place of the deceased knight Dietrich von Hattenheim."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Anna von Rosenberg"
-    },
-    {
-      "person": "Eberhard von Rosenberg"
     },
     {
       "person": "Kunz Mönch"

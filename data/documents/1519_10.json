@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1519-1618",
   "label": "Uissigheim",
   "research": "The Würzburg catalogue describes Felicitas Rüdt von Collenberg, a widow born von Rosenberg, as a plaintiff alongside the guardians of her minor children in a dispute over Collenberg fiefs and associated rights (https://www.gda.bayern.de/gvl/document/10bc55b3-34dd-4884-b5bf-7125f5faa6c1). The 1592 marriage agreement names Felicitas née von Rosenberg as Wolf Dietrich Rüdt's widow and identifies their children's guardians (1592-02-08.json). The Waldmannshofen litigation identifies Wolf Dietrich as son-in-law and allodial heir of Konrad the Elder von Rosenberg zu Waldmannshofen (1507_6.json), and a separate Collenberg file names both spouses and Felicitas's request for a widow's seat (1588_1.json). These converging records identify her with the Uissigheim house's Waldmannshofen line. She is directly involved as a claimant on behalf of her household, while the disputed property is Rüdt tenure. The 1519–1618 range applies to the bundle, including antecedent papers.",
@@ -14,6 +13,14 @@
       "english": "Lawsuit of widow Felizitas Rüd von Kollenberg, born von Rosenberg, and the guardians of her minor children, plaintiffs, against Wolf Eberhardt von Ehrenberg and his curtailment of the fiefs, especially disputes concerning Collenberg Castle, the vineyards, fields, the right to the well below Collenberg House, and fishing in the Bachspring. (182 folios.) Contents: Correspondence of Archbishop Wolfgang of Mainz with the parties and with Abbot Johannes zu Amorbach concerning the villages of Fechenbach and Reistenhausen, one-third of which derive as fiefs from the monastery to the Rüdt von Collenberg; letters from the brothers Johann Dietrich and Georg Christoph von Ehrenberg, also on behalf of their absent brother Albrecht, to the archbishop (1601); letters from the brothers Wolf Conrad and Adam Julius Rüd von Kollenberg to the archbishop with numerous enclosures (1549–1585), concerning disputes and settlements between Collenberg and Ehrenberg; Amorbach's fief charter for Wolfgang Dietrich Rüd von Kollenberg concerning the villages of Stürtzenhard, Fechenbach, and Reistenhausen (1586), and correspondence between Archbishop Johann Schweickardt and Adam Julius Rüd von Kollenberg (1617/18). Included: schematic survey (‘inspection’) of the hill and castle of Collenberg, the freehold farm below it belonging to Christoph Rüd von Kollenberg, the Main, and the Fechenbach district (41 × 32.5 cm)."
     }
   ],
+  "facts": [
+    {
+      "person": "Felizitas Rüd von Kollenberg",
+      "type": "generic",
+      "content": "née von Rosenberg, brought a lawsuit with the guardians of her minor children over the curtailment of the fiefs, including disputes concerning Collenberg Castle, vineyards, fields, a well right, and fishing rights."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Adam Julius Rüd von Kollenberg"
@@ -38,6 +45,9 @@
     },
     {
       "place": "kollenberg"
+    },
+    {
+      "place": "rosenberg-town"
     },
     {
       "person": "Wolfgang Dietrich Rüd von Kollenberg"

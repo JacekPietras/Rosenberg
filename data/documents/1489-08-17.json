@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1489-08-17",
   "label": [
     "to review",
@@ -24,6 +23,14 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "Was among the Hofgericht judges who ruled in a dispute between Schöntal Abbey and the city council of Weinsberg over a mill weir and irrigation rights."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "berlichingen"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1388-06-29",
   "label": "Uissigheim",
   "transcribed": true,
@@ -55,6 +54,7 @@
       "of": "Anna von Leiningen"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "hirschlanden"

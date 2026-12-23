@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1404",
   "label": [
     "to review",
@@ -16,15 +15,20 @@
       "english": "Hans von Rosenberg confirms that he has received 45 Rhenish florins from Ulrich Mittelburger, castellan at Wassertrüdingen, acting in the name of Burgrave Friedrich of Nürnberg."
     }
   ],
+  "facts": [
+    {
+      "person": "Hans von Rosenberg",
+      "type": "generic",
+      "content": "Acknowledged receipt of 45 Rhenish gulden from Ulrich Mittelburger, acting for Burgrave Friedrich of Nürnberg."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Friedrich",
       "personTitle": [
         "Burggraf zu Nürnberg"
       ]
-    },
-    {
-      "person": "Hans von Rosenberg"
     }
   ]
 }

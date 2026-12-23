@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1321-12-30",
   "place": "im Lager vor Fürstenberg",
   "label": "Uissigheim",
@@ -28,18 +27,19 @@
       "personTitle": [
         "Ritter"
       ],
-      "type": "generic",
-      "content": "received a pledge from King Ludwig of the imperial people in the courts of Buchen and Osterburken and the village of Sennfeld."
-    },
-    {
-      "person": "Konrad von Rosenberg",
-      "personTitle": [
-        "Ritter"
+      "type": "estate",
+      "placeIds": [
+        "buchen",
+        "osterburken",
+        "sennfeld"
       ],
-      "type": "generic",
-      "content": "received a pledge from King Ludwig of the imperial people in the courts of Buchen and Osterburken and the village of Sennfeld."
+      "estateType": "acquired",
+      "propertyType": "jurisdiction",
+      "tenure": "other",
+      "description": "Together with his brother Konrad von Rosenberg, received as a pledge for 100 pounds of Haller currency the people belonging to King Ludwig and the Empire in the courts of Buchen and Osterburken and the village of Sennfeld, redeemable by the king or his successors."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "buchen"
@@ -52,6 +52,9 @@
     },
     {
       "place": "osterburken"
+    },
+    {
+      "place": "sennfeld"
     }
   ]
 }

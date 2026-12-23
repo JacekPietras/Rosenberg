@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1501-02-03",
   "label": "Uissigheim",
   "entries": [
@@ -37,13 +36,15 @@
   "facts": [
     {
       "person": "Friedrich von Rosenberg",
-      "type": "generic",
-      "content": "pledged his share of the tithe at Schweigern, held as a fief from the Palatinate, to Hans Schwend for 300 gulden and promised to redeem it within eight years or forfeit it to the Count Palatine."
+      "type": "estate",
+      "placeIds": [
+        "schweigern"
+      ],
+      "estateType": "sold",
+      "propertyType": "tithe",
+      "tenure": "fief",
+      "description": "Pledged his fief share of the tithe at Schweigern to Hans Schwend for 300 gulden and promised to redeem it within eight years, or forfeit the share to the Count Palatine."
     }
   ],
-  "mention": [
-    {
-      "place": "schweigern"
-    }
-  ]
+  "need_fact_review": false
 }

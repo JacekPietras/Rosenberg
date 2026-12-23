@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1510-08-19",
   "label": "Uissigheim",
   "entries": [
@@ -10,15 +9,20 @@
       "english": "19 August 1510 (Monday after the Assumption of Our Lady); Georg Truchsess von Baldersheim, bailiff, Zaisolph von Rosenberg, and Melchior Sützel von Mergentheim, all three knights, Leonhard von Rosenberg, Amtmann zu Uffenheim, Philipp von Uissigheim, Vogt zu Wertheim, and Siegmund von Uissigheim, Amtmann zu Nagelsberg, undertake to provide surety by St. Martin’s Day 1511 for a loan of 700 florins with 35 florins interest, which Hans von Rosenberg lent to Arnold von Rosenberg; seal: the issuers, 1st–6th.\n\nDate range: 1510\n\nExtent: original copy; parchment, 6 seals (1st–2nd missing)"
     }
   ],
+  "facts": [
+    {
+      "person": "Hans von Rosenberg",
+      "type": "generic",
+      "content": "Lent 700 gulden to Arnold von Rosenberg; six nobles, including Zeisolf and Linhart von Rosenberg and Philipp and Sigmund von Uissigheim, stood surety for repayment of principal and interest by Martinmas 1511."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Arnold von Rosenberg"
     },
     {
       "person": "Georg Truchsess von Baldersheim"
-    },
-    {
-      "person": "Hans von Rosenberg"
     },
     {
       "person": "Leonhard von Rosenberg",

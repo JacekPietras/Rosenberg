@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1366-05-11",
   "label": "Uissigheim",
   "entries": [
@@ -29,9 +28,17 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Konrad von Uissigheim"
+      "person": "Konrad von Uissigheim",
+      "type": "spouse",
+      "of": "Ottilia"
+    },
+    {
+      "person": "Konrad von Uissigheim",
+      "type": "generic",
+      "content": "reached an agreement with the Carthusian monastery at Grünau, together with his wife Ottilie, concerning the irrigation of meadows at Dietenhan."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

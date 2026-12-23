@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1419-05-31",
   "label": "Uissigheim",
   "entries": [
@@ -18,21 +17,37 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Kunz von Rosenberg",
+      "personTitle": [
+        "zu Röttingen"
+      ],
+      "type": "spouse",
+      "of": "Elisabeth von Sickingen"
+    },
+    {
+      "person": "Kunz von Rosenberg",
+      "personTitle": [
+        "zu Röttingen"
+      ],
+      "type": "estate",
+      "estateType": "sold",
+      "propertyType": "estate",
+      "tenure": "unknown",
+      "description": "Jointly with his wife Else, sold their goods, rents, and tithes in the district of Dienstadt to Conrad Borße, hospital master at Bischofsheim, for 65 gulden.",
+      "placeIds": [
+        "dienstadt"
+      ]
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bischofsheim"
     },
     {
       "place": "dienstadt"
-    },
-    {
-      "person": "Elisabeth von Sickingen"
-    },
-    {
-      "person": "Kunz von Rosenberg",
-      "personTitle": [
-        "zu Röttingen"
-      ]
     }
   ]
 }

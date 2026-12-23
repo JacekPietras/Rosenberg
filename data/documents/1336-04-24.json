@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1336-04-24",
   "label": "Uissigheim",
   "entries": [
@@ -17,16 +16,11 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "with Domdekan Johann of Mainz recruited Tylen genannt Knorre, Tylen von Wachstett, Lamprecht von Westhausen, Konrad von Uder, Apeln von Westhausen, Heinrich von Worbis, and Konrad von Worbis for Archbishop Baldewin and the Mainz foundation against Erfurt."
+      "content": "with the dean of Mainz, recruited seven men for Archbishop Baldewin and the Mainz foundation to serve against Erfurt for half a year."
     }
   ],
+  "need_fact_review": false,
   "mention": [
-    {
-      "person": "Hans",
-      "personTitle": [
-        "Domdekan zu Mainz"
-      ]
-    },
     {
       "place": "mainz"
     }

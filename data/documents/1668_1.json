@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1668",
   "place": "Osterburken",
   "label": "Uissigheim",
@@ -25,6 +24,7 @@
       "date": "1596-03-20"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "mainz"

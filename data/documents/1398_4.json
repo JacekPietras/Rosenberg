@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1398/1400",
   "label": "Uissigheim",
   "entries": [
@@ -10,13 +9,24 @@
       "english": "Arnold von Rosenberg der Junge: half of Boxberg. Fol. 16v."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Arnold von Rosenberg",
       "personTitle": [
-        "der Junge"
-      ]
-    },
+        "der Jüngere"
+      ],
+      "type": "estate",
+      "estateType": "kept",
+      "propertyType": "castle",
+      "tenure": "unknown",
+      "placeIds": [
+        "boxberg"
+      ],
+      "description": "Held half of Boxberg."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "boxberg-town"
     }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1572-1579",
   "label": "Uissigheim",
   "entries": [
@@ -13,15 +12,20 @@
       "english": "Act of the imperial provincial court at Würzburg and subsequently of the chancery court there, concerning boundary and grazing disputes between the community of Aub and Konrad von Rosenberg zu Waldmannshofen in Württemberg."
     }
   ],
-  "mention": [
-    {
-      "place": "aub"
-    },
+  "facts": [
     {
       "person": "Konrad von Rosenberg",
       "personTitle": [
         "zu Waldmannshofen"
-      ]
+      ],
+      "type": "generic",
+      "content": "was involved in boundary and grazing disputes with the community of Aub before the Würzburg imperial provincial and chancery courts."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "aub"
     },
     {
       "place": "wurzburg"

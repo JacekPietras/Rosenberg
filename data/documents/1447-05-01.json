@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1447-05-01",
   "label": "Uissigheim",
   "entries": [
@@ -81,7 +80,7 @@
         "der Ältere"
       ],
       "type": "generic",
-      "content": "exchanged his stable in the rear part of Boxberg Castle by the fountain above the tower for the brothers Ulrich and Jörg von Rosenberg’s stable and bakery in the front part of the castle."
+      "content": "exchanged his stable in the rear part of Boxberg Castle by the fountain above the tower for the stable and bakery in the front part of the castle owned by the brothers Ulrich and Jörg von Rosenberg."
     },
     {
       "person": "Ulrich von Rosenberg",
@@ -91,7 +90,7 @@
     {
       "person": "Ulrich von Rosenberg",
       "type": "generic",
-      "content": "paid an additional amount in connection with the exchange together with his brother Jörg von Rosenberg."
+      "content": "paid, with his brother Jörg von Rosenberg, an additional 80 gulden in the stable exchange with Eberhard von Rosenberg der Ältere."
     },
     {
       "person": "Anselm von Rosenberg",
@@ -99,25 +98,10 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "built a barn on the monastery farm above his castle at Prosselsheim."
-    },
-    {
-      "person": "Anselm von Rosenberg",
-      "personTitle": [
-        "Ritter"
-      ],
-      "type": "generic",
-      "content": "was entitled to use the barn and monastery farm with his wife for their lifetimes in return for rents and dues."
-    },
-    {
-      "person": "Anselm von Rosenberg",
-      "personTitle": [
-        "Ritter"
-      ],
-      "type": "generic",
-      "content": "was to leave the barn and monastery farm to the Astheim Carthusian monastery after his and his wife’s deaths."
+      "content": "built a barn on the Astheim Carthusian monastery’s farm at Prosselsheim; under Bishop Gottfried’s agreement, he and his wife could use the barn and farm for their lifetimes against rents and dues, after which both would pass to the monastery."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"

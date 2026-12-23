@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1333-06-09",
   "label": "Uissigheim",
   "entries": [
@@ -20,6 +19,7 @@
       "content": "sealed the document at Arnold von Thierbach’s request."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Kraft von Hohenlohe"

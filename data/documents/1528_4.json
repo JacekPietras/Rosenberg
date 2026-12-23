@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1528",
   "label": [
     "to review",
@@ -621,6 +620,14 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Barbara von Rosenberg",
+      "type": "generic",
+      "content": "made a claim for compensation for damage against the Teutonic Order offices of Neuhaus and Gelchsheim."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Barbara von Rosenberg",

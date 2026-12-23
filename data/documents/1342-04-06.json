@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1342-04-06",
   "label": "Uissigheim",
   "entries": [
@@ -24,6 +23,27 @@
   ],
   "facts": [
     {
+      "person": "Adelheid von Uissigheim",
+      "type": "estate",
+      "placeIds": [
+        "uissigheim"
+      ],
+      "estateType": "sold",
+      "propertyType": "estate",
+      "tenure": "unknown",
+      "description": "Bequeathed her farm at Uissigheim to the early Mass there in the event of her death."
+    },
+    {
+      "person": "Adelheid von Uissigheim",
+      "type": "generic",
+      "content": "bequeathed half a Morgen of meadow and two Morgen of arable land at Uissigheim to the parish priest for an annual memorial, and named meadows and arable land there for a perpetual light."
+    },
+    {
+      "person": "Adelheid von Uissigheim",
+      "type": "generic",
+      "content": "bequeathed her house at Bischofsheim and meadows at Hochhausen to Hyldegunde von Steinfeld, and one and a half Morgen of arable land for the purchase of altar bread."
+    },
+    {
       "person": "Engelhard von Rosenberg",
       "personTitle": [
         "Ritter"
@@ -32,10 +52,8 @@
       "content": "sealed Alheit von Uissigheim’s testament."
     }
   ],
+  "need_fact_review": false,
   "mention": [
-    {
-      "person": "Adelheid von Uissigheim"
-    },
     {
       "place": "bischofsheim"
     },
@@ -44,6 +62,9 @@
       "personTitle": [
         "Knecht"
       ]
+    },
+    {
+      "place": "hochhausen"
     },
     {
       "place": "uissigheim"

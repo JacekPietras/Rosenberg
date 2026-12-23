@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1572",
   "label": "Uissigheim",
   "entries": [
@@ -13,10 +12,20 @@
       "english": "Petitioners: Friedrich von Dalberg, Christoph von Handschuhsheim, and Philipp Knebel von Katzenelnbogen.\n\nPetition for a grant of high criminal jurisdiction in the village of Gerolsheim.\n\nThe petitioners state that they inherited the village of Gerolsheim in the diocese of Worms from Balthasar von Rosenberg. The village elders told them that an execution site had formerly stood on the road to Lambsheim, recalled by the field name Halsgerichtsacker. The petitioners ask the emperor to grant them the high criminal jurisdiction that had fallen into disuse under the Rosenbergs."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Balthasar von Rosenberg"
+      "person": "Balthasar von Rosenberg",
+      "type": "death",
+      "diedBefore": "1573"
     },
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "had formerly exercised high criminal jurisdiction at Gerolsheim, which the heirs sought imperial privilege to restore."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Christoph von Handschuhsheim"
     },

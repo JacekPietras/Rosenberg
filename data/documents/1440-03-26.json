@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1440-03-26",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,17 @@
       "english": "Receipt by Michael Graf von Wertheim for 3,000 florins received from Friedrich Markgraf zu Brandenburg; the same debt is assigned to Kraft von Hohenlohe, Konrad von Weinsberg, Wiprecht von Helmstatt, and Peter and Kunz von Rosenberg zu Prassoltsheim, who have entered into a bond to Michael Graf von Wertheim.\n\nDate: 26 March 1440.\n\nExtent: 1 letter (page 78)."
     }
   ],
+  "facts": [
+    {
+      "person": "Peter von Rosenberg",
+      "personTitle": [
+        "zu Prosselsheim"
+      ],
+      "type": "generic",
+      "content": "was jointly bound with Kunz von Rosenberg and others to repay Count Michael of Wertheim 3,000 gulden; the count had received the sum from Margrave Friedrich of Brandenburg and transferred the same debt to the named debtors."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Friedrich",
@@ -33,12 +43,6 @@
       "person": "Michael von Wertheim",
       "personTitle": [
         "Graf von Wertheim"
-      ]
-    },
-    {
-      "person": "Peter von Rosenberg",
-      "personTitle": [
-        "zu Prosselsheim"
       ]
     },
     {

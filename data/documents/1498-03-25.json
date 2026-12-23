@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1498-03-25",
   "label": "Uissigheim",
   "entries": [
@@ -17,7 +16,8 @@
     {
       "person": "Georg von Rosenberg",
       "type": "generic",
-      "content": "was urged by Sebastian von Aufseß, Karl von Schaumberg and Conz Groß to send his mounted men to Bishop Heinrich at Bamberg and Forchheim."
+      "content": "received a recommendation from Sebastian von Aufseß, Karl von Schaumberg, and Conz Groß to send his mounted men to Bishop Heinrich at Bamberg and Forchheim"
     }
-  ]
+  ],
+  "need_fact_review": false
 }

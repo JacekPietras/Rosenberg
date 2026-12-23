@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1626-01-05",
   "label": "Uissigheim",
   "entries": [
@@ -13,10 +12,22 @@
       "english": "Counter-reversal for the fief: Albrecht Christoph von Rosenberg’s counter-reversal for Waldmannshofen Castle and village. – Sealer: Albrecht Christoph von Rosenberg.\n\nSealing/authentication: 1 seal in a wooden case without a lid."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
-    },
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "waldmannshofen",
+        "waldmannshofen-castle"
+      ],
+      "estateType": "kept",
+      "propertyType": "estate",
+      "tenure": "fief",
+      "description": "The feudal acknowledgment concerns Waldmannshofen Castle and village."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "waldmannshofen"
     }

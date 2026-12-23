@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1519-08-04",
   "label": "Uissigheim",
   "entries": [
@@ -19,6 +18,14 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Hans von Rosenberg",
+      "type": "generic",
+      "content": "Was appointed one of the guardians of Hans Jörg von Aschhausen and, together with Bernhard von Berlichingen, agreed to pay the Mainz cellarer at Buchen 200 gulden yearly against the principal of the castle debt; the ward was to pay the 950-gulden use charge on reaching majority."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Brandenburg",
@@ -44,9 +51,6 @@
     },
     {
       "person": "Götz von Berlichingen"
-    },
-    {
-      "person": "Hans von Rosenberg"
     },
     {
       "place": "mainz"

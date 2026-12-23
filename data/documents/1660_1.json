@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1660",
   "label": "Uissigheim",
   "entries": [
@@ -17,6 +16,7 @@
       "content": "was reclaimed by the Palatinate, which disputed possession with the Hatzfeldt counts between 1660 and 1679."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aub"

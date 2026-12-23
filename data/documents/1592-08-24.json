@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1592-08-24",
   "label": "Uissigheim",
   "entries": [
@@ -16,10 +15,17 @@
       "personTitle": [
         "zu Rosenberg"
       ],
-      "type": "generic",
-      "content": "sold Bernhard von Sternfels an annual rent from his properties and tithes in Gülchsheim."
+      "type": "estate",
+      "placeIds": [
+        "guelchsheim"
+      ],
+      "estateType": "sold",
+      "propertyType": "rent",
+      "tenure": "unknown",
+      "description": "Sold Bernhard von Sternfels an annual rent of 100 gulden from his properties and tithes in Gülchsheim."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bernhard von Sternenfels"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1531-06-27",
   "label": "Uissigheim",
   "entries": [
@@ -16,5 +15,6 @@
       "type": "generic",
       "content": "was commissioned by Balthasar von Hanau to receive the fiefs."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

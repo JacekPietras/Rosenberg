@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1554",
   "label": "Uissigheim",
   "entries": [
@@ -33,9 +32,12 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Zaisolph von Rosenberg"
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "was involved in a dispute with the community of Sichertshausen over the new-clearing tithe."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

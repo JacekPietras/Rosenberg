@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1423-01-27",
   "label": "Uissigheim",
   "entries": [
@@ -18,6 +17,17 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Kunz von Rosenberg",
+      "personTitle": [
+        "zu Bartenstein"
+      ],
+      "type": "generic",
+      "content": "exchanged the von Rosenberg family’s serfs at Unterwittighausen for Count Johann of Wertheim’s serfs at Röttingen, jointly with Agnes Kreyssin and Hans Truchsess von Baldersheim."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans Truchsess von Baldersheim"
@@ -32,13 +42,10 @@
       "person": "Heinrich von Sickingen"
     },
     {
-      "person": "Kunz von Rosenberg",
-      "personTitle": [
-        "zu Bartenstein"
-      ]
+      "place": "roettingen"
     },
     {
-      "place": "roettingen"
+      "place": "rosenberg-town"
     }
   ]
 }

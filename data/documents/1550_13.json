@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1550",
   "label": "Uissigheim",
   "entries": [
@@ -40,6 +39,14 @@
       "english": "letters from Lorenz von Rosenberg to Bishop Melchior of Würzburg in 1550"
     }
   ],
+  "facts": [
+    {
+      "person": "Lorenz von Rosenberg",
+      "type": "generic",
+      "content": "wrote to Bishop Melchior of Würzburg concerning Joachim von Neudeck’s lawsuit at the Imperial Chamber Court."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Melchior",
@@ -49,9 +56,6 @@
     },
     {
       "person": "Joachim von Niedeck"
-    },
-    {
-      "person": "Lorenz von Rosenberg"
     },
     {
       "person": "Wolfgang Jakob von Schwarzenberg",

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1408-07-04",
   "place": "Heidelberg",
   "label": "Uissigheim",
@@ -11,12 +10,17 @@
       "english": "Enfeoffs Reinhard von Uissigheim with a castle fief at Obernluden, an income of 8 Malter of grain and oats, 7 acres of vineyard, and an orchard located and yielding at Obernluden, which he bought from Hans Sturmfeder and which the aforementioned Hans surrendered by his charter; men or women may hold and inherit it."
     }
   ],
+  "facts": [
+    {
+      "person": "Reinhard von Uissigheim",
+      "type": "generic",
+      "content": "was enfeoffed with a castle fief at Obernluden consisting of an eight-Malter grain and oat rent, seven Morgen of vineyard, and an orchard, which he had bought from Hans Sturmfeder and which Hans surrendered by charter."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "heidelberg"
-    },
-    {
-      "person": "Reinhard von Uissigheim"
     }
   ]
 }

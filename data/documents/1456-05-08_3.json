@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1456-05-08/1479-06-02",
   "label": "Uissigheim",
   "entries": [
@@ -40,6 +39,7 @@
       "date": "1479-06-02"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans von Absberg"

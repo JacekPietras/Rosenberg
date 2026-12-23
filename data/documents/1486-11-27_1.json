@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1486-11-27",
   "label": "Uissigheim",
   "entries": [
@@ -12,30 +11,27 @@
   ],
   "facts": [
     {
-      "person": "Georg von Rosenberg",
+      "subject": "the von Rosenberg family",
       "type": "generic",
-      "content": "was declared subject to the penalty of the Golden Bull by Emperor Friedrich after announcing a feud and attacking Bishop Rudolf of Würzburg."
-    },
-    {
-      "person": "Arnold von Rosenberg",
-      "type": "generic",
-      "content": "was declared subject to the penalty of the Golden Bull by Emperor Friedrich after announcing a feud and attacking Bishop Rudolf of Würzburg."
-    },
-    {
-      "person": "Friedrich von Rosenberg",
-      "type": "generic",
-      "content": "was declared subject to the penalty of the Golden Bull by Emperor Friedrich after announcing a feud and attacking Bishop Rudolf of Würzburg."
+      "content": "was placed under the Golden Bull’s penalty after Georg, Arnold and Friedrich announced a feud and attacked Bishop Rudolf of Würzburg; the source also records the related ban in December 1486 and a copy of the imperial judgment in December 1487."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Anselm von Rosenberg"
+    },
+    {
+      "person": "Arnold von Rosenberg"
     },
     {
       "person": "Bischof Rudolf",
       "personTitle": [
         "Bischof zu Würzburg"
       ]
+    },
+    {
+      "person": "Friedrich von Rosenberg"
     },
     {
       "person": "König Friedrich",

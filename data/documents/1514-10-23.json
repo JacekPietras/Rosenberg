@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1514-10-23",
   "label": "Uissigheim",
   "entries": [
@@ -77,53 +76,33 @@
     {
       "person": "Arnold von Rosenberg",
       "type": "death",
-      "diedBefore": "1514-10-24"
-    },
-    {
-      "person": "Ludwig von der Pfalz",
-      "personTitle": [
-        "Kurfürst"
-      ],
-      "type": "title"
+      "diedBefore": "1514-10-23"
     },
     {
       "person": "Friedrich von Rosenberg",
       "type": "generic",
-      "content": "was identified as a cousin of the sons of the late Arnold von Rosenberg."
-    },
-    {
-      "person": "Georg von Rosenberg",
-      "type": "generic",
-      "content": "was identified as a cousin of the sons of the late Arnold von Rosenberg."
-    },
-    {
-      "person": "Hans von Rosenberg",
-      "type": "generic",
-      "content": "was identified as a cousin of the sons of the late Arnold von Rosenberg."
-    },
-    {
-      "person": "Siegmund von Thüngen",
-      "personTitle": [
-        "Ritter"
-      ],
-      "type": "generic",
-      "content": "served as an appointed arbitrator for Elector Ludwig von der Pfalz in the dispute between Arnold von Rosenberg’s sons and their cousins Friedrich, Jörg, and Hans over their shares in the Boxberg bastion and town."
-    },
-    {
-      "person": "Georg Truchsess von Baldersheim Aub",
-      "personTitle": [
-        "Ritter"
-      ],
-      "type": "generic",
-      "content": "served as an appointed arbitrator for Elector Ludwig von der Pfalz in the dispute between Arnold von Rosenberg’s sons and their cousins Friedrich, Jörg, and Hans over their shares in the Boxberg bastion and town."
+      "content": "was party with his cousins Jörg and Hans to an arbitration over shares of the Boxberg bastion and town disputed with the sons of the late Arnold von Rosenberg"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"
     },
     {
       "person": "Georg Truchsess von Baldersheim"
+    },
+    {
+      "person": "Georg von Rosenberg"
+    },
+    {
+      "person": "Hans von Rosenberg"
+    },
+    {
+      "person": "Siegmund von Thüngen",
+      "personTitle": [
+        "Ritter"
+      ]
     }
   ]
 }

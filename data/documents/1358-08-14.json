@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1358-08-14",
   "label": "Uissigheim",
   "entries": [
@@ -10,13 +9,24 @@
       "english": "Gerlach, Erzbischof, attests his consent to the endowment that Engelhard von Rosenberg, Ritter, his dear faithful servant, has settled on his wife over his half of the court at Walldürn and its appurtenances, which are held as a fief from the archbishopric."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Engelhard von Rosenberg",
       "personTitle": [
         "Ritter"
-      ]
-    },
+      ],
+      "type": "estate",
+      "placeIds": [
+        "wallduern"
+      ],
+      "estateType": "sold",
+      "propertyType": "estate",
+      "tenure": "fief",
+      "description": "Assigned his wife a dower on his half of the archiepiscopal fief farm at Walldürn with its appurtenances."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "wallduern"
     }

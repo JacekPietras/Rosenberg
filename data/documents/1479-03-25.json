@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1479-03-25",
   "label": "Uissigheim",
   "entries": [
@@ -35,6 +34,7 @@
       "content": "was among the adherents involved in the dispute between Michael von Rosenberg and Kilian von Berlichingen."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Anna Rüd von Bödigheim"

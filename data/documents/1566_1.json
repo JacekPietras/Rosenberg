@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1566",
   "label": "Uissigheim",
   "entries": [
@@ -17,9 +16,10 @@
         "zu Gnötzheim"
       ],
       "type": "generic",
-      "content": "was in dispute with Wolf Bartholomäus Wolfskeel von Reichenberg, mainly over sheep grazing at Obermelsendorf."
+      "content": "was in dispute with Wolf Bartholomäus Wolfskeel of Reichenberg, mainly over sheep grazing at Obermelsendorf."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Wolfgang Bartholomäus Wolffskeel"

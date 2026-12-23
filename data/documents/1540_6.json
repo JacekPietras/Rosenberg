@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1540",
   "label": [
     "to review",
@@ -19,12 +18,15 @@
       "english": "Wolfgang von Rosenberg, Komtur zu Virnsberg, reports that a stag has been injured by several hounds and asks to be informed how he should deal with it."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Wolfgang von Rosenberg",
       "personTitle": [
         "Komtur zu Virnsberg"
-      ]
+      ],
+      "type": "generic",
+      "content": "reported that several Rüden had injured a stag and asked how he should proceed."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

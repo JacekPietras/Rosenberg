@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1491-05-18",
   "label": "Uissigheim",
   "entries": [
@@ -18,14 +17,25 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Erasmus von Rosenberg"
-    },
+      "person": "Erasmus von Rosenberg",
+      "type": "generic",
+      "content": "acted as fief holder for Lorenz, the son of his deceased brother, and acknowledged the male fief described in the referenced no. 2 to Count Johann zu Wertheim"
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Hans von Wertheim",
       "personTitle": [
         "Graf von Wertheim"
+      ]
+    },
+    {
+      "person": "Hans zu Wertheim",
+      "personTitle": [
+        "Graf zu Wertheim"
       ]
     },
     {

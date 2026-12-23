@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1377-06-04",
   "label": "Uissigheim",
   "entries": [
@@ -21,30 +20,27 @@
       "person": "Konrad von Rosenberg",
       "type": "generic",
       "content": "witnessed Margarethe von Erbach’s transfer of debt letters concerning Neckarau, Reinhausen, Videnheim, the mill, and the toll to the Count Palatine."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "person": "Eberhard von Neipperg"
+    },
+    {
+      "person": "Engelhard von Hirschhorn"
+    },
+    {
+      "person": "Hans von Hirschhorn"
     },
     {
       "person": "Konrad von Erbach",
       "personTitle": [
         "der Ältere"
-      ],
-      "type": "generic",
-      "content": "witnessed Margarethe von Erbach’s transfer of debt letters to the Count Palatine."
+      ]
     },
     {
-      "person": "Hans von Hirschhorn",
-      "type": "generic",
-      "content": "witnessed Margarethe von Erbach’s transfer of debt letters to the Count Palatine."
-    },
-    {
-      "person": "Eberhard von Neipperg",
-      "type": "generic",
-      "content": "witnessed Margarethe von Erbach’s transfer of debt letters to the Count Palatine."
-    },
-    {
-      "person": "Engelhard von Hirschhorn",
-      "personDeceased": true,
-      "type": "spouse",
-      "of": "Margaretha von Erbach"
+      "person": "Margaretha von Erbach"
     }
   ]
 }

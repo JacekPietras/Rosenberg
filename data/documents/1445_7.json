@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1445",
   "label": [
     "to review",
@@ -16,9 +15,20 @@
       "english": "Various receipts for rents and interest issued by Count Georg von Wertheim or Count Michael von Wertheim, including for Arnold von Miltenberg (1445), Philipp von Sickingen (1522), Rüd von Büdigheim (1522), Barbara Stecklin (1522), Hans von Rosenberg (1522), and Adam Hund von Wenkheim (1522).\n\nTerm: 1445–1523"
     }
   ],
+  "facts": [
+    {
+      "person": "Hans von Rosenberg",
+      "type": "generic",
+      "content": "was listed among recipients of receipts for rents and interest issued by Counts Georg and Michael of Wertheim, in a collection covering 1445–1523."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Adam Hund von Wenkheim"
+    },
+    {
+      "person": "Georg of Wertheim"
     },
     {
       "person": "Georg von Wertheim",
@@ -27,7 +37,7 @@
       ]
     },
     {
-      "person": "Hans von Rosenberg"
+      "person": "Michael of Wertheim"
     },
     {
       "person": "Michael von Wertheim",

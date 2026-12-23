@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1501",
   "label": [
     "to review",
@@ -16,6 +15,14 @@
       "english": "Feud between Graf Erasmus von Wertheim and Georg von Rosenberg, and correspondence concerning it between Asmus and his relatives, Grafen Ludwig and Michael II von Wertheim, as well as the Teutonic Order’s master at Mergentheim.\n\nDate range: 1501–1504.\n\nContents: a letter from Johann Engelhardt of the Würzburg regional court concerning the Rosenberg complaint against Asmus (1501)"
     }
   ],
+  "facts": [
+    {
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "Was involved in a feud with Count Asmus of Wertheim; related correspondence includes his letter to Archbishop Berthold of Mainz and a Würzburg court letter concerning Rosenberg’s complaint against Asmus."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Erasmus von Wertheim",
@@ -24,7 +31,10 @@
       ]
     },
     {
-      "person": "Georg von Rosenberg"
+      "person": "Erzbischof Berthold",
+      "personTitle": [
+        "Erzbischof zu Mainz"
+      ]
     },
     {
       "person": "Michael von Wertheim"

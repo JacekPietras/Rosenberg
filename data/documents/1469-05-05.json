@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1469-05-05",
   "label": [
     "to review",
@@ -24,10 +23,15 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Georg von Rosenberg"
-    },
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "Was the candidate for the Teutonic Order for whom Endreis Plume and Hans von Helmstatt stood surety."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Hans von Helmstatt"
     }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1392-09-13",
   "place": "Heidelberg",
   "label": [
@@ -15,6 +14,25 @@
       "english": "He owes Konrad von Rosenberg, Vizedom zu Heidelberg, and his wife Margaretha von Hirschhorn 810 gulden from Ruprecht I; in return, the latter redeemed Minneberg from Kunz Mönch von Rosenberg, Vogt zu Steinsberg; 1,000 gulden which the Pfalzgraf had assigned to von Rosenberg's daughter; and 1,000 gulden for himself—2,810 gulden in all. Minneberg remains pledged to him as security. Karlsruhe copybook 466, fol. 86v. Counterpart dated 17 September. Original in the General State Archive, Karlsruhe."
     }
   ],
+  "facts": [
+    {
+      "person": "vitztum_zu_Heidelberg",
+      "personTitle": [
+        "Vizedom zu Heidelberg"
+      ],
+      "type": "spouse",
+      "of": "Margaretha von Hirschhorn"
+    },
+    {
+      "person": "vitztum_zu_Heidelberg",
+      "personTitle": [
+        "Vizedom zu Heidelberg"
+      ],
+      "type": "generic",
+      "content": "was owed 2,810 gulden by Ruprecht I; the debt included 810 gulden owed to him and his wife, 1,000 gulden secured on his daughter, and 1,000 gulden owed to him personally, with Minneberg remaining as a pledge."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "heidelberg"
@@ -26,19 +44,10 @@
       ]
     },
     {
-      "person": "Margaretha von Hirschhorn"
-    },
-    {
       "place": "minneburg"
     },
     {
       "place": "rosenberg-town"
-    },
-    {
-      "person": "vitztum_zu_Heidelberg",
-      "personTitle": [
-        "Vizedom zu Heidelberg"
-      ]
     }
   ]
 }

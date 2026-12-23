@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1469",
   "label": "Uissigheim",
   "entries": [
@@ -17,7 +16,8 @@
     {
       "person": "Arnold von Rosenberg",
       "type": "generic",
-      "content": "was involved in disputes with the city of Windsheim."
+      "content": "was involved in disputes with the city of Windsheim"
     }
-  ]
+  ],
+  "need_fact_review": false
 }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1477-08-31",
   "label": "Uissigheim",
   "entries": [
@@ -20,14 +19,12 @@
   ],
   "facts": [
     {
-      "person": "Wilhelm von Dottenheim",
-      "personTitle": [
-        "Ritter"
-      ],
+      "subject": "the von Rosenberg family",
       "type": "generic",
-      "content": "renounced claims after his share of Schloss Schüpf, captured and destroyed in the feud against Georg, Arnold and Michael von Rosenberg, was restored by the princes of Mainz, the Palatinate and Würzburg."
+      "content": "was involved in the feud in which Schloss Schüpf was captured and destroyed; the source names Georg, Arnold and Michael von Rosenberg on the opposing side."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Arnold von Rosenberg"
@@ -54,16 +51,16 @@
       "person": "Georg von Rosenberg"
     },
     {
-      "place": "mainz"
-    },
-    {
       "person": "Michael von Rosenberg"
     },
     {
       "place": "oberschuepf-castle"
     },
     {
-      "place": "wurzburg"
+      "person": "Wilhelm von Dottenheim",
+      "personTitle": [
+        "Ritter"
+      ]
     }
   ]
 }

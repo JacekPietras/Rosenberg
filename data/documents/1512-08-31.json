@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1512-08-31",
   "label": "Uissigheim",
   "entries": [
@@ -29,7 +28,7 @@
         "Amtmann zu Offenhain"
       ],
       "type": "generic",
-      "content": "was named among those suspected of participating in the assault and capture of merchants traveling under Bamberg’s safe conduct near Forchheim."
+      "content": "was named among those suspected of participating in the assault and capture of merchants traveling under Bamberg safe conduct near Forchheim"
     },
     {
       "person": "Zaisolph von Rosenberg",
@@ -37,9 +36,10 @@
         "der Junge"
       ],
       "type": "generic",
-      "content": "was named among those suspected of participating in the assault and capture of merchants traveling under Bamberg’s safe conduct near Forchheim."
+      "content": "was named among those suspected of participating in the assault and capture of merchants traveling under Bamberg safe conduct near Forchheim"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Eberhard Geyer"

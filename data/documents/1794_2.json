@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1794",
   "label": "Uissigheim",
   "entries": [
@@ -16,8 +15,15 @@
       "personTitle": [
         "zu Boxberg"
       ],
-      "type": "generic",
-      "content": "bought the castle and village of Haltenbergstetten from Conrad von Limpurg in 1415 subject to a perpetual repurchase right.",
+      "type": "estate",
+      "placeIds": [
+        "niederstetten",
+        "niederstetten-schloss"
+      ],
+      "estateType": "acquired",
+      "propertyType": "estate",
+      "tenure": "unknown",
+      "description": "Purchased the castle and village of Haltenbergstetten from Schenk Conrad von Limpurg subject to a perpetual right of repurchase.",
       "date": "1415"
     },
     {
@@ -26,15 +32,13 @@
       "content": "was not redeemed after the Hatzfeld male line became extinct in 1655; a planned repurchase in 1794–1795 was not carried out."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "hohenlohe"
     },
     {
       "person": "Konrad Schenk von Limpurg"
-    },
-    {
-      "person": "Konrad von Limpurg"
     },
     {
       "place": "mainz"

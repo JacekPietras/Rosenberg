@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1630",
   "label": "Uissigheim",
   "entries": [
@@ -10,10 +9,20 @@
       "english": "Guardianship by Albrecht Christoph von Rosenberg, Gotfried von Seckendorf zu Untern- and Obernzenn, and Eberhard von Eltershofen zu Ippesheim over the children Georg Albrecht, Philipp Ludwig, and Anna Margareta of the late Hans Georg von Seckendorf zu Sugenheim (vol. 2).\n\nTerm: 1599–1617, 1630.\n\nContents: (3) mediation by Albrecht Christoph von Rosenberg in disputes between Georg Albrecht and Philipp Ludwig von Seckendorf, 1630.\n\nExtent: 1 volume."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "served as a guardian for the children of the late Hans Georg von Seckendorf."
     },
+    {
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "mediated disputes between Georg Albrecht and Philipp Ludwig von Seckendorf."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Georg Albrecht von Seckendorf"
     },

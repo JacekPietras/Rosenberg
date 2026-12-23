@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1492",
   "label": "Uissigheim",
   "entries": [
@@ -17,7 +16,8 @@
         "Bischof"
       ],
       "type": "generic",
-      "content": "was the bishop under whom servant appointments were made during 1492–1513, including a forest ordinance for Lusshardt in 1493."
+      "content": "was bishop under whom servant appointments were recorded during 1492–1513, including a forest ordinance for the Lusshardt in 1493"
     }
-  ]
+  ],
+  "need_fact_review": false
 }

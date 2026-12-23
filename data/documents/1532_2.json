@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1532",
   "label": "Uissigheim",
   "entries": [
@@ -20,6 +19,7 @@
       "content": "attended a meeting at which the Zwinglian sect in Frankfurt and its reception in Hessen were discussed."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "holtzhusen"

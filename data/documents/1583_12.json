@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1583",
   "label": [
     "to review",
@@ -19,6 +18,14 @@
       "english": "a parish fief at Sechselbach whose entry fee the Lords von Rosenberg disputed in 1583 (fol. 257)"
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "disputed the entry fee on a fief farm at Sechselbach."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

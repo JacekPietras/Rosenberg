@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1503-01-25",
   "label": "Uissigheim",
   "entries": [
@@ -31,6 +30,16 @@
       ],
       "type": "generic",
       "content": "certified the settlement of the tithe dispute between the parish priests in Eichstätt and Peter Sletlein."
+    },
+    {
+      "person": "Hieronymus von Rosenberg",
+      "personTitle": [
+        "Hofmeister des Fürstbischofs",
+        "Ritter"
+      ],
+      "type": "generic",
+      "content": "served among the arbitrators who settled the tithe dispute between the parish priests in Eichstätt and Peter Sletlein."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

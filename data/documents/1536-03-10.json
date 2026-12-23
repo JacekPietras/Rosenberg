@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1536-03-10",
   "label": "Uissigheim",
   "entries": [
@@ -35,9 +34,12 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Hans von Rosenberg"
+      "person": "Hans von Rosenberg",
+      "type": "generic",
+      "content": "issued Count Michael the Younger’s guardians a feudal acknowledgment concerning the man fiefs listed in the preceding record."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

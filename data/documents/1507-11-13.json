@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1507-11-13",
   "label": "Uissigheim",
   "entries": [
@@ -10,21 +9,40 @@
       "english": "13 November 1507 (Saturday after St Martin). Lorenz von Würzburg, Bischof enfeoffs Leonhard von Rosenberg with the villages of Neubronn and Oberndorf, which he received in the division with his brother Hieronymus von Rosenberg after the death of Erasmus von Rosenberg; with the benefice in the chapel in Waldmannshofen Castle; with two farmsteads at Gülchsheim (holders: Matthes Hertlein and Lorenz Eckh); with an annual rent of 1 gulden and one Shrovetide hen from an estate at Niedersteinach beneath Brauneck (holder: Contz Köler); with 4 Malter of grain, 4 Malter of oats, and 4 summer hens from the farm at Geyselnheim (holder: Cuntz Heppel); and with tithes at Gülchsheim, Sindolsheim, and Bofsheim. Seal: the issuer.\n\nTerm: 13 November 1507.\n\nExtent: Fair copy; parchment, one seal (damaged)."
     }
   ],
+  "facts": [
+    {
+      "person": "Erasmus von Rosenberg",
+      "personDeceased": true,
+      "type": "parent",
+      "of": "Leonhard von Rosenberg"
+    },
+    {
+      "person": "Leonhard von Rosenberg",
+      "type": "sibling",
+      "of": "Hieronymus von Rosenberg"
+    },
+    {
+      "person": "Leonhard von Rosenberg",
+      "type": "estate",
+      "estateType": "acquired",
+      "propertyType": "estate",
+      "tenure": "fief",
+      "description": "Received from Bishop Lorenz of Würzburg the fiefs acquired in his partition with his brother Hieronymus after their father Asmus’s death, including Neubronn and Oberndorf, the chapel benefice at Waldmannshofen, farms at Gülchsheim, rents, and tithes.",
+      "placeIds": [
+        "waldmannshofen",
+        "guelchsheim",
+        "sindolsheim",
+        "boffsheim"
+      ]
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boffsheim"
     },
     {
-      "person": "Erasmus von Rosenberg"
-    },
-    {
       "place": "guelchsheim"
-    },
-    {
-      "person": "Hieronymus von Rosenberg"
-    },
-    {
-      "person": "Leonhard von Rosenberg"
     },
     {
       "person": "Lorenz von Würzburg",

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1551",
   "label": "Uissigheim",
   "entries": [
@@ -13,6 +12,20 @@
       "english": "(Co-)plaintiff / applicant / intervenor: Christoph Grösser, Doktor der Rechte and brandenburgischer Hofrat zu Ansbach\n(Co-)defendant / intervenor: governor, regents, and councillors of Georg Friedrich von Brandenburg-Ansbach, Markgraf at Ansbach\nPlaintiff’s procurator(s): Dr. Michael von Kaden (1551)\nSubject of dispute (contemporary): mandatum executoriale\nSubject of dispute (modern): execution of a judgment;\nThe plaintiff’s father Georg Grösser brought an action in 1538 before the imperial territorial court of the Burgraviate of Nuremberg for debts against Konrad von Rosenberg’s estate. He could not obtain enforcement of the judgment in his favor against Lorenz and Zaisolph von Rosenberg as heirs, either from Georg von Brandenburg-Ansbach and Brandenburg-Kulmbach, Markgraf or, after his death, from the defendant government. Christoph Grösser obtained an execution mandate from the Imperial Chamber Court.\nInstances: 1. Imperial Chamber Court (1551)\n\nContents/inserted notes: register, beginning of proceedings: 1551\nPrevious instances:\nNuremberg, Burgraviate. Territorial court under Brandenburg control (seat: Ansbach; formerly also Cadolzburg, Fürth, and Neustadt an der Aisch)"
     }
   ],
+  "facts": [
+    {
+      "subject": "the estate of Konrad von Rosenberg",
+      "type": "generic",
+      "content": "was the subject of a debt claim by Georg Grösser.",
+      "date": "1538"
+    },
+    {
+      "subject": "Lorenz and Zaisolph von Rosenberg as heirs of Konrad von Rosenberg",
+      "type": "generic",
+      "content": "were subject to a judgment for Georg Grösser’s claim, but he could not obtain its enforcement from the Brandenburg authorities."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "brandenburg"

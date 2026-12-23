@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1631",
   "label": "Uissigheim",
   "research": "The Würzburg archive describes an attempt to install a Catholic priest at Uiffingen, where the lords von Rosenberg exercised Vogtei. Helmut Neumaier’s study directly describes the Franconian Albrecht von Rosenberg’s arrangement over the Uiffingen parish and its later religious history (https://regionalia.blb-karlsruhe.de/files/21097/BLB_Neumaier_Kirchenherrschaft_Rosenberg.pdf). This specific church right and Rosenberg lordship support the Uissigheim Rosenberg family.",
@@ -14,6 +13,14 @@
       "english": "The Bishopric of Würzburg’s plan to appoint a Catholic parish priest in Uiffingen, a place where the Lords von Rosenberg hold the Vogtei"
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg lordship",
+      "type": "generic",
+      "content": "was the subject of Würzburg’s plan to appoint a Catholic priest at Uiffingen, where the lords held the Vogtei."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

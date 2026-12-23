@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1465",
   "label": "Uissigheim",
   "entries": [
@@ -20,6 +19,7 @@
       "content": "was involved in negotiations between the Counts of Wertheim and the Bishops of Mainz and Würzburg concerning an exchange of captives."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans von Wertheim",

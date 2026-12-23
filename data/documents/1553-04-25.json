@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1553-04-25",
   "label": "Uissigheim",
   "entries": [
@@ -30,9 +29,12 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Philipp Jakob von Rosenberg"
+      "person": "Philipp Jakob von Rosenberg",
+      "type": "generic",
+      "content": "issued a feudal acknowledgment to Count Michael concerning the Mannlehen identified in the cited item 2."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

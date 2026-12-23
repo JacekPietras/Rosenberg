@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1619",
   "label": "Uissigheim",
   "entries": [
@@ -10,10 +9,15 @@
       "english": "Bishop of Würzburg’s summons to Albrecht Christoph von Rosenberg to attend a conference, with a draft of the reply.\n\nDate range: 1619\n\nExtent: 2 documents"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
-    },
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "was summoned by the Bishop of Würzburg to a conference; a draft of his reply was included."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "wurzburg"
     }

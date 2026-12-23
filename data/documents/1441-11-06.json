@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1441-11-06",
   "label": [
     "to review",
@@ -22,12 +21,17 @@
       "english": "Deed of Konrad von Rosenberg stating that he has been commissioned to convey the judgments of the Archbishop of Mainz in the Weinsberg–Hartheim feud.\n\nDate: 6 November 1441.\n\nExtent: 1 copy."
     }
   ],
+  "facts": [
+    {
+      "person": "Konrad von Rosenberg",
+      "type": "generic",
+      "content": "Was commissioned to communicate Archbishop of Mainz’s judgments in the Weinsberg–Hartheim feud."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "hartheim"
-    },
-    {
-      "person": "Konrad von Rosenberg"
     },
     {
       "place": "mainz"

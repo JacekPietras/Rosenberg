@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1565",
   "label": "Uissigheim",
   "entries": [
@@ -10,13 +9,26 @@
       "english": "Correspondence between Abbot Sebastian von Schöntal and Albrecht von Rosenberg zu Schüpf concerning the exchange of a Schöntal meadow between Unterschüpf and Sachsenflur for a meadow between Königshofen and Sachsenflur.\n\nDuration: 1565\n\nExtent: 2 documents"
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Albrecht von Rosenberg",
       "personTitle": [
         "zu Schüpf"
-      ]
-    },
+      ],
+      "type": "estate",
+      "placeIds": [
+        "unterschuepf",
+        "sachsenflur",
+        "koenigshofen"
+      ],
+      "estateType": "acquired",
+      "propertyType": "land",
+      "tenure": "unknown",
+      "description": "Exchanged a meadow between Unterschüpf and Sachsenflur for a meadow between Königshofen and Sachsenflur with Schönthal Abbey."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "koenigshofen"
     },

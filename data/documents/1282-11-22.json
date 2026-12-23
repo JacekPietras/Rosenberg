@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1282-11-22",
   "label": "Uissigheim",
   "entries": [
@@ -13,12 +12,17 @@
       "english": "Issuer: Werner, Schultheiß zu Oppenheim. Recipient: Archbishop Werner of Mainz. Regest: Werner, Schultheiß zu Oppenheim, records the following decision as a judge appointed for the case. The disputes between Archbishop Werner of Mainz on one side and Heinrich von Hanstein and Tilo, son of the late Vizedom zu Rusteberg Heidenreich, on the other could not, through the latter's fault, be heard in the presence of Heinrich and Tilo's peers and the archbishop's subjects and officials, as King Rudolf of Habsburg had ordered. The archbishop's nobles, vassals, officials, ministerials, and castlemen therefore absolve him of all complaints and claims in the dispute. The archbishop, for his part, has rightly brought all claims he can prove concerning damage caused by fire, robbery, and the like in the vicedomate of Rusteberg. He is to substantiate his claims with three compurgators in each case: for fiefs, from among his vassals; for castle fiefs, from among his castlemen; and for other damages, with any witnesses. Witnesses: Counts Heinrich von Weilnau and Rudolf von Wertheim; Gottfried von Brauneck; Wernher von Falkenstein; Berthold von Lißberg; Ulrich von Hanau; Ekehard von Bleichenbach; Eberhard and Eberhard von Uissigheim; Philipp Marschall von Frauenstein; Burggraf Friedrich von Lahnstein; Konrad von Büches; Werner Schelm and his son Hermann; Gernand and Konrad von Merlau; Heinrich, Schultheiß von Frankfurt; Heinrich von Heusenstamm; Gerlach von Rohrbach; Ernst von Reistenhausen; Siegfried von Heusenstamm; Konrad von Kriftel; Rudolf Groschlag (“Grasloc”); Konrad von Delkenheim; Friedrich Dugel; Konrad Kolbendensel; Vizedom Friedrich of Aschaffenburg and his brother Poppo; Emicho Strebekotz; Johann von Ossenheim der Ältere; Friedrich von Rannenberg; Heinrich Eppe; Hartmut von Cronberg; Heinrich von Bonames; the brothers Walter and Gernod Kodebus; Ortwin von Babenhausen; Dieter von Bommersheim; Rudolf von Düdelsheim; Friedrich Meckfisch; Rüdiger Pfal; and Rupert von Heimertshausen. Seals: S1, chief bailiff Werner, undamaged or missing; S2, Count Heinrich von Weilnau, undamaged or missing; S3, Count Rudolf von Wertheim, damaged or missing; S4, Gottfried von Brauneck, damaged; S5, Wernher von Falkenstein, missing or undamaged; S6, Berthold von Lißberg, damaged; S7, Ulrich von Hanau, missing or damaged; S8, Ekehard von Bleichenbach, missing or undamaged; S9, Heinrich, Schultheiß von Frankfurt, missing or undamaged."
     }
   ],
+  "facts": [
+    {
+      "person": "Eberhard von Uissigheim",
+      "type": "generic",
+      "content": "was named among the witnesses to the decision concerning the dispute between Archbishop Werner of Mainz and Heinrich von Hanstein and Tilo."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Berthold von Lißberg"
-    },
-    {
-      "person": "Eberhard von Uissigheim"
     },
     {
       "person": "Erzbischof Wernher",

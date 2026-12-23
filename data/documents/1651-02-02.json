@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1651-02-02",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Receipt of Johann Wilhelm von Könitz of Ober- and Untersymau and his wife Anna Rosina née von Eyb to Johann Kaspar von Herda regarding the proper execution and conclusion of the guardianship of Anna Rosina von Eyb concerning her estates inherited from her parents and her grandmother, of the von Rosenberg family\n\nTerm: 1651 Feb. 2\n\nExtent: 1 document."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "Anna Rosina von Eyb inherited estates from her grandmother of the von Rosenberg family; the receipt records the conclusion of her guardianship concerning those estates."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

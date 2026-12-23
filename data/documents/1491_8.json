@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1491",
   "label": [
     "to review",
@@ -16,10 +15,15 @@
       "english": "Hans von Helmstett and others: receipts and documents.\n\nTerm: 1491–1503\n\nContains: 1. Copy of a debt instrument: Count Kraft von Hohenlohe against Agnes Erckenbrechtin, widow of Conrad von Helmstett; interest on 40 florins, 1499. 2. Agnes Erckenbrecht von Dürrmeister: receipt; seal of Agnes von Dürrmeister, 1491. 3. Receipt of Hans von Helmstett, 1492. 4. Conrad and Hans von Helmstett: receipt, 1493. 5–13. Receipts of Hans von Helmstett, 1495–1503. 14–15. Receipts of Hans von Helmstett, 1500. 16. Count Kraft von Hohenlohe asks Georg von Rosenberg to stand surety for Hans von Helmstett in place of the deceased Bernard Helmstett, 1500. 17. Draft of a suretyship (form), undated. 18. Receipt of Hans von Helmstett, undated.\n\nExtent: One file (18 documents)"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Georg von Rosenberg"
-    },
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "was asked by Count Kraft of Hohenlohe to stand surety against Hans von Helmstett in place of the deceased Bernard Helmstett."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Kraft von Hohenlohe",
       "personTitle": [

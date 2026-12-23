@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1486-06-24",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "King Friedrich informs the brothers and cousins Georg, Arnold and Friedrich von Rosenberg and their maternal aunt Kunigunde Besserer that he has commissioned Archbishop Berthold of Mainz to settle their dispute with Bishop Rudolf II of Würzburg over the estate of Anselm von Rosenberg, who died by suicide, and orders them not to trouble the opposing party but to bring their alleged claims exclusively before the commissioner."
     }
   ],
+  "facts": [
+    {
+      "subject": "Georg, Arnold, and Friedrich von Rosenberg and their aunt Kunigunde Besserer",
+      "type": "generic",
+      "content": "Were in dispute with Bishop Rudolf of Würzburg over the estate of the late Anselm von Rosenberg; King Friedrich commissioned Archbishop Berthold of Mainz to settle the dispute and ordered the parties to bring claims before the commissioner."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Anselm von Rosenberg"

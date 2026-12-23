@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1525-03-09",
   "label": "Uissigheim",
   "entries": [
@@ -28,6 +27,7 @@
       "content": "had his sale of half the village of Schweigern to Kurfürst Ludwig V authenticated by a vidimus issued by the elector."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "schweigern"

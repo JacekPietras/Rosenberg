@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1555",
   "label": [
     "to review",
@@ -24,9 +23,12 @@
       "english": "Treaty and settlement with Albrecht von Rosenberg."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "was party to a contract and settlement."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

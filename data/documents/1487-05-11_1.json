@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1487-05-11",
   "place": "Nürnberg",
   "label": "Uissigheim",
@@ -17,6 +16,14 @@
       "english": "The King and Emperor assures Bishop Rudolf (II) of Würzburg, for himself and his successors, referring to their agreement reached at his command concerning the estate of Anselm von Rosenberg, who died by suicide, and to his former mandates, that he may retain his legal offer, free rights, princely liberties, and ancient custom. In this matter he will neither bar access to his imperial authority by appeal nor issue a commission, appeal, or remota against him; he will protect him regarding the contract formerly concluded with the von Rosenbergs at Windsheim, and will not revoke, without Rudolf’s consent, any imperial mandates issued against the von Rosenbergs and their helpers, the penalties set out in them, the pronouncement of the ban and aggravated ban, or the invocation of the spiritual sword. He promises to grant the von Rosenbergs and their helpers absolution from the ban and aggravated ban and from the named proceedings, penalties, and fines if Bishop Rudolf of Würzburg or his successor reaches an agreement with them and asks him to do so. The King and Emperor confirms the Bishop of Würzburg’s freedom concerning the property of suicides and determines that this confirmation is to remain in force even if any bishop acts, for good reasons, against their liberties, ancient customs, usages, and his imperial confirmation."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "was promised absolution from imperial bans and penalties if Bishop Rudolf of Würzburg or his successor reached an agreement with them and requested the absolution."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Anselm von Rosenberg"

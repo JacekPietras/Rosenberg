@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1444-06-23",
   "label": "Uissigheim",
   "research": "The 23 June 1444 Mergentheim homage is also preserved as B 289 U 58 (1444-06-23_1.json, https://www.landesarchiv-bw.de/plink/?f=2-2357009) and catalogued in 1443_3.json. Bauer (1872, bauer_1872.json) cites the Mergentheim Dominican necrology for Thomas, knight von Rosenberg, who died on 24 January 1458, and records a knight Thomas consenting to a transfer of a quarter share of Boxberg in 1452. The matching rank, chronology and Mergentheim connection make the Uissigheim knight the strongest candidate. Thomas also acts with a Truchsess of Baldersheim in the Aub and Röttingen area in 1442-01-24_1.json and 1442-01-24_2.json. The identification is inferred from those sources and does not rely on the parallel record's label.",
@@ -11,6 +10,7 @@
       "english": "Attestation by Thomas von Rosenberg, Ritter, Leonhard and Georg von Seinsheim, cousins, Hartrach Truchseß, Wilhelm Lochner, Rüdiger von Mergentheim gen. Sützel, and Burkhard Esel: the citizens of Mergentheim swear allegiance to Grand Master Eberhard von Stetten, 1444 June 23 [regest]."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Eberhard von Stetten"

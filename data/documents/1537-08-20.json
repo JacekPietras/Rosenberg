@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1537-08-20",
   "label": [
     "to review",
@@ -16,6 +15,17 @@
       "english": "The administrator of the Grand Mastership in Prussia and master of the German Order in the German and Italian lands, Walter von Cronberg, reaches a settlement with the community of Brettach through the mediation of Wolfgang von Rosenberg, Komtur zu Horneck, and Wilhelm von Wittstadt genannt Hagennbuch, Amtmann zu Neuenstadt, concerning the livestock of the great tithe and the small tithe.\n\nTerm: 1537 (20 August 1537 (Monday after the Assumption of Mary)).\n\nDescription of seals: two attached seals, detached.\n\nSealers: Wolfgang von Rosenberg; Wilhelm von Wittstadt"
     }
   ],
+  "facts": [
+    {
+      "person": "Wolfgang von Rosenberg",
+      "personTitle": [
+        "Komtur zu Horneck"
+      ],
+      "type": "generic",
+      "content": "mediated the Teutonic Order’s agreement with the community of Brettach concerning the large and small tithes."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Horneck von Wittstadt"
@@ -28,9 +38,6 @@
     },
     {
       "person": "Wilhelm von Wittstadt"
-    },
-    {
-      "person": "Wolfgang von Rosenberg"
     }
   ]
 }

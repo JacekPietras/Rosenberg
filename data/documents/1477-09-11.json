@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1477-09-11",
   "label": "Uissigheim",
   "entries": [
@@ -22,10 +21,14 @@
     {
       "person": "Georg von Rosenberg",
       "type": "generic",
-      "content": "encountered Johann zu Heideck and Konrad von Berlichingen in the field during a dispute."
+      "content": "was involved in a dispute concerning an alleged insult of Johann von Heideck by Konrad von Berlichingen during an encounter in the field; the court found no injury to Johann’s honor"
     }
   ],
+  "need_fact_review": false,
   "mention": [
+    {
+      "person": "Hans von Heideck"
+    },
     {
       "person": "Hans zu Heideck"
     },

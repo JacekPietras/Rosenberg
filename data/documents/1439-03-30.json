@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1439-03-30",
   "label": "Uissigheim",
   "entries": [
@@ -26,6 +25,7 @@
       "date": "1438-06-17"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "heidelberg"

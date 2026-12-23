@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1467-01-08",
   "place": "Wiener Neustadt",
   "label": "Uissigheim",
@@ -11,19 +10,42 @@
       "english": "King Frederick informs the sisters Barbara and Helena von Rosenberg and their niece N, wife of Heinrich von Künsberg, that Knight Martin von Helmstatt the Elder has complained that Elisabeth von Rosenberg, the deceased wife of the also deceased Hans von Helmstatt, was awarded 2,000 Rhenish florins and arrears of revenue from Klingenberg Castle and office by the Franconian territorial court and then the imperial chamber court. Those revenues now belong to Martin, but the addressees prevent him from receiving them, to his considerable detriment. Frederick orders them to pay Martin the money, arrears, costs, and damages and clear him of complaint, or settle amicably within six weeks and three days of receiving or hearing the letter. Otherwise he peremptorily summons them or their representative to answer before him on the forty-fifth day after the period expires, or the first court day thereafter, stating that proceedings will continue even if they fail to appear."
     }
   ],
+  "facts": [
+    {
+      "person": "Barbara von Rosenberg",
+      "type": "sibling",
+      "of": "Helena von Rosenberg"
+    },
+    {
+      "person": "Hans von Helmstatt",
+      "personDeceased": true,
+      "type": "spouse",
+      "of": "Elisabeth von Rosenberg",
+      "ofDeceased": true
+    },
+    {
+      "person": "Elisabeth von Rosenberg",
+      "type": "death",
+      "diedBefore": "1467-01-08"
+    },
+    {
+      "person": "Hans von Helmstatt",
+      "type": "death",
+      "diedBefore": "1467-01-08"
+    },
+    {
+      "person": "Barbara von Rosenberg",
+      "type": "generic",
+      "content": "was ordered by King Friedrich to pay Martin von Helmstatt the awarded 2,000 Rhenish gulden, arrears, costs, and damages from Schloss and Amt Klingenberg or settle the claim; otherwise she was summoned to answer before the king"
+    },
+    {
+      "person": "Helena von Rosenberg",
+      "type": "generic",
+      "content": "was ordered by King Friedrich to pay Martin von Helmstatt the awarded 2,000 Rhenish gulden, arrears, costs, and damages from Schloss and Amt Klingenberg or settle the claim; otherwise she was summoned to answer before the king"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
-    {
-      "person": "Barbara von Rosenberg"
-    },
-    {
-      "person": "Elisabeth von Rosenberg"
-    },
-    {
-      "person": "Hans von Helmstatt"
-    },
-    {
-      "person": "Helena von Rosenberg"
-    },
     {
       "place": "klingenberg"
     },
@@ -39,6 +61,9 @@
         "Ritter",
         "der Ältere"
       ]
+    },
+    {
+      "place": "schloss-klingenberg-wipfeld"
     }
   ]
 }

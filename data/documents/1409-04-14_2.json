@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1409-04-14",
   "place": "Heidelberg",
   "label": "Uissigheim",
@@ -11,13 +10,18 @@
       "english": "He orders the city of Schweinfurt to pay the annual tax to Arnold von Rosenberg the Younger."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Arnold von Rosenberg",
       "personTitle": [
         "der Jüngere"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "The city of Schweinfurt was ordered to pay its annual tax to him."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "heidelberg"
     },

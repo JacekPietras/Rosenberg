@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1510-08-12",
   "label": "Uissigheim",
   "entries": [
@@ -63,12 +62,26 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Leonhard von Rosenberg",
+      "personTitle": [
+        "Amtmann zu Uffenheim"
+      ],
+      "type": "generic",
+      "content": "stood surety for Erasmus and Klara von Enheim’s sale of tithes, house, and farmstead at Markelsheim to the Augustinian monastery of Rebdorf"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Bibra",
       "personTitle": [
         "Domdekan"
       ]
+    },
+    {
+      "person": "Clara von Ehenheim"
     },
     {
       "place": "ehenheim"
@@ -88,12 +101,6 @@
     },
     {
       "place": "herrieden"
-    },
-    {
-      "person": "Leonhard von Rosenberg",
-      "personTitle": [
-        "Amtmann zu Uffenheim"
-      ]
     },
     {
       "place": "rothenburg"

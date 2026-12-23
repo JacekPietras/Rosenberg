@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1528",
   "label": "Uissigheim",
   "research": "The archival inventory names an otherwise unidentified von Rosenberg as an Odenwald canton envoy with von Hartheim. The Franconian family and the separate Rosenbach family both belonged to the canton, so the canton and region alone do not establish the envoy’s identity. The participant list or instructions may supply a given name or seat.",
@@ -11,6 +10,14 @@
       "english": "Knights’ assembly at Mergentheim, 1528.\n\nDate range: 1528, 1543\n\nContains: List of participants; letter from the knights of the Odenwald canton to Count Georg II von Wertheim concerning the demanded mounted service (draft); instructions for the envoys of the Odenwald knightly canton, von Rosenberg and von Hartheim, for the counts’ assembly at Schweinfurt (all 1528).\n\nAlso contains: invitation from the knights of the Odenwald canton to the regency governing the County of Wertheim to a meeting at Mergentheim (printed, 1543)."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "was included in the instructions of the Odenwald knight canton for a meeting at Schweinfurt in 1528."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Georg von Wertheim",

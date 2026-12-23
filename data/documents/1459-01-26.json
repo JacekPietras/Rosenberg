@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1459-01-26",
   "label": "Uissigheim",
   "entries": [
@@ -10,10 +9,20 @@
       "english": "King Frederick records the judgment delivered today by his chamber court, presided over by Margrave Wilhelm of Hachberg, in the appeal brought by Engelhard von Thüngen for himself and Heinrich von Seckendorf, his fellow guardian of the children of the late Konrad von Rosenberg, against judgments of the territorial court of the Duchy of Franconia in favor of Elisabeth von Rosenberg, widow of Gumpold von Gültlingen. The appeal was dismissed and Elisabeth's claim to Klingenberg Castle and office with their appurtenances, recognized in the territorial court's judgment letters, was upheld. Elisabeth's attorney, Martin von Helmstatt, sought to have the unprosecuted appeal and complaint declared ineffective, Elisabeth released from the summons, the territorial judgments confirmed, and damages awarded. The guardians' attorney argued that they had been appointed by the Bishop of Würzburg, guardian of the underage children; that Elisabeth had sued them for her maternal inheritance; that the bishop had since discharged them from the guardianship and the children had reached adulthood and married; and that they should therefore no longer have to answer the summons or pursue the appeal, while Elisabeth should proceed against the actual heirs. Elisabeth's attorney replied that the guardians had delayed the long-pending case with evasions for nine years. The court agreed to hear possible legal objections to the territorial judgments. The guardians' attorney then argued that Klingenberg belonged to the Bishop of Würzburg, who had not been summoned, and that the territorial court had wrongly disregarded unavoidable delays caused by absent witnesses. Martin von Helmstatt corrected him: only one guardian and some, not all, witnesses had been absent, and attorneys could have remedied this. After hearing the arguments about procedure and the oral and subsequent notarial appeals, the chamber court held that the judgments in Elisabeth's favor were valid, since no proper appeal had been brought against them. The judges were Heinrich von Zedelein, provost of Goslar; Hans Rüttler, provost of Rheinfelden; Hans von Westernach, provost of Stuttgart; Lienhart Merklin, canon of Chur; Hans von Degenberg; Jörg Ehinger; and Konrad vom Stain."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Elisabeth von Rosenberg"
+      "person": "Konrad von Rosenberg",
+      "type": "death",
+      "diedBefore": "1459-01-26"
     },
+    {
+      "person": "Elisabeth von Rosenberg",
+      "type": "generic",
+      "content": "retained the court-recognized claim to Schloss and Amt Klingenberg with appurtenances after the Kammergericht rejected the appeal against the favorable landgericht judgments"
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Engelhard von Thüngen"
     },
@@ -33,10 +42,10 @@
       ]
     },
     {
-      "person": "Konrad von Rosenberg"
+      "person": "Martin von Helmstatt"
     },
     {
-      "person": "Martin von Helmstatt"
+      "place": "schloss-klingenberg-wipfeld"
     },
     {
       "place": "wurzburg"

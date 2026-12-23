@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1517",
   "label": "Uissigheim",
   "entries": [
@@ -10,12 +9,15 @@
       "english": "A paper receipt from Hans Thomas von Rosenberg zu Boxberg for 270 florins.\n\nDate range: 1517\n\nExtent: 1 document"
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Hans Thomas von Rosenberg",
       "personTitle": [
         "zu Boxberg"
-      ]
+      ],
+      "type": "generic",
+      "content": "Issued a paper receipt for 270 florins in 1517."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

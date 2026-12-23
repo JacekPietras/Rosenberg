@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1327-05-29",
   "label": "Uissigheim",
   "entries": [
@@ -39,19 +38,17 @@
   ],
   "facts": [
     {
-      "person": "vogt_zu_Durn",
+      "person": "Eberhard von Rosenberg",
       "type": "spouse",
-      "of": "irmtraut_wife_of_vogt_zu_Durn"
+      "of": "Irmtrud"
     },
     {
-      "person": "vogt_zu_Durn",
+      "person": "Eberhard von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
       "type": "generic",
-      "content": "with his wife [irmtraut_wife_of_vogt_zu_Durn], sold the Hohe Mühle beside Rosenberg Castle to Schöntal Abbey."
-    },
-    {
-      "person": "vogt_zu_Durn",
-      "type": "generic",
-      "content": "with his wife [irmtraut_wife_of_vogt_zu_Durn], sold another mill on the Kirnau between Sindolsheim and Rosenberg to Schöntal Abbey."
+      "content": "with his wife Irmtraut, sold on repurchase to Schöntal Abbey the Hohe Mühle beside Rosenberg Castle and another mill between Sindolsheim and Rosenberg."
     },
     {
       "person": "Arnold von Rosenberg",
@@ -59,9 +56,10 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "acted as a surety for the sale."
+      "content": "served as a surety for Eberhard and Irmtraut’s sale on repurchase to Schöntal Abbey."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Diether von Berlichingen"
@@ -83,9 +81,6 @@
     },
     {
       "place": "sindolsheim"
-    },
-    {
-      "place": "wallduern"
     }
   ]
 }

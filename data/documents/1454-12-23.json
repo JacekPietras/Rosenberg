@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1454-12-23",
   "place": "Baden",
   "label": [
@@ -17,6 +16,14 @@
       "english": "Margrave Karl enfeoffs Wilhelm von Remchingen with the fiefs that came to Karl from his late father and his brother Johann. They include a court site in Remchingen castle beside the gate, with the house on it in which a Rosenberg now resides under a lifetime grant, and the right over the tower: prisoners whom Wilhelm brings, noble or common, are to be delivered to the tower ladder, held there until he demands them, and then returned to him alive or dead. A gatekeeper is to serve Wilhelm and the margraves at the gate between the castle and his court site, swearing to both sides. Karl further enfeoffs Wilhelm with the house between that gate and the ditch, the adjoining house that Wilhelm occupies, its forecourt, ditches, houses, and barns, and court sites and rights in Nettingen. If Margrave Bernhard and Karl appoint a reeve there, Wilhelm may appoint a reeve in the ninth year thereafter; the reeve must pay him seven shillings annually at Saint George's and Martinmas and he must receive twenty hellers annually from the beadle's office. Wilhelm is bailiff over the named court sites and their occupants and lord over Nettingen's woods, waters, meadows, and pastures. Karl also enfeoffs him with the Remchingen forecourt, sheep barn, and garden by the church, a sixth of the village of Wulfrichingen and of its bailiwick, woods, waters, pastures, goods, and rents, and the Remchingen goods that Wilhelm's father Reinhart exchanged with the late Gumpolt von Giltingen the Elder. Wilhelm must also provide a counter-enfeoffment concerning the tithe at Hingstetten, which Margrave Bernhard I had allowed his late father to sell."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "held for life a house at the castle of Remchingen"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

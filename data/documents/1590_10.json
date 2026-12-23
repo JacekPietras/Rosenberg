@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1590",
   "label": "Uissigheim",
   "entries": [
@@ -10,10 +9,15 @@
       "english": "Parish of Waldmannshofen.\n\nTerm: 1590, 1630, 1648–1650, 1662–1663\n\nContains: 1. Regulation by Albrecht Christoph von Rosenberg concerning the conduct of his subjects during times of plague, 1590;\n\nExtent: 1 volume."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
-    },
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "issued a regulation governing his subjects’ conduct during plague times."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "waldmannshofen"
     }

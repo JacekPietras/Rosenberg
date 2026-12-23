@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1491",
   "label": [
     "to review",
@@ -16,9 +15,12 @@
       "english": "22. Bond of indebtedness by Georg von Rosenberg to Count Palatine Georg of the Rhine for a debt of 300 florins (copy), 1491."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Georg von Rosenberg"
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "owed Count Palatine Georg 300 florins, according to a copy of a debt instrument from 1491."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

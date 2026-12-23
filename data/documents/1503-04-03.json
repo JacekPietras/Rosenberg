@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1503-04-03",
   "label": "Uissigheim",
   "entries": [
@@ -18,12 +17,17 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Erasmus von Rosenberg",
+      "type": "generic",
+      "content": "had served as a surety for the 1458 life annuity granted by Graf Johann von Wertheim to Wilhelm von Tottenheim and his cousin Wilhelm."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Eberhard von Hartheim"
-    },
-    {
-      "person": "Erasmus von Rosenberg"
     },
     {
       "person": "Hans von Wertheim",

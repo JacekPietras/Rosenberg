@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1603-01-14",
   "label": "Uissigheim",
   "entries": [
@@ -21,13 +20,18 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Georg Siegmund von Rosenberg",
       "personTitle": [
         "zu Haltenbergstetten"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "was named among the parties for whom the court certified Steffan Vogt’s legitimate birth and free status."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Wolfgang von Hohenlohe",
       "personTitle": [

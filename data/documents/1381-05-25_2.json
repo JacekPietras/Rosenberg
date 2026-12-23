@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1381-05-25",
   "label": "Uissigheim",
   "transcribed": true,
@@ -51,8 +50,14 @@
       "personTitle": [
         "Ritter"
       ],
-      "type": "generic",
-      "content": "surrendered his share, the half of Boxberg castle and town, to Ruprecht der Ältere and Ruprecht der Jüngere as rightful property (zu rechtem eigen)."
+      "type": "estate",
+      "estateType": "acquired",
+      "propertyType": "estate",
+      "tenure": "fief",
+      "placeIds": [
+        "boxberg"
+      ],
+      "description": "Received his half share of Boxberg castle and town as a Mannlehen after surrendering it as rightful property to Ruprecht der Ältere and Ruprecht der Jüngere."
     },
     {
       "person": "vogt_zu_Lauda",
@@ -60,68 +65,26 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "received his share, the half of Boxberg castle and town, back from Ruprecht der Ältere and Ruprecht der Jüngere as rightful Mannlehen."
+      "content": "made his half of Boxberg castle an open house for the lifetimes of Ruprecht der Ältere, Ruprecht der Jüngere and Ruprecht der Jüngste."
     },
     {
-      "person": "vogt_zu_Lauda",
-      "personTitle": [
-        "Ritter"
+      "person": "arnold_brother_of_vogt_zu_Lauda",
+      "type": "estate",
+      "estateType": "acquired",
+      "propertyType": "estate",
+      "tenure": "fief",
+      "placeIds": [
+        "boxberg"
       ],
-      "type": "generic",
-      "content": "made his half of Boxberg castle one of the open houses of Ruprecht der Ältere, Ruprecht der Jüngere and Ruprecht der Jüngste for the lifetimes of the three, as stated in his letter."
+      "description": "Received his half share of Boxberg castle and town as a Mannlehen after surrendering it as rightful property to Ruprecht der Ältere and Ruprecht der Jüngere."
     },
     {
       "person": "arnold_brother_of_vogt_zu_Lauda",
       "type": "generic",
-      "content": "surrendered his share, the half of Boxberg castle and town, to Ruprecht der Ältere and Ruprecht der Jüngere as rightful property (zu rechtem eigen)."
-    },
-    {
-      "person": "arnold_brother_of_vogt_zu_Lauda",
-      "type": "generic",
-      "content": "received his share, the half of Boxberg castle and town, back from Ruprecht der Ältere and Ruprecht der Jüngere as rightful Mannlehen."
-    },
-    {
-      "person": "arnold_brother_of_vogt_zu_Lauda",
-      "type": "generic",
-      "content": "made his half of Boxberg castle one of the open houses of Ruprecht der Ältere, Ruprecht der Jüngere and Ruprecht der Jüngste for the lifetimes of the three, as stated in his letter."
-    },
-    {
-      "person": "Ruprecht der Ältere",
-      "personTitle": [
-        "Herzog zu Bayern",
-        "Pfalzgraf bei Rhein"
-      ],
-      "type": "generic",
-      "content": "promised, for himself and his heirs, to defend Eberhard von Rosenberg and Arnold von Rosenberg and their heirs in their rights, as other men of his."
-    },
-    {
-      "person": "Ruprecht der Ältere",
-      "personTitle": [
-        "Herzog zu Bayern",
-        "Pfalzgraf bei Rhein"
-      ],
-      "type": "generic",
-      "content": "promised, for himself and his heirs, to act faithfully for Boxberg castle as for his other own and open castles if anyone should press upon it."
-    },
-    {
-      "person": "Ruprecht der Jüngere",
-      "personTitle": [
-        "Herzog zu Bayern",
-        "Pfalzgraf bei Rhein"
-      ],
-      "type": "generic",
-      "content": "promised, for himself and his heirs, to defend Eberhard von Rosenberg and Arnold von Rosenberg and their heirs in their rights, as other men of his."
-    },
-    {
-      "person": "Ruprecht der Jüngere",
-      "personTitle": [
-        "Herzog zu Bayern",
-        "Pfalzgraf bei Rhein"
-      ],
-      "type": "generic",
-      "content": "promised, for himself and his heirs, to act faithfully for Boxberg castle as for his other own and open castles if anyone should press upon it."
+      "content": "made his half of Boxberg castle an open house for the lifetimes of Ruprecht der Ältere, Ruprecht der Jüngere and Ruprecht der Jüngste."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1400-12-10",
   "place": "heidelberg",
   "label": "Uissigheim",
@@ -38,40 +37,21 @@
   ],
   "facts": [
     {
-      "person": "arnold_boxberg",
-      "type": "sibling",
-      "of": "eberhard_jagstberg"
-    },
-    {
-      "person": "arnold_boxberg",
+      "subject": "Arnold von Rosenberg and Eberhard von Rosenberg",
       "type": "generic",
-      "content": "received King Ruprecht’s permission jointly with his brother [eberhard_jagstberg] to have a high court, stocks, and gallows in Schweigern."
-    },
-    {
-      "person": "eberhard_jagstberg",
-      "type": "generic",
-      "content": "received King Ruprecht’s permission jointly with his brother [arnold_boxberg] to have a high court, stocks, and gallows in Schweigern."
-    },
-    {
-      "person": "arnold_boxberg",
-      "type": "generic",
-      "content": "received King Ruprecht’s permission jointly with his brother [eberhard_jagstberg] to appoint a reeve and aldermen and to have a high court, stocks, and gallows in Schweigern and its jurisdiction."
-    },
-    {
-      "person": "eberhard_jagstberg",
-      "type": "generic",
-      "content": "received King Ruprecht’s permission jointly with his brother [arnold_boxberg] to appoint a reeve and aldermen and to have a high court, stocks, and gallows in Schweigern and its jurisdiction."
+      "content": "King Ruprecht permitted the brothers to appoint a reeve and aldermen and to exercise high jurisdiction, including stocks and gallows, in Schweigern and its district."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
-      "place": "boxberg-town"
+      "person": "Arnold von Rosenberg"
+    },
+    {
+      "person": "Eberhard von Rosenberg"
     },
     {
       "place": "heidelberg"
-    },
-    {
-      "place": "jagstberg"
     },
     {
       "person": "König Ruprecht",

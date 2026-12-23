@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1521",
   "place": "Mainz - Martinsburg",
   "label": [
@@ -17,15 +16,20 @@
       "english": "Governor Lorentz and the councillors at Mainz command all officials and subjects to support the Teutonic Order’s house at Mergentheim against Reinhard von Uissigheim’s hostility.\n\nLorentz [Truchseß von Pommersfelden], governor, and the councillors write to all vicedomini, officials, administrators, mayors, councils, communities, and other subjects of their ‘most gracious lord’, the Cardinal of Mainz and Elector.\n\nThey inform them that Reinhard von Uissigheim and his allies have forced the Grand Master of the Teutonic Order into feuding over a claim they allege, and have especially attacked and seriously damaged the Mergentheim commandery and its subjects and dependents by robbery, arson, and other acts, contrary to the Golden Bull, the imperial reform, and the public peace of the Empire. The issuers have therefore received an imperial mandate; moreover, the Mergentheim house is under the special hereditary protection and safeguard of the Archbishop of Mainz and his see.\n\nThe Order has consequently requested and urged them to provide aid, assistance, lodging, and shelter, to permit patrols, and to allow the Order’s men to spend their money. Since the issuers, acting for the archbishop, are willing under the imperial mandate and the archbishop’s hereditary protection to support the Mergentheim house in legal proceedings and in the event of violent action, they hereby earnestly command each addressee that, in response to this letter concerning the Order, they provide the riders and servants at all times with assistance, lodging, and shelter in the Mainz towns, market towns, and other places in the archbishopric, so they can conduct patrols and spend their money there. Further, if these riders, servants, or subjects encounter enemies of the Order or their allies in the archbishop’s towns or jurisdictions and seek due process against them, the addressees must afford them proper justice and allow the law to take its course. If the subjects of the Mergentheim house are attacked or harmed, the addressees, upon learning of it, must rescue, protect, and defend them just as they would the archbishop’s own subjects.\n\nGiven at Martinsburg in the city of Mainz, under the archbishop’s secret seal impressed on the reverse, 1521."
     }
   ],
+  "facts": [
+    {
+      "person": "Reinhard von Uissigheim",
+      "type": "generic",
+      "content": "Was reported by Mainz’s governor and councillors as conducting a feud against the Teutonic Order, attacking and damaging the Mergentheim commandery and its people; Mainz ordered its officials and subjects to assist the Order."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Lorenz Truchsess"
     },
     {
       "place": "mainz"
-    },
-    {
-      "person": "Reinhard von Uissigheim"
     }
   ]
 }

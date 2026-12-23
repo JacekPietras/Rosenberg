@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1606-12-02",
   "label": "Uissigheim",
   "entries": [
@@ -13,15 +12,20 @@
       "english": "Settlement between Albrecht Christoph von und zu Rosenberg zu Walkershofen zu Gnötzheim; Lorenz von Münster of Kitzingen and Stephansberg; Hans Philipp Hund [possibly von Wenkheim]; Hans Wolf Fuchs von Dornheim of Neidenfels; Wolf von Crailsheim of [?] [?]rüschen; and the brothers Georg Sigmund and another von Wolffskeel of Reichenberg and Rottenbauer, concerning the estates left by their father, Wolf Bartelmes von Wolffskeel:\n\n1. Reichenberg Castle and the village of Hattenhausen, together with one quarter of Geroldshausen and its appurtenances, are allotted to Philipp von Wolffskeel under a separate charter of the same date. 2. Two thirds of the noble residence of Rottenbauer, together with the village of Üngershausen and one quarter of the village of Fuchsstadt, are allotted to Georg Siegmund von Wolffskeel. 3. The holder of Reichenberg has hunting rights in the woods from the Haag, around the forest, and beyond the Sichelswiesen, in the named fields; the holder of Rottenbauer has hunting rights from the Sichelsgrund onward, in the named fields, some of which are damaged. The woods at Hohestadt and Tückelhausen and the bird-hunting ground are part of the shared Reichenberg and Rottenbauer hunting rights. 4. Appointment of the parish priest at Üngershausen is shared, as is jurisdiction in accordance with the agreement of the ancestors; the “Vogteyliche Obrig- und Pottmessigkeit” is separate. 5. Acorn pannage, as well as driving, pasture, and grazing in the Reichenberg forest, remain shared as of old; young coppice is protected for seven years. 6. The serfs are held jointly. 7. The charters are kept jointly at Reichenberg; to protect them, two notarial cartularies are to be made. 8. The brothers have rights of first refusal over one another’s property; if they cannot agree on a price, four nobles and an umpire decide it. 9. Their father’s debts are borne jointly. Since Reichenberg is valued higher than Rottenbauer by 4,372 florins, 12 shillings, and 8½ pfennigs, a corresponding equalization is to be made. 10. The household servants and servants at Reichenberg are to be paid by both brothers until the next Candlemas; each brother is to renew the oath of allegiance of his own subjects. 11. Either party may withdraw from the settlement within three years; mutual friends are to decide disputes.\n\nThe appurtenances of the houses of Reichenberg and Rottenbauer are specified for Hattenhausen, Geroldshausen, Üngershausen, and Fuchsstadt. Field names:\n\n1. Reichenberg, the demesne farm. In the Rockenstupffell field: above the Speierlesbaumen (Speierle trees); behind the quarry, formerly Merzenbach’s; by the Wolfsgruben and quarry; below the wayside shrine as far as the ditch by the Schaff-Wißlein; along the road; in the Hoher Weydich. In the oat field: above the Weingartsberg; at the Haag, on both sides of the path as far as the firs; the Theilacker in the Meßbach. In the fallow or seed field: the field at and with the lake; behind the orchard by the well, toward the image; two plots in the Meßbach. Meadows: the Molkenwiesen above Üngershausen; the outer meadow above Reichenberg church; two lower meadows; two meadows in the village; the Schaff-Wißlein and the small plot beside it. Cabbage garden: the cabbage garden along the stream. Vineyard: in the Brumberg; two plots at Reichenberg. Orchards: the new garden below Schloss Rhain, by the meadow and stream; the Wernersgarten; the Summergarten; the Brunnengarten; the slope at the lower end of the Wernersgarten; the slope below the castle; the hemp field. Woods: the Haag adjoining Reichenberg Castle; the Pfaffenbusch; the Rindziegell; the Vorderes Bauernholz; the Gulldenleyden; the Gulldenleyden beside the bishop’s land; the Brennschlag toward the Nunnenholz and Speiser’s field; the Haderdannen toward the Würzburg forest.\n\n2. Rottenbauer, the demesne farm. In the Rockenstupffell field: the plot by the Fuchsstadt road and the wayside shrine; the outer plot toward Fuchsstadt. In the oat field: the field by the sheep track in the Keßelsboden; in the Leidlein; above the Struet; in the Heuchelheimer Grund; in the old lake. In the seed field: the outer plot toward Heidingsfeld; the inner plot toward the village. Meadow: in the old lake. Vineyard: the upper plot in the Brumberg, formerly Bordian’s. Gardens: the large garden behind the castle; the Zimmerplatz.\n\n3. Üngershausen: meadows, the Wechselwiesen and the Werdwiesen.\n\n4. Rottenbauer: woods, the Stockbrun by Rottenbauer; on the Hüchberg; in the Nunnenrain by the Hegholz; the Hegholz; the Vorderer Steinlesgraben; the Hinterer Steinlesgraben; in the Geiersgrund; the Obere Bauernholz; on the Weingartsberg; in the Guttenberger Grund; in the Vorderer Pfaffenbusch; in the Brenschlag toward the Pfaffenbusch; in the Haderdannen toward the Steinlesgraben.\n\nSealing/authentication: Signatures of Georg Sigmundt Wolffskel, Philips Wolffskell, Albrecht Christoph von Rosenberg, Hannß Wolff Fuchs von Dornheim, Wolff von Crailsheim, and Lorentz von Münster. Parchment fair copy in booklet form, eight leaves, bound with gold silk cord; seals missing; first page badly damaged."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Albrecht Christoph von Rosenberg",
       "personTitle": [
         "zu Gnötzheim",
-        "zu Rosenberg",
-        "zu Waldmannshofen"
-      ]
-    },
+        "zu Waldmannshofen",
+        "zu Rosenberg"
+      ],
+      "type": "generic",
+      "content": "participated in a settlement concerning the division of the estates left by Wolf Bartelmes von Wolffskeel."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Georg Siegmund von Wolffskeel"
     },

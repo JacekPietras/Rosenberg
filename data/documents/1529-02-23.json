@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1529-02-23",
   "label": "Uissigheim",
   "entries": [
@@ -28,16 +27,26 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Hans von Rosenberg",
+      "type": "generic",
+      "content": "acknowledged the Unterschüpf Castle fief received from Count Michael, which he had bought from his brother Georg von Rosenberg and his nephew Albrecht, son of his deceased brother."
+    },
+    {
+      "person": "Hans von Rosenberg",
+      "type": "sibling",
+      "of": "Georg von Rosenberg"
+    },
+    {
+      "person": "Hans von Rosenberg",
+      "type": "kin",
+      "of": "Albrecht von Rosenberg",
+      "term": "Bruderssohn"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
-    {
-      "person": "Albrecht von Rosenberg"
-    },
-    {
-      "person": "Georg von Rosenberg"
-    },
-    {
-      "person": "Hans von Rosenberg"
-    },
     {
       "place": "unterschuepf"
     }

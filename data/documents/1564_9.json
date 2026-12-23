@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1564",
   "label": "Uissigheim",
   "research": "The catalogue records Zaisolf von Rosenberg’s hunting dispute with the Bartenstein Amtmann in 1564–1569. 1569-08-02.json records a settlement between Zaisolf and Count Eberhard von Hohenlohe over hunting and forestry, chiefly in the Bartenstein district. The associated excerpts in 1569_2.json specify hunting on the Bartenstein territory. 1569-11-18.json also places Zaisolf and the same count in negotiations concerning Rosenberg woodland near Haltenbergstetten, while 1558-07-21_2.json explicitly names Zaisolf zu Haltenbergstetten in an earlier Hohenlohe hunting settlement. This combination of district, rights, neighboring holdings and parties supports Uissigheim. The catalogue of the 1564–1569 file does not specify the precise hunting grounds.",
@@ -11,12 +10,17 @@
       "english": "Hunting disputes between the Amtmann of Bartenstein and Zaisolph von Rosenberg.\n\nDuration: 1564–1569\n\nExtent: 1 file"
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "was involved in hunting disputes with the bailiff of Bartenstein during 1564–1569."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "schloss-bartenstein"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

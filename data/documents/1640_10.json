@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1640",
   "label": "Uissigheim",
   "entries": [
@@ -10,10 +9,25 @@
       "english": "Acquisition by Hatzfeldt of the privately owned properties of the late Albrecht Christoph von Rosenberg.\n\nDate span: 1640, 1653–1656.\n\nContents: 1. Purchase by Bishop Franz von Hatzfeld, on behalf of his brothers Melchior and Hermann, of the privately owned properties of the late Albrecht Christoph von Rosenberg in the bailiwicks of Rosenberg, Haltenbergstetten, Unterschüpf and Waldmannshofen for 55,000 Reichstaler (authenticated copy), 1640 (1661).\n\nExtent: 1 volume."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
-    },
+      "person": "Albrecht Christoph von Rosenberg",
+      "personDeceased": true,
+      "type": "estate",
+      "placeIds": [
+        "rosenberg-town",
+        "niederstetten",
+        "unterschuepf",
+        "waldmannshofen"
+      ],
+      "estateType": "sold",
+      "propertyType": "estate",
+      "tenure": "allodial",
+      "description": "His privately owned properties in the Rosenberg, Haltenbergstetten, Unterschüpf, and Waldmannshofen bailiwicks were purchased for 55,000 Reichstaler."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "niederstetten"
     },

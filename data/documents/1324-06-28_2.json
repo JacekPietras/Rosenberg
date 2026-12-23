@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1324-06-28",
   "label": "Uissigheim",
   "entries": [
@@ -19,15 +18,31 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Friedrich von Uissigheim",
+      "type": "spouse",
+      "of": "Patrissa"
+    },
+    {
+      "person": "Friedrich von Uissigheim",
+      "type": "estate",
+      "placeIds": [
+        "dienstadt"
+      ],
+      "estateType": "acquired",
+      "propertyType": "land",
+      "tenure": "other",
+      "description": "Leased two Morgen of vineyard from Bronnbach Abbey at an annual rent of five shillings Heller."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bronnbach"
     },
     {
       "place": "dienstadt"
-    },
-    {
-      "person": "Friedrich von Uissigheim"
     },
     {
       "place": "uissigheim"

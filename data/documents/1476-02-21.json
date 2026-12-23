@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1476-02-21",
   "label": "Uissigheim",
   "entries": [
@@ -25,22 +24,12 @@
   ],
   "facts": [
     {
-      "person": "Dietrich von Mainz",
-      "personTitle": [
-        "Erzbischof von Mainz"
-      ],
+      "subject": "Boxberg Castle",
       "type": "generic",
-      "content": "promised to uphold the castle peace at Boxberg."
-    },
-    {
-      "person": "Friedrich von der Pfalz",
-      "personTitle": [
-        "Pfalzgraf"
-      ],
-      "type": "generic",
-      "content": "concluded the castle peace at Boxberg jointly with Archbishop Adolf of Mainz and Bishop Rudolf of Würzburg."
+      "content": "was under a castle-peace agreement that Archbishop Dietrich of Mainz promised to uphold, following the agreement among his predecessor Adolf, Count Palatine Friedrich and Bishop Rudolf of Würzburg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Rudolf",
@@ -50,12 +39,6 @@
     },
     {
       "place": "boxberg-town"
-    },
-    {
-      "person": "Erzbischof Adolf",
-      "personTitle": [
-        "Erzbischof zu Mainz"
-      ]
     },
     {
       "person": "Erzbischof Dietrich",

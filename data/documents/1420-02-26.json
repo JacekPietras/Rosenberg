@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1420-02-26",
   "label": "Uissigheim",
   "entries": [
@@ -12,27 +11,13 @@
   ],
   "facts": [
     {
-      "person": "Hans von Luppfen",
-      "personTitle": [
-        "Graf von Luppfen",
-        "Herr zu Hohenack",
-        "Hofrichter des Königs Siegmund",
-        "Landgraf zu Stulingen"
-      ],
+      "person": "Kunz von Rosenberg",
       "type": "generic",
-      "content": "confirmed to Kunz von Rosenberg the execution judgment issued on 12 August 1415 by the Landgericht of the Duchy of Franken at Wirezpurg concerning the great and small tithes at Lore."
-    },
-    {
-      "subject": "the Landgericht of the Duchy of Franken at Wirezpurg",
-      "type": "generic",
-      "content": "issued an execution judgment concerning the great and small tithes at Lore.",
-      "date": "1415-08-12"
+      "content": "received confirmation from Count Johann von Luppfen of the execution judgment on his claim to the great and small tithes at Lore (Lohr), issued by the Landgericht of the Duchy of Franconia in 1415."
     }
   ],
+  "need_fact_review": false,
   "mention": [
-    {
-      "person": "Kunz von Rosenberg"
-    },
     {
       "place": "lohr"
     }

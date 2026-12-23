@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1565",
   "label": "Uissigheim",
   "entries": [
@@ -16,5 +15,6 @@
       "type": "generic",
       "content": "was the subject of Emperor Maximilian II’s mandate to Count Ernst von Solms concerning his military preparations."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

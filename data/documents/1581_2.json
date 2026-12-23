@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1581",
   "label": "Uissigheim",
   "entries": [
@@ -10,9 +9,12 @@
       "english": "Partial monetary account of the income and expenditure of Albrecht Christoph von Rosenberg. Accounting period: the Feast of the Chair of St. Peter 1581 to the Feast of the Chair of St. Peter 1582. Accountant: Albrecht Waltmann.\n\nDates: 1581–1582\n\nExtent: 1 booklet."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "was the subject of an account of income and expenditure for the period 1581–1582."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

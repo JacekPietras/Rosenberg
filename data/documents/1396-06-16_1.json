@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1396-06-16",
   "place": "Solme [Neckarsulm]",
   "label": [
@@ -17,13 +16,18 @@
       "english": "Archbishop Konrad of Mainz owes Hans von Eicholzheim der Jüngere, his official at Nagelsberg, and Hans’s wife Agnese Gebsetdel 900 gold gulden, which they lent him in cash for the benefit of the Mainz chapter.\n\n[Archbishop] Konrad [of Mainz] owes Hans von Eicholzheim der Jüngere, his official at Nagelsberg and ‘dear liegeman’, and Hans’s wife Agnese Gebsetdel 900 gold gulden, which they lent him in cash for the benefit of the Mainz chapter.\n\nThe archbishop intends to pay them an annual rent of 90 gold gulden each St Martin’s Day [11 November]. As security for his promise, the archbishop appoints guarantors: Götz von Adelsheim, Arnold von Rosenberg, Vogt zu Ballenburg, Sifrid von Goßheim, Creiß von Bürgstadt, Boppe von Dünecke, and Hofwart von Sickingen, called Nachtschaden, Vogt zu Bönnigheim.\n\nIf Mainz falls into arrears, the creditors may summon the guarantors orally or in writing. Within 14 days each must send a servant and a horse to Öhringen or Neuenstadt am Kocher, to a public inn assigned to them. They must remain there under the lodging obligation (leisten) until the debt is paid. Any horse that becomes unusable must be replaced within eight days. If a guarantor dies or leaves the country, an equivalent replacement must be provided within one month after notice. If this is not done, the other guarantors must remain under the lodging obligation. Guarantors who neglect their duty, for example by leaving the place of lodging without permission, may be distrained by the creditors, with or without a court order. Costs incurred during the process of summoning them are to be borne by the archbishop. All parties promise not to act against these agreements. Mainz may redeem the debt by paying 900 gold gulden between eight days before and eight days after St George’s Day [23 April], after announcing its intention to redeem a quarter of a year in advance. Payment may be made either at Mergentheim or Neuenstadt am Kocher. If Hans and Agnese wish to recover their money, they must give notice six months before St George’s Day, on which the payment is then due. The archbishop promises his guarantors to release them amicably from their obligation and hold them harmless. He announces his seal. The guarantors acknowledge their duties and promise to be good guarantors. They announce all their seals.\n\n— Dated at Solme, on the Friday after the feast days of the blessed martyrs Vitus and Modestus, 1396."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Arnold von Rosenberg",
       "personTitle": [
         "Vogt zu Ballenberg"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "Was appointed a surety for Archbishop Konrad of Mainz’s debt to Hans von Eichholzheim the Younger and Agnese Gebsetdel."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "boennigheim"
     },

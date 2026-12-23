@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1377-04-25",
   "label": "Uissigheim",
   "entries": [
@@ -18,22 +17,16 @@
         "Vizedom zu Amberg"
       ],
       "type": "generic",
-      "content": "participated with Hilpolt vom Stain der Ältere and Albrecht von Wolfstein in a decision preceding Hans von Absberg’s transfer of Liebeneck to Duke Ruprecht."
-    },
-    {
-      "person": "Hans von Absberg",
-      "type": "generic",
-      "content": "transferred his castle at Liebeneck to Duke Ruprecht."
-    },
-    {
-      "person": "Hans von Absberg",
-      "type": "generic",
-      "content": "received his castle at Liebeneck back as a fief from Duke Ruprecht."
+      "content": "participated with Hilpolt vom Stain der Ältere and Albrecht von Wolfstein in the decision preceding Hans von Absberg’s transfer of Liebeneck Castle to Duke Ruprecht."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "burg-liebeneck-greding"
+    },
+    {
+      "person": "Hans von Absberg"
     }
   ]
 }

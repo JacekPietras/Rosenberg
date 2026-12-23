@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1343-04-08",
   "label": "Uissigheim",
   "entries": [
@@ -17,10 +16,17 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "witnessed the agreement between Heinrich and Friedrich von Salza and the archbishop of Mainz."
+      "content": "witnessed the agreement between Heinrich and Friedrich von Salza and Archbishop Heinrich of Mainz."
     }
   ],
+  "need_fact_review": false,
   "mention": [
+    {
+      "person": "Erzbischof Heinrich",
+      "personTitle": [
+        "Erzbischof zu Mainz"
+      ]
+    },
     {
       "person": "Hans",
       "personTitle": [

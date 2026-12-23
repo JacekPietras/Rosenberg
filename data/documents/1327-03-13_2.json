@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1327-03-13",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Konrad Boltz, der Kurze, and Juta, his lawful wife, with the consent of their liege lord Arnold von Uissigheim, called von Talheim, sell to the sisters Berchtrad, Jute, Mechthild, Agnes, and Benigna von Riedern their fief in the hamlet and district of Dietenhan for 61 pounds of Heller and 3 Malter of grain.\n\nDate: 13 March 1327 (\"This deed was done when 1327 years had passed since the birth of Christ, on the Friday immediately after Gregory’s day.\")\n\nSeal description: Seal on a parchment strip.\n\nNotes: On the reverse: “Dietenhan. Deed of sale for a fief in the hamlet and district of Dietenhan, which Conrad Bolz sold to the five sisters von Riedern, in the year 1327.”\n\nSealer: Arnold von Uissigheim, called von Talheim."
     }
   ],
+  "facts": [
+    {
+      "person": "Arnold von Uissigheim",
+      "type": "generic",
+      "content": "consented to Konrad Boltz and Juta’s sale of their fief at Dietenhan to the five sisters von Riedern, and sealed the charter."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Arnold von Uissigheim",

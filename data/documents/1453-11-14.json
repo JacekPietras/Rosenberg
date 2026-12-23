@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1453-11-14",
   "label": "Uissigheim",
   "entries": [
@@ -23,7 +22,8 @@
     {
       "person": "Hans von Rosenberg",
       "type": "generic",
-      "content": "and his wife Ottilia agreed to provide the chapter of St. Alban with documents concerning their settlement over the tithe at Eichloch, after Bishop Reinhard of Worms had mediated their compromise and they had relinquished the tithe."
+      "content": "and his wife Ottilia promised to search for and send the chapter of St. Alban the judgment and other documents concerning the tithe at Eichloch that remained in their hands or were later found."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

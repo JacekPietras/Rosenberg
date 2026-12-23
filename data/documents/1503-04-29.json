@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1503-04-29",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,36 @@
       "english": "On 29 April 1503 (Saturday after Quasimodogeniti), Lorenz, Bischof zu Würzburg enfeoffs Zaisolph von Rosenberg, following the death of his father Friedrich von Rosenberg, with the villages of Rinderfeld, Wermutshausen, and Streichental, as well as the tithes at Ebertsbronn and Morelbach. Seal: the issuer.\n\nDate range: 29 April 1503.\n\nExtent: Original; parchment; one seal (damaged)."
     }
   ],
+  "facts": [
+    {
+      "person": "Friedrich von Rosenberg",
+      "personDeceased": true,
+      "type": "parent",
+      "of": "Zaisolph von Rosenberg"
+    },
+    {
+      "person": "Friedrich von Rosenberg",
+      "type": "death",
+      "diedBefore": "1503-04-29"
+    },
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "rinderfeld"
+      ],
+      "estateType": "acquired",
+      "propertyType": "settlement",
+      "tenure": "fief",
+      "description": "Received the village of Rinderfeld as a fief after his father Friedrich von Rosenberg died."
+    },
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "also received Wermutshausen and Streichental and the tithes at Ebertsbronn and Morelbach as fiefs after his father’s death"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Lorenz",
@@ -18,13 +47,7 @@
       ]
     },
     {
-      "person": "Friedrich von Rosenberg"
-    },
-    {
       "place": "rinderfeld"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

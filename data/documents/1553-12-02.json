@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1553-12-02",
   "label": "Uissigheim",
   "entries": [
@@ -35,15 +34,22 @@
       "person": "Zaisolph von Rosenberg",
       "personTitle": [
         "Junker",
-        "zu Haltenbergstetten"
+        "zu Niederstetten"
       ],
       "type": "generic",
-      "content": "interceded for the release of Hans Stumpf from imprisonment at Gelchsheim and Mergentheim."
+      "content": "interceded for the release of Hans Stumpf from imprisonment following a shooting in Gelchsheim."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
+      "person": "Hans Ulrich of Wachbach"
+    },
+    {
       "person": "Philipp Landschad von Steinach"
+    },
+    {
+      "place": "wachbach"
     }
   ]
 }

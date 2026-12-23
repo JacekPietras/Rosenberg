@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1355-04-22",
   "label": "Uissigheim",
   "entries": [
@@ -18,6 +17,17 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Hans von Rosenberg",
+      "personTitle": [
+        "Pfarrer zu Eichel"
+      ],
+      "type": "generic",
+      "content": "as parish priest of Eichel, consented to the separation of the chapel at Hasloch and Hasselberg."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Albrecht",
@@ -27,12 +37,6 @@
     },
     {
       "place": "eichel"
-    },
-    {
-      "person": "Hans von Rosenberg",
-      "personTitle": [
-        "Pfarrer zu Eichel"
-      ]
     },
     {
       "place": "wurzburg"

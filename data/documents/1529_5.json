@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1529",
   "label": "Uissigheim",
   "entries": [
@@ -10,18 +9,37 @@
       "english": "Correspondence concerning the destruction, by Truchsess Georg III on the orders of the Swabian League, of Boxberg Castle, owned by Hans Thomas von Rosenberg, Ritter, Tauberbischofsheim district, and the abduction, in retaliation, by Hans Thomas von Rosenberg of Truchsess Georg III’s 13-year-old son Jakob. Later arrangement of a court day between the guardians of Truchsess Georg III’s children and Hans Thomas von Rosenberg, Ritter.\n\nDate range: 1523–1536\n\nContains: Letters from Truchsess Georg III (Bauernjörg), 1529"
     }
   ],
+  "facts": [
+    {
+      "person": "Hans Thomas von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "generic",
+      "content": "was reported to have destroyed Boxberg Castle and abducted the 13-year-old Jakob von Waldburg in retaliation; a legal hearing was later arranged."
+    },
+    {
+      "person": "Hans Thomas von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "boxberg"
+      ],
+      "estateType": "sold",
+      "propertyType": "castle",
+      "tenure": "unknown",
+      "description": "His Boxberg Castle was destroyed by Georg III Truchsess von Waldburg on the Swabian League’s order."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bischofsheim"
     },
     {
       "place": "boxberg-town"
-    },
-    {
-      "person": "Hans Thomas von Rosenberg",
-      "personTitle": [
-        "Ritter"
-      ]
     }
   ]
 }

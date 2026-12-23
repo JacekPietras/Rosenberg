@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1454-08-30",
   "label": [
     "to review",
@@ -19,6 +18,14 @@
       "english": "Arbitration award between Archbishop Dietrich of Mainz and the co-heirs of Burg Schadeck (near Neckar-Steinach), namely Konrad von Rosenberg, Ulrich, Blicker and Diether Landschad."
     }
   ],
+  "facts": [
+    {
+      "person": "Konrad von Rosenberg",
+      "type": "generic",
+      "content": "Was one of the coheirs of Schadeck Castle involved in an arbitration with Archbishop Dietrich of Mainz."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Diether Landschad"
@@ -28,9 +35,6 @@
       "personTitle": [
         "Erzbischof zu Mainz"
       ]
-    },
-    {
-      "person": "Konrad von Rosenberg"
     },
     {
       "place": "steinach"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1561",
   "label": "Uissigheim",
   "entries": [
@@ -13,6 +12,14 @@
       "english": "Letter from the dean and chapter of Neumünster to Bishop Friedrich von Wirsberg concerning a dispute with Zaisolph von Rosenberg over collation to the parish at Haltenbergstetten."
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "was involved in a dispute with the dean and chapter of Neumünster over the right to present a parish priest at Haltenbergstetten."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Friedrich von Wirsberg",
@@ -22,9 +29,6 @@
     },
     {
       "place": "niederstetten"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

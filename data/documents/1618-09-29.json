@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1618-09-29",
   "label": "Uissigheim",
   "research": "The bond names Brigitta von Seckendorff née Rosenberg zu Jochsberg and sons Philipp Ludwig and Georg Albrecht. 1599-04-30.json names the same mother and sons and identifies Albrecht Christoph von Rosenberg zu Waldmannshofen as their guardian; 1618-06-24.json records a similar debt with the same parties. This distinctive family group supports Uissigheim.",
@@ -14,6 +13,44 @@
       "english": "Brigitta von Seckendorf zu Jochspurg, née von Rosenberg, and her son Philipp Ludwig von Seckendorf zu Sugenheim, also acting for her son and his brother Georg Albrecht, borrow 500 florins from Georg Friedrich von Seckendorf zu Langenveldt to redeem a bill of exchange drawn by the brothers in France on Georg Ayerogann, a merchant in Nürnberg. They undertake to pay six percent interest (or 30 florins) annually. The principal is to be repaid at Langenveldt. Seals and signatures: 1. A 1, 2. A 2."
     }
   ],
+  "facts": [
+    {
+      "person": "Brigitta von Rosenberg",
+      "personTitle": [
+        "zu Jochspurg"
+      ],
+      "type": "parent",
+      "of": "Philipp Ludwig von Seckendorf",
+      "ofTitle": [
+        "zu Sugenheim"
+      ]
+    },
+    {
+      "person": "Brigitta von Rosenberg",
+      "personTitle": [
+        "zu Jochspurg"
+      ],
+      "type": "parent",
+      "of": "Georg Albrecht von Seckendorf"
+    },
+    {
+      "person": "Philipp Ludwig von Seckendorf",
+      "personTitle": [
+        "zu Sugenheim"
+      ],
+      "type": "sibling",
+      "of": "Georg Albrecht von Seckendorf"
+    },
+    {
+      "person": "Brigitta von Rosenberg",
+      "personTitle": [
+        "zu Jochspurg"
+      ],
+      "type": "generic",
+      "content": "borrowed 500 florins with her son Philipp Ludwig and on behalf of her son Georg Albrecht to redeem a bill of exchange drawn by the brothers in France; they undertook to pay six percent annual interest."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Brigitta von Rosenberg",
@@ -27,12 +64,6 @@
     },
     {
       "place": "nuremberg"
-    },
-    {
-      "person": "Philipp Ludwig von Seckendorf",
-      "personTitle": [
-        "zu Sugenheim"
-      ]
     }
   ]
 }

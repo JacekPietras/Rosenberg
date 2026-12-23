@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1576-03-20",
   "label": "Uissigheim",
   "entries": [
@@ -10,12 +9,15 @@
       "english": "On 20 March 1576 (Tuesday after Reminiscere), Wilhelm Freiherr zu Graveneck und Burgberg, acting governor of the Imperial Court at Rottweil, ruled that Zaisolph von Rosenberg zu Haltenbergstetten had acquired a wood in the Sandgrube from the late Jerg Schlez of Tauberbockenfeld for 40 florins and that the sale was valid against the opposing claim."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Zaisolph von Rosenberg",
       "personTitle": [
         "zu Haltenbergstetten"
-      ]
+      ],
+      "type": "generic",
+      "content": "was entitled to freely dispose of the Sandgrube wood that the late Jerg Schlez had pledged to him for 40 florins."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1545-07-17",
   "label": "Uissigheim",
   "entries": [
@@ -13,21 +12,32 @@
       "english": "Wolfgang von Stetten zu Kochenstetten gives an oath of renunciation of feud to the council of the city of Nuremberg after he and his servant were released from the imprisonment into which the people of Nuremberg had placed them for having sheltered in his house at Kochenstetten the helpers of his brother-in-law Albrecht von Rosenberg. In 1544 these men had captured the mayor and councillor Jeronimus Paumbgartner on his return from the Imperial Diet at Speyer. — Sealers: Moritz von Kormreut zu Kormreuth and Hanns Erlebeck zum Hoffles; lacking a seal of his own, the issuer signed.\n\nNotes: “Copy of Wolfgang von Stetten’s document recording his oath of renunciation of feud, etc., 1545.”\n\nSealing/authentication: the two seals are missing (only attachment cuts for the two pendant seals remain), issuer’s signature beneath the fold."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
+      "person": "Albrecht von Rosenberg",
+      "type": "kin",
+      "of": "Wolfgang von Stetten",
+      "term": "Schwager"
     },
     {
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "was identified as the person whose helpers Wolf von Stetten had hosted in his house at Kocherstetten before they captured Nuremberg mayor Hieronymus Paungartner in 1544."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
       "person": "Hieronymus Paungartner"
+    },
+    {
+      "place": "kocherstetten-marienkirche"
     },
     {
       "place": "nuremberg"
     },
     {
       "place": "speyer"
-    },
-    {
-      "person": "Wolfgang von Stetten"
     }
   ]
 }

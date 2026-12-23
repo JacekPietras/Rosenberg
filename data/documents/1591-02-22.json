@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1591-02-22",
   "label": "Uissigheim",
   "research": "The archival regest explicitly names Georg Sigmund von Rosenberg zu Haldenbergstetten as guarantor for the 3,000-gulden debt. The same distinct person and seat are directly connected in 1586-08-08.json, the enfeoffment with Haltenbergstetten, a Franconian estate in data/books/ai_2026.json. The debtor is referenced in the archive by another catalogue number, but the guarantor’s identification is clear.",
@@ -14,21 +13,29 @@
       "english": "As in no. 877; 3,000 florins at 15 batzen or 60 kreuzer per florin, bearing annual interest of 150 florins from 1592 on the Feast of the Chair of Saint Peter [22 February]. — Guarantors: (1) Georg Sigmund von und zu Adoltzheim und Wachbach, Würzburg official at Rötingen and Raigelsberg; (2) Wolf Christoph von Lenterßheim zu Newenmuhr, margravial councillor and official at Vffenheim; (3) Bernhard Ludwig von und zu Adoltzheim; (4) Hans Erasmus von Aschhausen zu Merchingen; (5) Georg Wolf von Crailßhaim; (6) Seyfried vom Stein zum Alttenstein, Bamberg court marshal; (7) Michel Moritz von Wenckheim zum Schwanenberg; (8) Jop Lochinger zu Archshouen; (9) Wolfgang Ernst von Wenkheim zu Vntternlainbach; (10) Bernhard von Hutten auf Fordern Franckenberg und Michelfeldt, margravial councillor; (11) Ludwig Lochinger zu Walckerßhouen; (12) Hans Lochinger zu Archshouen; (13) Georg Siegmund von Rosenberg zu Haldenbergstetten; (14) Wolf Ludwig von Crailßhaim; (15) Pauls Martin von Lichtenstein zu Ippeßhaim, Würzburg councillor. — Seals and instruments: 1. A 1, 2. A 2, 3. A 3, 4. B 1, 5. B 2, 6. B 3, 7. B 4, 8. B 5, 9. B 6, 10. B 7, 11. B 8, 12. B 9, 13. B 10, 14. B 11, 15. B 12, 16. B 13, 17. B 14, 18. B 15."
     }
   ],
-  "mention": [
-    {
-      "person": "Bernhard von Hutten"
-    },
+  "facts": [
     {
       "person": "Georg Siegmund von Rosenberg",
       "personTitle": [
         "zu Haltenbergstetten"
-      ]
+      ],
+      "type": "generic",
+      "content": "stood as guarantor for the 3,000-gulden bond bearing annual interest of 150 gulden from 1592."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "person": "Bernhard von Hutten"
     },
     {
       "person": "Pauls Martin von Lichtenstein"
     },
     {
       "place": "roettingen"
+    },
+    {
+      "place": "wachbach"
     },
     {
       "place": "wenkheim"

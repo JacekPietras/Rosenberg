@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1616",
   "label": "Uissigheim",
   "research": "The Neuenstein archive records Georg Sigmund von Rosenberg’s announcement of a hunt in the Münster district. 1586_4.json names Georg Sigmund and his brothers in the transfer of half Münster village and Haltenbergstetten assets, and 1586-08-08.json records his Haltenbergstetten fief. The distinctive person and precise estate district support the Uissigheim Rosenberg family.",
@@ -11,10 +10,15 @@
       "english": "Hohenlohe against Rosenberg: Georg Siegmund von Rosenberg announces his planned hunt on the Münster district.\n\nDate range: 1616\n\nExtent: items 1–2"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Georg Siegmund von Rosenberg"
-    },
+      "person": "Georg Siegmund von Rosenberg",
+      "type": "generic",
+      "content": "announced his planned hunt on the Münster district."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "hohenlohe"
     },

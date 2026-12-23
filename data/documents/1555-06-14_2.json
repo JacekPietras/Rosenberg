@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1555-06-14",
   "label": "Uissigheim",
   "entries": [
@@ -13,10 +12,15 @@
       "english": "Treaty between the former eleven-year members of the Swabian League and Albrecht von Rosenberg and associates, concerning the longstanding dispute and grievances arising from the seizure and retention of Boxberg Castle, together with the town and villages and its other appurtenances."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
-    },
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "settled with the former Swabian League estates a long-running dispute over their seizure and retention of Boxberg House, the town, and villages."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "boxberg-town"
     }

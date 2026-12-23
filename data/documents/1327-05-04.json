@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1327-05-04",
   "label": "Uissigheim",
   "transcribed": true,
@@ -37,46 +36,38 @@
     {
       "person": "alheit_von_neudeck",
       "type": "parent",
-      "of": "Hans von Niedeck"
+      "of": "Hans"
     },
     {
       "person": "alheit_von_neudeck",
       "type": "kin",
       "of": "Eberhard von Uissigheim",
       "ofTitle": [
+        "Bruder",
         "Kellerer zu Bronnbach"
       ],
       "term": "oheim"
     },
     {
       "person": "alheit_von_neudeck",
-      "type": "generic",
-      "content": "donated annual rent from her share of the mill at Rosenberg to Bronnbach Abbey."
+      "type": "estate",
+      "placeIds": [
+        "rosenberg-town"
+      ],
+      "estateType": "sold",
+      "propertyType": "rent",
+      "tenure": "unknown",
+      "description": "Donated an annual 3½-pound Heller rent from her share of the mill, payable at Epiphany and ahead of her other rent there, to Bronnbach Abbey; miller Heinrich Müller acknowledged the rent. It was redeemable for 35 pounds Heller and payable only while the mill rent accrued."
     },
     {
       "person": "alheit_von_neudeck",
       "type": "generic",
-      "content": "endowed an annual Advent service at Bronnbach for the soul of her late husband."
-    },
-    {
-      "person": "Heinrich Müller",
-      "type": "generic",
-      "content": "lived at the mill at Rosenberg."
+      "content": "endowed an annual Advent service at Bronnbach for the soul of her late husband Konrad von Rosenberg, funded by the rent from her mill share; the pastor of Uissigheim, who was assigned a separate rent, had to attend the vigil and anniversary."
     },
     {
       "person": "alheit_von_neudeck",
       "type": "generic",
-      "content": "required the pastor of Uissigheim to attend the vigil and anniversary of the Advent service at Bronnbach."
-    },
-    {
-      "person": "alheit_von_neudeck",
-      "type": "generic",
-      "content": "reserved the right to buy back the rent from Bronnbach Abbey."
-    },
-    {
-      "person": "alheit_von_neudeck",
-      "type": "generic",
-      "content": "promised to ensure that her son would confirm and surrender the rent to Bronnbach Abbey once of age."
+      "content": "promised to ensure that her son Hans would acknowledge and surrender the rent to Bronnbach Abbey when he came of age."
     },
     {
       "person": "vogt_zu_Durn",
@@ -88,18 +79,13 @@
       "content": "was called Alheit’s “Buhle” in the charter."
     },
     {
-      "person": "alheit_von_neudeck",
-      "type": "generic",
-      "content": "appointed [vogt_zu_Durn] as surety for the donation."
-    },
-    {
       "person": "vogt_zu_Durn",
       "personTitle": [
         "Ritter",
         "Vogt zu Dürn"
       ],
       "type": "generic",
-      "content": "was obliged to perform Einlager at Külsheim if Alheit’s son did not confirm the donation."
+      "content": "stood surety for Alheit’s promise that her son would acknowledge and surrender the rent; if he failed, Eberhard had to perform Einlager at Külsheim with one servant and horse until the rent was acknowledged and surrendered."
     },
     {
       "person": "vogt_zu_Durn",
@@ -129,19 +115,6 @@
       "content": "was present as a witness."
     },
     {
-      "person": "Konrad von Bremen",
-      "type": "generic",
-      "content": "was present as a witness."
-    },
-    {
-      "person": "Hans von Bibelach",
-      "personTitle": [
-        "Bruder"
-      ],
-      "type": "generic",
-      "content": "was present as a witness."
-    },
-    {
       "person": "konrad_husband_of_alheit_von_neudeck",
       "personTitle": [
         "Ritter"
@@ -150,6 +123,7 @@
       "diedBefore": "1327-05-05"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Adelheid von Niedeck"

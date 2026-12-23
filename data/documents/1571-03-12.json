@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1571-03-12",
   "label": "Uissigheim",
   "entries": [
@@ -10,12 +9,19 @@
       "english": "Neuenstein, 12 March: Zaisolph von Rosenberg—Haltenbergstetten. Seal: Zaisolph von Rosenberg. Dates: 12 March 1571."
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "personTitle": [
+        "zu Haltenbergstetten"
+      ],
+      "type": "title"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "niederstetten"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

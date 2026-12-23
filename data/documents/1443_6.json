@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1443",
   "label": "Uissigheim",
   "entries": [
@@ -10,10 +9,15 @@
       "english": "Suretyship by Konrad von Weinsberg, Kraft von Hohenlohe, Konrad Schenk von Limpurg, and Anselm von Rosenberg, later also by Georg von Henneberg, for a rent purchase by Wilhelm Count of Castell from Bernhard and Eberhard von Auerbach, secured against the latter's half of the town of Volkach.\n\nTerm: 1443–1447"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Anselm von Rosenberg"
-    },
+      "person": "Anselm von Rosenberg",
+      "type": "generic",
+      "content": "stood surety for the annuity purchase by Count Wilhelm of Castell from Bernhard and Eberhard von Auerbach, secured on their half of the town of Volkach."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Bernhard von Auerbach"
     },

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1440-1472",
   "label": [
     "to review",
@@ -19,12 +18,12 @@
       "english": "Heinrich von Seckendorf (Aberdar line zu Weiltingen). Contents/notes — biographical note: 1440, servant (Gemb. II/117r; Rep. 117/11); married first Margaretha von Rosenberg; married second Brigitta von Eyb (Biedermann, Steigerwald CXVII); died 1472, buried at Kreßberg."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Heinrich von Seckendorf"
-    },
-    {
-      "person": "Margaretha von Rosenberg"
+      "person": "Heinrich von Seckendorf",
+      "type": "spouse",
+      "of": "Margaretha von Rosenberg"
     }
-  ]
+  ],
+  "need_fact_review": false
 }

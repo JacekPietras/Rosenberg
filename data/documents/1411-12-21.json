@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1411-12-21",
   "label": "Uissigheim",
   "transcribed": true,
@@ -56,20 +55,18 @@
     {
       "person": "Engelhard von Rosenberg",
       "type": "generic",
-      "content": "sold their Eigenleute Heinrich Mulner, all his children and descendants, and his lawful wife Anne and all her children, formerly resident at Uffingen, to Ulrich Wambolt and the Teutonic Order house at Mergentheim, jointly with Elisabeth von Bebenburg."
-    },
-    {
-      "person": "Elisabeth von Bebenburg",
-      "personTitle": [
-        "zu Dürn"
-      ],
-      "type": "generic",
-      "content": "sold their Eigenleute Heinrich Mulner, all his children and descendants, and his lawful wife Anne and all her children, formerly resident at Uffingen, to Ulrich Wambolt and the Teutonic Order house at Mergentheim, jointly with Engelhard von Rosenberg."
+      "content": "sold his serfs Heinrich Mulner, all his children and descendants, and Heinrich’s wife Anne and her children to Ulrich Wambolt and the Teutonic House at Mergentheim for eight Rhenish gulden, jointly with Else von Bebenburg, widow of Eberhard von Rosenberg."
     },
     {
       "person": "Engelhard von Rosenberg",
       "type": "generic",
-      "content": "had their seal affixed to the charter for themselves and their heirs."
+      "content": "sealed the charter for himself and his heirs."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "uiffingen"
     }
   ]
 }

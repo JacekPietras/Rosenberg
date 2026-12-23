@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1533",
   "label": "Uissigheim",
   "entries": [
@@ -34,68 +33,43 @@
       "personTitle": [
         "zu Rosenberg"
       ],
-      "type": "generic",
-      "content": "was asked in writing by Wilhelm von Eberstein, Wilhelm von Limpurg and Barbara von Wertheim to receive his fiefs."
-    },
-    {
-      "person": "Lorenz von Rosenberg",
-      "personTitle": [
-        "zu Rosenberg"
-      ],
-      "type": "generic",
-      "content": "handed over the Wertheim fiefs to his son Hans."
-    },
-    {
-      "person": "Lorenz von Rosenberg",
-      "personTitle": [
-        "zu Rosenberg"
-      ],
-      "type": "generic",
-      "content": "had received the Wertheim fiefs from Michael von Wertheim."
-    },
-    {
-      "person": "Lorenz von Rosenberg",
-      "personTitle": [
-        "zu Rosenberg"
-      ],
       "type": "parent",
       "of": "Hans von Rosenberg"
+    },
+    {
+      "person": "Lorenz von Rosenberg",
+      "personTitle": [
+        "zu Rosenberg"
+      ],
+      "type": "generic",
+      "content": "had received fiefs from Count Michel of Wertheim and transferred the Wertheim fiefs to his son Hans."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "person": "Barbara von Wertheim",
+      "personTitle": [
+        "Graf von Wertheim"
+      ]
+    },
+    {
+      "place": "limpurg"
+    },
+    {
+      "person": "Michael von Wertheim",
+      "personTitle": [
+        "Graf von Wertheim"
+      ]
+    },
+    {
+      "place": "wertheim"
     },
     {
       "person": "Wilhelm von Eberstein",
       "personTitle": [
         "Graf von Eberstein"
-      ],
-      "type": "title"
-    },
-    {
-      "person": "Wilhelm von Limpurg",
-      "personTitle": [
-        "Schenk"
-      ],
-      "type": "title"
-    },
-    {
-      "person": "Michael von Wertheim",
-      "personTitle": [
-        "Graf zu Wertheim"
-      ],
-      "type": "title"
-    },
-    {
-      "person": "Barbara von Wertheim",
-      "personTitle": [
-        "Graf zu Wertheim"
-      ],
-      "type": "title"
-    }
-  ],
-  "mention": [
-    {
-      "place": "limpurg"
-    },
-    {
-      "place": "wertheim"
+      ]
     }
   ]
 }

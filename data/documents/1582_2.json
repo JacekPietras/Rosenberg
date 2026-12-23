@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1582",
   "label": "Uissigheim",
   "entries": [
@@ -18,18 +17,104 @@
   ],
   "facts": [
     {
-      "subject": "the von Rosenberg brothers and cousins",
-      "type": "generic",
-      "content": "received their respective shares of Würzburg Mannlehen, including chapel, farms, rents and tithes."
-    }
-  ],
-  "mention": [
+      "person": "Hans Christoph von Rosenberg",
+      "personTitle": [
+        "zu Essingen"
+      ],
+      "type": "title"
+    },
+    {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "zu Haltenbergstetten"
+      ],
+      "type": "title"
+    },
     {
       "person": "Albrecht Christoph von Rosenberg",
       "personTitle": [
         "zu Haltenbergstetten"
-      ]
+      ],
+      "type": "title"
     },
+    {
+      "person": "Georg Siegmund von Rosenberg",
+      "personTitle": [
+        "zu Haltenbergstetten"
+      ],
+      "type": "title"
+    },
+    {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "zu Waldmannshofen"
+      ],
+      "type": "death",
+      "diedBefore": "1582"
+    },
+    {
+      "subject": "the von Rosenberg family",
+      "type": "estate",
+      "placeIds": [
+        "waldmannshofen-castle"
+      ],
+      "estateType": "acquired",
+      "propertyType": "office",
+      "tenure": "fief"
+    },
+    {
+      "subject": "the von Rosenberg family",
+      "type": "estate",
+      "placeIds": [
+        "guelchsheim"
+      ],
+      "estateType": "acquired",
+      "propertyType": "estate",
+      "tenure": "fief",
+      "description": "Received two farms at Gülchsheim in the respective shares of the named Rosenberg family members."
+    },
+    {
+      "subject": "the von Rosenberg family",
+      "type": "estate",
+      "placeIds": [
+        "steinach"
+      ],
+      "estateType": "acquired",
+      "propertyType": "rent",
+      "tenure": "fief",
+      "description": "Received an annual rent of one florin and one Shrovetide chicken from an estate at Steinach below Brauneck."
+    },
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "received grain, oats and summer fowl from a farm at Geiselheim as part of the fiefs granted in their respective shares."
+    },
+    {
+      "subject": "the von Rosenberg family",
+      "type": "estate",
+      "placeIds": [
+        "guelchsheim"
+      ],
+      "estateType": "acquired",
+      "propertyType": "tithe",
+      "tenure": "fief",
+      "description": "Received the tithe at Gülchsheim with its appurtenances in the respective shares of the named family members."
+    },
+    {
+      "person": "Erasmus von Rosenberg",
+      "personDeceased": true,
+      "type": "generic",
+      "content": "was named in an earlier grant from Konrad von Rosenberg and the Würzburg foundation."
+    },
+    {
+      "person": "Kunz von Rosenberg",
+      "personDeceased": true,
+      "type": "generic",
+      "content": "was named in an earlier grant from Konrad von Rosenberg and the Würzburg foundation."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Bischof Julius",
       "personTitle": [
@@ -38,34 +123,7 @@
       ]
     },
     {
-      "person": "Georg Siegmund von Rosenberg",
-      "personTitle": [
-        "zu Haltenbergstetten"
-      ]
-    },
-    {
       "place": "guelchsheim"
-    },
-    {
-      "person": "Hans Christoph von Rosenberg",
-      "personTitle": [
-        "zu Essingen"
-      ]
-    },
-    {
-      "person": "Konrad von Rosenberg",
-      "personTitle": [
-        "zu Haltenbergstetten"
-      ]
-    },
-    {
-      "person": "Konrad von Rosenberg",
-      "personTitle": [
-        "zu Waldmannshofen"
-      ]
-    },
-    {
-      "person": "Kunz von Rosenberg"
     },
     {
       "place": "rosenberg-town"

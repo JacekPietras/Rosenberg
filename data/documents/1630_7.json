@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1630",
   "label": "Uissigheim",
   "entries": [
@@ -10,10 +9,15 @@
       "english": "Parish of Waldmannshofen.\n\nTerm: 1590, 1630, 1648–1650, 1662–1663\n\nContains: 2. Communication from Albrecht Christoph von Rosenberg to the Ansbach government concerning the impending reformation of the parish of Waldmannshofen by Würzburg and the possible confiscation of his properties, 1630;\n\nExtent: 1 volume."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
-    },
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "informed the Ansbach government of Würzburg’s planned reform of the Waldmannshofen parish and possible confiscation of his property."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "waldmannshofen"
     },

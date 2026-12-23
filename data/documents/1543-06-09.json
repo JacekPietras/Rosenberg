@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1543-06-09",
   "label": "Uissigheim",
   "entries": [
@@ -30,9 +29,12 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Hans Karius von Rosenberg"
+      "person": "Hans Karius von Rosenberg",
+      "type": "generic",
+      "content": "issued a feudal acknowledgment to the guardianship of Count Michel the Younger concerning the military and castle fiefs listed in the associated record."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

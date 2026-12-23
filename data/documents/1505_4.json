@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1505",
   "label": "Uissigheim",
   "entries": [
@@ -10,12 +9,14 @@
       "english": "Feudal register of Bishop Philipp von Rosenberg.\n\nCoverage period: 1505-1512\n\nExtent: 121 folios"
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Philipp von Rosenberg",
       "personTitle": [
         "Bischof"
-      ]
+      ],
+      "type": "title"
     }
-  ]
+  ],
+  "need_fact_review": false
 }

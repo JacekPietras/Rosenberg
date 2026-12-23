@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1744-06-14",
   "label": "Uissigheim",
   "entries": [
@@ -13,16 +12,30 @@
       "english": "Johann Friedrich, Graf zu Castell, enfeoffs Fortunatus Dominicus and Gallus Ignatius, both von Jacob, as a male fief with one third of the tithe at Adelhoffen, which Konrad von Rosenberg der Ältere zu Waldmannshofen had previously held. After the death of the last agnate of this family, Albrecht Christoph, the tithe reverted initially to the County, but was then enfeoffed to Julius Albrecht von Wolffskehl von Reichenberg. It subsequently passed by purchase to Valentin Voit von Saltzburg, Privy Councillor and Chief Magistrate zu Uffenheim in the service of Brandenburg-Ansbach; from him to Ludwig Philipp von Wentzingroth, Colonel and Vizekommandant zu Erffurth in the service of Electoral Mainz; and finally to Johann Gallus Jakob, Imperial Court, War, and Chamber Councillor. After his death, his four sons Fortunatus Dominicus, Philipp Adam Joseph, Johann Philipp, and Gallus Ignatius were enfeoffed with it, and then Fortunatus Dominicus and Gallus Ignatius alone. Sealer: Johann Friedrich, Graf.\n\nSealing/authentication: Seal attached to a parchment tag in a wooden case."
     }
   ],
-  "mention": [
-    {
-      "place": "brandenburg"
-    },
+  "facts": [
     {
       "person": "Konrad von Rosenberg",
       "personTitle": [
         "der Ältere",
         "zu Waldmannshofen"
-      ]
+      ],
+      "type": "estate",
+      "placeIds": [
+        "adelhofen"
+      ],
+      "estateType": "kept",
+      "propertyType": "tithe",
+      "tenure": "unknown",
+      "description": "Held the third part of the tithe at Adelhofen."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "adelhofen"
+    },
+    {
+      "place": "brandenburg"
     },
     {
       "place": "mainz"

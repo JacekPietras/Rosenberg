@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1325-10-25",
   "label": "Uissigheim",
   "entries": [
@@ -30,9 +29,12 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Adelheid von Uissigheim"
+      "person": "Adelheid von Uissigheim",
+      "type": "generic",
+      "content": "sealed Hiltgunt von Steinsfeld’s grant of an annual rent to Gnadental convent."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

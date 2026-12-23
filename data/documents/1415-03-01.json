@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1415-03-01",
   "label": "Uissigheim",
   "entries": [
@@ -24,15 +23,20 @@
       ]
     }
   ],
-  "mention": [
-    {
-      "place": "nuremberg"
-    },
+  "facts": [
     {
       "person": "schultheiss_zu_nurnberg",
       "personTitle": [
         "Schultheiß zu Nürnberg"
-      ]
+      ],
+      "type": "generic",
+      "content": "With the Nürnberg aldermen, issued a court record documenting the sale of an inheritance right in a property at Weyterstorff."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "nuremberg"
     }
   ]
 }

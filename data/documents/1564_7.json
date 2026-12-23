@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1564",
   "label": "Uissigheim",
   "entries": [
@@ -42,10 +41,16 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
-    },
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "raised cavalry in Franconia, reportedly for the emperor.",
+      "date": "1564-12"
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "grumbach"
     },

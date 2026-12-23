@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1619",
   "label": "Uissigheim",
   "research": "The Ludwigsburg archive identifies Georg Sigmund von Rosenberg zu Haltenbergstetten as issuer of a 1,000-gulden rent bond for the Odenwald canton. 1586-08-08.json identifies that same individual’s Haltenbergstetten fief, a Franconian estate in data/books/ai_2026.json.",
@@ -19,12 +18,15 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Georg Siegmund von Rosenberg",
       "personTitle": [
         "zu Haltenbergstetten"
-      ]
+      ],
+      "type": "generic",
+      "content": "issued a 1,000-gulden rent-charge bond to the Odenwald canton."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

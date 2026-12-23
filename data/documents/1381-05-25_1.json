@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1381-05-25",
   "label": "Uissigheim",
   "entries": [
@@ -24,30 +23,15 @@
   ],
   "facts": [
     {
-      "person": "vogt_zu_Lauda",
+      "person": "Eberhard von Rosenberg",
       "personTitle": [
         "Ritter"
       ],
       "type": "generic",
-      "content": "purchased Boxberg Castle and town with Konrad von Rosenberg, Ritter, and Konrad and Arnold von Rosenberg, Edelknechte, from the Order of St. John."
-    },
-    {
-      "person": "arnold_brother_of_vogt_zu_Lauda",
-      "personTitle": [
-        "Edelknecht"
-      ],
-      "type": "generic",
-      "content": "purchased Boxberg Castle and town with Konrad and Eberhard von Rosenberg, Ritter, and Konrad von Rosenberg, Edelknecht, from the Order of St. John."
-    },
-    {
-      "person": "vogt_zu_Lauda",
-      "personTitle": [
-        "Ritter"
-      ],
-      "type": "generic",
-      "content": "undertook, together with the other purchasers, to discharge the rents owed by the Order of St. John to Würzburg Cathedral and Engelhard von Rosenberg from the Boxberg properties."
+      "content": "with Konrad von Rosenberg, Ritter, Konrad von Rosenberg, Edelknecht, and Arnold von Rosenberg, Edelknecht, purchased Boxberg Castle and town with their rights and appurtenances, the church patronage rights at Wölchingen, Schillingstadt, Assumstadt, and Bobstadt, and Wölchingen parish property from the Order of St John for 18,000 gulden. The buyers also undertook to discharge the Order’s obligations to Würzburg Cathedral and Engelhard von Rosenberg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Arnold von Berlichingen",

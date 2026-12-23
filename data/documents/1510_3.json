@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1510",
   "label": "Uissigheim",
   "entries": [
@@ -10,11 +9,19 @@
       "english": "Correspondence of Michael II von Wertheim, Graf, and/or Barbara von Wertheim, Gräfin with the lords von Rosenberg concerning the village of Buchen.\n\nPeriod: 1510, 1515, 1525, 1541"
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "corresponded with Count Michael II and Countess Barbara von Wertheim about the village of Buchen"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Barbara von Wertheim",
       "personTitle": [
-        "Graf"
+        "Graf von Wertheim"
       ]
     },
     {

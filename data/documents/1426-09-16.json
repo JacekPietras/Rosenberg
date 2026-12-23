@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1426-09-16",
   "label": "Uissigheim",
   "entries": [
@@ -18,12 +17,16 @@
       ]
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans",
       "personTitle": [
         "Abt zu Bronnbach"
       ]
+    },
+    {
+      "place": "hochhausen"
     },
     {
       "place": "rosenberg-town"

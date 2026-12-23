@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1610",
   "label": "Uissigheim",
   "research": "The brief entry names Georg Sigmund von Rosenberg acting for Hans Christoph von Seckendorff in respect of Ober-Altenbawr. 1610-08-24.json records the same guardian, ward and tithe at Obern Alten Bauer, identifying Georg Sigmund zu Haltenbergstetten and the ward’s father Gottfried. 1604-11-12.json documents their guardianship and the widow Katharina née Rosenberg. The same parties and fief support Uissigheim.",
@@ -11,10 +10,15 @@
       "english": "Georg Siegmund von Rosenberg acting for Hans Christoph von Seckendorf of Oberaltenbawr.\n\nSeal: Georg Siegmund von Rosenberg.\n\nDate span: 1610\n\nExtent: 1 charter."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Georg Siegmund von Rosenberg"
-    },
+      "person": "Georg Siegmund von Rosenberg",
+      "type": "generic",
+      "content": "acted on behalf of Hans Christoph von Seckendorf of Oberaltenbawr and sealed a charter."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Hans Christoph von Seckendorf"
     }

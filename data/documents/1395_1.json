@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1395",
   "label": "Uissigheim",
   "research": "The Hohenlohe archive abstract identifies only Arnold von Rosenberg, Edelknecht, and an indemnity, without beneficiary, estate or relationship. Arnold the younger of Boxberg is attested in 1394-01-30.json and with his brother Eberhard in 1395-01-27.json and 1395-08-23.json, making Uissigheim plausible, but the brief abstract does not identify this Arnold as that man. Name and archive searches did not resolve the transaction; the archive supplies original images for further reading. No proposal without a distinguishing link.",
@@ -30,12 +29,15 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Arnold von Rosenberg",
       "personTitle": [
         "Edelknecht"
-      ]
+      ],
+      "type": "generic",
+      "content": "undertook to hold another party harmless (Schadloshaltung) in a charter bearing his seal."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

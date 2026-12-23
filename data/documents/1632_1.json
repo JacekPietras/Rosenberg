@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1632",
   "label": "Uissigheim",
   "entries": [
@@ -10,9 +9,13 @@
       "english": "Division of Albrecht Christoph von Rosenberg’s estate\n\nDates: 1632–1651"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
+      "person": "Albrecht Christoph von Rosenberg",
+      "personDeceased": true,
+      "type": "generic",
+      "content": "his estate was the subject of a division recorded from 1632 to 1651 (records cover 1632–1651)."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1387-01-07",
   "label": "Uissigheim",
   "transcribed": true,
@@ -47,10 +46,11 @@
       ],
       "estateType": "sold",
       "propertyType": "rent",
-      "tenure": "allodial",
-      "description": "Sold jointly with her husband Kunz von Hartheim to Abbot Rudolf and the convent of Bronnbach, for 42 Rhenish gulden, their rents and dues in money, hens and geese in the village and district of Bütthard."
+      "description": "Sold jointly with her husband Kunz von Hartheim to Abbot Rudolf and the convent of Bronnbach, for 42 Rhenish gulden, their rents and dues in money, hens and geese in the village and district of Bütthard.",
+      "tenure": "allodial"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bischofsheim"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1625",
   "label": [
     "to review",
@@ -16,10 +15,15 @@
       "english": "Hohenlohe versus Rosenberg: Two letters: (1) a notification letter to Georg Siegmund von Rosenberg concerning the establishment of a joint hunt at Münster; (2) a letter from Rosenberg approving the hunt.\n\nDate range: 1625.\n\nExtent: items 1–2."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Georg Siegmund von Rosenberg"
-    },
+      "person": "Georg Siegmund von Rosenberg",
+      "type": "generic",
+      "content": "approved the establishment of a communal hunt at Münster."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "hohenlohe"
     },

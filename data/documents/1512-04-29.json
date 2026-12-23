@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1512-04-29",
   "label": "Uissigheim",
   "entries": [
@@ -65,6 +64,7 @@
       "content": "transferred all his property and possessions to his cousins Jörg Hansen and Eberhard von Rosenberg zu Boxberg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Georg Hans von Rosenberg",

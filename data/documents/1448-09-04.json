@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1448-09-04",
   "label": "Uissigheim",
   "entries": [
@@ -20,6 +19,7 @@
       "content": "served as a councillor to the Palatine Count and helped conclude a settlement between Count Diether of Isenburg-Büdingen and the city of Gelnhausen."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "gelnhausen"

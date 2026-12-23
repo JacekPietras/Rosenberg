@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1566",
   "label": "Uissigheim",
   "entries": [
@@ -42,6 +41,14 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "was the subject of discussions at the Diet of Augsburg in April–June 1566."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Rosenberg"

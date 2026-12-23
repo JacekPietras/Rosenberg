@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1318-04-24",
   "place": "aschaffenburg",
   "label": "Uissigheim",
@@ -27,16 +26,9 @@
       ],
       "type": "generic",
       "content": "exchanged his Hildbrandzellen fiefs with Bronnbach Abbey for a Hube in the district of Uissigheim, which he took as a fief from Mainz."
-    },
-    {
-      "person": "Peter von Mainz",
-      "personTitle": [
-        "Erzbischof von Mainz"
-      ],
-      "type": "generic",
-      "content": "approved Arnold von Uissigheim’s exchange of fiefs."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aschaffenburg"

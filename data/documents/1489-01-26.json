@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1489-01-26",
   "label": [
     "to review",
@@ -24,9 +23,17 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Mathilde von Rosenberg"
+      "person": "Wolfgang Zülnhardt",
+      "type": "spouse",
+      "of": "Mathilde von Rosenberg"
+    },
+    {
+      "person": "Mathilde von Rosenberg",
+      "type": "generic",
+      "content": "received for life an annual rent of 30 florins from Wolfgang von Zülnhardt, which he held from his lord."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

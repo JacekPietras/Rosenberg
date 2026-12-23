@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1362-05-14",
   "place": "neumarkt",
   "label": "Uissigheim",
@@ -24,12 +23,8 @@
         "Vizedom zu Amberg"
       ],
       "type": "generic",
-      "content": "held administrative authority over Ruprecht’s subjects in Bavaria."
-    },
-    {
-      "person": "Ruprecht",
-      "type": "generic",
-      "content": "commanded his Bavarian subjects to obey Konrad von Rosenberg’s orders, or those of the regional scribe if Konrad was absent."
+      "content": "was the official whose commands Ruprecht ordered his Bavarian subjects to obey, or those of the regional scribe in Konrad’s absence."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

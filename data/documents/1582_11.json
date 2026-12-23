@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1582",
   "label": "Uissigheim",
   "entries": [
@@ -13,6 +12,14 @@
       "english": "1. Territorial and hereditary homages, files 11–13.\n\nContents/inserted notes: 1. Includes, among other things, a dispute with the von Rosenberg zu Waldmannshofen over the homage of Frauental Abbey's subjects (1582)."
     }
   ],
+  "facts": [
+    {
+      "subject": "the Lords von Rosenberg zu Waldmannshofen",
+      "type": "generic",
+      "content": "were in dispute over the homage owed by subjects of Frauental Abbey."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

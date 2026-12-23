@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1598",
   "label": "Uissigheim",
   "entries": [
@@ -13,6 +12,14 @@
       "english": "Disputes between Hans Christoph and Hans Georg von Berlichingen and Hans Karius von Rosenberg, who was accused of having unlawfully taken several animals from the herdsmen’s pasture on the Hüngheim estate."
     }
   ],
+  "facts": [
+    {
+      "person": "Karius von Rosenberg",
+      "type": "generic",
+      "content": "was accused of unlawfully taking several animals from the herdsmen’s pasture on the Hüngheim district."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans Christoph von Berlichingen"

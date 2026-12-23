@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1354-03-12",
   "label": "Uissigheim",
   "entries": [
@@ -29,12 +28,17 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Eberhard von Uissigheim",
+      "type": "generic",
+      "content": "stood surety for Berthold von Grumbach and his wife Kunigunde in their sale to Triefenstein Abbey of property at Erlenbach and revenues at Hausen."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Berthold von Grumbach"
-    },
-    {
-      "person": "Eberhard von Uissigheim"
     },
     {
       "place": "erlenbach"

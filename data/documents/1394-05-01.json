@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1394-05-01",
   "label": "Uissigheim",
   "entries": [
@@ -18,6 +17,17 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Kunz von Uissigheim",
+      "personTitle": [
+        "der Ältere"
+      ],
+      "type": "generic",
+      "content": "Acted as guardian, with Fritz Huttener, for the children of Götz von Uissigheim in selling rents and dues from their Steinhaus at Uissigheim to Konrad von Uissigheim the Younger for 125 gulden."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Götz von Uissigheim"
@@ -26,12 +36,6 @@
       "person": "Konrad von Uissigheim",
       "personTitle": [
         "der Jüngere"
-      ]
-    },
-    {
-      "person": "Kunz von Uissigheim",
-      "personTitle": [
-        "der Ältere"
       ]
     },
     {

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1606-02-20",
   "label": "Uissigheim",
   "entries": [
@@ -10,12 +9,20 @@
       "english": "Knight Albrecht Christoph von Rosenberg advocates for his subject, the baker Hans Brümmer of Uffingen, to ensure that the purchase contract with Christoph Schürger, miller of Waldenhausen, is observed.\n\nDate span: 20 February 1606\n\nContains: Petition by Hans Brümmer (15 June 1608); letter from the village community of Uffingen (18 July 1608). Also included: transcription of Albrecht Christoph von Rosenberg’s letter.\n\nExtent: 3 documents."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Albrecht Christoph von Rosenberg",
       "personTitle": [
         "Ritter"
-      ]
+      ],
+      "type": "generic",
+      "content": "advocated for his subject Hans Brümmer of Uffingen to ensure that Brümmer’s purchase contract with Christoph Schürger was observed."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "uiffingen"
     }
   ]
 }

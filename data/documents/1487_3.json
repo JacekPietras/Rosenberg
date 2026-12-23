@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1487",
   "label": "Uissigheim",
   "entries": [
@@ -38,6 +37,7 @@
       ]
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Arnold von Rosenberg"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1478-02-09",
   "label": "Uissigheim",
   "entries": [
@@ -15,17 +14,31 @@
   ],
   "facts": [
     {
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "Was among the Rosenbergs in court proceedings brought by the Ritterstift over rights in Kirchheim."
+    },
+    {
+      "person": "Arnold von Rosenberg",
+      "type": "generic",
+      "content": "Was among the Rosenbergs in court proceedings brought by the Ritterstift over rights in Kirchheim."
+    },
+    {
       "person": "Michael von Rosenberg",
       "type": "generic",
-      "content": "was a party to court proceedings brought by the Ritterstift concerning rights in Kirchheim."
+      "content": "Was among the Rosenbergs in court proceedings brought by the Ritterstift over rights in Kirchheim."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Georg Arnold von Rosenberg"
     },
     {
       "place": "kirchheim"
+    },
+    {
+      "place": "rosenberg-town"
     }
   ]
 }

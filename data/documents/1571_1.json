@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1571",
   "label": "Uissigheim",
   "entries": [
@@ -20,9 +19,10 @@
     {
       "person": "Albrecht von Rosenberg",
       "type": "generic",
-      "content": "was in a dispute with his brother-in-law Adolf Hermann Riedesel."
+      "content": "was in a dispute with his brother-in-law Adolf Hermann Riedesel zu Eisenbach."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Georg Hund von Wenkheim"

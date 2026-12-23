@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1323-03-17",
   "label": "Uissigheim",
   "entries": [
@@ -118,12 +117,16 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "renounced his rights and claims to the farm at Breitenau and a meadow between Dörlesberg and the Botenmühle, together with his family and Eberhard von Uissigheim and his family, in favor of Bronnbach Abbey."
+      "content": "renounced his rights and claims to the farm at Breitenau and the meadow between Dörlesberg and the Botenmühle, together with the families of Arnold and Eberhard von Uissigheim, in favor of Bronnbach Abbey for a one-time compensation and annual rent."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bronnbach"
+    },
+    {
+      "place": "dorlesberg"
     },
     {
       "person": "Eberhard von Rannenberg"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1461",
   "place": "–",
   "label": [
@@ -17,15 +16,20 @@
       "english": "King Frederick sends the same communication to Ulrich von Rosenberg."
     }
   ],
+  "facts": [
+    {
+      "person": "Ulrich von Rosenberg",
+      "type": "generic",
+      "content": "Was named as recipient of a further royal letter or instrument in the same context as the preceding record; the catalog note gives no additional detail."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "König Friedrich",
       "personTitle": [
         "König"
       ]
-    },
-    {
-      "person": "Ulrich von Rosenberg"
     }
   ]
 }

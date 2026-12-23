@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1453",
   "label": "Uissigheim",
   "entries": [
@@ -25,9 +24,21 @@
       ],
       "type": "generic",
       "content": "redeemed Amt Klingenberg from the heirs of Konrad von Rosenberg and undertook to pay some of their debts."
+    },
+    {
+      "subject": "The heirs of Konrad von Rosenberg",
+      "type": "generic",
+      "content": "Held Amt Klingenberg as a pledge until Bishop Gotfried of Limpurg redeemed it and undertook repayment of some of their debts."
     }
   ],
+  "need_fact_review": false,
   "mention": [
+    {
+      "person": "Bischof Gotfried",
+      "personTitle": [
+        "Bischof zu Limpurg"
+      ]
+    },
     {
       "person": "Konrad von Rosenberg"
     },

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1581",
   "label": "Uissigheim",
   "entries": [
@@ -13,15 +12,20 @@
       "english": "Witness statements in the case of Würzburg against Zaisolph von Rosenberg, or his heirs and their guardians von Vellberg, von Steinau called Steinrück, and Geyer von Giebelstadt, concerning hunting rights in the so-called Küheholz in the Dunzendorf district."
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "was a party, or his heirs were parties, in a Würzburg case concerning hunting rights in the Küheholz at Dunzendorf."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "giebelstadt"
     },
     {
       "place": "wurzburg"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

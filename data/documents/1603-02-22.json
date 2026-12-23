@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1603-02-22",
   "label": "Uissigheim",
   "research": "The bond names Georg Sigmund von Rosenberg zu Haltenbergstetten, Gnötzheim zu Schüpf as lender and brother-in-law of Gottfried von Seckendorff. 1582_2.json names Georg Siegmund with his brothers and kin at Haltenbergstetten and Waldmannshofen, identifying the Uissigheim house. The multiple seats and exact name distinguish him.",
@@ -14,18 +13,31 @@
       "english": "Gotfried von Seckendorf zu Vntern und Obern Zehn acknowledges that he owes his brother-in-law Georg Siegmund von Rosenberg zu Niederstetten zu Gnetzheim zu Schupff 1,000 fl (at 15 batzen or 60 kr), on which he will pay annual interest of 50 fl at Cathedra Petri [February 22]; a half-year notice period is agreed. Witnesses: (1) Hans Wolf Fuchß von Dornheim zu Neidenfelß; (2) Hans Conrad von Wollmerßhausen zu Amlichßhagen und Burlesschwaben; (3) Hans Georg von Lenderßhaim zu Altenn Muhr; and (4) Hans Sigmund von Craylßheim zu Alten Schönbach. Seals and signatures: A and witnesses 1–4, in order."
     }
   ],
-  "mention": [
+  "facts": [
+    {
+      "person": "Gotfried von Seckendorf",
+      "type": "kin",
+      "of": "Georg Siegmund von Rosenberg",
+      "ofTitle": [
+        "zu Gnötzheim",
+        "zu Niederstetten",
+        "zu Schüpf"
+      ],
+      "term": "Schwager"
+    },
     {
       "person": "Georg Siegmund von Rosenberg",
       "personTitle": [
         "zu Gnötzheim",
         "zu Niederstetten",
         "zu Schüpf"
-      ]
-    },
-    {
-      "person": "Gotfried von Seckendorf"
-    },
+      ],
+      "type": "generic",
+      "content": "was owed 1,000 florins by his brother-in-law Gottfried von Seckendorff, who promised annual interest of 50 florins and a half-year notice period."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Hans Konrad von Wollmershausen"
     }

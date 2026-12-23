@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1488-01-19",
   "label": "Uissigheim",
   "entries": [
@@ -32,7 +31,7 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "claimed 500 florins in grain that he had lent to Bishop Johann von Brunn."
+      "content": "claimed 500 florins’ worth of grain that he had lent to Bishop Johann von Brunn."
     },
     {
       "person": "Hieronymus von Rosenberg",
@@ -43,6 +42,7 @@
       "content": "had his claims against Bishop Rudolf settled by Michael von Schwarzenburg, Christoph Marschall, Ritter, and Johann Hobach; the settlement stated that the bishop owed him nothing."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Christoph Marschalk",

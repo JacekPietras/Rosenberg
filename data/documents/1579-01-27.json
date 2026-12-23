@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1579-01-27",
   "label": "Uissigheim",
   "entries": [
@@ -14,10 +13,14 @@
     {
       "person": "Hans Christoph von Rosenberg",
       "type": "generic",
-      "content": "acted with Georg Dietrich von Bodigheim and Heinrich von Fleckenstein as guardian of Rudolf von Zeitzheim’s children in an agreement with the community of Bechingen."
+      "content": "served with Georg Dietrich von Bödigheim and Heinrich von Fleckenstein as guardian of the children of Rudolf von Zeitzheim in an agreement with the community of Bechingen."
     }
   ],
+  "need_fact_review": false,
   "mention": [
+    {
+      "person": "Georg Dietrich von Bödigheim"
+    },
     {
       "person": "Heinrich von Fleckenstein"
     }

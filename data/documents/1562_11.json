@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1562-1580",
   "label": "Uissigheim",
   "entries": [
@@ -22,18 +21,23 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "personTitle": [
+        "zu Haltenbergstetten"
+      ],
+      "type": "generic",
+      "content": "was in a boundary dispute with Veit von Lichtenstein zum Geyersberg over the placement of boundary stones between Gnötzheim and Ippesheim."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "gnoetzheim"
     },
     {
       "person": "Veit von Lichtenstein"
-    },
-    {
-      "person": "Zaisolph von Rosenberg",
-      "personTitle": [
-        "zu Haltenbergstetten"
-      ]
     }
   ]
 }

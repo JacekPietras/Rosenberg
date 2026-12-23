@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1574-1605",
   "label": "Uissigheim",
   "entries": [
@@ -13,18 +12,23 @@
       "english": "Complaint by Zaisolph von Rosenberg zu Haltenbergstetten against the collegiate foundation, Oberzell Monastery, and Hans Konrad von Ehenheim concerning redemption of one third of the tithe at Gülchsheim."
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "personTitle": [
+        "zu Haltenbergstetten"
+      ],
+      "type": "generic",
+      "content": "was plaintiff in a lawsuit concerning redemption of one third of the tithe at Gülchsheim."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "guelchsheim"
     },
     {
       "person": "Hans Konrad von Ehenheim"
-    },
-    {
-      "person": "Zaisolph von Rosenberg",
-      "personTitle": [
-        "zu Haltenbergstetten"
-      ]
     }
   ]
 }

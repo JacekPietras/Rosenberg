@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1544",
   "label": "Uissigheim",
   "entries": [
@@ -554,19 +553,9 @@
   ],
   "facts": [
     {
-      "person": "Michael von Rosenberg",
+      "subject": "the heirs of Jörg von Rosenberg",
       "type": "generic",
-      "content": "sold his share in Gräffingen and Hachtel am Ahorn and income properties at Uiffingen."
-    },
-    {
-      "person": "Hans Melchior von Steinkallenfels",
-      "type": "generic",
-      "content": "sold his share in Gräffingen and Hachtel am Ahorn and income properties at Uiffingen."
-    },
-    {
-      "person": "Martin von Zayhern",
-      "type": "generic",
-      "content": "sold his share in Gräffingen and Hachtel am Ahorn and income properties at Uiffingen."
+      "content": "sold their shares in Gräffingen and Hachtel am Ahorn and rent properties at Uiffingen in 1544."
     },
     {
       "person": "Hans Melchior von Steinkallenfels",
@@ -579,9 +568,13 @@
       "of": "Ursula von Rosenberg"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "kupprichhausen"
+    },
+    {
+      "person": "Michael von Rosenberg"
     },
     {
       "place": "rosenberg-town"

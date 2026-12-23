@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1610-1622",
   "label": "Uissigheim",
   "research": "The file concerns a request by the lords von Rosenberg, Stetten and Eger to exempt their bailiwick subjects in the Schüpfergrund from levies and billeting. 1594-04-03.json records Konrad von Rosenberg zu Gnötzheim und Schüpf acquiring dues and rights at Ober- and Unterschüpf, and 1582_10.json identifies Uissigheim heirs’ Schüpf rights. This specific estate interest supports the family, though the file abstract names no individual petitioner.",
@@ -14,6 +13,14 @@
       "english": "Petition by the Lords von Rosenberg, von Stetten, and von Eger requesting that their subjects in the Schüpfer Grund be exempted from the wine and beer excise, purchase tax, and billeting."
     }
   ],
+  "facts": [
+    {
+      "subject": "the Lords von Rosenberg",
+      "type": "generic",
+      "content": "petitioned with the Lords von Stetten and von Eger for their subjects in the Schüpfergrund to be exempted from wine and beer excise, purchase tax and billeting."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1595-1638",
   "label": "Uissigheim",
   "entries": [
@@ -13,6 +12,14 @@
       "english": "Proceedings in the case of Albrecht Christoph and Georg Siegmund von Rosenberg against the bishoprics of Würzburg and Mainz and Bronnbach Abbey, concerning the mandate for distraint, the rights of lordship and jurisdiction attached to the bailiwick, and appointment of the parish priest at Kupprichhausen, along with other rights there. Term: 1157 and following."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg brothers Albrecht Christoph and Georg Siegmund",
+      "type": "generic",
+      "content": "were parties in proceedings against Würzburg, Mainz, and Bronnbach Abbey concerning lordship, jurisdiction, parish appointment, and other rights at Kupprichhausen."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht Christoph von Rosenberg"

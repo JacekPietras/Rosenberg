@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1497-03-21",
   "label": "Uissigheim",
   "entries": [
@@ -22,10 +21,7 @@
     {
       "person": "Michael von Rosenberg",
       "type": "parent",
-      "of": "schultheiss_zu_oggersheim",
-      "ofTitle": [
-        "einspänniger Knecht"
-      ]
+      "of": "Michael Rosenberg"
     },
     {
       "person": "Hans Dentz",
@@ -36,45 +32,38 @@
       "of": "Margaretha Dentz"
     },
     {
-      "person": "Philipp Forstmeister von Gelnhausen",
-      "type": "generic",
-      "content": "arranged the marriage of Michael Rosenberger and Margaretha Dentz at the direction of Philipp, Kurfürst von der Pfalz."
+      "person": "Michael Rosenberg",
+      "type": "spouse",
+      "of": "Margaretha Dentz"
     },
     {
-      "person": "Hans Dentz",
-      "personTitle": [
-        "Ungelter zu Heidelberg"
+      "person": "Michael Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "heidelberg"
       ],
-      "type": "generic",
-      "content": "was to provide Michael Rosenberger with annual income from a stall beneath his house, subject to redemption."
+      "estateType": "acquired",
+      "propertyType": "rent",
+      "tenure": "other",
+      "description": "Was to receive an annual 5 gulden rent from the shop under Hans Dentz’s house until redemption for 100 gulden; the income could be pledged with the knowledge of his father and brother-in-law."
     },
     {
-      "person": "Hans Dentz",
-      "personTitle": [
-        "Ungelter zu Heidelberg"
-      ],
+      "person": "Michael Rosenberg",
       "type": "generic",
-      "content": "was to provide Michael Rosenberger and Margaretha Dentz with a bed and its furnishings."
+      "content": "was to receive a bed and its furnishings from his father-in-law Hans Dentz"
     },
     {
       "person": "Michael von Rosenberg",
       "type": "generic",
-      "content": "was to issue his son Michael Rosenberger a written promise of annual payments, subject to redemption."
+      "content": "was to issue his son Michael Rosenberger a written promise of an annual 5 gulden payment, redeemable for 100 gulden"
     },
     {
-      "person": "Michael von Rosenberg",
+      "person": "Michael Rosenberg",
       "type": "generic",
-      "content": "offered Michael Rosenberger and Margaretha Dentz a further conditional payment without binding himself to it."
-    },
-    {
-      "person": "Philipp",
-      "personTitle": [
-        "Kurfürst von der Pfalz"
-      ],
-      "type": "generic",
-      "content": "sealed the marriage settlement for Michael Rosenberger and Margaretha Dentz."
+      "content": "was to return the couple’s contributed goods to their original family lines if he and Margaretha died without children"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "gelnhausen"

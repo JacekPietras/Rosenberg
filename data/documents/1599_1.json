@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1599-1614",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Mixed disputes between Rosenberg and Electoral Mainz, including hunting and lower court disputes, barren Grieß boundary, serf labor at Hohenstadt"
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "was in disputes with Electoral Mainz concerning hunting rights, lower-court jurisdiction, the barren Grieß district, and corvée at Hohenstadt."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "hohenstadt"

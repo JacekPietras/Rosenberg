@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1413-11-08",
   "label": "Uissigheim",
   "entries": [
@@ -58,6 +57,7 @@
       "content": "issued with the Schöpfen of Nürnberg a sealed copy of Katrein’s testament, made on 27 September 1411, to Konrad Haller for himself and in connection with his guardianship of the Haller benefice."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Konrad Paungartner"

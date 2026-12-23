@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1501-01-08",
   "label": "Uissigheim",
   "entries": [
@@ -55,6 +54,7 @@
       "content": "arbitrated the dispute between Georg, Count of Henneberg and Teutonic Order commander at Mergentheim, and Melchior Sützel von Mergentheim."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Andreas von Grumbach"
@@ -70,6 +70,9 @@
       "personTitle": [
         "Amtmann zu Wildenberg"
       ]
+    },
+    {
+      "place": "wachbach"
     }
   ]
 }

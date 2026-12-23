@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1470",
   "label": "Uissigheim",
   "entries": [
@@ -40,7 +39,8 @@
     {
       "person": "Margaretha Zobel",
       "type": "generic",
-      "content": "declared that she would refrain from all claims for war damage against the Teutonic Order."
+      "content": "declared that she would refrain from all claims for war damage against the Teutonic Order"
     }
-  ]
+  ],
+  "need_fact_review": false
 }

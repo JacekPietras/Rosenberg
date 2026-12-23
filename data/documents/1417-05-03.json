@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1417-05-03",
   "label": "Uissigheim",
   "entries": [
@@ -14,15 +13,14 @@
     {
       "person": "Thomas von Rosenberg",
       "type": "generic",
-      "content": "sold several meadows to Kunz von Rosenberg on their own behalf and on behalf of the hospital at Schüpf."
-    },
-    {
-      "person": "Hans von Rosenberg",
-      "type": "generic",
-      "content": "sold several meadows to Kunz von Rosenberg on their own behalf and on behalf of the hospital at Schüpf."
+      "content": "sold several meadows at Schüpf jointly with Hans von Rosenberg, on their own behalf and on behalf of the hospital there, to Kunz von Rosenberg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
+    {
+      "person": "Hans von Rosenberg"
+    },
     {
       "person": "Kunz von Rosenberg"
     },

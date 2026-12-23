@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1504",
   "label": "Uissigheim",
   "entries": [
@@ -10,17 +9,22 @@
       "english": "Correspondence between Michael II von Wertheim, Graf, and Philipp von Uissigheim, Vogt zu Wertheim, concerning a deferment of payment for Michel Thomas, a Wertheim baker, against his creditors\n\nTerm: 1504\n\nAlso contains: Letter from Michel Thomas to Philipp von Uissigheim, Vogt zu Wertheim\n\nExtent: 8 leaves."
     }
   ],
-  "mention": [
-    {
-      "person": "Michael von Wertheim",
-      "personTitle": [
-        "Graf"
-      ]
-    },
+  "facts": [
     {
       "person": "Philipp von Uissigheim",
       "personTitle": [
         "Vogt zu Wertheim"
+      ],
+      "type": "generic",
+      "content": "corresponded with Count Michael II of Wertheim about a payment extension for the baker Michel Thomas; the file also contains a letter from Thomas to Philipp"
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "person": "Michael von Wertheim",
+      "personTitle": [
+        "Graf von Wertheim"
       ]
     },
     {

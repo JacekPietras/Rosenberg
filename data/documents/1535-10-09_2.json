@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1535-10-09",
   "label": "Uissigheim",
   "entries": [
@@ -21,10 +20,22 @@
   "facts": [
     {
       "person": "Georg von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "schweigern"
+      ],
+      "estateType": "sold",
+      "propertyType": "settlement",
+      "tenure": "unknown",
+      "description": "Sold the other half of the village to Elector Ludwig V of the Palatinate for 12,190 gulden."
+    },
+    {
+      "person": "Georg von Rosenberg",
       "type": "generic",
-      "content": "sold the other half of the village of Schweigern, the castle there, Windischbuch, and the Seehof with their appurtenances to Kurfürst Ludwig V of the Palatinate."
+      "content": "sold Schweigern Castle, the village of Windischbuch, and the Seehof with appurtenances to Elector Ludwig V of the Palatinate for 12,190 gulden."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "schweigern"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1491",
   "label": [
     "to review",
@@ -16,9 +15,12 @@
       "english": "Receipts by Georg von Rosenberg for an annual grant of 100 florins.\n\nTerm: 1491–1503\n\nExtent: One file"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Georg von Rosenberg"
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "issued receipts for an annual grace payment of 100 florins during 1491–1503"
     }
-  ]
+  ],
+  "need_fact_review": false
 }

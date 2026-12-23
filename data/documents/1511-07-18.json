@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1511-07-18",
   "label": "Uissigheim",
   "entries": [
@@ -21,10 +20,15 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Arnold von Rosenberg"
-    },
+      "person": "Arnold von Rosenberg",
+      "type": "generic",
+      "content": "As patron and feudal lord of the Boxberg parish, documented a property exchange by Lienhard Pfeil, Schultheiß of Schwabhausen."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "boxberg-town"
     }

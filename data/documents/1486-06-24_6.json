@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1486-06-24",
   "place": "Köln",
   "label": "Uissigheim",
@@ -11,6 +10,14 @@
       "english": "King Friedrich reminds his councillor Bishop Rudolf II of Würzburg that, in the dispute over the estate of Anselm von Rosenberg, who had killed himself at Prosselsheim Castle and whose estate Rudolf’s predecessor, Bishop Gottfried, had taken into his possession, he subsequently, at the request of the brothers and cousins Georg, Arnold and Friedrich von Rosenberg concerning Kunigunde, who calls herself Anselm’s daughter and believes she has claims to his property, issued an imperial commission against Bishop Rudolf to Archbishop Berthold of Mainz. After considering the matter and finding, on careful deliberation, that Anselm’s property belonged more justly to him as Roman emperor and to the Holy Empire than to anyone else, he has revoked that commission, together with all acts already performed, and taken the case to himself; he has also written to the Archbishop to withdraw entirely from the matter and undertake nothing further, personally or through subdelegates. He therefore commands Bishop Rudolf, by imperial authority and under threat of deprivation, loss of all privileges and rights, and a penalty of 100 marks of gold, most strictly to hand over to him such forfeited property within 15 days after receiving this imperial letter, or to reach an amicable settlement with him concerning it and concerning his and his predecessor’s offense against King and Empire."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "lost the commission concerning Anselm von Rosenberg’s estate when Emperor Friedrich withdrew it and claimed the estate for himself and the Holy Roman Empire."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Anselm von Rosenberg"

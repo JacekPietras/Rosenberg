@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1498-03-19",
   "place": "Freiburg",
   "label": "Uissigheim",
@@ -11,6 +10,14 @@
       "english": "On the Monday after Oculi, the man from Mainz (Archbishop Berthold) presents to the Imperial Assembly the request of the envoys (the electors and princes to negotiate an imperial diet's recess) and explains that it can be inferred from all of King Maximilian's letters that he intends to depart for Freiburg soon. — The dispute between Arnold von Rosenberg and Konrad von Dottenheim, as well as the disputes of Weißenburg and Cologne, are taken up. — On that same Monday afternoon, deliberations follow on the Weißenburg and Cologne affairs. — The more fully described Rosenberg–Tottenheim case, concerning a disputed share in Schupff Castle in Franconia, is heard from Tuesday to Friday (20–23 March) and ends with confirmation of the Chamber Court's judgment in favor of Tottenheim."
     }
   ],
+  "facts": [
+    {
+      "subject": "A. von Rosenberg",
+      "type": "generic",
+      "content": "contested with K. von Tottenheim a share of Schloss Schüpf; the imperial court upheld the judgment in favor of Tottenheim. The Rosenberg claimant’s identity is unresolved."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Arnold von Rosenberg"
@@ -32,6 +39,9 @@
     },
     {
       "place": "oberschuepf"
+    },
+    {
+      "place": "oberschuepf-castle"
     },
     {
       "place": "rosenberg-town"

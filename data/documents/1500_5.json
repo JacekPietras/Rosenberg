@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1500",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Various interest payments.\n\nDates: 1500–1520.\n\nContents: Receipts from the mayor and council of Weikersheim; Sebastian von Adelsheim; Hans von Bachenstein of Röttingen; Marx von Bachenstein; Marcus von Bartenstein; Caspar Hans Bartolome of Neuenstadt on the Kocher; Reymund Beringer; Philipp von Biberehren; Linhart Bruckner; Hans Dür, official at Dombühl; Sophie von Elrichshausen; Ulrich Karge; Sigmund Oberlender of Crailsheim; Wilhelm von Rechberg; Philipp von Seinsheim; Gabriel Senft of Hall; Anna Senft; Hans, Endres, Peter and Jörg die Spelter of Rotenburg; Wiprecht von Thanne; Siegmund von Uissigheim; Simon Vogler of Westernhausen; Dorothea Volck; Michel Volkers’s widow; and Margarete Wenniger.\n\nAlso included: seal of Hans Eisenhart.\n\nExtent: One file."
     }
   ],
+  "facts": [
+    {
+      "person": "Siegmund von Uissigheim",
+      "type": "generic",
+      "content": "issued a receipt included among various rent payment receipts dated 1500–1520"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Marcus von Bartenstein"
@@ -25,9 +32,6 @@
     },
     {
       "person": "Sebastian von Adelsheim"
-    },
-    {
-      "person": "Siegmund von Uissigheim"
     },
     {
       "person": "Wiprecht von Thanne"

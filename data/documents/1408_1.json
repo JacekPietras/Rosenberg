@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1408",
   "label": "Uissigheim",
   "entries": [
@@ -28,6 +27,7 @@
       "content": "renounced his Würzburg fiefs in favor of his son Ulrich von Rosenberg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "wurzburg"

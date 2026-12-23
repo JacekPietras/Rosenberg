@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1429-03-24",
   "label": "Uissigheim",
   "entries": [
@@ -22,6 +21,7 @@
       "content": "sold a small estate at Trenspach to Prior Heinrich and the convent of Andenhusen for 30 Rhenish florins."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Leopold von Bebenburg"

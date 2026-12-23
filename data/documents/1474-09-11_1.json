@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1474-09-11",
   "label": "Uissigheim",
   "entries": [
@@ -19,9 +18,10 @@
     {
       "person": "Friedrich von Rosenberg",
       "type": "generic",
-      "content": "was appointed guardian of the minor children of Friedrich von Fleckenstein until revoked, with authority to administer their affairs and protect their subjects."
+      "content": "was appointed guardian and administrator of Friedrich von Fleckenstein’s minor children, with authority to manage their affairs and protect their subjects."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Diether von Handschuhsheim"

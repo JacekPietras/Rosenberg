@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1347-03-29",
   "place": "Mainz",
   "label": "Uissigheim",
@@ -18,9 +17,10 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "with the other guardians of Mainz added to the pledge on Viernheim held by the Schultheiß Johannes von Weinheim for his payment of a Mainz debt."
+      "content": "with the other guardians of Mainz added 60 small gulden, less 6 shillings Heller, to the pledge on Viernheim held by Johann, reeve of Weinheim, for his payment of a Mainz debt."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans von Bellersheim"

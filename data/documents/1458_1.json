@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1458-1516",
   "label": "Uissigheim",
   "entries": [
@@ -17,14 +16,15 @@
     {
       "person": "Georg von Rosenberg",
       "type": "generic",
-      "content": "was involved in a dispute over enfeoffment with a farm at Impfingen and the tithe at Marpach."
+      "content": "was involved in a dispute with the counts of Rieneck over enfeoffment with a farm at Impfingen and the tithe at Marpach"
     },
     {
       "person": "Hans von Rosenberg",
       "type": "generic",
-      "content": "was involved in a dispute over enfeoffment with a farm at Impfingen and the tithe at Marpach."
+      "content": "was involved in a dispute with the counts of Rieneck over enfeoffment with a farm at Impfingen and the tithe at Marpach"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bischofsheim"

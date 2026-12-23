@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1495-03-30",
   "label": "Uissigheim",
   "entries": [
@@ -22,9 +21,10 @@
     {
       "person": "Georg von Rosenberg",
       "type": "generic",
-      "content": "had held a share of Schloss and town Widdern jointly with Konrad von Berlichingen, Philipp von Seldeneck and Peter Rüdt von Bödigheim."
+      "content": "held a share of Schloss and town Widdern jointly with Konrad von Berlichingen, Philipp von Seldeneck and Peter Rüdt von Bödigheim."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bernhard von Berlichingen"
@@ -46,6 +46,9 @@
     },
     {
       "person": "Philipp von Seldeneck"
+    },
+    {
+      "place": "widdern"
     }
   ]
 }

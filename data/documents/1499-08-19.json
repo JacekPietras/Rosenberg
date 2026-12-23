@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1499-08-19",
   "place": "Überlingen",
   "label": "Uissigheim",
@@ -11,10 +10,15 @@
       "english": "Karl von Henßburg reports to Frankfurt’s mayor and council. On the eve of the Assumption (14 August), the king’s men negotiated with the Swiss over grain they had cut and recovered it. A very capable smith in a nearby village is to treat a draft horse wounded by a hand-gun stone still lodged in its body; Henßburg wants to recruit him for Frankfurt, which has few good smiths. All the troops stationed at Engen and nearby marched against the Swiss. When the Swiss did not attack, the captains sent the infantry back to camp. The Swiss waited, then attacked the cavalry. When the infantry was summoned it did not come, being too tired, angering the cavalry captains, who could have achieved much with its support. When Meister Peter Wißkerch came to Count Sigmund von Lupfen and Georg von Rosenberg, they asked if he was captain of Frankfurt’s infantry. When he said yes, Georg von Rosenberg struck him in the face with a glove, knocking him down, and wanted him hanged. Frankfurt’s and other foot soldiers pleaded for Meister Peter, saying he was innocent, and he was released. It later emerged that he had been mistaken, because of the similarity of names, for the actual culprit, Nuremberg captain Peter Wißweber; no one dared act against the latter because he had too many soldiers. It is said the Venetians and the King of France have declared war on the Duke of Milan. The Venetians have occupied many places and have 10,000 men in the field, according to a messenger carrying the news and letters to the king. Some in Constance also seek to recruit soldiers, and many have joined the Venetians. All imperial infantry and cavalry are on the way to the king, who summoned them to St Blasien monastery in the Schwarzwald, eight miles from Henßburg. On Saturday after the Assumption (17 August) there was a skirmish between the Swiss and the Swabian League’s troops. A major League meeting is to be held at Überlingen next Wednesday, 21 August, though Henßburg could not learn its business. Frankfurt’s cannons, still not returned to Henßburg, could be transported home on wagons after peace, and their gun carriages sold to save costs. He fears they will not be returned soon, although he issued neither powder nor stone shot in hope of recovering them faster; the captain has deprived Frankfurt of its guns. Asked whether Speyer will send more troops, its captain replied he would never advise it during this campaign if he were already home with the current soldiers. Henßburg sees that no one is coming and many have left; since the princes departed long ago, Frankfurt should take note and not send troops soon. Some say the war will end, others that it will not. Monday after the Assumption octave, at Überlingen, 1499. Your willing servant, Karl von Henßburg, signed."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Georg von Rosenberg"
-    },
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "struck Frankfurt’s foot captain Peter Wißkerch in the face with a glove and tried to have him hanged after mistaking him for the Nürnberg captain Peter Wißweber"
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "nuremberg"
     },

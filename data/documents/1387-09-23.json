@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1387-09-23",
   "label": "Uissigheim",
   "entries": [
@@ -38,8 +37,19 @@
       "person": "Arnold von Rosenberg",
       "type": "generic",
       "content": "joined the tournament society formed at Schweinfurt."
+    },
+    {
+      "person": "Götz von Uissigheim",
+      "type": "generic",
+      "content": "joined the tournament society formed at Schweinfurt."
+    },
+    {
+      "person": "Kunz von Uissigheim",
+      "type": "generic",
+      "content": "joined the tournament society formed at Schweinfurt."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Adolf von Bibra"
@@ -61,9 +71,6 @@
     },
     {
       "person": "Georg Marschalk"
-    },
-    {
-      "person": "Götz von Uissigheim"
     },
     {
       "person": "Hans Marschalk",
@@ -100,9 +107,6 @@
     },
     {
       "person": "Kunz von Fechenbach"
-    },
-    {
-      "person": "Kunz von Uissigheim"
     },
     {
       "place": "lichtenstein"

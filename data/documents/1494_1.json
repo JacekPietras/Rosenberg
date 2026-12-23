@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1494",
   "label": "Uissigheim",
   "entries": [
@@ -24,12 +23,7 @@
         "Ritter"
       ],
       "type": "parent",
-      "of": "Hieronymus von Rosenberg",
-      "ofTitle": [
-        "Pfleger zu Hirschberg",
-        "Ritter",
-        "zu Uttenhofen"
-      ]
+      "of": "Hieronymus von Rosenberg"
     },
     {
       "person": "Hieronymus von Rosenberg",
@@ -38,8 +32,14 @@
         "Ritter",
         "zu Uttenhofen"
       ],
-      "type": "generic",
-      "content": "received the Schönwiese near Uttenhofen as a Mannlehen from Margraves Friedrich and Sigmund of Brandenburg."
+      "type": "estate",
+      "placeIds": [
+        "uttenhofen"
+      ],
+      "estateType": "acquired",
+      "propertyType": "land",
+      "tenure": "fief",
+      "description": "Received the Schönwiese near Uttenhofen, a meadow of 12 Tagewerk, as a Mannlehen from Margraves Friedrich and Sigmund of Brandenburg."
     },
     {
       "person": "Erasmus von Rosenberg",
@@ -47,25 +47,26 @@
         "Amtmann zu Uffenheim",
         "Ritter"
       ],
-      "type": "generic",
-      "content": "with his son Hieronymus exchanged the Schönwiese near Uttenhofen for allodial meadows at Waldmannshofen with Margraves Friedrich and Sigmund of Brandenburg."
+      "type": "estate",
+      "placeIds": [
+        "waldmannshofen"
+      ],
+      "estateType": "acquired",
+      "propertyType": "land",
+      "tenure": "allodial",
+      "description": "Received the meadows at Waldmannshofen that he and his son Hieronymus conveyed to the margraves in exchange for the Schönwiese near Uttenhofen: 5 M. Gereutwiesen, 5 M. Brühlwiese, 4 M. Einspanwiese, and 3 M. Weidengarten."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "brandenburg"
-    },
-    {
-      "person": "Friedrich of Brandenburg"
     },
     {
       "place": "nuremberg"
     },
     {
       "place": "rosenberg-town"
-    },
-    {
-      "person": "Siegmund of Brandenburg"
     },
     {
       "place": "uffenheim"

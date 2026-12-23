@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1565-1665",
   "label": "Uissigheim",
   "entries": [
@@ -13,12 +12,17 @@
       "english": "Report by the bailiff at (Tauber-)Bischofsheim to Archbishop Johann Philipp concerning Count Hermann von Hatzfeld's eviction of pastor Wilhelm Endrich's guarantors in the Schüpfergrund, where Electoral Mainz was liege lord and Würzburg Abbey, the Counts of Hohenlohe, and the Lords of Dienheim were joint heirs. (20 leaves). Contents include a copy of the agreement between Electoral Mainz and Albrecht von Rosenberg concerning disputes at Sachsenflur and Dainbach in the Schüpfergrund (1565), and an extract from a letter by Albrecht Christoph von Rosenberg to the Franconian Knighthood, Odenwald canton (1614)."
     }
   ],
+  "facts": [
+    {
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "was party to an agreement with Kurmainz over disputes at Sachsenflur and Dainbach in the Schüpfergrund."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht Christoph von Rosenberg"
-    },
-    {
-      "person": "Albrecht von Rosenberg"
     },
     {
       "place": "bischofsheim"

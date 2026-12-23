@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1446-09-24",
   "place": "Frankfurt",
   "label": [
@@ -17,15 +16,20 @@
       "english": "Jakob, Markgraf mediates a truce between his son, Albrecht von Brandenburg, Markgraf, as an ally of his servants Hans von Absberg and Georg von Rosenberg, and those same Hans and Georg von Rosenberg as captains on one side, and Horneck von Hornberg der Ältere and his son Nythart, for both of whom Horneck der Jüngere has taken responsibility, and that same younger Horneck on the other. The truce is to run from September 29 to January 6, 1447. The deadlines for the release of prisoners taken after a challenge, and for ransom, are extended until then; however, on September 29 at Ansbach they must swear that they will present themselves again on January 6. Horneck der Jüngere is also to cease until January 6 the hostility he declared against Hans von Absberg on account of Emmerich von Riffenberg."
     }
   ],
+  "facts": [
+    {
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "served as a captain among Margrave Albrecht’s men in the truce with Horneck von Hornberg and his allies."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Brandenburg",
       "personTitle": [
         "Marggraf"
       ]
-    },
-    {
-      "person": "Georg von Rosenberg"
     },
     {
       "person": "Hans von Absberg"

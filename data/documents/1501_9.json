@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1501",
   "label": "Uissigheim",
   "entries": [
@@ -10,13 +9,18 @@
       "english": "Georg von Rosenberg, Ritter apologizes to Graf Michael II von Wertheim for being unable to appear in response to a summons issued to him.\n\nDate range: 1501.\n\nExtent: 1 leaf."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Georg von Rosenberg",
       "personTitle": [
         "Ritter"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "apologized to Count Michael II of Wertheim for being unable to appear in response to a summons"
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Michael von Wertheim",
       "personTitle": [

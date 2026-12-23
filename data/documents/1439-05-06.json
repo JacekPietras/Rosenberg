@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1439-05-06",
   "label": "Uissigheim",
   "entries": [
@@ -43,6 +42,7 @@
       "content": "sealed the deed recording Mertin Schorre’s Urfehde to Jost von Venningen, Komtur zu Mergentheim."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Wernher von Hartheim"

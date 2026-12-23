@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1559-02-14",
   "label": "Uissigheim",
   "entries": [
@@ -22,9 +21,10 @@
     {
       "person": "Albrecht von Rosenberg",
       "type": "generic",
-      "content": "assigned a meadow outside Sachsenflur to Hans Saul, Hans and Michel Zimmermann, and Caspar Vroloch."
+      "content": "issued a deed assigning a meadow outside Sachsenflur to Hans Saul, Hans and Michel Zimmermann, and Caspar Vroloch."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "sachsenflur"

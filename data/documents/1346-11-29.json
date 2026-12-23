@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1346-11-29",
   "place": "Mainz",
   "label": "Uissigheim",
@@ -11,10 +10,15 @@
       "english": "Kuno von Falkenstein, Clas von den Steine, Eberhard von Rosenberg, Joh(an) von Randeck, and Hans von Bellersheim, guardians of the chapter, declare that Conrad, Herr von Trimberg, has accounted before Archbishop Heinrich and them, for himself and the other Mainz ministeriales at Salza “whom he had taken into service,” for debts, expenses, losses, and so forth, and that Mainz owes them 1,176½ marks of silver. They promise to pay him 1,000 small gulden of Florence by the next first Sunday in Lent; otherwise he may distrain. He is to hold the remaining 976½ marks of silver against one large turnose at Lahnstein and two large turnoses at Ehrenfels. When C. has secured the 976½ marks and the 300 pounds of Heller owed to him by the archbishop on the three turnoses, he is to remain in the two turnoses which the emperor granted him at Ehrenfels [Reg. Imp. 160 no. 2343, 13 November 1346] until he has received the 3,000 pounds of Heller owed to him by the emperor. This settles the payment of C. and those who served with him in Thuringia and Salza for the chapter; they have renounced further claims. Archbishop Heinrich and the guardianship seal."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Eberhard von Rosenberg"
-    },
+      "person": "Eberhard von Rosenberg",
+      "type": "generic",
+      "content": "as one of the guardians of the Mainz foundation, joined in the account with Konrad von Trimberg and promised payment of 1,000 small Florentine gulden by the next first Sunday of Lent."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Hans von Bellersheim"
     },

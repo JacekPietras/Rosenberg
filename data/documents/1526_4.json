@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1526",
   "label": "Uissigheim",
   "entries": [
@@ -20,6 +19,7 @@
       "content": "was addressed in a letter from Rothenburg concerning Lutz Kutrolf’s participation in the Peasants’ War."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rothenburg"

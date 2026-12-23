@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1350-04-03",
   "place": "Würzburg",
   "label": "Uissigheim",
@@ -15,162 +14,30 @@
   ],
   "facts": [
     {
-      "person": "Eberhard von Riedern",
-      "personTitle": [
-        "Dekan"
-      ],
-      "type": "generic",
-      "content": "made his will at Würzburg, being sound in mind and body."
-    },
-    {
-      "person": "Eberhard von Riedern",
-      "personTitle": [
-        "Dekan"
-      ],
-      "type": "generic",
-      "content": "appointed Leopold von Bebenburg, Eberhard von Hirtzhorn, Dietrich von Maspach, Hans von Rosenberg, Ernst von Ristenhusen and Eberhard von Bopfingen as executors of his will."
-    },
-    {
-      "person": "Eberhard von Riedern",
-      "personTitle": [
-        "Dekan"
-      ],
-      "type": "generic",
-      "content": "had his will sealed with the seal of the official of the Würzburg court."
-    },
-    {
-      "person": "Eberhard von Riedern",
-      "personTitle": [
-        "Dekan"
-      ],
-      "type": "generic",
-      "content": "had his will written by the notary Konrad von Nördlingen."
-    },
-    {
-      "person": "Leopold von Bebenburg",
-      "personTitle": [
-        "Domherr"
-      ],
-      "type": "generic",
-      "content": "was a canon of the Würzburg church and was appointed executor of the will of Eberhard von Riedern."
-    },
-    {
-      "person": "Eberhard von Hirtzhorn",
-      "personTitle": [
-        "Domherr"
-      ],
-      "type": "generic",
-      "content": "was a canon of the Würzburg church and was appointed executor of the will of Eberhard von Riedern."
-    },
-    {
-      "person": "Dietrich von Maspach",
-      "personTitle": [
-        "Domherr"
-      ],
-      "type": "generic",
-      "content": "was a canon of the Würzburg church and was appointed executor of the will of Eberhard von Riedern."
-    },
-    {
       "person": "Hans von Rosenberg",
-      "personTitle": [
-        "Domherr"
-      ],
       "type": "generic",
-      "content": "was a canon of the Würzburg church and was appointed executor of the will of Eberhard von Riedern."
-    },
-    {
-      "person": "Ernst von Ristenhusen",
-      "personTitle": [
-        "Domherr"
-      ],
-      "type": "generic",
-      "content": "was a canon of the Würzburg church and was appointed executor of the will of Eberhard von Riedern."
-    },
-    {
-      "person": "Eberhard von Bopfingen",
-      "personTitle": [
-        "Kustos des Neumünsters"
-      ],
-      "type": "generic",
-      "content": "was appointed executor of the will of Eberhard von Riedern, dean of the Würzburg church."
-    },
-    {
-      "subject": "The official of the Würzburg court",
-      "type": "generic",
-      "content": "attached the seal of his office to the will of Eberhard von Riedern at his request."
-    },
-    {
-      "person": "Konrad von Nördlingen",
-      "personTitle": [
-        "Notar"
-      ],
-      "type": "generic",
-      "content": "wrote and signed the will of Eberhard von Riedern, dean of the Würzburg church, and was present at its making."
-    },
-    {
-      "person": "Konrad von Nördlingen",
-      "personTitle": [
-        "Notar"
-      ],
-      "type": "generic",
-      "content": "was of the diocese of Augsburg."
-    },
-    {
-      "person": "Albrecht von Ebersberg",
-      "personTitle": [
-        "Kapitularkanoniker",
-        "Scholaster"
-      ],
-      "type": "generic",
-      "content": "witnessed the making of the will of Eberhard von Riedern in the chapter house at Würzburg."
-    },
-    {
-      "person": "Gotfried von Niedeck",
-      "personTitle": [
-        "Kapitularkanoniker"
-      ],
-      "type": "generic",
-      "content": "witnessed the making of the will of Eberhard von Riedern in the chapter house at Würzburg."
-    },
-    {
-      "person": "Hans Schenk von Erbach",
-      "personTitle": [
-        "Kapitularkanoniker"
-      ],
-      "type": "generic",
-      "content": "witnessed the making of the will of Eberhard von Riedern in the chapter house at Würzburg."
-    },
-    {
-      "person": "Engelhard von Bebenburg",
-      "personTitle": [
-        "Kapitularkanoniker"
-      ],
-      "type": "generic",
-      "content": "witnessed the making of the will of Eberhard von Riedern in the chapter house at Würzburg."
-    },
-    {
-      "person": "Hans von Salzberg",
-      "personTitle": [
-        "Kapitularkanoniker"
-      ],
-      "type": "generic",
-      "content": "witnessed the making of the will of Eberhard von Riedern in the chapter house at Würzburg."
-    },
-    {
-      "person": "Hans von Brenden",
-      "personTitle": [
-        "Kapitularkanoniker"
-      ],
-      "type": "generic",
-      "content": "witnessed the making of the will of Eberhard von Riedern in the chapter house at Würzburg."
+      "content": "was a canon of the Würzburg church and was appointed executor of Eberhard von Riedern’s will."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Eberhard von Riedern",
       "personTitle": [
         "Domdekan"
       ]
+    },
+    {
+      "person": "Engelhard von Bebenburg"
+    },
+    {
+      "person": "Gotfried von Niedeck"
+    },
+    {
+      "person": "Hans Schenk von Erbach"
+    },
+    {
+      "person": "Leopold von Bebenburg"
     },
     {
       "place": "wurzburg"

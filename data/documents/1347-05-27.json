@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1347-05-27",
   "label": "Uissigheim",
   "entries": [
@@ -24,6 +23,7 @@
       "content": "with the other guardians, certified the pledge of Scheuerberg Castle and Neckarsulm to Eberhard von Hirschhorn."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Eberhard von Hirschhorn",

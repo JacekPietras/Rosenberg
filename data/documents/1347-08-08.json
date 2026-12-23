@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1347-08-08",
   "place": "Frankfurt",
   "label": "Uissigheim",
@@ -21,6 +20,7 @@
       "content": "with the other guardians of Mainz elected Konrad von Kirkel as guardian of the church and transferred their office to him."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aschaffenburg"

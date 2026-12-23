@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1416-08-14",
   "place": "Dover (zu Dobra in Engelland)",
   "label": "Uissigheim",
@@ -11,10 +10,18 @@
       "english": "King S. replaces Arnold von Rosenberg as bailiff of Schweinfurt, because he lives far away and cannot adequately protect the town, whose situation requires special protection daily with his councillor, the knight Erkinger von Seinsheim, ordering Erkinger to protect the citizens from violence and injustice until further notice. He explains that, by divine providence, he was elected and crowned Roman king and wishes to provide his loyal subjects with protectors under whom they may enjoy peace and prosper."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Arnold von Rosenberg"
-    },
+      "person": "Arnold von Rosenberg",
+      "personTitle": [
+        "Vogt zu Schweinfurt"
+      ],
+      "type": "generic",
+      "content": "was replaced as Vogt of Schweinfurt by Erkinger von Seinsheim because Arnold lived too far away to provide the city with the daily protection it needed."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Erkinger von Seinsheim",
       "personTitle": [

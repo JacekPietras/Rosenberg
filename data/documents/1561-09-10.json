@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1561-09-10",
   "label": "Uissigheim",
   "entries": [
@@ -13,6 +12,33 @@
       "english": "Marriage contract between Erich von Münster zu Trabelsdorf and Amaley von Mosbach (possibly Maßbach). The bride’s father, Christophel von Mosbach zu Mosbach, was represented by Reichard von der Kere, Dompropst zu Würzburg; Lorenz von Rumrod, Amtmann zu Klingenberg; Philipp Jakob von Rosenberg zu Rosenberg; Kunz von Rosenberg zu Waldmannshofen; Karl von Schaumberg, Amtmann zu Wildberg; Christophel Truchseß von Wetzhausen, Amtmann zu Haßfurt; Veit Ulrich von Schaumberg zu Thundorf; Sigmund Fuchs zu Rügheim, Amtmann zu Ebersberg; Haseloff (?) von Rosenberg zu Hollerstetten; Otto Wilhelm von Thüngen zu Höllrich; and Albrecht von Mosbach zu Birfeld. The groom was represented by Velte von Münster, Ritter and Amtmann zu Arnstein; Wolf von Steinau genannt Steinrück zu Euerbach; Philipp von Thüngen zu Wirdheim, Amtmann zu Homberg; Veit von Lichtenstein zum Geyersberg; Philipp von Lichtenstein zu Heilgersdorf (?); Christoph Heinrich von Orchel, Amtmann zu Neustadt; Wolfgang Christoph Marschalk von Wildenberg, Amtmann zu Raueneck; and Erhard von Lichtenstein zu Heilgersdorf. Five marriage representatives from each side, the bride’s father, and the groom sealed the contract."
     }
   ],
+  "facts": [
+    {
+      "person": "Philipp Jakob von Rosenberg",
+      "personTitle": [
+        "zu Rosenberg"
+      ],
+      "type": "generic",
+      "content": "served as an Ehebehändiger for the marriage contract between Erich von Münster and Amaley von Mosbach."
+    },
+    {
+      "person": "Kunz von Rosenberg",
+      "personTitle": [
+        "zu Waldmannshofen"
+      ],
+      "type": "generic",
+      "content": "served as an Ehebehändiger for the marriage contract between Erich von Münster and Amaley von Mosbach."
+    },
+    {
+      "person": "Haseloff von Rosenberg",
+      "personTitle": [
+        "zu Hollerstetten"
+      ],
+      "type": "generic",
+      "content": "served as an Ehebehändiger for the marriage contract between Erich von Münster and Amaley von Mosbach; the given name is uncertain in the source."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Mosbach"
@@ -42,12 +68,6 @@
       "place": "klingenberg"
     },
     {
-      "person": "Kunz von Rosenberg",
-      "personTitle": [
-        "zu Waldmannshofen"
-      ]
-    },
-    {
       "place": "massbach-st-bartholomaeus"
     },
     {
@@ -55,12 +75,6 @@
     },
     {
       "person": "Otto Wilhelm von Thüngen"
-    },
-    {
-      "person": "Philipp Jakob von Rosenberg",
-      "personTitle": [
-        "zu Rosenberg"
-      ]
     },
     {
       "person": "Philipp von Lichtenstein"

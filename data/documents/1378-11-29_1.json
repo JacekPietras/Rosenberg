@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1378-11-29",
   "label": "Uissigheim",
   "entries": [
@@ -42,17 +41,10 @@
         "Vizedom zu Amberg"
       ],
       "type": "generic",
-      "content": "issued a court letter authorizing Ensdorf Abbey to distrain the Rosenhof at Theuern for the annual rent due to the monastery."
-    },
-    {
-      "person": "vitztum_zu_Heidelberg",
-      "personTitle": [
-        "Vizedom zu Amberg"
-      ],
-      "type": "generic",
-      "content": "issued a court record permitting Ensdorf Abbey to distrain the Rosenhof at Theuern for rent owed."
+      "content": "issued a court letter allowing Ensdorf Abbey to distrain the Rosenhof at Theuern for its annual rent."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "amberg"

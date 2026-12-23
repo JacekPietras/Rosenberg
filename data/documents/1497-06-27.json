@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1497-06-27",
   "label": "Uissigheim",
   "entries": [
@@ -17,7 +16,8 @@
     {
       "person": "Hieronymus von Rosenberg",
       "type": "generic",
-      "content": "sealed the fief acknowledgment by Hans Amman and Stephan Oder for Suffersheim on behalf of Weißenburg."
+      "content": "sealed the fief acknowledgment by Hans Amman and Stephan Oder for Suffersheim on behalf of the city of Weißenburg."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

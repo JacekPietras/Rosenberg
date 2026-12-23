@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1579-1688",
   "label": "Uissigheim",
   "entries": [
@@ -13,6 +12,15 @@
       "english": "Volume of records (Tomus V) concerning safe-conduct, hunting and fishing in the Oberstift and in the Grafschaft Katzenelnbogen\n\nContains-/Enclosures-Notes: Contains: Auseinandersetzungen with Kurpfalz concerning das safe-conduct on the Straße von Windischbuch nach Ballenberg, dann in Königshofen, in the Schüpfer Grund and in the Grafschaft Katzenelnbogen; Demand for safe-conductsgeld von Kurmainzer subjects from Oberwittstadt\nEnclosures: Gedrucktes safe-conductszeichen; Copy einers Settlements with denen von Rosenberg concerning Sachsenflur and Dainbach von 1579"
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "was party to a settlement concerning Sachsenflur and Dainbach.",
+      "date": "1579"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "ballenberg"

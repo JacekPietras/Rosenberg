@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1288-07-02",
   "place": "Osternohe",
   "label": "Uissigheim",
@@ -20,6 +19,7 @@
       "content": "pronounced the judgment as one of Bishop Mangold's ministerials."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Heinrich Pahl"

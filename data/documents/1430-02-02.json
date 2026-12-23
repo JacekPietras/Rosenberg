@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1430-02-02",
   "label": "Uissigheim",
   "entries": [
@@ -17,6 +16,7 @@
       "content": "sealed the statutes and tournament regulations of the Rittergesellschaft zum Esel."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Eberhard von Gemmingen"

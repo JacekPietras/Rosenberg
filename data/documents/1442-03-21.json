@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1442-03-21",
   "label": "Uissigheim",
   "entries": [
@@ -32,9 +31,10 @@
         "zu Röttingen"
       ],
       "type": "generic",
-      "content": "held property and rights in Röttingen and its district, including the village of Riedenheim; the Neumünster chapter claimed these before the regional court."
+      "content": "lost his holdings and rights in Röttingen and its district, including Riedenheim, after the Neumünster chapter successfully claimed them before the regional court."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Reichard von Maßbach",

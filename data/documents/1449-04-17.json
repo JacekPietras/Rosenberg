@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1449-04-17",
   "label": [
     "to review",
@@ -27,6 +26,17 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Thomas von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "generic",
+      "content": "made peace with the city of Nürnberg concerning the legacy of Cuntz Sprengen, called Eber."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Brandenburg",
@@ -36,12 +46,6 @@
     },
     {
       "place": "nuremberg"
-    },
-    {
-      "person": "Thomas von Rosenberg",
-      "personTitle": [
-        "Ritter"
-      ]
     }
   ]
 }

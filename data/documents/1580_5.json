@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1580",
   "label": [
     "to review",
@@ -16,6 +15,19 @@
       "english": "Account of money belonging to the Rosenberg allodial heirs in the bailiwick of Haltenbergstetten, kept by Michael Matthias Herbst.\n\nDates: (1580, 1591), 1634/1635–1636/1637\n\nContents: 1. Fol. 90, monetary account for Handschuhsheim, 1591; 2. Fol. 95, lease charter from the Lords von Rosenberg for Peter Köler the Elder zu Handschuhsheim concerning property at Handschuhsheim, 1580.\n\nExtent: 1 volume, fols. 1–161."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg heirs",
+      "type": "generic",
+      "content": "kept money accounts for the lordship of Haltenbergstetten for the periods 1580, 1591, and 1634–1637."
+    },
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "issued a lease to Peter Köler the Elder in 1580 for goods at Handschuhsheim."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "handschuhsheim"

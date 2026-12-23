@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1563-04-30",
   "label": "Uissigheim",
   "entries": [
@@ -25,12 +24,13 @@
     {
       "person": "Zaisolph von Rosenberg",
       "personTitle": [
-        "zu Haltenbergstetten"
+        "zu Niederstetten"
       ],
       "type": "generic",
-      "content": "brought a legal action against Hans Dilling of Ebertsbronn for damages and denial of justice, and undertook to pay the court costs and compensate Dilling if he lost."
+      "content": "sued Hans Dilling of Ebertsbronn for damages and denial of justice and undertook to pay the court costs and compensate Dilling if he lost."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "neuhaus"

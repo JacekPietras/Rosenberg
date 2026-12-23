@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1346-04-30",
   "label": "Uissigheim",
   "entries": [
@@ -24,12 +23,20 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Hans von Rosenberg",
+      "personTitle": [
+        "Domherr"
+      ],
+      "type": "generic",
+      "content": "was granted the noval tithe for his parish of Eichel by Albert, the elected bishop of Würzburg."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "eichel"
-    },
-    {
-      "person": "Hans von Rosenberg"
     },
     {
       "place": "wurzburg"

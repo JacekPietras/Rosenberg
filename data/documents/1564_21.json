@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1564",
   "label": "Uissigheim",
   "research": "The full Bd 48 finding aid places the 1564 seizure from Rosenberg subjects among named disputes of Zaisolf and Georg Sigmund von Rosenberg with Hohenlohe (https://www.landesarchiv-bw.de/plink/?f=3-97929; 1561_16.json and 1589_4.json). Bd 57 places a 1569 Hohenlohe–Rosenberg conference at the same Riedbach among Zaisolf’s disputes (1562_5.json). A dated charter then names Zaisolf, Graf Eberhard von Hohenlohe-Waldenburg and two Riedbach arbitrators in a dispute over Rosenberg rights at nearby Pfitzingen (1569-11-18.json; https://www.landesarchiv-bw.de/plink/?f=3-75409). Together these identify the Franconian lordship in the toll episode. Folios 263–270 are still needed to name the subjects, their home and their particular lord.",
@@ -11,6 +10,14 @@
       "english": "Disputes between Rosenberg or Hatzfeldt and Hohenlohe.\n\nTerm: 1535, 1665–1570, 1589–1652.\n\nContents: 7. seizure of two horses belonging to Rosenberg subjects at the Hohenlohe toll at Riedbach, 1564."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "was involved in a dispute concerning the seizure of two horses belonging to Rosenberg subjects at the Hohenlohe toll station in Riedbach."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "hohenlohe"

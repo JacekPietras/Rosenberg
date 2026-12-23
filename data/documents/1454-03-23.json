@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1454-03-23",
   "label": "Uissigheim",
   "entries": [
@@ -25,7 +24,7 @@
       ],
       "type": "death",
       "diedOn": "1454-03-23",
-      "circumstances": "hanged himself in Schloss Prosselsheim."
+      "circumstances": "hanged himself at Schloss Prosselsheim"
     },
     {
       "person": "Gotfried von Limpurg",
@@ -33,7 +32,7 @@
         "Bischof"
       ],
       "type": "generic",
-      "content": "claimed Anselm von Rosenberg’s goods, which the court ruled had fallen to him."
+      "content": "claimed Anselm von Rosenberg’s goods, which the court ruled had fallen to him"
     },
     {
       "person": "Anselm von Rosenberg",
@@ -42,9 +41,10 @@
       ],
       "personDeceased": true,
       "type": "generic",
-      "content": "was to be removed from the castle under the threshold and burned if his body was still present."
+      "content": "was to be removed from the castle under the threshold and burned if his body was still present"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Gotfried Schenk von Limpurg",

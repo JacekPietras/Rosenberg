@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1416-03-16",
   "label": "Uissigheim",
   "entries": [
@@ -22,9 +21,10 @@
         "Hofmeister des Bischofs von Würzburg"
       ],
       "type": "generic",
-      "content": "sealed Fritz Truchseß von Baldersheim’s confirmation to his brother Hans of a co-enfeoffment."
+      "content": "sealed Fritz Truchsess von Baldersheim’s confirmation to his brother Hans of a co-enfeoffment."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Friedrich Truchsess von Baldersheim"

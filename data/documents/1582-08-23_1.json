@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1582-08-23/1582-09-06",
   "label": "Uissigheim",
   "entries": [
@@ -13,18 +12,34 @@
       "english": "Treaty between Ursula von Lentersheim, née von Rosenberg, as widow of Hans Wolfgang von Lentersheim zu Altenmuhr and allodial heir on one side, and the brothers Wolf Christoph and Georg Erkinger von Lentersheim as feudal successors on the other, concerning her marriage property and morning gift.\n\nContents/inserted notes: Enclosure: letter from Sigmund von Schaumberg zu Unterfüllbach, princely Eichstätt custodian at Arberg, reporting on the concluded treaty on 6 September 1582 (paper, copy, 2 leaves).\n\nSealing/authentication: 6 of formerly 8 seals attached (seals 1 and 2 in a lidded wooden case, seal 3 in a wooden case without lid, seal 4 missing, seal 5 a fragment in a wooden case, seal 6 in a lidded wooden case, seal 7 missing, seal 8 in a lidded wooden case)."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Georg Erkinger von Lentersheim"
+      "person": "Hans Wolfgang von Lentersheim",
+      "personDeceased": true,
+      "type": "spouse",
+      "of": "Ursula von Rosenberg",
+      "ofTitle": [
+        "von Lentersheim"
+      ]
     },
     {
-      "person": "Hans Wolfgang von Lentersheim"
+      "person": "Hans Wolfgang von Lentersheim",
+      "type": "death",
+      "diedBefore": "1582-08-23"
     },
     {
       "person": "Ursula von Rosenberg",
       "personTitle": [
         "von Lentersheim"
-      ]
+      ],
+      "type": "generic",
+      "content": "made an agreement with the feudal successors Wolf Christoph and Georg Erkinger von Lentersheim concerning her marriage portion and morning gift as widow and allodial heir."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "person": "Georg Erkinger von Lentersheim"
     },
     {
       "person": "Wolfgang Christoph von Lentersheim"

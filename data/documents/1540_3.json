@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1540",
   "label": "Uissigheim",
   "entries": [
@@ -17,6 +16,7 @@
       "content": "was in a dispute with Reinhardt and Wolf von Hirnheim."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Lorenz von Rosenberg"

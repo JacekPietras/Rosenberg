@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1587-12-18",
   "label": [
     "to review",
@@ -24,6 +23,30 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Wolfgang Caspar Adelmann von Adelmannsfelden",
+      "type": "spouse",
+      "of": "Anna Maria von Zaiskam"
+    },
+    {
+      "person": "Rudolf von Zaiskam",
+      "personDeceased": true,
+      "type": "parent",
+      "of": "Anna Maria von Zaiskam"
+    },
+    {
+      "person": "Gertrud von Rosenberg",
+      "type": "parent",
+      "of": "Anna Maria von Zaiskam"
+    },
+    {
+      "person": "Anna Maria von Zaiskam",
+      "type": "generic",
+      "content": "née von Rosenberg, entered a marriage contract providing for her dowry and inheritance rights."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Heinrich von Fleckenstein"

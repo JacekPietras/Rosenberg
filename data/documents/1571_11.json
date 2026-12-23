@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1571",
   "label": "Uissigheim",
   "entries": [
@@ -13,12 +12,17 @@
       "english": "Disputes over tithes in the Martinsheim district between the margravial subjects there and the subjects of Zaisolph von Rosenberg in Gnötzheim."
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "was involved in tithe disputes at Martinsheim between his subjects and the Margrave’s subjects."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "gnoetzheim"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1520",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Agreement between Zaisolph von Rosenberg, on the one hand, and Philipp and Kunz von Berlichingen, on the other, to settle disputes over rents at Haltenbergstetten and the farmstead there.\n\nDate range: 1520\n\nExtent: 1 document, original."
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "Settled with Philipp and Kunz von Berlichingen a dispute over rents and a farmstead at Haltenbergstetten."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Kunz von Berlichingen"
@@ -19,9 +26,6 @@
     },
     {
       "person": "Philipp von Berlichingen"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

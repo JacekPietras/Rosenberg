@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1544-08-05",
   "label": "Uissigheim",
   "entries": [
@@ -13,10 +12,32 @@
       "english": "Wilhelm Bredschneyder, licentiate in law, and Lorenz Wurzburger, guardians of Jorglein, Henslein, Philipplein, and Endlein, orphans of Jorgen Bopner, burghers of Würzburg, sell the Meydhof estate in Pfaffengasse in Würzburg to Martin von Uissigheim, canon and provost of the Neumünster collegiate church. The estate is held in fief from the nuns of St. Agnes. The sale also includes their right “to draw water from the well above.” Purchase price: 410 gulden."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Martin von Uissigheim"
+      "person": "Martin von Uissigheim",
+      "type": "estate",
+      "placeIds": [
+        "wurzburg"
+      ],
+      "estateType": "acquired",
+      "propertyType": "estate",
+      "tenure": "fief",
+      "description": "Bought Meydhof in the Pfaffengasse in Würzburg from the guardians of Jorgen Bopner’s orphaned children; the property was held as a fief from the nuns of St. Agnes."
     },
+    {
+      "person": "Martin von Uissigheim",
+      "type": "estate",
+      "placeIds": [
+        "wurzburg"
+      ],
+      "estateType": "acquired",
+      "propertyType": "right",
+      "tenure": "fief",
+      "description": "Acquired with Meydhof the right to draw water from the well."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "wurzburg"
     }

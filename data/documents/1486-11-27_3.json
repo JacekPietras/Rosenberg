@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1486-11-27",
   "place": "Andernach",
   "label": "Uissigheim",
@@ -11,6 +10,14 @@
       "english": "King Friedrich declares Jörg, Arnold, and Friedrich von Rosenberg and their named helpers, because of their unlawful feud against Bishop Rudolf and the Würzburg see, to be open enemies of King and Empire, having thereby incurred the imperial ban and the other penalties provided for, especially in the ten-year Frankfurt peace. He orders all imperial subjects to execute the punishment."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "was declared an enemy of the Emperor and the Empire for its unlawful feud against Bishop Rudolf and the bishopric of Würzburg; imperial subjects were ordered to carry out the penalty."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Arnold von Rosenberg"

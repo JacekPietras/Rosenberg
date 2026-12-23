@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1504-10-11",
   "place": "Landshut",
   "label": "Uissigheim",
@@ -11,12 +10,15 @@
       "english": "The captains, governors, and councillors of Herzöge Ottheinrich und Philipp von Bayern-Landshut to Ritter Jörg Wispeck, captain: (1) Ritter Georg von Rosenberg reported from Wasserburg that the King and Herzog Albrecht von Bayern-Munich were at Rosenheim last Sunday (29 September) and intended yesterday, Monday (30 September), to march before Wasserburg. Today, however, news arrived that Herzog Albrecht had sent some infantry from Munich toward Ingolstadt and that the King had gone to Innsbruck to prepare the siege of Kufstein. (2) Since the issuers do not know which report is true, they repeat their request of 28 September that Wispeck come to Landshut as quickly and with as strong a force as possible. Landshut, Tuesday after St Michael's Day, 1504."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Georg von Rosenberg",
       "personTitle": [
         "Ritter"
-      ]
+      ],
+      "type": "generic",
+      "content": "reported from Wasserburg that Emperor Maximilian and Duke Albrecht had been at Rosenheim and might march on Wasserburg"
     }
-  ]
+  ],
+  "need_fact_review": false
 }

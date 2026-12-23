@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1564",
   "label": "Uissigheim",
   "entries": [
@@ -13,10 +12,15 @@
       "english": "Copy of a letter from Knight Sebastian Schertl to Duke Albrecht V of Bavaria, concerning a packet of letters sent to him by Wilhelm von Grumbach and Albrecht von Rosenberg's departure from Saxon service."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
-    },
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "left Saxon service."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Wilhelm von Grumbach"
     }

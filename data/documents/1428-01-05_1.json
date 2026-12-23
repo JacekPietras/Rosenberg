@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1428-01-05",
   "label": "Uissigheim",
   "entries": [
@@ -18,13 +17,18 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Eberhard von Uissigheim",
       "personTitle": [
         "Amtmann zu Freudenberg"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "received 33 florins, 4 pfennigs, and 4 hellers in wages for two mounted horses."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Hans von Wertheim",
       "personTitle": [

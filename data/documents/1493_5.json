@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1493",
   "label": "Uissigheim",
   "entries": [
@@ -28,6 +27,7 @@
       "content": "were involved in sheep-driving and sheep-pasture disputes with Ursula, widow of the shepherd, at Creglingen in 1493."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rinderfeld"

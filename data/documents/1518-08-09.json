@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1518-08-09",
   "label": "Uissigheim",
   "entries": [
@@ -13,9 +12,12 @@
       "english": "Oath of peace (reconciliation oath) by the widow Martha Wunnerin of Pretfeld [Prettfeld] regarding a dispute and conflict with her sister over a garden, issued upon her release from prison in Augsburg.\nSealer: Georg von Rosenberg."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Georg von Rosenberg"
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "sealed Martha Wunnerin’s oath of reconciliation upon her release from prison."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

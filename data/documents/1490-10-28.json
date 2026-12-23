@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1490-10-28",
   "label": "Uissigheim",
   "entries": [
@@ -36,9 +35,15 @@
       "of": "Lorenz von Rosenberg"
     },
     {
-      "person": "Michael von Rosenberg",
-      "type": "generic",
-      "content": "acknowledged as fief holder for the minor Lorenz von Rosenberg a quarter of Burg and Vorhof Rosenberg from Elector Philipp of the Palatinate."
+      "person": "Lorenz von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "rosenberg"
+      ],
+      "estateType": "kept",
+      "propertyType": "castle",
+      "tenure": "fief",
+      "description": "Michael von Rosenberg acknowledged the quarter of Rosenberg Castle and its outer bailey as fief holder on behalf of the minor Lorenz; Eberhard von Rosenberg der Ältere had held it previously."
     },
     {
       "person": "Eberhard von Rosenberg",
@@ -46,9 +51,10 @@
         "der Ältere"
       ],
       "type": "generic",
-      "content": "had held a quarter of Burg and Vorhof Rosenberg as a Mannlehen from the Palatinate."
+      "content": "had previously held a quarter of Rosenberg Castle and its outer bailey as a Mannlehen from the Palatinate"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

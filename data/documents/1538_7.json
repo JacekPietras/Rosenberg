@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1538",
   "label": [
     "to review",
@@ -16,6 +15,14 @@
       "english": "Anna née von Sickingen and her husband Michel Clain zu Niedernhall acknowledge receipt from Jörg and Albrecht von Rosenberg of the 400 guilders Hans von Rosenberg had lent to their mother Margaretha von Sickingen, née von Berlichingen, under the surety of Bastian Geyer, Wolfgang von Stetten zu Kocherstetten, Wolf von Vellberg zu Vellberg, and Georg von Rosenberg; Bopp and Martin von Adelsheim seal the document (copy)\n\nDate: 1538\n\nExtent: 1 document."
     }
   ],
+  "facts": [
+    {
+      "person": "Hans von Rosenberg",
+      "type": "generic",
+      "content": "lent 400 gulden, secured by several guarantors including Jörg von Rosenberg; Anna and Michel Clain issued a receipt to Jörg and Albrecht von Rosenberg."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Rosenberg"
@@ -28,9 +35,6 @@
     },
     {
       "person": "Georg von Rosenberg"
-    },
-    {
-      "person": "Hans von Rosenberg"
     },
     {
       "person": "Margaretha von Berlichingen",

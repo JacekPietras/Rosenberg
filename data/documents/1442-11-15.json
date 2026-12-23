@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1442-11-15",
   "label": "Uissigheim",
   "entries": [
@@ -23,7 +22,8 @@
     {
       "person": "Konrad von Rosenberg",
       "type": "generic",
-      "content": "sold Georg von Nippenburg a sixth share in the lay tithe at Östringen, which Georg received as a fief from Abbot Johann I of Ellwangen."
+      "content": "sold Georg von Nippenburg a sixth share of the lay tithe at Östringen; Georg received it as a fief from Abbot Johann I of Ellwangen."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

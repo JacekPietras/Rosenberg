@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1535",
   "label": "Uissigheim",
   "entries": [
@@ -44,18 +43,16 @@
   ],
   "facts": [
     {
-      "subject": "Boxberg and other property",
+      "person": "Hans Thomas von Rosenberg",
       "type": "generic",
-      "content": "were the subject of restitution in the matter of Hans Thoma von Rosenberg, in return for a payment to the Palatinate.",
+      "content": "was involved in arrangements for restitution of Boxberg and other properties in return for a payment to the Palatinate.",
       "date": "1535-09"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"
-    },
-    {
-      "person": "Hans Thomas von Rosenberg"
     },
     {
       "place": "mainz"

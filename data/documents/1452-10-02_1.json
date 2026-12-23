@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1452-10-02",
   "label": "Uissigheim",
   "entries": [
@@ -85,13 +84,25 @@
     },
     {
       "person": "Eberhard von Rosenberg",
-      "type": "generic",
-      "content": "sold his quarter of Boxberg Castle and town to Ulrich von Rosenberg."
+      "type": "estate",
+      "placeIds": [
+        "boxberg-town"
+      ],
+      "estateType": "sold",
+      "propertyType": "castle",
+      "tenure": "fief",
+      "description": "Sold his quarter of Boxberg Castle, a Palatine Mannlehen, to Ulrich von Rosenberg and petitioned for Ulrich to receive it as a fief."
     },
     {
       "person": "Eberhard von Rosenberg",
-      "type": "generic",
-      "content": "asked Count Palatine Friedrich to enfeoff Ulrich von Rosenberg with the quarter of Boxberg Castle and town that he had sold as a Palatine Mannlehen."
+      "type": "estate",
+      "placeIds": [
+        "boxberg-town"
+      ],
+      "estateType": "sold",
+      "propertyType": "settlement",
+      "tenure": "fief",
+      "description": "Sold his quarter of the town of Boxberg, a Palatine Mannlehen, to Ulrich von Rosenberg and petitioned for Ulrich to receive it as a fief."
     },
     {
       "person": "Thomas von Rosenberg",
@@ -104,6 +115,7 @@
       "content": "joined Eberhard von Rosenberg’s petition for Ulrich von Rosenberg to receive the enfeoffment of the quarter of Boxberg Castle and town."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"

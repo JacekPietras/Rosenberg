@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1406-07-17",
   "label": [
     "to review",
@@ -16,10 +15,20 @@
       "english": "Eberhard von Rosenberg confirms that Erzbischof Hans consented to a revocable dower for his wife Anna Bebinberg in the castle and territory of Walldürn."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Eberhard von Rosenberg"
+      "person": "Eberhard von Rosenberg",
+      "type": "spouse",
+      "of": "Anna Bebinberg"
     },
+    {
+      "person": "Eberhard von Rosenberg",
+      "type": "generic",
+      "content": "confirmed Archbishop Johann’s consent to the revocable establishment of a Wittum for his wife Anne in the castle and district of Dürn."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "wallduern"
     }

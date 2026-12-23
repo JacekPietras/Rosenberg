@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1499-05-14",
   "label": "Uissigheim",
   "entries": [
@@ -14,12 +13,8 @@
     {
       "person": "Siegfried von Rosenberg",
       "type": "generic",
-      "content": "was named in a Frankfurt service letter for mounted service in the imperial war against the Swiss and Confederates."
-    },
-    {
-      "person": "Hans Beyer",
-      "type": "generic",
-      "content": "served Syfrit von Rosenberg."
+      "content": "was listed for mounted service in the imperial war against the Swiss and Confederates, with Hans Beyer named as his servant."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

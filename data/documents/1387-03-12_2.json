@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1387-03-12",
   "label": "Uissigheim",
   "entries": [
@@ -23,18 +22,7 @@
       "english": "Dukes Stephan, Friedrich, and Hans of Bavaria discuss the settlement of their debts with Gerhard von Schwarzburg, Bischof. To settle them, they are to sell the castles of Jagstberg and Lauda to the bishopric, along with their ducal shares in Rothenfels and Gemünden."
     }
   ],
-  "facts": [
-    {
-      "subject": "Lauda",
-      "type": "generic",
-      "content": "was to be redeemed by the Bishop zu Würzburg from Gerlach von Hohenlohe under authorization from the dukes of Bayern."
-    },
-    {
-      "subject": "Lauda",
-      "type": "generic",
-      "content": "was to be sold to the Würzburg church by the dukes of Bayern as part of a debt settlement."
-    }
-  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Gerhard",
@@ -65,9 +53,6 @@
     },
     {
       "place": "lauda"
-    },
-    {
-      "place": "wurzburg"
     }
   ]
 }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1468-12-05",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "The brothers Ulrich von Helmstatt, Dompropst zu Speyer, Nicolaus von Helmstatt, Dompropst zu Worms, and Ludwig von Helmstatt, Domherr zu Mainz, Domherr zu Speyer, who with the consent of their sister Margaretha von Rosenberg née von Helmstatt, their brother Hans von Helmstatt and his wife Anna von Enzberg have received from their father Hans a deed regarding the proprietary estates at Rohrbach, Kirchheim, Leimen and Dühren as well as the use of the Ellwang fief at Östringen, promise their brother Hans to transfer him the Östringen fief should their father alienate the Brandenburg fief at the Selz toll through sale. Contrary to the parental deed, in the event of their death they also pledge to be liable for the said properties with their remaining estate and promise that upon Hans's death his children shall inherit.\n\nSeal: Issuers\n\nDuration: 1468 (December 5, 1468 - Monday before St. Barbara)"
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg sister",
+      "type": "generic",
+      "content": "consented with her brothers to their arrangement concerning their father’s property and the Östringen fief."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "brandenburg"

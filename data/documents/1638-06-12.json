@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1638-06-12",
   "label": [
     "to review",
@@ -19,6 +18,14 @@
       "english": "Reply from the town of Creglingen to an inquiry by Georg Pfannenschmidt about the von Rosenbergs' acquisition of a meadow near the Herrgottsmühle at Creglingen."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "had acquired a meadow near the Herrgottsmühle at Creglingen."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

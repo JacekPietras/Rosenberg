@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1409-02-15",
   "label": "Uissigheim",
   "entries": [
@@ -24,6 +23,7 @@
       "content": "was owed 491 florins by King Ruprecht, who promised to pay by Martinmas."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "heidelberg"

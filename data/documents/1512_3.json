@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1512",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,18 @@
       "english": "Letter from Leonhard von Rosenberg, Amtmann zu Uffenheim, and Jörg Truchsess, Ritter, to Michael II von Wertheim, Graf concerning payment for a horse.\n\nPeriod: 1512, 1517\n\nExtent: 4 leaves"
     }
   ],
+  "facts": [
+    {
+      "person": "Leonhard von Rosenberg",
+      "personTitle": [
+        "Amtmann zu Uffenheim",
+        "Ritter"
+      ],
+      "type": "generic",
+      "content": "wrote to Graf Michael II of Wertheim with Jörg Truchseß concerning payment for a horse."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Georg Truchsess",
@@ -18,15 +29,9 @@
       ]
     },
     {
-      "person": "Leonhard von Rosenberg",
-      "personTitle": [
-        "Amtmann zu Uffenheim"
-      ]
-    },
-    {
       "person": "Michael von Wertheim",
       "personTitle": [
-        "Graf"
+        "Graf von Wertheim"
       ]
     }
   ]

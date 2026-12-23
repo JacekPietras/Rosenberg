@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1555-09-25",
   "label": "Uissigheim",
   "entries": [
@@ -10,10 +9,15 @@
       "english": "Report on the negotiations between Abbot Gerwik of Weingarten and Ochsenhausen, Hieronymus Moser as representative of Friedrich zu Oettingen, Graf, and the delegates of the common knighthood, Eberhard von Freyberg zu Eysenberg, Rat, and Christoph von Pappenheim, Reichserbmarschall zu Hohenreichen, concerning distribution of the shares of the burden of the sum of 39,000 florins to be delivered to Albrecht von Rosenberg. Done at Ulm, 25 September 1555. Paper copy. Date range: 25 September 1555. Extent: 2 leaves."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
-    },
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "was to receive a payment whose 39,000-gulden total was to be apportioned among the common knighthood estates."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Christoph von Pappenheim"
     }

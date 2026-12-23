@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1377-07-29",
   "label": "Uissigheim",
   "research": "The archival abstract names Gerlach and Gottfried von Hohenlohe and Kunz von Uissigheim among guarantors, but no Rosenberg. 1377-07-29_3.json abstracts the same debt and likewise names no Rosenberg; 1377-07-29_1.json is a separate debt to Engelhard on the same day. Shared associates and date alone do not prove this debt concerned him or a Rosenberg family. A fuller original or kinship evidence is needed; no delete proposal.",
@@ -11,6 +10,14 @@
       "english": "Adolf, Erzbischof zu Mainz acknowledges that he owes 350 gulden on behalf of his uncle Gerlach von Hohenlohe to Abraham von Jagstberg and Gottschalk von Owen, both resident in Mergentheim, Joseph von Owen, resident in Rothenburg, and David von Owen, resident in Wertheim. The amount is due by 6 January; thereafter each gulden bears two old hellers' interest per week. If payment is late, the guarantors—Gotfried von Rieneck, Graf; Gerlach and Gotfried von Hohenlohe; Dietrich Lamprecht, Ritter; Eitel Mertin, Ritter; Wiprecht Mertin, Ritter; Dietrich Gyr, Ritter; and Konrad Gyr, Ritter; Konrad Mertin von Messelhausen; Kunz von Uissigheim; Rabe Rüdt; Endres Zobel called Taube; Beringer Riche; Dietrich Goldstein; Heinrich von Tortzebach; Sitzel von Königshofen; Kunz Goldstein von Gattenhofen; Berthold von Gimpern; the brothers Dierolf and Ulrich Stange von Zellingen; Konrad Übel von Walkershofen; Kunz Mörlenbach; Lutz Truchsess von Walbach; and Kaspar von Botendorf—must keep surety at Mergentheim. The document is a paper record."
     }
   ],
+  "facts": [
+    {
+      "person": "Kunz von Uissigheim",
+      "type": "generic",
+      "content": "stood surety for Archbishop Adolf’s repayment of 350 gulden, with the guarantors required to lodge in Mergentheim if payment was late."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Andreas Zobel"
@@ -38,9 +45,6 @@
     },
     {
       "place": "koenigshofen"
-    },
-    {
-      "person": "Kunz von Uissigheim"
     },
     {
       "person": "Ludwig Truchsess"

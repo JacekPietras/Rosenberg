@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1388",
   "place": "Amberg",
   "label": "Uissigheim",
@@ -11,15 +10,20 @@
       "english": "Wenzel confirms to Konrad von Rosenberg and his cousins their privileges, the court at Boxberg, and protection for people settling in the town."
     }
   ],
+  "facts": [
+    {
+      "person": "Konrad von Rosenberg",
+      "type": "generic",
+      "content": "received confirmation of his privileges, the court at Boxberg, and protection for people moving into the town."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "amberg"
     },
     {
       "place": "boxberg-town"
-    },
-    {
-      "person": "Konrad von Rosenberg"
     }
   ]
 }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1362-05-28",
   "label": "Uissigheim",
   "entries": [
@@ -15,11 +14,12 @@
   ],
   "facts": [
     {
-      "subject": "Himmelspforten Abbey",
+      "subject": "the von Rosenberg family",
       "type": "generic",
-      "content": "acquired property at Kirchheim from members of the von Rosenberg family."
+      "content": "was identified as the sellers of goods at Kirchheim from which Himmelspforten Abbey received annual rents of 16 Malter rye and wheat and 3 Malter oats."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "arnstein-maria-sondheim"

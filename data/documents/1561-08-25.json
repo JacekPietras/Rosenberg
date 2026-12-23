@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1561-08-25",
   "label": "Uissigheim",
   "entries": [
@@ -58,38 +57,6 @@
       "diedBefore": "1561-08-26"
     },
     {
-      "person": "Philipp Jakob von Rosenberg",
-      "personTitle": [
-        "zu Rosenberg"
-      ],
-      "type": "generic",
-      "content": "gave his agnatic consent to the inserted agreement transferring Boxberg dated 24 July 1561."
-    },
-    {
-      "person": "Kunz von Rosenberg",
-      "personTitle": [
-        "zu Waldmannshofen"
-      ],
-      "type": "generic",
-      "content": "gave his agnatic consent to the inserted agreement transferring Boxberg dated 24 July 1561."
-    },
-    {
-      "person": "Hans Casimir von Rosenberg",
-      "personTitle": [
-        "zu Rosenberg"
-      ],
-      "type": "generic",
-      "content": "gave his agnatic consent to the inserted agreement transferring Boxberg dated 24 July 1561."
-    },
-    {
-      "person": "Zaisolph von Rosenberg",
-      "personTitle": [
-        "zu Haltenbergstetten"
-      ],
-      "type": "generic",
-      "content": "gave his agnatic consent to the inserted agreement transferring Boxberg dated 24 July 1561."
-    },
-    {
       "person": "Balthasar von Rosenberg",
       "personDeceased": true,
       "type": "spouse",
@@ -97,34 +64,6 @@
       "ofTitle": [
         "von Rosenberg"
       ]
-    },
-    {
-      "person": "Anna Krantz von Geispitzheim",
-      "personTitle": [
-        "von Rosenberg"
-      ],
-      "type": "generic",
-      "content": "gave her consent to the inserted agreement transferring Boxberg dated 24 July 1561."
-    },
-    {
-      "person": "Wilhelm Krantz von Geispitzheim",
-      "type": "generic",
-      "content": "served as guardian for Friedrich von Rosenberg."
-    },
-    {
-      "person": "Wilhelm Krantz von Geispitzheim",
-      "type": "generic",
-      "content": "served as guardian for Hans Christoph von Rosenberg."
-    },
-    {
-      "person": "Wolfgang von Weingarten",
-      "type": "generic",
-      "content": "served as guardian for Friedrich von Rosenberg."
-    },
-    {
-      "person": "Wolfgang von Weingarten",
-      "type": "generic",
-      "content": "served as guardian for Hans Christoph von Rosenberg."
     },
     {
       "person": "Balthasar von Rosenberg",
@@ -139,43 +78,16 @@
       "of": "Hans Christoph von Rosenberg"
     },
     {
-      "person": "Hans von Finsterlohr",
-      "personTitle": [
-        "zu Laudenbach"
-      ],
+      "subject": "the von Rosenberg family",
       "type": "generic",
-      "content": "witnessed the agreement."
-    },
-    {
-      "person": "Hans von Finsterlohr",
-      "personTitle": [
-        "zu Laudenbach"
-      ],
-      "type": "generic",
-      "content": "co-sealed the agreement."
-    },
-    {
-      "person": "Philipp Soldan",
-      "type": "generic",
-      "content": "witnessed the agreement."
-    },
-    {
-      "person": "Philipp Soldan",
-      "type": "generic",
-      "content": "co-sealed the agreement."
-    },
-    {
-      "person": "Albrecht von Adelsheim",
-      "type": "generic",
-      "content": "witnessed the agreement."
-    },
-    {
-      "person": "Albrecht von Adelsheim",
-      "type": "generic",
-      "content": "co-sealed the agreement."
+      "content": "gave agnatic consent to the inserted agreement transferring Boxberg dated 24 July 1561."
     }
   ],
+  "need_fact_review": false,
   "mention": [
+    {
+      "person": "Albrecht von Adelsheim"
+    },
     {
       "person": "Anna von Rosenberg"
     },
@@ -183,7 +95,31 @@
       "place": "boxberg-town"
     },
     {
+      "person": "Hans Casimir von Rosenberg",
+      "personTitle": [
+        "zu Rosenberg"
+      ]
+    },
+    {
+      "person": "Kunz von Rosenberg",
+      "personTitle": [
+        "zu Waldmannshofen"
+      ]
+    },
+    {
+      "person": "Philipp Jakob von Rosenberg",
+      "personTitle": [
+        "zu Rosenberg"
+      ]
+    },
+    {
       "place": "rieneck"
+    },
+    {
+      "person": "Zaisolph von Rosenberg",
+      "personTitle": [
+        "zu Haltenbergstetten"
+      ]
     }
   ]
 }

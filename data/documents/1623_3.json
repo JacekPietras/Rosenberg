@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1623",
   "label": "Uissigheim",
   "entries": [
@@ -21,11 +20,12 @@
   "facts": [
     {
       "person": "Albrecht Christoph von Rosenberg",
+      "personDeceased": true,
       "type": "generic",
-      "content": "had his estate divided, including the castle and estate at Gnötzheim.",
-      "date": "1644"
+      "content": "had his estate distributed; the estate records include the sale of the castle and estate at Gnötzheim (records cover 1630–1644)."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Georg Siegmund von Rosenberg"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1402-10-11",
   "place": "Nürnberg",
   "label": "Uissigheim",
@@ -12,6 +11,19 @@
       "english": "He permits Eberhart von Hirßhorn to sell the imperial fief of the grain tithe at Heilbronn to Wernher Winther von Alzey and Katharina von Rosenberg, his lawful wife, for 3,000 Rhenish gulden."
     }
   ],
+  "facts": [
+    {
+      "person": "Wernher Winther von Altzey",
+      "type": "spouse",
+      "of": "Katharina von Rosenberg"
+    },
+    {
+      "person": "Katharina von Rosenberg",
+      "type": "generic",
+      "content": "was permitted, together with her husband Wernher Winther von Altzey, to buy the fruit tithe at Heilbronn from Eberhard vom Hirschhorn for 3,000 Rhenish gulden."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Eberhard von Hirschhorn"
@@ -20,10 +32,10 @@
       "place": "heilbronn"
     },
     {
-      "person": "Katharina von Rosenberg"
+      "place": "nuremberg"
     },
     {
-      "place": "nuremberg"
+      "person": "Wernher Winther"
     },
     {
       "person": "Wernher Winther von Alzey"

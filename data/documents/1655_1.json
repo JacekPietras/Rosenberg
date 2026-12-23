@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1655",
   "label": "Uissigheim",
   "entries": [
@@ -17,6 +16,7 @@
       "content": "was the subject of fief grants to the von Rosenbergs between 1655 and 1668."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "baldersheim"

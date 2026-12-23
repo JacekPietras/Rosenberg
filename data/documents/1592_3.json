@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1592",
   "label": [
     "to review",
@@ -16,6 +15,14 @@
       "english": "Correspondence between Württemberg and the von Rosenberg family concerning an agreement on the right of withdrawal.\n\nTerm: 1592–1593\n\nContents: inserted herein, a reverse concerning reciprocal freedom from the right of withdrawal.\n\nExtent: items 1–6."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "corresponded with Württemberg over an agreement on the right of withdrawal; the file includes a reverse concerning reciprocal freedom from that right."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1567",
   "label": "Uissigheim",
   "entries": [
@@ -10,15 +9,21 @@
       "english": "Hohenlohe against Rosenberg: Various reports concerning Zaisolph von Rosenberg and the cellarer at Weikersheim, Georg Repner, in 1561; various outstanding grain payments owed to Asmus Dilling and others, likewise the cellarer's wood debts to several people at Wermutshausen.\n\nDuration: 1567\n\nExtent: Qu. 1–3"
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "was involved in matters with Georg Repner concerning unpaid crop dues owed by Asmus Dilling and others, and wood debts owed to the cellarer.",
+      "date": "1561"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "hohenlohe"
     },
     {
       "place": "rosenberg-town"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

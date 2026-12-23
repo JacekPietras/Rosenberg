@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1463-01-09",
   "label": "Uissigheim",
   "entries": [
@@ -17,9 +16,10 @@
         "Frau zu Schwarzenberg"
       ],
       "type": "generic",
-      "content": "was owed grain by Diether, elected and confirmed Archbishop of Mainz, who promised repayment by the next winter feast of St. Martin at Rosenberg Castle, Mergentheim, or another place she chose."
+      "content": "was owed 300 malters of oats, 100 malters of grain and 200 malters of spelt by Diether, elected and confirmed Archbishop of Mainz, who promised repayment by the next winter feast of St. Martin at her castle at Rosenberg, Mergentheim or another place she chose."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans Truchsess"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1545-12-11",
   "label": "Uissigheim",
   "entries": [
@@ -46,21 +45,6 @@
       "type": "title"
     },
     {
-      "person": "Michael von Rosenberg",
-      "type": "generic",
-      "content": "ceded his share in the old family fief of Boxberg, including the castle, town, appurtenances, and rights, to Elector Friedrich II of the Palatinate."
-    },
-    {
-      "person": "Michael von Rosenberg",
-      "type": "generic",
-      "content": "reached a separate agreement with Elector Friedrich II of the Palatinate concerning the share."
-    },
-    {
-      "person": "Michael von Rosenberg",
-      "type": "generic",
-      "content": "renounced all his rights to the share."
-    },
-    {
       "person": "Georg von Rosenberg",
       "type": "parent",
       "of": "Michael von Rosenberg"
@@ -87,8 +71,21 @@
       "person": "Georg von Rosenberg",
       "type": "generic",
       "content": "inherited a share in the old family fief of Boxberg, including the castle, town, appurtenances, and rights, from his cousins Hans Thomas, Hans Melchior, and Hans Ulrich von Rosenberg."
+    },
+    {
+      "person": "Michael von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "boxberg",
+        "boxberg-town"
+      ],
+      "estateType": "sold",
+      "propertyType": "estate",
+      "tenure": "fief",
+      "description": "He ceded his inherited share of the old family fief, including Boxberg Castle, the town, appurtenances, and rights, to Elector Friedrich II of the Palatinate and renounced all his claims to it."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"

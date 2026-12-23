@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1421",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,23 @@
       "english": "Thursday after St Ambrose's Day; Konrad von Rosenberg zu Röttingen, opposite Count Albrecht von Hohenlohe — Bartenstein Castle, which he purchased from Hans von Seldeneck.\nSeal: Konrad von Rosenberg.\n\nTerm: 1421\n\nExtent: 1 charter"
     }
   ],
+  "facts": [
+    {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "gesessen zu Röttingen"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "schloss-bartenstein"
+      ],
+      "estateType": "acquired",
+      "propertyType": "castle",
+      "tenure": "unknown",
+      "description": "Purchased Bartenstein Castle from Hans von Seldeneck; the charter was addressed opposite Count Albrecht von Hohenlohe."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Hohenlohe",

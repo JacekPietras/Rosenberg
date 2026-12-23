@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1569-1595",
   "label": [
     "to review",
@@ -19,6 +18,14 @@
       "english": "Bound file concerning the usurped hunting rights claimed by the Rüdt von Collenberg in the district of Amorbach and the Seligental steward's office. (165 leaves).\n\nContents and enclosure notes: Contains copies of correspondence between the steward and the official at Amorbach concerning hunting by Wolfgang Dietrich Rüd von Kollenberg in the territories of Buchfelden, Seckach, Zimmern, and Schaltberg (1569/70), with witness statements; correspondence of the official at Amorbach with Archbishop Wolfgang, the steward, and the mayor at Buchen concerning hunting by Georg Christoph and Stefan Rüdt von und zu Bödigheim in the territories of Buchheim, Hetisheim, Götzingen, Schlierstadt, and Seckach; a list of woods belonging to the Rüdt brothers, and woods adjoining Seligental Monastery or in which the monastery had rights (1587); correspondence of Theobald Julius von Thüngen zu Mosbach and Georg Philipp von Berlichingen zu Dörzbach with Archbishop Wolfgang concerning the “day's proceedings” of their brothers-in-law (to settle disputes over hunting and newly cleared-land tithes); a report on the hunting claimed by the Barons Rüdt von Collenberg, von Rosenberg, and von Wichsenstein in the Buchen district; correspondence of Archbishop Wolfgang with Hannsen Rüdt von und zu Bödigheim and Collenberg concerning hunting in various places and newly cleared-land tithes at Götzingen and Seckach (1595)."
     }
   ],
+  "facts": [
+    {
+      "subject": "the lords von Rosenberg",
+      "type": "generic",
+      "content": "were named in an undated report of hunting activity in the Buchen district together with the Rüdt and Wichsenstein families; the individuals and rights are unspecified."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boedigheim-kreuzkirche"

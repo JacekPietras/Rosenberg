@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1483-1485",
   "label": "Uissigheim",
   "entries": [
@@ -23,9 +22,10 @@
         "zu Boxberg"
       ],
       "type": "generic",
-      "content": "had a dispute with Konrad von Berlichingen over allegations, settled through the mediation of Margrave Albrecht Achilles of Brandenburg."
+      "content": "had a dispute with Konrad von Berlichingen over various allegations, which was settled through the mediation of Margrave Albrecht Achilles of Brandenburg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "brandenburg"

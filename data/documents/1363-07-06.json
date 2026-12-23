@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1363-07-06",
   "label": "Uissigheim",
   "entries": [
@@ -29,13 +28,18 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Arnold von Uissigheim",
       "personTitle": [
         "Vogt zu Swainburg"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "stood surety for Wolf, Heinrich, and Kunz Klewiz in their settlement with Bronnbach Abbey concerning the rent from their farm at Weikerstetten."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "bronnbach"
     },

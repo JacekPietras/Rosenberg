@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1491",
   "label": "Uissigheim",
   "entries": [
@@ -22,9 +21,10 @@
         "zu Uttenhofen"
       ],
       "type": "generic",
-      "content": "acknowledged a fief of farms and Sölden at Obern-Ried from Duke Albrecht IV."
+      "content": "acknowledged as fief holder four farms and two Sölden at Obern-Ried near Uttenhofen from Duke Albrecht IV"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "uttenhofen"

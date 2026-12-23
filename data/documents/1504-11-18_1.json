@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1504-11-18",
   "label": "Uissigheim",
   "entries": [
@@ -13,15 +12,26 @@
       "english": "Feudal grant (Lehenbrief) from Margrave Friedrich of Brandenburg to Hieronymus von Rosenberg regarding Waldmannshofen Castle. - Seal: Friedrich, Margrave of Brandenburg."
     }
   ],
+  "facts": [
+    {
+      "person": "Hieronymus von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "waldmannshofen-castle"
+      ],
+      "estateType": "acquired",
+      "propertyType": "castle",
+      "tenure": "fief",
+      "description": "Received Waldmannshofen Castle as a fief from Margrave Friedrich of Brandenburg."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Friedrich",
       "personTitle": [
         "Marggraf zu Brandenburg"
       ]
-    },
-    {
-      "person": "Hieronymus von Rosenberg"
     },
     {
       "place": "waldmannshofen"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1409-09-07",
   "label": "Uissigheim",
   "entries": [
@@ -50,14 +49,6 @@
       ]
     },
     {
-      "person": "Hans von Rosenberg",
-      "personTitle": [
-        "Ritter"
-      ],
-      "type": "spouse",
-      "of": "Elisabeth Marschalk von Papenheim"
-    },
-    {
       "person": "Parzival Zenger",
       "personTitle": [
         "zu Schwarzenegk"
@@ -77,6 +68,7 @@
       "content": "pledged the fortress and town of Hilpoltstain, previously held as a pledge from Stephan, Herzog in Bayern, jointly with his brother Tristram Zenger to Hans von Rosenberg, Ritter, and his wife Elisabeth Marschalkinn von Papenheim as security for a loan."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "neuburg"

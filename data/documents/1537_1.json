@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1537",
   "label": "Uissigheim",
   "entries": [
@@ -22,10 +21,25 @@
       "personTitle": [
         "Ritter"
       ],
+      "type": "estate",
+      "placeIds": [
+        "baldersheim"
+      ],
+      "estateType": "acquired",
+      "propertyType": "estate",
+      "tenure": "fief",
+      "description": "Received two houses with barns and appurtenances, numerous fields, meadows, vineyards, and a tree garden as a male fief."
+    },
+    {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
       "type": "generic",
-      "content": "received as Mannlehen from Bishop Konrad of Würzburg two houses, fields, meadows, vineyards and other property at Baldersheim, as well as a wine tithe at Balbach, a property at Burgerroth, a vineyard at Altenberg and woodland at Reygelberg."
+      "content": "also received a wine tithe at Balbach, a small property at Burgerroth, a vineyard at Altenberg, and woodland at Reygelberg opposite Waldmannshofen."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "baldersheim"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1413-02-18",
   "label": "Uissigheim",
   "entries": [
@@ -13,15 +12,20 @@
       "english": "Hans von Rosenberg, Schultheiß zu Nuremberg and the lay judges of the city of Nüremberg certify, at the request of Vlrich Haller der Jüngere, who also acts for his lawful wife Kathrein, daughter of the late Peter Valtzner, and substantiates his statement with Hans Tucher der Ältere and Vlrich Gruntherr as witnesses, that Herdegen Valtzner holds a charter sealed by Bishop Albrecht and the chapter of the Bamberg cathedral chapter, as well as by the city of Vorcheim, concerning his purchase on 1412 December 22 from the city of Vorcheim of a perpetual rent of 100 Nüremberg currency florins. Herdegen Valtzner transferred the 100 florins to Vlrich Haller der Jüngere and his lawful wife, together with the original charter, on condition that if Kathrein Haller dies childless, the perpetual rent or its redemption sum reverts to Herdegen Valtzner and his heirs; this is also to happen if any children they may have die before reaching the age of twelve. If the perpetual rent reverts, its original charter is also to be handed over to Herdegen Valtzner or the rightful heirs. A court charter is issued concerning this."
     }
   ],
-  "mention": [
-    {
-      "place": "nuremberg"
-    },
+  "facts": [
     {
       "person": "schultheiss_zu_nurnberg",
       "personTitle": [
         "Schultheiß zu Nürnberg"
-      ]
+      ],
+      "type": "generic",
+      "content": "certified the account of the 1412 purchase of a 100-gulden perpetual rent at Forchheim and its reversion terms."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "nuremberg"
     }
   ]
 }

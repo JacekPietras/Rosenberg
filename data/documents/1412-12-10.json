@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1412-12-10",
   "label": "Uissigheim",
   "entries": [
@@ -13,15 +12,20 @@
       "english": "Rr Hans von Rosenberg, Schultheiß zu Nuremberg, and the lay judges of the city of Nüremberg certify, in the dispute over marriage portions and inheritance between Vlrich Haller der Jüngere as plaintiff and Herdegen Valczner, who relies on obligations recorded in his brother’s daughter’s marriage contract and on the renunciation of inheritance in the marriage contract of Hans Tucher der Jüngere and his wife, that Vlrich Haller der Jüngere testified to a council judgment with Weygel Graser and Steffan Coler, according to which he and his lawful wife were to renounce the inheritance, as Hans Tucher der Jüngere and his wife had done. Witnesses: the lords Peter Haller der Ältere, Steffan Coler, and Jacob Ortlieb."
     }
   ],
-  "mention": [
-    {
-      "place": "nuremberg"
-    },
+  "facts": [
     {
       "person": "schultheiss_zu_nurnberg",
       "personTitle": [
         "Schultheiß zu Nürnberg"
-      ]
+      ],
+      "type": "generic",
+      "content": "With the Nürnberg aldermen, certified a council judgment requiring Ulrich Haller the Younger and his wife to renounce an inheritance claim."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "nuremberg"
     }
   ]
 }

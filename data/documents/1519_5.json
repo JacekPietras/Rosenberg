@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1519",
   "label": "Uissigheim",
   "entries": [
@@ -29,9 +28,17 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Lorenz von Rosenberg",
+      "type": "generic",
+      "content": "sealed Antonius Koch von Widdern’s declaration of willingness to settle his dispute with the monastery."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
-      "person": "Lorenz von Rosenberg"
+      "place": "widdern"
     }
   ]
 }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1446",
   "label": "Uissigheim",
   "entries": [
@@ -23,17 +22,18 @@
   ],
   "facts": [
     {
-      "person": "Georg von Hartheim",
+      "person": "Anselm von Rosenberg",
       "type": "generic",
-      "content": "agreed to allow Anselm von Rosenberg and his heirs to redeem the share of Bretzingen sold to him by Ulrich von Rosenberg for 1,000 guilders."
+      "content": "received, for himself and his heirs, the right to redeem the share of Bretzingen sold by Ulrich von Rosenberg to Jörg von Hardheim for 1,000 gulden."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
-      "person": "Anselm von Rosenberg"
+      "place": "bretzingen"
     },
     {
-      "place": "bretzingen"
+      "person": "Georg von Hartheim"
     },
     {
       "person": "Ulrich von Rosenberg"

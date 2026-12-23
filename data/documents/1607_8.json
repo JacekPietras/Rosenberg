@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1607-1625",
   "label": "Uissigheim",
   "entries": [
@@ -10,10 +9,15 @@
       "english": "Co-guardianship of Albrecht Christoph von Rosenberg over the sons Ludwig, Philipp, and Albert of the late Albrecht von Liebenstein.\n\nDate range: 1600–1630\n\nContains: 1. Folios 1–261, general guardianship matters, including the sons’ education and travels, administration of the Liebenstein estates, and correspondence between the guardians, 1607–1625;"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
-    },
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "served as co-guardian of the sons of the late Albrecht von Liebenstein."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Albrecht von Liebenstein"
     },

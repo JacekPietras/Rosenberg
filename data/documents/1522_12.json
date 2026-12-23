@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1522",
   "label": [
     "to review",
@@ -16,6 +15,17 @@
       "english": "List of instruments, oaths of reconciliation, and settlements against the Swabian League. Register of instruments.\n\nGötz von Berlichingen\nPangratz von Aufseß\nWilhelm von Velburg\nKunz von Rosenberg [zu Gnötzheim]\nHerr Melchior von Sparneck\nHans von Sparneck\nFranz Rüdt\nWolf Heinrich von Aufseß with Hans Georg von Aufseß\nFritz Hoffmann\nSimon Czinis\nRudiger Sutzel von Mergentheim\nChristoff von Sparneck\nGött von Sparneck\nSebastian von Sparneck\nWolff von Sparneck\nHans Loßher\nHans Georg von Thüngen\nMarsilius Vogt\nGilg Ott\nErasmus von Absberg\nHans Odenwalder\nGötz von Berlichingen, another oath of reconciliation\nGötz, supplementary instrument concerning his oath of reconciliation\nHaimeran von Nussberg\nNobles and commoners who made instruments with the League, swore oaths of reconciliation, and withdrew."
     }
   ],
+  "facts": [
+    {
+      "person": "Kunz von Rosenberg",
+      "personTitle": [
+        "zu Gnötzheim"
+      ],
+      "type": "generic",
+      "content": "was listed in a register of bonds, oaths of reconciliation, and settlements against the Swabian League."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Erasmus von Absberg"
@@ -28,12 +38,6 @@
     },
     {
       "person": "Hans Georg von Thüngen"
-    },
-    {
-      "person": "Kunz von Rosenberg",
-      "personTitle": [
-        "zu Gnötzheim"
-      ]
     }
   ]
 }

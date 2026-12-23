@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1498-04-27",
   "place": "Freiburg",
   "label": "Uissigheim",
@@ -11,10 +10,15 @@
       "english": "On Friday after St Mark’s Day, the Imperial Assembly read its reply to King Maximilian’s request to move the Imperial Chamber Court to Freiburg. As after the king’s first order on the matter, the Assembly asks that the move be postponed until his arrival in Freiburg: there are already too few suitable lodgings for all the princes, estates and their delegations, so suitable accommodation cannot be found for the Chief Justice and assessors, nor a house for the court. It was further resolved that, if Arnold von Rosenberg does not accept by 1 May the measures agreed by the Assembly in his dispute with Konrad von Dottenheim, the king should order the Imperial Marshal to enforce the ban and aggravated ban imposed on Arnold by the Chamber Court. The king should also command the neighboring princes and towns to assist the Marshal, and the ecclesiastical judge of Würzburg should impose the Church ban on Arnold. The same procedure is to apply to other disobedient persons. The purgation of the Bishop of Bamberg in the Streitberg affair is postponed until it is known whether the king releases the Streitbergers from the ban. A petition from Weißenburg monastery was read, stating that Count Palatine Philipp had forbidden the monastery’s lordship, rents and lambs and was having his officials collect them; the Assembly should write to the king seeking redress and send the petition to Ulm, where the Count Palatine may also be staying."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Arnold von Rosenberg"
-    },
+      "person": "Arnold von Rosenberg",
+      "type": "generic",
+      "content": "Faced imperial ban and outlawry unless he accepted the agreed resolution of his dispute with Konrad von Dottenheim by 1 May."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "König Maximilian",
       "personTitle": [

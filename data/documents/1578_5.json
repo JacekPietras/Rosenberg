@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1578",
   "label": "Uissigheim",
   "entries": [
@@ -10,12 +9,17 @@
       "english": "Hohenlohe in the dispute between Albrecht von Rosenberg and the Electoral Palatinate; disputes concerning the parish and early mass at Schwaigern, which they sold to Albrecht von Dienheim.\n\nTerm: 1578\n\nExtent: 2 items"
     }
   ],
+  "facts": [
+    {
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "was involved in a dispute with the Palatinate concerning a parish and early mass at Schweigern, which had been sold to Albrecht von Dienheim."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Dienheim"
-    },
-    {
-      "person": "Albrecht von Rosenberg"
     },
     {
       "place": "hohenlohe"

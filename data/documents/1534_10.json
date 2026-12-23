@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1534",
   "label": "Uissigheim",
   "entries": [
@@ -10,10 +9,15 @@
       "english": "Friday after Martinmas; Albrecht von Rosenberg: two parts of the tithe at Neidlingen and Dache, and a farm at Assamstadt called Harbach; seal: Wolfgang von Stetten.\n\nTerm: 1534.\n\nExtent: 1 charter."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
-    },
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "was listed with two thirds of the tithe at Neidlingen and Dache, and a farm at Assamstadt called in der Harbach."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "assamstadt"
     },

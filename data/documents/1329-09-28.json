@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1329-09-28",
   "label": "Uissigheim",
   "research": "The archival abstract names Kraft von Uissigheim as a sealer of the sale of a Hardheim farm to Bronnbach. The historical von Uissigheim family and the Rosenberg house were related, but neither this abstract nor the similar surety in 1329-08-31.json specifies Kraft’s relationship to the Rosenberg branch. His name and locality alone do not establish it; classification remains open.",
@@ -20,6 +19,14 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Kraft von Uissigheim",
+      "type": "generic",
+      "content": "sealed Heinrich Langehunt and Agnes’s sale of their farm at Hardheim to Bronnbach Abbey."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bronnbach"
@@ -29,9 +36,6 @@
     },
     {
       "place": "hartheim"
-    },
-    {
-      "person": "Kraft von Uissigheim"
     }
   ]
 }

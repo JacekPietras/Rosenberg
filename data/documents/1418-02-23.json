@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1418-02-23",
   "place": "Konstanz",
   "label": "Uissigheim",
@@ -11,10 +10,15 @@
       "english": "Likewise, following a complaint by Duke Heinrich of Bavaria against Thomas von Rosenberg and Wilhelm von Dottenheim [see the declaration of the imperial ban, 10 September 1422]."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Thomas von Rosenberg"
-    },
+      "person": "Thomas von Rosenberg",
+      "type": "generic",
+      "content": "Was the subject of a complaint by Duke Heinrich of Bavaria, referenced in a later imperial outlawry declaration."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Wilhelm von Dottenheim"
     }

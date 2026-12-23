@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1446-02-20",
   "label": "Uissigheim",
   "entries": [
@@ -33,13 +32,6 @@
       "content": "sold revenues from an estate in the Apfelbach district to Heinrich Hotz zu Apfelbach."
     },
     {
-      "person": "Heinrich Hotz",
-      "personTitle": [
-        "zu Apfelbach"
-      ],
-      "type": "title"
-    },
-    {
       "person": "Seibott Butz",
       "type": "generic",
       "content": "had formerly held the estate in the Apfelbach district."
@@ -52,5 +44,6 @@
       "type": "generic",
       "content": "sealed the charter."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

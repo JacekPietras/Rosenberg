@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1757-1797",
   "label": "Uissigheim",
   "entries": [
@@ -13,6 +12,14 @@
       "english": "Knight's fief: the enfeoffments received by the Truchsess von Baldersheim and later by the von Rosenberg family concerning (1) Waldmannshofen Castle and village, and (2) the great and small tithes of the town and entire district of Aub (vol. V)."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "held as fiefs Waldmannshofen Castle and village, and the great and small tithes of Aub after the Truchsessen of Baldersheim."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aub"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1496-08-16",
   "label": "Uissigheim",
   "entries": [
@@ -18,12 +17,17 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Philipp von Uissigheim",
+      "type": "generic",
+      "content": "Sealed Erhard Gernolt von Sulzdorf’s transfer of his property to Bronnbach Abbey in return for a pension."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bronnbach"
-    },
-    {
-      "person": "Philipp von Uissigheim"
     }
   ]
 }

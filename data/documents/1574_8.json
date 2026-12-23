@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1574",
   "label": "Uissigheim",
   "entries": [
@@ -13,24 +12,35 @@
       "english": "Zaisolph von Rosenberg zu Haldenbergstetten asks the Bishop of Würzburg for permission to divide Baldersheim Castle with his cousin Konrad von Rosenberg zu Waldmannshofen; the castle is a fief of the bishopric held by both cousins."
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "personTitle": [
+        "zu Niederstetten"
+      ],
+      "type": "kin",
+      "of": "Konrad von Rosenberg",
+      "ofTitle": [
+        "zu Waldmannshofen"
+      ],
+      "term": "Vetter"
+    },
+    {
+      "person": "Zaisolph von Rosenberg",
+      "personTitle": [
+        "zu Niederstetten"
+      ],
+      "type": "generic",
+      "content": "asked the Bishop of Würzburg for permission to divide the Baldersheim Castle fief with his Vetter Konrad von Rosenberg."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "baldersheim"
     },
     {
-      "person": "Konrad von Rosenberg",
-      "personTitle": [
-        "zu Waldmannshofen"
-      ]
-    },
-    {
       "place": "wurzburg"
-    },
-    {
-      "person": "Zaisolph von Rosenberg",
-      "personTitle": [
-        "zu Haltenbergstetten"
-      ]
     }
   ]
 }

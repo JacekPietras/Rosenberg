@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1575-10-31",
   "label": "Uissigheim",
   "entries": [
@@ -13,22 +12,24 @@
       "english": "Marriage charter between Philipp Geyer von und zu Giebelstadt and Ursula von Rosenberg, daughter of Zaisolph von Rosenberg zu Haldenbergstetten zu Gnezheim."
     }
   ],
-  "mention": [
-    {
-      "person": "Philipp Geyer von Giebelstadt",
-      "personTitle": [
-        "zu Giebelstadt"
-      ]
-    },
-    {
-      "person": "Ursula von Rosenberg"
-    },
+  "facts": [
     {
       "person": "Zaisolph von Rosenberg",
       "personTitle": [
         "zu Gnötzheim",
         "zu Haltenbergstetten"
-      ]
+      ],
+      "type": "parent",
+      "of": "Ursula von Rosenberg"
+    },
+    {
+      "person": "Philipp Geyer von Giebelstadt",
+      "personTitle": [
+        "zu Giebelstadt"
+      ],
+      "type": "spouse",
+      "of": "Ursula von Rosenberg"
     }
-  ]
+  ],
+  "need_fact_review": false
 }

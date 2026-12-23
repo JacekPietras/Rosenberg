@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1437-12-03",
   "label": "Uissigheim",
   "entries": [
@@ -23,6 +22,7 @@
       "content": "was listed among the judges in litigation before the Würzburg episcopal court."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bibra"

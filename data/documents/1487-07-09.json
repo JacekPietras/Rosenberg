@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1487-07-09",
   "label": "Uissigheim",
   "entries": [
@@ -21,15 +20,19 @@
   ],
   "facts": [
     {
-      "person": "Rudolf von Scherenberg",
-      "personTitle": [
-        "Bischof"
-      ],
+      "subject": "the von Rosenberg family",
       "type": "generic",
-      "content": "agreed with the Würzburg cathedral chapter to pay the von Rosenberg family 8,000 florins in two installments."
+      "content": "was to receive 8,000 florins from Bishop Rudolf of Würzburg and the cathedral chapter in two installments as compensation for property the bishop had confiscated."
     }
   ],
+  "need_fact_review": false,
   "mention": [
+    {
+      "person": "Bischof Rudolf",
+      "personTitle": [
+        "Bischof zu Würzburg"
+      ]
+    },
     {
       "place": "prosselsheim"
     },
@@ -38,9 +41,6 @@
     },
     {
       "place": "rosenberg-town"
-    },
-    {
-      "place": "wurzburg"
     }
   ]
 }

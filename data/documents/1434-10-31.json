@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1434-10-31",
   "label": "Uissigheim",
   "entries": [
@@ -27,6 +26,7 @@
       "content": "announced his seal on the charter."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans von Wertheim",

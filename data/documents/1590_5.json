@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1590-1619",
   "label": "Uissigheim",
   "research": "The file explicitly includes complaints of the lords von Rosenberg concerning the hospital and offices at Aub. 1582_3.json records Hans Christoph and the three sons of Zaisolf receiving the ancestral Rosenberg quarter of Aub as a Palatine fief. This is a specific continuing family lordship and administrative interest, though the complaint abstract gives no names of individual lords.",
@@ -14,6 +13,14 @@
       "english": "Act of the Würzburg chancery: renewal of the hospital regulations at Aub and deficiencies in the hospital; complaints (gravamina) of the lords von Rosenberg, the council and citizens, and the hospital master at Aub; filling of municipal offices; petitions from subjects concerning various matters."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "was among those raising grievances concerning the hospital and municipal affairs at Aub."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aub"

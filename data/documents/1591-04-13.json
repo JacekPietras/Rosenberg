@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1591-04-13",
   "label": "Uissigheim",
   "entries": [
@@ -13,13 +12,25 @@
       "english": "Feudal acknowledgment by Albrecht Christoph von Rosenberg for Waldmannshofen Castle and village. — Sealer: Albrecht Christoph von Rosenberg zu Walckmeßhoven.\n\nSeals/authentication: 1 seal in a wooden capsule without a lid."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Albrecht Christoph von Rosenberg",
       "personTitle": [
         "zu Waldmannshofen"
-      ]
-    },
+      ],
+      "type": "estate",
+      "placeIds": [
+        "waldmannshofen",
+        "waldmannshofen-castle"
+      ],
+      "estateType": "kept",
+      "propertyType": "estate",
+      "tenure": "fief",
+      "description": "The feudal acknowledgment concerns Waldmannshofen Castle and village."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "waldmannshofen"
     }

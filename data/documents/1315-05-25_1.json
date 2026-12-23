@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1315-05-25",
   "place": "Nürnberg",
   "label": "Uissigheim",
@@ -52,27 +51,12 @@
   ],
   "facts": [
     {
-      "person": "Rudolf von Wertheim",
-      "personTitle": [
-        "Graf von Wertheim"
-      ],
-      "type": "generic",
-      "content": "granted the Teutonic House at Nuremberg the manschaft and lehenschaft over farmsteads and hides at Oberen Eschenbach."
-    },
-    {
-      "person": "Rudolf von Wertheim",
-      "personTitle": [
-        "Graf von Wertheim"
-      ],
-      "type": "generic",
-      "content": "granted the Teutonic House at Nuremberg the manschaft and lehenschaft over a hide at Wotzendorff."
-    },
-    {
       "person": "Kunz von Rosenberg",
       "type": "generic",
-      "content": "witnessed Count Rudolf von Wertheim's grant to the Teutonic House at Nuremberg of manschaft and lehenschaft over properties at Oberen Eschenbach and Wotzendorff."
+      "content": "witnessed Count Rudolf von Wertheim’s grant to the Teutonic House at Nuremberg of feudal lordship over properties at Oberen Eschenbach and Wotzendorff."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Konrad von Hohenlohe"
@@ -82,6 +66,12 @@
     },
     {
       "place": "nuremberg"
+    },
+    {
+      "person": "Rudolf von Wertheim",
+      "personTitle": [
+        "Graf von Wertheim"
+      ]
     },
     {
       "person": "Wernher von Hartheim"

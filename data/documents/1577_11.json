@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1577",
   "label": "Uissigheim",
   "entries": [
@@ -12,15 +11,18 @@
   ],
   "facts": [
     {
+      "person": "Albrecht von Rosenberg",
+      "type": "death",
+      "diedBefore": "1577"
+    },
+    {
       "subject": "the von Rosenberg family",
       "type": "generic",
-      "content": "divided the fiefs and property inherited from the late Albrecht von Rosenberg."
+      "content": "agreed on a division of the fiefs and allodial property inherited from the late Albrecht von Rosenberg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
-    {
-      "person": "Albrecht von Rosenberg"
-    },
     {
       "place": "rosenberg-town"
     }

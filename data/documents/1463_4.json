@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1463",
   "label": [
     "to review",
@@ -16,6 +15,14 @@
       "english": "Letters of admonition from various princes and lords to Wilhelm von Wertheim, Graf, in his capacity as guarantor for the Archbishop of Mainz\n\nDate range: 1463–1478, 1512\n\nContents: Includes letters from the Elector Palatine, the Elector of Brandenburg, the Schenks of Erbach, the Echter family, Erasmus von Rosenberg, Walther von Reiffenberg, and Hans von Walborn; also includes a letter from Adolf von Mainz, Erzbischof zu Mainz (1469)."
     }
   ],
+  "facts": [
+    {
+      "person": "Erasmus von Rosenberg",
+      "type": "generic",
+      "content": "sent Count Wilhelm von Wertheim a demand letter concerning the count’s role as surety for the Archbishop of Mainz"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Adolf von Mainz",
@@ -27,9 +34,6 @@
       "place": "brandenburg"
     },
     {
-      "person": "Erasmus von Rosenberg"
-    },
-    {
       "place": "erbach"
     },
     {
@@ -38,7 +42,7 @@
     {
       "person": "Wilhelm von Wertheim",
       "personTitle": [
-        "Graf"
+        "Graf von Wertheim"
       ]
     }
   ]

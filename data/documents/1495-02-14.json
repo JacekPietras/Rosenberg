@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1495-02-14",
   "place": "s'Hertogenbosch",
   "label": "Uissigheim",
@@ -11,10 +10,21 @@
       "english": "King Maximilian enfeoffs Erasmus von Rosenberg with Gnetzheym Castle, subject to the rights of the King, the Empire, and third parties, after Rosenberg presented the feoffment charter of King Friedrich III dated 4 August 1442 at Frankfurt. ’s-Hertogenbosch, 14 February 1495."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Erasmus von Rosenberg"
-    },
+      "person": "Erasmus von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "gnoetzheim-castle"
+      ],
+      "estateType": "acquired",
+      "propertyType": "castle",
+      "tenure": "fief",
+      "description": "Received Gnötzheim Castle as a fief, subject to the rights of the king, the Empire, and third parties, after presenting King Friedrich III’s fief charter of August 4, 1442."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "gnoetzheim"
     },

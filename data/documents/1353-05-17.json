@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1353-05-17",
   "label": "Uissigheim",
   "transcribed": true,
@@ -14,54 +13,12 @@
   ],
   "facts": [
     {
-      "person": "Heinrich von Reinstein",
-      "personTitle": [
-        "Dekan des Domkapitels"
-      ],
-      "type": "generic",
-      "content": "issued with five fellow arbitrators the ordinance on receiving canons to the cathedral chapter."
-    },
-    {
-      "person": "Hans Schenk von Erbach",
-      "personTitle": [
-        "Archidiakon"
-      ],
-      "type": "generic",
-      "content": "was one of the six arbitrators who issued the ordinance on the reception of canons to the Würzburg cathedral chapter."
-    },
-    {
       "person": "Hans von Rosenberg",
-      "personTitle": [
-        "Domherr"
-      ],
       "type": "generic",
-      "content": "was one of the six arbitrators who issued the ordinance on the reception of canons to the Würzburg cathedral chapter."
-    },
-    {
-      "person": "Engelhard von Bebenburg",
-      "personTitle": [
-        "Domherr"
-      ],
-      "type": "generic",
-      "content": "was one of the six arbitrators who issued the ordinance on the reception of canons to the Würzburg cathedral chapter."
-    },
-    {
-      "person": "Ernst von Ristenhusen",
-      "personTitle": [
-        "Domherr"
-      ],
-      "type": "generic",
-      "content": "was one of the six arbitrators who issued the ordinance on the reception of canons to the Würzburg cathedral chapter."
-    },
-    {
-      "person": "Friedrich von Kastel",
-      "personTitle": [
-        "Domherr"
-      ],
-      "type": "generic",
-      "content": "was one of the six arbitrators who issued the ordinance on the reception of canons to the Würzburg cathedral chapter."
+      "content": "was one of six arbitrators who issued an ordinance on the reception of canons to the Würzburg cathedral chapter."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Otto",
@@ -71,6 +28,12 @@
     },
     {
       "place": "eberstein"
+    },
+    {
+      "person": "Engelhard von Bebenburg"
+    },
+    {
+      "person": "Hans Schenk von Erbach"
     },
     {
       "place": "wurzburg"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1557",
   "label": [
     "to review",
@@ -16,10 +15,15 @@
       "english": "Hohenlohe against Rosenberg: Albrecht von Rosenberg requests that Oswald Brenner be released from custody, and the response subsequently issued.\n\nTerm: 1557\n\nExtent: items 1–2."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
-    },
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "requested that Oswald Brenner be released from custody; Hohenlohe replied."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "hohenlohe"
     },

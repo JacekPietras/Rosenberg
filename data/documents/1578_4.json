@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1578",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Power of attorney from the von Rosenbergs for Conrad von Vellberg and Hans von Steinau.\n\nTerm: 1578\n\nExtent: 1 file"
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "granted powers of attorney to Conrad von Vellberg and Hans von Steinau."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

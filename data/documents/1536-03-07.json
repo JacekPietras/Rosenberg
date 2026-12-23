@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1536-03-07",
   "label": "Uissigheim",
   "entries": [
@@ -25,9 +24,10 @@
     {
       "person": "Georg von Rosenberg",
       "type": "generic",
-      "content": "helped mediate a 1535 agreement between Stephan von Adelsheim and Walter von Cronberg concerning the redemption of a meadow at Wachbach."
+      "content": "helped mediate a 1535 agreement that allowed Stephan von Adelsheim to repurchase a meadow at Wachbach; the repurchase was completed for 250 Rhenish gulden."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bernhard von Adelsheim"
@@ -43,6 +43,9 @@
     },
     {
       "person": "Stephan von Adelsheim"
+    },
+    {
+      "place": "wachbach"
     },
     {
       "person": "Walter von Cronberg"

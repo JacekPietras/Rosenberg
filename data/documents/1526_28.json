@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1526",
   "label": "Uissigheim",
   "entries": [
@@ -13,9 +12,12 @@
       "english": "Question list for a witness examination in the dispute with Zaisolph von Rosenberg (fair copy)."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Zaisolph von Rosenberg"
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "was involved in the dispute that prompted a witness examination."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

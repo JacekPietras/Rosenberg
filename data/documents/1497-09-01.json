@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1497-09-01",
   "place": "Heidelberg",
   "label": "Uissigheim",
@@ -11,12 +10,17 @@
       "english": "Count Palatine Philipp by the Rhine recommends to the king (Charles VIII of France) the two noble squires Christoph von Rosenberg and Anselm von Seinsheim for military service. From our town of Heidelberg, on the Kalends of September 1497. Philipp, Count Palatine, etc., signed."
     }
   ],
+  "facts": [
+    {
+      "person": "Christoph von Rosenberg",
+      "type": "generic",
+      "content": "was recommended by Philipp, Count Palatine, to King Charles VIII for military service"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Anselm von Seinsheim"
-    },
-    {
-      "person": "Christoph von Rosenberg"
     },
     {
       "place": "heidelberg"

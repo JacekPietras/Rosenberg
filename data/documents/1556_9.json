@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1556",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Various extracts from the agreements concluded between Hohenlohe and Rosenberg in 1556 and 1558, as well as other individual fragments.\n\nTerm: 1556–1607\n\nContains: 1) the court at Münster, where they are to seek their higher court; 2) hunting in the Lindach and Deich woods; 3) the variable dues, rents, and interest belonging to the early mass at Münster and granted by Rosenberg by means of charters; 4) the penalty imposed when one person drives across another’s sown fields or meadows; 5) that the agreement arbitrated in 1556 is to remain in force; 6) the passage between the Neubronn, Queckbronn, and Ebertsbronn boundary districts; 7) Rosenberg’s objection to hunting in the Reisen wood; 8) the sheep passage claimed by Rosenberg in the Ebertsbronn boundary district; 9) the house newly built by Hohenlohe’s Schultheiß zu Münster and the transfer fee owed to Rosenberg for it; 10) the rent allegedly demanded by Rosenberg from Philipp Spät and Michel Schüpf at Münster; 11) several stones overturned in the Weidensee.\n\nExtent: items 1–13."
     }
   ],
+  "facts": [
+    {
+      "subject": "the lords von Rosenberg",
+      "type": "generic",
+      "content": "were party to agreements with Hohenlohe addressing jurisdiction, hunting, rents and dues, penalties, pasture rights, and related disputes."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "hohenlohe"

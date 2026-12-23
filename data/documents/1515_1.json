@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1515",
   "label": [
     "to review",
@@ -23,6 +22,7 @@
       "content": "released the prisoner Hans von Bieringen at Gaukönigshofen."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "sachsenflur"

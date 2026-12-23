@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1479",
   "label": "Uissigheim",
   "entries": [
@@ -14,17 +13,16 @@
     {
       "person": "Hans von Rosenberg",
       "type": "generic",
-      "content": "made an agreement with Konrad von Rosenberg concerning the inn at Bofsheim and sheep driving at Bronnacker."
-    },
-    {
-      "person": "Konrad von Rosenberg",
-      "type": "generic",
-      "content": "made an agreement with Hans von Rosenberg concerning the inn at Bofsheim and sheep driving at Bronnacker."
+      "content": "made an agreement with Konrad von Rosenberg concerning the tavern at Bofsheim and sheep driving at Bronnacker"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boffsheim"
+    },
+    {
+      "person": "Konrad von Rosenberg"
     }
   ]
 }

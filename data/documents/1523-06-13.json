@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1523-06-13",
   "label": [
     "to review",
@@ -16,6 +15,17 @@
       "english": "Pangratz von Aufseß’s oath of reconciliation.\n\nPangratz von Aufseß zu Freienfels confirms by this letter: He had been suspected by his gracious lords, the Electors, princes, and other estates of the Imperial League in Swabia, because of the deed once committed against his gracious lord Count Joachim of Öttingen, involving stabbing and cutting off a hand, and because he was alleged to have harbored, provisioned, and otherwise assisted Hans Thomas von Absberg, Kunz von Rosenberg, and Christoph Marschall [von Pappenheim], their servants, allies, and adherents in Hans Thomas von Absberg’s feud. The League’s captains and councillors had summoned him to clear himself before their graces and favor. At the intercession of Prince and Lord Weigand, elected Bishop of Bamberg and his most gracious lord, however, he was graciously released from the suspicion and alleged acts on the basis of his written undertaking and the obligations set out below, and protected from attack and damage.\n\nAccordingly, Pangratz promises for himself and his heirs, on his faith in place of a personal oath and by this letter, that during Hans Thomas von Absberg’s feud he did not knowingly shelter, harbor, provision, or assist Hans Thomas, Kunz von Rosenberg zu Gnötzheim, Christoph Marschall, their adherents or allies, or any other enemies of the League’s estates; and that he himself will undertake no action against any or all of those estates, faithfully and without deceit.\n\nTo attest to this, Pangratz promises to attach his seal to this letter.\n\nGiven Saturday before St Vitus’s Day, 13 June 1523."
     }
   ],
+  "facts": [
+    {
+      "person": "Kunz von Rosenberg",
+      "personTitle": [
+        "zu Gnötzheim"
+      ],
+      "type": "generic",
+      "content": "Was accused of sheltering, feeding, and assisting Hans Thomas von Absberg and his men during their feud."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Christoph Marschalk"
@@ -25,12 +35,6 @@
     },
     {
       "person": "Hans Thomas von Absberg"
-    },
-    {
-      "person": "Kunz von Rosenberg",
-      "personTitle": [
-        "zu Gnötzheim"
-      ]
     }
   ]
 }

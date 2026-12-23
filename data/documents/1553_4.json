@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1553",
   "label": "Uissigheim",
   "entries": [
@@ -10,10 +9,15 @@
       "english": "Wednesday after Oculi; Albrecht von Rosenberg: two parts of the tithe at Neidlingen and Dache, and an estate at Assamstadt called Harbach;\nRing seal and signature: Albrecht von Rosenberg.\n\nDate range: 1553\n\nExtent: 1 charter"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
-    },
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "was associated with two shares of the tithe at Neidlingen and Dache and a farm called Harbach at Assamstadt."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "assamstadt"
     }

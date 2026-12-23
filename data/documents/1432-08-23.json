@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1432-08-23",
   "label": "Uissigheim",
   "entries": [
@@ -24,17 +23,10 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "held the tithes at Nieder Tief and Westheim and the annual fair at Eichen as male fiefs from the bishopric."
-    },
-    {
-      "person": "Hans von Rosenberg",
-      "personTitle": [
-        "Ritter"
-      ],
-      "type": "generic",
-      "content": "was named as the previous holder of the fiefs at Nieder Tief, Westheim, and Eichen; his wife was to hold them for her lifetime at Rothenburg."
+      "content": "had held as Mannlehen the tithe at Unterntief, one twelfth of the tithe at Westheim and the annual fair at Eichen; his wife was to retain the associated rights for her lifetime at Rothenburg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "brunn"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1461-11-27",
   "label": "Uissigheim",
   "entries": [
@@ -40,6 +39,7 @@
       "content": "pledged Amt Brassoldshaim to Heinrich Mufflinger genannt Candorfer and his wife Bénigne."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "prosselsheim"

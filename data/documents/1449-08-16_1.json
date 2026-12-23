@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1449-08-16",
   "label": "Uissigheim",
   "entries": [
@@ -40,6 +39,7 @@
       "content": "was called on to assist in enforcing the imperial ban against Würzburg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "König Friedrich",

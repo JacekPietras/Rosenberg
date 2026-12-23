@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1604",
   "label": "Uissigheim",
   "entries": [
@@ -10,10 +9,15 @@
       "english": "Disagreements between Albrecht Christoph von Rosenberg and Bishop Julius of Würzburg over the bishop’s demand for the removal of Johannes Most, a parish priest at Osterburken who lived with a concubine.\n\nDate range: 1604–1607\n\nExtent: 3 documents"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
-    },
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "disputed with Bishop Julius of Würzburg over the bishop’s demand to remove Johannes Most as parish priest at Osterburken."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Bischof Julius",
       "personTitle": [

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1426-06-24",
   "label": [
     "to review",
@@ -16,16 +15,23 @@
       "english": "Sale of one third of the great tithe, his share of the small tithe, and an estate at Kirchhausen to Grand Master Eberhard von Seinsheim by Eberhard von Gauangelloch, Ritter, and his wife Anna von Rosenberg, 1426 June 24 [regest]."
     }
   ],
-  "mention": [
-    {
-      "person": "Anna von Rosenberg"
-    },
+  "facts": [
     {
       "person": "Eberhard von Gauangelloch",
       "personTitle": [
         "Ritter"
-      ]
+      ],
+      "type": "spouse",
+      "of": "Anna von Rosenberg"
     },
+    {
+      "person": "Anna von Rosenberg",
+      "type": "generic",
+      "content": "sold, jointly with her husband Eberhard von Angelloch, a third of the great tithe, her share of the small tithe, and a farm at Kirchhausen to Grand Master Eberhard von Seinsheim."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Eberhard von Seinsheim"
     }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1329-06-07",
   "place": "Tauberbischofsheim",
   "label": "Uissigheim",
@@ -22,6 +21,7 @@
       "content": "was designated with Burchard Sturmfeder to appoint a third arbitrator if Albrecht der Hofwart and Konrad von Helmstad were prevented from acting in a dispute between the people of Ulrich von Wirtemberg and Baldewin of Mainz."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aub"
@@ -52,6 +52,9 @@
     },
     {
       "place": "wallduern"
+    },
+    {
+      "place": "widdern"
     }
   ]
 }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1579-1579",
   "label": "Uissigheim",
   "research": "The plan describes Zeysolf von Rosenberg’s dispute with Johann von Schwarzenberg over the Winkelmühle near Bullenheim, Gnötzheim, Ippesheim and Wässerndorf. 1570_9.json names Zeisolf zu Haltenbergstetten in a Gnötzheim–Ippesheim boundary dispute with Veit von Lichtenstein; that provides a plausible lead, but these abstracts do not show that the mill or its rights belong to the same holder or identify the 1579 Zeisolf by seat. Inspect the associated litigation.",
@@ -19,6 +18,19 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "was involved in a dispute with Johann von Schwarzenberg over lordship and jurisdiction at the Winkelmühle near Bullenheim, whose owner owed him rent."
+    },
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "forbade the Winkelmühle owner to swear allegiance to his other lord; the owner failed to appear before the tithe court and had his horse seized as a penalty."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "gnoetzheim"
@@ -28,9 +40,6 @@
     },
     {
       "place": "schwarzenberg"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

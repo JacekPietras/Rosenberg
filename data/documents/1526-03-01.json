@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1526-03-01",
   "label": "Uissigheim",
   "entries": [
@@ -20,6 +19,7 @@
       "content": "was involved in a dispute with Rothenburg for which Albrecht von Adelsheim offered mediation."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Adelsheim"

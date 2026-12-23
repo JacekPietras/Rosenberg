@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1513",
   "label": "Uissigheim",
   "entries": [
@@ -23,6 +22,7 @@
       "diedBefore": "1514"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans von Seckendorf",

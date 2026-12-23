@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1311-08-18",
   "label": "Uissigheim",
   "entries": [
@@ -24,16 +23,66 @@
       "english": "Rent revenues at Nassig and Hochhausen\n\nDate range: 1311, 1382\n\nContains copies of documents concerning the donation by Konrad von Uissigheim to Bronnbach Abbey of half a rent from the mill at Hochhausen (18 August 1311)."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "place": "bronnbach"
+      "person": "Konrad von Uissigheim",
+      "personTitle": [
+        "Ritter",
+        "der Jüngere"
+      ],
+      "type": "spouse",
+      "of": "Alfridis"
     },
     {
       "person": "Konrad von Uissigheim",
       "personTitle": [
         "Ritter",
-        "der Junge"
-      ]
+        "der Jüngere"
+      ],
+      "type": "parent",
+      "of": "Arnold"
+    },
+    {
+      "person": "Konrad von Uissigheim",
+      "personTitle": [
+        "Ritter",
+        "der Jüngere"
+      ],
+      "type": "parent",
+      "of": "Jutta"
+    },
+    {
+      "person": "Konrad von Uissigheim",
+      "personTitle": [
+        "Ritter",
+        "der Jüngere"
+      ],
+      "type": "parent",
+      "of": "Jutha"
+    },
+    {
+      "person": "Konrad von Uissigheim",
+      "personTitle": [
+        "Ritter",
+        "der Jüngere"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "hochhausen"
+      ],
+      "estateType": "sold",
+      "propertyType": "rent",
+      "tenure": "unknown",
+      "description": "Donated half of a named rent and the principal right from the mill to Bronnbach Abbey under conditions."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "bronnbach"
+    },
+    {
+      "place": "hochhausen"
     }
   ]
 }

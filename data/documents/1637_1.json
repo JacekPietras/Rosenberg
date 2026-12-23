@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1637",
   "label": "Uissigheim",
   "entries": [
@@ -32,8 +31,14 @@
       "subject": "the Hatzfeldt family",
       "type": "generic",
       "content": "could redeem the great and small tithe around Aub from the allodial heirs of the von Rosenberg family for 800 Gulden."
+    },
+    {
+      "subject": "the Waldmannshofen estate",
+      "type": "generic",
+      "content": "was permitted to carry dower settlements, although its tithe was not inserted into the enfeoffment charter."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aub"

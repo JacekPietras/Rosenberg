@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1804-05-15",
   "label": "Uissigheim",
   "entries": [
@@ -15,24 +14,6 @@
   ],
   "facts": [
     {
-      "person": "Eberhard von Stetten",
-      "personTitle": [
-        "zu Hochstetten"
-      ],
-      "type": "generic",
-      "content": "was named in the inserted charter of 5 February 1578 as an heir of the late Albrecht von Rosenberg and a recipient of Dottenheim fiefs."
-    },
-    {
-      "person": "Ludwig von Sternenfels",
-      "type": "generic",
-      "content": "acted as guardian for Eberhard von Leyen’s children, who were named in the inserted charter of 5 February 1578 as heirs of Albrecht von Rosenberg and recipients of Dottenheim fiefs."
-    },
-    {
-      "person": "Reinhard von Dienheim",
-      "type": "generic",
-      "content": "acted as feudal representative for his wife Ruffina von Leyen, who was named in the inserted charter of 5 February 1578 as an heir of Albrecht von Rosenberg and a recipient of Dottenheim fiefs."
-    },
-    {
       "person": "Albrecht von Rosenberg",
       "personTitle": [
         "Ritter"
@@ -42,14 +23,21 @@
       "date": "1578-02-05"
     },
     {
+      "subject": "the heirs and fief recipients of Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "received the Dottenheim fiefs in the Schüpfergrund, including shares in Schüpf Castle and the village of Uiffingen; Eberhard von Stetten, Ludwig von Sternenfels as guardian for Eberhard von Leyen’s children, and Reinhard von Dienheim for his wife Ruffina von Leyen were named.",
+      "date": "1578-02-05"
+    },
+    {
       "person": "Philipp Karl von Hoheneck",
       "personTitle": [
         "Freiherr"
       ],
       "type": "generic",
-      "content": "issued a Revers as cantor of Mainz Cathedral concerning the fief grant for properties in the Schüpfergrund, including shares in Schüpf Castle and the village of Uiffingen, listed in the inserted charter of 5 February 1578."
+      "content": "issued a feudal acknowledgment concerning the later enfeoffment with the Dottenheim properties listed in the 1578 charter."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "dottenheim"
@@ -58,10 +46,19 @@
       "person": "Eberhard von Leyen"
     },
     {
+      "person": "Eberhard von Stetten"
+    },
+    {
+      "person": "Ludwig von Sternenfels"
+    },
+    {
       "place": "mainz"
     },
     {
       "place": "oberschuepf"
+    },
+    {
+      "person": "Reinhard von Dienheim"
     },
     {
       "person": "Rufina von Leyen"

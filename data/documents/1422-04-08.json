@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1422-04-08",
   "label": "Uissigheim",
   "entries": [
@@ -12,29 +11,20 @@
   ],
   "facts": [
     {
-      "person": "Eberhard von Wertheim",
-      "personTitle": [
-        "Domherr zu Würzburg",
-        "Graf von Wertheim",
-        "Propst des Stifts zum Newenmünster"
-      ],
-      "type": "generic",
-      "content": "granted Hans von Rosenberg, Ritter, the Amt of Tawberretterssheim and the tithe at Hohaltzhart from Röttingen towards Auckprunnen and the Tauber, with the dean and chapter’s consent, subject to annual payments and maintenance of the Fronhof at Tawberretterssheim."
-    },
-    {
-      "person": "Hans von Boltzhowsen",
-      "personTitle": [
-        "der Alte"
-      ],
-      "type": "generic",
-      "content": "had held the tithe at Hohaltzhart from Röttingen towards Auckprunnen and the Tauber as a fief from the foundation at Newenmünster."
-    }
-  ],
-  "mention": [
-    {
       "person": "Hans von Rosenberg",
       "personTitle": [
         "Ritter"
+      ],
+      "type": "generic",
+      "content": "received from the foundation at Newenmünster, with the dean and chapter’s consent, the Amt of Tauberrettersheim and its appurtenances, and the tithe at Hohaltzhart from Röttingen toward Auckbrunnen and the Tauber, in exchange for annual payments and upkeep of the Fronhof at Tauberrettersheim."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "person": "Eberhard von Wertheim",
+      "personTitle": [
+        "Graf von Wertheim"
       ]
     },
     {

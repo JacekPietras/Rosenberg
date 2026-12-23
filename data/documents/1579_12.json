@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1579",
   "label": "Uissigheim",
   "research": "The Wertheim inventory records a 1579 settlement between the Dienheims and Albrecht von Rosenberg’s heirs over Oberschüpf, Unterschüpf, Sachsenflur, Rosenberg and neighboring estates. 1578-01-15.json documents Albrecht von Dienheim acquiring the late Ritter Albrecht’s Schüpfergrund estate and Niederschüpf Castle, 1579_2.json records the division of fiefs and allodial property involving Dienheim and the Rosenbergs, and 1582_10.json documents the resulting dispute over many of the same properties. These transaction and estate matches establish Uissigheim. The inventory also includes other Dienheim matters.",
@@ -11,6 +10,14 @@
       "english": "Copies concerning fiefs of the von Dienheim family\n\nDate: 1539–1606\n\nContains, among other items: settlement between the Dienheim family and the heirs of Albrecht von Rosenberg (1579, concerning among other places Oberschüpf, Unterschüpf, Sachsenflur, Rosenberg, Dainbach, and Kupprichhausen)"
     }
   ],
+  "facts": [
+    {
+      "subject": "the heirs of Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "were party to a settlement with the von Dienheim concerning fiefs at Oberschüpf, Unterschüpf, Sachsenflur, Rosenberg, Dainbach, and Kupprichhausen."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Rosenberg"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1577",
   "label": "Uissigheim",
   "entries": [
@@ -25,9 +24,10 @@
     {
       "person": "Konrad von Rosenberg",
       "type": "generic",
-      "content": "was permitted to assign his wife a Wittum on a quarter of Aub and property at Baldersheim."
+      "content": "was permitted to settle a dower for his wife on one quarter of Aub and property at Baldersheim, which belonged to the County Palatine of the Rhine."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aub"

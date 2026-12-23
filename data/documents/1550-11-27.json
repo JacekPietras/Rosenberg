@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1550-11-27",
   "label": "Uissigheim",
   "entries": [
@@ -47,14 +46,15 @@
     {
       "person": "Lorenz von Rosenberg",
       "type": "generic",
-      "content": "reached a mediated settlement with Hans Eucharius von Rosenberg over building obligations at Schloss Rosenberg and other disputes."
+      "content": "was party to a mediated settlement with Hans Eucharius von Rosenberg over building obligations at Schloss Rosenberg and other disputes."
     },
     {
       "person": "Hans Karius von Rosenberg",
       "type": "generic",
-      "content": "reached a mediated settlement with the community of Rosenberg over building obligations at Schloss Rosenberg and other disputes."
+      "content": "was party to a mediated settlement with Lorenz von Rosenberg and the community of Rosenberg over building obligations at Schloss Rosenberg and other disputes."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

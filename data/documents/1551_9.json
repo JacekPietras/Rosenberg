@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1551",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Matters concerning the Würzburg fiefs of the lords of Rosenberg.\n\nDate range: 1485; 1496–1507; 1552–1574; 1600–1631.\n\nContents: (2) Folios 247–248: Instruction from Bishop Melchior of Würzburg to his Amtmann zu Röttingen concerning seizure of the Würzburg fiefs of Zaisolph von Rosenberg because he entered the service of Konrad von Hanstein, 1551.\n\nExtent: one volume, folios 1–263."
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "had his Würzburg fiefs targeted for seizure after entering the service of Konrad von Hanstein."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Melchior",
@@ -25,9 +32,6 @@
     },
     {
       "place": "wurzburg"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

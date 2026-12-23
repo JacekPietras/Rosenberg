@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1591-1627",
   "label": "Uissigheim",
   "research": "The litigation names Konrad von Rosenberg zu Schüpf as a party to disputes over patronage and compulsory labor at Kupprichhausen. 1589-03-19.json identifies Konrad zu Gnötzheim zu Schüpf; 1582_10.json identifies Konrad zu Gnötzheim among the heirs of the Boxberg and Unterschüpf rights. The matching seat and rights support Uissigheim.",
@@ -14,15 +13,20 @@
       "english": "Lawsuit of the Bishopric of Würzburg and Bronnbach Abbey against Konrad von Rosenberg zu Schüpf and associates over rights (appointment of the parish priest, compulsory labor services, etc.) at Kupprichhausen; alternatively, the appeal by Konrad von Rosenberg against the town clerk I. W. Schreck of Ochsenfurt, as a person suspected and unsuitable to serve as commissioner in the matter described."
     }
   ],
-  "mention": [
-    {
-      "place": "bronnbach"
-    },
+  "facts": [
     {
       "person": "Konrad von Rosenberg",
       "personTitle": [
         "zu Schüpf"
-      ]
+      ],
+      "type": "generic",
+      "content": "was sued by the Bishopric of Würzburg and Bronnbach Abbey over rights at Kupprichhausen, including parish appointment and compulsory labor services."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "bronnbach"
     },
     {
       "place": "kupprichhausen"

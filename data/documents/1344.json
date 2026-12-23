@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1344-10-28",
   "label": "Uissigheim",
   "entries": [
@@ -28,6 +27,7 @@
       "of": "Eberhard von Uissigheim"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Konrad von Seinsheim",

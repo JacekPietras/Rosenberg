@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1425",
   "label": "Uissigheim",
   "entries": [
@@ -10,17 +9,22 @@
       "english": "At the time when Count Michael von Wertheim and his associates were discussing a plot against the people of Rothenburg, Kunz von Rosenberg zu Bartenstein heard his knight Konrad von Hartheim say to the count: “What is Knight Conrat doing in this matter? He was once accused of taking money from the people of Rothenburg and warning them before they could be harmed.” Cuntz also heard it said that Konrad von Hartheim had offered to produce letters from the people of Rothenburg proving his innocence, but he has not yet produced them. Cuntz swears to the truth of this by the oaths he has sworn to all his lords. He affixes his seal.\n\nDate: 1425 (anno domini 1425)."
     }
   ],
+  "facts": [
+    {
+      "person": "Kunz von Rosenberg",
+      "personTitle": [
+        "zu Bartenstein"
+      ],
+      "type": "generic",
+      "content": "swore that he had heard Knight Konrad von Hardheim promise to provide letters proving his innocence of accusations that he had taken money from Rothenburg and warned the city against harm, but had not yet provided the letters."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Konrad von Hartheim",
       "personTitle": [
         "Ritter"
-      ]
-    },
-    {
-      "person": "Kunz von Rosenberg",
-      "personTitle": [
-        "zu Bartenstein"
       ]
     },
     {

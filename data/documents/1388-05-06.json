@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1388-05-06",
   "place": "Miltenberg",
   "label": [
@@ -17,6 +16,14 @@
       "english": "Archbishop Adolf of Mainz acknowledges that Heinricus, his cellarer at Buchen, rendered his accounts for the period from 1 January 1384 to 1 January 1388.\n\n— Account of the cellarer at Buchen.\n\n[Archbishop] Adolf [of Mainz, Bishop of Speyer] acknowledges that Heinricus, his cellarer at Buchen, rendered an account of all receipts and expenditures recorded in his account books on behalf of the archbishop and the Mainz see from 1 January (New Year’s Day) 1384 to 1 January 1388.\n\nAccordingly, the cellarer remains indebted to the archbishop for 151 pounds and 6 heller in money, 269 Malter and 6 Simmer of grain, 141 Malter and 4 Simmer of spelt, and 238 Malter and 4 Simmer of oats.\n\nThe cellarer’s final account is included in this reckoning. Not included are the dues and rents still outstanding at Bergheim (Burgheim) on the estate of the von Rosenberg family, Wyprecht Ruden, and Henselin von Bergheim.\n\n— Dated at Miltenberg on the eve of the Ascension of the Lord ... 1388."
     }
   ],
+  "facts": [
+    {
+      "subject": "The von Rosenberg family",
+      "type": "generic",
+      "content": "The von Rosenberg property at Bergheim had outstanding dues and rents not included in the cellarer’s account."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "buchen"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1535-03-31",
   "label": "Uissigheim",
   "entries": [
@@ -38,6 +37,7 @@
       "content": "enfeoffed Hans Wolfhart with the Seehof near Boxberg and Buch as an hereditary fief."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1566",
   "label": "Uissigheim",
   "entries": [
@@ -14,9 +13,10 @@
     {
       "subject": "the von Rosenberg family",
       "type": "generic",
-      "content": "disputed with the County of Wertheim over rights relating to the filial chapels of Brehmen and Hohenstadt and the rent of Buch parish."
+      "content": "was in dispute with the County of Wertheim over rights relating to the filial chapels of Brehmen and Hohenstadt and the dues of Buch parish."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "brehmen"

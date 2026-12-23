@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1471-09-14",
   "label": "Uissigheim",
   "entries": [
@@ -21,14 +20,15 @@
     {
       "person": "Georg von Rosenberg",
       "type": "generic",
-      "content": "sold, together with his wife, the annual rent of 100 florins at Fahr to the provost, dean, and chapter of Haug for 1,000 florins."
+      "content": "sold an annual rent of 100 florins at Fahr with his wife to the provost, dean, and chapter of Haug for 1,000 florins"
     },
     {
       "person": "Georg von Rosenberg",
       "type": "generic",
-      "content": "was party to a settlement with Bishop Rudolf over the rent at Fahr he and his wife had sold; until redemption, the residents were to pay an annual rent split between the bishopric and the chapter of Haug."
+      "content": "was party to a settlement with Bishop Rudolf over the rent at Fahr that he and his wife had sold; until redemption, residents were to pay 80 florins annually, split equally between the bishop and the chapter of Haug"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Dietrich Zobel von Giebelstadt"

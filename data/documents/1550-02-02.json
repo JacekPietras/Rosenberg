@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1550-02-02",
   "label": "Uissigheim",
   "entries": [
@@ -13,10 +12,15 @@
       "english": "Joachim and Philipp Truchsess von Rieneck certify that they sold the village of Steinbach to Philipp Voit von Rieneck, chief municipal judge in Würzburg, for 3,000 gulden. The purchase agreement had stipulated that representatives of the sellers and buyer would assess the value of the village and its appurtenances. Now that this assessment has been made with the consent of Sebastian Diemar, appointed curator for the sellers by the regional court, the purchase agreement is renewed as follows. With the consent of Melchior [Zobel von Giebelstadt], Bishop of Würzburg, the Truchsessen von Rieneck sell their village of Steinbach to Philipp Voit von Rieneck, waiving the right of repurchase previously granted to them for a period of three years. They receive a total of 5,000 gulden from Philipp Voit.\nSealers: Joachim (1) and Philipp Truchsess (2), Sebastian Diemar (3), and, at the sellers’ request, Christoph von Uissigheim (4), Johann Georg (5), Weiprecht (6), and Martin von Thüngen (7).\nGiven on Tuesday after Dorothea, 1550.\n\nEndorsements: Abstract (17th century)."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Christoph von Uissigheim"
-    },
+      "person": "Christoph von Uissigheim",
+      "type": "generic",
+      "content": "sealed the revised sale contract for Steinbach at the request of the sellers."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Joachim Truchsess von Rieneck"
     },

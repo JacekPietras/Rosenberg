@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1327-03-25",
   "place": "Aschaffenburg",
   "label": "Uissigheim",
@@ -13,15 +12,17 @@
   ],
   "facts": [
     {
-      "person": "vogt_zu_Durn",
+      "person": "Eberhard von Rosenberg",
       "personTitle": [
         "Ritter",
         "Vogt zu Dürn"
       ],
       "type": "generic",
-      "content": "stood surety for Archbishop Mathias’s debt to Lupold von Hanstein, his children, and his nephews Johann, Dylo and Heinrich."
+      "content": "stood surety for Archbishop Mathias’s debt to Lupold von Hanstein, his children, and the sons of Lupold’s brother; as surety he had to perform Einlager in Frankfurt with one servant and horse within eight days of a valid summons.",
+      "date": "1327-05-04"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aschaffenburg"

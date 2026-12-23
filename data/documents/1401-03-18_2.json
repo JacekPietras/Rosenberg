@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1401-03-18",
   "label": "Uissigheim",
   "entries": [
@@ -13,10 +12,17 @@
   "facts": [
     {
       "person": "Konrad von Rosenberg",
-      "type": "generic",
-      "content": "received one quarter of Boxberg Castle as a fief from King Ruprecht, Count Palatine of the Rhine."
+      "type": "estate",
+      "estateType": "acquired",
+      "propertyType": "castle",
+      "tenure": "fief",
+      "placeIds": [
+        "boxberg"
+      ],
+      "description": "Received one quarter of Boxberg Castle as a fief from King Ruprecht, Count Palatine of the Rhine."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1555",
   "label": "Uissigheim",
   "entries": [
@@ -10,14 +9,19 @@
       "english": "Debt claims of Knight Albrecht von Rosenberg zu Boxberg against the estates of the former Swabian League.\n\nPeriod: 1555-1560\n\nContains: Also includes: Specific claim against the Prince-Bishopric of Würzburg regarding the Ramsberg forest."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Albrecht von Rosenberg",
       "personTitle": [
         "Ritter",
         "zu Boxberg"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "pursued debt claims against former members of the Swabian League during 1555–1560, including a special claim against Würzburg over the Ramsberg woodland."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "wurzburg"
     }

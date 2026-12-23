@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1519",
   "label": [
     "to review",
@@ -16,15 +15,20 @@
       "english": "Receipts for the account of Diether Wenck, the late chamber scribe, here for the years 1519 to 1527.\n\nReceipt from Sittich, Jost, Günther, Hans, and Caspar, brothers and cousins, all of Berlepsch, for 20 gulden in service pay, 1526.\n\nReceipt from Hans Thomas von Rosenberg for 60 gulden in service pay, 1522.\n\nReceipt from Heinrich von Franken, current Amtmann at Monsheim, for himself and Sebastian Rinck, for 200 gulden for a house purchased and paid for at Weisenau, 1522.\n\nReceipt for 210 gulden, three months’ pay in the Öttingen contingent, namely April, May, and June, 1522.\n\nReceipt from Johann Ruppertshofen, Schultheiß at Lorch, for 22 gulden, 1521.\n\nReceipt from Rudiger Sutzel for 33 gulden, 1522.\n\nReceipt from Franz von Sickingen for 150 gulden in service pay, 1521.\n\nReceipt from Wilhelm von Olm, rent collector at St Ignaz, for five shillings from a vineyard behind the customs house at Weisenau, 1527.\n\nReceipt from Hans Friedrich, territorial scribe at Dornberg, for 38 gulden and 12 albus in turnosen dues at Gernsheim, 1522.\n\nReceipt from Diether von Lautern, doctor, for 25 gulden, 1516.\n\nReceipt from Hans Fryburger, mayor of Überlingen, for 30 gulden in monthly wages, Rhenish currency, 1522.\n\nReceipt from Georg von Eußenheim, called Heußlein, for 70 gulden, 1520.\n\nReceipt from Claus Beck von Limpurg for 19 gulden and six albus concerning a turnos at Gernsheim, 1522.\n\nReceipt from Peter Zapp for 75 gulden, 1524.\n\nReceipt from Peter Ziegler, citizen of Hanau, for 350 gulden as a partial payment of 712½ gulden for 100 axles, 1519.\n\nReceipt from Wolff Schmidt for his service pay and claim, 1524.\n\nReceipt from Christoph [Marschall] von Pappenheim for ten gulden, 1524.\n\nReceipt from Doctor Johann Kuchenmeister von Gamburg for 70 gulden as a partial payment of his wages, 1520."
     }
   ],
+  "facts": [
+    {
+      "person": "Hans Thomas von Rosenberg",
+      "type": "generic",
+      "content": "Issued a receipt for 60 gulden in service pay in 1522, according to a register of receipts from 1519–1527."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Christoph Marschalk von Pappenheim"
     },
     {
       "person": "Franz von Sickingen"
-    },
-    {
-      "person": "Hans Thomas von Rosenberg"
     },
     {
       "place": "limpurg"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1523-07-17",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Request by Ludwig [V], Pfalzgraf bei Rhein and Kurfürst, to Dietrich von Cleen, Deutschmeister, to forbid the Rosenbergs, expelled from Boxberg, from taking refuge in his territory, especially in the Odenwald, at Mergentheim, and at Gundelsheim, 1523 July 17. Term: 1207–1818."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "was accused of taking refuge in the Palatinate after being driven from Boxberg, and the Elector asked the Teutonic Order to forbid this shelter."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"

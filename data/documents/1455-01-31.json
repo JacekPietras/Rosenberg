@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1455-01-31",
   "label": "Uissigheim",
   "entries": [
@@ -18,18 +17,36 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Anselm von Rosenberg",
       "personTitle": [
         "Ritter"
-      ]
+      ],
+      "type": "estate",
+      "placeIds": [
+        "hochhausen"
+      ],
+      "estateType": "sold",
+      "propertyType": "rent",
+      "tenure": "unknown",
+      "description": "Sold a rent on the Tauber mill at Hochhausen to Kontzlin Mülner and Dorothea.",
+      "date": "1447-11-20"
     },
+    {
+      "person": "Anselm von Rosenberg",
+      "type": "spouse",
+      "of": "Elisabeth von Seinsheim",
+      "date": "1447-11-20"
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "bischofsheim"
     },
     {
-      "person": "Elisabeth von Seinsheim"
+      "place": "hochhausen"
     },
     {
       "place": "rosenberg-town"

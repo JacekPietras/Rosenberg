@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1533-12-24",
   "label": "Uissigheim",
   "entries": [
@@ -47,7 +46,8 @@
     {
       "person": "Hans von Rosenberg",
       "type": "generic",
-      "content": "sold his half of the tithe at Schwabhausen to Kurfürst Ludwig V of the Palatinate."
+      "content": "sold his half of the tithe at Schwabhausen to Elector Ludwig V of the Palatinate."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1532-1537",
   "label": "Uissigheim",
   "entries": [
@@ -20,6 +19,7 @@
       "content": "brought a complaint against the estates of the former Swabian League."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

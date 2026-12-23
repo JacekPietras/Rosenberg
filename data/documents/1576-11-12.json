@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1576-11-12",
   "label": "Uissigheim",
   "entries": [
@@ -10,15 +9,25 @@
       "english": "Interim account from the Feast of the Chair of St. Peter in 1576 until the death of Zaisolph von Rosenberg and the assumption of guardianship over his children on 12 November 1576; accountant: Theodosius Constantin Gerlach, Vogt zu Haltenbergstetten"
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "death",
+      "diedOn": "1576-11-12"
+    },
+    {
+      "subject": "Zaisolph von Rosenberg’s children",
+      "type": "generic",
+      "content": "came under guardianship after their father’s death."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Gerlach",
       "personTitle": [
         "Vogt zu Haltenbergstetten"
       ]
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

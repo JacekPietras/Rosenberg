@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1449",
   "label": "Uissigheim",
   "entries": [
@@ -10,12 +9,17 @@
       "english": "King Frederick commissions Elector Palatine Ludwig (IV) on the legal case of Elisabeth von Rosenberg against Anselm von Rosenberg and Wilhelm Zoller concerning 2,000 Rhenish florins inherited by Anselm's mother from Konrad von Rosenberg, her deceased father, and a 500-florin morning gift."
     }
   ],
+  "facts": [
+    {
+      "person": "Elisabeth von Rosenberg",
+      "type": "generic",
+      "content": "Was the opposing party in a royal commission assigned to Count Palatine Ludwig concerning a 2,000-gulden claim against Anselm von Rosenberg and Wilhelm Zoller, reportedly inherited by Anselm from his father Konrad, and a 500-gulden morning gift."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Anselm von Rosenberg"
-    },
-    {
-      "person": "Elisabeth von Rosenberg"
     },
     {
       "person": "König Friedrich",

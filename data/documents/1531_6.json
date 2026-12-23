@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1531-1557",
   "label": "Uissigheim",
   "entries": [
@@ -21,12 +20,24 @@
         "zu Boxberg"
       ],
       "type": "generic",
-      "content": "was involved in a dispute with the Swabian League and Kurfürst Friedrich of the Palatinate over Burg and Amt Boxberg."
+      "content": "was involved in a dispute with the Swabian League and Elector Friedrich of the Palatinate over Burg and Amt Boxberg."
+    },
+    {
+      "person": "Hans Thomas von Rosenberg",
+      "type": "generic",
+      "content": "was involved in a feud with the Swabian League, according to a copy of a letter from Archbishop Albrecht of Mainz to the emperor."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"
+    },
+    {
+      "person": "Erzbischof Albrecht",
+      "personTitle": [
+        "Erzbischof zu Mainz"
+      ]
     },
     {
       "place": "mainz"

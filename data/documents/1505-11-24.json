@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1505-11-24",
   "label": "Uissigheim",
   "entries": [
@@ -18,22 +17,16 @@
       ]
     }
   ],
-  "facts": [
-    {
-      "person": "schultheiss_zu_oggersheim",
-      "personTitle": [
-        "Schultheiß zu Oggersheim"
-      ],
-      "type": "generic",
-      "content": "secured the late Hans Regensburger’s farm at Mommenheim for the Palatinate because of Regensburger’s debts."
-    }
-  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans von Ingelheim"
     },
     {
       "place": "ingelheim"
+    },
+    {
+      "person": "Michael Rosenberg"
     },
     {
       "place": "mommenheim"

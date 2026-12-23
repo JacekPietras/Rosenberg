@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1450-06-22",
   "label": "Uissigheim",
   "entries": [
@@ -17,6 +16,7 @@
       "content": "participated in mediation between Margrave Jacob and the Swabian League over their feud before the Roman King."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Gotfried",

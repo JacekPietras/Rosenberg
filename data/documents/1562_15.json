@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1562-1572",
   "label": "Uissigheim",
   "entries": [
@@ -13,6 +12,19 @@
       "english": "Two court files concerning Zaisolph von Rosenberg against Veit von Lichtenstein zum Geiersberg and his wife Eva, née von Hutten, over 4,000 florins promised to the plaintiff’s mother if the male line of Ludwig von Hutten the Elder became extinct."
     }
   ],
+  "facts": [
+    {
+      "person": "Ursula",
+      "type": "parent",
+      "of": "Zaisolph von Rosenberg"
+    },
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "was plaintiff in proceedings against Veit von Lichtenstein and his wife Eva over a 4,000-gulden sum promised by his mother Ursula."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Eva von Hutten"
@@ -25,9 +37,6 @@
     },
     {
       "person": "Veit von Lichtenstein"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1492",
   "label": "Uissigheim",
   "entries": [
@@ -17,6 +16,7 @@
       "content": "and Margarethe von Dottenheim sold Barbara Hundheim goods and tithes at Oberlauda and Langenriet for 100 gulden."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "burg-oberlauda"

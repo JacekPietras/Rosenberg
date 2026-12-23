@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1577-05-30",
   "label": "Uissigheim",
   "entries": [
@@ -26,24 +25,26 @@
         "zu Waldmannshofen"
       ],
       "type": "generic",
-      "content": "sold the parish benefice house at Uissigheim to Bronnbach Abbey as a patron of the parish."
+      "content": "sold the parish benefice house at Uissigheim jointly with Konrad von Rosenberg zu Rosenberg and Waldmannshofen, acting as collators of the parish."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "bronnbach"
     },
     {
       "person": "Konrad von Rosenberg",
       "personTitle": [
         "zu Rosenberg",
         "zu Waldmannshofen"
-      ],
-      "type": "generic",
-      "content": "sold the parish benefice house at Uissigheim to Bronnbach Abbey as a patron of the parish."
-    }
-  ],
-  "mention": [
-    {
-      "place": "bronnbach"
+      ]
     },
     {
       "place": "uissigheim"
+    },
+    {
+      "place": "waldmannshofen"
     }
   ]
 }

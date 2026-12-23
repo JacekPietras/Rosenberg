@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1525",
   "label": "Uissigheim",
   "entries": [
@@ -17,9 +16,10 @@
     {
       "person": "Zaisolph von Rosenberg",
       "type": "generic",
-      "content": "was the subject of a report by Rothenburg to the peasantry before Würzburg concerning damage inflicted on him."
+      "content": "was the subject of a report from Rothenburg to the peasantry before Würzburg concerning damage inflicted on him."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rothenburg"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1390-07-25",
   "label": [
     "to review",
@@ -16,9 +15,17 @@
       "english": "Hans von Rosenberg reports that he received a tithe share at Hochhausen as a Gamburg castle fief from Elect Konrad of Mainz.\n\nAlso, a letter of Hans von Rosenberg, stating that he holds a quarter of the tithe at Hochhausen as a castle fief at Gamburg, to render service there.\n\nHans von Rosenberg reports that he received from the Mainz see a quarter of the tithe at Hochhausen as a castle fief, which he is also to serve there. He received this fief from Konrad, elected archbishop and administrator of the Mainz see, and swore the fealty oath according to law and custom. He announces his seal.\n\n— Given ... 1390, on Saint James’s Day, the holy apostle."
     }
   ],
+  "facts": [
+    {
+      "person": "Hans von Rosenberg",
+      "type": "generic",
+      "content": "held a quarter share of the tithe at Hochhausen as a castle fief of Gamburg, received from Konrad, elected archbishop of Mainz."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
-      "person": "Hans von Rosenberg"
+      "place": "hochhausen"
     },
     {
       "person": "Konrad of Mainz"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1402-11-29",
   "label": "Uissigheim",
   "entries": [
@@ -23,14 +22,10 @@
     {
       "person": "Hans von Rosenberg",
       "type": "generic",
-      "content": "issued a quittance to the Burgraves of Nuremberg for 60 Rhenish gulden."
-    },
-    {
-      "person": "Hans von Rosenberg",
-      "type": "generic",
-      "content": "certified that Friedrich von Nürnberg had repaid all debts owed to him."
+      "content": "issued a quittance to the Burgrave of Nuremberg confirming that Friedrich had repaid all debts owed to him, including 60 Rhenish gulden."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Friedrich von Nürnberg"

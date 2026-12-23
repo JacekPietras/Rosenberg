@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1575",
   "label": "Uissigheim",
   "entries": [
@@ -13,6 +12,20 @@
       "english": "The file includes Hans Gotfried von Berlichingen’s petition for permission to pledge to Konrad Geyer von Giebelstadt his properties at Sächsenheim held in fief from the foundation. It also concerns the provost of Stift Haug in Würzburg’s claim against a subject of the collegiate foundation for the tithe on a newly cleared vineyard at Faulenberg in the Lengfeld district; disputes between the collegiate foundation and cousins Konrad and Zaisolph von Rosenberg over the grain tithe at Gülchsheim; a fief at Pfahlenheim pledged by von Fronhofen without the consent of its liege lord, the provost, and Stift St. Burkard; and fragments concerning tithe disputes at Heidingsfeld."
     }
   ],
+  "facts": [
+    {
+      "person": "Konrad von Rosenberg",
+      "type": "kin",
+      "of": "Zaisolph von Rosenberg",
+      "term": "Vetter"
+    },
+    {
+      "person": "Konrad von Rosenberg",
+      "type": "generic",
+      "content": "was in dispute with the collegiate foundation over grain tithes at Gülchsheim together with his cousin Zaisolph von Rosenberg."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "guelchsheim"
@@ -24,16 +37,10 @@
       "person": "Konrad Geyer von Giebelstadt"
     },
     {
-      "person": "Konrad von Rosenberg"
-    },
-    {
       "place": "pfahlenheim"
     },
     {
       "place": "wurzburg"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

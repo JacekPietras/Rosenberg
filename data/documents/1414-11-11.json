@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1414-11-11",
   "label": "Uissigheim",
   "entries": [
@@ -18,41 +17,13 @@
       ],
       "type": "generic",
       "content": "co-sealed Eberhard von Bachenstein’s assignment of a Morgengabe to his wife Justina von Seckendorf."
-    },
-    {
-      "person": "Eberhard von Bachenstein",
-      "type": "spouse",
-      "of": "Justina von Seckendorf"
-    },
-    {
-      "person": "Eberhard von Bachenstein",
-      "type": "sibling",
-      "of": "Engelhard von Bachenstein",
-      "ofTitle": [
-        "Chorherr zu Eystet"
-      ]
-    },
-    {
-      "person": "Arnold von Seckendorf",
-      "personTitle": [
-        "zu Mern"
-      ],
-      "type": "kin",
-      "of": "Eberhard von Bachenstein",
-      "term": "Schwager"
-    },
-    {
-      "person": "Eberhard von Bachenstein",
-      "type": "generic",
-      "content": "assigned his wife Justina von Seckendorf a Morgengabe secured on Annfelden, Heczelsweyler, Erlachen, Mewsselsweyler, tithes at Waczendorf and Stainpachlein, and property and meadows on the Art near Windsheim an der Aysch, subject to Arnold von Seckendorf’s redemption right."
-    },
-    {
-      "person": "Eberhard von Bachenstein",
-      "type": "generic",
-      "content": "had purchased Annfelden, Heczelsweyler, Erlachen, Mewsselsweyler, tithes at Waczendorf and Stainpachlein, and property and meadows on the Art near Windsheim an der Aysch from Arnold von Seckendorf, zu Mern."
     }
   ],
+  "need_fact_review": false,
   "mention": [
+    {
+      "person": "Arnold von Seckendorf"
+    },
     {
       "place": "seckendorff"
     }

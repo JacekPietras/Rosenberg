@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1526-07-04",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "4 July 1526 (Ulrich); at the request of Count Palatine Heinrich, elected bishop of Utrecht, coadjutor of Worms and provost of Ellwangen, Dean Georg von Hürnheim, and the chapter of Ellwangen, Jorg von Vohenstein zu Adelmannsfelden stands surety in place of the deceased Konrad Thumb von Neuburg for a debt of 1,000 florins owed by Ellwangen to Zaisolph von Rosenberg, with 50 florins interest. Seal: the issuer.\n\nDate range: 1526\n\nExtent: fair copy; parchment, one (damaged)."
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "was owed 1,000 florins and 50 florins interest by Ellwangen Abbey, secured by Jorg von Vohenstein in place of the deceased Konrad Thumb of Neuburg."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Georg von Hürnheim",
@@ -19,9 +26,6 @@
     },
     {
       "place": "neuburg"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

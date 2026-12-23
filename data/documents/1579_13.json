@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1579",
   "label": "Uissigheim",
   "entries": [
@@ -13,13 +12,20 @@
       "english": "Copybook compiled by the notaries Georg Schleenrieth and Gabriel Gallenmeyer.\n\nContents: p. 137: Judgment of the feudal court in Würzburg in the dispute between Wolf Bartelmes, Jakob, and Hans, all von Wolffskeel, and Konrad von Rosenberg concerning the property of the late Hans Karius von Rosenberg, 1579."
     }
   ],
+  "facts": [
+    {
+      "person": "Hans Karius von Rosenberg",
+      "type": "death",
+      "diedBefore": "1580"
+    },
+    {
+      "person": "Konrad von Rosenberg",
+      "type": "generic",
+      "content": "was involved in a Würzburg fief-court dispute with the von Wolfskeel family over property of the late Hans Eucharius von Rosenberg."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
-    {
-      "person": "Hans Karius von Rosenberg"
-    },
-    {
-      "person": "Konrad von Rosenberg"
-    },
     {
       "place": "wolffskeel"
     },

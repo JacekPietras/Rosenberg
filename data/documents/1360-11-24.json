@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1360-11-24",
   "label": "Uissigheim",
   "entries": [
@@ -26,6 +25,7 @@
       "content": "held property adjacent to the Bischofswinden forest."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bernger von Eubigheim",

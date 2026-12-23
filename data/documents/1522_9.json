@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1522-1522",
   "label": [
     "to review",
@@ -19,6 +18,7 @@
       "english": "Imperial summons to appear before the Imperial Regency at Nürnberg on a complaint by the imperial fiscal authorities against Mangold von Eberstein, brother-in-law of the Baron von Rosenberg, and Clas and Wilhelm Fuchs for breach of the public peace. They had seized Hannsen Kummer, a citizen of Nürnberg, near Iphofen, taken him to Brandenstein, and compelled him to pay 400 florins and 14 florins for board. (3 leaves.)"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "brandenstein"

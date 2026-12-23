@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1542",
   "label": "Uissigheim",
   "entries": [
@@ -443,11 +442,12 @@
   ],
   "facts": [
     {
-      "subject": "the von Rosenberg figure in the Reichstag dispute",
+      "subject": "the unidentified von Rosenberg figure in the Reichstag dispute",
       "type": "generic",
       "content": "was accused by Nuremberg of assaulting its Reichstag envoy Baumgärtner and keeping him under arrest; the Swabian League had also taken goods from this figure."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "freising"

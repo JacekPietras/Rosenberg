@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1489-06-08",
   "label": "Uissigheim",
   "entries": [
@@ -28,6 +27,7 @@
       "content": "received the farm at Impfingen and the tithe at Werbach as fiefs from Count Johann von Leuchtenberg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans von Leuchtenberg",

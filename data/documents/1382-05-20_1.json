@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1382-05-20",
   "place": "Heidelberg",
   "label": "Uissigheim",
@@ -24,6 +23,7 @@
       "content": "sealed the document as a co-sealer."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Eberhard von Hartheim"

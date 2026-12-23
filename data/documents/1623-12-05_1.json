@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1623-12-05",
   "label": "Uissigheim",
   "entries": [
@@ -18,9 +17,9 @@
     },
     {
       "person": "Albrecht Christoph von Rosenberg",
-      "personDeceased": true,
       "type": "sibling",
-      "of": "Konrad von Rosenberg"
+      "of": "Konrad von Rosenberg",
+      "ofDeceased": true
     },
     {
       "person": "Albrecht Christoph von Rosenberg",
@@ -29,16 +28,45 @@
     },
     {
       "person": "Georg Siegmund von Rosenberg",
-      "personDeceased": true,
       "type": "sibling",
-      "of": "Konrad von Rosenberg"
+      "of": "Konrad von Rosenberg",
+      "ofDeceased": true
     },
     {
       "subject": "Albrecht Christoph and Georg Siegmund von Rosenberg",
-      "type": "generic",
-      "content": "received their deceased brother Konrad’s Würzburg fief at Bofsheim, including its Vogtei and jus patronatus."
+      "type": "estate",
+      "placeIds": [
+        "boffsheim"
+      ],
+      "estateType": "acquired",
+      "propertyType": "settlement",
+      "tenure": "fief",
+      "description": "The village of Bofsheim, inherited from their deceased brother Konrad von Rosenberg."
+    },
+    {
+      "subject": "Albrecht Christoph and Georg Siegmund von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "boffsheim"
+      ],
+      "estateType": "acquired",
+      "propertyType": "jurisdiction",
+      "tenure": "fief",
+      "description": "The vogtei jurisdiction of Bofsheim, inherited from their deceased brother Konrad von Rosenberg."
+    },
+    {
+      "subject": "Albrecht Christoph and Georg Siegmund von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "boffsheim"
+      ],
+      "estateType": "acquired",
+      "propertyType": "patronage",
+      "tenure": "fief",
+      "description": "The jus patronatus at Bofsheim, inherited from their deceased brother Konrad von Rosenberg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boffsheim"

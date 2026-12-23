@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1362-03-22",
   "label": "Uissigheim",
   "research": "The archival abstract names Heinrich von Uissigheim and his son Johann as witnesses, not a Rosenberg. 1332-11-24.json records a Heinrich von Uissigheim with named Rosenberg witnesses, while a local historical account describes the two houses as related (https://waldmannshofen.de/geschichtlicher_ueberblick.htm); neither establishes this witness’s individual identity or kinship. A family attribution or deletion remains uncertain.",
@@ -14,13 +13,26 @@
       "english": "The public notary Dietrich Friedrich Sporlin von Rothenburg makes an authenticated copy at Neustadt Abbey of a charter of King Charlemagne from May 794, presented to him by Abbot Gottfried and inserted verbatim. He also makes an authenticated copy, from a volume of Neustadt Abbey presented to him by Abbot Gottfried, of the description of the abbey's boundaries and the rights the abbey is entitled to exercise within them.\nWitnesses: the Benedictine monk Rudolf, provost of St. Aegidius Abbey in Kleincomberg (minor Kamberg); Albert von Karlsbach, pastor of Laudenbach; Konrad von Augsburg, schoolmaster in Neustadt; the noble squire Heinrich von Uissigheim and his son Johann.\nIssuer: Dietrich Friedrich Sporlin von Rothenburg, public notary\nRecipient: the abbot and convent of Neustadt Abbey\n\nNotes: Endorsements: abstracts (15th, 16th/17th, and 18th centuries).\n\nSeal: issuer; notarial sign."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Heinrich von Uissigheim",
       "personTitle": [
         "Edelknecht"
-      ]
+      ],
+      "type": "parent",
+      "of": "Hans von Uissigheim"
     },
+    {
+      "person": "Heinrich von Uissigheim",
+      "personTitle": [
+        "Edelknecht"
+      ],
+      "type": "generic",
+      "content": "witnessed the vidimus of a charter and boundary description for Neustadt Abbey."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "rothenburg"
     }

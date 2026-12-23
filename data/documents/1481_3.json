@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1481",
   "label": "Uissigheim",
   "research": "The archive abstract records Erasmus von Rosenberg as holder of fractional tithes at Onolzheim and Speltach; no office, relative, or distinctive estate connection is given. The Uissigheim Erasmus in nearby records is a candidate, but a shared name and regional association alone do not establish this holder’s identity.",
@@ -11,9 +10,12 @@
       "english": "Weikersheim, Wednesday after the purification of Saint Juliana; Erasmus von Rosenberg [holds] one eighth of the tithe at Onolzheim and one third of the tithe at Speltach.\nSeal: Erasmus von Rosenberg.\n\nTerm: 1481\n\nExtent: 1 charter."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Erasmus von Rosenberg"
+      "person": "Erasmus von Rosenberg",
+      "type": "generic",
+      "content": "held an eighth share of the tithe at Onolzheim and a third share of the tithe at Speltach, as recorded in a fief document sealed by him."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

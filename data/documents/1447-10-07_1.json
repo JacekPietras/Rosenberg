@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1447-10-07",
   "label": "Uissigheim",
   "entries": [
@@ -31,7 +30,8 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "sealed the community of Geyselheim’s promise to the Teutonic House at Mergentheim to pay annual oats dues to its bailiff."
+      "content": "sealed the promise by the community of Geyselheim to pay annual oats dues and arrears to the Teutonic House at Mergentheim."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

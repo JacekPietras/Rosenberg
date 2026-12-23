@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1583-12-24",
   "label": "Uissigheim",
   "entries": [
@@ -28,6 +27,7 @@
       "content": "were in dispute with the Teutonic Order over rents at Bobstadt; the judgment assigned the rents to Mergentheim Hospital."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Julius",

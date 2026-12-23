@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1626",
   "label": [
     "to review",
@@ -16,6 +15,14 @@
       "english": "Dispute with the lords von Rosenberg over hunting rights near Gerichtstetten.\n\nDate range: 1626.\n\nContents: Contains only a letter from the forest master Christoph Semler.\n\nExtent: 2 documents."
     }
   ],
+  "facts": [
+    {
+      "subject": "the lords von Rosenberg",
+      "type": "generic",
+      "content": "were involved in a dispute over hunting rights near Gerichtstetten."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

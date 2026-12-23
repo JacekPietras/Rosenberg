@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1389-01-19",
   "label": [
     "to review",
@@ -16,15 +15,28 @@
       "english": "Notice of fiefs held by Engelhard von Rosenberg.\n\nReverse concerning other Rosenberg fiefs.\n\nEngelhard von Rosenberg, also in the name of his heirs, acknowledges that he holds as a Mainz fief from his ‘dear gracious lord’ Archbishop Adolf [of Mainz] 20 [pounds] charged on the farm (Gransewonde(n) [?]) at Boxberg, 6 pounds on the town of Bischofsheim, and 4 pounds on the cellarer’s office at Dürn. The archbishop augmented the last of these by special grace.\n\n— Date as above [Bischofsheim, Tuesday immediately following Saint Anthony the Confessor’s Day, 1389]."
     }
   ],
+  "facts": [
+    {
+      "person": "Engelhard von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "boxberg-town",
+        "bischofsheim",
+        "wallduern"
+      ],
+      "estateType": "kept",
+      "propertyType": "rent",
+      "tenure": "fief",
+      "description": "Held 20 pounds from a farm at Boxberg, 6 pounds from the town of Bischofsheim, and 4 pounds from the Kellerei at Dürn as fiefs of the archbishop of Mainz."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bischofsheim"
     },
     {
       "place": "boxberg-town"
-    },
-    {
-      "person": "Engelhard von Rosenberg"
     },
     {
       "person": "Erzbischof Adolf",

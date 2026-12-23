@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1334-07-08",
   "label": "Uissigheim",
   "entries": [
@@ -26,6 +25,7 @@
       "content": "was to remain with Mainz under the agreement between Baldewin of Trier and the counts of Rieneck."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aschaffenburg"

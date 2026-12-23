@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1346-09-14",
   "label": "Uissigheim",
   "entries": [
@@ -18,9 +17,10 @@
         "Vogt zu Dürn"
       ],
       "type": "generic",
-      "content": "swore with the other guardians to advise and act for the benefit of the archbishop and the Mainz church."
+      "content": "swore with the other guardians to advise and act for the benefit of Archbishop Heinrich and the Mainz church."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans von Bellersheim"

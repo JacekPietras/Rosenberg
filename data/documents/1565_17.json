@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1565-1800",
   "label": "Uissigheim",
   "entries": [
@@ -13,13 +12,18 @@
       "english": "Schüpf.\n\nInterference by Electoral Mainz in Würzburg jurisdiction over Lengenrieden (Tauberbischofsheim district) during the organization of the territorial militia in the Schüpfer Grund.\n\nContains: Extract from an agreement between Electoral Mainz and Albrecht von Rosenberg, Ritter, concerning “Cent, Reis, Ritt und Steuer” (1565)."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Albrecht von Rosenberg",
       "personTitle": [
         "Ritter"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "was party to a 1565 agreement with Kurmainz over high jurisdiction, mounted service, riding obligations, and taxes in the Schüpfergrund."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "bischofsheim"
     },

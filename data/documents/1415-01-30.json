@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1415-01-30",
   "label": "Uissigheim",
   "entries": [
@@ -21,13 +20,19 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Hans von Rosenberg",
+      "person": "schultheiss_zu_nurnberg",
       "personTitle": [
-        "Schultheiß"
-      ]
-    },
+        "Ritter",
+        "Schultheiß zu Nürnberg"
+      ],
+      "type": "generic",
+      "content": "As Ritter and Schultheiß, with the Nürnberg aldermen, issued a court record concerning a sale of a tileworks and adjoining land."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "nuremberg"
     }

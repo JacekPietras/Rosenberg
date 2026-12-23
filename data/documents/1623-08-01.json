@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1623-08-01",
   "label": "Uissigheim",
   "research": "The deed names deceased guardian Georg Sigmund von Rosenberg zu Haltenbergstetten and fellow guardians Martin Konrad von Eyb and Joachim Christoph von Seckendorff. 1604-11-12.json names the same guardian group appointed for Hans Christoph von Seckendorff and his widowed mother Katharina née Rosenberg; 1603-02-22.json calls her husband Gottfried Georg Sigmund’s brother-in-law. The seat and linked guardianship identify Uissigheim. Chronology conflict: the archival abstract marks Georg Sigmund deceased in 1623, whereas Helmut Neumaier’s study dates the death of Georg Sigmund, brother of Albrecht Christoph, to 2 January 1630: https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/13009/file/BLB_Neumaier_Bauland.pdf#page=94. The abstract’s annotation or dating needs checking against the deed.",
@@ -14,13 +13,19 @@
       "english": "Hans Christoph von Seckendorf confirms the consent of his former guardians Georg Siegmund von Rosenberg zu Haldenbergstetten (deceased), Martin Konrad von Eyb zu Dörtzbach (deceased), and Joachim Christoph von Seckendorf zu Ulstatt to the sale of a parcel of land at Secherstein to the Jewish community at Oberzenn and elsewhere as a future burial ground, and confirms his protection and safeguard, for which the Jews pay him 4 Reichstaler in protection money annually. The burial fee is one Reichstaler for deceased persons over the age of 10 and half a Reichstaler for younger persons. – Seals and signatures: A."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Georg Siegmund von Rosenberg",
       "personTitle": [
         "zu Haltenbergstetten"
-      ]
-    },
+      ],
+      "personDeceased": true,
+      "type": "generic",
+      "content": "had consented, while serving as a guardian of Hans Christoph von Seckendorf, to the sale of land at Secherstein to the Jewish community of Oberzenn and elsewhere for a burial ground."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Hans Christoph von Seckendorf"
     },

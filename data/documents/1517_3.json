@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1517",
   "label": "Uissigheim",
   "entries": [
@@ -17,9 +16,10 @@
     {
       "person": "Hans Thomas von Rosenberg",
       "type": "generic",
-      "content": "was the subject of a day set by Kurfürst Ludwig von der Pfalz, about which the Würzburg chancery corresponded."
+      "content": "was the subject of correspondence between the Würzburg chancery and Elector Ludwig of the Palatinate concerning a scheduled meeting."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "wurzburg"

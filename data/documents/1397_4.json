@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1397",
   "place": "Prag",
   "label": "Uissigheim",
@@ -11,12 +10,26 @@
       "english": "Wenceslas grants the high jurisdiction in their village of Schweigern to the brothers Arnold and Eberhard von Rosenberg."
     }
   ],
+  "facts": [
+    {
+      "subject": "Arnold von Rosenberg and Eberhard von Rosenberg",
+      "type": "generic",
+      "content": "King Wenceslaus granted the brothers high jurisdiction in their village of Schweigern."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Arnold von Rosenberg"
     },
     {
       "person": "Eberhard von Rosenberg"
+    },
+    {
+      "person": "König Wenceslaus",
+      "personTitle": [
+        "König"
+      ]
     },
     {
       "place": "prag"

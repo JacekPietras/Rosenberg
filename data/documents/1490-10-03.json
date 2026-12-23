@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1490-10-03",
   "label": "Uissigheim",
   "entries": [
@@ -29,9 +28,20 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Hans von Rosenberg",
+      "type": "generic",
+      "content": "issued a fief reversal to Count Johann of Wertheim concerning the man and castle fiefs identified in a preceding record."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
-      "person": "Hans von Rosenberg"
+      "person": "Hans von Wertheim",
+      "personTitle": [
+        "Graf von Wertheim"
+      ]
     },
     {
       "person": "Hans zu Wertheim",

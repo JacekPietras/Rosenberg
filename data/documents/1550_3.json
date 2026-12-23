@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1550",
   "label": "Uissigheim",
   "entries": [
@@ -19,11 +18,12 @@
   ],
   "facts": [
     {
-      "person": "Juliana Leutzenbrunnerin",
+      "person": "Juliana von Leutzenbronn",
       "type": "generic",
-      "content": "was party to a replacement bond for an annual rent of 50 florins from the chamber revenues for 1,000 florins."
+      "content": "was party to a replacement bond for an annual rent of 50 florins from chamber revenues, issued in return for 1,000 florins."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Juliana von Rosenberg",

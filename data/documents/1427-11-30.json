@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1427-11-30",
   "place": "Frankfurt",
   "label": "Uissigheim",
@@ -15,14 +14,10 @@
     {
       "person": "Eberhard von Rosenberg",
       "type": "generic",
-      "content": "stood surety for Archbishop Konrad of Mainz’s loan from Hans Nothafft der Ältere."
-    },
-    {
-      "person": "Eberhard von Rosenberg",
-      "type": "generic",
-      "content": "co-sealed the document recording Archbishop Konrad of Mainz’s loan from Hans Nothafft der Ältere."
+      "content": "stood surety and co-sealed Archbishop Konrad of Mainz’s 2,000-gulden loan from Hans Nothafft the Elder."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "berlichingen"

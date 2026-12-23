@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1519-05-30",
   "place": "Esslingen [Neckar]",
   "label": [
@@ -17,12 +16,17 @@
       "english": "The oath of reconciliation of Reinhard von Uissigheim and Jorge Meurer.\n\nReinhard von Uissigheim and Jorge Meurer confirm that they were imprisoned by Archbishop Albrecht, etc., because of alleged misconduct. After their release they swore an oath of reconciliation.\n\nThey ask Franz von Sickingen, their captain, to seal for them.\n\nGiven at Esslingen on the Monday after the Sunday Vocem Jocunditatis, 1519."
     }
   ],
+  "facts": [
+    {
+      "person": "Reinhard von Uissigheim",
+      "type": "generic",
+      "content": "swore an Urfehde after being released from Archbishop Albrecht’s imprisonment for alleged misconduct."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Franz von Sickingen"
-    },
-    {
-      "person": "Reinhard von Uissigheim"
     }
   ]
 }

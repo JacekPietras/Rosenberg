@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1287",
   "label": "Uissigheim",
   "entries": [
@@ -25,6 +24,7 @@
       "date": "1381"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Berthold von Sternberg",

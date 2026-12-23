@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1526",
   "label": [
     "to review",
@@ -19,6 +18,14 @@
       "english": "Margrave Casimir to Rothenburg: sends the von Rosenberg ‘articles of instruction.’"
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "was the subject of articles sent by Margrave Casimir to Rothenburg."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

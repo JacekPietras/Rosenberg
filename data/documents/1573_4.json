@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1573",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,19 @@
       "english": "Consent of Count Albrecht of Hohenlohe-Langenburg for Hans Wernher von Wollmershausen to use Amlishagen Castle and its associated fief, held by his wife Anna Susanna von Wollmershausen, née von Rosenberg, as security for her marriage portion and widow’s jointure."
     }
   ],
+  "facts": [
+    {
+      "person": "Hans Wernher von Wollmershausen",
+      "type": "spouse",
+      "of": "Anna Susanna von Wollmershausen"
+    },
+    {
+      "person": "Anna Susanna von Wollmershausen",
+      "type": "generic",
+      "content": "was to have her husband’s fief at Amlishagen and its appurtenances assigned as security for her marriage portion and widow’s provision, with the consent of Count Albrecht of Hohenlohe."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Hohenlohe",
@@ -25,9 +37,6 @@
       "personTitle": [
         "von Wollmershausen"
       ]
-    },
-    {
-      "person": "Hans Wernher von Wollmershausen"
     }
   ]
 }

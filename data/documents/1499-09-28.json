@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1499-09-28",
   "label": "Uissigheim",
   "entries": [
@@ -20,38 +19,31 @@
   ],
   "facts": [
     {
-      "person": "schultheiss_zu_oggersheim",
+      "person": "Michael Rosenberg",
       "personTitle": [
         "Schultheiß zu Oggersheim"
       ],
       "type": "generic",
-      "content": "was appointed for ten years by Philipp, Kurfürst von der Pfalz."
+      "content": "was appointed Schultheiß of Oggersheim for ten years and swore to administer justice impartially"
     },
     {
-      "person": "schultheiss_zu_oggersheim",
-      "personTitle": [
-        "Schultheiß zu Oggersheim"
+      "person": "Michael Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "oggersheim"
       ],
-      "type": "generic",
-      "content": "received the inn at Oggersheim from Philipp, Kurfürst von der Pfalz, for ten years in return for an annual rent."
+      "estateType": "acquired",
+      "propertyType": "building",
+      "tenure": "other",
+      "description": "Received the inn at Oggersheim for ten years, with its house, courtyard, barns, stables, and appurtenances; he was to maintain it and pay 18 gulden annual rent to the Palatine."
     },
     {
-      "person": "schultheiss_zu_oggersheim",
-      "personTitle": [
-        "Schultheiß zu Oggersheim"
-      ],
+      "person": "Michael Rosenberg",
       "type": "generic",
-      "content": "swore to administer justice impartially at Oggersheim."
-    },
-    {
-      "person": "schultheiss_zu_oggersheim",
-      "personTitle": [
-        "Schultheiß zu Oggersheim"
-      ],
-      "type": "generic",
-      "content": "named sureties in a separate deed for the annual rent of the Oggersheim inn."
+      "content": "named sureties in a separate deed for the annual rent of the Oggersheim inn"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "oggersheim"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1364-05-20",
   "label": "Uissigheim",
   "entries": [
@@ -50,6 +49,7 @@
       "term": "Schwager"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Kraft of Hohenlohe",

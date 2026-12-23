@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1484-03-28",
   "label": "Uissigheim",
   "entries": [
@@ -18,15 +17,20 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Friedrich von Rosenberg",
+      "type": "generic",
+      "content": "entered into an exchange contract with Michel Arnold concerning goods at Boxberg."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Arnold von Rosenberg"
     },
     {
       "place": "boxberg-town"
-    },
-    {
-      "person": "Friedrich von Rosenberg"
     },
     {
       "person": "Michael von Rosenberg"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1486-07-06",
   "label": "Uissigheim",
   "entries": [
@@ -46,9 +45,15 @@
     {
       "person": "Siegfried von Rosenberg",
       "type": "generic",
-      "content": "was party to a dispute with the children of the deceased Otto Küchenmeister concerning marriage property, a morning gift and dowry, settled by Abbot Johann of Fulda."
+      "content": "disputed with the children of Magdalena’s late husband Otto Küchenmeister over the return of her marriage property, Morgengabe and dowry; Abbot Johann of Fulda settled the dispute."
+    },
+    {
+      "person": "Siegfried von Rosenberg",
+      "type": "generic",
+      "content": "received the farm at Neuenhof with Magdalena from her children as compensation for her marriage property, dowry and Morgengabe, with the abbot’s consent as liege lord."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans",

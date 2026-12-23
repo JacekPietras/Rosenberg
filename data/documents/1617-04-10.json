@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1617-04-10",
   "label": "Uissigheim",
   "entries": [
@@ -23,8 +22,14 @@
       "person": "Georg Siegmund von Rosenberg",
       "type": "generic",
       "content": "sold Jost von Ach the Koppelwiese at Unterschüpf for 300 Gulden."
+    },
+    {
+      "person": "Georg Siegmund von Rosenberg",
+      "type": "generic",
+      "content": "sold Jost von Ach the Koppelwiese at Unterschüpf for 300 Gulden."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "unterschuepf"

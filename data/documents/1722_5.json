@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1722",
   "label": [
     "to review",
@@ -19,6 +18,14 @@
       "english": "Suspension, under the princely fire regulations, of construction of a washhouse with room and chamber by Privy Councillor and Chief Equerry Georg Wilhelm von Boyneburg in his court and private residence, next to Court Councillor Teuffel’s house and the lordly passage along the wall; and his complaint against it. Also includes the 1589 (copy) dispute of Ursula von Lentersheim, née von Rosenberg, at Ansbach against lordly silver chamberlain Fabian Gotzmann there over Gotzmann’s new building."
     }
   ],
+  "facts": [
+    {
+      "person": "Ursula von Lentersheim",
+      "type": "generic",
+      "content": "brought a legal dispute against Fabian Gotzmann over his new construction at Ansbach."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Ursula von Rosenberg",

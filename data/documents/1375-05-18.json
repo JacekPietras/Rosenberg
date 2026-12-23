@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1375-05-18",
   "label": "Uissigheim",
   "entries": [
@@ -18,15 +17,20 @@
       ]
     }
   ],
-  "mention": [
-    {
-      "person": "Arnold von Talheim"
-    },
+  "facts": [
     {
       "person": "Eberhard von Uissigheim",
       "personTitle": [
-        "der Ältere"
-      ]
+        "der Alte"
+      ],
+      "type": "generic",
+      "content": "was awarded, together with Gütenden von Uissigheim, a farm at Uissigheim and the inheritance of Arnold von Talheim in Massenbach."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "person": "Arnold von Talheim"
     },
     {
       "person": "Gutend von Uissigheim"

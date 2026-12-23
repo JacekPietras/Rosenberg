@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1421-08-15",
   "label": "Uissigheim",
   "entries": [
@@ -31,6 +30,7 @@
       "content": "bequeathed his farm at Schweigern to the parish church at Wölchingen."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "schweigern"

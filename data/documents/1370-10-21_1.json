@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1370-10-21",
   "label": "Uissigheim",
   "transcribed": true,
@@ -62,47 +61,22 @@
         "Vizedom zu Amberg"
       ],
       "type": "generic",
-      "content": "issued a court record in Ensdorf Abbey’s lawsuit against Friedrich and Hartnid die Theuerner concerning woodlots near Theuern."
-    },
-    {
-      "person": "vitztum_zu_Heidelberg",
-      "personTitle": [
-        "Vizedom zu Amberg"
-      ],
-      "type": "generic",
-      "content": "promised to protect and defend Ensdorf Monastery in its possession of the wood-sites, as the Landschranne rules."
-    },
-    {
-      "person": "Friedrich",
-      "personTitle": [
-        "Abt zu Ensdorf"
-      ],
-      "type": "generic",
-      "content": "proved before the Landschranne at Amberg his monastery's right to two wood-sites near Tewrn against Friedrich and Hertneyd the Tewner."
-    },
-    {
-      "person": "Friedrich Tewner",
-      "personTitle": [
-        "von Tewrn"
-      ],
-      "type": "generic",
-      "content": "was the opponent of the Abbot of Ensdorf at the Landschranne at Amberg."
-    },
-    {
-      "person": "Hertneyd Tewner",
-      "personTitle": [
-        "von Tewrn"
-      ],
-      "type": "generic",
-      "content": "was the opponent of the Abbot of Ensdorf at the Landschranne at Amberg."
+      "content": "confirmed the Ensdorf Abbey’s case at the Landschranne concerning two wood-sites near Theuern against Friedrich and Hertneid the Tewner, and promised to protect and defend the abbot and monastery in possession of the sites."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "amberg"
     },
     {
       "place": "ensdorf-oberpfalz"
+    },
+    {
+      "person": "Friedrich",
+      "personTitle": [
+        "Abt zu Ensdorf"
+      ]
     },
     {
       "place": "theuern-oberpfalz"

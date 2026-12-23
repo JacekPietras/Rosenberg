@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1434",
   "label": "Uissigheim",
   "entries": [
@@ -10,12 +9,17 @@
       "english": "An older survey of the burgraves of the Oberamt Alzey lists Wernher Winther von Alzey as burgrave in 1434. Modern compilations mark the identification as uncertain."
     }
   ],
+  "facts": [
+    {
+      "person": "Wernher Winther von Alzey",
+      "type": "generic",
+      "content": "was identified as a Burgrave of the Upper Amt of Alzey in an older overview; modern compilations mark the attribution as uncertain."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "alzey"
-    },
-    {
-      "person": "Wernher Winther von Alzey"
     }
   ]
 }

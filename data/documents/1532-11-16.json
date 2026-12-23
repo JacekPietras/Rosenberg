@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1532-11-16",
   "label": [
     "to review",
@@ -20,9 +19,10 @@
     {
       "person": "Konrad von Rosenberg",
       "type": "generic",
-      "content": "received the hereditary cupbearer office and fiefs of the Bishop of Eichstätt from Charel von Hirschlach."
+      "content": "received from Charel von Hirschlach the hereditary cupbearer office of the Bishopric of Eichstätt and Hirschlach’s fiefs."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Riedern"

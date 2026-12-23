@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1456-05-08",
   "label": "Uissigheim",
   "entries": [
@@ -17,19 +16,20 @@
     {
       "person": "Thomas von Rosenberg",
       "type": "generic",
-      "content": "received from Bishop Johann of Würzburg, with the cathedral chapter’s consent, a redeemable annual rent of 150 Rhenish guilders from taxes on Haßfurt, Volkach, and Keller for 3,000 Rhenish guilders."
+      "content": "received, with the other named creditors, a redeemable annual rent of 150 Rhenish florins secured on taxes from Haßfurt, Volkach and Keller for 3,000 Rhenish florins."
     },
     {
       "person": "Ulrich von Rosenberg",
       "type": "generic",
-      "content": "received from Bishop Johann of Würzburg, with the cathedral chapter’s consent, a redeemable annual rent of 150 Rhenish guilders from taxes on Haßfurt, Volkach, and Keller for 3,000 Rhenish guilders."
+      "content": "received, with the other named creditors, a redeemable annual rent of 150 Rhenish florins secured on taxes from Haßfurt, Volkach and Keller for 3,000 Rhenish florins."
     },
     {
       "person": "Georg von Rosenberg",
       "type": "generic",
-      "content": "received from Bishop Johann of Würzburg, with the cathedral chapter’s consent, a redeemable annual rent of 150 Rhenish guilders from taxes on Haßfurt, Volkach, and Keller for 3,000 Rhenish guilders."
+      "content": "received, with the other named creditors, a redeemable annual rent of 150 Rhenish florins secured on taxes from Haßfurt, Volkach and Keller for 3,000 Rhenish florins."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Hans",

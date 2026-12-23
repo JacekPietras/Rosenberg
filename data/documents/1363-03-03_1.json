@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1363-03-03",
   "label": "Uissigheim",
   "entries": [
@@ -12,18 +11,13 @@
   ],
   "facts": [
     {
-      "person": "Urban V",
-      "personTitle": [
-        "Papst"
-      ],
+      "person": "Eberhard von Rosenberg",
       "type": "generic",
-      "content": "commissioned the abbots of Sinsheim and Amorbach and the dean of Mosbach to install Eberhard von Rosenberg in possession of the parish church of Kocherthürn."
+      "content": "was commissioned by Pope Urban V to take possession of the parish church of Kocherthürn after the pope absolved him of the irregularity of taking possession before ordination."
     }
   ],
+  "need_fact_review": false,
   "mention": [
-    {
-      "person": "Eberhard von Rosenberg"
-    },
     {
       "place": "mosbach-st-juliana"
     },

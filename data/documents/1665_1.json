@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1665",
   "label": "Uissigheim",
   "entries": [
@@ -16,6 +15,14 @@
       "english": "Hermann von Hatzfeldt und zu Gleichen, Reichsgraf, etc., transfers to his sons Franz, Melchior, and Heinrich his fiefs in Franconia held from the Electorate of Mainz, the [Collegiate Foundation of] Würzburg, and the [Collegiate Foundation of] Haug, for them to receive as fiefs. His youngest son Sebastian is also to be included in receiving these fiefs. He also transfers his estates in Franconia, namely: Haltenbergstetten Castle, town, and district, with the villages of Wermutshausen, Rinderfeld, Streichenthal, Ermershausen, Neubronn, and Oberndorf, and one half of Münster; Laudenbach district, with the villages and hamlets of Streigernbach, Raagen, and Dunzendorf, and one half of Vorbachzimmern; his properties in Ober- and Unterschüpf, including the villages of Uiffingen, Kugstrigßhaußen, and Lengenrieden, and one fifth of the village of Öelfüngen; Rosenberg Castle, town, and district, with the villages of Hohenstadt and Bosstheimbbarm and the hamlet of Weidelspach; the Güßer estates, some of which are to be redeemed by the Birckheim family; the estates acquired from [the city of] Rothenburg ob der Tauber, with the specified exceptions; and the estates acquired from the Counts of Hohenlohe and the Lords of Adelsheim.\n\nHeinrich may leave the joint household for his education and take over the districts of Schüpf and Rosenberg on his own. The furnishings belonging to the castles are held in common and form part of the family entail, as does the library at Haltenbergstetten. Hermann reserves for himself the specified archival materials in the Haltenbergstetten archive. He transfers his houses and estates in Würzburg and Franconia to his sons jointly; only the income is to be divided among them in shares. His youngest son Sebastian is also to be included in receiving the fief of the so-called Galgenmühle on the Grienberg outside Würzburg, as are all the Hatzfeldt cousins named in earlier enfeoffment charters. To complete construction at Haltenbergstetten, Hermann reserves in particular the tithe at Neubronn.\n\nAlong with the bailiwicks and estates, his sons assume the obligations attached to them. They are to pay 100 Rhenish florins annually to the Wetterauische Korrespondenz, having obtained exemption from the payments to the knighthood that were due in the time of the von Rosenbergs. They must pay their sisters Lucia and Maria their outstanding marriage portions and provide appropriately for their other sisters. Franz must repay a debt of 3,000 Reichstaler secured against the house in Cologne that belongs to the family entail. His sons must pay Anton Theler, canon in Koblenz, with whom they had boarded, an annual 12 MI. of grain and 1 Fd. of wine. They must provide for their mother as specified, while barring her from any involvement in the government.\n\nSealer: the issuer, who also signs.\n\nOriginal, stitched parchment; seal preserved. Enclosed: 17th-century paper copy. No. 2671. Regest no. 2808."
     }
   ],
+  "facts": [
+    {
+      "subject": "the former von Rosenberg properties",
+      "type": "generic",
+      "content": "were included in the Frankish fiefs and estates that Hermann Graf von Hatzfeld transferred to his sons in 1665."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "adelsheim"
@@ -49,6 +56,9 @@
     },
     {
       "place": "unterschuepf"
+    },
+    {
+      "place": "vorbachzimmern"
     },
     {
       "place": "wurzburg"

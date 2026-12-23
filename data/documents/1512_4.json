@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1512",
   "label": "Uissigheim",
   "entries": [
@@ -10,9 +9,12 @@
       "english": "Letter from Philipp von Uissigheim concerning disputes between the locksmith of Neubrunn and the miller of Kembach.\n\nPeriod: 1512\n\nExtent: 1 leaf"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Philipp von Uissigheim"
+      "person": "Philipp von Uissigheim",
+      "type": "generic",
+      "content": "wrote about a dispute between the locksmith of Neubrunn and the miller of Kembach"
     }
-  ]
+  ],
+  "need_fact_review": false
 }

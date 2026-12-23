@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1413-02-21",
   "label": "Uissigheim",
   "entries": [
@@ -24,6 +23,7 @@
       "content": "issued with the aldermen of Nürnberg a court record confirming testimony concerning the sale of a farm at Dorfhaus to the monastery of Weißenohe."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "nuremberg"

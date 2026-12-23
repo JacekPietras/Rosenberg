@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1590-03-20",
   "label": "Uissigheim",
   "research": "The purchaser is Konrad von Rosenberg zu Gnötzheim zu Schüpf, matching the same named purchaser and both seats in 1589-03-19.json; 1582_10.json identifies Konrad zu Gnötzheim as brother of the heirs of Zaisolf and associates the family with the Schüpf/Boxberg property. The seats and kin establish the Uissigheim attribution.",
@@ -19,14 +18,19 @@
       "english": "Melchior Stain; Hanns Marck, in place of his wife Appollonia Rebin of Rothenburg; Susanna Rebin, widow of Philipp Vogel of Uffenheim; Georg Rab and Michael Guttenberger of Rothenburg, as guardians of the children of Martin Döllinger, citizen of Iphofen, sell Konrad von Rosenberg zu Gnetzheim zu Schupff the eighth part of the wine tithe at Bubna for 950 florins. — Witnesses: Hanns Paulus von Embs, Friedrich von Thuna zu Burckstall. — Sealers: the two witnesses.\n\nSeals/authentication: 2 seals.\n\nSealers: von Embs, von Thuna."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Konrad von Rosenberg",
       "personTitle": [
         "zu Gnötzheim",
         "zu Schüpf"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "bought one eighth of the wine tithe at Bubna for 950 florins."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "rothenburg"
     },

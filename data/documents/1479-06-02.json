@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1479-06-02",
   "label": "Uissigheim",
   "entries": [
@@ -17,9 +16,10 @@
     {
       "person": "Arnold von Rosenberg",
       "type": "generic",
-      "content": "as heir of Ulrich von Rosenberg released his share of the annual rent at Haßfurt, Volkach and Keller, which Ulrich and others had acquired from Bishop Johann of Würzburg in 1456."
+      "content": "as Ulrich von Rosenberg’s heir released his 19 gulden share of the 150 gulden annual rent at Haßfurt, Volkach, and Keller, acquired by Ulrich and others from Bishop Johann of Würzburg in 1456"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Hans",

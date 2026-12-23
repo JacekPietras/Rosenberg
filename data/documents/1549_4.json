@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1549",
   "label": "Uissigheim",
   "entries": [
@@ -13,6 +12,29 @@
       "english": "Thonia Marschalk, acting on behalf of Bishop Moritz of Eichstätt; Pankraz von Thüngen, Ritter, zu soten und Renssenberg; Zaisolph von Rosenberg zu Halmerstetten, acting for his Vetter Lorenz von Rosenberg zu Rosenberg and for himself; Symern von Thüngen, Amtmann zu Neustadt an der Saale; and Sebastian von Hutten zu “Alten Gran,” all on the side of the maiden Eva von Hutten; and, on the side of Hans von Lichtenstein and his son Veit zum Geiersberg, Veit von Pappenheim, hereditary marshal of the Holy Roman Empire; Hans vom Rotenhan zu Rentweinsdorf; Wendel vom Lichtenstein zum Stein; Bastian vom Lichtenstein, Amtmann zu Bramberg; and Hans von Sternberg zu Schenkenau, arrange a marriage between Veit vom Lichtenstein and Eva von Hutten, sister of Kunz von Hutten."
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "personTitle": [
+        "zu Haltenbergstetten"
+      ],
+      "type": "kin",
+      "of": "Lorenz von Rosenberg",
+      "ofTitle": [
+        "zu Rosenberg"
+      ],
+      "term": "Vetter"
+    },
+    {
+      "person": "Lorenz von Rosenberg",
+      "personTitle": [
+        "zu Rosenberg"
+      ],
+      "type": "generic",
+      "content": "was represented by his Vetter Jeysel von Rosenberg in arranging the marriage between Veit vom Lichtenstein and Eva von Hutten."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Eva von Hutten"
@@ -31,12 +53,6 @@
     },
     {
       "place": "lichtenstein"
-    },
-    {
-      "person": "Lorenz von Rosenberg",
-      "personTitle": [
-        "zu Rosenberg"
-      ]
     },
     {
       "person": "Pankraz von Thüngen",
@@ -61,12 +77,6 @@
     },
     {
       "person": "Veit von Pappenheim"
-    },
-    {
-      "person": "Zaisolph von Rosenberg",
-      "personTitle": [
-        "zu Haltenbergstetten"
-      ]
     }
   ]
 }

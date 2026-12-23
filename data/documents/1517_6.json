@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1517",
   "label": "Uissigheim",
   "entries": [
@@ -10,12 +9,17 @@
       "english": "Correspondence of Count Georg II with Christoph and Siegmund von Uissigheim.\n\nDate range: 1517–1525\n\nContents include: Count Georg’s feud with Reinhard von Uissigheim (1517/18)."
     }
   ],
+  "facts": [
+    {
+      "person": "Reinhard von Uissigheim",
+      "type": "generic",
+      "content": "was involved in a feud with Count Georg II in 1517–1518."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Christoph von Uissigheim"
-    },
-    {
-      "person": "Reinhard von Uissigheim"
     },
     {
       "person": "Siegmund von Uissigheim"

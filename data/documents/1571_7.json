@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1571",
   "label": [
     "to review",
@@ -16,6 +15,14 @@
       "english": "Hohenlohe versus Rosenberg: Miscellaneous records. Term: (1571, 1646), 1664–1677. Contents: (1) boundary stones in the Schöntal district, laid out for the third time by the Rosenbergs; (2) collection of the Vorbachzimmern revenues; (3) division of Vorbachzimmern; (4) the Schweinberg tithe; (5) the tithe at Aschhausen; (6) the tithe at Unterbalbach; (7) the tithe at Laudenbach; (8) the tithe at Stuppach; (9) the tithe at Edelfingen; and (10) the tithe at Elpersheim."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "was involved in disputes over boundary markers at Schöntal, collection of revenues at Vorbachzimmern, division of Vorbachzimmern, and other matters."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "burg-schweinberg"
@@ -34,6 +41,9 @@
     },
     {
       "place": "unterbalbach"
+    },
+    {
+      "place": "vorbachzimmern"
     }
   ]
 }

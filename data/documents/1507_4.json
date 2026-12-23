@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1507",
   "label": "Uissigheim",
   "entries": [
@@ -15,14 +14,10 @@
       ]
     }
   ],
-  "facts": [
+  "need_fact_review": false,
+  "mention": [
     {
-      "person": "schultheiss_zu_oggersheim",
-      "personTitle": [
-        "Schultheiß zu Oggersheim"
-      ],
-      "type": "generic",
-      "content": "received a receipt for 60 gulden from Philipp, Kurfürst von der Pfalz."
+      "person": "Michael Rosenberg"
     }
   ]
 }

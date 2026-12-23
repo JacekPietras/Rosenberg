@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1347-05-29",
   "place": "Mainz",
   "label": "Uissigheim",
@@ -18,9 +17,10 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "with the other guardians of Mainz authorized Wenzege Stebin von Tastungen to redeem a share of the house at Bischofsstein."
+      "content": "with the other guardians of Mainz authorized Wenzege Stebin von Tastungen to redeem a quarter of the three-quarters share of the house at Bischofsstein pledged to Heinrich Slume and his son Gunchter."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans von Bellersheim"

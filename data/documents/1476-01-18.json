@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1476-01-18",
   "label": "Uissigheim",
   "entries": [
@@ -14,9 +13,10 @@
     {
       "person": "Friedrich von Rosenberg",
       "type": "generic",
-      "content": "represented the children of Friedrich von Fleckenstein in a dispute concerning the people of Forstfeld."
+      "content": "represented the children of Friedrich von Fleckenstein in a dispute concerning the people of Forstfeld at the agreed inspection hearing"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Friedrich von Fleckenstein"

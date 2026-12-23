@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1408-03-02",
   "place": "Heidelberg",
   "label": "Uissigheim",
@@ -11,13 +10,18 @@
       "english": "He permits Arnold von Rosenberg the Younger to exchange the rents belonging to his half of Boxberg Castle—three malters and one summer of grain, four malters and three summers of oats, four geese, six Fastnacht hens, five pounds, and 30 pennies per pound, all in the village of Erlebach—for other rents of equal value, which he must receive from the Palatinate as a fief."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Arnold von Rosenberg",
       "personTitle": [
         "der Jüngere"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "was permitted to exchange the rents belonging to his half of Boxberg—three Malter and one summer measure of grain, four Malter and three summer measures of oats, four geese, six Shrovetide hens, five pounds and 30 pennies—for equal rents in Erlenbach, which he would hold as fiefs from the Palatinate."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "boxberg-town"
     },

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1526-10-03",
   "label": "Uissigheim",
   "entries": [
@@ -92,15 +91,14 @@
         "Keller zu Neckarelz"
       ],
       "type": "generic",
-      "content": "entered into an agreement with Lorenz von Rosenberg concerning the wine tithe in the districts of Neckarelz and Diedesheim."
-    },
-    {
-      "person": "Lorenz von Rosenberg",
-      "type": "generic",
-      "content": "entered into an agreement with Hans von Rosenberg concerning the wine tithe in the districts of Neckarelz and Diedesheim."
+      "content": "entered into an agreement with Lorenz von Rosenberg concerning the wine tithe in the Neckarelz and Diedesheim districts."
     }
   ],
+  "need_fact_review": false,
   "mention": [
+    {
+      "person": "Lorenz von Rosenberg"
+    },
     {
       "person": "Ludwig von Fleckenstein"
     }

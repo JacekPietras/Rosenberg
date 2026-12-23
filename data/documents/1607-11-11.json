@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1607-11-11",
   "label": "Uissigheim",
   "entries": [
@@ -24,10 +23,17 @@
   "facts": [
     {
       "person": "Albrecht Christoph von Rosenberg",
-      "type": "generic",
-      "content": "sold the Giessergut at Osterburken to Kaspar Schmidt, who acknowledged receipt of 525 Gulden."
+      "type": "estate",
+      "placeIds": [
+        "osterburken"
+      ],
+      "estateType": "sold",
+      "propertyType": "estate",
+      "tenure": "unknown",
+      "description": "Sold the Giessergut to Kaspar Schmidt for 525 gulden."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "osterburken"

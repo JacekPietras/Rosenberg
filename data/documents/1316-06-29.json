@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1316-06-29",
   "label": "Uissigheim",
   "entries": [
@@ -41,14 +40,10 @@
     {
       "person": "Konrad von Rosenberg",
       "type": "generic",
-      "content": "received the farm at Seilach under an arbitration settlement with Schöntal Abbey."
-    },
-    {
-      "person": "Konrad von Rosenberg",
-      "type": "generic",
-      "content": "agreed to reimburse Schöntal Abbey for the purchase price by Shrovetide 1317."
+      "content": "received the farm at Seilach under an arbitration settlement with Schöntal Abbey and agreed to reimburse the abbey for its purchase price by Shrovetide 1317."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Konrad von Helmstatt"

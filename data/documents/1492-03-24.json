@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1492-03-24",
   "label": "Uissigheim",
   "entries": [
@@ -32,6 +31,7 @@
       "content": "sealed Johann von Bellersheim’s settlement of marriage property for Ottilia von Seldeneck."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bellersheim"

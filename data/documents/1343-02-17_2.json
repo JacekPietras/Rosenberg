@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1343-02-17",
   "place": "Aschaffenburg",
   "label": "Uissigheim",
@@ -18,9 +17,10 @@
         "zu Dürn"
       ],
       "type": "generic",
-      "content": "was present for the accounts of Engelhard, the Mainz cellarer at Amorbach, as an official in Dürn."
+      "content": "attended Archbishop Heinrich’s accounting with his cellarer Engilhard as an official of Dürn."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aschaffenburg"
@@ -39,9 +39,6 @@
       "personTitle": [
         "genannt Rüd zu Starkenburg"
       ]
-    },
-    {
-      "place": "mainz"
     },
     {
       "place": "wallduern"

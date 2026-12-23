@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1633",
   "label": [
     "to review",
@@ -16,6 +15,14 @@
       "english": "Administration of revenues from male fiefs, especially revenues from the vacant fiefs of the Lords von Rinderbach and von Rosenberg.\n\nDates: 1633–1641\n\nExtent: 1 bundle, items 1–41"
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "had revenues from their lapsed male fiefs administered in the 1633–1641 records."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

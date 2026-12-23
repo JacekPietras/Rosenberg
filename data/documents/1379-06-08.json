@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1379-06-08",
   "label": "Uissigheim",
   "entries": [
@@ -24,27 +23,9 @@
       ],
       "type": "generic",
       "content": "sealed the cancelled debt letter issued by Hans von Seckendorf to Elisabeth, widow of Herman Vorhtel."
-    },
-    {
-      "person": "Heinrich Auerochs",
-      "type": "generic",
-      "content": "sealed the cancelled debt letter issued by Hans von Seckendorf to Elisabeth, widow of Herman Vorhtel."
-    },
-    {
-      "person": "Hans Muffel",
-      "personTitle": [
-        "Bürger in Nürnberg"
-      ],
-      "type": "generic",
-      "content": "sealed the cancelled debt letter issued by Hans von Seckendorf to Elisabeth, widow of Herman Vorhtel."
-    },
-    {
-      "person": "Herman Vorhtel",
-      "personDeceased": true,
-      "type": "spouse",
-      "of": "Elisabeth"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans von Seckendorf",

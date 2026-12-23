@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1636",
   "label": "Uissigheim",
   "research": "The Hohenlohe archival abstract concerns the cession of reverted Rosenberg fiefs to Melchior von Hatzfeld in 1636–1638. 1749-04-18.json explicitly describes Hohenlohe fiefs formerly held by the Rosenbergs and ceded to Hatzfeld, alongside the Rosenberg estates of Haltenbergstetten and Schüpf; https://de.wikisource.org/wiki/Beschreibung_des_Oberamts_Gerabronn/Kapitel_B_20 identifies the Hohenlohe Rosenberg tithe and its transfer to Hatzfeld. The exact 1636 file contents are not detailed in the abstract.",
@@ -11,6 +10,14 @@
       "english": "Transfer of the reverted fiefs of the lords von Rosenberg to Hatzfeldt, offset against the contribution claims of General Melchior von Hatzfeldt.\n\nDate span: 1636–1638.\n\nExtent: 1 file."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "transferred its reverted fiefs to the Counts von Hatzfeld, with the value offset against General Melchior von Hatzfeld’s contribution claims (records cover 1636–1638)."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

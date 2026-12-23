@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1555-11-21",
   "label": "Uissigheim",
   "entries": [
@@ -10,12 +9,15 @@
       "english": "21 November; Albrecht von Rosenberg zu Boxberg – Neidlingen; seal: Albrecht von Rosenberg. Date range: 21 November 1555."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Albrecht von Rosenberg",
       "personTitle": [
         "zu Boxberg"
-      ]
+      ],
+      "type": "generic",
+      "content": "was named in a document concerning Neidlingen."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

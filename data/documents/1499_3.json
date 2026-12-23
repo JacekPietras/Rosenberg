@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1499",
   "label": "Uissigheim",
   "entries": [
@@ -30,12 +29,15 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Siegmund von Uissigheim",
       "personTitle": [
         "Amtmann zu Jagstberg"
-      ]
+      ],
+      "type": "generic",
+      "content": "Sold the parish church of Creglingen a rent from a meadow between Herrenzimmern and Rüsselhausen."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

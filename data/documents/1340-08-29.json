@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1340-08-29",
   "label": "Uissigheim",
   "transcribed": true,
@@ -42,152 +41,10 @@
         "Vogt zu Dürn"
       ],
       "type": "generic",
-      "content": "stood surety for the three knights’ promises to Bishop Otto of Würzburg to invest in castle property and compensate the citizens of Meiningen."
-    },
-    {
-      "person": "engelhard_son_of_vogt_zu_Durn",
-      "personTitle": [
-        "Ritter"
-      ],
-      "type": "generic",
-      "content": "stood surety for the three knights’ promises to Bishop Otto of Würzburg to invest in castle property and compensate the citizens of Meiningen."
-    },
-    {
-      "person": "Heinrich von Slytz",
-      "personTitle": [
-        "Ritter",
-        "der Junge"
-      ],
-      "type": "generic",
-      "content": "became hereditary castle-man of Bishop Otto of Würzburg and his church, with his castles Schlitz and Steinau, and promised service against everyone except the church of Fulda, the landgrave of Hessen, Count Heinrich the Younger of Henneberg and his born kinsmen."
-    },
-    {
-      "person": "Wigand von Büchez",
-      "personTitle": [
-        "Herr"
-      ],
-      "type": "parent",
-      "of": "Karl von Büchez"
-    },
-    {
-      "person": "Ernst von Büchez",
-      "personTitle": [
-        "Ritter"
-      ],
-      "type": "generic",
-      "content": "became hereditary castle-man of Bishop Otto of Würzburg and his church, and promised service with the castle Lindheim."
-    },
-    {
-      "person": "Karl von Büchez",
-      "personTitle": [
-        "Ritter"
-      ],
-      "type": "generic",
-      "content": "became hereditary castle-man of Bishop Otto of Würzburg and his church, and promised service with the castle Lindheim."
-    },
-    {
-      "person": "Otto",
-      "personTitle": [
-        "Bischof zu Würzburg"
-      ],
-      "type": "generic",
-      "content": "received the submission of Heinrich von Slytz, Erwin vom Büchez and Karl vom Büchez, who renounced all claims against him and his church."
-    },
-    {
-      "person": "vogt_zu_Durn",
-      "personTitle": [
-        "Ritter",
-        "Vogt zu Dürn"
-      ],
-      "type": "generic",
-      "content": "stood surety for the three knights' promise to Bishop Otto of Würzburg regarding damages at Meiningen and sealed the letter."
-    },
-    {
-      "person": "vogt_zu_Durn",
-      "personTitle": [
-        "Vogt zu Dürn"
-      ],
-      "type": "parent",
-      "of": "engelhard_son_of_vogt_zu_Durn",
-      "ofTitle": [
-        "Ritter"
-      ]
-    },
-    {
-      "person": "engelhard_son_of_vogt_zu_Durn",
-      "personTitle": [
-        "Ritter"
-      ],
-      "type": "generic",
-      "content": "stood surety for the three knights' promise to Bishop Otto of Würzburg regarding damages at Meiningen and sealed the letter."
-    },
-    {
-      "person": "Konrad von Bickenbach",
-      "personTitle": [
-        "Ritter"
-      ],
-      "type": "generic",
-      "content": "stood surety for the three knights' promise to Bishop Otto of Würzburg regarding damages at Meiningen."
-    },
-    {
-      "person": "Wildrich von Vylmer",
-      "personTitle": [
-        "Ritter",
-        "Vizedom zu Aschaffenburg"
-      ],
-      "type": "generic",
-      "content": "stood surety for the three knights' promise to Bishop Otto of Würzburg regarding damages at Meiningen."
-    },
-    {
-      "person": "Friedrich Schellrize",
-      "personTitle": [
-        "Ritter"
-      ],
-      "type": "generic",
-      "content": "stood surety for the three knights' promise to Bishop Otto of Würzburg regarding damages at Meiningen."
-    },
-    {
-      "person": "Gise von Hune",
-      "personTitle": [
-        "Ritter"
-      ],
-      "type": "generic",
-      "content": "stood surety for the three knights' promise to Bishop Otto of Würzburg regarding damages at Meiningen."
-    },
-    {
-      "person": "Drabot von Steyna",
-      "personTitle": [
-        "Ritter"
-      ],
-      "type": "generic",
-      "content": "stood surety for the three knights' promise to Bishop Otto of Würzburg regarding damages at Meiningen."
-    },
-    {
-      "person": "Heinrich von der Tanne",
-      "personTitle": [
-        "Ritter",
-        "genannt von Bischofsheim"
-      ],
-      "type": "generic",
-      "content": "stood surety for the three knights' promise to Bishop Otto of Würzburg regarding damages at Meiningen."
-    },
-    {
-      "person": "Berhtolt von Wyers",
-      "personTitle": [
-        "Edelknecht"
-      ],
-      "type": "generic",
-      "content": "stood surety for the three knights' promise to Bishop Otto of Würzburg regarding damages at Meiningen."
-    },
-    {
-      "person": "Ludwig von Romrode",
-      "personTitle": [
-        "Edelknecht"
-      ],
-      "type": "generic",
-      "content": "stood surety for the three knights' promise to Bishop Otto of Würzburg regarding damages at Meiningen."
+      "content": "stood surety with his son Engelhard for Heinrich von Slytz, Erwin vom Büchez, and Karl vom Büchez’s promises to Bishop Otto of Würzburg to invest in castle property and compensate the citizens of Meiningen; both sealed the charter."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aschaffenburg"
@@ -203,6 +60,9 @@
     },
     {
       "place": "fulda-cathedral"
+    },
+    {
+      "person": "Konrad von Bickenbach"
     },
     {
       "place": "wurzburg"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1560-11-20",
   "label": "Uissigheim",
   "entries": [
@@ -18,14 +17,19 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Albrecht von Rosenberg",
       "personTitle": [
         "Ritter",
         "zu Boxberg"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "certified that Count Ludwig of Stolberg-Königstein had enfeoffed him, as guardian of the sons of Konrad Rüdt von Bödigheim, with half of Eubigheim Castle and half of its jurisdiction as a male fief."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "eubigheim"
     },

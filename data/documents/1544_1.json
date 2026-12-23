@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1544",
   "label": "Uissigheim",
   "entries": [
@@ -46,10 +45,15 @@
     {
       "person": "Albrecht von Rosenberg",
       "type": "generic",
-      "content": "captured the Nuremberg citizen Baumgartner."
+      "content": "captured Nuremberg citizen Hieronymus Baumgartner.",
+      "date": "1544-12"
     }
   ],
+  "need_fact_review": false,
   "mention": [
+    {
+      "person": "Hieronymus Paungartner"
+    },
     {
       "place": "nuremberg"
     },

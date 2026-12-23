@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1444",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Copies of letters exchanged between Konrad von Weinsberg and Konrad von Rosenberg (copy made in 1587).\n\nTerm: 1444\n\nExtent: 1 sheet"
     }
   ],
+  "facts": [
+    {
+      "subject": "Konrad von Weinsberg and Konrad von Rosenberg",
+      "type": "generic",
+      "content": "Exchanged letters in 1444, known through later copies."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Konrad von Rosenberg"

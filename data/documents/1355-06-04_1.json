@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1355-06-04",
   "label": "Uissigheim",
   "entries": [
@@ -32,6 +31,14 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Hans von Rosenberg",
+      "type": "generic",
+      "content": "resigned the parish church of Eichel, and Bishop Albert of Würzburg accepted his resignation."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Albrecht",
@@ -41,9 +48,6 @@
     },
     {
       "place": "eichel"
-    },
-    {
-      "person": "Hans von Rosenberg"
     },
     {
       "place": "wurzburg"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1623",
   "label": "Uissigheim",
   "research": "The court case names Georg Sigmund von Rosenberg zu Rosenberg und Haltenbergstetten and Joachim Christoph von Seckendorff as guardians of Hans Christoph, son of Gottfried von Seckendorff. 1604-11-12.json identifies the same guardianship and the widow Katharina née Rosenberg; 1603-02-22.json describes Gottfried as Georg Sigmund’s brother-in-law. The seats and family transaction support Uissigheim.",
@@ -14,6 +13,17 @@
       "english": "(Co-)Plaintiff / applicant / intervenor: Elisabeth Burckhard, widow of Georg Adalbert Burckhard, Doctor of Laws and consultant to the Imperial City of Nuremberg.\n(Co-)Defendant / intervenor: Georg Siegmund von Rosenberg zu Rosenberg and Haltenbergstetten and Joachim Christoph von Seckendorf zu Ullstadt, Burggraf zu Rothenberg, as guardians of the son of Gotfried von Seckendorf zu Obern- und Unternzenn, Hans Christoph von Seckendorf.\nPlaintiff’s procurator(s): Lic. (Peter Paul) Steurnagel (1623).\nDefendant’s procurator(s): Dr. Sigismund Haffner (1611).\nSubject of dispute (contemporary): mandatum de solvendo s. c.\nSubject of dispute (modern): claim for repayment of a loan.\nIn 1617 the defendant guardians lent Georg Adalbert Burckhard 1,000 florins to settle a bill of exchange drawn in France by Hans Christoph von Seckendorf: 555 florins in Reichstaler at 1 (florin, 225 florins in ducats at 2 (florins, and 220 florins in Reichsgulden at 20 Batzen, at 6 percent interest; they also guaranteed the loan. The plaintiff’s widow seeks payment of the principal in good coin, together with interest in arrears since her husband’s death just over two years earlier. The defendant guardians initially invoke their inability to pay because of the war, but then settle their debts in early August 1623.\nInstances: 1. Imperial Chamber Court, 1623.\n\nContents/insertions: Register, start of proceedings: 1623."
     }
   ],
+  "facts": [
+    {
+      "person": "Georg Siegmund von Rosenberg",
+      "personTitle": [
+        "zu Haltenbergstetten"
+      ],
+      "type": "generic",
+      "content": "served as a guardian and guarantor for a 1,000-gulden loan made to Georg Adalbert Burckhard in 1617, and the guardians settled their debts in early August 1623 (records cover 1617–1623)."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Georg Siegmund von Rosenberg",

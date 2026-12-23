@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1618-06-24",
   "label": "Uissigheim",
   "research": "Brigitta von Seckendorff née Rosenberg zu Jochsberg and sons Philipp Ludwig and Georg Albrecht are the borrowers. 1599-04-30.json identifies Brigitta as widow of Hans Georg von Seckendorff zu Sugenheim and mother of those same sons, with Albrecht Christoph von Rosenberg zu Waldmannshofen among their guardians. The shared mother and sons establish the identity and support Uissigheim.",
@@ -14,6 +13,28 @@
       "english": "Brigitta von Seckendorf zu Jochspurg, née von Rosenberg, and her son Philipp Ludwig von Seckendorf zu Sugenheim acknowledge, for themselves and for Georg Albrecht, her son and his brother, that they have borrowed 400 Rhenish florins at six percent interest from Rosina Stieber, née von Eltershoven, in order to pay the brothers' debts to the merchant Georg Ayrman of Nürnberg. Interest is due on St. John the Baptist's Day [24 June]; repayment may be made upon six months' notice. Seals and signatures: 1. A 1, 2. A 2."
     }
   ],
+  "facts": [
+    {
+      "person": "Brigitta von Rosenberg",
+      "personTitle": [
+        "zu Jochspurg"
+      ],
+      "type": "generic",
+      "content": "borrowed 400 florins with her son Philipp Ludwig von Seckendorff and her son or brother Georg Albrecht to pay debts owed by her sons to merchant Georg Ayrman."
+    },
+    {
+      "person": "Brigitta von Rosenberg",
+      "personTitle": [
+        "zu Jochspurg"
+      ],
+      "type": "parent",
+      "of": "Philipp Ludwig von Seckendorf",
+      "ofTitle": [
+        "zu Sugenheim"
+      ]
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Brigitta von Rosenberg",
@@ -24,12 +45,6 @@
     },
     {
       "place": "nuremberg"
-    },
-    {
-      "person": "Philipp Ludwig von Seckendorf",
-      "personTitle": [
-        "zu Sugenheim"
-      ]
     },
     {
       "person": "Rosina Stieber"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1556-08-28",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Speyer, 28 August 1556. The Imperial Chamber Court orders Count Ludwig Casimir of Hohenlohe, at the request of Zaisolph von Rosenberg and under penalty of ten marks of refined gold, to release the Rosenberg servants whom he had knocked down during a partridge hunt between the Eichholz, the Heiligenholz, and the village of Adolzhausen and taken to Weikersheim, and summons the count or his authorized counsel before the Imperial Chamber Court. Date range: 28 August 1556. Extent: original; paper."
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "asked the Imperial Chamber Court to order Count Ludwig Casimir of Hohenlohe to release Rosenberg servants whom he had seized during a partridge hunt and taken to Weikersheim."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Ludwig Casimir von Hohenlohe",
@@ -22,9 +29,6 @@
     },
     {
       "place": "speyer"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

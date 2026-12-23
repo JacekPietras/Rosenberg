@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1578",
   "label": [
     "to review",
@@ -16,6 +15,14 @@
       "english": "Hunting matters of the Lords von Rosenberg, especially hunting disputes with neighboring parties.\n\nTerm: 1578, 1593, 1611\n\nExtent: 1 file."
     }
   ],
+  "facts": [
+    {
+      "subject": "the Lords von Rosenberg",
+      "type": "generic",
+      "content": "had hunting matters, especially hunting disputes with neighboring parties."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

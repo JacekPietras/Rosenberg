@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1526-01-16",
   "label": "Uissigheim",
   "entries": [
@@ -28,6 +27,7 @@
       "content": "sealed Kaspar Wüschauff’s Urfehde."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "heilbronn"

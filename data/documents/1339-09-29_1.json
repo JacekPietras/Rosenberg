@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1339-09-29",
   "place": "Aschaffenburg",
   "label": "Uissigheim",
@@ -45,76 +44,10 @@
         "Vogt zu Dürn"
       ],
       "type": "generic",
-      "content": "was designated as an arbitrator for Archbishop Heinrich of Mainz, or to be replaced by the local Amtmann, in the six-year alliance with the Bishop zu Würzburg and the Burggraf zu Nürnberg."
-    },
-    {
-      "person": "Heinrich",
-      "personTitle": [
-        "Erzbischof zu Mainz"
-      ],
-      "type": "generic",
-      "content": "allied himself for six years with Bishop Otto of Würzburg and Burgrave Johann of Nuremberg in a mutual defensive alliance, and sealed the letter."
-    },
-    {
-      "person": "Otto",
-      "personTitle": [
-        "Bischof zu Würzburg"
-      ],
-      "type": "generic",
-      "content": "allied himself for six years with Archbishop Heinrich of Mainz and Burgrave Johann of Nuremberg in a mutual defensive alliance."
-    },
-    {
-      "person": "Hans",
-      "personTitle": [
-        "Burggraf zu Nürnberg"
-      ],
-      "type": "generic",
-      "content": "allied himself for six years with Archbishop Heinrich of Mainz and Bishop Otto of Würzburg in a mutual defensive alliance."
-    },
-    {
-      "person": "vogt_zu_Durn",
-      "personTitle": [
-        "Ritter",
-        "Vogt zu Dürn"
-      ],
-      "type": "generic",
-      "content": "was chosen as counselor for the archbishop of Mainz to settle disputes under the alliance."
-    },
-    {
-      "person": "Konrad Jemerer",
-      "personTitle": [
-        "Amtmann zu Hohenburg",
-        "Ritter"
-      ],
-      "type": "generic",
-      "content": "was chosen as counselor for the bishop of Würzburg to settle disputes under the alliance."
-    },
-    {
-      "person": "Burghard von Seckendorf",
-      "personTitle": [
-        "Amtmann zu Onolzbach"
-      ],
-      "type": "generic",
-      "content": "was chosen as counselor for the burgrave of Nuremberg to settle disputes under the alliance."
-    },
-    {
-      "person": "Rudolf",
-      "personTitle": [
-        "Graf von Wertheim"
-      ],
-      "type": "generic",
-      "content": "was chosen as common arbiter of the alliance, with seat at Wertheim."
-    },
-    {
-      "person": "vogt_zu_Durn",
-      "personTitle": [
-        "Ritter",
-        "Vogt zu Dürn"
-      ],
-      "type": "generic",
-      "content": "was appointed by the archbishop of Mainz to help settle disputes among the parties to his alliance with the bishop of Würzburg and the burgrave of Nürnberg."
+      "content": "was designated as an arbitrator for Archbishop Heinrich of Mainz in the six-year alliance with the Bishop of Würzburg and Burgrave Johann of Nuremberg, or to be replaced by the local Amtmann."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aschaffenburg"
@@ -141,6 +74,12 @@
       "person": "Friedrich",
       "personTitle": [
         "Marggraf zu Meißen"
+      ]
+    },
+    {
+      "person": "Hans",
+      "personTitle": [
+        "Burggraf zu Nürnberg"
       ]
     },
     {

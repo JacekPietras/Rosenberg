@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1573-1661",
   "label": "Uissigheim",
   "entries": [
@@ -13,15 +12,20 @@
       "english": "Testamentary, inheritance, marriage, and dowry matters of the Seckendorff family and related families (Hans Ludwig von S-A’s inheritance claim against Thüngen, 1586; Agatha von Thüngen, née von S-A, with inventory, 1586–1598; Hans Georg von S-A and Brigitta von Rosenberg, with a list of wedding expenses, 1589–1590; other families: Wilhermsdorf, Roschitz, Giech, Blickhart, Rosenberg, Neustetter called Stürmer, Adelsheim, Liebenstein, Lichtenstein, Rosenberg, Thüngen, Seinsheim, Abenberg, Groß called Pfersfelder, Hutten, Nothaft zu Wernberg, Wirsberg, Laufenholz, Gemmingen, Enheim, Neuhausen, Eltershofen, Wehr)."
     }
   ],
+  "facts": [
+    {
+      "person": "Hans Georg von S-A",
+      "type": "spouse",
+      "of": "Brigitta von Rosenberg"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "adelsheim"
     },
     {
       "person": "Agatha von Thüngen"
-    },
-    {
-      "person": "Brigitta von Rosenberg"
     },
     {
       "place": "ehenheim"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1523-06-01",
   "label": "Uissigheim",
   "entries": [
@@ -24,6 +23,7 @@
       "content": "was the person through whom the bishop communicated his willingness to assist innocent persons connected with the bishopric who faced violence."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Konrad von Thüngen",

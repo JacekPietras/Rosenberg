@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1414-08-30",
   "label": "Uissigheim",
   "transcribed": true,
@@ -11,13 +10,19 @@
       "english": "The city court of Nuremberg clarifies a deed of sale concerning four burgravial mills. 30 August 1414.\n\nI, Hans von Rosenberg, Ritter and Schultheiß, and we, the assessors of the city of Nuremberg, publicly declare that Ulrich Haller der Ältere appeared before us in court and produced, as required by law, the honorable Erhard Schürstab, Andreas Volkmeir and Gerhard Zollner. They stated on oath that they had been called as witnesses to the purchase by Ulrich Haller and Peter Volkmeir together from the brothers Johann and Friedrich, Burggrafen zu Nürnberg, of the following four mills and their appurtenances:\n\n- The mill at Nuremberg by the meat stalls, yielding annually 65 Sumer of clean grain and four gulden for two pigs.\n- The mill at Wöhrd, yielding annually 18 Sumer of clean grain and four pounds of Heller.\n- The paper mill near Nuremberg, formerly Georg Stromer’s hereditary property, yielding annually 22 Sumer of clean grain and six pounds of Heller.\n- The mill in the village of Schniegling, yielding annually 14 Sumer of clean grain and eight pounds of Heller.\n\nThe Heller rents were all in the old currency. Each burgrave separately made and sealed a deed of sale. The deed issued by Burggraf Johann for himself and his heirs named Ulrich Haller and Peter Volkmeir and both their heirs; the deed issued by Burggraf Friedrich for himself and his heirs named only Ulrich Haller and his heirs, although Peter Volkmeir had joined him in the purchase.\n\nPeter Volkmeir therefore acknowledged for himself and his heirs that, under the two deeds for the purchase of the four mills and their appurtenances, two thirds belonged to Ulrich Haller and his heirs and only one third to Peter and his heirs. Ulrich held and was to retain the deeds in trust for the benefit of both parties. Both deeds were to benefit Ulrich and his heirs as hereditary owners of their two thirds, even though the deed from Burggraf Johann referred only to a half share. Peter and his heirs were to allow Ulrich and his heirs to enjoy their two thirds fully and without hindrance.\n\nIn witness, this letter was issued to him by judgment of the court and sealed with the hanging seal of the court of Nuremberg. Given on the Thursday before St Giles’s day in 1414."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Hans von Rosenberg",
+      "person": "schultheiss_zu_nurnberg",
       "personTitle": [
-        "Ritter"
-      ]
-    },
+        "Ritter",
+        "Schultheiß zu Nürnberg"
+      ],
+      "type": "generic",
+      "content": "As Schultheiß, with the Nürnberg aldermen, issued a court correction concerning a sale of four burgravial mills in Nürnberg."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "nuremberg"
     }

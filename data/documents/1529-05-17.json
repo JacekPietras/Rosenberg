@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1529-05-17",
   "label": "Uissigheim",
   "entries": [
@@ -20,6 +19,7 @@
       "content": "interceded on behalf of Lutz Kuttroff in his request to Rothenburg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rothenburg"

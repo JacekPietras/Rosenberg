@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1413-02-18/1461-03-07",
   "label": "Uissigheim",
   "entries": [
@@ -13,6 +12,7 @@
       "english": "Abbot Georius of the monastery of St. Egidien in Nüremberg, of the Order of St. Benedict in the Bamberg diocese, authenticates a verbatim insertion of the Nürnberg city court charter of 1413 February 18 (Hans von Rosenberg, Schultheiß zu Nuremberg); the person who requested this is not named."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "nuremberg"

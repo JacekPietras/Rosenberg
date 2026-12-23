@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1278-09-11",
   "label": "Uissigheim",
   "transcribed": true,
@@ -17,5 +16,6 @@
       "type": "death",
       "diedOn": "1278-09-11"
     }
-  ]
+  ],
+  "need_fact_review": false
 }

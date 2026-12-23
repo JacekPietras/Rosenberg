@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1509-03-09",
   "label": "Uissigheim",
   "entries": [
@@ -18,12 +17,15 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Philipp von Rosenberg",
       "personTitle": [
         "Bischof zu Speyer"
-      ]
+      ],
+      "type": "generic",
+      "content": "was asked, or his vicar was asked, to confirm a new benefice at the parish church of Magstadt"
     }
-  ]
+  ],
+  "need_fact_review": false
 }

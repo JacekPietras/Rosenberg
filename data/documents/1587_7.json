@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1587-1589",
   "label": "Uissigheim",
   "entries": [
@@ -13,10 +12,23 @@
       "english": "Co-plaintiff/applicant/intervenor: Hans Jakob Hund von und zu Wenkheim (defendant in the first instance and plaintiff in the second). Co-defendant/intervenor: Johann Philipp von Gebsattel, canon of Würzburg (his father Philipp von Gebsattel zu Homburg am Main, chief village mayor of Würzburg, was plaintiff in the first instance and defendant in the second).\n\nPlaintiff's procurator: Dr. Erhard Kalt (1588). Defendant's procurator: Dr. Heinrich Stemler (1586).\n\nSubject of dispute (contemporary): appeal. Modern subject: debt claim.\n\nIn the first two instances, Philipp von Gebsattel brought a debt claim against Hans Jakob Hund von Wenkheim in early 1569 before the Imperial Land Court of the Duchy of Franconia: Hund's father Georg Hund von Wenkheim had acquired the residence at Acholshausen (called Ackelshausen in the case file) from Christoph von Gebsattel called Rack and had undertaken in 1531 to pay the remaining purchase price of 1,000 gold florins within three years. The still unpaid claim had passed to Philipp through Sigmund von Gebsattel called Rack. Hund argued that the evidence showing how the written obligation had come into the opposing party's possession was insufficient and that the claim itself was time-barred. Philipp von Gebsattel maintained that claims under sworn contracts did not become time-barred and that, in any event, the limitation period had been interrupted because he had at times lacked a guardian during his minority. In September 1573 the Land Court ordered him to pay. He appealed to the Episcopal Court and Chancery Court in Würzburg. There, after witness testimony had been taken, proceedings stopped upon Philipp von Gebsattel's death in late 1575 and were resumed only in early 1585 by his son. In early 1587 the appeal was dismissed after Hund was declared in default.\n\nHund then appealed to the Imperial Chamber Court: irrespective of limitation, the fixed payment deadline in the underlying obligation, his father's financial circumstances, and the lack of proof that the interest due had actually been paid made it likely that the debt had already been settled.\n\nCourts: (1) Imperial Land Court of the Duchy of Franconia at Würzburg, 1569; (2) Episcopal Court and Chancery Court at Würzburg, 1573; (3) Imperial Chamber Court, 1587–1605 (1587–1589).\n\nThe earlier file (Q 7/10) contains the 1531 debt obligation by Georg Hund von Wenkheim to Christoph von Gebsattel called Rack for 1,000 gold florins as the unpaid balance of the purchase price of the Gebsattel residence at Acholshausen (fol. 26v ff.); the 1547 agreement concerning the estate of Sigmund von Gebsattel called Rack among Christoph von Uissigheim, Hans Georg and Christoph von Zedtwitz, sons of Walburg von Uissigheim, Stephan von Adelsheim for his children by Barbara von Gebsattel called Rack, Konrad Rüd von Kollenberg on behalf of Anna von Uissigheim, Amalie von Uissigheim, widow of Georg von Rosenberg, as heirs in ownership, and Hans Christoph von Berlichingen as guardian of Philipp von Gebsattel (fol. 32v ff.); and testimony before court commissions in 1575 (fols. 86r ff., 136v ff.), together with the expenses list of Gebsattel's representative Wolf Röttel, citizen and notary of Würzburg (fols. 119r f.).\n\nRegister: proceedings began in 1587. Previous courts: Imperial Land Court of the Duchy of Franconia, under the Prince-Bishop of Würzburg; Episcopal Court and Chancery Court at Würzburg."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Amalie von Uissigheim"
+      "person": "Georg von Rosenberg",
+      "personDeceased": true,
+      "type": "spouse",
+      "of": "Amalie von Uissigheim",
+      "date": "1547"
     },
+    {
+      "person": "Amalie von Uissigheim",
+      "type": "generic",
+      "content": "was named among the ownership heirs to the estate of Sigmund von Gebsattel called Rack.",
+      "date": "1547"
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Anna von Uissigheim"
     },
@@ -25,9 +37,6 @@
     },
     {
       "person": "Georg Hund von Wenkheim"
-    },
-    {
-      "person": "Georg von Rosenberg"
     },
     {
       "person": "Hans Christoph von Berlichingen"

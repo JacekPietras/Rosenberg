@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1432-01-22",
   "label": [
     "to review",
@@ -24,9 +23,12 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Ulrich von Rosenberg"
+      "person": "Ulrich von Rosenberg",
+      "type": "generic",
+      "content": "issued a quittance for 150 gulden for goods he lost in Bohemia and 50 gulden in service pay."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1611",
   "label": "Uissigheim",
   "entries": [
@@ -13,10 +12,15 @@
       "english": "Original contracts book. Page 329: agreement between Philipp and Georg Sigmund and Neithard Konrad, all von Wolffskeel, assisted by Jakob Christoph von Wolffskeel, Emilia Brigitta von Wolffskeel, widow, née von Heßberg, J. Demanstein, Wolf von Crailsheim, Dietrich Landschad von Steinach, Albrecht Christoph von Rosenberg, J. von Lochinger, and Hans Heinrich Geyer von Giebelstadt, concerning various disputes, 1611."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
-    },
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "served as an assistant in an agreement among members of the von Wolfskeel family concerning several disputes."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Brigitta von Wolffskeel"
     },

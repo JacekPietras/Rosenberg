@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1437-07-26",
   "place": "Eger",
   "label": "Uissigheim",
@@ -18,6 +17,17 @@
       "english": "Settles the disputes between Bischof Anton and the city of Bamberg as follows: the latter may erect fortifications only with the bishop’s consent. Assessors: Friedrich, Markgraf von Brandenburg; Peter von Augsburg, Bischof; Friedrich zu Regensburg, Bischof; Abt Johann zu Waldsassen; Albrecht von Brandenburg, Markgraf; Christoph und Ludwig, Pfalzgrafen bei Rhein und Herzöge in Baiern; Eberhard von Seinsheim, Meister des Deutschen Ordens; Leupolt, Landgraf zu Leuchtenberg; Heinrich, Burggraf zu Meissen and lord zu Plauen; Graf Heinrich und Graf Günther von Schwarzburg; Graf Wilhelm von Montfort and his son Heinrich; Heinrich zu Gera; Konrad von Rosenberg, Hofmeister des Pfalzgrafen; Wiprecht von Helmstatt, steward to the Archbishop of Mainz; Heinrich von Bunave, councillor to the Duke of Saxony; Arnold von Hirßberg; Heinrich Nothaft von Wernberg; Haubt Marschalk von Pappenheim; Meister Silvester, Dechant zu Passau; Johann Kautsch, vicar zu Augsburg; Erasmus Breisinger; Ulrich Nusdorffer; Oswald Toringer; Christoph Parsberger; Georg Clasner; Andreas Pelendorfer; Lucas Ingelsteter and Konrad Grevenreuter of Regensburg. By the mandate of the emperor: Hermann Heecht. — R."
     }
   ],
+  "facts": [
+    {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "Hofmeister des Pfalzgrafen"
+      ],
+      "type": "generic",
+      "content": "served as an assessor in King Sigmund’s decision resolving the dispute between the Bishop of Bamberg and the city of Bamberg over construction of fortifications."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht",
@@ -56,7 +66,10 @@
       ]
     },
     {
-      "person": "Konrad von Rosenberg"
+      "person": "König Siegmund",
+      "personTitle": [
+        "König"
+      ]
     },
     {
       "person": "Leopold",

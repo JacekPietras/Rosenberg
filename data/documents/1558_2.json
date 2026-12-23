@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1558-1723",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Relations with Hohenlohe-Weikersheim. Date range: 1556–1569, 1586, 1660–1671, 1709–1741. Contains: 1. treaties and draft treaties between Rosenberg or Hatzfeldt, on the one hand, and Hohenlohe-Weikersheim, on the other, to settle neighborly disputes (with rotulus), 1558–1569, 1568, 1660–1671, 1709–1723."
     }
   ],
+  "facts": [
+    {
+      "subject": "the lords von Rosenberg",
+      "type": "generic",
+      "content": "were party to contracts and draft agreements with Hohenlohe-Weikersheim to resolve neighboring disputes from 1558 to 1569 and later periods."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "hohenlohe"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1525-01-02",
   "label": [
     "to review",
@@ -16,12 +15,22 @@
       "english": "Archbishop Albrecht permits Hans von Rosenberg to provide his wife with a widow’s provision from estates and fief holdings in Ober- and Unterschüpf.\n\nArchbishop Albrecht, etc., has granted his ‘beloved and loyal’ Hans von Rosenberg, son of the late Michael von Rosenberg, permission, at his humble request and by this letter, to provide his wife Ritz, née von Adelsheim, with a lifelong widow’s provision of 1,400 gulden from estates and fief holdings in Oberschüpf and Unterschüpf, which he holds in fief from the archbishop and the See of Mainz, in accordance with the fief charter issued for this purpose. Ritz is to hold and enjoy the revenues from this provision for that sum according to the law and custom governing such provisions. This must not prejudice the fief, feudal obligations, or rights of the archbishop, his successors in office, or the See of Mainz.\n\nThe archbishop announces that he will attach his seal to this letter as confirmation.\n\nGiven Monday after the Circumcision of the Lord, 1525."
     }
   ],
+  "facts": [
+    {
+      "person": "Hans von Rosenberg",
+      "type": "spouse",
+      "of": "Ritz von Adelsheim"
+    },
+    {
+      "person": "Hans von Rosenberg",
+      "type": "generic",
+      "content": "received permission to provide his wife Ritz with a life dower worth 1,400 florins from his fief holdings at Ober- and Unterschüpf."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "adelsheim"
-    },
-    {
-      "person": "Hans von Rosenberg"
     },
     {
       "place": "mainz"

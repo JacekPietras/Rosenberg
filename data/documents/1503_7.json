@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1503",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Disputed livestock passage between Steinbach (including the farms of Meßbach and Gunkelhausen) and Hundheim.\n\nDate range: 1503.\n\nContents: Order from Graf Georg von Wertheim and Wolfgang von Hartheim to the parties to the dispute, with instructions on how to proceed (undated); letter from Wolfgang von Hartheim to Wolfgang von Uissigheim [?] concerning the disputed livestock passage (1503).\n\nExtent: 3 leaves."
     }
   ],
+  "facts": [
+    {
+      "person": "Wolfgang von Uissigheim",
+      "type": "generic",
+      "content": "was addressed a letter from Wolff von Hartheim concerning disputed cattle driving between Steinbach and Hundheim"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Georg von Wertheim",
@@ -19,9 +26,6 @@
     },
     {
       "person": "Wolfgang von Hartheim"
-    },
-    {
-      "person": "Wolfgang von Uissigheim"
     }
   ]
 }

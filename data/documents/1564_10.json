@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1564",
   "label": "Uissigheim",
   "entries": [
@@ -10,12 +9,17 @@
       "english": "Arson and feuds of the Hohenlohe schultheiß Asmus Dilling of Ebertsbronn, his sons Hans, Jakob, Asmus, and Martin, and their accomplices against Zaisolph von Rosenberg and his subjects.\n\nDuration: 1564–1575\n\nExtent: 1 volume, fols. 1–480"
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "was targeted, along with his subjects, in arson attacks and feuds by Asmus Dilling of Ebertsbronn, his sons, and their accomplices during 1564–1575."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "hohenlohe"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

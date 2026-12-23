@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1577",
   "label": "Uissigheim",
   "entries": [
@@ -18,9 +17,9 @@
   ],
   "facts": [
     {
-      "subject": "the von Rosenberg brothers and cousins",
-      "type": "generic",
-      "content": "received an inherited Mannlehen share of one quarter of Aub from Count Palatine Ludwig."
+      "person": "Zaisolph von Rosenberg",
+      "type": "death",
+      "diedBefore": "1578"
     },
     {
       "person": "Zaisolph von Rosenberg",
@@ -60,6 +59,11 @@
       "of": "Georg Siegmund von Rosenberg"
     },
     {
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "sibling",
+      "of": "Georg Siegmund von Rosenberg"
+    },
+    {
       "person": "Konrad von Rosenberg",
       "personTitle": [
         "der Jüngere"
@@ -79,8 +83,31 @@
         "der Ältere"
       ],
       "term": "Vetter"
+    },
+    {
+      "person": "Philipp Jakob von Rosenberg",
+      "type": "sibling",
+      "of": "Konrad von Rosenberg",
+      "ofTitle": [
+        "der Ältere"
+      ]
+    },
+    {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "der Jüngere"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "aub"
+      ],
+      "estateType": "acquired",
+      "propertyType": "settlement",
+      "tenure": "fief",
+      "description": "Received one quarter of Aub as an hereditary male fief on behalf of his brothers Albrecht Christoph and Georg Siegmund and his cousins Philipp Jakob and Konrad the Elder."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aub"

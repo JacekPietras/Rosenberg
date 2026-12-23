@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1611",
   "label": "Uissigheim",
   "entries": [
@@ -10,10 +9,15 @@
       "english": "Acquisition of the Salzer farm in Bödigheim and (rejection of) marriage to Casimir von Stetten.\n\nDates: 1611–1616\n\nContains mainly correspondence with Hans Philipp von Crailsheim and Albrecht Christoph von Rosenberg concerning the Salzer estates."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
-    },
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "corresponded with Hans Philipp von Crailsheim concerning the Salzer farm properties at Bödigheim (records cover 1611–1616)."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "boedigheim-kreuzkirche"
     },

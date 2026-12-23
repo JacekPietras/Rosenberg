@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1478-05-03",
   "label": "Uissigheim",
   "entries": [
@@ -22,6 +21,7 @@
       "content": "was named as a Spengler ordered by Elector Philipp of the Palatinate to join or make an agreement with the Spengler brotherhood in the Palatinate."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Kunz von Alzey"

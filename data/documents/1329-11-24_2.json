@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1329-11-24",
   "label": "Uissigheim",
   "entries": [
@@ -44,6 +43,7 @@
       "content": "promised to notify Kraft von Hohenlohe eight days in advance if his lord of Mainz wished to end the Burgfrieden at Nagelsberg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Kraft von Hohenlohe"

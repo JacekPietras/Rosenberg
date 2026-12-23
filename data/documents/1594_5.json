@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1594",
   "label": "Uissigheim",
   "research": "The archive describes a 1594 complaint by Georg Siegmund von Rosenberg and the Teutonic Order concerning Hohenlohe subjects and common rights at Reckertsfelden. 1586-08-08.json identifies Georg Siegmund as holder of Haltenbergstetten, and 1560_19.json documents a prior Rosenberg–Teutonic Order dispute at Reckertsfelden. The distinctive person and related rights support the Uissigheim Rosenberg house.",
@@ -11,10 +10,15 @@
       "english": "Complaint by the Teutonic Order and by Georg Siegmund von Rosenberg against the Hohenlohe subjects at Reckertsfelden concerning the common right.\n\nTerm: 1594\n\nExtent: items 2–3 (item 1 missing)."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Georg Siegmund von Rosenberg"
-    },
+      "person": "Georg Siegmund von Rosenberg",
+      "type": "generic",
+      "content": "joined the Teutonic Order in a complaint against Hohenlohe subjects at Reckertsfelden concerning a common right."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "hohenlohe"
     }

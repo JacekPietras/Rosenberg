@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1504-11-18",
   "label": "Uissigheim",
   "entries": [
@@ -13,15 +12,27 @@
       "english": "Feudal pledge of allegiance (Lehenrevers) from Hieronymus von Rosenberg to Margrave Friedrich of Brandenburg regarding Waldmannshofen Castle. - Seal: Hieronymus von Rosenberg."
     }
   ],
+  "facts": [
+    {
+      "person": "Hieronymus von Rosenberg",
+      "type": "estate",
+      "estateType": "acquired",
+      "propertyType": "estate",
+      "tenure": "fief",
+      "description": "Issued a feudal acknowledgment to Margrave Friedrich of Brandenburg for Waldmannshofen Castle.",
+      "placeIds": [
+        "waldmannshofen",
+        "waldmannshofen-castle"
+      ]
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Friedrich",
       "personTitle": [
         "Marggraf zu Brandenburg"
       ]
-    },
-    {
-      "person": "Hieronymus von Rosenberg"
     },
     {
       "place": "waldmannshofen"

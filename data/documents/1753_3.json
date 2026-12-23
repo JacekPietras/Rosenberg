@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1753-1754",
   "label": [
     "to review",
@@ -19,10 +18,21 @@
       "english": "(Co-)plaintiff / petitioner / intervenor: Johann Philipp, Count von Ingelheim, Imperial and Electoral Mainz Privy Councillor and Lord Marshal (plaintiff and counter-defendant in the first instance; plaintiff in the second instance).\n(Co-)defendant / intervenor: the mayors, courts, and communities of Lengfurt and Marktheidenfeld (defendants and counter-plaintiffs in the first instance; defendants in the second instance).\nPlaintiff's procurators: Lic. Johann Wilhelm Weylach and (substitute) Lic. Johann Franz Wolf (1753).\nDefendants' procurators: Lic. Ferdinand W(ilhelm) A(nton) Helfrich and (substitute) Dr. Henrich Wilhelm Clarwasser (1753).\nContemporary description of dispute: appeal.\nModern description of dispute: debt claim under a rent-charge deed.\nProceedings in the first and second instances: In 1748 the plaintiff Count accepted the defendant communities' offer to redeem the principal of 1,900 gold guilders underlying an annual rent of 95 gold guilders, which one of them had paid for two and a half centuries. When the defendants neither repaid the principal nor paid the rent, the plaintiff turned to the Prince-Bishopric of Würzburg's Oberamt at Homburg am Main. The communities raised counterclaims and insisted that the plaintiff provide security. On the Count's appeal, the prince-bishop's government ordered him either to identify immovable property under the jurisdiction of the Hochstift in place of security, or to provide other security for the counterclaim and reimbursement of costs.\nThe Count appealed to the Imperial Chamber Court: his substantial landholdings in the Hochstift, known throughout the region, exempted him from providing security; because the rent had been in long possession, the communities should be compelled to continue paying it. In the interest of promptly hearing the merits, the defendants waived a hearing on security and demanded that the other side repay 12,920 florins in rents wrongly received since 1612 by the families Echter von Mespelbrunn and Ingelheim. Count Johann III of Wertheim had borrowed the principal in 1495; the defendant communities, which had received no benefit from it, had paid the rent at the lord's instruction as assignees of the Count's revenues there, such as the *Bede* and tax, but were not the actual debtors. When the two villages reverted to the Hochstift of Würzburg as feudal lord in 1612, the communities' payment obligation ended; nevertheless, out of ignorance, they continued paying the rent from their own funds, although the Wertheim count's allodial heirs were in fact liable for it. Only during negotiations for redemption did the defendants learn the wording of the rent deed and thus the nature of the rent. The plaintiff Count could not claim acquisition by prescription, since his ancestors had received the payments knowing better. The Count replied that the two villages had only been enfeoffed to the Hochstift in 1556 by Count Ludwig von Stolberg, which should not prejudice the holders of the rent deed; moreover, the defendant communities had made themselves principal debtors through the rent deed.\nInstances: 1. (Prince-Bishopric of Würzburg Oberamt at Homburg am Main); 2. (Prince-Bishopric government at Würzburg); 3. Imperial Chamber Court, 1753–1754.\nRent-charge deed issued by Count Johann III of Wertheim for the spouses Alexius von Freyberg, Amtmann zu Karlburg, and Barbara von Rosenberg, and—after their deaths—for the spouses Peter Echter von Mespelbrunn and Margaretha von Thüngen, granting a perpetual rent of 95 gold guilders on principal of 1,900 gold guilders, 1495 (Q 10).\nRuling of the Würzburg government in the case of the plaintiff Count against the Jew Abraham Rost, listing various properties of the plaintiff in the Hochstift, 1753 (Q 15).\n\nNotes on contents: Process-start register: 1753.\nPrior instances: Homburg am Main (Marktheidenfeld district; now municipality of Triefenstein, Main-Spessart district), prince-bishopric office/Oberamt; Würzburg (independent city), prince-bishopric secular government."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Barbara von Rosenberg"
+      "person": "Barbara von Rosenberg",
+      "type": "spouse",
+      "of": "Alexius von Freyberg"
     },
+    {
+      "person": "Barbara von Rosenberg",
+      "type": "generic",
+      "content": "was named with her husband Alexius von Freyberg as recipient of a perpetual annual rent of 95 gold florins secured by 1,900 gold florins.",
+      "date": "1495"
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Hans Philipp von Ingelheim",
       "personTitle": [

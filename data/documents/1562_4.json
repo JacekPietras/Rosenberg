@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1562",
   "label": "Uissigheim",
   "entries": [
@@ -17,6 +16,7 @@
       "content": "held fiefs at Sachsenflur, as recorded in a fief acknowledgment dated 1562."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Eberhard Rüd von Kollenberg"

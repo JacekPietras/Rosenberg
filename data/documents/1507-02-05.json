@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1507-02-05",
   "label": "Uissigheim",
   "entries": [
@@ -18,13 +17,18 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Philipp von Rosenberg",
       "personTitle": [
-        "Bischof"
-      ]
-    },
+        "Bischof von Speyer"
+      ],
+      "type": "generic",
+      "content": "As bishop, authorized Heinrich Kratz von Scharpfenstein, his general vicar, to issue an indulgence for the church at Gernsbach."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "speyer"
     }

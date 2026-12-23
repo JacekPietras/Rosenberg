@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1528-02-23",
   "label": [
     "to review",
@@ -16,6 +15,17 @@
       "english": "Gilg Ott’s oath of reconciliation.\n\nGilg Ott swears an oath of reconciliation after being accused of having been an enemy and violator of the public peace of the Swabian League and of having advised and supported those who damaged the League in violation of the public peace. Now, following his apology, he has been readmitted to the League’s favor. By this letter he undertakes to make no reprisals, show no hostility, take no revenge, and undertake or cause no action against the League’s estates or their allies.\n\nGilg Ott pledges on oath to keep all this inviolably. He asks Bernhard von Thüngen vom Sodenberg, Amtmann zu Rothenfels, and Kunz von Rosenberg, Amtmann zu Rosenberg und Röttingen, to attach their seals to this letter.\n\nGiven Sunday after the Chair of St Peter, 1528."
     }
   ],
+  "facts": [
+    {
+      "person": "Kunz von Rosenberg",
+      "personTitle": [
+        "Amtmann zu Rosenberg und Röttingen"
+      ],
+      "type": "generic",
+      "content": "was asked by Gilg Ott to attach his seal to Ott’s oath of reconciliation."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bernhard von Thüngen"

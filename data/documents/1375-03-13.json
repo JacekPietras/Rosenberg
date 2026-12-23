@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1375-03-13",
   "label": "Uissigheim",
   "entries": [
@@ -37,6 +36,14 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Hans von Rosenberg",
+      "type": "generic",
+      "content": "sealed with Konrad von Uissigheim der Ältere and others Hans and Ludwig Münch’s sale of rents from Bronnbach Abbey properties for 200 gulden."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Berthold von Dürn"
@@ -54,9 +61,6 @@
       "person": "Hans Mönch of Hainstadt"
     },
     {
-      "person": "Hans von Rosenberg"
-    },
-    {
       "person": "Konrad von Buchen"
     },
     {
@@ -64,6 +68,9 @@
       "personTitle": [
         "der Alte"
       ]
+    },
+    {
+      "person": "Ludwig Mönch"
     },
     {
       "person": "Ludwig Mönch of Hainstadt"

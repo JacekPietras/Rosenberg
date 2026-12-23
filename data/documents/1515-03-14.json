@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1515-03-14",
   "label": "Uissigheim",
   "entries": [
@@ -18,14 +17,19 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Albrecht von Rosenberg",
       "personTitle": [
         "Ritter",
         "zu Boxberg"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "Settled with Georg Waibel and Burkhard Seidel a dispute over dues owed to the lords of Rosenberg."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "rosenberg-town"
     }

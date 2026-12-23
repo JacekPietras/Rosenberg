@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1494-04-11",
   "label": "Uissigheim",
   "entries": [
@@ -30,17 +29,22 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Siegmund von Uissigheim",
+      "personTitle": [
+        "zu Zimmern"
+      ],
+      "type": "generic",
+      "content": "Sealed Heinrich Wernlin’s sale to Count Gottfried of Hohenlohe of gardens and meadows at Weikersheim."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Gotfried von Hohenlohe",
       "personTitle": [
         "Graf von Hohenlohe"
-      ]
-    },
-    {
-      "person": "Siegmund von Uissigheim",
-      "personTitle": [
-        "zu Zimmern"
       ]
     }
   ]

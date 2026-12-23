@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1507",
   "label": "Uissigheim",
   "entries": [
@@ -31,6 +30,7 @@
       "content": "had previously held the farms and smallholdings at Oberried near Uttenhoven listed in Leonhard von Rosenberg’s fief counterletter."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Lionhart von Rosenberg",

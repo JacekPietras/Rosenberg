@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1597",
   "label": "Uissigheim",
   "research": "The Wertheim archive identifies a dispute over newly cleared land between the Truchsessen von Baldersheim and the Rosenbergs and correspondence concerning Dainbach and Schweigern tithe rights. The Uissigheim Rosenbergs’ documented Schüpf/Schweigern holdings (data/books/ai_2026.json) and these specific disputed estate revenues support the identification, although the file encompasses additional Truchsess and Löwenstein matters. 1597_8.json has the same 1597–1603 Noval dispute.",
@@ -11,6 +10,14 @@
       "english": "Files concerning: (1) the dispute over newly cleared land between the Truchsessen von Baldersheim and the von Rosenberg family; (2) the fief certificate claimed by von Kriechingen concerning a Truchsess fief; (3) the lordly house at Dainbach; (4) the Truchsess tithe there and correspondence with the von Rosenberg family concerning Würzburg’s claims; and (5) negotiations by Löwenstein-Wertheim with the Elector Palatine for assistance against Würzburg over the grain and wine tithes at Dainbach and rents at Schweigern. Dates: 1597, 1600 and 1603; file term 1597–1603."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "was involved in a dispute with the Truchsessen von Baldersheim over newly cleared land and corresponded about Würzburg’s claims concerning rights at Dainbach."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "baldersheim"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1413-09-20",
   "label": "Uissigheim",
   "entries": [
@@ -13,15 +12,21 @@
       "english": "Court charter of Hans von Rosenberg, Schultheiß zu Nuremberg, and the lay judges of the city of Nuremberg, according to which Sebolt Pfinczing, administrator of the St. Clara monastery, acknowledges that the said monastery granted Heinzen Stencz the farmstead zum Perg and its appurtenances as an inheritable fief, except for four dayworks of meadow called “die Egerten,” situated at the Pyburt. Court witnesses: Conrad Pfinczing, Wilhelm Ebner, Erhart Ruczen. Sealer: the court of Nürnberg."
     }
   ],
-  "mention": [
-    {
-      "place": "nuremberg"
-    },
+  "facts": [
     {
       "person": "schultheiss_zu_nurnberg",
       "personTitle": [
+        "Ritter",
         "Schultheiß zu Nürnberg"
-      ]
+      ],
+      "type": "generic",
+      "content": "Issued with the Nürnberg aldermen a court record confirming the hereditary fief grant of a farm and associated property to the St. Klara monastery."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "nuremberg"
     }
   ]
 }

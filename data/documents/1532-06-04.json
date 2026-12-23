@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1532-06-04",
   "label": "Uissigheim",
   "entries": [
@@ -51,10 +50,14 @@
     {
       "person": "Lorenz von Rosenberg",
       "type": "generic",
-      "content": "stated in a writing that his people (armen) at Bremen had received a split judgment."
+      "content": "reported that his subjects at Brehmen had received a split judgment."
     }
   ],
+  "need_fact_review": false,
   "mention": [
+    {
+      "place": "brehmen"
+    },
     {
       "place": "wurzburg"
     }

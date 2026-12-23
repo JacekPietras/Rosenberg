@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1358-05-19",
   "place": "ehrenfels",
   "label": "Uissigheim",
@@ -21,7 +20,7 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "served as surety for Archbishop Gerlach's debt to Count Boppo von Eberstein."
+      "content": "served as surety for Archbishop Gerlach’s debt to Count Boppo von Eberstein."
     },
     {
       "person": "Eberhard von Rosenberg",
@@ -29,19 +28,7 @@
         "Edelknecht"
       ],
       "type": "generic",
-      "content": "served as surety for Archbishop Gerlach's debt to Count Boppo von Eberstein."
-    },
-    {
-      "person": "Eberhard Rüd",
-      "personTitle": [
-        "Ritter"
-      ],
-      "type": "sibling",
-      "of": "Konrad Rüd",
-      "ofTitle": [
-        "Burggraf zu Wildenberg",
-        "Ritter"
-      ]
+      "content": "served as surety for Archbishop Gerlach’s debt to Count Boppo von Eberstein."
     },
     {
       "person": "Engelhard von Rosenberg",
@@ -60,6 +47,7 @@
       "content": "sealed the surety agreement."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "adelsheim"
@@ -74,7 +62,16 @@
       ]
     },
     {
+      "person": "Eberhard Rüd"
+    },
+    {
       "person": "Eberhard Rüd von Bödigheim"
+    },
+    {
+      "person": "Konrad Rüd",
+      "personTitle": [
+        "Burggraf zu Wildenberg"
+      ]
     },
     {
       "person": "Konrad von Hartheim"
@@ -84,6 +81,9 @@
     },
     {
       "person": "Steyn von Riedern"
+    },
+    {
+      "place": "widdern"
     },
     {
       "person": "Wiprecht von Dürn"

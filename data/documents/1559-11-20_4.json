@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1559-11-20",
   "label": "Uissigheim",
   "entries": [
@@ -12,29 +11,18 @@
   ],
   "facts": [
     {
-      "person": "Albrecht Karius von Rosenberg",
+      "subject": "the Lords von Rosenberg",
       "type": "generic",
-      "content": "was party to an agreement concerning sheep driving at Hohenstadt, Rosenberg, and Hirschlanden."
-    },
-    {
-      "person": "Philipp Karius von Rosenberg",
-      "type": "generic",
-      "content": "was party to an agreement concerning sheep driving at Hohenstadt, Rosenberg, and Hirschlanden."
-    },
-    {
-      "person": "Jakob Karius von Rosenberg",
-      "type": "generic",
-      "content": "was party to an agreement concerning sheep driving at Hohenstadt, Rosenberg, and Hirschlanden."
-    },
-    {
-      "person": "Hans Karius von Rosenberg",
-      "type": "generic",
-      "content": "was party to an agreement concerning sheep driving at Hohenstadt, Rosenberg, and Hirschlanden."
+      "content": "made an agreement concerning sheep drives at Hohenstadt, Rosenberg and Hirschlanden."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Rosenberg"
+    },
+    {
+      "person": "Hans Karius von Rosenberg"
     },
     {
       "place": "hirschlanden"

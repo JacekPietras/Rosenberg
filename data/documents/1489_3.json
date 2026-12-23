@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1489",
   "label": [
     "to review",
@@ -16,6 +15,14 @@
       "english": "First division of property between Jörg and Albrecht von Rosenberg.\n\nDate range: 1489.\n\nExtent: five documents."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "was involved in the first division of goods between Georg and Albrecht von Rosenberg in 1489."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Rosenberg"

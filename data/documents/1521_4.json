@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1521",
   "label": "Uissigheim",
   "entries": [
@@ -13,6 +12,14 @@
       "english": "Copybook compiled by the notaries Georg Schleenrieth and Gabriel Gallenmeyer.\n\nContents: p. 100: Agreement by Friedrich von Rosenberg, Fritz von Zobel, Adam von Thüngen, Georg Fuchs zu Schweinshaupten, Landart von Königsberg (for Christoph von Rosenberg), Adam Schenk von Schenkenstein, Hans Zolner, and Hans von Seckendorf (for Wiprecht von Wolffskeel) concerning the marriage portion of Veronika von Rosenberg née von Wolffskeel, 1521."
     }
   ],
+  "facts": [
+    {
+      "person": "Veronika von Rosenberg",
+      "type": "generic",
+      "content": "née von Wolffskeel, was party to a marriage contract concerning her dowry."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Adam Schenk"
@@ -37,6 +44,9 @@
     },
     {
       "person": "Wiprecht von Wolffskeel"
+    },
+    {
+      "place": "wolffskeel"
     }
   ]
 }

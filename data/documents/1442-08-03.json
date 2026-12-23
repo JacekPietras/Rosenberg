@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1442-08-03",
   "place": "Frankfurt",
   "label": [
@@ -17,6 +16,17 @@
       "english": "King Frederick records that his councillor Philipp von Sierck, provost of Würzburg Cathedral, reported that Margrave Albrecht of Brandenburg had held hearings over the dispute between Nicolaus von Seckendorf, called von Rennhofen, and Philipp concerning the Würzburg provostry, and over the injuries Nikolaus caused Philipp through his hostility and unlawful conduct. The parties were directed to submit the dispute to the current governors of the see of Würzburg. They decided that it should be tried before Archbishop Dietrich of Mainz, their superior bishop and metropolitan, or his delegate. Dietrich took the case, appointed judges, and finally ruled that Philipp rightfully held the provostry, that Nikolaus had wrongfully obstructed him, and that Nikolaus must henceforth leave him in its peaceful possession, renouncing all claims. Philipp later complained to Frederick at Frankfurt that Nikolaus had disobeyed the judgments and continued to harm him and his people, and requested confirmation and enforcement. Frederick sent Bishops Peter of Augsburg and Johann of Gurk, his councillors, and the doctors of canon law Masters Helwig, chancellor of Archbishop Dietrich of Mainz, and Johann von Spul, councillor of the Archbishop of Cologne, to hear the parties and report. On their report that matters were as described, and because the king must protect the rights of all ecclesiastical and secular members of the Empire, especially those who serve him faithfully, Frederick confirms all these acts, decisions, and judgments for Philipp. He orders the named princes, nobles, clergy, knights including Konrad von Rosenberg and Eberhard von Schaumberg, and all other imperial subjects and communities of the Würzburg see and provostry to observe the decisions and protect Philipp in his provostry, people, properties, revenues, and dues, under threat of severe royal and imperial displeasure. If Nikolaus disobeys, he is fined 50 marks of gold; Margrave Albrecht, the governors, and specifically Count Wilhelm of Henneberg are ordered jointly and severally, at Philipp's request, to collect the fine from Nikolaus."
     }
   ],
+  "facts": [
+    {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "generic",
+      "content": "was named among the knights commanded by King Friedrich to observe the judgments in the Würzburg provostry dispute and protect Philipp von Sierck’s rights."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht",
@@ -35,9 +45,6 @@
       "personTitle": [
         "König"
       ]
-    },
-    {
-      "person": "Konrad von Rosenberg"
     },
     {
       "person": "Nicolaus von Seckendorf"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1611-1612",
   "label": "Uissigheim",
   "entries": [
@@ -10,18 +9,39 @@
       "english": "Co-guardianship of Albrecht Christoph von Rosenberg over the sons Ludwig, Philipp, and Albert of the late Albrecht von Liebenstein.\n\nDate range: 1600–1630\n\nContains: 4. Folios 407–423, Anna Margaretha von Liebenstein, wife of Pleikart von Helmstadt, renounces claims to the inheritance of her father, mother, and brothers, reserving her claims to the estates of her uncles Georg Sigmund and Albrecht Christoph von Rosenberg, 1611–1612;"
     }
   ],
+  "facts": [
+    {
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "served as co-guardian of the sons of the late Albrecht von Liebenstein."
+    },
+    {
+      "person": "Pleikard von Helmstatt",
+      "type": "spouse",
+      "of": "Anna Margaretha von Liebenstein"
+    },
+    {
+      "person": "Georg Siegmund von Rosenberg",
+      "type": "kin",
+      "of": "Anna Margaretha von Liebenstein",
+      "term": "Onkel"
+    },
+    {
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "kin",
+      "of": "Anna Margaretha von Liebenstein",
+      "term": "Onkel"
+    },
+    {
+      "person": "Anna Margaretha von Liebenstein",
+      "type": "generic",
+      "content": "renounced claims to the estates of her parents and brothers while reserving claims to the estates of her uncles Georg Siegmund and Albrecht Christoph von Rosenberg."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
-    },
-    {
       "person": "Albrecht von Liebenstein"
-    },
-    {
-      "person": "Anna Margaretha von Liebenstein"
-    },
-    {
-      "person": "Georg Siegmund von Rosenberg"
     },
     {
       "place": "helmstatt"

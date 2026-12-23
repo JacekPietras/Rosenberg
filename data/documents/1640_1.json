@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1640",
   "label": "Uissigheim",
   "entries": [
@@ -23,11 +22,18 @@
       "diedBefore": "1641"
     },
     {
-      "subject": "the von Rosenberg heirs and the Hatzfeldt family",
-      "type": "generic",
-      "content": "transferred the half share of the great and small tithes at Aub to Hatzfeldt, after Albrecht Christoph’s death."
+      "subject": "the Rosenberg allodial heirs",
+      "type": "estate",
+      "placeIds": [
+        "aub"
+      ],
+      "estateType": "sold",
+      "propertyType": "tithe",
+      "tenure": "fief",
+      "description": "They sold half of the great and small tithes of Aub to the von Hatzfeld family after Albrecht Christoph von Rosenberg’s death."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht",

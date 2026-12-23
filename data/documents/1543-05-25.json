@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1543-05-25",
   "label": "Uissigheim",
   "entries": [
@@ -18,6 +17,14 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Hans von Rosenberg",
+      "type": "generic",
+      "content": "was involved in a dispute with Bronnbach Abbey over the care and administration of the Marian chapel at Kupprichhausen, decided by Archbishop Albrecht of Mainz."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bronnbach"
@@ -27,9 +34,6 @@
       "personTitle": [
         "Erzbischof von Mainz"
       ]
-    },
-    {
-      "person": "Hans von Rosenberg"
     },
     {
       "place": "kupprichhausen"

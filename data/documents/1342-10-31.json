@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1342-10-31",
   "label": "Uissigheim",
   "entries": [
@@ -20,6 +19,7 @@
       "content": "witnessed the pledge of the house at Mühlberg by the archbishop of Mainz to the lords of Salza."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans von Bellersheim",

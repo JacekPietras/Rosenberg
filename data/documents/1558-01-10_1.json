@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1558-01-10",
   "label": "Uissigheim",
   "entries": [
@@ -34,10 +33,15 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Philipp Jakob von Rosenberg"
-    },
+      "person": "Philipp Jakob von Rosenberg",
+      "type": "generic",
+      "content": "acknowledged the male fief described in record no. 2 from Count Ludwig of Stolberg-Königstein, holder of the County of Wertheim."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "wertheim"
     }

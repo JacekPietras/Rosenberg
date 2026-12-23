@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1538-03-18",
   "label": "Uissigheim",
   "entries": [
@@ -14,10 +13,10 @@
     {
       "person": "Zaisolph von Rosenberg",
       "personTitle": [
-        "zu Haltenbergstetten"
+        "zu Niederstetten"
       ],
       "type": "generic",
-      "content": "received half of a quarter of specified tithes and other fiefs from Bishop Konrad of Würzburg after the deaths of the brothers Konrad and Philipp von Rosenberg, including tithes at Goßmanndorf, Hofheim, Niederhohenried, Oberhohenried, Junkersdorf, Jesserndorf, Neuses, Gochsheim, Gobetzhausen, Poppenhausen, Eurheim and Wachenfeld."
+      "content": "received half of a quarter of the specified fiefs from Bishop Konrad of Würzburg after the deaths of the brothers Konrad and Philipp von Rosenberg, including shares of tithes at Goßmanndorf, Hofheim, Nieder- and Oberhohenried, Junkersdorf, Jesserndorf, Neuses, Gochsheim, Gobetzhausen, Poppenhausen, Eurheim, and Wachenfeld."
     },
     {
       "person": "Konrad von Rosenberg",
@@ -27,6 +26,7 @@
       "ofDeceased": true
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bernhard von Thüngen"

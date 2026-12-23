@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1577",
   "label": "Uissigheim",
   "entries": [
@@ -23,7 +22,13 @@
         "zu Waldmannshofen"
       ],
       "type": "generic",
-      "content": "was permitted to let his wife, daughters and granddaughter use one third of the tithe at Adelhofen."
+      "content": "was permitted to let his wife, daughters and granddaughters use one third of the tithe at Adelhofen, which he held as a knightly fief from Castell."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "adelhofen"
     }
   ]
 }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1571-08-03",
   "label": "Uissigheim",
   "research": "The German archival abstract dates the imperial mandate to Johannes von Hoya to 3 August 1571 and names Elector August of Saxony and Bishop Friedrich von Wirsberg as opponents of the imprisoned imperial knight Albrecht von Rosenberg in the Grumbach affair. Neumaier identifies the prisoner as the Franconian lord of Schüpf and names the Saxon elector and Würzburg bishop as his opponents (https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/13009/file/BLB_Neumaier_Bauland.pdf#page=26). The review of his biography traces the Boxberg connection, the arrest in 1566 and his continuing imprisonment until 1572 (https://sehepunkte.de/2012/06/druckfassung/20864.html). The case, custody and named opponents identify the same man. The English entry combines all three mandates.",
@@ -11,10 +10,18 @@
       "english": "It also includes Emperor’s mandates to Fürstbischof Johannes concerning the dispute between Kurfürst August von Sachsen and Friedrich, Bischof zu Würzburg, on one side, and the imprisoned Reichsritter Albrecht von Rosenberg, on the other, over Albrecht’s involvement in the Grumbach affair (3 August, 13 September, and 8 October 1571)."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
-    },
+      "person": "Albrecht von Rosenberg",
+      "personTitle": [
+        "Reichsritter"
+      ],
+      "type": "generic",
+      "content": "was imprisoned in a dispute with Elector August of Saxony and Bishop Friedrich of Würzburg over his involvement in the Grumbach affair."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Bischof Friedrich",
       "personTitle": [

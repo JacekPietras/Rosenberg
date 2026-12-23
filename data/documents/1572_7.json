@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1572",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,17 @@
       "english": "Disputes between Zaisolph von Rosenberg zu Haltenbergstetten and Count Ludwig Casimir of Hohenlohe-Neuenstein over the tithes at Münster and Wieset, the districts of both places, the tithes at Wolkesfelden and other revenues, and the resulting litigation before the Imperial Chamber Court (also involving the bishopric of Würzburg). Term: 1572–1590."
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "personTitle": [
+        "zu Haltenbergstetten"
+      ],
+      "type": "generic",
+      "content": "was in disputes with Count Ludwig Casimir of Hohenlohe-Neuenstein over tithes, local boundaries and other revenues at Münster, Wieset and Wolkesfelden, and litigated before the Imperial Chamber Court."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Ludwig Casimir von Hohenlohe",
@@ -19,12 +29,6 @@
     },
     {
       "place": "wurzburg"
-    },
-    {
-      "person": "Zaisolph von Rosenberg",
-      "personTitle": [
-        "zu Haltenbergstetten"
-      ]
     }
   ]
 }

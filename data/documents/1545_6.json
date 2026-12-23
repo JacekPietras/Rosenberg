@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1545",
   "label": "Uissigheim",
   "entries": [
@@ -18,14 +17,15 @@
   ],
   "facts": [
     {
-      "person": "Zaisolph",
+      "person": "Zaisolph zu Rosenberg",
       "personTitle": [
         "zu Rosenberg"
       ],
       "type": "generic",
-      "content": "received his half of the fiefs at Baldersheim as Mannlehen from Bishop Melchior of Würzburg."
+      "content": "received his half of the Baldersheim fiefs as Mannlehen from Bishop Melchior of Würzburg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "baldersheim"
@@ -38,9 +38,6 @@
     },
     {
       "place": "wurzburg"
-    },
-    {
-      "person": "Zaisolph zu Rosenberg"
     }
   ]
 }

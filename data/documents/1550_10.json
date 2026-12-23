@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1550-1554",
   "label": [
     "to review",
@@ -19,12 +18,17 @@
       "english": "(Co-)plaintiff / applicant / intervenor: Jew Isaak of Aub\n(Co-)defendant / intervenor: mayor and council of the imperial city of Windsheim\nPlaintiff’s procurator(s): Dr. Johann Deschler (1550)\nDefendant’s procurator(s): Dr. Michael von Kaden (1550)\nSubject of dispute (contemporary): mandatum poenale\nSubject of dispute (modern): dispute over an attachment;\nThe mayor and council attached just over one hundredweight of wool that Isaak had brought to Windsheim for weighing. Efforts by the Jewish plaintiff and Lorenz von Rosenberg to have the attachment lifted were unsuccessful. Isaak obtained an order rescinding the attachment and, when it was not immediately obeyed, requested that the opposing party be punished for contempt of the mandate. The defendant party raised declinatory exceptions in favor of its privileged judges. Isaak replied that this violated the privilege granted by Karl V, Kaiser to the Jews of the Empire, which established the Imperial Chamber Court’s jurisdiction. On the merits, the mayor and council accused the Jew of customs fraud: he had sent the wool to Windsheim through a shepherd as the shepherd’s alleged property to evade the usual Jewish customs duty; the weighmaster learned of this, unsuccessfully demanded payment from Isaak, and finally obtained the attachment. They offered to return the wool if he reached an agreement with the weighmaster and henceforth refrained from trading at Windsheim.\nOn 21 June 1557 the defendant imperial city was acquitted of the claim, but Isaak was reserved the right to bring his claims in the proper forum.\nInstances: 1. Imperial Chamber Court 1550–1557 (1550–1554)\nPrivileges de non evocando of Adolf, König (1295), confirmed by Albrecht I, König (1302), and of Karl IV, Kaiser for the imperial city of Windsheim (1367) (items 11, 12); privilege of Karl V, Kaiser for the imperial city of Windsheim concerning appointment of its imperial chief judge, together with the mayors and councils of Nuremberg, Rothenburg ob der Tauber, and Dinkelsbühl as privileged judges (1545) (item 13); pleading of exceptions (1548) and judgment (1550) in the case of Michael Bernbeck and associates against the mayor and council of Windsheim (see order no. 4056) (items 14, 15); printed privilege of Karl V, Kaiser for Josel of Rosheim as Befehlshaber of the common Jewish community in the Holy Roman Empire of the German Nation (1548) (item 17); original letter from the defendant party to Isaak (1550) (item 18).\n\nContents/inserted notes: register, beginning of proceedings: 1550\nPrevious instances:\nBad Windsheim (Uffenheim district; now Neustadt an der Aisch–Bad Windsheim district), imperial city. Judge (of the imperial city of Windsheim)"
     }
   ],
+  "facts": [
+    {
+      "person": "Lorenz von Rosenberg",
+      "type": "generic",
+      "content": "unsuccessfully sought to have the arrest of wool belonging to Isaac of Aub lifted."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aub"
-    },
-    {
-      "person": "Lorenz von Rosenberg"
     },
     {
       "place": "nuremberg"

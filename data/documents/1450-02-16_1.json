@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1450-02-16",
   "label": "Uissigheim",
   "entries": [
@@ -61,6 +60,7 @@
       "content": "agreed with Ulrich von Rosenberg to hold the sheep farm jointly."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Thomas von Rosenberg"

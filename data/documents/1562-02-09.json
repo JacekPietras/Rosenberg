@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1562-02-09",
   "label": "Uissigheim",
   "entries": [
@@ -25,9 +24,10 @@
     {
       "person": "Albrecht von Rosenberg",
       "type": "generic",
-      "content": "made an agreement with Elector Friedrich II of the Palatinate to settle disputes over implementation of the 24 July 1561 agreement transferring Boxberg."
+      "content": "made an agreement with Elector Friedrich II of the Palatinate to settle disputes arising from implementation of the 24 July 1561 agreement for the cession of Boxberg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"

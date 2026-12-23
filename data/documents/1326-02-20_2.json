@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1326-02-20",
   "label": "Uissigheim",
   "research": "The archival abstract calls the surety Hermann von Ussenheim; the English rendering identifies him as von Uissigheim, but the original form could also denote another place. Neither his identity nor a connection to the Rosenberg–Uissigheim kin is established by this abstract. Classification remains unresolved.",
@@ -22,12 +21,20 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Herman von Uissigheim",
+      "type": "generic",
+      "content": "served as a surety for the sale of an annual rent from the farm at Ufsteten by the brothers von Hohenlohe to Craft von Gattenhofen."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Gotfried von Hohenlohe"
     },
     {
-      "person": "Herman von Uissigheim"
+      "place": "hohenlohe"
     },
     {
       "person": "Konrad von Hohenlohe"

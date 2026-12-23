@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1424-04-25",
   "label": "Uissigheim",
   "entries": [
@@ -10,12 +9,31 @@
       "english": "Surety given by Kunz von Rosenberg zu Reichelsburg der Ältere, Kunz von Rosenberg zu Bartenstein der Jüngere, Konz von Ochsenfurt, Rüdiger Sützel, Hans von Dottenheim, Dietrich Geyer, and Hartrach Truchseß for the payment, now due by 22 February 1425, 25 April 1424."
     }
   ],
+  "facts": [
+    {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "der Ältere",
+        "zu Reichelsburg"
+      ],
+      "type": "generic",
+      "content": "stood surety jointly with Konrad von Rosenberg der Jüngere zu Bartenstein for payment by 22 February 1425 of the remaining purchase price for Herrenzimmern Castle."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Dietrich Geyer"
     },
     {
       "person": "Hans von Dottenheim"
+    },
+    {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "der Jüngere",
+        "zu Bartenstein"
+      ]
     },
     {
       "person": "Kunz von Rosenberg",

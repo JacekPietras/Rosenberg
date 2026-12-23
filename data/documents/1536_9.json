@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1536-1545",
   "label": "Uissigheim",
   "entries": [
@@ -13,10 +12,15 @@
       "english": "Proceedings between Albrecht von Rosenberg and the former estates of the Swabian League concerning several claims arising from the Rosenberg feud against the Swabian League."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
-    },
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "was involved in negotiations with former members of the Swabian League over claims arising from the Rosenberg feud."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "rosenberg-town"
     }

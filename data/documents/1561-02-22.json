@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1561-02-22",
   "label": "Uissigheim",
   "entries": [
@@ -14,9 +13,16 @@
     {
       "person": "Albrecht von Rosenberg",
       "type": "generic",
-      "content": "owed Friedrich von Rosenberg 1,050 Gulden, for which Wolf von Hardheim stood surety."
+      "content": "owed Hans Karius von Rosenberg 2,000 guilders, for which Wolfgang von Hartheim zu Hardheim stood surety.",
+      "date": "1559-02-22"
+    },
+    {
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "owed Friedrich von Rosenberg, Amtmann in Wertheim, 1,050 guilders, for which Wolfgang von Hartheim zu Hardheim stood surety."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Friedrich von Rosenberg",

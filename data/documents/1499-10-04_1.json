@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1499-10-04",
   "label": "Uissigheim",
   "entries": [
@@ -15,28 +14,14 @@
       ]
     }
   ],
-  "facts": [
+  "need_fact_review": false,
+  "mention": [
     {
-      "person": "schultheiss_zu_oggersheim",
+      "person": "Michael Rosenberg",
       "personTitle": [
         "Schultheiß zu Oggersheim"
-      ],
-      "type": "kin",
-      "of": "Hans Dentz",
-      "term": "Tochtermann"
+      ]
     },
-    {
-      "person": "Hans Dentz",
-      "type": "generic",
-      "content": "stood surety with Philipp Sturmfeder von Oppenweiler to Philipp, Kurfürst von der Pfalz, for the annual rent owed by Michael Rosenberger, Schultheiß zu Oggersheim, on the Oggersheim inn."
-    },
-    {
-      "person": "Philipp Sturmfeder von Oppenweiler",
-      "type": "generic",
-      "content": "stood surety with Hans Dentz to Philipp, Kurfürst von der Pfalz, for the annual rent owed by Michael Rosenberger, Schultheiß zu Oggersheim, on the Oggersheim inn."
-    }
-  ],
-  "mention": [
     {
       "place": "oggersheim"
     },

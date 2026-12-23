@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1381-01-19",
   "label": "Uissigheim",
   "entries": [
@@ -23,6 +22,7 @@
       ]
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"

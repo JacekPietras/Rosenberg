@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1576-06-26",
   "label": "Uissigheim",
   "entries": [
@@ -13,18 +12,26 @@
       "english": "Sigmund Truchseß von Baldersheim zu Aub grants Ursula, née Geyer, widow of his deceased brother Hans Truchseß von Baldersheim, the widow’s property promised in the marriage contract. – S = A; first subscribing witness: Konrad von Rosenberg zu Waldmannshofen; second subscribing witness: Georg Siegmund von Adelsheim zu Wachbach\n\nSealing/authentication: 3 wafer seals"
     }
   ],
-  "mention": [
-    {
-      "person": "Georg Siegmund von Adelsheim"
-    },
-    {
-      "person": "Hans Truchsess von Baldersheim"
-    },
+  "facts": [
     {
       "person": "Konrad von Rosenberg",
       "personTitle": [
         "zu Waldmannshofen"
+      ],
+      "type": "generic",
+      "content": "was listed as SBZ1 in Sigmund Truchsess von Baldersheim’s deed securing the widow’s provision of Ursula, widow of Hans Truchsess von Baldersheim."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "person": "Georg Siegmund von Adelsheim",
+      "personTitle": [
+        "zu Wachbach"
       ]
+    },
+    {
+      "person": "Hans Truchsess von Baldersheim"
     },
     {
       "person": "Siegmund Truchsess von Baldersheim",

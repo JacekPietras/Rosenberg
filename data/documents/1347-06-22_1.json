@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1347-06-22",
   "label": "Uissigheim",
   "entries": [
@@ -23,9 +22,10 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "with the other guardians of Mainz acknowledged the church’s debt to Bertold von Worbis and Johann von Wintzingerode for war costs and losses, assigning part to the houses of Gleichenstein and Gieboldehausen."
+      "content": "with the other guardians of Mainz acknowledged the church’s debt to Bertold von Worbis and Johann von Wintzingerode for war costs and losses and assigned parts of the debt to Gleichenstein and Gieboldehausen."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans von Bellersheim"

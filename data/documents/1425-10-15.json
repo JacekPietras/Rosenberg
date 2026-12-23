@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1425-10-15",
   "label": "Uissigheim",
   "entries": [
@@ -20,6 +19,7 @@
       "content": "issued Konrad von Weinsberg a receipt concerning the redeemed half share of Schloss Reigelsberg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Konrad von Rosenberg"

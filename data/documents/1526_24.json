@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1526",
   "label": "Uissigheim",
   "entries": [
@@ -20,6 +19,7 @@
       "content": "informed the Ansbach governors and councilors that certain witnesses did not want to be examined at Haltenbergstetten."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "niederstetten"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1459-05-22",
   "label": "Uissigheim",
   "entries": [
@@ -17,7 +16,7 @@
     {
       "person": "Ulrich von Rosenberg",
       "type": "generic",
-      "content": "served with Heinrich Zobel and Hans von Absberg as guardian of the children of the late Georg von Rosenberg in a dispute concerning the estate of the late Thomas von Rosenberg."
+      "content": "served with Heinrich Zobel and Hans von Absberg as guardian of the children of the late Georg von Rosenberg in a dispute concerning the estate of the late Thomas von Rosenberg"
     },
     {
       "person": "Georg von Rosenberg",
@@ -30,6 +29,7 @@
       "diedBefore": "1459-05-23"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht",

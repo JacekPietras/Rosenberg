@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1390-10-22",
   "label": [
     "to review",
@@ -16,13 +15,21 @@
       "english": "Fritze Huttener reports his castle fiefs at Starkenburg and Gamburg to Konrad, elected archbishop and administrator of the Mainz see.\n\nAlso, a letter of Fritze Huttener, stating that he holds six Malter of wheat at Bürstadt with two cheeses, etc., as a Starkenburg castle fief.\n\nFritze Huttener reports that he received from Konrad, elected archbishop and administrator of the Mainz see, the following holdings and castle fiefs as Mainz fiefs: six Malter of wheat income at Bürstadt (Birstad), redeemable for 60 pounds of heller and two cheeses, held as a Starkenburg castle fief. His Gamburg castle fief consists of five pounds of rent from the levy at Külsheim (Kulsscheim), the fields on the Rode that belonged to Kunz von Uissigheim (Usskem), son of the late Arnold von Uissigheim, and a tree garden on the Rode. He swore the fealty oath to the archbishop for these castle fiefs.\n\nFritze announces his seal.\n\n— Dated ... 1390, Saturday after the Eleven Thousand Virgins."
     }
   ],
+  "facts": [
+    {
+      "person": "Arnold von Uissigheim",
+      "personDeceased": true,
+      "type": "parent",
+      "of": "Kunz von Uissigheim"
+    },
+    {
+      "person": "Kunz von Uissigheim",
+      "type": "generic",
+      "content": "owned the oats and a fruit garden at Rode that were included in Fritze Huttener’s Gamburg castle fief."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
-    {
-      "person": "Arnold von Uissigheim"
-    },
-    {
-      "person": "Kunz von Uissigheim"
-    },
     {
       "place": "mainz"
     }

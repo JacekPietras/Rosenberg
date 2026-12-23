@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1535-02-02",
   "label": "Uissigheim",
   "entries": [
@@ -13,6 +12,14 @@
       "english": "Fritz Marschalckh zu Wyttennberg makes his will, which Hans Ruple, Stadtschreiber zu Burgkunstat, writes down, and directs that the children of his first marriage to Ursula von Pappenheim and those of his current marriage to Ursula von Rosenberg divide the inheritance into equal halves. The daughters from his first marriage, Clara, Margareta, Ursula and Helena, are to receive their mother’s jewellery and personal belongings, as well as the 2,500 Rhenish gulden pledged in 1528 for marriage portion, counter-dowry and morning gift against the Bamberg fiefs; their brothers, however, must provide for them so that they need not draw on this income of 125 Rhenish gulden. In the event of a division, each daughter is to receive 600 gulden and, from the remainder, a little gold chain and a necklace. The sons may redeem the principal in Nuremberg upon three months’ notice. The daughters are to live with their stepmother, but after her death with Ulrich von Pappenheim, caretaker of Riettenberg, or Rudolf von Pappenheim zu Treychlingen, their mother’s brothers. The stepbrothers must provide for their proper maintenance according to their station and their dowries. Executors: 1. Georg Marschalckh, Domherr zu Eystet; 2. Wolf Tietrichen, Domherr zu Bamberg und Augspurg; 3. Ulrich Marschalckh, Pfleger zu Riettenburg; 4. Rudolf Marschalckh zu Treychling; 5. Veit Marschalckh zu Greffenthal—all Reichserbmarschälle; 6. Martin von Uissigheim, Domherr zu Wurtzburg; 7. Christoph von Uissigheim zu Khall; 8. Wolfgang von Rosenberg, Komtur zu Rotenberg; 9. Georg von Rosenberg zu Schwegert; 10. Wolf Christoph von Redwitz zu Theyssenort, Amtmann zu Perneck. Witnesses: 1. Hans Ruple, town clerk of Burgkunstat; 2. Christoph Raumasattel, of the Bishopric of Bamberg; 3. Andreß Reyßweber, likewise; 4. Wolf Knoblich, likewise; 5. Hans Schnittel, likewise; 6. Johann Streun, of the Bishopric of Würzburg; 7. Hans Hoffman, of the Bishopric of Bamberg; 8. Christoph Baumann, likewise. Seals: 1. testator; 2. Pangratz von Auffseß zu Freyhennfelß, testator’s brother-in-law. Seals and signatures: 1. witness 2; 2. witness 3; 3. witness 4; 4. witness 5; 5. witness 6; 6. witness 7; 7. witness 8; 8. witness 9 (on Wednesday, feast of the Conception of Mary [15]35)."
     }
   ],
+  "facts": [
+    {
+      "person": "Friedrich Marschalck",
+      "type": "spouse",
+      "of": "Ursula von Rosenberg"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Christoph von Uissigheim"
@@ -40,9 +47,6 @@
     },
     {
       "person": "Ursula von Pappenheim"
-    },
-    {
-      "person": "Ursula von Rosenberg"
     },
     {
       "person": "Wolfgang von Rosenberg",

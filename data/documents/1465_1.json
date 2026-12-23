@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1465-1499",
   "label": "Uissigheim",
   "entries": [
@@ -20,6 +19,7 @@
       "content": "held Jakob Heimburg in custody; Heimburg was an adviser and servant of Count Otto of Henneberg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht",

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1540",
   "label": [
     "to review",
@@ -16,18 +15,23 @@
       "english": "Letter from the Teutonic Komtur Wolfgang von Rosenberg at Horneck to the dean and chapter of the Comburg collegiate church, asking whether a farm at Untergriesheim, formerly belonging to the collegiate church and later sold to Eberhard von Gemmingen, had paid a relief upon transfer. (Original on paper)\n\nDate: 1540\n\nExtent: 1 document."
     }
   ],
+  "facts": [
+    {
+      "person": "Wolfgang von Rosenberg",
+      "personTitle": [
+        "Komtur zu Horneck"
+      ],
+      "type": "generic",
+      "content": "wrote to the dean and chapter of Comburg asking whether a farm at Untergriesheim had paid a transfer fee when it was conveyed to Eberhard von Gemmingen."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "comburg-stiftskirche"
     },
     {
       "person": "Eberhard von Gemmingen"
-    },
-    {
-      "person": "Wolfgang von Rosenberg",
-      "personTitle": [
-        "Komtur"
-      ]
     }
   ]
 }

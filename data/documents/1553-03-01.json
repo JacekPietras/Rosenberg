@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1553-03-01",
   "label": "Uissigheim",
   "entries": [
@@ -21,13 +20,24 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Albrecht von Rosenberg",
       "personTitle": [
         "zu Boxberg"
-      ]
-    },
+      ],
+      "type": "estate",
+      "placeIds": [
+        "hohenstadt"
+      ],
+      "estateType": "acquired",
+      "propertyType": "settlement",
+      "tenure": "fief",
+      "description": "The village of Hohenstatt with all rights was granted to him as a male fief."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Bischof Melchior",
       "personTitle": [

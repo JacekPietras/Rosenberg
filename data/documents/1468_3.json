@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1468",
   "label": "Uissigheim",
   "research": "The archive abstract describes Ulrich Schweizer’s imprisonment and names Jörg von Rosenberg only as sealer, without office, seat, or relationship. Although other Jörg records occur nearby, this evidence does not establish his identity or distinguish the families; the linked charter images may contain further context.",
@@ -30,9 +29,12 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Georg von Rosenberg"
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "sealed a record concerning Ulrich Schweizer’s imprisonment"
     }
-  ]
+  ],
+  "need_fact_review": false
 }

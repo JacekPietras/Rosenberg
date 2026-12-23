@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1448-10-29",
   "label": "Uissigheim",
   "entries": [
@@ -19,15 +18,34 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "requested that the half-share of Eubigheim Castle, previously held in fief by a von Rosenberg, be granted to Bernhard von Ehenheim"
+    },
+    {
+      "subject": "the von Rosenberg family",
+      "type": "estate",
+      "placeIds": [
+        "eubigheim"
+      ],
+      "estateType": "sold",
+      "propertyType": "castle",
+      "tenure": "fief",
+      "description": "The half-share with appurtenances, previously held in fief by a von Rosenberg, was granted as a Wertheim male fief to Bernhard von Ehenheim at Georg von Rosenberg’s request."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
+    {
+      "person": "Bernhard von Ehenheim"
+    },
     {
       "place": "ehenheim"
     },
     {
       "place": "eubigheim"
-    },
-    {
-      "person": "Georg von Rosenberg"
     },
     {
       "person": "Georg zu Wertheim",

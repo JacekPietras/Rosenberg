@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1417-01-14",
   "label": "Uissigheim",
   "entries": [
@@ -39,6 +38,7 @@
       "content": "sealed the instrument concerning an annual rent secured on the issuers’ properties in Hopferstadt."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Konrad von Weinsberg"

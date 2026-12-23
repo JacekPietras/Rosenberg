@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1489-11-26",
   "label": "Uissigheim",
   "entries": [
@@ -15,25 +14,7 @@
   ],
   "facts": [
     {
-      "person": "Anselm von Eicholzheim",
-      "type": "kin",
-      "of": "Stephan von Adelsheim",
-      "term": "Vetter und Schwager"
-    },
-    {
-      "person": "Veit von Mosbach",
-      "type": "kin",
-      "of": "Stephan von Adelsheim",
-      "term": "Vetter und Schwager"
-    },
-    {
       "person": "Michael von Rosenberg",
-      "type": "kin",
-      "of": "Stephan von Adelsheim",
-      "term": "Vetter und Schwager"
-    },
-    {
-      "person": "Zaisolph von Adelsheim",
       "type": "kin",
       "of": "Stephan von Adelsheim",
       "term": "Vetter und Schwager"
@@ -41,12 +22,22 @@
     {
       "person": "Michael von Rosenberg",
       "type": "generic",
-      "content": "was notified by Stefan von Adelsheim that Stefan, Eberhard, and Tristan von Adelsheim would seek a legal resolution of their feud before the Bamberg regional court if safe conduct were granted."
+      "content": "was notified by Stefan von Adelsheim that Stefan, Eberhard and Tristan von Adelsheim would seek a legal resolution of their feud before the Bamberg regional court if safe conduct were granted."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "adelsheim"
+    },
+    {
+      "person": "Anselm von Eicholzheim"
+    },
+    {
+      "person": "Veit von Mosbach"
+    },
+    {
+      "person": "Zaisolph von Adelsheim"
     }
   ]
 }

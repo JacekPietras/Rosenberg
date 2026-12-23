@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1337-06-02",
   "label": "Uissigheim",
   "entries": [
@@ -22,5 +21,6 @@
       "type": "generic",
       "content": "received a pledge of income from imperial subjects at Rohenkeim, Bodenkeim, Aicheltzheim, Burchain, and other settlements as compensation for his service to Emperor Ludwig."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

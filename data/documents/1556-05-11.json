@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1556-05-11",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Treaty between Hohenlohe and Rosenberg (agreed by appointed negotiators): 1. ecclesiastical fiefs and benefices at Münster; 2. their revenues; 3. Hohenlohe hunting in the wood at Lindach and Rosenberg hunting in the Eichholz; 4. joint court at Münster; 5. services and compulsory labor at Münster; 6. provisions at Münster; 7. newly cleared land at Queckbronn; 8. boundary dispute between Haltenbergstetten and Sichertshausen; 9. common prison at Münster, criminal jurisdiction, forest ordinance and its fines, etc.; 10. confirmation of the treaty between Hohenlohe and Rosenberg of 1503 (see GL 5 U 429). Seals: Count Ludwig Casimir of Hohenlohe, Zaisolph von Rosenberg, Albrecht von Rosenberg, Rochus von Streitberg zu Greifenstein, Götz Lochinger zu Trautskirchen, and Ludwig von Morstein. Date range: 11 May 1556."
     }
   ],
+  "facts": [
+    {
+      "subject": "the lords von Rosenberg",
+      "type": "generic",
+      "content": "made a contract with Hohenlohe covering Münster church fiefs and revenues, hunting, shared jurisdiction, labor services, pasture and boundary matters, and the 1503 tax agreement."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Rosenberg"

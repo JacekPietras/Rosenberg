@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1340-09-05",
   "place": "Frankfurt",
   "label": "Uissigheim",
@@ -31,9 +30,10 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "was appointed surety for the archbishop of Mainz in the reconciliation with Johann von Dhaun."
+      "content": "was named among Archbishop Heinrich of Mainz’s sureties for the reconciliation with Johann von Dhaun."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aub"

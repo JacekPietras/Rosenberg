@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1613",
   "label": "Uissigheim",
   "research": "The Neuenstein archive names Georg Sigmund von Rosenberg zu Haltenbergstetten and his heirs in a 5,000-gulden claim against Hohenlohe-Neuenstein. 1586-08-08.json identifies his enfeoffment with Haltenbergstetten, a Franconian seat (data/books/ai_2026.json).",
@@ -11,13 +10,23 @@
       "english": "Debt claim by Georg Siegmund von Rosenberg zu Haltenbergstetten for 5,000 florins against the Neuenstein line; division of the claim among the Rosenberg heirs to the estate and repayment of the debt by Hohenlohe-Langenburg.\n\nDates: (1613) 1622–1624, 1661–1664.\n\nExtent: 1 file, items 1–53."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Georg Siegmund von Rosenberg",
       "personTitle": [
-        "zu Haltenbergstetten"
-      ]
+        "zu Niederstetten"
+      ],
+      "type": "generic",
+      "content": "held a 5,000-florin debt claim against the Neuenstein line."
     },
+    {
+      "subject": "the debt claim of Georg Siegmund von Rosenberg",
+      "type": "generic",
+      "content": "was divided among the Rosenberg allodial heirs and repaid by Hohenlohe-Langenburg (records cover 1622–1664)."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "hohenlohe"
     },

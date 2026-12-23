@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1570",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Disputes between Rosenberg or Hatzfeldt and Hohenlohe.\n\nTerm: 1535, 1665–1570, 1589–1652.\n\nContents: 6. miscellaneous disputes between Hohenlohe-Waldenburg and Rosenberg after the settlement concluded in 1569, (1569) 1570"
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "was involved in miscellaneous disputes with Hohenlohe-Waldenburg after a settlement made in 1569."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "hohenlohe"

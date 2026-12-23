@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1431",
   "label": "Uissigheim",
   "entries": [
@@ -225,10 +224,15 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Eberhard von Rosenberg"
-    },
+      "person": "Eberhard von Rosenberg",
+      "type": "generic",
+      "content": "was the subject of a memorandum concerning his claims in Count Michael I of Wertheim’s correspondence and administrative records."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Erzbischof Dietrich",
       "personTitle": [

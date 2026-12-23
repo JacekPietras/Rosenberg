@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1502-02-23",
   "label": "Uissigheim",
   "entries": [
@@ -18,6 +17,18 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Hans von Rosenberg",
+      "personTitle": [
+        "Schultheiß zu Hagenau",
+        "zu Uissigheim"
+      ],
+      "type": "generic",
+      "content": "served among the court judges and councillors deciding the dispute between Elisabeth von Ehrenberg and the community of Bargen"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "gelnhausen"
@@ -29,13 +40,6 @@
       "person": "Hans von Hirschhorn",
       "personTitle": [
         "Ritter"
-      ]
-    },
-    {
-      "person": "Hans von Rosenberg",
-      "personTitle": [
-        "Schultheiß zu Hagenau",
-        "zu Uissigheim"
       ]
     },
     {

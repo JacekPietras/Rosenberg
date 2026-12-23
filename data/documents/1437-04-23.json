@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1437-04-23",
   "label": "Uissigheim",
   "entries": [
@@ -30,15 +29,34 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "zu Bartenstein"
+      ],
+      "type": "kin",
+      "of": "Arnold von Rosenberg",
+      "term": "Vetter"
+    },
+    {
+      "person": "Arnold von Rosenberg",
+      "type": "spouse",
+      "of": "Christiana von Handschuhsheim"
+    },
+    {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "zu Bartenstein"
+      ],
+      "type": "generic",
+      "content": "withdrew the prohibition he had issued against Schöntal Abbey collecting the rent sold by his cousin Arnold and Arnold’s wife Christina, and waived all claims against the abbey concerning that rent."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
-      "person": "Arnold von Rosenberg"
-    },
-    {
       "place": "boxberg-town"
-    },
-    {
-      "person": "Christiana von Handschuhsheim"
     },
     {
       "person": "Kunz von Rosenberg",

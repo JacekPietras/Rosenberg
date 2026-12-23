@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1506-03-26",
   "label": "Uissigheim",
   "entries": [
@@ -43,15 +42,26 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Konrad von Rosenberg",
+      "personDeceased": true,
+      "type": "spouse",
+      "of": "Elichin von Rosenberg"
+    },
+    {
+      "person": "Elichin von Rosenberg",
+      "type": "generic",
+      "content": "Established a weekly Mass at the parish church in fulfillment of her late husband Konrad’s will, endowed with grain rents from her farm at Rosenberg."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Elichin von Riedern",
       "personTitle": [
         "von Rosenberg"
       ]
-    },
-    {
-      "person": "Konrad von Rosenberg"
     },
     {
       "place": "rosenberg-town"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1314-10-12",
   "label": "Uissigheim",
   "transcribed": true,
@@ -17,5 +16,6 @@
       "type": "death",
       "diedOn": "1314-10-12"
     }
-  ]
+  ],
+  "need_fact_review": false
 }

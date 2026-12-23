@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1623-10-16",
   "label": "Uissigheim",
   "entries": [
@@ -24,15 +23,30 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "signed as a witness to the marriage agreement of Philipp von Liebenstein and Sabine Veronika von Weiler."
+    },
+    {
+      "person": "Georg Siegmund von Rosenberg",
+      "type": "generic",
+      "content": "signed as a witness to the marriage agreement of Philipp von Liebenstein and Sabine Veronika von Weiler."
+    },
+    {
+      "person": "Margaretha von Rosenberg",
+      "type": "parent",
+      "of": "Philipp von Liebenstein",
+      "ofTitle": [
+        "zu Bönnigheim"
+      ]
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
-    },
-    {
       "person": "Albrecht von Liebenstein"
-    },
-    {
-      "person": "Georg Siegmund von Rosenberg"
     },
     {
       "person": "Hans Heinrich von Stockheim"
@@ -42,15 +56,6 @@
     },
     {
       "person": "Ludwig von Liebenstein"
-    },
-    {
-      "person": "Margaretha von Rosenberg"
-    },
-    {
-      "person": "Philipp von Liebenstein",
-      "personTitle": [
-        "zu Bönnigheim"
-      ]
     }
   ]
 }

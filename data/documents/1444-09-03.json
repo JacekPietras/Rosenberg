@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1444-09-03",
   "label": [
     "to review",
@@ -19,7 +18,21 @@
       "english": "Hans von Seckendorf-Prunn, Landrichter issues a judgment in the suit brought by Albrecht von Brandenburg, Markgraf, against Konrad von Rosenberg. The Margrave had bought the wine tithe and the village of Sultzfeld from Rosemberg. The deeds of sale were to be exchanged at Kitzingen, but von Rosemberg did not submit his deed and is now sentenced. The Margrave seizes his castle and village of Reynsprunn, among other possessions.\n\nPromoter: Hans Tapfheimer.\n\nSealing/authentication: one seal (LGS—back: Johannes Ulmer)."
     }
   ],
+  "facts": [
+    {
+      "person": "Konrad von Rosenberg",
+      "type": "generic",
+      "content": "Had sold the wine tithe and village of Sultzfeld to Margrave Albrecht of Brandenburg, but did not deliver the purchase charters at Kitzingen and was ordered by the land court to do so."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
+    {
+      "person": "Albrecht",
+      "personTitle": [
+        "Marggraf zu Brandenburg"
+      ]
+    },
     {
       "person": "Albrecht von Brandenburg",
       "personTitle": [
@@ -28,9 +41,6 @@
     },
     {
       "person": "Hans von Seckendorf"
-    },
-    {
-      "person": "Konrad von Rosenberg"
     },
     {
       "place": "rosenberg-town"

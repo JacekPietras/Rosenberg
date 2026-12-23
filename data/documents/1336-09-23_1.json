@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1336-09-23",
   "label": [
     "Uissigheim",
@@ -31,6 +30,7 @@
       ]
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aschaffenburg"

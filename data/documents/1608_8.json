@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1608-1615",
   "label": "Uissigheim",
   "entries": [
@@ -10,12 +9,20 @@
       "english": "Relations with the Rüdt family, 1573 and 1603–1615. The records concern: and marital disputes of Rufina von Berlichingen, née Rüdt von Bödigheim, wife of Georg Philipp von Berlichingen, and her claims against the guardianship of the children of her late brother Hans Rüdt von Bödigheim, including Albrecht Christoph von Rosenberg (1608–1615). One volume."
     }
   ],
+  "facts": [
+    {
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "was included in the guardianship facing Rufina von Berlichingen’s claims concerning her late brother Hans Rüdt’s children."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
+      "person": "Georg Philipp von Berlichingen"
     },
     {
-      "person": "Georg Philipp von Berlichingen"
+      "person": "Hans Rüd"
     },
     {
       "person": "Hans Rüd von Bödigheim"
@@ -25,6 +32,9 @@
       "personTitle": [
         "von Berlichingen"
       ]
+    },
+    {
+      "person": "Rufina von Berlichingen"
     }
   ]
 }

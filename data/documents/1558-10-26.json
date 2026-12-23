@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1558-10-26",
   "label": "Uissigheim",
   "entries": [
@@ -10,18 +9,23 @@
       "english": "Albrecht von Adelsheim, official at Krautheim, sells to Count Ludwig Casimir von Hohenlohe, for 20,000 florins, Schrozberg Castle, half the village of Schrozberg with 21 subjects, half the parish collation, and specified monetary and natural rents at Schrozberg, Kälberbach, Zell, and Heuchlingen; the hamlet of Kälberbach; and specified real property (meadows, fields, woods, and ponds). Sureties: Eberhard and Sebastian Rüdt; Albrecht von Rosenberg zu Boxberg; Hans von Stockheim; Daniel von Adelsheim; Moritz von Liebenstein; Dietrich von Erenberg; Georg Siegmund von Adelsheim; Georg Ludwig von Seinsheim; Veit Ulrich von Schaumberg; Philipp von Liebenstein; Philipp Soldan Voit von Rineck; and Dietrich von Thüngen. Seals: 1. the seller; 2–13. the sureties. Parchment, 14 seals (detached), six seals lying loose.\n\nTerm: 26 October 1558.\n\nExtent: original (booklet)."
     }
   ],
+  "facts": [
+    {
+      "person": "Albrecht von Rosenberg",
+      "personTitle": [
+        "zu Boxberg"
+      ],
+      "type": "generic",
+      "content": "stood surety for Albrecht von Adelsheim’s sale to Count Ludwig Casimir von Hohenlohe of Schrozberg Castle, half the village and specified properties and revenues."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "adelsheim"
     },
     {
       "person": "Albrecht von Adelsheim"
-    },
-    {
-      "person": "Albrecht von Rosenberg",
-      "personTitle": [
-        "zu Boxberg"
-      ]
     },
     {
       "person": "Dietrich von Thüngen"

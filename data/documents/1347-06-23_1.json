@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1347-06-23",
   "place": "Mainz",
   "label": "Uissigheim",
@@ -21,6 +20,7 @@
       "content": "with the other guardians of Mainz made an alliance with members of the Mainz cathedral chapter and other clergy."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aschaffenburg"

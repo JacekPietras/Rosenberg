@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1361-08-23",
   "label": "Uissigheim",
   "entries": [
@@ -21,7 +20,8 @@
         "Vizedom zu Amberg"
       ],
       "type": "generic",
-      "content": "co-sealed a settlement of a dispute concerning worship at Pogsrukk."
+      "content": "co-sealed the settlement of a dispute concerning worship at Pogsrukk."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1596-03-28",
   "label": "Uissigheim",
   "entries": [
@@ -28,6 +27,7 @@
       "content": "settled neighboring disputes with Archbishop Wolfgang of Mainz concerning hunting, coursing, trapping and other hunting rights."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Erzbischof Wolfgang",

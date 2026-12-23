@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1600-1631",
   "label": "Uissigheim",
   "entries": [
@@ -10,10 +9,15 @@
       "english": "Matters concerning the Würzburg fiefs of the lords of Rosenberg.\n\nDate range: 1485; 1496–1507; 1552–1574; 1600–1631.\n\nContents: (1) Folios 1–246: Suit brought by Bishop Julius of Würzburg before the knightly fief court of the Bishopric of Würzburg against Albrecht Christoph von Rosenberg to reclaim his Würzburg fiefs on account of his failure to perform the feudal summons and his expulsion of Catholic priests from the parish of Kupprichshausen; Rosenberg’s counter-suit before the Imperial Chamber Court, 1600–1631.\n\nExtent: one volume, folios 1–263."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
-    },
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "was sued by Bishop Julius of Würzburg to reclaim his Würzburg fiefs; he filed a counter-suit."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Bischof Julius",
       "personTitle": [

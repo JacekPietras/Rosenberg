@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1341-01-25",
   "label": "Uissigheim",
   "entries": [
@@ -20,6 +19,7 @@
       "content": "was to retain his rights at Mauer until lawfully deprived of them under the settlement between the archbishop of Mainz and the counts palatine."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Engelhard von Hirschhorn"

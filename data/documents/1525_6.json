@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1525",
   "label": "Uissigheim",
   "entries": [
@@ -23,6 +22,7 @@
       "content": "received correspondence from Rothenburg concerning arson damage at Oberstetten and Wildentierbach."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "oberstetten"

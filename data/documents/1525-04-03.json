@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1525-04-03",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "7) The Komtur of Mergentheim, Wolfgang von Bibra, and the chaplain of Neuhaus report to the Teutonic Grand Master at Horneck: Although their subjects had recently declared that they would not let the neighboring rebels turn them away from their lordship, now that the peasant host is already very near and at Niederstetten, the “common rabble” has also been infected. A petition was handed to them in which the subjects demand by letter and seal that they be treated according to the Gospel and their articles, which they say they have done. Zaisolph von Rosenberg and others have already issued similar written commitments. They now hope that the Teutonic Grand Master will approve their action. The peasants who are already moving toward the Tauber would pose a greater danger, and it would invite ridicule and harm if they were later compelled to comply with this demand only after the fact. The Teutonic Grand Master, Dietrich von Cleen, then issues written confirmation that he agrees with the assurance given to the people of Mergentheim. 3 April 1525."
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "had issued a written undertaking to his subjects during the Peasants’ War; the Teutonic Master was asked to approve the action."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "neuhaus"
@@ -19,9 +26,6 @@
     },
     {
       "person": "Wolfgang von Bibra"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

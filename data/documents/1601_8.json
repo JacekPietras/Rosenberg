@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1601",
   "label": "Uissigheim",
   "entries": [
@@ -13,6 +12,14 @@
       "english": "Würzburg chancery papers concerning the complaint by the Abbot zu Bronnbach over the expulsion of monastery subjects at Küpprichshausen by Albrecht Christoph and Georg Siegmund von Rosenberg."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg brothers Albrecht Christoph and Georg Siegmund",
+      "type": "generic",
+      "content": "were accused of expelling Bronnbach Abbey’s subjects from Kupprichshausen."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht Christoph von Rosenberg"
@@ -22,6 +29,9 @@
     },
     {
       "person": "Georg Siegmund von Rosenberg"
+    },
+    {
+      "place": "kupprichhausen"
     },
     {
       "place": "wurzburg"

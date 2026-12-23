@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1505-02-19",
   "label": "Uissigheim",
   "entries": [
@@ -36,6 +35,14 @@
       "english": "Wednesday after Reminiscere 1505.\nCount Palatine Philipp sells to Ritter Ludwig von Hutten Lauda Castle and town, together with the villages of Oberlauda, Heckfeld, and Distelhausen and the customs duty; shares in Großrinderfeld, Marbach, Königheim, and Hardheim; rights in Gerlachsheim Abbey and village; and also his farm in the town of Lauda, called the Stettenberger Hof. As for tithes, he sells half of the greater and lesser tithes in Lauda and Oberlauda; the whole of both the greater and lesser tithes at Mützenbrunn near Ballenberg; half of the greater and lesser tithes in Oberwittstadt and Unterwittstadt; one third of the greater and lesser tithes in Bretzingen, Höpfingen, Waldstetten, Schweinberg, Erfeld, Steinfurt, and Dornberg, with the associated parcels in Vollmersdorf and Rütschdorf; certain special tithes in the Distelhausen district; and finally the three knightly fiefs of Zobel, von Rosenberg, and Adelsheim, for 25,000 florins.\nOriginal in the General State Archives Karlsruhe, section 67, no. 821, fols. 126–133."
     }
   ],
+  "facts": [
+    {
+      "subject": "the Rosenbergs",
+      "type": "generic",
+      "content": "held one of the three knightly fiefs listed among the properties sold with Lauda by Philipp, Elector Palatine."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "adelsheim"
@@ -51,6 +58,9 @@
     },
     {
       "place": "burg-schweinberg"
+    },
+    {
+      "place": "grossrinderfeld"
     },
     {
       "place": "hartheim"
@@ -78,6 +88,9 @@
     },
     {
       "person": "Sebastian von Adelsheim"
+    },
+    {
+      "place": "unterwittstadt"
     }
   ]
 }

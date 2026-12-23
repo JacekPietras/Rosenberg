@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1630-1631",
   "label": "Uissigheim",
   "entries": [
@@ -10,18 +9,25 @@
       "english": "Feudal matters and vassal services of the Lords von Rosenberg, spanning 1569–1603, 1612, and 1630–1631. The volume contains: Albrecht Christoph von Rosenberg’s 1630–1631 request to Graf Georg Friedrich von Hohenlohe-Weikersheim after the death of Georg Siegmund von Rosenberg; One volume."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
+      "person": "Georg Siegmund von Rosenberg",
+      "type": "death",
+      "diedBefore": "1632"
     },
+    {
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "requested enfeoffment after the death of Georg Siegmund von Rosenberg."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Georg Friedrich von Hohenlohe",
       "personTitle": [
         "Graf von Hohenlohe"
       ]
-    },
-    {
-      "person": "Georg Siegmund von Rosenberg"
     },
     {
       "place": "rosenberg-town"

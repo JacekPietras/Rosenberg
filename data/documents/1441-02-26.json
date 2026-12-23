@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1441-02-26",
   "label": "Uissigheim",
   "entries": [
@@ -73,18 +72,37 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Anselm von Rosenberg",
       "personTitle": [
         "Ritter"
-      ]
+      ],
+      "type": "spouse",
+      "of": "Elisabeth von Seinsheim"
     },
     {
-      "person": "Elisabeth von Seinsheim"
-    },
+      "person": "Anselm von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "generic",
+      "content": "borrowed 1,000 gulden from the Teutonic Order’s Bailiwick of Franconia, repayable within a year at Mergentheim with five percent interest, secured by his village of Kirchheim; sureties included Thomas von Rosenberg, Konrad von Rosenberg zu Becksberg, Konrad von Rosenberg zu Klingenberg, Rüdiger Sützel, Hartrach Truchsess, and Georg von Rosenberg."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Georg von Rosenberg"
+    },
+    {
+      "place": "kirchheim"
+    },
+    {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "zu Klingenberg"
+      ]
     },
     {
       "person": "Kunz von Rosenberg",

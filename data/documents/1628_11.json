@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1628-1800",
   "label": "Uissigheim",
   "research": "The file includes a 1628 agreement between the Teutonic Order, Rosenberg and Adelsheim concerning division of Edelfingen. 1601-02_1.json names brothers Albrecht Christoph and Georg Sigmund von Rosenberg zu Waldmannshofen, Haltenbergstetten and Schüpf as co-lords of Edelfingen with Adelsheim’s heirs and the Order; 1623_4.json describes the same later division dispute. The estate and specific co-lords support Uissigheim, though the 1628 abstract does not name individual Rosenbergs.",
@@ -14,6 +13,14 @@
       "english": "Schüpf\nComplaint by the Ganerbschaft community of Edelfingen (Mergentheim district) concerning various abuses in billeting, collection of taxes, election of court officials, etc.\n\nContents/insertions: Mainly contains negotiations with the Teutonic Order concerning the establishment of an investigative commission; cent court matter: brawl involving Hiskias Frank, Johann Michel, and Johann Georg Mezler.\nIncluded: Excerpt from the agreement of the Teutonic Order, the von Rosenberg family, and Adelsheim concerning the division of Edelfingen in 1628."
     }
   ],
+  "facts": [
+    {
+      "subject": "the lords von Rosenberg and von Adelsheim",
+      "type": "generic",
+      "content": "were parties to the 1628 agreement dividing the Ganerben village of Edelfingen."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "adelsheim"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1544",
   "label": "Uissigheim",
   "entries": [
@@ -13,13 +12,18 @@
       "english": "Proceedings concerning the case of Wolfgang von Stetten and his imprisonment.\nProceedings concerning the attack on and capture of the Nuremberg councillor Hieronymus I. Paumgartner by Albrecht von Rosenberg, Ritter on his return journey from the Imperial Diet at Speyer.\n\nBrehm, Johann, born 11 December 1849, road keeper in Johannistal, retired from 1 November 1912.\n\nContents/inserted notes: witness statements and hearing minutes"
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Albrecht von Rosenberg",
       "personTitle": [
         "Ritter"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "was the subject of proceedings concerning the attack and capture of Nuremberg councillor Hieronymus I. Paumgartner on his return from the Diet at Speyer."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "nuremberg"
     },

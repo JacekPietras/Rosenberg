@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1397",
   "label": "Uissigheim",
   "entries": [
@@ -10,13 +9,18 @@
       "english": "Arnold von Rosenberg, Reichsvogt zu Schweinfurt, to the mayor and council of the municipality of Schweinfurt: King Wenzel has commissioned him to write to them that they should bring all testimonies and letters they have from the Empire to Nuremberg immediately. The King has summoned the Bishop of Würzburg, the people of Rothenburg, and other imperial cities to appear before him. He intends to investigate the matter between them and reconcile them."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Arnold von Rosenberg",
       "personTitle": [
         "Reichsvogt zu Schweinfurt"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "wrote to the mayor and council of Schweinfurt on King Wenceslaus’s commission, asking them to bring their imperial charters and attestations to Nuremberg."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "König Wenceslaus",
       "personTitle": [

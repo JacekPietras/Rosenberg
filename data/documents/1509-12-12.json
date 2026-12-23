@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1509-12-12",
   "label": "Uissigheim",
   "entries": [
@@ -17,6 +16,7 @@
       "content": "was assigned to the army with Georg, Graf von Bitsch, and Agapet von Hutten by Kaiser Maximilian at the camp before Padua."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "hutten"

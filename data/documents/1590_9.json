@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1590-1600",
   "label": [
     "to review",
@@ -18,5 +17,6 @@
       "german": "Verzeichnis der Zinsen, so der Frau von Schaumberg zu Thundorf in Abersfeld und Ottendorf zuständig",
       "english": "List of the revenues due to the lady von Schaumberg zu Thundorf at Abersfeld and Ottendorf."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

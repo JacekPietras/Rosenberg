@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1580",
   "label": "Uissigheim",
   "entries": [
@@ -19,6 +18,11 @@
   "facts": [
     {
       "person": "Philipp Jakob von Rosenberg",
+      "type": "death",
+      "diedBefore": "1581"
+    },
+    {
+      "person": "Zaisolph von Rosenberg",
       "type": "death",
       "diedBefore": "1581"
     },
@@ -60,11 +64,34 @@
       "of": "Georg Siegmund von Rosenberg"
     },
     {
-      "subject": "the von Rosenberg brothers and cousins",
-      "type": "generic",
-      "content": "received the quarter of Aub as a Mannlehen after the death of Philipp Jakob von Rosenberg."
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "sibling",
+      "of": "Georg Siegmund von Rosenberg"
+    },
+    {
+      "person": "Philipp Jakob von Rosenberg",
+      "type": "sibling",
+      "of": "Konrad von Rosenberg",
+      "ofTitle": [
+        "der Ältere"
+      ]
+    },
+    {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "der Ältere"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "aub"
+      ],
+      "estateType": "acquired",
+      "propertyType": "settlement",
+      "tenure": "fief",
+      "description": "Received the quarter of Aub as a male fief on behalf of Konrad the Younger, Albrecht Christoph, and Georg Siegmund after the death of Philipp Jakob von Rosenberg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aub"
@@ -72,8 +99,7 @@
     {
       "person": "Konrad von Rosenberg",
       "personTitle": [
-        "Ritter",
-        "der Ältere"
+        "Ritter"
       ]
     },
     {

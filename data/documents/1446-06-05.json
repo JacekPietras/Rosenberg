@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1446-06-05",
   "label": "Uissigheim",
   "entries": [
@@ -18,14 +17,8 @@
         "der Ältere"
       ],
       "type": "generic",
-      "content": "sold some interest, rents, and properties in Dainbach to Jost von Venningen and the Teutonic Order House in Mergentheim."
-    },
-    {
-      "person": "Jost von Venningen",
-      "personTitle": [
-        "Komtur zu Mergentheim"
-      ],
-      "type": "title"
+      "content": "sold some rents and properties at Dainbach to Jost von Venningen, Komtur zu Mergentheim, and the Teutonic Order House there."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

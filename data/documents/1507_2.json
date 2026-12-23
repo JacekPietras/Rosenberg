@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1507",
   "label": "Uissigheim",
   "entries": [
@@ -16,5 +15,6 @@
       "type": "generic",
       "content": "was listed among mercenaries paid for participating in the campaign against Rome."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

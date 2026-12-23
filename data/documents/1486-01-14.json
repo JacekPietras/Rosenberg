@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1486-01-14",
   "label": "Uissigheim",
   "entries": [
@@ -40,6 +39,7 @@
       "content": "sold a perpetual grain rent from the farms and properties at Ebersheim to Dalen monastery together with Diether Landschad von Steinach, Philipp Forstmeister zu Gelnhusen and Lyse von Frankenstein."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "frankenstein"

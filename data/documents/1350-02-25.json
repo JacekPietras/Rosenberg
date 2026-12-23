@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1350-02-25",
   "place": "Aschaffenburg",
   "label": "Uissigheim",
@@ -18,7 +17,7 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "was owed payment by the Mainz church for his services and the armed men he recruited for it."
+      "content": "was owed 800 pounds Heller by the Mainz church for his services, including eight armed men he recruited for it."
     },
     {
       "person": "Eberhard von Rosenberg",
@@ -34,17 +33,10 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "was to man Burg Wildenburg at his own expense for the Mainz church."
-    },
-    {
-      "person": "Eberhard von Rosenberg",
-      "personTitle": [
-        "Ritter"
-      ],
-      "type": "generic",
-      "content": "was to retain the guardianship with Kuno von Falkenstein under their settlement."
+      "content": "was to man Burg Wildenburg at his own expense for the Mainz church and retain the guardianship with Kuno von Falkenstein under their settlement."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aschaffenburg"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1554",
   "label": "Uissigheim",
   "entries": [
@@ -10,9 +9,12 @@
       "english": "Penal complaint of Field Marshal Count Reinhard von Solms-Lich as Supreme War Judge during the campaign of German Reiters against France at the camp before Hesdin\n\nContains: Oath of peace (Urfehde) of Berthold Meyer from the Harz\nSix-Servants affair regarding plundering\nCourt day in the Regiment Arnsberg\nAffair of Johann von Büren\nDispute over a horse\nCaptured French nobleman\nHorse theft by Christoffel Hodenberg and Chr. Neidner\nTheft and oath of peace (Urfehde) of Heinrich Schneider from Andorf\nAlbrecht von Rosenberg and his Junkers\nLackeys and kitchen boys of Albrecht von Rosenberg"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "was named in the field marshal’s campaign punishment register together with his squires, servants, and kitchen boys."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1556",
   "label": "Uissigheim",
   "entries": [
@@ -13,15 +12,20 @@
       "english": "Receipt issued by Hans von Sternberg zu Schenkenau, stating that he had received from his wife's brothers the marriage portion promised in 1543 to his wife Anna, née von Rosenberg (charter)."
     }
   ],
-  "mention": [
-    {
-      "person": "Anna von Rosenberg"
-    },
+  "facts": [
     {
       "person": "Hans von Sternberg",
       "personTitle": [
         "zu Schenkenau"
-      ]
+      ],
+      "type": "spouse",
+      "of": "Anna von Rosenberg"
+    },
+    {
+      "person": "Anna von Rosenberg",
+      "type": "generic",
+      "content": "received from her brothers the marriage portion promised in 1543."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1523",
   "label": [
     "to review",
@@ -16,6 +15,14 @@
       "english": "Correspondence of the prior of Grünau Charterhouse with cathedral canons of Electoral Mainz, and correspondence of Countess Barbara von Wertheim and Count Michael III von Wertheim with the prior of Grünau Charterhouse and Archbishop Sebastian of Mainz, concerning the assessment and Turkish tax demanded by Electoral Mainz.\n\nDate range: 1523, 1529–1533, 1547–1549, 1599\n\nAlso contains: letter from the prior of Grünau Charterhouse to Count Georg II von Wertheim concerning Electoral Mainz’s mounted servants who demanded entry to the charterhouse (1523); letter from the prior of Grünau Charterhouse to the lords von Uissigheim concerning a matter with Electoral Mainz (1599)."
     }
   ],
+  "facts": [
+    {
+      "subject": "The von Uissigheim lords",
+      "type": "generic",
+      "content": "A 1599 letter from Grünau Charterhouse’s prior to a lord of Uissigheim concerned an action with Kurmainz."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Barbara von Wertheim",

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1577",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,27 @@
       "english": "Miscellaneous affairs of the town of Aub (predominantly copies of privileges and agreements).\n\n27. Enfeoffment of the Lords of Rosenberg with a quarter of Aub and an estate at Handschuhsheim by Elector Ludwig of the Palatinate, (1558) 1577."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "estate",
+      "placeIds": [
+        "aub"
+      ],
+      "estateType": "acquired",
+      "propertyType": "settlement",
+      "tenure": "fief",
+      "description": "Received a quarter of the city of Aub as a fief from Elector Ludwig of the Palatinate, according to a 1558/1577 grant.",
+      "date": "1558"
+    },
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "was also enfeoffed with a farm at Handschuhsheim.",
+      "date": "1558"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aub"

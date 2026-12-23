@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1558",
   "label": "Uissigheim",
   "entries": [
@@ -13,10 +12,15 @@
       "english": "Albrecht von Rosenberg to Rothenburg (acceptance of Rothenburg’s preacher Conrad Hochmut as a preacher in Boxberg)."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
-    },
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "wrote to Rothenburg concerning the appointment of the Rothenburg preacher Conrad Hochmut as a preacher in Boxberg."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "boxberg-town"
     },

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1585",
   "label": "Uissigheim",
   "research": "The recommendation is addressed to Georg Sigmund von Rosenberg about appointing a pastor at Wermutshausen. 1570_14.json records Zaisolf von Rosenberg zu Haltenbergstetten claiming a tithe at Ebertsbronn in the Wermutshausen parish area; 1582_3.json identifies Georg Siegmund as a son of Zaisolf, and 1582_2.json places him at Haltenbergstetten. This family and local-rights combination supports Uissigheim, although the recommendation itself gives no seat.",
@@ -11,12 +10,20 @@
       "english": "Recommendation letter from the cellarer at Bartenstein to Georg Siegmund von Rosenberg concerning the appointment of Pastor Daniel Knapp of Vorbachzimmern to the parish of Wermutshausen.\n\nTerm: 1585\n\nExtent: 1 document"
     }
   ],
+  "facts": [
+    {
+      "person": "Georg Siegmund von Rosenberg",
+      "type": "generic",
+      "content": "received a recommendation letter concerning appointment of Daniel Knapp of Vorbachzimmern to the parish of Wermutshausen."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
-      "person": "Georg Siegmund von Rosenberg"
+      "place": "schloss-bartenstein"
     },
     {
-      "place": "schloss-bartenstein"
+      "place": "vorbachzimmern"
     }
   ]
 }

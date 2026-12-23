@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1411-03-21",
   "label": "Uissigheim",
   "entries": [
@@ -34,6 +33,7 @@
       "content": "sealed Heinrich Marschalk von Pappenheim’s sale of the Widem and Vogtei at Schambach to the Pappenheim convent."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Georg Marschalk von Pappenheim"

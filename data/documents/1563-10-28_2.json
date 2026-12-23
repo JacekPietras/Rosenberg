@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1563-10-28",
   "label": "Uissigheim",
   "entries": [
@@ -24,12 +23,8 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "mediated the settlement at Neuenstein concerning the purchase of Bickenbach."
+      "content": "was named in a partly illegible note about negotiations at Neuenstein in 1563."
     }
   ],
-  "mention": [
-    {
-      "place": "bickenbach"
-    }
-  ]
+  "need_fact_review": false
 }

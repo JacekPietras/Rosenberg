@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1558-10-06",
   "label": "Uissigheim",
   "entries": [
@@ -17,9 +16,10 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "certified a settlement in the dispute between Count Reinhard von Isenburg-Büdingen and the Riedesel zu Eisenbach over the Pflege Herchenrode."
+      "content": "certified the settlement of a dispute between Count Reinhard von Isenburg-Büdingen and the Riedesel zu Eisenbach over the Pflege Herchenrode."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "gelnhausen"

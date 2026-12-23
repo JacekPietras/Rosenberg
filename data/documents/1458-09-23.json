@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1458-09-23",
   "label": "Uissigheim",
   "entries": [
@@ -24,18 +23,37 @@
   "facts": [
     {
       "person": "Ulrich von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "eulschirben",
+        "hochhausen"
+      ],
+      "estateType": "acquired",
+      "propertyType": "rent",
+      "tenure": "fief",
+      "description": "Received 3 pounds of heller as castle fief from a mill at Eulschirben and 1 pound from two acres of vineyards at Hochhausen, to perform service at Grünsfeld."
+    },
+    {
+      "person": "Ulrich von Rosenberg",
       "type": "generic",
-      "content": "received from Count Philipp of Rieneck a castle fief of ten pounds of heller charged on a mill at Eulschirben and vineyards at Impfingen and Hochhausen, and undertook to perform its service at Grünsfeld."
+      "content": "received 6 pounds of heller as castle fief from six acres of vineyards at Impfingen, to perform the service at Grünsfeld"
     }
   ],
+  "need_fact_review": false,
   "mention": [
+    {
+      "place": "eulschirben"
+    },
     {
       "place": "grunsfeld"
     },
     {
+      "place": "hochhausen"
+    },
+    {
       "person": "Philipp von Rieneck",
       "personTitle": [
-        "Graf von Rieneck"
+        "Graf"
       ]
     }
   ]

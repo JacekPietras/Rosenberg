@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1458-04-11",
   "label": "Uissigheim",
   "entries": [
@@ -14,9 +13,10 @@
     {
       "person": "Konrad von Rosenberg",
       "type": "generic",
-      "content": "was enfeoffed, together with Herting Deysenrod, with the Vockenmühle and other listed fiefs by Abbot Reinhard [von Weilnau]."
+      "content": "acknowledged his enfeoffment with the Vockenmühle and other listed fiefs from Abbot Reinhard von Weilnau, together with Herting Deysenrod"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "fulda-cathedral"

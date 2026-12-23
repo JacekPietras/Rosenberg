@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1435-10-30",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Friedrich Wolfskehl, Ritter; Thomas von Rosenberg; Else Wolfskehl, wife of Thomas; Eberhard Wolfskehl; and Jörg Fuchs zu Breitbach sell to Konrad von Hartheim, Ritter, and Reinhard von Hartheim their shares in the following properties, which they inherited from Wernher von Hartheim: their shares in Hardheim, Höpfingen, Bretzingen, Gerichtstetten, and Betzwiesen, for 1,600 Rhenish florins, which the sellers have received. From their inheritance from Wernher von Hartheim they reserve whatever does not lie in the aforementioned villages and their bounds. It has been agreed that, since the late Wernher von Hartheim assigned Betzwiesen to his wife Else Gabel and the grantors are in litigation with her over it, this sale shall leave their rights in Betzwiesen unaffected. If the von Hardheims wish to keep Betzwiesen, they shall pay the sellers the sum specified in Else Gabel’s assignment. If, however, the sellers win the litigation concerning Betzwiesen, it shall belong to the von Hardheims.\n\nTerm: 30 October 1435 (given after the birth of Christ in the year one thousand four hundred and thirty-five, on the Sunday before All Saints’ Day).\n\nEndorsements: Hardheim registry.\n\nSealers: Friedrich Wolfskehl, Ritter; Thomas von Rosenberg; Else Wolfskehl; Eberhard Wolfskehl; Jörg Fuchs; Hans Düring; Rüdiger Sützel."
     }
   ],
+  "facts": [
+    {
+      "person": "Thomas von Rosenberg",
+      "type": "generic",
+      "content": "sold his inherited share in properties at Hardheim, Höpfingen, Bretzingen, Gerichtstetten and Betzwiesen to Konrad and Reinhard von Hardheim for 1,600 Rhenish gulden, subject to the stated dispute over Betzwiesen."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bretzingen"
@@ -37,9 +44,6 @@
     },
     {
       "person": "Reinhard von Hartheim"
-    },
-    {
-      "person": "Thomas von Rosenberg"
     },
     {
       "person": "Wernher von Hartheim"

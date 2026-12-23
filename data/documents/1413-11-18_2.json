@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1413-11-18",
   "label": "Uissigheim",
   "entries": [
@@ -13,13 +12,19 @@
       "english": "Court charter of the Schultheiß Hans von Rosenberg and the lay judges of the city of Nüremberg, according to which Sebolt Pfinczing, administrator of the St. Clara monastery in Nüremberg, has established the obligations of Heincz Stenez, who holds the monastery farmstead at Altemberg as an inheritable fief, to perform various services and payments, as well as the prohibition on using the fishery in the Rednicz. Court witnesses: Ulrich Fütrer, Görg Ebner. Sealer: the court of Nürnberg."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Hans von Rosenberg",
+      "person": "schultheiss_zu_nurnberg",
       "personTitle": [
-        "Schultheiß"
-      ]
-    },
+        "Ritter",
+        "Schultheiß zu Nürnberg"
+      ],
+      "type": "generic",
+      "content": "Issued with the Nürnberg aldermen a court record documenting services, rents, and restrictions attached to the hereditary fief of the St. Klara monastery’s farm at Altenberg."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "nuremberg"
     }

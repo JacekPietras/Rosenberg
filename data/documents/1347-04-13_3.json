@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1347-04-13",
   "place": "Mainz",
   "label": "Uissigheim",
@@ -18,9 +17,10 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "with the other guardians of Mainz pledged Burg Gleichenstein to Bertold von Worbis and Johann von Wintzingerode."
+      "content": "with the other guardians of Mainz pledged Burg Gleichenstein to Bertold von Worbis and Johann von Wintzingerode for 1,200 marks of fine silver."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans von Bellersheim"

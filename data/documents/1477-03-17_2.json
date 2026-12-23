@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1477-03-17",
   "label": [
     "to review",
@@ -16,7 +15,21 @@
       "english": "Arbitration award in a dispute between Abbot Bernhard von Schöntal and Kunne von Dürn concerning a piece of livestock taken from the mayor of Bieringen. The arbitrators were Götz von Adelsheim, Ritter Ludwig von Sickingen, Hans von Rosenberg, Wilhelm Sützel, Seman von Adelsheim, and Kunz von Berlichingen. Fair copy, paper, three sheets, folded.\n\nDate: 17 March 1477.\n\nExtent: one document."
     }
   ],
+  "facts": [
+    {
+      "person": "Hans von Rosenberg",
+      "type": "generic",
+      "content": "served as an arbitrator in the dispute between Abbot Bernhard of Schöntal and Kun von Dürn over livestock taken from the mayor of Bieringen."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
+    {
+      "person": "Bernhard",
+      "personTitle": [
+        "Abt zu Schöntal"
+      ]
+    },
     {
       "person": "Bernhard von Schöntal",
       "personTitle": [
@@ -25,9 +38,6 @@
     },
     {
       "person": "Götz von Adelsheim"
-    },
-    {
-      "person": "Hans von Rosenberg"
     },
     {
       "person": "Kunne von Dürn"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1532",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,20 @@
       "english": "Wolfgang von Rosenberg and others: receipts.\n\nTerm: 1532–1539.\n\nContents: 1. Wolf, Christoph, and Ludwig von Rosenberg zu Haltenbergstetten: 1,100 florins in gold, 1532; 2. the same: 1,100 florins in gold, 1539; 3. the same: 1,100 florins in gold, 1539.\n\nExtent: 4 documents."
     }
   ],
+  "facts": [
+    {
+      "subject": "Wolf, Christoph, and Ludwig von Rosenberg zu Haltenbergstetten",
+      "type": "generic",
+      "content": "issued a receipt for 1,100 florins in gold."
+    },
+    {
+      "subject": "Wolf, Christoph, and Ludwig von Rosenberg zu Haltenbergstetten",
+      "type": "generic",
+      "content": "issued receipts for 1,100 florins in gold.",
+      "date": "1539"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Christoph von Rosenberg",

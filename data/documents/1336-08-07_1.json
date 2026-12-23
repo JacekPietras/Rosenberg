@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1336-08-07",
   "label": "Uissigheim",
   "entries": [
@@ -26,6 +25,7 @@
       "content": "settled war damages with the Burgmannen of Scharfenstein alongside Johann, dean of Mainz, and Gerhard von Bola, and promised payment on behalf of the lord of Trier and the Mainz church."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans",

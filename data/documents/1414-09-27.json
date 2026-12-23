@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1414-09-27",
   "place": "Nürnberg",
   "label": "Uissigheim",
@@ -27,6 +26,7 @@
       "content": "received the tithe in the village of Lore, between Rothenburg an der Tauber and Insingen, as a fief from König Siegmund."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "König Siegmund",

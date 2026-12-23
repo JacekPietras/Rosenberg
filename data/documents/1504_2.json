@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1504",
   "label": "Uissigheim",
   "entries": [
@@ -10,12 +9,20 @@
       "english": "The confirmation of Bishop Philipp I. von Rosenberg by the Roman Curia, along with the correspondence regarding it.\n\nDuration: 1504"
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Philipp von Rosenberg",
       "personTitle": [
         "Bischof"
-      ]
+      ],
+      "type": "generic",
+      "content": "was confirmed as Bishop of Speyer by the Roman Curia."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "speyer"
     }
   ]
 }

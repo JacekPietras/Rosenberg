@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1524",
   "label": "Uissigheim",
   "entries": [
@@ -21,6 +20,14 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "subject": "The von Rosenberg family",
+      "type": "generic",
+      "content": "A 1524 file contains a compilation of their rights in Kupprichhausen."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "kupprichhausen"

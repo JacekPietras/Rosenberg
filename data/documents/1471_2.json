@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1471",
   "label": [
     "to review",
@@ -26,9 +25,34 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Ulrich von Rosenberg"
+      "person": "Ulrich von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "boxberg"
+      ],
+      "estateType": "acquired",
+      "propertyType": "estate",
+      "tenure": "fief",
+      "description": "Received a quarter of Boxberg Castle and town as a fief from Count Palatine Friedrich after buying the other quarter from his cousin Eberhard, who had held both quarters for himself and Ulrich."
+    },
+    {
+      "person": "Ulrich von Rosenberg",
+      "type": "parent",
+      "of": "Michael von Rosenberg"
+    },
+    {
+      "person": "Michael von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "boxberg"
+      ],
+      "estateType": "acquired",
+      "propertyType": "estate",
+      "tenure": "fief",
+      "description": "Received the Boxberg fief after his father Ulrich, as noted in the register."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

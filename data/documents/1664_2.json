@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1664",
   "label": [
     "to review",
@@ -16,6 +15,14 @@
       "english": "Register of feudal summonses issued to the Lords von Rosenberg (extract from the Rosenberg summons records).\n\nCoverage period: 1664\n\nExtent: 1 document"
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg lords",
+      "type": "generic",
+      "content": "were issued feudal summonses recorded in a 1664 register."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

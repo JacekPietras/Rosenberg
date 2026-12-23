@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1336-04-14",
   "label": "Uissigheim",
   "entries": [
@@ -17,9 +16,10 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "witnessed and sealed Lutolf von Ebeleben and his son Lutolf’s grant of a quarter of Gleichenstein Castle from Domdekan Johann of Mainz."
+      "content": "witnessed and sealed Lutolf von Ebeleben and his son Lutolf’s grant concerning a quarter of Gleichenstein Castle."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans",

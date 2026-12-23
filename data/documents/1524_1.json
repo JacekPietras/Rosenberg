@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1524",
   "label": "Uissigheim",
   "entries": [
@@ -37,6 +36,7 @@
       "content": "sealed David Truchseß von Rieneck’s fief grant concerning Sachsenflur."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rieneck"

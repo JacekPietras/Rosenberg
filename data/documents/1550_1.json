@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1550",
   "label": "Uissigheim",
   "entries": [
@@ -17,6 +16,7 @@
       "content": "was in dispute with the Archbishopric of Mainz over the wine tithe at Osterburken."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "mainz"

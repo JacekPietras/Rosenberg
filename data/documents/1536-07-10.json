@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1536-07-10",
   "label": "Uissigheim",
   "entries": [
@@ -13,10 +12,15 @@
       "english": "Advisory opinion concerning a complaint for purgation or imperial ban before the Imperial Chamber Court for breach of the peace against Hans Thomas von Rosenberg for attacking Nuremberg wagons (joint action with the other members of the league recommended)."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Hans Thomas von Rosenberg"
-    },
+      "person": "Hans Thomas von Rosenberg",
+      "type": "generic",
+      "content": "was accused of breaking Nuremberg’s wagons, prompting advice about a complaint for breach of the public peace."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "nuremberg"
     }

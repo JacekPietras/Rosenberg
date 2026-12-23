@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1444-05-10",
   "label": "Uissigheim",
   "entries": [
@@ -16,6 +15,14 @@
       "english": "Bishop Gottfried of Würzburg records: Ritter Konrad von Hartheim assigned to his wife Barbara Schenkin von Geyer 600 gulden charged on his share of the great and small tithes in the village and district of Nassig (Nassaw) near Wertheim, and on all his goods, revenues, and rights there held as fiefs from the County of Hanau; also on his allodial estate at Tiefental and his share of the tithe in the Leintal (Lyntal), held as a fief from the lordship of Wertheim. Konrad assigned his wife a further 600 gulden charged on all his goods, revenues, and rights in the village and fields of Bretzingen, on condition that if she died before him, he should retain a life interest in these properties. They would then pass to his wife's heirs until they redeemed them from Konrad's heirs for 1,200 gulden. It was further agreed that if Konrad were taken captive or otherwise fell into need, he could use the specified properties, as also set out in the two evidentiary charters. Now that Barbara Schenkin has died, leaving as heirs Katharina von Wirsberg, Else Fuchs von Eltmann (Eltmeine), and the deceased mother of Hans Wolfskeel, of whom the von Wirsberg and Fuchs women sold their share, namely one half, to the late Eberhard von Hartheim, Konrad, driven by need, wished to sell part of the properties. This was refused by the guardians of the children of the late Eberhard von Hartheim, namely Eberhard von Rosenberg and Hans von Vellberg, as well as by Hans Wolfskeel. The arbitrators decide as follows: Konrad von Hartheim may take possession of the properties at Bretzingen, wherefore the charge of 600 gulden resting on them is to be void, and Rüdiger Sützel von Mergentheim is to hand the document over to Konrad. The other charge is to remain valid; Konrad is also to retain his life interest in the properties concerned but may not alienate any of them. After his death, two thirds of these properties are to go to the children of the late Eberhard von Hartheim, and the remaining third to Hans Wolfskeel.\n\nTerm: 10 May 1444 (… given … at Würzburg on Sunday Cantate after the birth of Christ, in the year 1444.)\n\nNotes: Hardheim registry\n\nSeal: Bishop Gottfried of Würzburg, Konrad von Hartheim, Konz and Wernher von Hartheim, Eberhard von Rosenberg, Hans von Vellberg, and Hans Wolfskeel."
     }
   ],
+  "facts": [
+    {
+      "person": "Eberhard von Rosenberg",
+      "type": "generic",
+      "content": "served as guardian of a child of Konrad von Hardheim in a charter arranging security for Konrad’s wife Barbara Schenkin von Geyer."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Gotfried",
@@ -28,9 +35,6 @@
     },
     {
       "person": "Eberhard von Hartheim"
-    },
-    {
-      "person": "Eberhard von Rosenberg"
     },
     {
       "place": "eltmann"

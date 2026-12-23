@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1589-01-23",
   "label": "Uissigheim",
   "entries": [
@@ -32,7 +31,8 @@
     {
       "person": "Wilhelm von Rosenberg",
       "type": "generic",
-      "content": "wrote to the emperor about Polish affairs."
+      "content": "wrote to the emperor concerning Polish affairs."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

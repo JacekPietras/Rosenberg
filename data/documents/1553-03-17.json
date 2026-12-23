@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1553-03-17",
   "label": "Uissigheim",
   "entries": [
@@ -10,12 +9,19 @@
       "english": "Friday after Laetare; Zaisolph von Rosenberg – Haltenbergstetten; seal: Zaisolph von Rosenberg.\n\nDate range: 1553\n\nExtent: 1 charter"
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "personTitle": [
+        "zu Haltenbergstetten"
+      ],
+      "type": "title"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "niederstetten"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

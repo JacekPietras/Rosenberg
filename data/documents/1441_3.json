@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1441",
   "label": "Uissigheim",
   "entries": [
@@ -10,10 +9,20 @@
       "english": "Receipts for payments of interest and life annuities (bound together)\n\nTerm: 1441–1443\n\nContains: Johannes Greysser, vicar in Wertheim, for ten pounds of denarii; Else Locke, widow of Herdan, for an annual 80 gulden; Barbara Schene, nun at Himmelspforten, for an eight-gulden life annuity; Rudiger Sützel von Mergentheim for ten gulden; Friedrich von Wasen for 43 gulden in repaid principal; Fritz von Repperg for a 70-gulden rent; Guld Epfershausen for five gulden, paid out by rentmaster Johannes Buchemer; Hans Kodelbieß for six gulden for a Freudenberg castle fief; Karl von Dottenheim for 233 gulden in repaid principal; Hans von Wittstadt for six gulden for a castle fief; Anselm von Rosenberg for five gulden from a castle fief; Kunz von Rosenberg for six pounds, each worth five Turnosen, for a castle fief; Johannes Freudenberg, a conventual at Oberzell (Herrenzell), for an annual five gulden; Eberhard Blümlein from Krautheim for the interest on 1,000 gulden of principal; Heinz Blümlein from Weissenfeld for his share of the interest; Conz Rüdt der Ältere von Bödigheim for ten gulden for a Remlingen castle fief; Jörg Zollner for six gulden for a Wertheim castle fief.\n\nExtent: 17 sheets"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Anselm von Rosenberg"
+      "person": "Anselm von Rosenberg",
+      "type": "generic",
+      "content": "received a receipt for five gulden from a castle fief."
     },
+    {
+      "person": "Kunz von Rosenberg",
+      "type": "generic",
+      "content": "received a receipt for six pounds, each worth five Turnosen, for a castle fief."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "boedigheim-kreuzkirche"
     },
@@ -28,9 +37,6 @@
       "personTitle": [
         "der Ältere"
       ]
-    },
-    {
-      "person": "Kunz von Rosenberg"
     },
     {
       "place": "wertheim"

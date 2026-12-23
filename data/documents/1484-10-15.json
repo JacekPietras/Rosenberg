@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1484-10-15",
   "label": "Uissigheim",
   "entries": [
@@ -10,10 +9,15 @@
       "english": "receipt by Jörg [II] von Rosenberg for the payment of his service wages, with Master Reinhard von Neipperg, 15 October 1484."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Georg von Rosenberg"
-    },
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "Issued a receipt for his service pay to Teutonic Master Reinhard von Neipperg."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Reinhard von Neipperg"
     }

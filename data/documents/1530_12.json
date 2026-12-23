@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1530",
   "label": [
     "to review",
@@ -19,9 +18,12 @@
       "english": "Albrecht von Rosenberg’s petition, papers and proceedings."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "submitted a petition that was the subject of related proceedings."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1671",
   "label": "Uissigheim",
   "research": "The Hohenlohe volume concerns the lords von Rosenberg and counts of Hatzfeld in the Odenwald knightly canton and taxation disputes. 1632_2.json documents transfer of the reverted fiefs of the lords von Rosenberg to Melchior von Hatzfeld, including their Edelfingen share; the territorial history https://www.koeblergerhard.de/ZIER-HP/ZIER-HP-05-2015/AAAKoeblerGerhardStetteninderdeutschenLandesgeschichte20150831-264.htm describes the Rosenberg lordship passing to Hatzfeld after extinction and its canton affiliations. The stated succession and distinctive corporate context support the Franconian estate despite this later date.",
@@ -11,6 +10,14 @@
       "english": "Designation of the Herren von Rosenberg and the Counts of Hatzfeldt in relation to the Imperial Knighthood, especially membership in the Odenwald knightly canton, and disputes with the knighthood over its assessments.\n\nDate range: 1671–1680\n\nExtent: 1 volume"
     }
   ],
+  "facts": [
+    {
+      "subject": "the Lords von Rosenberg",
+      "type": "generic",
+      "content": "were members of the Imperial Knighthood, including the Odenwald Knight Canton, and disputed assessments with the knighthood."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

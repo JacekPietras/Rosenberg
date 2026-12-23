@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1331-12-14",
   "label": "Uissigheim",
   "entries": [
@@ -20,7 +19,7 @@
         "Vogt zu Dürn"
       ],
       "type": "generic",
-      "content": "received funds from the Jews of the Aschaffenburg Vitztumamt on Heylmann’s order and distributed them among the named recipients."
+      "content": "acknowledged receiving 516 pounds Heller from the Jews of the Aschaffenburg Vitztumamt on Heylmann’s order and paying the stated shares to the named recipients."
     },
     {
       "person": "vogt_zu_Durn",
@@ -28,9 +27,10 @@
         "Vogt zu Dürn"
       ],
       "type": "generic",
-      "content": "received the taxes from Bischofsheim, Külsheim, Amorbach, Dürn, and Buchen together with the Vogt of Buchen, to pay them to Schurberg and Neckarsulm."
+      "content": "received, together with the Vogt of Buchen, taxes from Bischofsheim, Külsheim, Amorbach, Dürn, and Buchen to pay toward Schurberg and Neckarsulm."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aschaffenburg"

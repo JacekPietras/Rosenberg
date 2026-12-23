@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1542-1556",
   "label": [
     "to review",
@@ -19,12 +18,20 @@
       "english": "Court records under Wolfgang von Rosenberg, Komtur zu Virnsberg of the Teutonic Order commandery"
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Wolfgang von Rosenberg",
       "personTitle": [
         "Komtur zu Virnsberg"
-      ]
+      ],
+      "type": "generic",
+      "content": "was commander under whom the court records of the Teutonic Order commandery at Virnsberg were kept."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "virnsberg"
     }
   ]
 }

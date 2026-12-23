@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1475",
   "label": [
     "to review",
@@ -14,12 +13,15 @@
       "english": "[fol. 235v]\n\nErasmus von Rosenberg, Ritter, 100 gulden toward payment and as an installment against 600 Malter of grain, 1475"
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Erasmus von Rosenberg",
       "personTitle": [
         "Ritter"
-      ]
+      ],
+      "type": "generic",
+      "content": "was associated with 100 gulden in payment and offset against 600 malters of grain in 1475; the ledger entry does not specify the payer or recipient."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

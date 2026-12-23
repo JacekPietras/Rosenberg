@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1567-04-14",
   "label": [
     "to review",
@@ -16,12 +15,12 @@
       "english": "Heinrich von Fleckenstein and Margaretha von Rosenberg conclude a marriage contract.\n\nDuration: April 14, 1567"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Heinrich von Fleckenstein"
-    },
-    {
-      "person": "Margaretha von Rosenberg"
+      "person": "Heinrich von Fleckenstein",
+      "type": "spouse",
+      "of": "Margaretha von Rosenberg"
     }
-  ]
+  ],
+  "need_fact_review": false
 }

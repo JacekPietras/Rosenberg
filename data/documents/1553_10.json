@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1553",
   "label": "Uissigheim",
   "entries": [
@@ -10,15 +9,23 @@
       "english": "Letter from Konrad von Rosenberg zu Waldmannshofen to Stephan von Adelsheim zu Wachbach.\n\nDate range: 1553\n\nExtent: 1 document"
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Konrad von Rosenberg",
       "personTitle": [
         "zu Waldmannshofen"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "wrote to Stephan von Adelsheim zu Wachbach."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
-      "person": "Stephan von Adelsheim"
+      "person": "Stephan von Adelsheim",
+      "personTitle": [
+        "zu Wachbach"
+      ]
     }
   ]
 }

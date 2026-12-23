@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1450-04-16",
   "label": "Uissigheim",
   "entries": [
@@ -25,6 +24,7 @@
       "content": "received the court in the village of Berolzheim from King Friedrich III."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "König Friedrich",

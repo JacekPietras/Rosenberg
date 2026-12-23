@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1509-03-19",
   "label": "Uissigheim",
   "entries": [
@@ -19,6 +18,21 @@
       ],
       "type": "generic",
       "content": "received Jorg Megel’s tavern by bequest."
+    },
+    {
+      "person": "Leonhard von Rosenberg",
+      "personTitle": [
+        "Junker",
+        "zu Gnötzheim"
+      ],
+      "type": "generic",
+      "content": "received Jorg Megel’s tavern at Gnötzheim by bequest."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "gnoetzheim"
     }
   ]
 }

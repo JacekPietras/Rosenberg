@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1549-03-13",
   "label": "Uissigheim",
   "entries": [
@@ -10,10 +9,15 @@
       "english": "Balthasar von Ebersberg genannt von Weyhers zu Gersberg, Christoph von Uissigheim, Georg von Ebersberg zu Eichenzell, and Karl von Thüngen zu Reußenberg, Amtmann zu Fladungen: arbitration award concerning the killing of Stamm von Schlitz genannt von Görtz, Friedrich’s son, by Christoph von Steinau genannt Steinruck during a confrontation in 1542.\n\nPhysical description: original, parchment, six pendant seals, of which no. 1 (Ebersberg) is fragmentary, though the coat of arms is recognizable.\n\nSealers: Friedrich von Schlitz genannt von Görtz, Christoph von Steinau, and the arbitrators"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Christoph von Uissigheim"
-    },
+      "person": "Christoph von Uissigheim",
+      "type": "generic",
+      "content": "served as an arbitrator in the case concerning the killing of Stamm von Schlitz gen. von Görtz."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Karl von Thüngen"
     }

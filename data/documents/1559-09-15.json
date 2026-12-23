@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1559-09-15",
   "label": "Uissigheim",
   "entries": [
@@ -12,11 +11,12 @@
   ],
   "facts": [
     {
-      "subject": "the lords of Rosenberg",
+      "subject": "the lords von Rosenberg",
       "type": "generic",
-      "content": "were permitted by Emperor Ferdinand to seal in red wax."
+      "content": "received permission from Emperor Ferdinand to seal in red wax."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1510",
   "label": "Uissigheim",
   "entries": [
@@ -10,9 +9,12 @@
       "english": "Feud of Reinhard von Uissigheim, formerly a mercenary in Prussia, and his supporters against the Teutonic Order, especially against the Mergentheim Teutonic Order house, 1521; capture of Hans Rebelein, a citizen’s son of Mergentheim and mounted servant of Reinhard von Uissigheim, by the Grand Master’s horsemen under the command of Georg von Wallenrode, Komtur at Horneck, and Rebelein’s execution, 1523; including:\n\nDate range: 1510–1526"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Reinhard von Uissigheim"
+      "person": "Reinhard von Uissigheim",
+      "type": "generic",
+      "content": "and his associates feuded with the Teutonic Order, especially its Mergentheim house, in 1521; his mounted servant Hans Rebelein was captured in 1523 and executed."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

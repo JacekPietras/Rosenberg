@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1513-1519",
   "label": "Uissigheim",
   "entries": [
@@ -21,9 +20,10 @@
     {
       "person": "Hans von Rosenberg",
       "type": "generic",
-      "content": "sold further rights at Lauda."
+      "content": "had purchased additional rights at Lauda."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "lauda"

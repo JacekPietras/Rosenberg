@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1484-11-11",
   "label": "Uissigheim",
   "entries": [
@@ -28,19 +27,20 @@
         "zu Uissigheim"
       ],
       "type": "generic",
-      "content": "was questioned and sealed the record of Elector Philipp’s investigation of alleged slander by Hans von Trotha."
+      "content": "was questioned and sealed Elector Philipp’s investigation into alleged slander by Hans von Trotha."
     },
     {
       "person": "Michael von Erligheim",
       "type": "generic",
-      "content": "was questioned and sealed the record of Elector Philipp’s investigation of alleged slander by Hans von Trotha."
+      "content": "was questioned and sealed Elector Philipp’s investigation into alleged slander by Hans von Trotha."
     },
     {
       "person": "Friedrich von Rosenberg",
       "type": "generic",
-      "content": "was questioned and sealed the record of Elector Philipp’s investigation of alleged slander by Hans von Trotha."
+      "content": "was questioned and sealed Elector Philipp’s investigation into alleged slander by Hans von Trotha."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bernhard von Eberstein",

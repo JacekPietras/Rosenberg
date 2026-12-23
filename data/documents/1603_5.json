@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1603",
   "label": "Uissigheim",
   "research": "The collected contracts include a 1603 settlement by Georg Sigmund von Rosenberg with Rothenburg and other agreements concerning Münster. The 1603-02-22.json bond names Georg Sigmund zu Haltenbergstetten, Gnötzheim zu Schüpf; 1582_2.json ties the Haltenbergstetten holder to named Uissigheim kin. Matching name, year and nearby Münster estate support this attribution, though the inventory itself omits his seat.",
@@ -11,10 +10,15 @@
       "english": "Agreements between the Lords von Rosenberg and the Counts von Hatzfeldt with neighboring lordships, including concerning the jointly held village of Münster; folios 1–258, with an index.\n\nDate range: 1503, 1553–1640.\n\nContents: Included: (3) fols. 220–227, settlement between Georg Siegmund von Rosenberg and the city of Rothenburg (original), 1603"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Georg Siegmund von Rosenberg"
-    },
+      "person": "Georg Siegmund von Rosenberg",
+      "type": "generic",
+      "content": "reached a settlement with the city of Rothenburg."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "rosenberg-town"
     },

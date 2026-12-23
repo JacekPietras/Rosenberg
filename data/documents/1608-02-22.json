@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1608-02-22",
   "label": "Uissigheim",
   "entries": [
@@ -37,7 +36,7 @@
         "zu Waldmannshofen"
       ],
       "type": "generic",
-      "content": "served as a guardian for the sons of the late Hans Georg von Seckendorf."
+      "content": "acted as guardian for the sons of the late Hans Georg von Seckendorff and acknowledged with the other guardians a 1,000-florin debt to Lorenz von Münster, payable with 50 florins annual interest from 1609."
     },
     {
       "person": "Georg Siegmund von Rosenberg",
@@ -48,9 +47,10 @@
         "zu Waldmannshofen"
       ],
       "type": "generic",
-      "content": "guaranteed the debt that the guardians acknowledged to Lorenz von Münster."
+      "content": "stood as surety for the 1,000-florin debt acknowledged by the guardians of the sons of the late Hans Georg von Seckendorff to Lorenz von Münster."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Georg Friedrich von Seckendorf"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1526-07-04",
   "label": "Uissigheim",
   "entries": [
@@ -10,15 +9,20 @@
       "english": "4 July 1526 (Ulrich); at the request of Provost Heinrich of Ellwangen, elected bishop of Utrecht, coadjutor of Worms, Count Palatine of the Rhine and Duke zu Bayern, Dean Georg von Hürnheim, and the chapter of Ellwangen, Wolf von Ahelfingen zu Hohenahelfingen stands surety in place of the deceased Philipp von Nippenburg toward Zaisolph von Rosenberg for a debt of the foundation of 1,000 florins and 50 florins annual interest.\nSeal: the issuer.\n\nDate range: 1526\n\nExtent: fair copy; parchment, one sheet (damaged)."
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "was owed 1,000 florins and annual interest of 50 florins by Ellwangen Abbey; Wolf von Ahelfingen stood surety in place of the deceased Philipp von Nippenburg."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Georg von Hürnheim",
       "personTitle": [
         "Domdekan"
       ]
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

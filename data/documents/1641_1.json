@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1641",
   "label": "Uissigheim",
   "entries": [
@@ -21,8 +20,14 @@
       "subject": "the former von Rosenberg house at Vorbachzimmern",
       "type": "generic",
       "content": "was granted as a fief by the Würzburg chapter to the Hatzfeldt brothers."
+    },
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "owned half of the tithe at Vorbachzimmern; the Hatzfeldt brothers’ agreement with the Würzburg chapter made surrender of their fiefs conditional on purchasing that tithe."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "hohenlohe"
@@ -35,6 +40,9 @@
     },
     {
       "place": "rosenberg-town"
+    },
+    {
+      "place": "vorbachzimmern"
     },
     {
       "place": "wurzburg"

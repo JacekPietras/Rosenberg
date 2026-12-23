@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1444",
   "label": "Uissigheim",
   "entries": [
@@ -10,10 +9,15 @@
       "english": "Copies of letters exchanged between Konrad von Weinsberg and Konrad von Rosenberg, as well as Margaretha von Rosenberg.\n\nTerm: 1444\n\nExtent: 1 sheet"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Konrad von Rosenberg"
-    },
+      "person": "Konrad von Rosenberg",
+      "type": "generic",
+      "content": "was a party, with Margaretha von Rosenberg, to correspondence with Konrad von Weinsberg; the archival entry identifies surviving copies but gives no further contents."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Konrad von Weinsberg"
     },

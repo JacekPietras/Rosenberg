@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1410-02-01",
   "place": "Amberg",
   "label": "Uissigheim",
@@ -19,8 +18,20 @@
       "person": "Georg Zenger von Velburg",
       "type": "generic",
       "content": "was owed 350 Rhenish florins by Count Palatine Johann, who pledged Rosenberg Castle and its Pflege near Sulzbach to him as an office and granted 40 florins annually, with redemption permitted each year around Candlemas."
+    },
+    {
+      "subject": "Rosenberg Castle and Pflege near Sulzbach",
+      "type": "estate",
+      "estateType": "acquired",
+      "propertyType": "castle",
+      "tenure": "fief",
+      "description": "Count Palatine Johann pledged the castle and its Pflege as an office to Georg Zenger von Velburg for a debt, with a yearly payment of 40 gulden.",
+      "placeIds": [
+        "rosenberg"
+      ]
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "amberg"

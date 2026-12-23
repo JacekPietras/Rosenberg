@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1550-02-21",
   "label": "Uissigheim",
   "entries": [
@@ -30,10 +29,15 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
-    },
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "issued a feudal acknowledgment for the male fiefs listed in two referenced charters, excluding the farm at Buch."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "buch"
     }

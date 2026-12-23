@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1456-08-20",
   "label": "Uissigheim",
   "research": "The archival abstract describes Asmus von Rosenberg’s Wertheim fief acknowledgment but refers to another item for the property details. The contemporary Erasmus, son of Konrad and Margaretha von Seinsheim in 1451-02-21.json and 1456-04-27.json, is a possible Uissigheim identification. Neither the name nor the Wertheim lord alone proves it; locating the referenced fief record or additional identifying evidence is needed.",
@@ -30,14 +29,19 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Erasmus von Rosenberg"
-    },
+      "person": "Erasmus von Rosenberg",
+      "type": "generic",
+      "content": "acknowledged the male fief described in the referenced no. 2 to Count Johann zu Wertheim"
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Hans zu Wertheim",
       "personTitle": [
-        "Graf"
+        "Graf zu Wertheim"
       ]
     }
   ]

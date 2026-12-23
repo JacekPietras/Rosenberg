@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1355-08-24",
   "label": "Uissigheim",
   "entries": [
@@ -18,6 +17,14 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Hans von Rosenberg",
+      "type": "generic",
+      "content": "held the parish of Eichel for many years under a dispensation from priestly ordination."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "eichel"
@@ -27,9 +34,6 @@
       "personTitle": [
         "Erzbischof zu Mainz"
       ]
-    },
-    {
-      "person": "Hans von Rosenberg"
     },
     {
       "person": "Rudolf von Wertheim",

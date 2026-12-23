@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1507",
   "label": "Uissigheim",
   "research": "The archival volume’s abstract describes Zaisolf von Rosenberg’s 1503 tax agreement with Johann von Hohenlohe and 1507 pledge of the Hohenlohe share of Münster. The 1501 record 1501_13.json names Zaisolf with Erasmus and Friedrich von Rosenberg in Hohenlohe negotiations; the Fries register identifies a Zaisolf as holder of Haltenbergstetten in 1520 and notes Münster in the margin (https://www.historisches-unterfranken.uni-wuerzburg.de/fries/fries-results.php?eintrag=3266). The separate 22 February 1507 record (1507-02-22.json, Oe 1 Bü 9994, https://www.landesarchiv-bw.de/plink/?f=3-293965) describes Johann von Hohenlohe’s transfer of his Münster share and rights to Zaisolf. The 1503 confirmation names the same pair in Münster and gives Zaisolf’s seat as Haltenbergstetten (1503_3.json). The Würzburg jurisdiction correspondence likewise explicitly joins Zaisolf of Haltenbergstetten to Münster (1510_1.json). Together these identify the pledge holder with the Uissigheim house. The reverse in this entry supplies the repurchase condition.",
@@ -11,12 +10,20 @@
       "english": "Matters concerning the joint villages of Vorbachzimmern and Münster.\n\nDates covered: (1421–1507), 1575–1593, 1618–1625–1660\n\nContents: 12. Folios 136–153: Zaisolph von Rosenberg’s reversion concerning the right to repurchase the Hohenlohe share in Münster that had been pledged to him (1507)"
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "Issued a feudal acknowledgment concerning the right of repurchase of the Hohenlohe share of Münster that had been pledged to him."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "hohenlohe"
     },
     {
-      "person": "Zaisolph von Rosenberg"
+      "place": "vorbachzimmern"
     }
   ]
 }

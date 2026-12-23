@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1323-07-15",
   "label": "Uissigheim",
   "entries": [
@@ -18,6 +17,14 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Konrad von Uissigheim",
+      "type": "generic",
+      "content": "witnessed the sale of revenues from the Collmann mill at Dertingen to Triefenstein Abbey."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "dertingen"
@@ -30,9 +37,6 @@
     },
     {
       "place": "koenigshofen"
-    },
-    {
-      "person": "Konrad von Uissigheim"
     },
     {
       "place": "rannenberg"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1494-05-06",
   "label": "Uissigheim",
   "entries": [
@@ -18,9 +17,10 @@
     {
       "person": "Georg von Rosenberg",
       "type": "generic",
-      "content": "was among the recipients ordered by King Maximilian to help Johannes Koler take possession of the parish of Katzwang."
+      "content": "was ordered by King Maximilian, with other recipients, to help Johannes Koler take possession of the parish of Katzwang."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Rudolf",

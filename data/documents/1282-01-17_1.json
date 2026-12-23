@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1282-01-17",
   "place": "Oppenheim",
   "label": "Uissigheim",
@@ -30,6 +29,7 @@
       "content": "was appointed to investigate the claims of the Phal family and the people of Meielan."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Berthold",

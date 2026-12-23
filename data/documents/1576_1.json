@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1576",
   "label": "Uissigheim",
   "entries": [
@@ -18,14 +17,30 @@
   ],
   "facts": [
     {
-      "person": "Zaisolph von Rosenberg",
+      "person": "Konrad von Rosenberg",
       "personTitle": [
-        "zu Haltenbergstetten"
+        "zu Waldmannshofen"
       ],
-      "type": "generic",
-      "content": "was in litigation with the imperial city of Schwäbisch Hall over a forest."
+      "type": "spouse",
+      "of": "Kunigunde von Seckendorf"
+    },
+    {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "zu Waldmannshofen"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "waldmannshofen",
+        "waldmannshofen-castle"
+      ],
+      "estateType": "kept",
+      "propertyType": "estate",
+      "tenure": "fief",
+      "description": "Held Waldmannshofen Castle and village with appurtenances as a fief from the Burgrave of Nuremberg; he was authorized to secure his wife’s dowry, counter-dowry, and morning gift on the holding."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "brandenburg"
@@ -35,15 +50,6 @@
       "personTitle": [
         "Marggraf zu Brandenburg"
       ]
-    },
-    {
-      "person": "Konrad von Rosenberg",
-      "personTitle": [
-        "zu Waldmannshofen"
-      ]
-    },
-    {
-      "person": "Kunigunde von Seckendorf"
     },
     {
       "place": "nuremberg"

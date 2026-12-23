@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1515",
   "label": "Uissigheim",
   "entries": [
@@ -10,12 +9,17 @@
       "english": "Active debts of the Öhringen Hospital. Georg von Rosenberg’s principal bond for a loan of 300 gulden from the Öhringen Hospital. The debt passed to Adam von Kreyt, Amtmann zu Boxberg.\n\nDate range: (1515), 1564, 1584\n\nExtent: 4 documents"
     }
   ],
+  "facts": [
+    {
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "issued a bond for 300 gulden to Hospital Öhringen; the debt later passed to Adam von Kreyt, Amtmann zu Boxberg"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"
-    },
-    {
-      "person": "Georg von Rosenberg"
     }
   ]
 }

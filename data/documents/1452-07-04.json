@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1452-07-04",
   "place": "Neustadt",
   "label": "Uissigheim",
@@ -12,13 +11,20 @@
       "english": "King Frederick permits Hans von Helmstatt to assign to his wife Elisabeth von Rosenberg 1,400 florins of her dower upon his share of the castle and village of Helmstadt."
     }
   ],
+  "facts": [
+    {
+      "person": "Hans von Helmstatt",
+      "type": "spouse",
+      "of": "Elisabeth von Rosenberg"
+    },
+    {
+      "person": "Elisabeth von Rosenberg",
+      "type": "generic",
+      "content": "King Friedrich permitted her to secure 1,400 gulden of her marriage settlement on her husband’s share of Helmstadt Castle and village."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
-    {
-      "person": "Elisabeth von Rosenberg"
-    },
-    {
-      "person": "Hans von Helmstatt"
-    },
     {
       "place": "helmstatt"
     },

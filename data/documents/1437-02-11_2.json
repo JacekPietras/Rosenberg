@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1437-02-11",
   "label": "Uissigheim",
   "entries": [
@@ -18,10 +17,15 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Eberhard von Uissigheim"
-    },
+      "person": "Eberhard von Uissigheim",
+      "type": "generic",
+      "content": "sealed Kunz Deutschel and his wife Konne’s oath of loyalty to Count Johann II von Wertheim."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Hans von Wertheim",
       "personTitle": [

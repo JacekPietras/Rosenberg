@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1463-06-16",
   "label": "Uissigheim",
   "entries": [
@@ -10,15 +9,20 @@
       "english": "1463 June 16 (Thursday after St. Vitus)\nBischof Johann, Bischof zu Würzburg, confirms a judgment of his court in disputes between Martin von Uissigheim (plaintiff) and Wilhelm von Rechberg (defendant) concerning the right to drive sheep at Herrenzimmern.\nSeal clause: the issuer.\nOriginal; parchment.\n1 seal; damaged.\n\nDate: 1463 June 16\n\nExtent: 1 charter"
     }
   ],
+  "facts": [
+    {
+      "person": "Martin von Uissigheim",
+      "type": "generic",
+      "content": "Was the plaintiff in a dispute with Wilhelm von Rechberg over sheep-grazing rights at Herrenzimmern; Bishop Johann of Würzburg confirmed his court’s ruling."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Hans",
       "personTitle": [
         "Bischof zu Würzburg"
       ]
-    },
-    {
-      "person": "Martin von Uissigheim"
     }
   ]
 }

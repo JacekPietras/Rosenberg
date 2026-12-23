@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1502",
   "label": "Uissigheim",
   "entries": [
@@ -18,12 +17,20 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Georg von Rosenberg",
+      "personTitle": [
+        "Amtmann zu Lauda"
+      ],
+      "type": "generic",
+      "content": "Was among the officials of Lauda whose expenses at an inn were the subject of a petition for payment."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Anselm von Eicholzheim"
-    },
-    {
-      "person": "Georg von Rosenberg"
     },
     {
       "place": "lauda"

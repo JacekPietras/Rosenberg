@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1523-1523",
   "label": "Uissigheim",
   "entries": [
@@ -13,21 +12,32 @@
       "english": "Lawsuit by the Imperial Fiscal Procurator before the Imperial Government at Nuremberg for breach of the public peace against Zaisolph von Rosenberg, Ritter, who gave assistance to a wounded retainer of his brother-in-law Mangold von Eberstein, named Klaus Schmidt. (32 folios.) Contents: ‘Mandatum procuratorium’ and ‘Protestatio et Petitio’ of the Rosenberger, as well as his correspondence with his brother-in-law, the Elector Palatine by the Rhine, and statements by the fiscal procurator and the Rosenberger in the above lawsuit."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Mangold von Eberstein"
-    },
-    {
-      "place": "nuremberg"
-    },
-    {
-      "place": "rosenberg-town"
+      "person": "Zaisolph von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "generic",
+      "content": "aided Klaus Schmidt, a wounded servant of his brother-in-law Mangold von Eberstein, leading to a Landfrieden case against him."
     },
     {
       "person": "Zaisolph von Rosenberg",
       "personTitle": [
         "Ritter"
-      ]
+      ],
+      "type": "kin",
+      "of": "Mangold von Eberstein",
+      "term": "Schwager"
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "nuremberg"
+    },
+    {
+      "place": "rosenberg-town"
     }
   ]
 }

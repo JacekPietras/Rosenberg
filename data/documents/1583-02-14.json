@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1583-02-14",
   "label": "Uissigheim",
   "entries": [
@@ -10,15 +9,21 @@
       "english": "Testament of the cathedral provost Rechard von der Kehr of Würzburg, brother-in-law of Zaisolph von Rosenberg, and division of his estate; opening of the will of Katharina von Möhrle, called Böhm, née von der Kehr; bequest by Margarete von Karben, née von Möhrle, to Philipp Albrecht von Berlichingen (1337, 1431, 1456–1459, 1502–1510, 1531–1546, 1560–1571).\n\nDates covered: 1337–1571, 1572–1587, 1603, 1615.\n\nExtent: 1 volume, folios 1–646."
     }
   ],
+  "facts": [
+    {
+      "person": "Rechard von der Kehr",
+      "type": "kin",
+      "of": "Zaisolph von Rosenberg",
+      "term": "Schwager"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Philipp Albrecht von Berlichingen"
     },
     {
       "place": "wurzburg"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

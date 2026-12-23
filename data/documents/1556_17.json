@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1556",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Hunting matters of the lords von Rosenberg and the counts von Hatzfeldt.\n\nTerm: 1532, 1551–1569, 1586–1597, 1619–1662.\n\nContents: 2. disputes; etween Rosenberg and the Amtmann zu Creglingen over hunting in th; Rinderfeld, Standort, and Oberndorf districts, 1556"
     }
   ],
+  "facts": [
+    {
+      "subject": "the Lords von Rosenberg",
+      "type": "generic",
+      "content": "were in hunting disputes with the Amtmann of Creglingen concerning the districts of Rinderfeld, Standort, and Oberndorf."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rinderfeld"

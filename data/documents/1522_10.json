@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1522-1522",
   "label": "Uissigheim",
   "entries": [
@@ -13,6 +12,14 @@
       "english": "Lawsuit by the Imperial Fiscal Procurator before the Imperial Government at Nuremberg for breach of the public peace against Mangold von Eberstein (whose wife is née von Rosenberg), Marsilius Vogt, Christoph and Reinhard von Uissigheim, and Wilhelm Fuchs, who seized the citizen Rupprecht Zurcken of St. Veit in Carinthia on a public Imperial road, took him to Altenstein Castle, then to Brandenstein Castle, put him in the stocks, and extorted money from him. (10 folios.) Contents: summons in the name of Emperor Charles V to Mangold von Eberstein's wife, née von Rosenberg, and Positiones et Articuli Fiscalis against Mangold von Eberstein and associates."
     }
   ],
+  "facts": [
+    {
+      "subject": "The wife of Mangold von Eberstein, born von Rosenberg",
+      "type": "generic",
+      "content": "Was named in the Reich Fiscal Office’s land-peace complaint concerning her husband, Christoph and Reinhart von Uissigheim, and Wilhelm Fuchs, following their capture and detention of Ruprecht Zurcken."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "brandenstein"

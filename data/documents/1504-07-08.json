@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1504-07-08",
   "place": "Im Lager vor Landau",
   "label": "Uissigheim",
@@ -11,15 +10,20 @@
       "english": "The (Strasbourg) captain and treasurer Klaus Werly reports to the mayor and council of Strasbourg on the capture of Landau: (1) On Saturday after St John's Day (29 June), the castle outside Landau was battered until ready for an assault. Fearing they would lose the castle, the Palatines burned it together with the suburb and withdrew into the town. During the night the Palatines and the citizens left Landau altogether, without necessity, taking all the cash and guns they could. Georg von Rosenberg and Jörg von Eblingen were at Landau with 200 horsemen, 300 Landsknechts, 300 Bohemians, and the (Lower Bavarian) estates. On Sunday morning (30 June), Landau was taken and plundered. (2) The foot soldiers of the knighthood and the cities (of the Swabian League) demanded from Herzog Albrecht von Bayern-Munich the month's pay previously promised them as assault wages. When the duke refused, the soldiers formed a commune and threatened to leave unless they received the money. When they were in fact about to depart three days later—which would have been especially bad for the (League) cities—Markgraf Friedrich of Brandenburg and others intervened. By promising each soldier one florin, the margrave persuaded them to stay, and they are still in camp before Landau; Werly does not yet know where they will go next. (3) Werly complains that he receives scarcely any news, while other cities send reports daily. He has been told that ‘our men’ (the Strasbourg cavalry) are in Munich. To keep the others (the Strasbourg foot soldiers) willing to serve, Werly must borrow money from the soldiers and from anyone else he can. Monday after St Ulrich's Day, 1504. Your willing servant, Klaus Werly, captain and treasurer."
     }
   ],
+  "facts": [
+    {
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "was stationed in Landau with Jörg von Eblingen and a force of cavalry and foot soldiers before the city was captured"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Friedrich",
       "personTitle": [
         "Marggraf zu Brandenburg"
       ]
-    },
-    {
-      "person": "Georg von Rosenberg"
     }
   ]
 }

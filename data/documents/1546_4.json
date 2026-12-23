@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1546",
   "label": "Uissigheim",
   "entries": [
@@ -49,6 +48,7 @@
       "content": "was present in his estates in the Rheingau in November."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aschaffenburg"

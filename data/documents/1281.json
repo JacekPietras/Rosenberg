@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1281",
   "label": "Uissigheim",
   "transcribed": true,
@@ -14,19 +13,18 @@
   ],
   "facts": [
     {
-      "person": "Kraft von Hohenlohe",
-      "type": "parent",
-      "of": "Boppe von Hohenlohe"
-    },
-    {
       "person": "Eberhard von Ussenkhein",
       "type": "generic",
       "content": "was named among the witnesses to the grant by Boppo and Ludwig von Dürn to the Hospitallers at Mergentheim."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Boppe von Dürn"
+    },
+    {
+      "person": "Kraft von Hohenlohe"
     },
     {
       "person": "Ludwig von Dürn"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1525-02-22",
   "label": "Uissigheim",
   "entries": [
@@ -31,9 +30,10 @@
     {
       "person": "Georg von Rosenberg",
       "type": "generic",
-      "content": "promised Kurfürst Ludwig V that he would redeem the half of the wine tithe at Schweigern that he had pledged to his brother-in-law Wolf von Stetten."
+      "content": "promised Elector Ludwig V that he would redeem the half of the wine tithe at Schweigern that he had pledged to his brother-in-law Wolf von Stetten."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "schweigern"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1410-10-21",
   "place": "Miltenberg",
   "label": [
@@ -17,19 +16,76 @@
       "english": "Archbishop Johann grants Ritter Thomas von Rosenberg the Elder, in gratitude for services rendered, man’s fiefs in hereditary tenure, including half the castle and village of Schüpf, half the village of Uiffingen (Offingen), and land between Schweigern (Swygern) and Nieder-Schüpf.\n\n— Dated at Miltenberg [...] before the feast of the apostles Simon and Jude ... 1410.\n\n[A full regest and an image of the source will be added here later. The persons, places, and things mentioned have already been fully indexed.]"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "place": "oberschuepf"
-    },
-    {
-      "place": "schweigern"
+      "person": "Thomas von Rosenberg",
+      "personTitle": [
+        "Ritter",
+        "der Ältere"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "oberschuepf-castle"
+      ],
+      "estateType": "acquired",
+      "propertyType": "castle",
+      "tenure": "fief",
+      "description": "Received half of Schüpf Castle as a manorial fief for hereditary lease from Archbishop Johann."
     },
     {
       "person": "Thomas von Rosenberg",
       "personTitle": [
         "Ritter",
         "der Ältere"
-      ]
+      ],
+      "type": "estate",
+      "placeIds": [
+        "oberschuepf"
+      ],
+      "estateType": "acquired",
+      "propertyType": "settlement",
+      "tenure": "fief",
+      "description": "Received half of the village of Schüpf as a manorial fief for hereditary lease from Archbishop Johann."
+    },
+    {
+      "person": "Thomas von Rosenberg",
+      "personTitle": [
+        "Ritter",
+        "der Ältere"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "uiffingen"
+      ],
+      "estateType": "acquired",
+      "propertyType": "settlement",
+      "tenure": "fief",
+      "description": "Received half of the village of Uiffingen as a manorial fief for hereditary lease from Archbishop Johann."
+    },
+    {
+      "person": "Thomas von Rosenberg",
+      "personTitle": [
+        "Ritter",
+        "der Ältere"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "schweigern",
+        "unterschuepf"
+      ],
+      "estateType": "acquired",
+      "propertyType": "land",
+      "tenure": "fief",
+      "description": "Received land between Schweigern and Nieder-Schüpf as a manorial fief for hereditary lease from Archbishop Johann."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "oberschuepf"
+    },
+    {
+      "place": "schweigern"
     },
     {
       "place": "uiffingen"

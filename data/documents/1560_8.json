@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1560",
   "label": "Uissigheim",
   "entries": [
@@ -20,6 +19,7 @@
       "content": "bought Mainz fief rents and dues in the Schüpfer Grund from Eberhard Rüdt von Collenberg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "dottenheim"

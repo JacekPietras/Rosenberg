@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1413",
   "label": "Uissigheim",
   "entries": [
@@ -14,7 +13,8 @@
     {
       "person": "Thomas von Rosenberg",
       "type": "generic",
-      "content": "was involved in a feud with Frankfurt."
+      "content": "was engaged in a feud with Frankfurt."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

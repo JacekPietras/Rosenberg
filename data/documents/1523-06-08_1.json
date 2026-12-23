@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1523-06-08",
   "label": "Uissigheim",
   "entries": [
@@ -10,19 +9,26 @@
       "english": "Sale of rents and dues at Rengershausen, Dörzbach, and Laibach to Dietrich von Cleen, Deutschmeister and the Neuhaus office by Hans [X.] von Rosenberg, Ritter, Amtmann zu Röttingen, and his wife Richtze von Adelsheim, 8 June 1523 [abstract].\n\nPeriod: 1510–1526"
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Hans von Rosenberg",
       "personTitle": [
         "Amtmann zu Röttingen",
         "Ritter"
-      ]
+      ],
+      "type": "generic",
+      "content": "sold annuities and rents at Rengershausen, Dörzbach and Laibach with his wife Richenza von Adelsheim to the Teutonic Order."
     },
+    {
+      "person": "Hans von Rosenberg",
+      "type": "spouse",
+      "of": "Richtze von Adelsheim"
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "neuhaus"
-    },
-    {
-      "person": "Richtze von Adelsheim"
     }
   ]
 }

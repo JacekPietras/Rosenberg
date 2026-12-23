@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1535",
   "label": [
     "to review",
@@ -16,10 +15,15 @@
       "english": "Wolfgang von Hohenlohe confirms to Georg vom Rhein, Amtmann zu Jagstberg, that he has received a debt of 2,900 florins from him; seals: Jörg and Hans von Rosenberg; the other seven seals have been cut off.\n\nTerm: 1535.\n\nExtent: 1 charter."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Georg von Rosenberg"
-    },
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "was named, with Hans von Rosenberg, among the sealers of Wolfgang von Hohenlohe’s debt acknowledgment."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Hans von Rosenberg"
     },

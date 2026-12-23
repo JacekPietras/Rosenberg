@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1561",
   "label": "Uissigheim",
   "entries": [
@@ -46,9 +45,10 @@
     {
       "person": "Wilhelm von Rosenberg",
       "type": "generic",
-      "content": "sought the hand of the youngest daughter of the Elector of Brandenburg."
+      "content": "sought to marry the youngest daughter of the Elector of Brandenburg in January and February 1561."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Rosenberg"

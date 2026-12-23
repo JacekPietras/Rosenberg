@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1593-1594",
   "label": "Uissigheim",
   "entries": [
@@ -13,13 +12,18 @@
       "english": "Demand by the guardians of the children left by Georg Sigmund Zoller, addressed to Joachim Fuchs of Wonfurt (?), Georg Ernst Fuchs von Bimbach zu Burgpreppach, Albrecht Christoph von Rosenberg zu Haldenbergstetten, and Ludwig Lochinger zu Walckershofen (Middle Franconia), as guarantors for Konrad von Grumbach, to pay his debts."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Albrecht Christoph von Rosenberg",
       "personTitle": [
         "zu Haltenbergstetten"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "stood as guarantor for Konrad von Grumbach’s debts."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Konrad von Grumbach"
     }

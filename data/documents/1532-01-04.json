@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1532-01-04",
   "label": [
     "to review",
@@ -16,6 +15,17 @@
       "english": "Archbishop Albrecht approves the agreement Barbara von Aschhausen made with the Swabian League.\n\nArchbishop Albrecht of Mainz, etc., grants Barbara von Aschhausen, née von Rosenberg, the requested approval of her agreement with the estates of the Swabian League for the return of Aschhausen Castle and the estates lost through the actions of her late husband Hans Georg von Aschhausen, which harmed the public peace. The guardians of her children, Lorenz von Rosenberg zu Rosenberg and Hans von Berlichingen zu Schrozberg, are also mentioned.\n\nThe archbishop reserves his and his see’s authority, rights, and prerogatives.\n\nThe archbishop announces that he will attach his seal to this letter.\n\nGiven on Saturday after the Feast of the Holy Innocents, 1532."
     }
   ],
+  "facts": [
+    {
+      "person": "Lorenz von Rosenberg",
+      "personTitle": [
+        "zu Rosenberg"
+      ],
+      "type": "generic",
+      "content": "was named as a guardian of the children of the late Hans Georg von Aschhausen in the approved agreement for the return of Aschhausen Castle and its estates to Barbara von Aschhausen, née von Rosenberg."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Erzbischof Albrecht",
@@ -25,12 +35,6 @@
     },
     {
       "person": "Hans von Berlichingen"
-    },
-    {
-      "person": "Lorenz von Rosenberg",
-      "personTitle": [
-        "zu Rosenberg"
-      ]
     },
     {
       "place": "rosenberg-town"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1569-08-02",
   "label": "Uissigheim",
   "research": "The archival abstract records the settlement between Count Eberhard von Hohenlohe and Zaisolf von Rosenberg over hunting and forestry in the Bartenstein district. The 1564–1569 disputes with the Bartenstein Amtmann in 1564_9.json and the 1569 contract extracts in 1569_2.json match the parties’ hunting dispute. The next charter in the same series, 1569-11-18.json (Ni 5 U 76), identifies Eberhard as Hohenlohe-Waldenburg and names the same Zaisolf in a separate woodland and grazing settlement at Pfitzingen, with two arbitrators from Haltenbergstetten. The 1558 settlement in 1558-07-21_2.json already documents Zaisolf zu Haltenbergstetten litigating hunting rights with another Hohenlohe count, and 1561-08-25.json places him among the Boxberg agnates. The related disputes and chronology support the Uissigheim Rosenberg attribution. The surviving abstract gives no seat and lists Zaisolf’s seal as detached.",
@@ -11,6 +10,14 @@
       "english": "On 2 August 1569, Schenk Friedrich von Limpurg and Erasmus Neustetter, called Stürmer, cathedral dean of Würzburg and dean of Comburg, settle disputes between Count Eberhard von Hohenlohe and Zaisolph von Rosenberg, chiefly hunting and forestry disputes in the Bartenstein district. Seals: 1–2 the parties, 3 Count Eberhard von Hohenlohe, 4 Zaisolph von Rosenberg. Fair copy; parchment, four seals (the second and fourth detached). Dates: 2 August 1569. Extent: fair copy, parchment, four seals."
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "reached a mediated settlement with Count Eberhard of Hohenlohe, mainly over hunting and forestry disputes in the Bartenstein district."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "comburg-stiftskirche"
@@ -29,9 +36,6 @@
     },
     {
       "place": "wurzburg"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

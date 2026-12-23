@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1503",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Friedrich von Brandenburg confirms an agreement between Hans von Hohenlohe and Zaisolph von Rosenberg at Haltenbergstetten concerning rights and privileges in Münster; issued in 1503, on the Tuesday after Saint Sebastian’s Day. Seal: Friedrich von Brandenburg.\n\nDate range: 1503.\n\nExtent: 1 charter."
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "confirmed an agreement with Johann von Hohenlohe concerning rights and privileges in Münster."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Friedrich von Brandenburg"
@@ -19,9 +26,6 @@
     },
     {
       "place": "niederstetten"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1535-10-10",
   "label": "Uissigheim",
   "entries": [
@@ -10,15 +9,29 @@
       "english": "Feud letter from Hans Thomas von Rosenberg, Ritter, against Grand Master Walter von Cronberg because of the Teutonic Order’s participation, as a member of the Swabian League, in the destruction of Boxberg Castle in 1523, 10 October 1535; settlement of this feud by King Ferdinand [I] at the Imperial Diet [at Augsburg], 1555.\n\nDate range: 1526–1543"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "place": "boxberg-town"
+      "person": "Hans Thomas von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "generic",
+      "content": "issued a feud letter against Walter von Cronberg over the Teutonic Order’s involvement in the 1523 destruction of Boxberg Castle."
     },
     {
       "person": "Hans Thomas von Rosenberg",
       "personTitle": [
         "Ritter"
-      ]
+      ],
+      "type": "generic",
+      "content": "had his feud against Walter von Cronberg settled by King Ferdinand at the Reichstag in Augsburg.",
+      "date": "1555"
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "boxberg-town"
     },
     {
       "person": "Walter von Cronberg"

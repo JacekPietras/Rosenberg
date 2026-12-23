@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1628",
   "label": "Uissigheim",
   "research": "The file identifies Georg Siegmund von Rosenberg planning a boundary survey of his property at Vorbachzimmern in a Hohenlohe dispute. 1614_1.json names Georg Sigmund zu Haltenbergstetten in a Hohenlohe dispute over Vorbachzimmern tithes; the same full name and specific estate support Uissigheim. The scholarly study https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/13009/file/BLB_Neumaier_Bauland.pdf#page=94 dates Georg Sigmund’s death to 2 January 1630, consistent with the 1628 inventory.",
@@ -11,15 +10,23 @@
       "english": "Hohenlohe versus Rosenberg: Georg Siegmund von Rosenberg’s planned demarcation by boundary stones of his property at Vorbachzimmern.\n\nDate range: 1628.\n\nExtent: items 1–5."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Georg Siegmund von Rosenberg"
-    },
+      "person": "Georg Siegmund von Rosenberg",
+      "type": "generic",
+      "content": "planned to mark out his property at Vorbachzimmern."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "hohenlohe"
     },
     {
       "place": "rosenberg-town"
+    },
+    {
+      "place": "vorbachzimmern"
     }
   ]
 }

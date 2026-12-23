@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1565",
   "label": [
     "to review",
@@ -19,9 +18,12 @@
       "english": "pleadings and judgment of 1565 in the defendant imperial city's legal dispute with Zaisolph von Rosenberg (fol. 101v ff.)"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Zaisolph von Rosenberg"
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "was involved in a 1565 lawsuit with the Reichsstadt over an unspecified matter; the catalogue identifies the pleadings and judgment but not their detail."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

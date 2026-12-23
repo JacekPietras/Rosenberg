@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1488",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Fiefs of the lords of Rosenberg; castle peace at Boxberg.\n\nDate range: 1488–1517.\n\nExtent: one file."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "the record concerns the family’s fiefs and the castle peace at Boxberg"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"

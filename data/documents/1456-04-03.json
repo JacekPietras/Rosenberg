@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1456-04-03",
   "label": "Uissigheim",
   "entries": [
@@ -20,10 +19,17 @@
   "facts": [
     {
       "person": "Ulrich von Rosenberg",
-      "type": "generic",
-      "content": "received an annual rent secured on the Bede of Röttingen, redeemable."
+      "type": "estate",
+      "placeIds": [
+        "roettingen"
+      ],
+      "estateType": "acquired",
+      "propertyType": "rent",
+      "tenure": "other",
+      "description": "Received from Bishop Johann von Grumbach 1,000 gulden secured on the Bede of Röttingen, redeemable, with annual interest of 50 gulden."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Anselm von Rosenberg"

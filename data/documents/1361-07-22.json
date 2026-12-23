@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1361-07-22",
   "label": "Uissigheim",
   "entries": [
@@ -34,17 +33,15 @@
       ],
       "type": "generic",
       "content": "sealed the witness examination document."
-    },
-    {
-      "person": "Bernger von Urhausen",
-      "personDeceased": true,
-      "type": "generic",
-      "content": "had settled, together with Wernhern Kornharten, the earlier disputes between Albrecht von Hohenlohe and Boppe’s father over the winepress rights."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Hohenlohe"
+    },
+    {
+      "person": "Bernger von Urhausen"
     },
     {
       "person": "Götz von Berlichingen"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1356-04-09",
   "label": "Uissigheim",
   "entries": [
@@ -50,24 +49,10 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "pledged to serve the Teutonic House at Mergentheim as a Burgmann."
-    },
-    {
-      "person": "Engelhard von Rosenberg",
-      "personTitle": [
-        "Ritter"
-      ],
-      "type": "generic",
-      "content": "pledged his estate at Sailach to the Teutonic House at Mergentheim as security for his service as a Burgmann."
-    },
-    {
-      "person": "Gotfried von Hanau",
-      "personTitle": [
-        "Landkomtur der Ballei Franken"
-      ],
-      "type": "title"
+      "content": "pledged himself and his property at Sailach to serve faithfully as a Burgmann at the Teutonic House in Mergentheim."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "sailach"

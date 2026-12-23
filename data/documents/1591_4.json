@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1591",
   "label": "Uissigheim",
   "research": "The rent register explicitly belongs to Georg Sigmund von Rosenberg zu Haltenbergstetten and lists Niederstetten and associated places. The 1586-08-08.json enfeoffment directly associates the same person with Haltenbergstetten, a seat of the Uissigheim Rosenberg family (data/books/ai_2026.json).",
@@ -11,13 +10,18 @@
       "english": "Rent and dues register of … Georg Siegmund von Rosenberg zu Haltenbergstetten.\n\nTerm: 1591.\n\nContents: Niederstetten, Adolzhausen, Herbsthausen, Oberstetten, Sichertshausen, and Ermershausen.\n\nExtent: 1 volume, folios 1–180, with an index of persons."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Georg Siegmund von Rosenberg",
       "personTitle": [
         "zu Haltenbergstetten"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "kept a rent and dues register covering Niederstetten, Adolzhausen, Herbsthausen, Oberstetten, Sichertshausen, and Ermershausen."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "niederstetten"
     },

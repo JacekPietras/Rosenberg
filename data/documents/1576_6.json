@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1576",
   "label": "Uissigheim",
   "entries": [
@@ -10,16 +9,24 @@
       "english": "Rosenberg, 23. November; Power of attorney, issued by Philipp Jakob von Rosenberg, for seinen brother Konrad von Rosenberg zu Waldmannshofen concerning Empfang the fiefs bei Graf Wolfgang von Hohenlohe;\naufgedr. Seal.\n\nTerm: 1576"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Konrad von Rosenberg",
-      "personTitle": [
+      "person": "Philipp Jakob von Rosenberg",
+      "type": "sibling",
+      "of": "Konrad von Rosenberg",
+      "ofTitle": [
         "zu Waldmannshofen"
       ]
     },
     {
-      "person": "Philipp Jakob von Rosenberg"
-    },
+      "person": "Philipp Jakob von Rosenberg",
+      "type": "generic",
+      "content": "issued a power of attorney for his brother Konrad to receive fiefs from Count Wolfgang of Hohenlohe.",
+      "date": "1576-11-23"
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "rosenberg-town"
     },

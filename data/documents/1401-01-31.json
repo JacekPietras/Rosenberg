@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1401-01-31",
   "label": "Uissigheim",
   "entries": [
@@ -59,24 +58,14 @@
       "personTitle": [
         "der Jüngere"
       ],
-      "type": "generic",
-      "content": "pledged Jagstberg Castle to his brother-in-law Hans Hofwart for 2,000 Rhenish guilders."
-    },
-    {
-      "person": "eberhard_jagstberg",
-      "personTitle": [
-        "der Jüngere"
+      "type": "estate",
+      "estateType": "acquired",
+      "propertyType": "castle",
+      "tenure": "fief",
+      "placeIds": [
+        "jagstberg"
       ],
-      "type": "generic",
-      "content": "held Jagstberg Castle as a fief from the Würzburg Abbey."
-    },
-    {
-      "person": "eberhard_jagstberg",
-      "personTitle": [
-        "der Jüngere"
-      ],
-      "type": "generic",
-      "content": "had received Jagstberg Castle from Hans Hofwart for Margaretha, his niece and his wife."
+      "description": "Received Jagstberg Castle from Domherr Johann Hofwart for Margaretha, Hofwart’s niece and Eberhard’s wife; the castle was held as a fief from Würzburg Abbey."
     },
     {
       "person": "Arnold von Rosenberg",
@@ -87,8 +76,23 @@
       "person": "Kuno von Rosenberg",
       "type": "generic",
       "content": "witnessed the pledge of Jagstberg Castle."
+    },
+    {
+      "person": "eberhard_jagstberg",
+      "personTitle": [
+        "der Jüngere"
+      ],
+      "type": "estate",
+      "estateType": "kept",
+      "propertyType": "castle",
+      "tenure": "fief",
+      "placeIds": [
+        "jagstberg"
+      ],
+      "description": "Pledged Jagstberg Castle to his brother-in-law Hans Hofwart for 2,000 Rhenish gulden."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "jagstberg"

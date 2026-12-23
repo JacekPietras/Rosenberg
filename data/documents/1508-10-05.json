@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1508-10-05",
   "label": "Uissigheim",
   "entries": [
@@ -10,9 +9,12 @@
       "english": "Note regarding his admission, the names following thereafter: Adam Schelm von Bergen, Siegfried von Rosenberg, suggesting that they too were admitted as cavalry."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Siegfried von Rosenberg"
+      "person": "Siegfried von Rosenberg",
+      "type": "generic",
+      "content": "Was listed in a note among names that may indicate men recruited as mounted soldiers; the note presents this as uncertain."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

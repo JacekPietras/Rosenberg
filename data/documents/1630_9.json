@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1630",
   "label": "Uissigheim",
   "research": "This archival abstract describes the 1630 enquiry into the Rosenberg fiefs. The Stuttgart finding aid indexes the family as Rosenberg (Familie, Franken), GND 12393270X. The subject is the Franconian family; the underlying enquiry would be needed to identify the individual fiefs and holders. https://www2.landesarchiv-bw.de/ofs21/olf/druckansicht.php?id_titlaufn=13457121&bestand=3135",
@@ -11,6 +10,14 @@
       "english": "requests for information about the fiefs of the von Rosenberg family"
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "was the subject of requests for information about its fiefs."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

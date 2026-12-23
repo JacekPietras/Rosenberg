@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1507-02-22",
   "label": "Uissigheim",
   "entries": [
@@ -10,15 +9,20 @@
       "english": "Hans von Hohenlohe, Graf sells his share in the village and its rights at Münster to Zaisolph von Rosenberg.\n\nTerm: 22 February 1507\n\nExtent: 1 document."
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "acquired Graf Johann of Hohenlohe’s share in the village and rights at Münster."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans von Hohenlohe",
       "personTitle": [
-        "Graf"
+        "Graf von Hohenlohe"
       ]
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

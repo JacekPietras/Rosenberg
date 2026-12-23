@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1585-1597",
   "label": "Uissigheim",
   "entries": [
@@ -13,12 +12,24 @@
       "english": "Description of the Jettenhofen manor (which reverted as an Eichstätt fief in 1585)\n\nContains: Copies of property descriptions and rent registers; list of changes in the holders of the manor, 1375–1585; copy of a rent book prepared in 1530, when the Jettenhofen manor was sold to Johann Sebastian, Walter Rudolf, and Hieronymus von Hürnheim by Konz and Philipp von Rosenberg."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "sold the lordship of Jettenhofen to the brothers von Hürnheim in 1530; a copy of the sale ledger is included in the later file.",
+      "date": "1530"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans Sebastian von Hürnheim"
     },
     {
       "person": "Hieronymus von Hürnheim"
+    },
+    {
+      "place": "hürnheim"
     },
     {
       "person": "Kunz von Rosenberg"

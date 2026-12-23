@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1377-02-13",
   "label": "Uissigheim",
   "entries": [
@@ -10,12 +9,15 @@
       "english": "Elsbeth die Meindlin of Neuenreut sells various rents at Neuenreut to Konrad von Rosenberg, Viztum zu Amberg, and Gebhart, chancery scribe there, on behalf of the Count Palatine (under the count palatine’s seal). Munich, Reichsarchiv Oberpfalz, Copb. 149, 11. — Geöffnete Archive I, 1, 40, excerpt."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "vitztum_zu_Heidelberg",
       "personTitle": [
         "Vizedom zu Amberg"
-      ]
+      ],
+      "type": "generic",
+      "content": "received various rents at Neuenreut, purchased by Elsbeth Meindlin and delivered through him and Gebhart on behalf of the Count Palatine."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

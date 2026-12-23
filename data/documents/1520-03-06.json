@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1520-03-06",
   "label": "Uissigheim",
   "entries": [
@@ -22,13 +21,7 @@
       ]
     }
   ],
-  "facts": [
-    {
-      "subject": "the von Rosenberg family of Rockenberg",
-      "type": "generic",
-      "content": "was excluded from Philipp von Rüdigheim’s obligation to serve Landgraf Philipp of Hessen."
-    }
-  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Franz von Sickingen"

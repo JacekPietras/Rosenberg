@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1415-08-12",
   "label": "Uissigheim",
   "entries": [
@@ -18,14 +17,21 @@
   ],
   "facts": [
     {
-      "person": "schultheiss_zu_nurnberg",
+      "person": "Hans von Rosenberg",
       "personTitle": [
         "Ritter"
       ],
-      "type": "generic",
-      "content": "successfully pursued his claim against the village officers and community of Lore to the small and great tithes there and was placed in beneficial possession of them."
+      "type": "estate",
+      "placeIds": [
+        "lohr"
+      ],
+      "estateType": "acquired",
+      "propertyType": "tithe",
+      "tenure": "unknown",
+      "description": "Successfully pursued his claim to the small and great tithes at Lore (Lohr), between Rothenburg and Insingen, and was placed in possession of them."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bickenbach"

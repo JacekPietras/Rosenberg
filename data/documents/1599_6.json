@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1599",
   "label": "Uissigheim",
   "research": "The file describes Mainz vassals von Rosenberg withholding Bronnbach monastery dues at Kupprichhausen. The connected Bronnbach disputes 1591_7.json and 1592_6.json identify Konrad von Rosenberg zu Schüpf/Unterschüpf over rights and services at the same place. These specific recurring rights support Uissigheim, though this abstract does not name which members withheld the dues.",
@@ -14,6 +13,14 @@
       "english": "Delivery of confiscated funds to Friedrich Miltenberger, a fugitive conventual of Triefenstein Abbey, by the official at Bischofsheim; also, revenues withheld from Bronnbach Abbey at Kupprichhausen by Kurmainz's vassals von Rosenberg."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "withheld revenues at Kupprichhausen from Bronnbach Abbey as vassals of Mainz."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bischofsheim"
@@ -23,6 +30,9 @@
     },
     {
       "place": "kupprichhausen"
+    },
+    {
+      "place": "mainz"
     },
     {
       "place": "rosenberg-town"

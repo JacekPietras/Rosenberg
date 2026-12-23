@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1604-1605",
   "label": "Uissigheim",
   "entries": [
@@ -10,15 +9,23 @@
       "english": "Relations with the Rüdt family, 1573 and 1603–1615. The records concern: Albrecht Christoph von Rosenberg’s mediation in disputes between Christoph Rüdt von Bödigheim and Philipp Ernst von Berlichingen zu Sennfeld concerning Bernhard von Wichsenstein’s daughter (1604–1605); One volume."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
-    },
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "mediated disputes between Christoph Rüdt von Bödigheim and Philipp Ernst von Berlichingen zu Sennfeld concerning the daughter of Bernhard von Wichsenstein."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Christoph Rüd von Bödigheim"
     },
     {
-      "person": "Philipp Ernst von Berlichingen"
+      "person": "Philipp Ernst von Berlichingen",
+      "personTitle": [
+        "zu Sennfeld"
+      ]
     }
   ]
 }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1412-08-29",
   "label": "Uissigheim",
   "entries": [
@@ -13,15 +12,21 @@
       "english": "Vidimus (certified copy) by Abbot Johannes of St. Egidien in Nuremberg (for Sebald Schreyer) of a vidimus by Hans von Rosenberg, Schultheiss zu Nürnberg dated May 24, 1413, concerning the will of Clara, widow of Heintz Geuder, dated August 29, 1412, issued to the executors Mertein Geuder and Ulrich Ortlieb (witnesses: Sebald Pfinzing, Anthoni Derrer)."
     }
   ],
-  "mention": [
-    {
-      "place": "nuremberg"
-    },
+  "facts": [
     {
       "person": "schultheiss_zu_nurnberg",
       "personTitle": [
         "Schultheiß zu Nürnberg"
-      ]
+      ],
+      "type": "generic",
+      "content": "issued a vidimus of the will of Clara, widow of Heintz Geuder, dated 29 August 1412.",
+      "date": "1413-05-24"
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "nuremberg"
     }
   ]
 }

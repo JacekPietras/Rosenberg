@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1543",
   "label": "Uissigheim",
   "research": "The German archival contents list for item 4 names Albrecht von Rosenberg alongside the Archbishop of Mainz and Kunz von Dottenheim as holding respective one-third interests in the report on Uiffingen, Kupprichhausen, Ober- and Unterschüpf and Lengenrieden, especially for the Turkish levy. In 1561-02-27.json Albrecht is expressly styled zu Boxberg and buys further rights from Eberhard Rüdt in all five places. This specific combination of Schüpfergrund holdings identifies the Uissigheim Rosenberg house.",
@@ -14,10 +13,15 @@
       "english": "Various records concerning the co-inheritance in the Schüpfergrund. (29 folios total).\n\nContents: 4. report on the villages of Uiffingen, Kupprichhausen, Ober- and Unterschüpf, and Lengenrieden (“Lengert”), setting out the respective one-third interests of the Archbishop of Mainz, Albrecht von Rosenberg, and Kunz von Dottenheim, in particular concerning the Turkish tax (1543)"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
-    },
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "was included in a report on the Schüpfer Grund communities and their shares, especially in connection with the Turkish tax."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Kunz von Dottenheim"
     },

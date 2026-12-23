@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1401-07-27",
   "label": "Uissigheim",
   "entries": [
@@ -91,6 +90,7 @@
       "content": "acted as a surety for [eberhard_jagstberg]."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"

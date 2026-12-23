@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1330-05-16",
   "label": "Uissigheim",
   "entries": [
@@ -21,6 +20,7 @@
       "content": "was designated to preside over a commission to settle the disputes between Ruprecht Schenk von Schweinsberg and Baldewin of Mainz."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "mainz"

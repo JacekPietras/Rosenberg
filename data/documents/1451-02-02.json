@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1451-02-02",
   "label": "Uissigheim",
   "entries": [
@@ -26,7 +25,7 @@
     {
       "person": "Georg von Rosenberg",
       "type": "generic",
-      "content": "sealed the deed as a surety."
+      "content": "stood surety for Wernher von Hardheim’s annual rent obligation to Hans Schaele von Bergen and his wife Else von Riffenburg"
     },
     {
       "person": "Georg von Rosenberg",
@@ -35,6 +34,7 @@
       "term": "Schwager"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Eberhard Pahl"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1445",
   "label": "Uissigheim",
   "entries": [
@@ -21,14 +20,10 @@
     {
       "person": "Anselm von Rosenberg",
       "type": "generic",
-      "content": "had a new barn built at Prosselsheim on property belonging to the Carthusians of Astheim."
-    },
-    {
-      "subject": "barn at Prosselsheim",
-      "type": "generic",
-      "content": "was to remain on the Carthusians’ property and pass to them after the deaths of Anselm von Rosenberg and his wife."
+      "content": "built a new barn at Prosselsheim on land belonging to the Carthusians of Astheim; under Bishop Gottfried’s agreement, it was to remain in his possession and his wife’s until both had died, then pass to the charterhouse."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Gotfried Schenk von Limpurg",

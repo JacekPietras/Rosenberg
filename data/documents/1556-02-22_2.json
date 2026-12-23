@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1556-02-22",
   "label": "Uissigheim",
   "research": "The archival regest records a debt assigned to Ritter Albrecht von Rosenberg by Rochius, Amtmann of Grünsfeld. 1558-07-21_2.json explicitly identifies Rochius von Streitberg zu Greifenstein as the Grünsfeld Amtmann and names him alongside Albrecht von Rosenberg zu Boxberg in a Hohenlohe arbitration. Both men also appear among the sealers of the 1556 treaty in 1556-05-11.json. The shared official, office and chronology strongly support the Uissigheim Rosenberg identification. The regest leaves the Amtmann's surname incomplete and the comparison charters concern a separate transaction.",
@@ -14,13 +13,18 @@
       "english": "Letter of indemnity from Landgrave Ludwig Heinrich of Leuchtenberg for Amtmann zu Grünsfeld, Rochius von (...), concerning a debt that the latter had assigned to Albrecht von Rosenberg, Ritter. Co-sureties: the three brothers Reichhart, canon of Würzburg, Konrad, and Reinhard."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Albrecht von Rosenberg",
       "personTitle": [
         "Ritter"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "received assignment of a debt from the Amtmann of Grünsfeld, for which Landgrave Ludwig Heinrich of Leuchtenberg issued a letter of indemnity."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "grunsfeld"
     },

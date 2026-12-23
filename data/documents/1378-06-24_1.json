@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1378-06-24",
   "label": "Uissigheim",
   "entries": [
@@ -25,9 +24,10 @@
         "Edelknecht"
       ],
       "type": "generic",
-      "content": "paid Gerlach von Hohenlohe 230 gulden on behalf of Adolf of Mainz, who acknowledged owing Engelhard 230 gulden and a further 60 gulden for two horses lost in archiepiscopal service at Rockenhausen."
+      "content": "paid Gerlach von Hohenlohe 230 gulden on behalf of Archbishop Adolf, who acknowledged owing Engelhard that amount."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "adelsheim"

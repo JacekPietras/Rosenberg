@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1347-11-21",
   "place": "nuremberg",
   "label": "Uissigheim",
@@ -78,7 +77,7 @@
         "Vogt zu Dürn"
       ],
       "type": "generic",
-      "content": "held imperial dues that Emperor Charles IV granted to Kraft von Hohenlohe."
+      "content": "had held the Empire’s serfs on the Ohrnwald and along the Kocher on the Empire’s behalf."
     },
     {
       "person": "Kraft von Hohenlohe",
@@ -86,60 +85,13 @@
         "Graf"
       ],
       "type": "generic",
-      "content": "acquired serfs in the Ohrnwald from [vogt_zu_Durn]."
-    },
-    {
-      "person": "vogt_zu_Durn",
-      "type": "generic",
-      "content": "held imperial serfs in the Ohrenwald and along the Kocher on behalf of the Empire."
-    },
-    {
-      "person": "vogt_zu_Durn",
-      "personTitle": [
-        "Vogt zu Dürn"
-      ],
-      "type": "generic",
-      "content": "held imperial serfs in the Ohrenwald and along the Kocher on behalf of the Empire."
-    },
-    {
-      "person": "vogt_zu_Durn",
-      "personTitle": [
-        "Vogt zu Dürn"
-      ],
-      "type": "generic",
-      "content": "had his imperial serfs in the Ohrenwald and along the Kocher granted to Kraft von Hohenlohe and his heirs by Emperor Charles IV."
-    },
-    {
-      "person": "vogt_zu_Durn",
-      "personTitle": [
-        "Vogt zu Dürn"
-      ],
-      "type": "generic",
-      "content": "had held imperial serfs on the Ohrnwald and along the Kocher on behalf of the Empire."
-    },
-    {
-      "person": "Kraft von Hohenlohe",
-      "type": "generic",
-      "content": "received from King Karl IV and the Empire, for himself and his heirs, the serfs on the Ohrnwald and along the Kocher, including those formerly held by Eberhard von Rosenberg on behalf of the Empire."
-    },
-    {
-      "person": "Kraft von Hohenlohe",
-      "type": "generic",
-      "content": "was to hold and enjoy the granted serfs and protect and warrant them on the king’s behalf."
+      "content": "received from King Charles IV and the Empire, for himself and his heirs, the serfs on the Ohrnwald and along the Kocher, including those previously held by Eberhard von Rosenberg on the Empire’s behalf, and was to protect them for the king."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
-      "person": "König Karl",
-      "personTitle": [
-        "König"
-      ]
-    },
-    {
       "place": "nuremberg"
-    },
-    {
-      "place": "wallduern"
     }
   ]
 }

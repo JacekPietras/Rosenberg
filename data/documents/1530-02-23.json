@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1530-02-23",
   "label": "Uissigheim",
   "entries": [
@@ -16,5 +15,6 @@
       "type": "generic",
       "content": "is represented by a seal attached to the original charter granting Ewald von Hoffheim and Adelheid a mill at Niederdorfelden as a fief."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

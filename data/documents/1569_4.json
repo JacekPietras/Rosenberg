@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1569",
   "label": [
     "to review",
@@ -16,6 +15,14 @@
       "english": "Hohenlohe against Rosenberg: the excessive service demanded of subjects for the construction planned by the von Rosenberg lord. Dates: 1569. Extent: items 1–6."
     }
   ],
+  "facts": [
+    {
+      "subject": "the lords von Rosenberg",
+      "type": "generic",
+      "content": "were accused by Hohenlohe of imposing excessive labor service on subjects for a planned Rosenberg construction."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "hohenlohe"

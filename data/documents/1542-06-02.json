@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1542-06-02",
   "place": "Heinsheim",
   "label": "Uissigheim",
@@ -19,5 +18,6 @@
       "type": "death",
       "diedOn": "1542-06-02"
     }
-  ]
+  ],
+  "need_fact_review": false
 }

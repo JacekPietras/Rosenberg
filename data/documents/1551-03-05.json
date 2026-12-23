@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1551-03-05",
   "label": "Uissigheim",
   "entries": [
@@ -29,18 +28,12 @@
   ],
   "facts": [
     {
-      "person": "Friedrich von der Pfalz",
-      "personTitle": [
-        "Kurfürst"
-      ],
-      "type": "title"
-    },
-    {
       "person": "Michael von Rosenberg",
       "type": "generic",
       "content": "made an Abschied with Elector Friedrich II of the Palatinate concerning Boxberg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"

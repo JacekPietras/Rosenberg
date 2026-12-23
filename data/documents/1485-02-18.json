@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1485-02-18",
   "label": "Uissigheim",
   "entries": [
@@ -61,9 +60,10 @@
     {
       "person": "Michael von Rosenberg",
       "type": "generic",
-      "content": "acknowledged a debt to Philipp Hambrecht, altarist at Grünsfeld, together with his wife Agnes."
+      "content": "acknowledged a 100-gulden debt to Philipp Hambrecht, altarist at Grünsfeld, together with his wife Agnes."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "grunsfeld"

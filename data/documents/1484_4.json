@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1484",
   "label": "Uissigheim",
   "entries": [
@@ -10,9 +9,12 @@
       "english": "Friday after Saint Catherine’s Day. Philipp von Uissigheim – Weyprechtzimmern.\n\nSeal: Philipp von Uissigheim.\n\nDate range: 1484.\n\nExtent: one charter."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Philipp von Uissigheim"
+      "person": "Philipp von Uissigheim",
+      "type": "generic",
+      "content": "sealed a document concerning Wipprechtzimmern"
     }
-  ]
+  ],
+  "need_fact_review": false
 }

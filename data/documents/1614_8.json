@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1614-1617",
   "label": "Uissigheim",
   "entries": [
@@ -13,10 +12,15 @@
       "english": "Dispute between Mainz and Albrecht Christoph von Rosenberg concerning receipt of the hay tithe in the Gießer (?) district (near Osterburken)."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
-    },
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "was involved in a dispute with Kurmainz over receipt of the hay tithe on the Gießer district near Osterburken."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "mainz"
     },

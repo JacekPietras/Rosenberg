@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1531-11-28",
   "label": "Uissigheim",
   "entries": [
@@ -17,6 +16,7 @@
       "content": "served among the mediators of the marriage agreement between Eberhard Kämmerer von Worms, called von Dalberg, and Ursula von Hutten."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Dienheim"

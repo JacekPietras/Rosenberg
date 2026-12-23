@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1571",
   "label": "Uissigheim",
   "entries": [
@@ -10,15 +9,20 @@
       "english": "Proceedings in the case of Hans Jakob von Berlichingen, Amtmann zu Burg-Ebrach, against Hans Karius von Rosenberg concerning the seizure of the shepherd of Hüngheim (Hünger) and the impounding of two cows, or the right to drive and pasture livestock in the Rosenberg woods, at the Rote Rain, Seegrund, and Zipfel fields. Term: 1571–1573."
     }
   ],
+  "facts": [
+    {
+      "person": "Hans Karius von Rosenberg",
+      "type": "generic",
+      "content": "was involved in litigation concerning the restraint of the Hüngheim shepherd, seizure of two cows, and pasture and driving rights in Rosenberg woods."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans Jakob von Berlichingen",
       "personTitle": [
         "Amtmann zu Burg-Ebrach"
       ]
-    },
-    {
-      "person": "Hans Karius von Rosenberg"
     },
     {
       "place": "rosenberg-town"

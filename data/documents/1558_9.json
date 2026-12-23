@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1558",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,17 @@
       "english": "Disputes between the Counts of Hohenlohe and the Lords von Rosenberg.\n\nTerm: 1558–1573.\n\nContains: copy of an agreement between Count Ludwig Casimir von Hohenlohe-Neuenstein and Lord Zaisolph von Rosenberg zu Haltenbergstetten (1558).\n\nExtent: 4 letters."
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "personTitle": [
+        "zu Haltenbergstetten"
+      ],
+      "type": "generic",
+      "content": "made an agreement with Count Ludwig Casimir von Hohenlohe-Neuenstein."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "hohenlohe"
@@ -22,12 +32,6 @@
     },
     {
       "place": "rosenberg-town"
-    },
-    {
-      "person": "Zaisolph von Rosenberg",
-      "personTitle": [
-        "zu Haltenbergstetten"
-      ]
     }
   ]
 }

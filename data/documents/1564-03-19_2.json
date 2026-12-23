@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1564-03-19",
   "label": "Uissigheim",
   "entries": [
@@ -55,9 +54,10 @@
     {
       "person": "Albrecht von Rosenberg",
       "type": "generic",
-      "content": "reached a mediated settlement with the Palatinate’s official and cellarer at Boxberg over neighboring disputes."
+      "content": "reached a mediated settlement with the Palatinate’s Amtmann and cellarer at Boxberg over various neighboring disputes."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"

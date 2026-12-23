@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1206",
   "label": "Uissigheim",
   "entries": [
@@ -19,12 +18,20 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Arnold von Uissigheim",
+      "type": "generic",
+      "content": "transferred the estate called Rintburn at Dörlesberg to Bronnbach Abbey with the consent of Konrad and Ulrich von Dürn."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
-      "person": "Arnold von Uissigheim"
+      "place": "bronnbach"
     },
     {
-      "place": "bronnbach"
+      "place": "dorlesberg"
     },
     {
       "person": "Konrad von Dürn"

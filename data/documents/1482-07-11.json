@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1482-07-11",
   "label": "Uissigheim",
   "entries": [
@@ -22,14 +21,15 @@
     {
       "person": "Friedrich von Rosenberg",
       "type": "generic",
-      "content": "served as a councillor of the Pfalzgraf."
+      "content": "served as a counselor to Count Palatine Philipp."
     },
     {
       "person": "Friedrich von Rosenberg",
       "type": "generic",
-      "content": "obtained a decision from the cathedral dean of Speyer granting the Hubhof at Nußdorf to the Schultheiß’s son and his wife."
+      "content": "went with the Schultheiß to the cathedral dean of Speyer and obtained a ruling granting the Hubhof at Nußdorf to the Schultheiß’s son and his wife."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans von Heideck"

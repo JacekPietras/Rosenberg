@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1441-06-18",
   "label": "Uissigheim",
   "transcribed": true,
@@ -11,9 +10,15 @@
       "english": "St. John: Gravestone of Heinrich Peter Rosenberck, who died on 18 June 1441.\nIn the year 1441, on 18 June, Heinrich Peter Rosenberck, cantor of this church, died."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Heinrich Peter Rosenberg"
+      "person": "Heinrich Peter Rosenberg",
+      "personTitle": [
+        "Kantor dieser Kirche"
+      ],
+      "type": "death",
+      "diedOn": "1441-06-18"
     }
-  ]
+  ],
+  "need_fact_review": false
 }

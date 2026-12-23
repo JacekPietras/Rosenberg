@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1437-11-21",
   "label": "Uissigheim",
   "entries": [
@@ -21,25 +20,19 @@
       ]
     }
   ],
-  "facts": [
+  "need_fact_review": false,
+  "mention": [
+    {
+      "person": "Hans Rüd von Bödigheim"
+    },
+    {
+      "place": "sindolsheim"
+    },
     {
       "person": "Ulrich von Rosenberg",
       "personTitle": [
         "der Jüngere"
-      ],
-      "type": "generic",
-      "content": "sold his quarter share in the great and small tithes at Sindolsheim to Hans Rüdt von Bödigheim zu Eberstadt."
-    }
-  ],
-  "mention": [
-    {
-      "person": "Hans Rüd von Bödigheim",
-      "personTitle": [
-        "zu Eberstadt"
       ]
-    },
-    {
-      "place": "sindolsheim"
     }
   ]
 }

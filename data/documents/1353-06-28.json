@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1353-06-28",
   "place": "Mainz",
   "label": "Uissigheim",
@@ -21,6 +20,7 @@
       "content": "consented, as a guardian of the Mainz foundation, to the assignment of an annual income from the Bede at Aschaffenburg to Wernher von Stoghein and his wife Burgel."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aschaffenburg"

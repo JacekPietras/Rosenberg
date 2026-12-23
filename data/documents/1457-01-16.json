@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1457-01-16",
   "label": "Uissigheim",
   "entries": [
@@ -28,9 +27,10 @@
         "Amtmann zu Bischofsheim"
       ],
       "type": "generic",
-      "content": "granted the Nuremberg merchants safe conduct to the Frankfurt Lent fair on the Archbishop of Mainz’s orders."
+      "content": "granted the Nuremberg merchants safe conduct to the Frankfurt Lent fair on the Archbishop of Mainz’s orders"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "mainz"

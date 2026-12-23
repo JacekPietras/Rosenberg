@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1385",
   "label": "Uissigheim",
   "entries": [
@@ -36,6 +35,7 @@
       "of": "Hans Pahl"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans Pahl"

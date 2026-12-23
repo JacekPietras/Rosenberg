@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1545",
   "label": [
     "to review",
@@ -16,6 +15,14 @@
       "english": "Claims by Hohenlohe-Neuenstein against Hatzfeldt for restitution of the tenth of the income due to him from the reverted Hohenlohe fiefs of the lords von Rosenberg, and for redemption of the shares ceded or sold to Hatzfeldt by the other Hohenlohe houses.\n\nPeriod: (1545, 1553, 1585, 1638–1640) 1646–1661\n\nExtent: 1 volume, folios 1–156"
     }
   ],
+  "facts": [
+    {
+      "subject": "the lords von Rosenberg",
+      "type": "generic",
+      "content": "were the former holders of Hohenlohe fiefs for which Hohenlohe-Neuenstein sought restoration from Hatzfeld, and sought to redeem shares Hohenlohe had transferred or sold to other houses."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "hohenlohe"

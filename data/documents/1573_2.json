@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1573-1588",
   "label": "Uissigheim",
   "entries": [
@@ -12,11 +11,12 @@
   ],
   "facts": [
     {
-      "subject": "the von Rosenberg family and the Bishopric of Würzburg",
+      "subject": "the von Rosenberg family",
       "type": "generic",
-      "content": "were involved in court proceedings over sheep grazing at Waldmannshofen."
+      "content": "was involved in court proceedings against Würzburg and the Truchsessen family over sheep drives at Waldmannshofen."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aub"

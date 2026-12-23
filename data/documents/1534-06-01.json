@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1534-06-01",
   "label": [
     "to review",
@@ -16,15 +15,20 @@
       "english": "Hans von Rosenberg’s acknowledgment of his three-year service as a household retainer.\n\nHans von Rosenberg confirms that Archbishop Albrecht of Mainz has accepted him for three years as a household retainer.\n\nThe [here-inserted] letter of appointment sets out the retainer’s rights and duties. Among other things, he must remain equipped with four warhorses, two servants, and a boy, and personally serve from his household when the archbishop, his governor, the marshal, or other captains summon him in writing. During service, Hans, his men, and horses are to receive food, fodder, and shoeing. Verifiable losses of warhorses are to be compensated. In disputes, the steward and marshal, or two councillors appointed for the purpose, will decide.\n\nAs annual pay Hans is to receive 60 gulden from the archbishop’s chamber, calculated at 26 albus to the gulden, as well as two servant’s outfits.\n\nHans has pledged faithfully and sworn to God and the saints to be loyal, faithful, and obedient to the archbishop, to protect him and his see from harm, and to promote their benefit.\n\nThe archbishop announces that he will press his secret seal onto the back of this letter. Given on Monday after Trinity, 1534.\n\nHans von Rosenberg announces that he will press his signet onto this acknowledgment."
     }
   ],
+  "facts": [
+    {
+      "person": "Hans von Rosenberg",
+      "type": "generic",
+      "content": "acknowledged his appointment by Archbishop Albrecht of Mainz for three years as a Diener von Haus aus, receiving annual pay of 60 gulden and two servant’s garments in return for armed service when called."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Erzbischof Albrecht",
       "personTitle": [
         "Erzbischof zu Mainz"
       ]
-    },
-    {
-      "person": "Hans von Rosenberg"
     }
   ]
 }

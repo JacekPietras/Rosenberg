@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1529-07-24",
   "label": [
     "to review",
@@ -16,6 +15,14 @@
       "english": "Hans von Rosenberg’s oath of reconciliation.\n\nI, Hans von Rosenberg, confirm by this letter: The prince and lord, Lord Albrecht, cardinal priest of the Roman Church, Archbishop of Mainz and Magdeburg, elector and primate, administrator of Halberstadt, Margrave of Brandenburg, etc., my ‘most gracious lord’, had me imprisoned here at Aschaffenburg for various acts I committed in word and deed, including withholding certain revenues, coercion and assault, and especially violations of safe conduct against the archbishop and his subjects living in the Schupf district, as well as against the League’s ally of Dottenheim. At the humble request of my friends, I was graciously allowed to appear for questioning about my actions. These examinations were duly completed in the presence of my brother, cousin, brother-in-law, and friends on both sides, etc.\n\nAt my friends’ request, the archbishop has pardoned me as follows:\n\nI must and will be grateful to the archbishop.\n\nWithout coercion, I have faithfully promised and sworn by God and the saints, and hereby do so by this letter, not to avenge, punish, or oppose my imprisonment or its circumstances against the archbishop, his successors, the two sees, their subjects and allies, clergy or laypeople, or those bound to them—especially the Amtleute and Schultheißen at Bischofsheim and Königshofen, and others who gave advice, help, or support in my imprisonment—either by word or deed, secretly or publicly, myself or through another acting for me, in or out of spiritual or secular court.\n\nIf, apart from my imprisonment and its circumstances, I have a claim against the archbishop, his successors, or the See of Mainz, I must and will pursue it only in the proper places according to imperial law and justice.\n\nI further bind myself by my vows and oaths to carry out without objection those points and articles that I have specifically been ordered to fulfill outside this instrument.\n\nLikewise, I shall and will comply with the settlement and award, use no force in future against the subjects of the Schupf district or others bound to the archbishop, but leave them and their people to their old customs without any oppression, and conduct myself as a faithful vassal.\n\nTo attest to this, I have affixed my inherited seal to this letter.\n\nGiven and done on Saturday, the eve of St James’s Day, 1529."
     }
   ],
+  "facts": [
+    {
+      "person": "Hans von Rosenberg",
+      "type": "generic",
+      "content": "was imprisoned at Aschaffenburg and examined in the presence of his brother, cousin, brother-in-law, and friends; the archbishop later granted him terms of reconciliation."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aschaffenburg"
@@ -28,9 +35,6 @@
     },
     {
       "place": "dottenheim"
-    },
-    {
-      "person": "Hans von Rosenberg"
     },
     {
       "place": "koenigshofen"

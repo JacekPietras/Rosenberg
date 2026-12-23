@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1276-07-18",
   "label": "Uissigheim",
   "entries": [
@@ -14,9 +13,10 @@
     {
       "person": "Eckehard Rosenberg",
       "type": "generic",
-      "content": "offered his rents at Durrebach, Bogenleiten, Schoennowe, and in Blecha street as a fief to Bertold, Bishop of Würzburg."
+      "content": "offered his rents at Durrebach, Bogenleiten, Schoennowe, and Blecha street as a fief to Bertold, Bishop of Würzburg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Berthold",

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1605-06-29",
   "label": "Uissigheim",
   "research": "The Nuremberg notarial abstract quotes a signed statement by Georg Sigmund von Rosenberg zu Haldenbergstetten and Martin Konrad von Eyb as guardians for Gottfried von Seckendorff’s sons. 1605-01-07.json identifies the same guardians and wards, and 1586-08-08.json establishes Georg Sigmund’s Franconian Haltenbergstetten fief.",
@@ -14,13 +13,18 @@
       "english": "Johann Müller von Brichßenstatt, imperial notary and guardianship clerk of the city of Windßheim, records that, in the presence of Hans Walch of Vntern Alten Bernheim and Hans Himler of Obernzenn as witnesses, the bailiffs Georg Müller of the latter place and Johann Friedrich Textor of Unternzenn appeared before him on behalf of the guardians of the sons Albrecht Ludwig and Hans Christoph of the late Gotfried von Seckendorf, at the house of the innkeeper Konrad Hornawer in Westheim. They stated that, contrary to Hans Wolfgang von Seckendorf's claim, the fourth part of the tithes at Westheim was held in fief not from him alone but also from their lordship. According to a statement dated the 18th of the month, sealed by the guardians Georg Siegmund von Rosenberg zu Haldenbergstetten and Martin Konrad von Eyb zu Dörtzbach also in the name of their fellow guardian Joachim Gottfried von Sekkendorff zu Vllstadt, submitted by Textor and read aloud by the notary, their wards had also inherited from the late Hans Gotfried von Seckendorf, canon of Bamberg and holder of the early Mass benefice at Obernzenn, but Hans Wolf had excluded them from the allocation of the benefice's properties. Hans Wolf intends to produce testimony from family members that the Aberdar line has rights only in the schoolhouse, because the tithe at Westheim was founded by the Gutend line."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Georg Siegmund von Rosenberg",
       "personTitle": [
         "zu Haltenbergstetten"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "acted as guardian for the sons of the late Gottfried von Seckendorff in a dispute over their inheritance of a share of the tithe at Westheim and benefice property at Obernzenn."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Gotfried von Seckendorf"
     },

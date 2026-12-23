@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1448-10-24",
   "place": "Heidelberg",
   "label": "Uissigheim",
@@ -12,6 +11,17 @@
       "english": "Ludwig, Kurfürst, certifies as follows. He had scheduled a hearing at Heidelberg before his councillors for September 9 between Friedrich, Pfalzgraf, and Jakob, Markgraf, both Grafen von Spanheim, on one side, and Gerhard von Daun, Wildgraf zu Daun and Kirburg and Rheingraf zum Stein, on the other. His councillors were Konrad von Rosenberg, Ritter and Hofmeister, as judge; Master Hans Riss and Master Konrad Degen, professors of canon law; Master Hans Laudenberg, professor of civil law; Master Hans Crust, custodian of Worms Cathedral and licentiate in Holy Scripture; Heinrich von Fleckenstein, Hans von Helmstatt zu Gronbach, Hans Landschad von Steinach, Michil Moßbach, and Wendel von Gemmingen as assessors.\n\nHans von Enzberg, advocate for Friedrich, Pfalzgraf and Jakob, Markgraf, had the judgment most recently pronounced by Ludwig, Kurfürst (no. 6806) read aloud. He argued that it was common knowledge that the two princes were heirs of Walram von Spanheim, Graf, and of the County of Spanheim; since they had been ordered to produce proof, he now submitted testimony (no. 6827) from nobles and towns. In response, Heinrich von Morßheim, acting for Gerhard, Graf, argued that the two princes had summoned him to Rottweil and thereby forced him into court; in view of the written obligation and the judgment, he hoped they had not satisfied the requirement. Hans von Enzberg replied that the two lords had acted as they did concerning the written obligation because Gerhard, Graf had refused to fulfil it. He requested a legal decision on whether his lords had fulfilled their duty by submitting the attached testimony, offering that they would do whatever else the law required.\n\nVon Morßheim objected that the noble witnesses were the two princes’ vassals and the towns belonged to the County of Spanheim. The testimony said only how the County of Spanheim had passed from one person to another, not how closely Lady Elisabeth and both Grafen Johann von Spanheim were related to the two princes. The written obligations, he said, showed that the Rhinegraves had bound themselves to Walram von Spanheim, Graf, and his heir, the Graf von Spanheim, Lord of Kreuznach. The county had been divided into two in shield and arms, and they were “so closely related that they could have given their children to one another.” Lady Elisabeth was of the line of Walram von Spanheim, Graf, which had died out in the male line. He therefore held that, since the obligation named the Grafen von Spanheim, the women had not inherited it; nor had any Rhinegrave made such an obligation to the lady, so Graf Johann could not have inherited it from her. He did not know whether the two princes were equally close heirs; the testimony said nothing about this, and the judgment required them to prove that they were heirs of Walram von Spanheim, Graf. Hans von Enzberg then had the Rhinegraves’ written obligations read aloud and argued that “the evidence together with the testimony and the offer of his lords should suffice.”\n\nAfter further arguments, the councillors imposed a recess of three days and six weeks and set another hearing for October 22, to hear judgment the following day concerning the evidence submitted. Since both parties were then personally at Heidelberg, they asked that the judgment be extended until today. Ludwig, Pfalzgraf thereupon summoned his councillors—Philipps von Katzenelnbogen, Graf; Hesse von Leiningen, Graf; Philipps von Katzenelnbogen der Jüngere, Graf; Martin von Helmstatt, Ritter; Master Bartholome von Sant Trudden and Master Hans Guldenkopff, both professors of canon law; Conrait von Lengenfeld; Jorg von Bach; Eberhard von Sickingen; Hans von Gemmingen; Diether von Sickingen; Philips von Odenheim; Ulrich von Rosenberg; and Hans von Wachenheim—and with them unanimously gives judgment that his cousin Friedrich, Pfalzgraf and his brother-in-law Jakob, Markgraf have not proved that they are heirs of Walram, Graf von Spanheim."
     }
   ],
+  "facts": [
+    {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "Hofmeister"
+      ],
+      "type": "generic",
+      "content": "Served as judge on Elector Ludwig’s council in a dispute between the Palatine counts of Sponheim and Gerhard Wildgraf of Daun."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Diether von Sickingen"

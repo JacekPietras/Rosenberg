@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1395-01-27",
   "place": "heidelberg",
   "label": "Uissigheim",
@@ -46,6 +45,7 @@
       "of": "eberhard_jagstberg"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"

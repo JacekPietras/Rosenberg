@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1451-04-16",
   "label": [
     "to review",
@@ -24,15 +23,22 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Georg von Hartheim",
+      "type": "spouse",
+      "of": "Walpurga von Rosenberg"
+    },
+    {
+      "person": "Walpurga von Rosenberg",
+      "type": "generic",
+      "content": "sold with her husband Georg von Hartheim their income from the smith’s holding in Höpfingen to Hans von Hartheim and Else Gebelein of Obrigheim for 50 Rhenish florins."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
-      "person": "Georg von Hartheim"
-    },
-    {
       "person": "Hans von Hartheim"
-    },
-    {
-      "person": "Walpurga von Rosenberg"
     }
   ]
 }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1639-1641",
   "label": "Uissigheim",
   "research": "The catalogue describes this numbered group of lists or papers collectively; it does not identify each individual document.",
@@ -11,6 +10,14 @@
       "english": "Property holdings of the Lords von Rosenberg and their heirs.\n\nTime span: 1532, 1577-1582, 1594-1602, 1629-1641\n\nContents: Contains: 8. Fol.64 Lists of outstanding capital of the Rosenberg property heirs, 1639-1641"
     }
   ],
+  "facts": [
+    {
+      "subject": "the Rosenberg allodial heirs",
+      "type": "generic",
+      "content": "had outstanding capital recorded in account lists."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

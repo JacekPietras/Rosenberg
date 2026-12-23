@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1609-07",
   "label": "Uissigheim",
   "entries": [
@@ -28,6 +27,7 @@
       "content": "sealed the agreement concerning hunting rights and tithes."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Georg Friedrich von Seckendorf"

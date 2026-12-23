@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1534-02-24",
   "label": "Uissigheim",
   "entries": [
@@ -28,6 +27,7 @@
       "content": "agreed with his subjects at Buch on the annual labor services they owed."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "buch"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1526",
   "label": "Uissigheim",
   "entries": [
@@ -17,7 +16,8 @@
     {
       "person": "Zaisolph von Rosenberg",
       "type": "generic",
-      "content": "wrote to Markgraf Casimir concerning the questioning of noble witnesses."
+      "content": "wrote to Margrave Casimir concerning the questioning of noble witnesses."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

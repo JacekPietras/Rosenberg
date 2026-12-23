@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1542-02-22",
   "label": "Uissigheim",
   "entries": [
@@ -13,6 +12,17 @@
       "english": "Ritter Casimir von Seckendorf zu Kresberg declares that he has borrowed 4,000 Rhenish gulden from Wilhelm von Seckendorf zu Bertelsdorff, who also acts on behalf of the “maiden” Dorothea von Seckendorf and the children of the late Friedrich von Lidwach. The amount is part of the 5,500 Rhenish gulden that they received that same day from Florian von Seckendorff and had inherited from Pauls von Seckendorf. He undertakes to repay it, together with 200 gulden interest, on the Feast of St. Peter’s Chair, 1543 [22 February], in Onoltzbach or Ornbawr. Place of lodging: Onoltzbach or Ornbawr.\nWitnesses: 1. Erasmus von Seckendorf zu Obernzen; 2. Philipp von Finsterloch zu Lautenbach; 3. Velten von Munsterbergk, Ritter; 4. Maximilian Wolf zu Burckfarnbach; 5. Hans von Seckendorf, Pfleger zu Wernfels; 6. Stefan Zobell; 7. Friedrich von Lentersheim, Amtmann zu der Neuenstat an der Aysch; 8. Jordian von Seckendorff zu Buchklingen; 9. Wolfgang von Rosenberg zu Obernsteten; 10. Arnold von Seckendorf, Pfleger zu Wemding.\nSeals: 1. issuer; 2–11. witnesses 1–10."
     }
   ],
+  "facts": [
+    {
+      "person": "Wolfgang von Rosenberg",
+      "personTitle": [
+        "zu Oberstetten"
+      ],
+      "type": "generic",
+      "content": "was a witness to Casimir von Seckendorf’s acknowledgment of a 4,000-gulden loan."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Arnold von Seckendorf"
@@ -46,12 +56,6 @@
     },
     {
       "person": "Wilhelm von Seckendorf"
-    },
-    {
-      "person": "Wolfgang von Rosenberg",
-      "personTitle": [
-        "zu Oberstetten"
-      ]
     }
   ]
 }

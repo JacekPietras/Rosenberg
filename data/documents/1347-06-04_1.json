@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1347-06-04",
   "place": "Mainz",
   "label": "Uissigheim",
@@ -24,25 +23,10 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "served as one of the guardians of the Archbishopric of Mainz."
-    },
-    {
-      "person": "Eberhard von Rosenberg",
-      "personTitle": [
-        "Ritter"
-      ],
-      "type": "generic",
-      "content": "with the other guardians, sold the villages of Trösel and Löhrbach to Anselm von Hemsbach."
-    },
-    {
-      "person": "Eberhard von Rosenberg",
-      "personTitle": [
-        "Ritter"
-      ],
-      "type": "generic",
-      "content": "with the other guardians of Mainz sold the villages Trösel and Löhrbach to Anshelm von Hemsbach with right of redemption."
+      "content": "with the other guardians of Mainz sold the villages of Trösel and Löhrbach to Anshelm von Hemsbach for 842 pounds, 6 shillings, and 8 Heller, with right of redemption."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans von Bellersheim",

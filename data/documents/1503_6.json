@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1503",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,7 @@
       "english": "Copies of agreements between Hohenlohe, the Lords von Rosenberg, and the Counts von Hatzfeld concerning the jointly held communities of Vorbachzimmern and Laudenbach, and disputes in the Bartenstein district.\n\nDate range: (1503), 1569, 1593.\n\nExtent: 3 documents."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "hohenlohe"
@@ -19,6 +19,9 @@
     },
     {
       "place": "schloss-bartenstein"
+    },
+    {
+      "place": "vorbachzimmern"
     }
   ]
 }

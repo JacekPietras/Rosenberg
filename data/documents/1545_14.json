@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1545",
   "label": "Uissigheim",
   "entries": [
@@ -13,10 +12,15 @@
       "english": "Receipt issued by Albrecht von Rosenberg for 10,000 gulden in gold, paid to him for the release of Hieronymus Paumgartner, Herr, and Christoph Gröter (copy)."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
-    },
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "issued a receipt for 10,000 gold florins paid for the release of Hieronymus Paumgartner and Christoph Gröter."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Hieronymus Paungartner"
     }

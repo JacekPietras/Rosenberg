@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1341-04-30",
   "label": "Uissigheim",
   "entries": [
@@ -22,10 +21,32 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Eberhard von Rosenberg"
+      "person": "Eberhard von Rosenberg",
+      "personTitle": [
+        "Vogt zu Nagelsberg"
+      ],
+      "type": "spouse",
+      "of": "Wyclo"
     },
+    {
+      "person": "Eberhard von Rosenberg",
+      "personTitle": [
+        "Vogt zu Nagelsberg"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "simmringen"
+      ],
+      "estateType": "sold",
+      "propertyType": "rent",
+      "tenure": "allodial",
+      "description": "Sold a recurring grain rent of six Malter of rye, measured by the Niedernhall measure, from his allodial property at Simmringen; Apel Helbling cultivated the property."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "grunsfeld"
     },
@@ -37,6 +58,9 @@
     },
     {
       "place": "schoental-monastery"
+    },
+    {
+      "place": "simmringen"
     }
   ]
 }

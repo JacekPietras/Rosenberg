@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1432-05-01",
   "label": "Uissigheim",
   "entries": [
@@ -18,15 +17,20 @@
       "english": "Wilhelm von Wattenheim and his wife Gertrud Gauwer von Heppenheim acknowledged a debt of 32 florins to Hans von Sickingen and pledged eight acres between Kettenheim and Egersheim. Because the fields had been granted as a fief by Wernher Winther von Alzey, his consent was required. He is identified as a knight and named as a sealer; his seal is no longer extant.\n\nPublished regest excerpt: “Da die 8 Morgen Acker dem Ehepaar von Wernher Winther von Alzey als Lehen übertragen worden sind”\n\nSource note: The catalog identifies Wernher Winther von Alzey as the fief lord and Wernher Winther von Alzey, knight, as the sealer; seal 1 is missing.\n\nVerification: Catalog metadata verified; the medieval manuscript was not fully transcribed."
     }
   ],
-  "mention": [
-    {
-      "person": "Hans von Sickingen"
-    },
+  "facts": [
     {
       "person": "Wernher Winther von Alzey",
       "personTitle": [
         "Ritter"
-      ]
+      ],
+      "type": "generic",
+      "content": "was named as the fief lord whose consent was required for the pledge of eight Morgen of fields between Kettenheim and Egersheim, and was named as a sealer."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "person": "Hans von Sickingen"
     }
   ]
 }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1492-03-08",
   "label": "Uissigheim",
   "entries": [
@@ -19,10 +18,17 @@
       "personTitle": [
         "Ritter"
       ],
-      "type": "generic",
-      "content": "received Schloss Uttenhofen as a fief from Bishop Wilhelm of Eichstätt."
+      "type": "estate",
+      "placeIds": [
+        "uttenhofen"
+      ],
+      "estateType": "acquired",
+      "propertyType": "castle",
+      "tenure": "fief",
+      "description": "Received Uttenhofen Castle as a fief from Bishop Wilhelm of Eichstätt."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "uttenhofen"

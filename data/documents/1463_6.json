@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1463",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Correspondence with the other co-heirs of the Schüpf condominium (Ulrich von Rosenberg, Heinrich Zobel zu Giebelstadt, Engelhard von Seinsheim) concerning the depredations of Georg von Dottenheim. Roll, copies.\n\nDate range: 1463–1464\n\nContents: Also includes a dispute with Martin von Dottenheim.\n\nExtent: roll"
     }
   ],
+  "facts": [
+    {
+      "person": "Ulrich von Rosenberg",
+      "type": "generic",
+      "content": "was included among the Schüpf co-owners in correspondence about attacks by Jörg von Dottenheim."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Engelhard von Seinsheim"
@@ -28,9 +35,6 @@
     },
     {
       "place": "oberschuepf"
-    },
-    {
-      "person": "Ulrich von Rosenberg"
     }
   ]
 }

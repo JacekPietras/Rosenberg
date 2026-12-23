@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1419",
   "label": [
     "to review",
@@ -16,10 +15,20 @@
       "english": "Rembot Streckfus sells certain properties, their bailiwick rights and rents at Großallmerspann to Comburg for an annual life annuity of 15 gulden, payable for as long as he and his wife live.\nParchment. 4 seals: (1) Rimbold Streckfuß; (2) Barbara von Rosenberg, his wife; (3) Conrad von Ellrichshausen; (4) Fritz Keckenhausen (?).\n\nTerm: 1419\n\nExtent: 1 document"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Barbara von Rosenberg"
+      "person": "Rembot Streckfuß",
+      "type": "spouse",
+      "of": "Barbara von Rosenberg"
     },
+    {
+      "person": "Barbara von Rosenberg",
+      "type": "generic",
+      "content": "Sealed her husband Rembot Streckfuß’s sale of goods and rents to Comburg."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "comburg-stiftskirche"
     }

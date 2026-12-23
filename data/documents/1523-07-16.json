@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1523-07-16",
   "label": "Uissigheim",
   "entries": [
@@ -37,6 +36,7 @@
       "content": "mediated the marriage agreement between Hans von Ingelheim and Else von Reifenberg and was named among its sealers."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Eberhard von Ingelheim"

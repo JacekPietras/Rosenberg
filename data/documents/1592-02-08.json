@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1592-02-08",
   "label": "Uissigheim",
   "entries": [
@@ -26,6 +25,7 @@
       "of": "Felizitas von Rosenberg"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Burkhard von Berlichingen"

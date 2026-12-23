@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1519",
   "label": "Uissigheim",
   "entries": [
@@ -31,6 +30,7 @@
       "term": "Vettern"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Casimir",

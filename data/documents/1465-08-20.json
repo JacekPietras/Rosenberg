@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1465-08-20",
   "label": "Uissigheim",
   "entries": [
@@ -14,9 +13,10 @@
     {
       "person": "Michael von Rosenberg",
       "type": "generic",
-      "content": "represented Erhard Hart, a citizen of Sinsheim, Kunz and Hensel the furriers of Hofen, Kunz Payer von Mühlenbach, Hans Nobel von Hilsbach, and Hensel Egstain von Weiler in their lawsuit against the city of Heilbronn before the Rottweil court."
+      "content": "represented Erhard Hart and the other named plaintiffs in their lawsuit against Heilbronn before the Rottweil court; the court referred them to Heilbronn’s mayor and court to receive justice within six weeks and three days"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "heidelberg"

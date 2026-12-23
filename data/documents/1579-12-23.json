@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1579-12-23",
   "label": "Uissigheim",
   "entries": [
@@ -14,13 +13,16 @@
     {
       "subject": "the von Rosenberg family",
       "type": "generic",
-      "content": "as heirs to fiefs litigated the separation of fiefs from allodial property against the von Wolfskeel family, heirs to Hans Eucharius von Rosenberg’s allodial property."
+      "content": "litigated against the Wolfskeel family over separation of fiefs from the allodial property of the deceased Hans Eucharius von Rosenberg."
+    },
+    {
+      "person": "Hans Karius von Rosenberg",
+      "type": "death",
+      "diedBefore": "1579"
     }
   ],
+  "need_fact_review": false,
   "mention": [
-    {
-      "person": "Hans Karius von Rosenberg"
-    },
     {
       "place": "rosenberg-town"
     },

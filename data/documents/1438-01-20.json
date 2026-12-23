@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1438-01-20",
   "place": "Würzburg, Frauenberg",
   "label": "Uissigheim",
@@ -24,6 +23,7 @@
       "content": "served as a judge at the Würzburg court in the dispute between Wilhelm von Henneberg, Graf and Caspar von Bibra and his cousins."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht Truchsess"

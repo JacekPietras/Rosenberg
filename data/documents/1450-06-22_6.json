@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1450-06-22",
   "place": "Bamberg",
   "label": "Uissigheim",
@@ -12,6 +11,17 @@
       "english": "Gotfried von Würzburg, Bischof; Sylvester von Chiemsee, Bischof; Friedrich, Pfalzgraf; Hanns von Neitperg and Master Ulrich Ryedrer, councillors of the Roman King; Jorg von Hennenberg, Graf; Jorg Fuchs zu Sweinsheubten, Hofmeister of the Bishop of Würzburg; Jobst von Venningen, Deutschordensmeister; Hesse von Leiningen, Graf; Peter von Talheim, Hofmeister; and Ulrich von Rosenberg, Marschall, councillor of the Pfalzgraf; Johanns Dustier, Dompropst zu Breslau and councillor of Erzbischof Friedrich von Salzburg; and Ott Pyentzenawer zu Kemnaten and Jakob Putrich zu Reichartzhawsen, councillors of Herzog Albrecht von Bayern, mediate a provisional amicable settlement in the feud between Jakob, Markgraf, and the Swabian League of Towns, caused by a breach of safe conduct and the killing of the Margrave’s bailiff at Hoenwardt in Diefenbronn, pending final resolution of their dispute before the Roman King. The captured castles, houses, etc., are to be returned by both sides in the condition in which they currently stand; those who have forfeited their fiefs are to be re-enfeoffed. Hereditary homage and obligations imposed by force are declared void. Everything done during the feud is to be forgotten; prisoners are to be released upon swearing an oath of non-retaliation, and ransoms and “money demanded” are to be remitted. Hostilities are to cease at sunrise on July 3, and peaceful relations are to begin.\n\nBesides the issuers, the following seal: Albrecht von Brandenburg, Markgraf, and Hanns von Enzberg, councillor of Baden, as representatives of Jakob, Markgraf; Stephan Hangenor of Augsburg, Mang Kraft of Ulm, and Hanns Aingehurn of Nördlingen as representatives of the towns."
     }
   ],
+  "facts": [
+    {
+      "person": "Ulrich von Rosenberg",
+      "personTitle": [
+        "Marschall"
+      ],
+      "type": "generic",
+      "content": "As a Palatine councillor, helped mediate a provisional settlement in the feud between Margrave Jakob and the Swabian League."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Brandenburg",
@@ -27,9 +37,6 @@
     },
     {
       "person": "Peter von Talheim"
-    },
-    {
-      "person": "Ulrich von Rosenberg"
     },
     {
       "place": "wurzburg"

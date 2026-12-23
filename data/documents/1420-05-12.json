@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1420-05-12",
   "place": "Aschach",
   "label": "Uissigheim",
@@ -21,14 +20,10 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "was named in communications concerning a dispute with Rothenburg before the Würzburg regional court, which the bishop intended to settle amicably."
-    },
-    {
-      "person": "Kunz von Rosenberg",
-      "type": "generic",
-      "content": "was named in communications concerning a dispute with Rothenburg before the Würzburg regional court, which the bishop intended to settle amicably."
+      "content": "was named, together with Kunz von Rosenberg, in communications concerning their past claim against Rothenburg before the Würzburg regional court; the bishop intended to settle the dispute amicably."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Hans",
@@ -38,6 +33,9 @@
     },
     {
       "person": "Erkinger von Seinsheim"
+    },
+    {
+      "person": "Kunz von Rosenberg"
     },
     {
       "place": "rothenburg"

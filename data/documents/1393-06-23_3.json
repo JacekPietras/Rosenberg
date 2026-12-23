@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1393-06-23",
   "label": "Uissigheim",
   "entries": [
@@ -46,18 +45,9 @@
       "person": "Elisabeth von Erligheim",
       "type": "generic",
       "content": "was authorized to endow the Mass with fiefs from Boxberg Castle at Gommersdorf, Angeltürn, and Wölchingen."
-    },
-    {
-      "person": "Ruprecht",
-      "personTitle": [
-        "Kurfürst",
-        "Pfalzgraf bei Rhein",
-        "der Ältere"
-      ],
-      "type": "generic",
-      "content": "authorized Elisabeth von Erligheim to endow a perpetual Mass at the altar of Our Lady in Wölchingen using the specified fiefs."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"

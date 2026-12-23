@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1484-03-28",
   "label": "Uissigheim",
   "entries": [
@@ -57,34 +56,39 @@
   ],
   "facts": [
     {
-      "person": "Arnold von Rosenberg",
+      "person": "Michael von Rosenberg",
       "type": "sibling",
-      "of": "Michael von Rosenberg"
-    },
-    {
-      "person": "Friedrich von Rosenberg",
-      "type": "sibling",
-      "of": "Michael von Rosenberg"
+      "of": "Arnold von Rosenberg"
     },
     {
       "person": "Michael von Rosenberg",
       "type": "sibling",
-      "of": "Christiana von Rosenberg"
+      "of": "Friedrich von Rosenberg"
     },
     {
       "person": "Arnold von Rosenberg",
       "type": "sibling",
-      "of": "Christiana von Rosenberg"
+      "of": "Friedrich von Rosenberg"
+    },
+    {
+      "person": "Michael von Rosenberg",
+      "type": "sibling",
+      "of": "Christiana"
+    },
+    {
+      "person": "Arnold von Rosenberg",
+      "type": "sibling",
+      "of": "Christiana"
     },
     {
       "person": "Friedrich von Rosenberg",
       "type": "sibling",
-      "of": "Christiana von Rosenberg"
+      "of": "Christiana"
     },
     {
       "person": "Gotfried von Stockheim",
       "type": "spouse",
-      "of": "Christiana von Rosenberg"
+      "of": "Christiana"
     },
     {
       "person": "Gotfried von Stockheim",
@@ -107,37 +111,29 @@
     {
       "person": "Michael von Rosenberg",
       "type": "generic",
-      "content": "owed an annual annuity to Gotfried von Stockheim as a marriage portion for their sister Christine, together with his brothers Arnold and Friedrich von Rosenberg."
-    },
-    {
-      "person": "Arnold von Rosenberg",
-      "type": "generic",
-      "content": "owed an annual annuity to Gotfried von Stockheim as a marriage portion for his sister Christine, together with his brothers Michael and Friedrich von Rosenberg."
-    },
-    {
-      "person": "Friedrich von Rosenberg",
-      "type": "generic",
-      "content": "owed an annual annuity to Gotfried von Stockheim as a marriage portion for his sister Christine, together with his brothers Michael and Arnold von Rosenberg."
+      "content": "jointly owed his brother-in-law Gotfried von Stockheim an annual rent of 50 gulden from 1,000 gulden principal as marriage portion for their sister Christine, together with his brothers Arnold and Friedrich"
     },
     {
       "person": "Michael von Rosenberg",
       "type": "generic",
-      "content": "assumed sole responsibility for the annuity debt owed to Gotfried von Stockheim."
+      "content": "assumed sole responsibility for the annual rent debt to Gotfried von Stockheim"
     },
     {
-      "person": "Arnold von Rosenberg",
-      "type": "generic",
-      "content": "transferred his share in the three lakes and ditches at Boxberg to Michael von Rosenberg."
+      "person": "Michael von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "boxberg-town"
+      ],
+      "estateType": "acquired",
+      "propertyType": "other",
+      "tenure": "unknown",
+      "description": "Received his brothers Arnold and Friedrich’s shares in the three lakes and ditches at Boxberg in return for assuming the debt to Gotfried von Stockheim."
     },
     {
-      "person": "Friedrich von Rosenberg",
+      "person": "Georg von Rosenberg",
       "type": "generic",
-      "content": "transferred his share in the three lakes and ditches at Boxberg to Michael von Rosenberg."
+      "content": "sealed the agreement"
     }
   ],
-  "mention": [
-    {
-      "place": "boxberg-town"
-    }
-  ]
+  "need_fact_review": false
 }

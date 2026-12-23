@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1621",
   "label": "Uissigheim",
   "research": "The archive abstract identifies Georg Sigmund von Rosenberg, his wife Veronica Susanna née Wolfskeel and her claim on Haltenbergstetten. Neumaier identifies Georg Sigmund zu Haltenbergstetten among the brothers of the Uissigheim Rosenberg family (https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/24829/file/BLB_Neumaier_Odenwald_Reichsritterschaft.PDF#page=34); Biedermann, data/books/bidermann_1751.json, independently names his wife Veronica Susanna Wolffskeel. The volume includes a 1621 dower permission and later papers.",
@@ -11,10 +10,20 @@
       "english": "Claim by Veronica Susanna Zorn von Bulach, née von Wolfskeel, widow of Georg Siegmund von Rosenberg, to 12,000 gulden from the Würzburg fief of Haltenbergstetten Castle and lordship; settlement between her brothers Johann Erhardt and Julius Albrecht von Wolffskeel on one side and the Rosenberg heirs on the other.\n\nDate range: (1621) 1638–1642, 1653\n\nIncluded document: On 8 May 1621 Bishop Johann Gottfried of Bamberg and Würzburg permits Georg Siegmund von Rosenberg to assign his wife Veronica Susanna von Wolffskeel’s dower and 12,000 gulden to his Würzburg fiefs once her dower rights have ended. Seal of the grantor; original on parchment, one seal in a wooden capsule.\n\nExtent: 1 volume, fols. 1–19"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Georg Siegmund von Rosenberg"
+      "person": "Georg Siegmund von Rosenberg",
+      "type": "spouse",
+      "of": "Veronica Susanna von Wolffskeel"
     },
+    {
+      "person": "Veronica Susanna von Wolffskeel",
+      "type": "generic",
+      "content": "claimed 12,000 florins from her deceased husband Georg Siegmund’s Würzburg fief, after a lifetime dower was provided for her."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Julius Albrecht von Wolffskeel"
     },

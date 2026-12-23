@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1563-09-24",
   "label": "Uissigheim",
   "entries": [
@@ -13,10 +12,21 @@
   "facts": [
     {
       "person": "Albrecht von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "oberbalbach"
+      ],
+      "estateType": "acquired",
+      "propertyType": "patronage",
+      "tenure": "fief"
+    },
+    {
+      "person": "Albrecht von Rosenberg",
       "type": "generic",
-      "content": "received the church patronage and various rents, annuities and properties at Oberbalbach as a fief from Graf Ludwig Kasimir von Hohenlohe."
+      "content": "received various rents, revenues and properties at Oberbalbach as fiefs from Count Ludwig Casimir von Hohenlohe."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"

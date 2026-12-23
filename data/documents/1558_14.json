@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1558-1580",
   "label": "Uissigheim",
   "entries": [
@@ -13,12 +12,17 @@
       "english": "Fascicle 8—Contains several extensive protocol writings of Lord Zaisolph von Rosenberg against Veit von Lichtenstein and vice versa, concerning a debt of 4,000 florins in inherited funds and the boundary dispute over tithes between Ippesheim and Knetzheim [...]. From 1558 to 1580 [...]."
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "was involved in disputes with Veit von Lichtenstein over a debt of 4,000 florins and tithe boundaries between Ippesheim and Knetzheim."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Veit von Lichtenstein"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

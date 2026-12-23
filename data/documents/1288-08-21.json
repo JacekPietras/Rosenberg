@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1288-08-21",
   "label": "Uissigheim",
   "entries": [
@@ -18,15 +17,30 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Eberhard von Uissigheim",
+      "type": "generic",
+      "content": "witnessed the hearing concerning Rudolf II, Count of Wertheim, and Kunegund's inheritance."
+    },
+    {
+      "person": "Konrad von Uissigheim",
+      "type": "sibling",
+      "of": "Eberhard von Uissigheim"
+    },
+    {
+      "person": "Konrad von Uissigheim",
+      "type": "generic",
+      "content": "witnessed the hearing concerning Rudolf II, Count of Wertheim, and Kunegund's inheritance."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Manegold",
       "personTitle": [
         "Bischof zu Würzburg"
       ]
-    },
-    {
-      "person": "Eberhard von Uissigheim"
     },
     {
       "person": "Gerhard von Rieneck",

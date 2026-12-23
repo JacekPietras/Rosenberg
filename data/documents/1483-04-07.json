@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1483-04-07",
   "label": "Uissigheim",
   "entries": [
@@ -33,6 +32,14 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "subject": "The Rosenberg family and Mertens and Reinhart von Uissigheim",
+      "type": "generic",
+      "content": "Were among the nobles and lords who entered into an alliance with the other named persons in 1483."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Arnold von Rosenberg"

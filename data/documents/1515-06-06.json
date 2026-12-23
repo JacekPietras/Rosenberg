@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1515-06-06",
   "place": "Rosenberg",
   "label": "Uissigheim",
@@ -24,6 +23,7 @@
       "of": "Elichin von Rosenberg"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Elichin von Riedern",

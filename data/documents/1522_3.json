@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1522-1530",
   "label": "Uissigheim",
   "entries": [
@@ -20,6 +19,7 @@
       "content": "was among the nobles who entered into settlements and peace agreements with the Swabian League."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Erasmus von Absberg"

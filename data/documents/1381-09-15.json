@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1381-09-15",
   "label": "Uissigheim",
   "transcribed": true,
@@ -35,15 +34,15 @@
   ],
   "facts": [
     {
-      "person": "vogt_zu_Lauda",
+      "person": "Eberhard von Rosenberg",
       "personTitle": [
         "Ritter"
       ],
       "type": "sibling",
-      "of": "arnold_brother_of_vogt_zu_Lauda"
+      "of": "Arnold von Rosenberg"
     },
     {
-      "person": "vogt_zu_Lauda",
+      "person": "Eberhard von Rosenberg",
       "personTitle": [
         "Ritter"
       ],
@@ -51,7 +50,7 @@
       "of": "Elisabeth von Erligheim"
     },
     {
-      "person": "vogt_zu_Lauda",
+      "person": "Eberhard von Rosenberg",
       "personTitle": [
         "Ritter"
       ],
@@ -62,10 +61,10 @@
       "estateType": "sold",
       "propertyType": "estate",
       "tenure": "allodial",
-      "description": "Gave Bronnbach Abbey, jointly with his brother Arnold and his wife Elisabeth, the property held by Heintz Rotzan, rendering three Malter of grain, four Malter of oats and a Shrovetide hen a year, in exchange for the von Thüngen estate at Uissigheim."
+      "description": "Jointly with his brother Arnold and his wife Elisabeth, exchanged to Bronnbach Abbey the property at Eiersheim held by Heintz Rotzan, yielding three Malter of grain, four Malter of oats and a Shrovetide hen yearly."
     },
     {
-      "person": "vogt_zu_Lauda",
+      "person": "Eberhard von Rosenberg",
       "personTitle": [
         "Ritter"
       ],
@@ -76,10 +75,10 @@
       "estateType": "sold",
       "propertyType": "rent",
       "tenure": "allodial",
-      "description": "Gave Bronnbach Abbey, jointly with his brother Arnold and his wife Elisabeth, yearly rents of one pound Heller from two Morgen of meadows and 15 shillings Heller from a selde property, in exchange for the von Thüngen estate at Uissigheim."
+      "description": "Jointly with his brother Arnold and his wife Elisabeth, gave Bronnbach Abbey a yearly rent of one pound Heller from two Morgen of meadows and 15 shillings Heller from a selde at Eiersheim."
     },
     {
-      "person": "vogt_zu_Lauda",
+      "person": "Eberhard von Rosenberg",
       "personTitle": [
         "Ritter"
       ],
@@ -90,93 +89,18 @@
       "estateType": "acquired",
       "propertyType": "estate",
       "tenure": "unknown",
-      "description": "Acquired from Bronnbach Abbey, jointly with his brother Arnold and his wife Elisabeth, the von Thüngen estate, formerly held by Herman Hofman, in exchange for property and rents at Eiersheim; the abbey also paid 15 gulden. They had taken on the estate before and rendered the abbey five Malter of grain, one Malter of oats and a Shrovetide hen a year from it."
+      "description": "Jointly with his brother Arnold and his wife Elisabeth, acquired from Bronnbach Abbey the von Thüngen estate at Uissigheim, formerly held by Herman Hofman, in exchange for Eiersheim property and rents; the abbey also paid 15 gulden."
     },
     {
-      "person": "vogt_zu_Lauda",
+      "person": "Eberhard von Rosenberg",
       "personTitle": [
         "Ritter"
       ],
       "type": "generic",
-      "content": "promised to warrant the Eiersheim property and rents to Bronnbach Abbey as free, unencumbered property and appointed sureties for this warranty."
-    },
-    {
-      "person": "arnold_brother_of_vogt_zu_Lauda",
-      "type": "estate",
-      "placeIds": [
-        "eiersheim"
-      ],
-      "estateType": "sold",
-      "propertyType": "estate",
-      "tenure": "allodial",
-      "description": "Gave Bronnbach Abbey, jointly with his brother Eberhard and Eberhard's wife Elisabeth, the property held by Heintz Rotzan, rendering three Malter of grain, four Malter of oats and a Shrovetide hen a year, in exchange for the von Thüngen estate at Uissigheim."
-    },
-    {
-      "person": "arnold_brother_of_vogt_zu_Lauda",
-      "type": "estate",
-      "placeIds": [
-        "eiersheim"
-      ],
-      "estateType": "sold",
-      "propertyType": "rent",
-      "tenure": "allodial",
-      "description": "Gave Bronnbach Abbey, jointly with his brother Eberhard and Eberhard's wife Elisabeth, yearly rents of one pound Heller from two Morgen of meadows and 15 shillings Heller from a selde property, in exchange for the von Thüngen estate at Uissigheim."
-    },
-    {
-      "person": "arnold_brother_of_vogt_zu_Lauda",
-      "type": "estate",
-      "placeIds": [
-        "uissigheim"
-      ],
-      "estateType": "acquired",
-      "propertyType": "estate",
-      "tenure": "unknown",
-      "description": "Acquired from Bronnbach Abbey, jointly with his brother Eberhard and Eberhard's wife Elisabeth, the von Thüngen estate, formerly held by Herman Hofman, in exchange for property and rents at Eiersheim; the abbey also paid 15 gulden. They had taken on the estate before and rendered the abbey five Malter of grain, one Malter of oats and a Shrovetide hen a year from it."
-    },
-    {
-      "person": "arnold_brother_of_vogt_zu_Lauda",
-      "type": "generic",
-      "content": "promised to warrant the Eiersheim property and rents to Bronnbach Abbey as free, unencumbered property and appointed sureties for this warranty."
-    },
-    {
-      "person": "Elisabeth von Erligheim",
-      "type": "estate",
-      "placeIds": [
-        "eiersheim"
-      ],
-      "estateType": "sold",
-      "propertyType": "estate",
-      "tenure": "allodial",
-      "description": "Gave Bronnbach Abbey, jointly with her husband Eberhard and his brother Arnold, the property held by Heintz Rotzan, rendering three Malter of grain, four Malter of oats and a Shrovetide hen a year, in exchange for the von Thüngen estate at Uissigheim."
-    },
-    {
-      "person": "Elisabeth von Erligheim",
-      "type": "estate",
-      "placeIds": [
-        "eiersheim"
-      ],
-      "estateType": "sold",
-      "propertyType": "rent",
-      "tenure": "allodial",
-      "description": "Gave Bronnbach Abbey, jointly with her husband Eberhard and his brother Arnold, yearly rents of one pound Heller from two Morgen of meadows and 15 shillings Heller from a selde property, in exchange for the von Thüngen estate at Uissigheim."
-    },
-    {
-      "person": "Elisabeth von Erligheim",
-      "type": "estate",
-      "placeIds": [
-        "uissigheim"
-      ],
-      "estateType": "acquired",
-      "propertyType": "estate",
-      "tenure": "unknown",
-      "description": "Acquired from Bronnbach Abbey, jointly with her husband Eberhard and his brother Arnold, the von Thüngen estate, formerly held by Herman Hofman, in exchange for property and rents at Eiersheim; the abbey also paid 15 gulden. They had taken on the estate before and rendered the abbey five Malter of grain, one Malter of oats and a Shrovetide hen a year from it."
-    },
-    {
-      "person": "Elisabeth von Erligheim",
-      "type": "generic",
-      "content": "promised to warrant the Eiersheim property and rents to Bronnbach Abbey as free, unencumbered property and appointed sureties for this warranty."
+      "content": "Promised to warrant the exchanged Eiersheim property and rents to Bronnbach Abbey as free and unencumbered property; Arnold and Elisabeth joined the exchange, and sureties were appointed for the warranty."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bronnbach"

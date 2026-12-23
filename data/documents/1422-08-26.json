@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1422-08-26",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Wednesday after St Bartholomew's Day (26 August). Arnold, Eberhard, Konrad, Thomas, and Hans von Rosenberg, acting on the emperor's commission, announce that he has granted the lordships of Münzenberg, Falkenstein, and Königstein, with all their appurtenances and the Rhine tolls, to Konrad von Weinsberg. They are to support Konrad von Weinsberg in exercising his lordship.\n\nParchment, with the seal of the court of the Empire impressed upon it.\n\nDate: 26 August 1422, Nuremberg\n\nExtent: 1 charter"
     }
   ],
+  "facts": [
+    {
+      "subject": "The von Rosenberg family",
+      "type": "generic",
+      "content": "acted on the emperor’s commission to announce that Münzenberg, Falkenstein, and Königstein, with their appurtenances and Rhine tolls, had been granted to Konrad von Weinsberg and to support him in exercising that lordship."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Arnold von Rosenberg"

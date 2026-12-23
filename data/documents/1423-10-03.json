@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1423-10-03",
   "label": "Uissigheim",
   "entries": [
@@ -10,15 +9,20 @@
       "english": "Reversal by Reinhard von Uissigheim, Ritter, concerning the Teutonic Order’s right of access to Herrenzimmern Castle, which the Teutonic Order’s Deutschmeister, Eberhard von Seinsheim, had sold to him for the duration of the Deutschmeister’s life, 3 October 1423."
     }
   ],
-  "mention": [
-    {
-      "person": "Eberhard von Seinsheim"
-    },
+  "facts": [
     {
       "person": "Reinhard von Uissigheim",
       "personTitle": [
         "Ritter"
-      ]
+      ],
+      "type": "generic",
+      "content": "issued a reverse concerning the Teutonic Order’s right of access to Herrenzimmern Castle, which Eberhard von Seinsheim had sold to him for the lifetime of the Teutonic Master."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "person": "Eberhard von Seinsheim"
     }
   ]
 }

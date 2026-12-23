@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1565-1615",
   "label": "Uissigheim",
   "entries": [
@@ -13,10 +12,22 @@
       "english": "Report by the Amtmann of Tauberbischofsheim concerning disputes with the Electoral Palatinate over court jurisdiction, boundary markers, hunting, fishing, and escort rights at the Gräffinger farms, Dainbach, Uiffingen, and Größdingen (?), in the Königshofen district, at Sachsenflur, and in the Schüpfer Grund.\n\nContains: Appeal of the places belonging to the Königshofen court; complaints by the Schüpfer Grund vogts about boundary markers, escort rights, and court jurisdiction.\n\nAlso contains: Copy of Albrecht von Rosenberg's instruction concerning the hereditary homage of the villages in the Schüpfer Grund (1565); copy of Albrecht von Rosenberg's “Instrumentum Protestationis” concerning taxation of the Ahorn forest (1566)."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "issued an instruction concerning the hereditary homage of villages in the Schüpfergrund.",
+      "date": "1565"
     },
+    {
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "submitted an Instrumentum Protestationis concerning taxation of the Ahorn forest.",
+      "date": "1566"
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "bischofsheim"
     },

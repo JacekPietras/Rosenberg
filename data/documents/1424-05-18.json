@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1424-05-18",
   "label": "Uissigheim",
   "entries": [
@@ -18,15 +17,20 @@
       ]
     }
   ],
-  "mention": [
-    {
-      "place": "bronnbach"
-    },
+  "facts": [
     {
       "person": "Eberhard von Uissigheim",
       "personTitle": [
         "Amtmann zu Freudenberg"
-      ]
+      ],
+      "type": "generic",
+      "content": "served as an arbitrator, with Peter Stetenberg and Georg Diethelm, in the dispute between Hans Daube and his mother Irmel and Bronnbach Abbey over a debt and the tithe at Sachsenhausen."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "bronnbach"
     },
     {
       "place": "wertheim"

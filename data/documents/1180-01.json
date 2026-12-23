@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1180-01",
   "place": "Würzburg",
   "label": "Uissigheim",
@@ -20,6 +19,7 @@
       "content": "witnessed Emperor Friedrich I's confirmation of Bishop Reginhard's judgment in favor of the monastery."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Arnstein"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1419-07-30",
   "label": "Uissigheim",
   "entries": [
@@ -35,15 +34,28 @@
       "english": "On the same day, Arnold also sells the fourth part of that rent—7 Malter of grain, 5 Malter of oats, 14 Eimer of wine, and 15 shillings in Heller rent—for 250 good Rhenish gulden. Like the three parts mentioned, it was owed by Schöntal on account of the small and great tithes from its farm at Gommersdorf."
     }
   ],
+  "facts": [
+    {
+      "person": "Arnold von Rosenberg",
+      "type": "spouse",
+      "of": "Christiana von Handschuhsheim"
+    },
+    {
+      "person": "Arnold von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "gommersdorf"
+      ],
+      "estateType": "sold",
+      "propertyType": "rent",
+      "tenure": "fief",
+      "description": "Jointly with his wife Christina, sold Schöntal Abbey an annual fourth part of the rent from its tithe and farm at Gommersdorf, yielding seven Malter grain, five Malter oats, fourteen Eimer of wine, and fifteen shillings Heller, for 250 Rhenish gulden."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
-      "person": "Arnold von Rosenberg"
-    },
-    {
       "place": "boxberg-town"
-    },
-    {
-      "person": "Christiana von Handschuhsheim"
     },
     {
       "place": "gommersdorf"

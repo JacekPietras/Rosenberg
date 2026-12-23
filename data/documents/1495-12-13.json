@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1495-12-13",
   "label": "Uissigheim",
   "research": "The Schöntal regest records Arnold von Rosenberg and Wilhelm von Angelloch as sealers of a farm lease. 1470-03-19.json identifies an Arnold among the Boxberg–Schüpf coheirs, but this 1495 abstract supplies no identifying seat or family relationship tying the sealer to him; the seal or charter may help.",
@@ -31,13 +30,18 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Arnold von Rosenberg",
       "personTitle": [
         "Junker"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "sealed Stefan Schmidt and Margarethe’s lease of the Hopfengarten farm from Schöntal monastery as an hereditary fief"
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "schoental-monastery"
     },

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1559-03-20",
   "label": "Uissigheim",
   "entries": [
@@ -14,7 +13,8 @@
     {
       "person": "Zaisolph von Rosenberg",
       "type": "generic",
-      "content": "made an agreement with Hans von Vinsterlohe zu Lautenbach concerning sheep driving to Dürrhof."
+      "content": "made an agreement with Hans von Finsterlohe concerning sheep-driving rights to Dürrhof."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

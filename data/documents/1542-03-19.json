@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1542-03-19",
   "label": "Uissigheim",
   "entries": [
@@ -34,6 +33,7 @@
       "content": "was granted, with her husband Georg von Leutzenbronn and their heirs, an annual rent of 100 florins from the chamber revenues, secured on the revenues of Baldersheim."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "baldersheim"

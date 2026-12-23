@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1578",
   "label": "Uissigheim",
   "entries": [
@@ -17,12 +16,16 @@
       "content": "complained with Konrad von Vellberg about Turkish taxes assessed on their subjects’ properties in the Vorbachzimmern district."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "hohenlohe"
     },
     {
       "place": "rosenberg-town"
+    },
+    {
+      "place": "vorbachzimmern"
     }
   ]
 }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1583",
   "label": "Uissigheim",
   "research": "The archive abstract identifies Conrad von Rosenberg zu Kuezheim as a marriage negotiator. The generated place reading Gnötzheim is plausible but the supplied abstract spells Kuezheim; Neumaier identifies a contemporary Konrad von Rosenberg zu Gnötzheim in 1577–1589 (https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/24829/file/BLB_Neumaier_Odenwald_Reichsritterschaft.PDF#page=34). The correspondence of name, date and likely seat favors the Uissigheim Rosenberg house, with uncertainty over the archival spelling.",
@@ -14,6 +13,17 @@
       "english": "Neidhart von Thüngen, Dompropst zu Würzburg and provost of the New Minster there, Weiprecht Philipp, Cunrad, and Daniel, all von Thüngen and cousins, and Bernhard von Steinau called Steinrück zu Enerbach, on behalf of Reuss von Thüngen; then Wolf Dieterich vom Stein zu Maroldsweisach, Georg Ludwig von Seinsheim zu Hohen Kottenheim, councillor to the Prince-Bishop of Würzburg, Joachim Fuchs zu Wunfurt, Bernhard von Hutten zu Vordern Frankenberg, Konrad von Rosenberg zu Kuezheim, and Veit vom Lichtenstein zu Schaumbergs Gereuth, on behalf of Sebastian and Hans vom Lichtenstein, Eva vom Lichtenstein née von Hutten, and her daughter Eva von Lichtenstein, negotiate a marriage between the maiden Eva vom Lichtenstein and Reuss von Thüngen zum Feitlos."
     }
   ],
+  "facts": [
+    {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "zu Gnötzheim"
+      ],
+      "type": "generic",
+      "content": "helped negotiate the marriage between Eva vom Lichtenstein and Reuss von Thüngen zum Feitlos."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bernhard von Hutten"
@@ -32,12 +42,6 @@
     },
     {
       "person": "Hans von Lichtenstein"
-    },
-    {
-      "person": "Konrad von Rosenberg",
-      "personTitle": [
-        "zu Gnötzheim"
-      ]
     },
     {
       "person": "Sebastian von Lichtenstein"

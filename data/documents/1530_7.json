@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1530",
   "label": [
     "to review",
@@ -16,10 +15,15 @@
       "english": "Various letters from the nobility.\n\nDate range: 1530–1570\n\nContains: Letters from Wolf von Heßberg, Amtmann zu Collenberg, concerning the prison belonging to his office, and from Wolf von Crailsheim concerning an imperial commission; assistance for Anselm von Eltershofen against the lordship of Limpurg; Sebastian Fürderer’s request for produce; a letter from Lorenz von Rumrod concerning his bailiff; and Wilhelm and Ludwig Adelmann concerning the killing of their son and father by someone at Würzburg; a letter from Albrecht von Rosenberg concerning a meeting at Gebrabronn.\n\nExtent: 1 bundle."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
-    },
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "wrote concerning a meeting at Gebrabronn."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "kollenberg"
     },

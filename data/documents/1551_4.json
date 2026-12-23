@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1551",
   "label": "Uissigheim",
   "entries": [
@@ -13,9 +12,12 @@
       "english": "Summons by Karl V, Kaiser to a settlement between Albrecht von Rosenberg and the former Swabian League"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "was summoned by Emperor Charles V to an arbitration with the former Swabian League."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

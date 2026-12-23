@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1591-1595",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Feudal matters and vassal services of the Lords von Rosenberg, spanning 1569–1603, 1612, and 1630–1631. The volume contains: summonses to render service issued by the Counts of Hohenlohe (1591–1595); One volume."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg lords",
+      "type": "generic",
+      "content": "were summoned by the Counts of Hohenlohe to render vassal services during 1591–1595."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "hohenlohe"

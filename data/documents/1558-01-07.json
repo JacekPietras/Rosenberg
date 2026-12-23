@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1558-01-07",
   "label": "Uissigheim",
   "entries": [
@@ -14,12 +13,13 @@
     {
       "person": "Zaisolph von Rosenberg",
       "personTitle": [
-        "zu Haltenbergstetten"
+        "zu Niederstetten"
       ],
       "type": "generic",
       "content": "protested against Rothenburg over the tithe and other rights at Haldermannstetten."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "niederstetten"

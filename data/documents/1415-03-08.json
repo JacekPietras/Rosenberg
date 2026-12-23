@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1415-03-08",
   "label": "Uissigheim",
   "entries": [
@@ -21,6 +20,7 @@
       ]
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans von Rosenberg"

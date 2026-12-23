@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1501",
   "label": "Uissigheim",
   "entries": [
@@ -13,6 +12,14 @@
       "english": "Letter the Counts Kraft and Hans von Hohenlohe to Erasmus, Friedrich and Zaisolph von Rosenberg concerning the beabsichtigten Auslösung the fünf villages 1501 (Q 30);"
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "received letters from Counts Kraft and Johann von Hohenlohe concerning the planned redemption of five villages in 1501"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Erasmus von Rosenberg"

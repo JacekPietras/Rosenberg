@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1516-12-11",
   "label": "Uissigheim",
   "entries": [
@@ -30,10 +29,21 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Arnold von Rosenberg"
-    },
+      "person": "Arnold von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "buch"
+      ],
+      "estateType": "sold",
+      "propertyType": "settlement",
+      "tenure": "fief",
+      "description": "With the feudal lord’s consent, agreed to sell the village of Buch for 500 gulden to Apollonia von Hettersdorf, with a right of repurchase for four years."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "buch"
     }

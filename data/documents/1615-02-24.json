@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1615-02-24",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Count Palatine Friedrich enfeoffs Hans Wiprecht von Helmstatt for himself, his siblings Pleickard, Valentin, Ludwig Karl, Philipp and Anna Sybilla, the children of his late sister Anastasia, Christoph [Marschall von Ebnet zu Weingartsgreuth] and Anastasia, as well as the children of Otto von Rosenberg's sister with the portion of the half County of Leiningen at Gerolsheim. Sealer: Issuer\n\nDuration: 1615 (February 24 – February 14, 1615 Heidelberg)"
     }
   ],
+  "facts": [
+    {
+      "subject": "the sister’s children of Attel von Rosenberg",
+      "type": "generic",
+      "content": "were enfeoffed with a share of half the County of Leiningen at Gerolsheim by Count Palatine Friedrich."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Christoph Marschalk"

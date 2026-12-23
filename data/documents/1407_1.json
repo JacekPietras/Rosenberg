@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1407",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "[The complaints of the people of Rothenburg found with the priest.] These are the complaints of the city of Rothenburg against its lord, Burgrave Friedrich of Nuremberg. [1] Since their former lord, the late Burgrave Friedrich V of Nuremberg, died, they have had no secure year and have constantly feared that their property would be ruined, as Burgrave Friedrich VI has now done and continues to do. [2] They repeatedly met until, after six days of hearings in Nuremberg concerning all disputes, they were fully reconciled, as the sealed instrument of the burgrave and the city shows; the copy is to be read aloud. [3] This settlement was broken in many respects, especially because two of their peasants were not released and remain in the burgrave’s power and custody. [4] Their people were also forced to provide safe-conducts to which they were not bound, as the arbitration instrument shows. [5] After they had reconciled with the burgrave, he summoned them before his territorial court without their knowing what dealings they had with him: summoned Monday, they were to answer Wednesday, and on the following Friday he already carried out the distraint against them, greatly frightening them. They asked him to withdraw the suit, but he did not, so they summoned him before their own territorial court. The territorial peace requires help for whoever has obtained a judgment. What he obtained against them in his court was confirmed by the royal court; when their councillors repeatedly came before that court to have their charters confirmed, the court rose each time and the charters could not be confirmed. [6] They are not required, and never have been required, to answer before the burgrave’s court, yet he obtained a suit against them, confirmed by the king. Thus they are treated with fraudulent law and bad faith and deceived wherever they seek justice. [7] He then summoned them before the king’s court, where their good charters show they need not answer. [8] They and the burgrave came before the territorial peace at Nuremberg, which ordered them to cease war and maintain mutual peace for its duration; at that very time the burgrave pursued his action before the king’s court. [9] Since the order of peace they have met him repeatedly at Ulm, Nuremberg, and Heidelberg, always ready for days of arbitration, but none took place. [10] They repeatedly sent councillors to the king at Nuremberg to present their grievances. He set a day at Heidelberg to reconcile them, but their four councillors never reached him and left without result. [11] The king and the Archbishop of Mainz then set a friendly day at Mergentheim for the Monday after St John’s Day (27 June 1407). After extensive discussions, the king required them to submit all disputes to him, the electors, and other princes and counts of the Empire; if one party refused, he would aid the other. The city councillors asked fourteen days to consult their friends on the council. [12] Ernst von Seckendorf and Hans von Rosenberg also captured their people from the burgrave’s castle of Truhendingen before giving notice. [13] Friedrich Schenk of Limburg, captain of the Franconian territorial peace, came to their council at Rothenburg. They sent two councillors with him to Heidelberg to answer the king. The inserted account says they offered to submit all disputes except suit, outlawry, and pursuit to the king, the Archbishops of Mainz and Cologne, and two secular imperial princes; although the king and Bishop Johann set a day at Mergentheim, the king sent councillors in his place and the burgrave did not come. While their envoys remained ready to negotiate, the burgrave declared feud and severely harmed the city, despite its willingness to settle. [14] The burgrave and his helpers seek to deprive them of their liberties, rights, properties, customs, and especially the imperial territorial court in their city."
     }
   ],
+  "facts": [
+    {
+      "person": "Hans von Rosenberg",
+      "type": "generic",
+      "content": "captured Rothenburg’s people from the burgrave’s castle at Truhendingen together with Ernst von Seckendorf before giving notice."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Ernst von Seckendorf"
@@ -22,9 +29,6 @@
     },
     {
       "person": "Friedrich Schenk of Limpurg"
-    },
-    {
-      "person": "Hans von Rosenberg"
     },
     {
       "place": "heidelberg"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1509-02-08",
   "label": "Uissigheim",
   "entries": [
@@ -19,12 +18,23 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Wolfgang von Rosenberg",
+      "type": "generic",
+      "content": "was a candidate for the Teutonic Order, with Caspar and Gabriel von Stetten standing surety for him"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
-      "place": "stetten"
+      "person": "Caspar von Stetten"
     },
     {
-      "person": "Wolfgang von Rosenberg"
+      "person": "Gabriel von Stetten"
+    },
+    {
+      "place": "stetten"
     }
   ]
 }

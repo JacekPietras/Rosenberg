@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1492",
   "label": [
     "to review",
@@ -16,12 +15,25 @@
       "english": "Suretyships by Count Asmus for loans taken out by third parties.\n\nTerm: 1492–1493\n\nContains: Suretyship for a loan to Siegmund von Schwarzenberg from Siegmund von Thüngen and from Erasmus von Rosenberg; suretyship for 1,000 gulden borrowed by Georg von Rosenberg from Konrad von Hutten; suretyship for 600 gulden borrowed by Sützel von Mergentheim from Konrad von Hutten."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Erasmus von Rosenberg"
+      "person": "Erasmus von Rosenberg",
+      "type": "generic",
+      "content": "lent money to Sigmund von Schwarzenberg as part of a loan guaranteed by Count Asmus von Wertheim"
     },
     {
-      "person": "Georg von Rosenberg"
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "borrowed 1,000 gulden from Konrad von Hutten under a guarantee by Count Asmus von Wertheim"
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "person": "Erasmus von Wertheim",
+      "personTitle": [
+        "Graf von Wertheim"
+      ]
     },
     {
       "person": "Konrad von Hutten"

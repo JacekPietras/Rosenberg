@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1656",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Acquisition by Hatzfeldt of the privately owned properties of the late Albrecht Christoph von Rosenberg.\n\nDate span: 1640, 1653–1656.\n\nContents: 3. Release of the Counts von Hatzfeldt by the sellers from claims concerning the purchased Rosenberg properties (warranty against eviction) (original), 1656.\n\nExtent: 1 volume."
     }
   ],
+  "facts": [
+    {
+      "subject": "the sellers of Albrecht Christoph von Rosenberg’s allodial properties",
+      "type": "generic",
+      "content": "released the Counts von Hatzfeld from claims concerning the properties they had purchased."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht Christoph von Rosenberg"

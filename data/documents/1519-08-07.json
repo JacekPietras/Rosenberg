@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1519-08-07",
   "place": "Aschaffenburg - Stadt [2]",
   "label": [
@@ -17,12 +16,22 @@
       "english": "Archbishop Albrecht, etc., grants Hans Georg von Aschhausen permission to provide his wife Barbara, née von Rosenberg, with a lifelong widow’s provision from estates near Krautheim, beyond the Jagst and above the upper Bruhel, held in fief from the See of Mainz. After Barbara’s death the estates revert to the see.\n\nGiven at Aschaffenburg on the Sunday after St Sixtus’s Day, 1519."
     }
   ],
+  "facts": [
+    {
+      "person": "Hans Georg von Aschhausen",
+      "type": "spouse",
+      "of": "Barbara von Rosenberg"
+    },
+    {
+      "person": "Barbara von Rosenberg",
+      "type": "generic",
+      "content": "was granted a life dower in Mainz fief lands near Krautheim, which were to return to the archbishopric after her death."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aschaffenburg"
-    },
-    {
-      "person": "Barbara von Rosenberg"
     },
     {
       "place": "mainz"

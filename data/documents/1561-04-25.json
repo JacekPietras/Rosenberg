@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1561-04-25",
   "label": "Uissigheim",
   "entries": [
@@ -10,10 +9,15 @@
       "english": "25 April; Albrecht von Rosenberg – Neidlingen and Oberschüpf, purchased from Albrecht von Biberehren, and the patronage of the parish at Unterschüpf; seal: Albrecht von Rosenberg."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
-    },
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "was named in a document concerning Neidlingen, Oberschüpf, which he had bought from Albrecht von Biberehren, and the patronage of the parish at Unterschüpf."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "oberschuepf"
     },

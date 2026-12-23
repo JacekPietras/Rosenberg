@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1401-02-24",
   "place": "nrnberg",
   "label": "Uissigheim",
@@ -33,23 +32,14 @@
       "person": "Arnold von Rosenberg",
       "personTitle": [
         "Amtmann zu Schweinfurt",
-        "Reichsvogt",
+        "Reichsvogt zu Schweinfurt",
         "der Ältere"
       ],
       "type": "generic",
-      "content": "was appointed by King Ruprecht."
-    },
-    {
-      "person": "Arnold von Rosenberg",
-      "personTitle": [
-        "Amtmann zu Schweinfurt",
-        "Reichsvogt",
-        "der Ältere"
-      ],
-      "type": "generic",
-      "content": "was the subject of King Ruprecht’s order directing Schweinfurt to obey him."
+      "content": "King Ruprecht appointed him the king’s and Empire’s bailiff and official at Schweinfurt and ordered the city to obey him."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "König Ruprecht",

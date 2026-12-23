@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1443",
   "label": "Uissigheim",
   "entries": [
@@ -13,10 +12,15 @@
       "english": "Purchase agreement between Konrad von Weinsberg and Konrad von Rosenberg concerning the villages Rinderfeld, Streichental, Wermutshausen, Neubronn and Oberndorf as well as the Wein- and Getreidezehnten to Ebertsbronn 1443 (Q 25);"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Konrad von Rosenberg"
-    },
+      "person": "Konrad von Rosenberg",
+      "type": "generic",
+      "content": "was party to a purchase agreement with Konrad von Weinsberg concerning Rinderfeld, Streichental, Wermutshausen, Neubronn and Oberndorf, and the wine and grain tithes at Ebertsbronn."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Konrad von Weinsberg"
     },

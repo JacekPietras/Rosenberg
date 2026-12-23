@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1453-01-12",
   "label": "Uissigheim",
   "entries": [
@@ -14,9 +13,10 @@
     {
       "subject": "the late von Rosenberg",
       "type": "generic",
-      "content": "estate was the subject of Hans Langmantel’s inheritance petition; Rothenburg’s lawyers were ordered to swear that the city did not possess it."
+      "content": "estate was the subject of Hans Langmantel’s inheritance petition; Rothenburg’s lawyers were ordered to swear that the city did not possess it"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans Langmantel"

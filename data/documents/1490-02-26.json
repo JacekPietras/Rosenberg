@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1490-02-26",
   "label": "Uissigheim",
   "entries": [
@@ -19,7 +18,8 @@
     {
       "person": "Friedrich von Rosenberg",
       "type": "generic",
-      "content": "pledged the village of Heuchelheim, held from the Palatinate, to the abbot and convent of Klingenmünster for a loan."
+      "content": "pledged the Palatinate fief of the village of Heuchelheim to the abbot and convent of Klingenmünster as security for a 900-gulden loan."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

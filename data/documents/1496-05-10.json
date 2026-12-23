@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1496-05-10",
   "label": "Uissigheim",
   "entries": [
@@ -17,17 +16,10 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "arbitrated with Marx von Wolmershausen and Anselm von Eicholzheim a dispute between Wendel von Adelsheim and other members of the von Adelsheim family."
-    },
-    {
-      "person": "Georg von Rosenberg",
-      "personTitle": [
-        "Ritter"
-      ],
-      "type": "generic",
-      "content": "sealed the arbitration concerning the von Adelsheim family’s dispute."
+      "content": "arbitrated with Marx von Wolmershausen and Anselm von Eicholzheim over the dispute between the von Adelsheim parties concerning ditches, the mill, tithes, and other seigniorial rights; he sealed the award"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "adelsheim"

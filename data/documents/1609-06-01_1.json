@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1609-06-01",
   "label": "Uissigheim",
   "entries": [
@@ -19,10 +18,15 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
-    },
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "served as a co-guardian for the minor sons of the late Albrecht von Liebenstein in an enfeoffment with half the tithe at Neckarwestheim."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Albrecht von Liebenstein"
     },

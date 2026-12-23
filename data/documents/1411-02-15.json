@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1411-02-15",
   "label": "Uissigheim",
   "entries": [
@@ -14,23 +13,20 @@
     {
       "person": "Ulrich von Rosenberg",
       "type": "generic",
-      "content": "co-sealed the settlement of Eberhard von Dottenheim der Jüngere and Kunz Syber with Friedrich, Bischof zu Eysteten."
-    },
+      "content": "co-sealed the settlement of Eberhard von Dottenheim the Younger and Kunz Syber with Friedrich, Bishop of Eichstätt."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
-      "person": "Adel von Dottenheim",
-      "type": "sibling",
-      "of": "Eberhard von Dottenheim"
+      "person": "Adel von Dottenheim"
     },
     {
       "person": "Eberhard von Dottenheim",
       "personTitle": [
         "der Jüngere"
-      ],
-      "type": "generic",
-      "content": "settled his wars and disputes with Friedrich, Bischof zu Eysteten, together with his Knecht Kunz Syber."
-    }
-  ],
-  "mention": [
+      ]
+    },
     {
       "person": "Reinhard von Hartheim"
     },

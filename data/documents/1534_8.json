@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1534",
   "label": "Uissigheim",
   "entries": [
@@ -17,18 +16,16 @@
         "Komtur zu Rothenburg"
       ],
       "type": "generic",
-      "content": "corresponded with Deutschmeister Walther von Kronberg about parish matters at Rothenburg."
+      "content": "corresponded with Teutonic Grand Master Walther von Kronberg about parish matters at Rothenburg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rothenburg"
     },
     {
-      "person": "Walter von Cronberg",
-      "personTitle": [
-        "Deutschmeister"
-      ]
+      "person": "Walter von Cronberg"
     }
   ]
 }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1610-10-02",
   "label": [
     "to review",
@@ -16,6 +15,7 @@
       "english": "Margaretha von Fleckenstein, née von Rosenburg, draws up a notarized will.\n\nDate span: 2 October 1610."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Margaretha von Rosenberg",

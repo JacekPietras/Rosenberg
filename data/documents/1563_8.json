@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1563",
   "label": "Uissigheim",
   "research": "The digitized letter by Georg Berlin (scan 2) names Zaisolf von Rosenberg and discusses the tithe at a place spelled approximately Hermershausen. The docket (scan 4) likewise identifies the Rosenberg matter as a tithe dispute there. 1557_4.json records disputes with Zeisolf over the tithe at Ermershausen and dues at Haltenbergstetten. The Oberamt description places Ermershausen in the Haltenbergstetten lordship (https://de.wikisource.org/wiki/Beschreibung_des_Oberamts_Gerabronn/Kapitel_B_20), and 1556_4.json expressly identifies Zaisolf zu Haltenbergstetten as involved in Imperial Chamber Court litigation with Hohenlohe in 1556–1565. The specific tithe, estate and chronology support Uissigheim. The docket lists Brandenburg and Maienfels as separate legal matters.",
@@ -25,6 +24,14 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "was named in a letter concerning various legal proceedings."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "brandenburg"
@@ -34,9 +41,6 @@
     },
     {
       "place": "speyer"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

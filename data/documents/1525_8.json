@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1525",
   "label": "Uissigheim",
   "entries": [
@@ -20,6 +19,7 @@
       "content": "was the subject of his complaint to Rothenburg concerning damage caused by the city’s subjects."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rothenburg"

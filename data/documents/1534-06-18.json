@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1534-06-18",
   "label": "Uissigheim",
   "entries": [
@@ -21,13 +20,18 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Georg von Rosenberg",
       "personTitle": [
         "zu Schweigern"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "arbitrated a dispute over tithes between the Teutonic Order and Sigmund and Philipp Truchsessen von Baldersheim."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Philipp Truchsess von Baldersheim"
     },
@@ -39,6 +43,9 @@
     },
     {
       "person": "Siegmund Truchsess von Baldersheim"
+    },
+    {
+      "place": "uettingshof"
     },
     {
       "person": "Walter von Cronberg"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1553",
   "label": "Uissigheim",
   "research": "The Neuenstein abstract names Thomas von Rosenberg and the community of Sachsenflur as defendants in Eberhard Rüdt's 1553 suit for the greater and lesser tithes. 1549_1.json identifies the same Rüdt and Albrecht zu Boxberg in a contemporaneous dispute over rights in the jointly held Schüpfergrund villages including Sachsenflur. 1553_12.json explicitly records Albrecht's correspondence over the Sachsenflur tithe, and 1561-07-24_1.json documents his acquisition and enfeoffment with rights in the village. This overlap of party, estate, tithe and date supports Uissigheim at the family level. Thomas's precise identity and the relationship between the proceedings remain open. Gerhard Lubich documents another Thomas in the Schüpf–Sachsenflur context in 1515, which is too early to establish identity with the 1553 defendant (https://d-nb.info/1284966526/34#page=8).",
@@ -11,12 +10,17 @@
       "english": "An old judgment letter on parchment in a tin box concerning the case of Eberhard von Rüdt, Ritter against Thomas von Rosenberg and the community of Sachsenflur over the greater and lesser tithes in that district, the tithes having been denied to the plaintiff Eberhard von Rüdt by the princely consistory in 1553. The community deposited the judgment letter in the feudal archive in 1700. Date range: 1553, 1700."
     }
   ],
+  "facts": [
+    {
+      "person": "Thomas von Rosenberg",
+      "type": "generic",
+      "content": "was a defendant, with the community of Sachsenflur, in a 1553 dispute with Ritter Eberhard von Rüdt over the great and small tithes there."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "sachsenflur"
-    },
-    {
-      "person": "Thomas von Rosenberg"
     }
   ]
 }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1341-05-02",
   "label": "Uissigheim",
   "research": "The archival abstract names Kraft von Uissigheim as surety and calls him Dietrich Geyer’s sweher; it does not name a Rosenberg. In 1322-12-28.json Kraft and Friedrich are brothers and sons of Eberhard, Vizedom of Aschaffenburg, but the relation of this Uissigheim group to the Rosenbergs of the Uissigheim house, and the identity of this Kraft with the earlier man, need further evidence. A place or shared surname alone is insufficient.",
@@ -70,7 +69,7 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "sealed the charter of Dietrich Geyer and his wife Wernhus recording their sale of vineyard at Edelfingen to the Teutonic house at Mergentheim."
+      "content": "sealed the charter recording Dietrich Geyer and Wernhus’s sale of vineyard at Edelfingen to the Teutonic house at Mergentheim."
     }
   ],
   "guesses": [
@@ -83,6 +82,7 @@
       "content": "may have been the father of Wernhus, the wife of Dietrich Geyer, since the kinship term sweher can mean a father-in-law."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "edelfingen"

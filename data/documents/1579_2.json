@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1579",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Agreement between Rosenberg on one side and Albrecht von Dienheim and Eberhard von Stetten zu Kocherstetten on the other concerning partition of the feudal and allodial property left by Albrecht von Rosenberg (copy).\n\nTerm: 1579\n\nExtent: 1 document"
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "agreed with Albrecht von Dienheim and Eberhard von Stetten zu Kocherstetten on dividing the fiefs and allodial property left by Albrecht von Rosenberg."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Dienheim"

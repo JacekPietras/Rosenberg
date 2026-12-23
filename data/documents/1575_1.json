@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1575",
   "label": "Uissigheim",
   "entries": [
@@ -14,27 +13,28 @@
     {
       "subject": "the “Stallung” matter between Albrecht von Hohenlohe and Zeisolf von Rosenberg",
       "type": "generic",
-      "content": "concerned many people from Wermutshausen in 1575."
+      "content": "concerned the stabling of many people from Wermutshausen in 1575."
     },
     {
       "person": "Konrad von Rosenberg",
       "type": "generic",
-      "content": "sent two people from Wermutshausen for “Stallung” in 1578.",
+      "content": "sent two people from Wermutshausen for “Stallung”.",
       "date": "1578"
     },
     {
       "subject": "the Rosenberg bailiff",
       "type": "generic",
-      "content": "interceded for Keser of Niederstetten in 1587.",
+      "content": "interceded for Keser of Niederstetten.",
       "date": "1587"
     },
     {
       "person": "Siegmund von Rosenberg",
       "type": "generic",
-      "content": "issued a stabling letter on 31 December 1607.",
+      "content": "issued a stabling letter.",
       "date": "1607-12-31"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Hohenlohe"

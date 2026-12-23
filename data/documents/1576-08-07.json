@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1576-08-07",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "7 August; Eberhard von Stetten as guardian of the children of Albrecht von Rosenberg – Neidlingen;\nSeal: Eberhard von Stetten.\n\nTerm: 7 August 1576\n\nExtent: 1 document"
     }
   ],
+  "facts": [
+    {
+      "subject": "the children of Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "were represented by Eberhard von Stetten as their guardian in a document concerning Neidlingen."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Rosenberg"

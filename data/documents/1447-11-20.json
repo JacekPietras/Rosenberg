@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1447-11-20",
   "label": "Uissigheim",
   "entries": [
@@ -19,13 +18,40 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Anselm von Rosenberg",
       "personTitle": [
         "Ritter"
+      ],
+      "type": "spouse",
+      "of": "Elisabeth von Seinsheim"
+    },
+    {
+      "person": "Anselm von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "estate",
+      "estateType": "sold",
+      "propertyType": "rent",
+      "tenure": "unknown",
+      "description": "Jointly with his wife Elsa, sold Contzlin Mülner and Dorothee at Hochhausen a rent of 16 Malter grain, six Becher of oat meal, and one Shrovetide hen from the Tauber mill, together with the mill and associated water and fishing rights, for 300 Rhenish gulden.",
+      "placeIds": [
+        "hochhausen"
       ]
     },
+    {
+      "person": "Anselm von Rosenberg",
+      "personTitle": [
+        "Junker"
+      ],
+      "type": "generic",
+      "content": "His grandfather Eberhard had given a field near the mill weir to the parish."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "bischofsheim"
     },
@@ -36,7 +62,7 @@
       ]
     },
     {
-      "person": "Elisabeth von Seinsheim"
+      "place": "hochhausen"
     },
     {
       "person": "Thomas von Rosenberg",

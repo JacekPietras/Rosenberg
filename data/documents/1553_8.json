@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1553",
   "label": "Uissigheim",
   "entries": [
@@ -27,15 +26,20 @@
       ]
     }
   ],
-  "mention": [
-    {
-      "place": "rosenberg-town"
-    },
+  "facts": [
     {
       "person": "Zaisolph von Rosenberg",
       "personTitle": [
         "zu Haltenbergstetten"
-      ]
+      ],
+      "type": "generic",
+      "content": "was the sole subject of two records concerning relations with the lords von Rosenberg dated 1553–1554."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "rosenberg-town"
     }
   ]
 }

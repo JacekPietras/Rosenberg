@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1452",
   "label": "Uissigheim",
   "entries": [
@@ -28,6 +27,7 @@
       "content": "was addressed, with the other named recipients, in a letter from Horneck von Hornberg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bartholomäus von Hutten"

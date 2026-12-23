@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1615-1630",
   "label": [
     "to review",
@@ -19,6 +18,14 @@
       "english": "Dachenrod file concerning the 22,446 florins of the purchase price for Melsendorf still owed to the von Rosenbergs."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "was still owed a 22,446-florin purchase price for Melsendorf."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

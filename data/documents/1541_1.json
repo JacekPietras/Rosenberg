@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1541",
   "label": "Uissigheim",
   "entries": [
@@ -19,11 +18,6 @@
   "facts": [
     {
       "person": "Wolfgang von Rosenberg",
-      "type": "generic",
-      "content": "received half of the fiefs at Baldersheim from Bishop Konrad of Würzburg after the death of his Vetter Zaisolf von Rosenberg."
-    },
-    {
-      "person": "Wolfgang von Rosenberg",
       "type": "kin",
       "of": "Zaisolph von Rosenberg",
       "ofTitle": [
@@ -34,11 +28,26 @@
     },
     {
       "person": "Christoph von Rosenberg",
-      "type": "generic",
-      "content": "received half of the fiefs at Baldersheim from Bishop Konrad of Würzburg after the death of his Vetter Zaisolf von Rosenberg."
+      "type": "kin",
+      "of": "Zaisolph von Rosenberg",
+      "ofTitle": [
+        "Ritter"
+      ],
+      "ofDeceased": true,
+      "term": "Vetter"
     },
     {
-      "person": "Christoph von Rosenberg",
+      "person": "Ludwig von Rosenberg",
+      "type": "kin",
+      "of": "Zaisolph von Rosenberg",
+      "ofTitle": [
+        "Ritter"
+      ],
+      "ofDeceased": true,
+      "term": "Vetter"
+    },
+    {
+      "person": "Zaisolph von Rosenberg",
       "type": "kin",
       "of": "Zaisolph von Rosenberg",
       "ofTitle": [
@@ -53,55 +62,35 @@
       "of": "Christoph von Rosenberg"
     },
     {
-      "person": "Ludwig von Rosenberg",
-      "type": "generic",
-      "content": "received half of the fiefs at Baldersheim from Bishop Konrad of Würzburg after the death of his Vetter Zaisolf von Rosenberg."
-    },
-    {
-      "person": "Ludwig von Rosenberg",
-      "type": "kin",
-      "of": "Zaisolph von Rosenberg",
-      "ofTitle": [
-        "Ritter"
-      ],
-      "ofDeceased": true,
-      "term": "Vetter"
-    },
-    {
       "person": "Wolfgang von Rosenberg",
       "type": "sibling",
       "of": "Ludwig von Rosenberg"
     },
     {
-      "person": "Zaisolph von Rosenberg",
-      "type": "generic",
-      "content": "received half of the fiefs at Baldersheim from Bishop Konrad of Würzburg as one of the four brothers, after the death of their cousin Zaisolph von Rosenberg, Ritter."
-    },
-    {
-      "person": "Zaisolph von Rosenberg",
-      "type": "kin",
-      "of": "Zaisolph von Rosenberg",
-      "ofTitle": [
-        "Ritter"
-      ],
-      "ofDeceased": true,
-      "term": "Vetter"
-    },
-    {
       "person": "Wolfgang von Rosenberg",
+      "type": "sibling",
+      "of": "Zaisolph von Rosenberg"
+    },
+    {
+      "person": "Christoph von Rosenberg",
+      "type": "sibling",
+      "of": "Ludwig von Rosenberg"
+    },
+    {
+      "person": "Christoph von Rosenberg",
+      "type": "sibling",
+      "of": "Zaisolph von Rosenberg"
+    },
+    {
+      "person": "Ludwig von Rosenberg",
       "type": "sibling",
       "of": "Zaisolph von Rosenberg"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "baldersheim"
-    },
-    {
-      "person": "Bischof Konrad",
-      "personTitle": [
-        "Bischof zu Würzburg"
-      ]
     },
     {
       "place": "wurzburg"

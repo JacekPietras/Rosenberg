@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1563",
   "label": "Uissigheim",
   "research": "The archival inventory records Albrecht von Rosenberg appointing Conrad Stang from Ettleben as pastor at Uiffingen in 1563 within the Schüpfergrund patronage dispute. 1561-02-27.json explicitly identifies Albrecht zu Boxberg acquiring rights and revenues in Uiffingen and the surrounding Schüpf villages. Gunther Franz also documents Albrecht’s role in the Reformation at Boxberg and Schüpf (https://leosearch221.leo-bw.de/media/kgl_atlas/current/delivered/pdf/HABW_8_7.pdf#page=5). The specific parish, estate and rights holder support Uissigheim.",
@@ -14,10 +13,15 @@
       "english": "Disputes and settlement concerning the reappointment of the Lutheran pastor at Uiffingen and the right of parish patronage between the Schüpfergrund joint heirs and Neumünster Abbey in Würzburg. (229 leaves). Contents include Albrecht von Rosenberg's appointment of Conrad Stang of Ettleben as pastor at Uiffingen (1563)"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
-    },
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "appointed Conrad Stang of Ettleben as pastor at Uiffingen."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "uiffingen"
     },

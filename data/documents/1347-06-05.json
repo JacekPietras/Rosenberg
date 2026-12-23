@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1347-06-05",
   "place": "Mainz",
   "label": "Uissigheim",
@@ -21,6 +20,7 @@
       "content": "with the other guardians of Mainz agreed with the canon Herman von Bibra on settlement of his claim against the city of Erfurt."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans von Bellersheim",

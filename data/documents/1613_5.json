@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1613",
   "label": "Uissigheim",
   "entries": [
@@ -10,10 +9,15 @@
       "english": "Purchase of the so-called Ensinger smallholding by Albrecht Christoph von Rosenberg from Vogt Konrad Hindermayer zu Rosenberg; receipts for the purchase price.\n\nDates: 1613–1615\n\nExtent: 7 documents."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
-    },
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "purchased the Ensinger estate from Vogt Konrad Hindermayer of Rosenberg."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "rosenberg-town"
     }

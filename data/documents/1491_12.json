@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1491",
   "label": [
     "to review",
@@ -15,14 +14,19 @@
       "english": "23. Georg von Rosenberg asks Kraft von Hohenlohe, Graf, to become surety for Duke Jörg, Count Palatine of the Rhine, 1491."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Georg von Rosenberg"
-    },
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "asked Kraft, Count of Hohenlohe, to stand surety for him before Duke Jörg, Elector Palatine"
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Kraft von Hohenlohe",
       "personTitle": [
-        "Graf"
+        "Graf von Hohenlohe"
       ]
     }
   ]

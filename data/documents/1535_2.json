@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1535",
   "label": "Uissigheim",
   "entries": [
@@ -46,9 +45,10 @@
     {
       "person": "Hans Thomas von Rosenberg",
       "type": "generic",
-      "content": "received safe conduct for the negotiations concerning the Rosenberg matter."
+      "content": "received safe conduct for negotiations concerning the Rosenberg matter."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Götz von Berlichingen"

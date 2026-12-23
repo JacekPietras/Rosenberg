@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1572",
   "label": "Uissigheim",
   "entries": [
@@ -23,9 +22,10 @@
         "zu Waldmannshofen"
       ],
       "type": "generic",
-      "content": "bought freehold woodland in the Craintal district from Georg Siegler and his wife Anna."
+      "content": "bought freehold woodland in the Craintal district from Georg Siegler and his wife Anna for 23½ gulden and 52 pfennig."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Christoph von Seckendorf"

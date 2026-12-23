@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1631-02-22",
   "label": "Uissigheim",
   "entries": [
@@ -28,6 +27,7 @@
       "content": "received the usufruct of Johann Kaspar von Herda’s fruit and wine tithes at Sachsenflur in place of interest on a 3,000-Gulden debt."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "sachsenflur"

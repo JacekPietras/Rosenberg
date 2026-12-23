@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1499",
   "label": "Uissigheim",
   "entries": [
@@ -17,6 +16,7 @@
       ]
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Kraft von Hohenlohe",

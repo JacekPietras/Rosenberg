@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1564-06-05",
   "label": [
     "to review",
@@ -36,13 +35,18 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Albrecht von Rosenberg",
       "personTitle": [
         "Ritter"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "helped conclude an agreement between Abbot Wolfgang of Fulda and Count Ludwig of Stolberg-Königstein resolving disputes concerning Holzkirchen Abbey."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "bischofsheim"
     },

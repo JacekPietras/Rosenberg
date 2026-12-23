@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1444-10-12",
   "label": "Uissigheim",
   "entries": [
@@ -20,6 +19,7 @@
       "content": "reported with fellow Freischöffen an unresolved jurisdictional dispute between Betz Hepfenheim and Kunz Vogel."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Heinrich Konrad von Rosenberg"

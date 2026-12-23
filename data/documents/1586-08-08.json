@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1586-08-08",
   "label": "Uissigheim",
   "entries": [
@@ -10,15 +9,35 @@
       "english": "Bishop Julius of Würzburg enfeoffs Georg Siegmund von Rosenberg with Haltenbergstetten Castle and market town.\n\nTerm: 8 August 1586\n\nSeal description: Seal, detached."
     }
   ],
+  "facts": [
+    {
+      "person": "Georg Siegmund von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "niederstetten-schloss"
+      ],
+      "estateType": "acquired",
+      "propertyType": "castle",
+      "tenure": "fief"
+    },
+    {
+      "person": "Georg Siegmund von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "niederstetten"
+      ],
+      "estateType": "acquired",
+      "propertyType": "settlement",
+      "tenure": "fief"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Julius",
       "personTitle": [
         "Bischof zu Würzburg"
       ]
-    },
-    {
-      "person": "Georg Siegmund von Rosenberg"
     },
     {
       "place": "niederstetten"

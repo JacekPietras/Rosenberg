@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1398-01-08",
   "place": "Frankfurt",
   "label": "Uissigheim",
@@ -30,6 +29,7 @@
       "content": "were pledged by the Empire to the von Rosenberg family, from whom King Wenceslaus permitted Count Palatine Ruprecht der Jüngere to redeem them."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "König Wenceslaus",

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1505",
   "label": "Uissigheim",
   "entries": [
@@ -10,12 +9,15 @@
       "english": "Letter from Elector Philipp I of the Palatinate to Bishop Philipp I von Rosenberg regarding a debt obligation of 2,800 florins at the Weißenburg Abbey [Wissembourg in Alsace].\n\nCoverage period: 1505"
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Philipp von Rosenberg",
       "personTitle": [
         "Bischof"
-      ]
+      ],
+      "type": "generic",
+      "content": "received a letter from Elector Philipp of the Palatinate concerning a 2,800 gulden debt at the Stift of Wissembourg"
     }
-  ]
+  ],
+  "need_fact_review": false
 }

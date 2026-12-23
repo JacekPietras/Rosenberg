@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1476-12-19",
   "label": "Uissigheim",
   "entries": [
@@ -14,9 +13,10 @@
     {
       "person": "Friedrich von Rosenberg",
       "type": "generic",
-      "content": "received goods and income at Heuchelheim as fief from Abbot Heinrich of Wissembourg as fief holder for Friedrich von Fleckenstein zu Madenburg."
+      "content": "received goods and income at Heuchelheim as a fief from Abbot Heinrich of Wissembourg, acting as fief holder for Friedrich von Fleckenstein zu Madenburg"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Friedrich von Fleckenstein",

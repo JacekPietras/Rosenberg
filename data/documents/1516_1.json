@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1516",
   "label": "Uissigheim",
   "entries": [
@@ -42,9 +41,12 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Hans Thomas von Rosenberg"
+      "person": "Hans Thomas von Rosenberg",
+      "type": "generic",
+      "content": "was appointed a household servant in September."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

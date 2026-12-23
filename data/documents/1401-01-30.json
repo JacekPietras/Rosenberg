@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1401-01-30",
   "label": "Uissigheim",
   "entries": [
@@ -16,6 +15,23 @@
       "english": "King Ruprecht’s stay at Mgh, January 1401; grant of Boxberg Castle to Konz [V.] von Rosenberg, [Ritter,] by King Ruprecht, January 1401 [regest]."
     }
   ],
+  "facts": [
+    {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "boxberg"
+      ],
+      "estateType": "acquired",
+      "propertyType": "estate",
+      "tenure": "fief",
+      "description": "King Ruprecht granted him Boxberg Castle in 1401."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"

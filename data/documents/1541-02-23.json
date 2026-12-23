@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1541-02-23",
   "label": "Uissigheim",
   "entries": [
@@ -13,6 +12,14 @@
       "english": "Ritter Casimir von Seckendorf Aberdar zu Kreßberg acknowledges that he owes his brothers-in-law, the brothers Wolf, Christoph, Ludwig and Zaisolph von Rosenberg zu Haldermanstätten, 1,000 Rhenish gulden, which he will repay together with 50 Rhenish gulden interest on the coming feast of the Chair of Saint Peter [22 February 1542] in Würzburg or Ochsenfurt. Place of lodging as security: Würzburg or Ochsenfurt. Bondsmen: 1. Endres vom Stein zum Alten Stein, Amtmann zu Raueneck; 2. Wolf von Crailsheim, Amtmann zu Kitzingen and Steffansberg; 3. Friedrich von Lenterßheim zu Neuen Mur, Amtmann zu Neustadt an der Aisch; 4. Pauls von Seckendorf Hohenecker zu Triesdorf; 5. Wolf von Kindsberg zu Weiltingen; 6. Arnold von Seckendorf, Amtmann zu Wemding. Seals: 1. borrower; 2. bondsman 1; 3. bondsman 2; 4. bondsman 3; 5. bondsman 4; 6. bondsman 5; 7. bondsman 6."
     }
   ],
+  "facts": [
+    {
+      "subject": "Wolf, Christoph, Ludwig, and Zaisolf von Rosenberg",
+      "type": "generic",
+      "content": "were owed 1,000 Rhenish gulden by Casimir von Seckendorf, who promised repayment with 50 gulden interest on 22 February 1542."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Arnold von Seckendorf",

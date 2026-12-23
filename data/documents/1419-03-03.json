@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1419-03-03/1420-04-23",
   "label": "Uissigheim",
   "entries": [
@@ -18,18 +17,17 @@
   ],
   "facts": [
     {
-      "person": "Kunz von Rosenberg",
+      "person": "Konrad von Rosenberg",
       "type": "generic",
-      "content": "lent Bishop Johann von Brunn 5,000 florins and received the town and Amt Iphofen as a pledge, with the right of access and hereditary homage excepted.",
-      "date": "1419-03-03"
+      "content": "lent Bishop Johann von Brunn 5,000 gulden; in return the bishop pledged the town and Amt of Iphofen and their revenues to him, except for opening and hereditary homage."
     },
     {
-      "person": "Kunz von Rosenberg",
+      "person": "Konrad von Rosenberg",
       "type": "generic",
-      "content": "had the pledge of the town and Amt Iphofen redeemed by Bishop Johann von Brunn.",
-      "date": "1420-04-23"
+      "content": "had his pledge of Iphofen redeemed by Bishop Johann von Brunn in the following year."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "brunn"
@@ -53,7 +51,7 @@
       ]
     },
     {
-      "person": "Konrad von Rosenberg"
+      "person": "Kunz von Rosenberg"
     },
     {
       "place": "seldeneck"

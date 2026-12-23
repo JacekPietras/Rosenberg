@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1493-09-23",
   "label": "Uissigheim",
   "entries": [
@@ -25,7 +24,8 @@
     {
       "person": "Philipp von Rosenberg",
       "type": "generic",
-      "content": "had recorded the settlement between Baden foundation and parish priest Andreas Duchrhere concerning the tithe at Au."
+      "content": "recorded a settlement between the Baden foundation and parish priest Andreas Duchrhere concerning the tithe at Au, to which Margrave Christoph of Baden gave his consent as liege lord."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

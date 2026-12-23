@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1346-04-25",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,30 @@
       "english": "Eberhard Rude, Vogt zu Tauberbischofsheim, sells to Johannes, priest at Gamburg, the properties in the village of Böttigheim jointly owned by the children of his brother Boppe and the daughter of Ridern from Zimmern. He accepts as the price 13 small florins for each rent of one old pound; eight good florins for each malter of grain or wheat; two good large tornesi for each Shrovetide chicken; and one good tornese for each summer chicken. He names as sureties the Edelknechte Kunz von Uissigheim, Lord Erkinger's brother; Heinz Blech; Hans von Riedern; and Konrad von Uissigheim, called von Kannenberg. At summons, each is to enter surety with one horse at a specified open inn in Tauberbischofsheim or Wertheim. Date: 25 April 1346."
     }
   ],
+  "facts": [
+    {
+      "person": "Kunz von Uissigheim",
+      "type": "sibling",
+      "of": "Erkinger von Uissigheim"
+    },
+    {
+      "person": "Kunz von Uissigheim",
+      "personTitle": [
+        "Edelknecht"
+      ],
+      "type": "generic",
+      "content": "stood surety for Eberhard Rüde’s sale of properties at Böttigheim to the priest of Gamburg."
+    },
+    {
+      "person": "Konrad von Uissigheim",
+      "personTitle": [
+        "genannt von Kannenberg"
+      ],
+      "type": "generic",
+      "content": "stood surety for Eberhard Rüde’s sale of properties at Böttigheim to the priest of Gamburg."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bischofsheim"
@@ -28,9 +51,6 @@
       "personTitle": [
         "genannt von Rannenberg"
       ]
-    },
-    {
-      "person": "Kunz von Uissigheim"
     },
     {
       "place": "riedern"

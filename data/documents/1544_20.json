@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1544-1799",
   "label": "Uissigheim",
   "entries": [
@@ -13,15 +12,20 @@
       "english": "The Electorate of the Palatinate claims forest-court jurisdiction in the woods of the Schüpfergrund, especially the Ahorn forest, in connection with a planned timber harvest. (115 folios).\n\nContents/related notes: Includes a petition by Philipp Graf Fugger, acting as representative of his uncle, Baron von Hoheneck, concerning the 71½ morgens of woodland they hold in fief from the Electorate of the Palatinate; a report from the Oberamt of (Tauber-)Bischofsheim; reports by Sommer, the Schüpf district administrator, with the Schüpf register; correspondence between the Palatine and Mainz governments; extracts from the jurisdiction register concerning disputes with the Palatinate over Gräffingen and the Hoheneck forest at Ahorn; and an extract from a 1544 deed of sale by Michael von Rosenberg to the Electorate of the Palatinate."
     }
   ],
+  "facts": [
+    {
+      "person": "Michael von Rosenberg",
+      "type": "generic",
+      "content": "was named in an excerpt from his 1544 sale to the Palatinate in records concerning forest jurisdiction in the Schüpfergrund."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bischofsheim"
     },
     {
       "place": "mainz"
-    },
-    {
-      "person": "Michael von Rosenberg"
     },
     {
       "place": "oberschuepf"

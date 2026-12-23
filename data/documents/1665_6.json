@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1665",
   "label": [
     "to review",
@@ -114,6 +113,14 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "subject": "the patronage right at Uissigheim",
+      "type": "generic",
+      "content": "was exchanged for the patronage right at Kupprichhausen."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "kupprichhausen"

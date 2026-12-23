@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1538",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Folios 4–19: Debt claim by the steward Georg Grösser or his son Christoph Grösser against the heirs of the deceased Konrad von Rosenberg, 1538–1534."
     }
   ],
+  "facts": [
+    {
+      "subject": "the estate of Konrad von Rosenberg",
+      "type": "generic",
+      "content": "was the subject of debt claims by the house bailiff Georg Grösser or his son Christoph."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Konrad von Rosenberg"

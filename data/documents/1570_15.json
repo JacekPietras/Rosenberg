@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1570",
   "label": [
     "to review",
@@ -16,10 +15,15 @@
       "english": "The properties and revenues of Grünau Charterhouse in [Groß]Rinderfeld, Röhrbach, Werbach, and Hohenstadt. Date range: 1345–1570. Contents: letter from Albrecht von Rosenberg to Count Ludwig von Stolberg-Königstein requesting that he send him documents of Grünau Charterhouse concerning the tithe in Hohenstein (1570)."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
-    },
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "asked Count Ludwig of Stolberg-Königstein to send him Grünau Charterhouse documents concerning the tithe at Hohenstein."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "hohenstadt"
     },

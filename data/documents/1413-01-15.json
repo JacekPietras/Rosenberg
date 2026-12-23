@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1413-01-15",
   "place": "Worms",
   "label": [
@@ -44,9 +43,10 @@
         "Domherr"
       ],
       "type": "generic",
-      "content": "was one of the capitular canons of the church of St. Martin in Worms, assembled in chapter before whom Hans Bobphinge swore an oath."
+      "content": "was one of the canons of St. Martin in Worms before whom Hans Bobphinge swore an oath."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "mainz"

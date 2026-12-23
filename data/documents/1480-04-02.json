@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1480-04-02",
   "label": "Uissigheim",
   "entries": [
@@ -24,10 +23,17 @@
   "facts": [
     {
       "person": "Michael von Rosenberg",
-      "type": "generic",
-      "content": "sold a share of his grain tithe at Hohenstadt to Hans Glatz genannt Jägerhans."
+      "type": "estate",
+      "placeIds": [
+        "hohenstadt"
+      ],
+      "estateType": "sold",
+      "propertyType": "tithe",
+      "tenure": "unknown",
+      "description": "Sold one eighth of his grain tithe at Hohenstadt to Hans Glatz genannt Jägerhans."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "hohenstadt"

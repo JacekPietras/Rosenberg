@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1600",
   "label": "Uissigheim",
   "entries": [
@@ -12,7 +11,7 @@
   ],
   "facts": [
     {
-      "person": "Margaretha von Rosenberg",
+      "person": "Margaretha von Liebenstein",
       "type": "parent",
       "of": "Anna Margaretha von Liebenstein"
     },
@@ -31,14 +30,15 @@
     {
       "person": "Anna Margaretha von Liebenstein",
       "type": "generic",
-      "content": "waived her paternal, maternal and fraternal inheritance while reserving claims to the estates of her uncles Albrecht Christoph and Georg Siegmund von Rosenberg."
+      "content": "waived her paternal, maternal and brotherly inheritance while preserving claims to the estates of her uncles Albrecht Christoph and Georg Siegmund von Rosenberg."
     },
     {
       "person": "Anna Margaretha von Liebenstein",
       "type": "generic",
-      "content": "was to marry Pleikard von Helmstatt."
+      "content": "was expected to marry Pleikard von Helmstatt."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "helmstatt"

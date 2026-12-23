@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1420-01-02",
   "label": "Uissigheim",
   "research": "The printed charter explicitly calls the original seller Konrad von Rosenberg seated at Röttingen. Volmar Lemblin of Wimpfen was the subsequent buyer from Konrad von Weinsberg and undertook to honor the original seller's repurchase right. The same tithes at Neckarzimmern and Diedesheim recur in the 1425 sale from Kunz seated at Bartenstein to Kunz the elder seated at Reigelsberg (1425-02-14.json, https://www.landesarchiv-bw.de/plink/?f=4-1781900). The 1418 Reigelsberg resale independently places the younger seller at Röttingen (1418-02-22.json), and the 1419 Dienstadt sale names his wife Else von Sickingen (1419-05-31.json). This sequence supports Uissigheim. Wimpfen is the subsequent buyer's seat and does not connect the seller to Anna Otter's father in 1408-12-03_2.json.",
@@ -32,55 +31,15 @@
   ],
   "facts": [
     {
-      "person": "Konrad von Weinsberg",
-      "personTitle": [
-        "Erbkämmerer des Heiligen Römischen Reichs"
-      ],
-      "type": "title"
-    },
-    {
       "person": "Konrad von Rosenberg",
       "personTitle": [
-        "zu Röttingen"
+        "gesessen zu Röttingen"
       ],
       "type": "generic",
-      "content": "resided at Röttingen."
-    },
-    {
-      "person": "Konrad von Rosenberg",
-      "personTitle": [
-        "zu Röttingen"
-      ],
-      "type": "generic",
-      "content": "sold his share of the tithes at Neckarzimmern and Diedesheim to Konrad von Weinsberg with a right of repurchase."
-    },
-    {
-      "person": "Konrad von Weinsberg",
-      "type": "generic",
-      "content": "sold the tithes at Neckarzimmern and Diedesheim to Volmar Lemblin with a right of repurchase."
-    },
-    {
-      "person": "Konrad von Rosenberg",
-      "personTitle": [
-        "zu Röttingen"
-      ],
-      "type": "generic",
-      "content": "or his heirs had a right to repurchase the tithes at Neckarzimmern and Diedesheim, which Volmar Lemblin and his heirs had to allow."
-    },
-    {
-      "person": "Hans",
-      "personTitle": [
-        "Bischof zu Würzburg"
-      ],
-      "type": "generic",
-      "content": "was the feudal lord from whom the tithes at Neckarzimmern and Diedesheim were held as a fief."
-    },
-    {
-      "person": "Volmar Lemblin",
-      "type": "generic",
-      "content": "resided at Wimpfen."
+      "content": "sold his share of the great and small tithes at Zimmern and Diedesheim to Konrad von Weinsberg for 1,000 gulden with a right of repurchase, with Bishop Johann’s consent; the tithes were held as a fief from the bishop, and Konrad von Rosenberg retained the right to redeem them after Konrad von Weinsberg sold them to Volmar Lemblin."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Hans",
@@ -89,7 +48,13 @@
       ]
     },
     {
-      "place": "roettingen"
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "zu Röttingen"
+      ]
+    },
+    {
+      "person": "Konrad von Weinsberg"
     },
     {
       "place": "zimmern"

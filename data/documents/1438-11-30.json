@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1438-11-30",
   "label": "Uissigheim",
   "entries": [
@@ -18,18 +17,37 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Hans Düring",
+      "type": "spouse",
+      "of": "Kunne von Uissigheim",
+      "ofTitle": [
+        "zu Königheim"
+      ]
+    },
+    {
+      "person": "Kunne von Uissigheim",
+      "personTitle": [
+        "zu Königheim"
+      ],
+      "type": "estate",
+      "estateType": "acquired",
+      "propertyType": "building",
+      "tenure": "unknown",
+      "placeIds": [
+        "koenigheim"
+      ],
+      "description": "Acquired with her husband Hans Düring the Botenmühle at Königheim and the abbey’s rents from fields in the same district for 50 Rhenish gulden."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bronnbach"
     },
     {
       "place": "koenigheim"
-    },
-    {
-      "person": "Kunne von Uissigheim",
-      "personTitle": [
-        "zu Königheim"
-      ]
     },
     {
       "person": "Reinhard von Uissigheim"

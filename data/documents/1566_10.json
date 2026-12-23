@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1566",
   "label": "Uissigheim",
   "entries": [
@@ -13,10 +12,15 @@
       "english": "Report by the bailiff at Tauberbischofsheim concerning Albrecht von Rosenberg's complaint against the erection of a Mainz customs post between Königshofen on the Tauber and Sachsenflur."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
-    },
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "complained about erection of a Mainz customs post between Königshofen an der Tauber and Sachsenflur."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "bischofsheim"
     },

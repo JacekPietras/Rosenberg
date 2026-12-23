@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1400-08-15",
   "label": "Uissigheim",
   "entries": [
@@ -18,14 +17,19 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Arnold von Rosenberg",
       "personTitle": [
         "Edelknecht",
         "der Jüngere"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "settled the dispute between Bronnbach Abbey and its tenant Hans Fuhs over rents from the farm at Wölchingen, ruling that Fuhs owed no rents beyond those specified."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "bronnbach"
     },

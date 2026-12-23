@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1386-01-08",
   "label": "Uissigheim",
   "entries": [
@@ -23,6 +22,7 @@
       "content": "was named among the Schirmer for the judgment concerning the Johanniter properties, together with other members of the von Rosenberg family."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bickenbach"

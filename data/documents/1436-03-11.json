@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1436-03-11",
   "label": "Uissigheim",
   "entries": [
@@ -42,6 +41,7 @@
       "content": "issued Anselm von Rosenberg a new bond for a total of 6,000 florins."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Jutta von Rosenberg"

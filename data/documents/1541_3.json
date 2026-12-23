@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1541",
   "label": "Uissigheim",
   "entries": [
@@ -42,6 +41,14 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Hans Ulrich von Rosenberg",
+      "type": "generic",
+      "content": "was the subject of proceedings at Lauingen before former Swabian League members from September through November 1541."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bickenbach"
@@ -51,9 +58,6 @@
       "personTitle": [
         "Bischof zu Speyer"
       ]
-    },
-    {
-      "person": "Hans Ulrich von Rosenberg"
     },
     {
       "person": "Hartmut von Cronberg"

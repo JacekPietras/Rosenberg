@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1597",
   "label": "Uissigheim",
   "research": "The archive describes 1597–1603 Noval disputes between the Truchsess von Baldersheim and the Rosenbergs. Related 1597_7.json names the same parties, subject and date span and supplies Dainbach correspondence and Schweigern rents in the Franconian estate complex (data/books/ai_2026.json). This supports the same Uissigheim Rosenberg family, with some uncertainty because this summary does not explicitly identify its estate.",
@@ -11,6 +10,14 @@
       "english": "Proceedings in the matter of disputes over newly cleared land between Truchsess von Baldersheim and the von Rosenbergs, etc.\n\nTerm: 1597–1603."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "was involved in proceedings over newly cleared land with Truchsess von Baldersheim (records cover 1597–1603)."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "baldersheim"

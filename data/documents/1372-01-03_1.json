@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1372-01-03",
   "label": [
     "Uissigheim",
@@ -52,6 +51,7 @@
       "diedBefore": "1372-01-04"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Agnes Schenk"

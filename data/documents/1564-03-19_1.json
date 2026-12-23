@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1564-03-19",
   "label": "Uissigheim",
   "entries": [
@@ -55,6 +54,7 @@
       "content": "was the subject of a legal judgment in a case brought by the Boxberg Kellerei."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"

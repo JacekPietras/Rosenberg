@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1536",
   "label": "Uissigheim",
   "entries": [
@@ -44,17 +43,13 @@
   ],
   "facts": [
     {
-      "subject": "Boxberg",
-      "type": "generic",
-      "content": "was discussed at the meeting at Oberwesel in connection with Hans Thoma von Rosenberg."
-    },
-    {
       "person": "Hans Thomas von Rosenberg",
       "type": "generic",
       "content": "was the subject of discussions at Oberwesel concerning the dispute over Boxberg.",
       "date": "1536-07"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"

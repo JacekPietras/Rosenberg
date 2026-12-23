@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1504-03-18",
   "label": [
     "to review",
@@ -38,6 +37,7 @@
       ]
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "michelfeld"

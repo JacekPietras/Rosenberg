@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1439-12-01",
   "label": "Uissigheim",
   "entries": [
@@ -18,10 +17,15 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Eberhard von Uissigheim"
-    },
+      "person": "Eberhard von Uissigheim",
+      "type": "generic",
+      "content": "Issued Count Johann of Wertheim a receipt for compensation for the loss of a stallion, armor, and other property at Hergolshausen."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Hans von Wertheim",
       "personTitle": [

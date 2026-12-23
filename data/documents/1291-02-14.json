@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1291-02-14",
   "label": "Uissigheim",
   "entries": [
@@ -24,17 +23,16 @@
       ],
       "type": "generic",
       "content": "was appointed as one of the four arbitrators by the counts of Wertheim and Henneberg."
-    },
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Gotfried von Hohenlohe",
       "personTitle": [
         "Landkomtur"
-      ],
-      "type": "generic",
-      "content": "was appointed chief arbitrator and was identified as Land Commander of the Teutonic House."
-    }
-  ],
-  "mention": [
+      ]
+    },
     {
       "person": "Konrad von Rannenberg"
     },

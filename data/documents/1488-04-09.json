@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1488-04-09",
   "label": "Uissigheim",
   "entries": [
@@ -17,14 +16,10 @@
     {
       "person": "Ursula von Rosenberg",
       "type": "generic",
-      "content": "sold a rent at Weschartshausen to the St. Johann administrators of the Crailsheim parish church."
-    },
-    {
-      "person": "Ursula von Rosenberg",
-      "type": "generic",
-      "content": "sealed the sale of a rent at Weschartshausen."
+      "content": "sold and sealed the sale of a rent at Weschartshausen to the St. Johann administrators of the Crailsheim parish church for 50 Rhenish gulden"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Ursula von Adelsheim",

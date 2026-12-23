@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1295-04-02",
   "label": [
     "to review",
@@ -16,15 +15,20 @@
       "english": "Konrad, lord of Bocksberg and castleman of Archbishop Gerhard at Gamburg Castle, promises to recover all goods alienated or sold from his fief by his grandfather, father, or friends and to hold them in fief from Mainz as before, except the stone house at Gamburg. For that house, so long as Gerhard wishes to reside there himself, Gerhard shall assign Konrad another house in the castle. They promise mutual support and that their castles will be open to one another. If one of Konrad’s people or townsmen flees to the archbishop, he must settle like a citizen of an imperial town; if he does not and Konrad captures him, Konrad may dispose of him as he wishes. For disputes, Gerhard appoints Ritter Konrad von Uissigheim and Johann von Riederen as arbitrators, and Konrad appoints Ritter Heinrich von Heimberg and Konrad called Stumpf von Schweinsberg. The archbishop shall compensate Konrad for losses incurred in the service of the archbishopric.\n\nGiven and executed on the eve of Easter, 1295."
     }
   ],
-  "mention": [
-    {
-      "place": "boxberg-town"
-    },
+  "facts": [
     {
       "person": "Konrad von Uissigheim",
       "personTitle": [
         "Ritter"
-      ]
+      ],
+      "type": "generic",
+      "content": "was appointed by Archbishop Gerhard as an arbitrator for disputes between him and Konrad, lord of Bocksberg."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "boxberg-town"
     },
     {
       "place": "mainz"

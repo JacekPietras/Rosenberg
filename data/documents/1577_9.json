@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1577-1578",
   "label": "Uissigheim",
   "entries": [
@@ -13,6 +12,14 @@
       "english": "Gesuche the Ganerben von Stetten and von Rosenberg in the Schüpfer Grund um remission von Turkish tax for ihre subjects respectively um Erstreckung of the Termins."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg co-heirs in the Schüpfer Grund",
+      "type": "generic",
+      "content": "requested a reduction or extension of the Turkish tax imposed on their subjects."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

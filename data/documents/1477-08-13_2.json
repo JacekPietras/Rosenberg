@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1477-08-13",
   "label": "Uissigheim",
   "entries": [
@@ -41,16 +40,6 @@
     },
     {
       "person": "Michael von Rosenberg",
-      "type": "sibling",
-      "of": "Friedrich von Rosenberg"
-    },
-    {
-      "person": "Michael von Rosenberg",
-      "type": "sibling",
-      "of": "Georg von Rosenberg"
-    },
-    {
-      "person": "Michael von Rosenberg",
       "type": "kin",
       "of": "Georg von Rosenberg",
       "term": "Vetter"
@@ -64,44 +53,63 @@
     {
       "person": "Friedrich von Rosenberg",
       "type": "generic",
-      "content": "was a member of the Deutscher Orden."
+      "content": "was a member of the Deutscher Orden"
     },
     {
       "person": "Georg von Rosenberg",
       "type": "generic",
-      "content": "was a member of the Deutscher Orden."
+      "content": "was a member of the Deutscher Orden"
+    },
+    {
+      "subject": "the von Rosenberg family",
+      "type": "estate",
+      "placeIds": [
+        "boxberg"
+      ],
+      "estateType": "acquired",
+      "propertyType": "castle",
+      "tenure": "fief",
+      "description": "The castle was restored to Michael, Arnold, and Georg von Rosenberg as a fief from the princes of Mainz, the Palatinate, and Würzburg."
+    },
+    {
+      "subject": "the von Rosenberg family",
+      "type": "estate",
+      "placeIds": [
+        "boxberg-town"
+      ],
+      "estateType": "acquired",
+      "propertyType": "settlement",
+      "tenure": "fief",
+      "description": "The town was restored to Michael, Arnold, and Georg von Rosenberg as a fief from the princes of Mainz, the Palatinate, and Würzburg."
+    },
+    {
+      "subject": "the von Rosenberg family",
+      "type": "estate",
+      "placeIds": [
+        "oberschuepf-castle"
+      ],
+      "estateType": "acquired",
+      "propertyType": "castle",
+      "tenure": "fief",
+      "description": "The Rosenbergs’ share of Schüpf Castle was restored to Michael, Arnold, and Georg as a fief from the princes of Mainz, the Palatinate, and Würzburg."
     },
     {
       "person": "Georg von Rosenberg",
       "type": "generic",
-      "content": "had owned a quarter of Boxberg as allodial property, which under the reconciliation was to become a fief."
-    },
-    {
-      "subject": "Schloss and town Boxberg and the von Rosenberg share of Schloss Unterschüpf",
-      "type": "generic",
-      "content": "were to be restored to Michael, Arnold and Georg von Rosenberg as fiefs from the princes of Mainz, the Palatinate and Würzburg."
+      "content": "exchanged his allodial quarter of Boxberg with his cousins Michael and Arnold for a quarter held as a Palatine fief, which he was to receive as a fief"
     },
     {
       "person": "Georg von Rosenberg",
       "type": "generic",
-      "content": "was to submit to the judgment of Dietz von Thüngen along with Johannes von Allendorf and Johann Birnesser concerning their offenses."
+      "content": "was to submit to Dietz von Thüngen’s judgment with Johannes von Allendorf and Johann Birnesser concerning their offenses"
     },
     {
       "person": "Michael von Rosenberg",
       "type": "generic",
-      "content": "sealed the reconciliation."
-    },
-    {
-      "person": "Arnold von Rosenberg",
-      "type": "generic",
-      "content": "sealed the reconciliation."
-    },
-    {
-      "person": "Georg von Rosenberg",
-      "type": "generic",
-      "content": "sealed the reconciliation."
+      "content": "accepted and sealed the reconciliation with Arnold and Georg, which settled the feud, restored their properties as fiefs, and required them to abide by the agreed judgments and terms"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht",

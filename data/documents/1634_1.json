@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1634",
   "label": "Uissigheim",
   "entries": [
@@ -17,6 +16,7 @@
       "content": "were placed under sequestration by imperial commissioners."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

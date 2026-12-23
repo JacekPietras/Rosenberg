@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1485-06-03",
   "label": "Uissigheim",
   "entries": [
@@ -18,15 +17,22 @@
     },
     {
       "person": "Hans von Rosenberg",
-      "type": "generic",
-      "content": "received the court at Bucheym from Archbishop Bertholt von Mainz as a Mannlehen through his son Jorgen von Rosemberg."
+      "type": "estate",
+      "placeIds": [
+        "buchen"
+      ],
+      "estateType": "acquired",
+      "propertyType": "estate",
+      "tenure": "fief",
+      "description": "Received the farm at Bucheym (Buchen) as a Mannlehen from Archbishop Berthold of Mainz through his son Georg, whom he authorized to act for him; its previous holders included Fritz von Dürn and the issuer’s parents."
     },
     {
       "person": "Georg von Rosenberg",
       "type": "generic",
-      "content": "swore the oath of fealty for the fief of the court at Bucheym."
+      "content": "swore the oath of fealty for the fief of the farm at Bucheym on behalf of his father Hans."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "buchen"

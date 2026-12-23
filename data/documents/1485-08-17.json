@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1485-08-17",
   "label": "Uissigheim",
   "entries": [
@@ -34,6 +33,7 @@
       "content": "served among the judges and councillors deciding the dispute between Hirsau monastery and the community of Bauerbach."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Diether von Handschuhsheim"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1597-12-12",
   "label": "Uissigheim",
   "entries": [
@@ -10,7 +9,18 @@
       "english": "The Abbey of Brombach presents its objections in an exceptio document against the lawsuit by the brothers von Rosenberg regarding rights and privileges in the village of Rupprichshausen (near Lauda) at the Imperial Chamber Court."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg brothers",
+      "type": "generic",
+      "content": "sued Bronnbach Abbey over rights and privileges in Rupprichshausen near Lauda."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
+    {
+      "place": "bronnbach"
+    },
     {
       "place": "lauda"
     },

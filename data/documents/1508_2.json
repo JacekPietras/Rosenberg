@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1508",
   "label": "Uissigheim",
   "entries": [
@@ -10,12 +9,17 @@
       "english": "Elisabeth Stuss against Kunna Stuss, both of Dertingen, concerning an inheritance (appeal against a judgment of the town court before the court judge Philipp von Uissigheim).\n\nDate range: 1508\n\nContains: Witness statements, including that of Kilian Markert, parish priest of Dertingen.\n\nExtent: 1 booklet"
     }
   ],
+  "facts": [
+    {
+      "person": "Philipp von Uissigheim",
+      "type": "generic",
+      "content": "served as Hofrichter in the appeal concerning the inheritance dispute between Elisabeth Stuss and Kunna Stuss"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "dertingen"
-    },
-    {
-      "person": "Philipp von Uissigheim"
     }
   ]
 }

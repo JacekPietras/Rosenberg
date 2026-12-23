@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1521-11-29",
   "label": "Uissigheim",
   "entries": [
@@ -13,16 +12,16 @@
   "facts": [
     {
       "person": "Georg von Rosenberg",
-      "type": "generic",
-      "content": "was appointed by Markgrafen Casimir and Georg of Brandenburg as Amtmann of Schwabach."
+      "personTitle": [
+        "Amtmann zu Schwabach"
+      ],
+      "type": "title"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "brandenburg"
-    },
-    {
-      "person": "Georg of Brandenburg"
     }
   ]
 }

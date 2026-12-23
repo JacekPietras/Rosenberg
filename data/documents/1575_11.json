@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1575",
   "label": "Uissigheim",
   "entries": [
@@ -13,15 +12,23 @@
       "english": "Complaint by the parish administrator Balthasar Rueprecht zu Aub to the collegiate chapter of canons against Konrad and Zaisolph von Rosenberg concerning a hand-money payment at Aub that had been disputed with him (the priest)."
     }
   ],
+  "facts": [
+    {
+      "person": "Konrad von Rosenberg",
+      "type": "kin",
+      "of": "Zaisolph von Rosenberg",
+      "term": "Vetter"
+    },
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "was accused with his cousin Konrad von Rosenberg of disputing a hand-money payment at Aub owed to parish administrator Balthasar Rueprecht."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aub"
-    },
-    {
-      "person": "Konrad von Rosenberg"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

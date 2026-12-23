@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1466-12-03",
   "label": "Uissigheim",
   "entries": [
@@ -19,6 +18,76 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Michael von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "schweigern"
+      ],
+      "estateType": "acquired",
+      "propertyType": "tithe",
+      "tenure": "fief",
+      "description": "Received the second part of the grain tithe at Schweigern."
+    },
+    {
+      "person": "Michael von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "schweigern",
+        "oberschuepf",
+        "unterschuepf",
+        "sachsenflur",
+        "koenigheim",
+        "bobstadt"
+      ],
+      "estateType": "acquired",
+      "propertyType": "land",
+      "tenure": "fief",
+      "description": "Received vineyards, fields and meadows at Schweigern, between Ober- and Unterschüpf, in the Schopfen valley by Sachsenflur, at Königheim, and at Bobstadt, including the named Brühl and Hünerfeldern parcels."
+    },
+    {
+      "person": "Michael von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "unterschuepf",
+        "schweigern"
+      ],
+      "estateType": "acquired",
+      "propertyType": "estate",
+      "tenure": "fief",
+      "description": "Received the Hochhaus and old farmstead at Unterschüpf and a farmstead at Schweigern, with the appurtenances listed in the reversal."
+    },
+    {
+      "person": "Michael von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "woelchingen"
+      ],
+      "estateType": "acquired",
+      "propertyType": "building",
+      "tenure": "fief",
+      "description": "Received the mill at Wölchingen."
+    },
+    {
+      "person": "Michael von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "schweigern",
+        "woelchingen"
+      ],
+      "estateType": "acquired",
+      "propertyType": "rent",
+      "tenure": "fief",
+      "description": "Received the listed cash and poultry rents from holdings at Schweigern and Wölchingen."
+    },
+    {
+      "person": "Michael von Rosenberg",
+      "type": "generic",
+      "content": "also received a half farm and a share of the grain and small tithes at Oberwittstadt, a holding at Schwabhausen, and the listed appurtenances and dues."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bobstadt"
@@ -31,9 +100,6 @@
     },
     {
       "person": "Kunz von Sachsenflur"
-    },
-    {
-      "person": "Michael von Rosenberg"
     },
     {
       "place": "oberschuepf"

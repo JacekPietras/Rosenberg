@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1401-02-07",
   "label": [
     "Uissigheim",
@@ -44,23 +43,15 @@
         "der Ältere"
       ],
       "type": "generic",
-      "content": "was instructed to comply with the orders of Diether von Handschuhsheim and Contz Landschad, whom King Ruprecht had commissioned to raise and assign money as they saw fit."
+      "content": "Received King Ruprecht’s instruction to comply with the orders of Diether von Handschuhsheim and Contz Landschad, commissioned to raise and assign money."
     },
     {
       "person": "Kunz Mönch von Rosenberg",
       "type": "generic",
-      "content": "was authorized to raise money and assign it as he saw fit; King Ruprecht confirmed the agreements made by the authorized group in advance."
-    },
-    {
-      "person": "Arnold von Rosenberg",
-      "personTitle": [
-        "Amtmann zu Lauda",
-        "der Ältere"
-      ],
-      "type": "generic",
-      "content": "received the same letter, which ordered Reinhart von Sickingen der Jüngere to comply with the orders of Diether von Hentschuchssheim and Contz Landschad, commissioned to raise and assign money as they saw fit."
+      "content": "Was among the persons King Ruprecht authorized to raise money and assign it as they saw fit."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Diether Landschad von Steinach"

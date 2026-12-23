@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1447",
   "label": "Uissigheim",
   "entries": [
@@ -42,14 +41,10 @@
     {
       "person": "Georg von Rosenberg",
       "type": "generic",
-      "content": "joined the alliance against Horneck von Hornberg."
-    },
-    {
-      "person": "Georg von Rosenberg",
-      "type": "generic",
-      "content": "joined the mutual aid pact against Horneck von Hornberg."
+      "content": "joined the Jagst association’s mutual aid pact against Horneck von Hornberg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht",

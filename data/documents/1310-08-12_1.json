@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1310-08-12",
   "label": "Uissigheim",
   "entries": [
@@ -21,12 +20,16 @@
       ]
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Arnold von Uissigheim"
     },
     {
       "place": "beckstein"
+    },
+    {
+      "place": "wachbach"
     },
     {
       "place": "wurzburg"

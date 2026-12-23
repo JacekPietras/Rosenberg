@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1523",
   "label": "Uissigheim",
   "entries": [
@@ -13,12 +12,17 @@
       "english": "Letter from Friedrich von Rosenberg to the Bishop of Würzburg concerning the right of appointment to the parish of Boxberg, which the Palatinate disputes with him."
     }
   ],
+  "facts": [
+    {
+      "person": "Friedrich von Rosenberg",
+      "type": "generic",
+      "content": "petitioned the Bishop of Würzburg concerning the parish-presentation right at Boxberg disputed by the Palatinate."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"
-    },
-    {
-      "person": "Friedrich von Rosenberg"
     },
     {
       "place": "wurzburg"

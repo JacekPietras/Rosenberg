@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1538",
   "label": [
     "to review",
@@ -19,6 +18,14 @@
       "english": "Correspondence concerning the von Rosenberg subject Michel Geilsheimer"
     }
   ],
+  "facts": [
+    {
+      "person": "Michael Geilsheimer",
+      "type": "generic",
+      "content": "was identified in correspondence as a Hintersasse of an unidentified von Rosenberg; the lord’s identity and seat are unresolved."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

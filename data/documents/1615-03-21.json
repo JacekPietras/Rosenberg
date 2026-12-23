@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1615-03-21",
   "label": "Uissigheim",
   "entries": [
@@ -23,19 +22,24 @@
   ],
   "facts": [
     {
-      "person": "Albrecht Christoph von Rosenberg",
+      "subject": "Albrecht Christoph and Georg Siegmund von Rosenberg",
       "type": "generic",
-      "content": "received 200 Gulden from the Dienheim widows and daughters, still owed from the sale of Schloss Unterschüpf."
-    },
-    {
-      "person": "Georg Siegmund von Rosenberg",
-      "type": "generic",
-      "content": "received 200 Gulden from the Dienheim widows and daughters, still owed from the sale of Schloss Unterschüpf."
+      "content": "paid Margarethe von Dienheim and her daughters 200 florins still owed from the sale of Unterschüpf Castle."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
+      "person": "Albrecht Christoph von Rosenberg"
+    },
+    {
       "place": "dienheim"
+    },
+    {
+      "person": "Georg Siegmund von Rosenberg"
+    },
+    {
+      "person": "Margaretha von Dienheim"
     },
     {
       "place": "unterschuepf"

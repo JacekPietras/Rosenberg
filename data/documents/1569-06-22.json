@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1569-06-22",
   "label": "Uissigheim",
   "entries": [
@@ -13,13 +12,18 @@
       "english": "Marriage letter between Walburga Geyerin, the daughter born to Sebastian Geyer von und zu Giebelstadt and his wife Regina, née von Berlichingen, and Hans Konrad von Rosenberg zu Waldmannshofen. Authentication: 14 applied seals."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Hans Konrad von Rosenberg",
       "personTitle": [
         "zu Waldmannshofen"
-      ]
-    },
+      ],
+      "type": "spouse",
+      "of": "Walpurga Geyer"
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Regina von Berlichingen"
     },
@@ -28,9 +32,6 @@
       "personTitle": [
         "zu Giebelstadt"
       ]
-    },
-    {
-      "person": "Walpurga Geyer"
     }
   ]
 }

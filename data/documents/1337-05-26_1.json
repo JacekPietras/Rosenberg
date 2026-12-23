@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1337-05-26",
   "label": "Uissigheim",
   "entries": [
@@ -14,9 +13,10 @@
     {
       "person": "Eberhard von Rosenberg",
       "type": "generic",
-      "content": "received as a pledge from Emperor Ludwig his and the Empire’s people in Roigheim, Bödigheim, Eicholzheim and Osterburken and the other Eigenleute of the same Schultheißenamt."
+      "content": "received the Empire’s serfs in Roigheim, Bödigheim, Eicholzheim, Osterburken, and the same Schultheissenamt’s other villages as a pledge from Emperor Ludwig."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boedigheim-kreuzkirche"

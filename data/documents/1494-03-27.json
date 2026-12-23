@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1494-03-27",
   "label": "Uissigheim",
   "entries": [
@@ -31,13 +30,20 @@
     {
       "person": "Philipp von Rosenberg",
       "personTitle": [
-        "Propst"
+        "Propst des Stifts St. German zu Speyer"
       ],
       "type": "generic",
-      "content": "was provost of St. German in Speyer when Margrave Christoph of Baden presented Kaspar Michael Nicolai von Beiertheim to an altar benefice at Knielingen."
+      "content": "was the provost of St. German in Speyer to whom Margrave Christoph of Baden presented Kaspar Michael Nicolai von Beiertheim for the vacant altar benefice at St. Sebastian in Knielingen."
     }
   ],
+  "need_fact_review": false,
   "mention": [
+    {
+      "person": "Philipp von Rosenberg",
+      "personTitle": [
+        "Propst"
+      ]
+    },
     {
       "place": "speyer"
     }

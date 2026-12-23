@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1456-07-26",
   "label": "Uissigheim",
   "entries": [
@@ -31,6 +30,7 @@
       "content": "granted the Nuremberg merchants safe conduct to the Frankfurt Autumn Fair on the Archbishop of Mainz’s orders."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "mainz"

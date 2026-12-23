@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1535-04-09",
   "label": "Uissigheim",
   "entries": [
@@ -36,7 +35,7 @@
         "zu Schweigern"
       ],
       "type": "generic",
-      "content": "renounced the right to redeem the quarter of the grain tithe at Bobstadt that his father Friedrich had sold to the Teutonic Order."
+      "content": "waived the right to redeem the quarter of the grain tithe at Bobstadt that his father Friedrich had sold to the Teutonic Order."
     },
     {
       "person": "Georg von Rosenberg",
@@ -44,9 +43,10 @@
         "zu Schweigern"
       ],
       "type": "generic",
-      "content": "acknowledged receipt of the money previously paid to redeem the quarter of the grain tithe at Bobstadt."
+      "content": "acknowledged receipt of the 150 gulden previously paid for redemption of the quarter of the grain tithe at Bobstadt."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bobstadt"

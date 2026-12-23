@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1584-1586",
   "label": "Uissigheim",
   "research": "The abstract names Hans Christoph, Albrecht Christoph and Georg Sigmund as brothers and cousins in a dispute concerning Sindolsheim tithes. 1582_2.json documents these same named relatives jointly receiving fiefs connected with Waldmannshofen and Haltenbergstetten, supporting Uissigheim; this is more specific than the place alone.",
@@ -14,6 +13,15 @@
       "english": "Reports from the steward of Seligental Monastery to the Mainz government concerning interference with the monastery’s tithes at Sindolsheim and Götzingen. (33 leaves).\n\nContents and enclosure notes: Contains correspondence of Archbishop Wolfgang of Mainz with the brothers Georg Christoph and Stephan Rüd von Kollenberg and von und zu Bödigheim, the steward, the official at Amorbach, and the steward at Buchen, as well as correspondence of Hans Christoph von Rosenberg, Albrecht Christoph von Rosenberg, and Georg Siegmund von Rosenberg, brothers and cousins, with the steward concerning newly cleared-land tithes at Sindolsheim (1584)."
     }
   ],
+  "facts": [
+    {
+      "subject": "Hans Christoph, Albrecht Christoph, and Georg Siegmund von Rosenberg",
+      "type": "generic",
+      "content": "corresponded with the steward of Seligental Monastery about newly cleared-land tithes at Sindolsheim.",
+      "date": "1584"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht Christoph von Rosenberg"

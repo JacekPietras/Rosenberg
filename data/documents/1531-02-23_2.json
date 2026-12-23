@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1531-02-23",
   "label": "Uissigheim",
   "entries": [
@@ -16,8 +15,8 @@
       "personTitle": [
         "Amtmann zu Crailsheim"
       ],
-      "type": "generic",
-      "content": "was appointed Amtmann of Crailsheim."
+      "type": "title"
     }
-  ]
+  ],
+  "need_fact_review": false
 }

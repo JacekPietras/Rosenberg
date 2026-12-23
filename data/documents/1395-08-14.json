@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1395-08-14",
   "label": [
     "Uissigheim",
@@ -15,11 +14,12 @@
   ],
   "facts": [
     {
-      "person": "Hans Mönch von Rosenberg",
+      "person": "Eberhard von Rosenberg",
       "type": "generic",
-      "content": "pledged to Eberhard von Neipperg, Hans and Eberhard von Hirschhorn, and Kunz Mönch, Vogt zu Steinsberg, a quarter of the third of Schadeck Castle held by his father Kunz Mönch von Rosenberg and a quarter of the third previously pledged by Eberhard von Rosenberg to his father."
+      "content": "had previously pledged to Kunz Mönch von Rosenberg a quarter of the one-third share of Schadeck Castle now included in the pledge made by Hans Mönch von Rosenberg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Eberhard von Hirschhorn"
@@ -28,16 +28,10 @@
       "person": "Eberhard von Neipperg"
     },
     {
-      "person": "Eberhard von Rosenberg"
+      "person": "Hans Mönch von Rosenberg"
     },
     {
       "person": "Hans von Hirschhorn"
-    },
-    {
-      "person": "Kunz Mönch",
-      "personTitle": [
-        "Vogt zu Steinsberg"
-      ]
     },
     {
       "person": "Kunz Mönch von Rosenberg",

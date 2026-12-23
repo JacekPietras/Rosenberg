@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1537-1539",
   "label": "Uissigheim",
   "entries": [
@@ -13,15 +12,29 @@
       "english": "The half tithe at Wolkersfelden declared reverted to the bishopric of Würzburg, half of the water house, and one quarter of the tithe at Vorbachzimmern, except for one twelfth of the entire tithe with which Oswald and Georg Wernitzer, called Beheim, of Rothenburg ob der Tauber were enfeoffed; Georg Wernitzer's share, however, was sold to Zaisolph von Rosenberg without the feudal lord's consent."
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "vorbachzimmern"
+      ],
+      "estateType": "acquired",
+      "propertyType": "building",
+      "tenure": "fief",
+      "description": "Acquired by unauthorized sale from Georg Wernitzer one quarter of the tithe and one half of the water house at Vorbachzimmern, except one twelfth of the total tithe."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rothenburg"
     },
     {
-      "place": "wurzburg"
+      "place": "vorbachzimmern"
     },
     {
-      "person": "Zaisolph von Rosenberg"
+      "place": "wurzburg"
     }
   ]
 }

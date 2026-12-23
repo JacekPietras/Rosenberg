@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1555",
   "label": "Uissigheim",
   "entries": [
@@ -13,9 +12,12 @@
       "english": "Instrument of renunciation by Albrecht von Rosenberg against the Estates of the Swabian League."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "issued a deed of renunciation against the estates of the Swabian League."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

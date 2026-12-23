@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1515-12-22",
   "label": "Uissigheim",
   "entries": [
@@ -10,9 +9,12 @@
       "english": "22 December 1515 (Saturday after Thomas). Lienhardt Thoman of Burggriesbach, who was arrested for threatening the subjects of Leonhard von Rosenberg and released at the request of his relatives, swears an oath of non-hostility.\nSealers: 1. Wolf von Wolfstein; 2. Christoph Veickhurterer, administrator at Sulzbürg.\n\nDate range: 22 December 1515 (Saturday after Thomas)\n\nExtent: Original; parchment; 2 seals (damaged)."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Leonhard von Rosenberg"
+      "person": "Leonhard von Rosenberg",
+      "type": "generic",
+      "content": "a tenant was arrested for threatening his subjects, then released at the request of his relatives and made to swear an Urfehde"
     }
-  ]
+  ],
+  "need_fact_review": false
 }

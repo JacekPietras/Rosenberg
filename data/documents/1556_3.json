@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1556-1652",
   "label": "Uissigheim",
   "entries": [
@@ -10,12 +9,23 @@
       "english": "Disputes between Rosenberg or Hatzfeldt and Hohenlohe.\n\nTerm: 1535, 1665–1570, 1589–1652.\n\nContents: 5. disputes between Hohenlohe-Waldenburg and Finsterlohe on one side and Rosenberg on the other over sheep driving at Vorbachzimmern, and disputes between Rosenberg or Hatzfeldt and Hohenlohe over the so-called Streit tithe at Pfitzingen, 1556, 1567, 1590, 1600–1652"
     }
   ],
+  "facts": [
+    {
+      "subject": "the lords von Rosenberg",
+      "type": "generic",
+      "content": "were involved with Hohenlohe in disputes over sheep-driving rights near Vorbachzimmern and the so-called Streitzehnten at Pfitzingen."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "hohenlohe"
     },
     {
       "place": "rosenberg-town"
+    },
+    {
+      "place": "vorbachzimmern"
     }
   ]
 }

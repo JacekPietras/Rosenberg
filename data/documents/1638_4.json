@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1638",
   "label": "Uissigheim",
   "entries": [
@@ -10,9 +9,13 @@
       "english": "Assessments and counter-assessments of the late Albrecht Christoph von Rosenberg's allodial properties.\n\nDate span: 1638.\n\nExtent: 1 volume, fols. 1–105."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
+      "person": "Albrecht Christoph von Rosenberg",
+      "personDeceased": true,
+      "type": "generic",
+      "content": "his allodial properties were the subject of assessments and counter-assessments."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

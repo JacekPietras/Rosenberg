@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1597-1613",
   "label": "Uissigheim",
   "research": "The Ansbach archive explicitly identifies Georg Siegmund von Rosenberg zu Haltenbergstetten as buyer of tithes in Unter- and Oberschüpf and Sachsenflur rents. 1586-08-08.json identifies that same individual as the lord of Haltenbergstetten; all these locations correspond to Franconian holdings in data/books/ai_2026.json.",
@@ -14,13 +13,39 @@
       "english": "Sale to Georg Siegmund von Rosenberg zu Haltermannstetten of a share in the major and minor tithes at Unterschüpf and Oberschüpf and of rents at Sachsenflur."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Georg Siegmund von Rosenberg",
       "personTitle": [
-        "zu Haltenbergstetten"
-      ]
+        "zu Niederstetten"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "unterschuepf",
+        "oberschuepf"
+      ],
+      "estateType": "acquired",
+      "propertyType": "tithe",
+      "tenure": "unknown",
+      "description": "A share of the large and small tithes at Unterschüpf and Oberschüpf."
     },
+    {
+      "person": "Georg Siegmund von Rosenberg",
+      "personTitle": [
+        "zu Niederstetten"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "sachsenflur"
+      ],
+      "estateType": "acquired",
+      "propertyType": "rent",
+      "tenure": "unknown",
+      "description": "Rents at Sachsenflur."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "oberschuepf"
     },

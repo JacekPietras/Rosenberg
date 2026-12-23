@@ -1,13 +1,10 @@
 {
-  "need_fact_review": true,
   "date": "1354-05-01",
   "label": [
     "Schenk",
     "Uissigheim"
   ],
-  "confidence": 0.96,
   "research": "The undated cathedral-chapter copy, summarized by Vigener no. 2715, explicitly calls the serving Amtmann of Tauberbischofsheim Ritter Eberhard Schenk von Roßberg, identifying the Würzburg Schenk house. It separately names Ritter Engelhard von Rosenberg as a contingent successor after Konrad von Bickenbach and Konrad Schenk Rauch von Erbach. Engelhard’s attribution to the Bauland Uissigheim house is supported by the 1356 charter naming Ritter Engelhard and his brother Konrad as kin of Philipp von Bickenbach (1356-04-09_1.json, https://www.landesarchiv-bw.de/plink/?f=2-1249208) and by Gerlach’s 1358 consent to Ritter Engelhard’s marriage settlement on his Mainz fief at Walldürn (1358-08-14.json, https://www.regesta-imperii.de/id/a888cd7a-9b88-4b33-ab75-f5cd035592b9). The same archbishop also named him among his sureties in 1358 (1358-05-19.json). That combination of rank, kinship and Mainz service supports the second attribution, although the regest itself supplies no kinship or estate for Engelhard. 1354-05-01_1.json summarizes the same instrument. The filing date and contingent appointment do not establish when the instrument was issued or that Engelhard took office.",
-  "researchCount": 1,
   "entries": [
     {
       "source": "Vigener, RggEbMz Nr. 2715",
@@ -16,6 +13,17 @@
       "english": "Archbishop Gerlach arranges payment of his debts to Ritter Erkenger von Seinsheim and Edelknecht Luppolt Küchenmeister von Nortenberg.\n\nArchbishop Gerlach owes Ritter Erkenger von Seinsheim and Edelknecht Luppolt Küchenmeister von Nortenberg, on account of the heirs of Heinrich von Salza and the repurchase of Gamburg fortress and Külsheim castle and town, 11,250 small gulden in Frankfurt currency. He promises to pay within six years at Würzburg or Mergentheim, in installments of 1,875 small gulden each 6 January. If he misses a payment, those guarantors whom the creditors remind must each send one servant and one horse to Wertheim or Mergentheim and remain there at the archbishopric’s expense until the due sum is paid. If a guarantor withdraws, the archbishop must appoint a replacement north of Miltenberg within four weeks after the creditors’ reminder; otherwise the remaining guarantors must enter residence. Servants and horses placed in residence must be replaced, and the guarantors released. If the money remains unpaid for fourteen days after 6 January in any year, Ritter Eberhard Schenk von Roßberg, the archbishop’s Amtmann zu Tauberbischofsheim, who may not be removed during the six years, and the townspeople must hand the creditors the castle and town of Tauberbischofsheim, with all rights, revenues, and income. The creditors may enjoy these without reducing the debt until payment. If Eberhard dies, the archbishop shall appoint one of Ritter Konrad von Bickenbach and Konrad Schenk Rauch von Erbach as Amtmann, or, if both have already died, Ritter Engelhard von Rosenberg. The townspeople of Tauberbischofsheim must swear to the Amtmann to fulfill their obligation. Cathedral Dean Rudolf and the cathedral chapter confirm their consent and seal the instrument.\n\nThe deed is probably from before 23 September 1358; the copy for the cathedral chapter lacks the guarantors’ names and date."
     }
   ],
+  "facts": [
+    {
+      "person": "Engelhard von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "generic",
+      "content": "was designated as a possible successor to Eberhard Schenk von Roßberg as Amtmann at Tauberbischofsheim if Eberhard and Konrad von Bickenbach and Konrad Schenk Rauch von Erbach were all dead."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bischofsheim"
@@ -27,10 +35,7 @@
       ]
     },
     {
-      "person": "Engelhard von Rosenberg",
-      "personTitle": [
-        "Ritter"
-      ]
+      "person": "Eberhard von Bickenbach"
     },
     {
       "place": "erbach"

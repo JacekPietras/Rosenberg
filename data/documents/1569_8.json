@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1569",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Feudal matters and vassal services of the Lords von Rosenberg, spanning 1569–1603, 1612, and 1630–1631. The volume contains: Zaisolph von Rosenberg’s 1569 request to Graf Eberhard von Hohenlohe-Waldenburg for enfeoffment after the death of Graf Ludwig Casimir von Hohenlohe-Neuenstein; One volume."
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "asked Count Eberhard von Hohenlohe-Waldenburg for enfeoffment after the death of Count Ludwig Casimir von Hohenlohe-Neuenstein."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Eberhard von Hohenlohe",
@@ -25,9 +32,6 @@
     },
     {
       "place": "rosenberg-town"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

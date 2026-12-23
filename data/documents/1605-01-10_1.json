@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1605-01-10",
   "label": "Uissigheim",
   "research": "Both Nuremberg archive entries explicitly name guardian Georg Sigmund von Rosenberg zu Haltenbergstetten with Martin Konrad von Eyb and Joachim Christoph von Seckendorff for the same Seckendorff wards. 1605-01-07.json independently names the same guardians and children; 1586-08-08.json identifies Georg Sigmund with the Franconian Haltenbergstetten estate.",
@@ -23,13 +22,18 @@
       "english": "Margrave Joachim Ernst zu Brandenburg enfeoffs Joachim Christoph von Seckendorf zu Vlstadt, acting as representative of his fellow guardians Georg Siegmund von Rosenberg zu Haldenbergstedten and Martin Konrad von Eyb zu Dörtzbach, as feoffee for their wards, the sons Albrecht Ludwig and Hans Christoph of the late Gotfried von Seckendorf zu Vntern- und Obern Zenn, with properties and rights at Nidern Altenberrn, Obern Altenberrn, Egenhaußen, Obern Zenn, Sundernach, Eßbach, Ipßheim, and Oberndorff, as well as with the Arnoldin meadow (see pp. 786–791). Seal and signature: A."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Georg Siegmund von Rosenberg",
       "personTitle": [
-        "zu Haltenbergstetten"
-      ]
-    },
+        "zu Niederstetten"
+      ],
+      "type": "generic",
+      "content": "served as a co-guardian and was represented in an enfeoffment made on behalf of the sons of the late Gottfried von Seckendorf."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Gotfried von Seckendorf"
     },

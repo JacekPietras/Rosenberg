@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1541-02-01",
   "label": "Uissigheim",
   "entries": [
@@ -12,17 +11,18 @@
   ],
   "facts": [
     {
-      "person": "Michael von Rosenberg",
+      "person": "Friedrich von Liebenstein",
       "type": "kin",
-      "of": "Friedrich von Liebenstein",
+      "of": "Michael von Rosenberg",
       "term": "Schwiegersohn"
     },
     {
       "person": "Friedrich von Liebenstein",
       "type": "generic",
-      "content": "promised to indemnify Hans von Liebenstein for surety on debt instruments for his son-in-law Michel von Rosenberg."
+      "content": "promised to indemnify Hans von Liebenstein for surety on two debt instruments for his son-in-law Michael von Rosenberg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans von Liebenstein"

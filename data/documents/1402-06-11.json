@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1402-06-11",
   "place": "Mergentheim",
   "label": "Uissigheim",
@@ -11,9 +10,12 @@
       "english": "Reinhart (von) Uissigheim acknowledges owing 98 florins in wages and 60 florins for a stallion."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Reinhard von Uissigheim"
+      "person": "Reinhard von Uissigheim",
+      "type": "generic",
+      "content": "Acknowledged owing 98 gulden in principal and 60 gulden for a stallion."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1347-01-08",
   "place": "Mainz",
   "label": "Uissigheim",
@@ -18,9 +17,10 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "with the other guardians of Mainz recorded a loan to the church by Wilderich, Vitztum of Aschaffenburg, and his wife Bingil and their retention of his offices until repayment."
+      "content": "with the other guardians of Mainz recorded Wilderich, Vizedom of Aschaffenburg, and his wife Bingil’s 1,000 small-gulden loan to the church and their retention of his offices until repayment."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aschaffenburg"

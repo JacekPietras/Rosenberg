@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1382-02-15",
   "label": "Uissigheim",
   "transcribed": true,
@@ -85,6 +84,7 @@
       "content": "sealed the sale deed."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bischofsheim"

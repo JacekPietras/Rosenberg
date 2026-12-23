@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1333-07-30",
   "label": "Uissigheim",
   "entries": [
@@ -24,15 +23,7 @@
         "Vogt zu Dürn"
       ],
       "type": "generic",
-      "content": "rode to Würzburg with Hans von Riedern on Baldewin of Trier’s orders and reported to him on the disputed episcopal election."
-    },
-    {
-      "person": "Hans von Riedern",
-      "personTitle": [
-        "Ritter"
-      ],
-      "type": "generic",
-      "content": "rode to Würzburg with Eberhard von Rosenberg on Baldewin of Trier’s orders and reported to him on the disputed episcopal election."
+      "content": "rode to Würzburg with Johann von Riedern on Archbishop Baldewin’s order, reported on the disputed episcopal election, and asked for instructions."
     },
     {
       "person": "vogt_zu_Durn",
@@ -41,12 +32,16 @@
         "Vogt zu Dürn"
       ],
       "type": "generic",
-      "content": "took Lauda."
+      "content": "advised Archbishop Baldewin to hold firm in seeking favorable terms concerning Rothenburg and to leave negotiations with Count Heinrich von Rieneck and the Lady of Rieneck of Hohenlohe to him and Johann von Riedern, informing the Vitztum of Aschaffenburg."
     },
     {
-      "person": "Hans von Riedern",
+      "person": "vogt_zu_Durn",
+      "personTitle": [
+        "Ritter",
+        "Vogt zu Dürn"
+      ],
       "type": "generic",
-      "content": "reported with Eberhard von Rosenberg to Archbishop Baldewin of Trier on the division in the Würzburg chapter’s election."
+      "content": "took Lauda and Werbach on Baldewin’s behalf, and asked how to proceed after the men of Hanau and Hohenlohe cited a letter ordering fiefs to remain in abeyance."
     },
     {
       "person": "vogt_zu_Durn",
@@ -54,49 +49,10 @@
         "Vogt zu Dürn"
       ],
       "type": "generic",
-      "content": "reported with Johann von Riedern to Archbishop Baldewin of Trier on the division in the Würzburg chapter’s election."
-    },
-    {
-      "person": "vogt_zu_Durn",
-      "personTitle": [
-        "Vogt zu Dürn"
-      ],
-      "type": "generic",
-      "content": "advised Archbishop Baldewin of Trier to hold firm in seeking favorable terms concerning Rothenburg."
-    },
-    {
-      "person": "vogt_zu_Durn",
-      "personTitle": [
-        "Vogt zu Dürn"
-      ],
-      "type": "generic",
-      "content": "advised Archbishop Baldewin of Trier to leave negotiations with Count Heinrich von Rieneck and the Lady von Rieneck of Hohenlohe to him and Johann von Riedern, and to inform the Vitztum of Aschaffenburg."
-    },
-    {
-      "person": "vogt_zu_Durn",
-      "personTitle": [
-        "Vogt zu Dürn"
-      ],
-      "type": "generic",
-      "content": "took Lauda on Archbishop Baldewin of Trier’s behalf to protect Goldstein, as the archbishop had requested."
-    },
-    {
-      "person": "vogt_zu_Durn",
-      "personTitle": [
-        "Vogt zu Dürn"
-      ],
-      "type": "generic",
-      "content": "took possession of Werbach and asked Archbishop Baldewin of Trier for instructions after the men of Hanau and Hohenlohe said they had his letter ordering fiefs to remain in abeyance."
-    },
-    {
-      "person": "vogt_zu_Durn",
-      "personTitle": [
-        "Vogt zu Dürn"
-      ],
-      "type": "generic",
-      "content": "sealed the letter to Archbishop Baldewin of Trier."
+      "content": "sealed the letter to Archbishop Baldewin."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aschaffenburg"
@@ -106,6 +62,9 @@
     },
     {
       "person": "Götz von Hohenlohe"
+    },
+    {
+      "person": "Hans von Riedern"
     },
     {
       "person": "Heinrich von Rieneck",

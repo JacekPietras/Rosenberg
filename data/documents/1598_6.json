@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1598",
   "label": [
     "to review",
@@ -16,6 +15,14 @@
       "english": "Copies concerning fiefs of the von Dienheim family\n\nDate: 1539–1606\n\nContains, among other items: the Rosenberg court ordinance for Lengenrieden confirmed by Albrecht von Dienheim der Ältere in 1598"
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "had a court ordinance for Lengenrieden confirmed by Albrecht von Dienheim der Ältere in 1598."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Dienheim",

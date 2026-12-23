@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1563",
   "label": "Uissigheim",
   "entries": [
@@ -10,10 +9,15 @@
       "english": "Albrecht von Rosenberg concerning the summons of the Franconian knighthood over the Grumbach disputes."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
-    },
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "was involved in the summons of the Franconian knighthood concerning the Grumbach disputes."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "grumbach"
     }

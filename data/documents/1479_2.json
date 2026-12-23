@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1479",
   "label": "Uissigheim",
   "entries": [
@@ -10,13 +9,18 @@
       "english": "Involvement of the Teutonic Order's Mergentheim house and Rothenburg ob der Tauber in the feud between Georg [II] von Rosenberg, Ritter, and the bishopric of Würzburg, 1485–1487.\n\nDate range: 1479–1489."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Georg von Rosenberg",
       "personTitle": [
         "Ritter"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "was involved in a feud with the Bishopric of Würzburg from 1485 to 1487, according to the archival description."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "rothenburg"
     },

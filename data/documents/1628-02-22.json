@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1628-02-22",
   "label": "Uissigheim",
   "entries": [
@@ -14,7 +13,8 @@
     {
       "person": "Albrecht Christoph von Rosenberg",
       "type": "generic",
-      "content": "received a mortgage pledge of the tithe at Seckach from Albrecht von Rüdt in return for a loan."
+      "content": "received a pledge of the tithe at Seckach from Albrecht von Rüdt as security for a 1,667-thaler loan."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

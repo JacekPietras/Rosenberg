@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1342-10-27",
   "label": "Uissigheim",
   "transcribed": true,
@@ -38,8 +37,14 @@
       "person": "Kunigunde von Lißberg",
       "type": "generic",
       "content": "had a brother Hermann."
+    },
+    {
+      "person": "Herman von Lißberg",
+      "type": "sibling",
+      "of": "Kunigunde von Lißberg"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Engelhard von Hirschhorn"

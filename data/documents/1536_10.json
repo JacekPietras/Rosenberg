@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1536-1545",
   "label": "Uissigheim",
   "entries": [
@@ -13,10 +12,15 @@
       "english": "Proceedings and incomplete correspondence concerning the position of the so-called Rhenish League (Mainz, Trier, Würzburg, the Palatinate, and Hesse) toward the Swabian League, especially in the claims and feud case of Hans Thomas von Rosenberg against the Swabian League, as well as determination of the league aid of the former allied members, etc."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Hans Thomas von Rosenberg"
-    },
+      "person": "Hans Thomas von Rosenberg",
+      "type": "generic",
+      "content": "was involved in a dispute and feud with the Swabian League."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "mainz"
     },

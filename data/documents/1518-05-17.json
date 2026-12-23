@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1518-05-17",
   "label": "Uissigheim",
   "entries": [
@@ -10,18 +9,25 @@
       "english": "17 May 1518 (Monday after Exaudi), Weikersheim\nAlbrecht von Hohenlohe, Graf grants Sigmund von Zedwitz, as representative of Elisabeth von Thüngen, wife of Siegmund von Uissigheim, as a proper man’s fief: one quarter each of Herrenzimmern Castle, the villages and hamlets of Rüsselhausen and Herrenzimmern, the fishing waters in the Aschbach as far as the Tauber, and the right of patronage at Rüsselhausen.\nIssuer’s seal: the issuer.\nOriginal; parchment.\n\n1 seal; remainder.\n\nDate range: 17 May 1518\n\nExtent: 1 charter"
     }
   ],
+  "facts": [
+    {
+      "person": "Siegmund von Uissigheim",
+      "type": "spouse",
+      "of": "Elisabeth von Thüngen"
+    },
+    {
+      "person": "Siegmund von Uissigheim",
+      "type": "generic",
+      "content": "acted as the fief holder for Elisabeth von Thüngen’s quarter shares in Herrenzimmern Castle, the villages of Rüsselhausen and Herrenzimmern, fishing rights in the Aschbach, and church patronage at Rüsselhausen."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Hohenlohe",
       "personTitle": [
         "Graf"
       ]
-    },
-    {
-      "person": "Elisabeth von Thüngen"
-    },
-    {
-      "person": "Siegmund von Uissigheim"
     }
   ]
 }

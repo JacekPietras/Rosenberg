@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1413-11-04",
   "label": "Uissigheim",
   "entries": [
@@ -13,13 +12,19 @@
       "english": "Court charter: Hans von Rosenberg, Ritter and Schultheiß, and then the lay judges of the city of Nürnberg issue a court charter concerning the tithe sold by Burkhart Semler to Conrat Paumgartner the younger at Wollerstorf, held as a fief from the honorable and steadfast Pfefferbalg."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Hans von Rosenberg",
+      "person": "schultheiss_zu_nurnberg",
       "personTitle": [
-        "Ritter"
-      ]
-    },
+        "Ritter",
+        "Schultheiß zu Nürnberg"
+      ],
+      "type": "generic",
+      "content": "Issued with the Nürnberg aldermen a court record concerning Burkhart Semler’s sale of the tithe at Wollerstorf."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Konrad Paungartner",
       "personTitle": [

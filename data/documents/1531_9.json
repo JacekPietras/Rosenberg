@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1531",
   "label": [
     "to review",
@@ -16,10 +15,15 @@
       "english": "The confession of Bastian Kuhn of Nuremberg, servant of Hans Thomas von Rosenberg, who had been thrown down at Zell on Lake Constance."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Hans Thomas von Rosenberg"
-    },
+      "person": "Hans Thomas von Rosenberg",
+      "type": "generic",
+      "content": "was identified as the master of Bastian Kuhn of Nuremberg, whose confession records that he had been thrown down at Zell am Untersee."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "nuremberg"
     }

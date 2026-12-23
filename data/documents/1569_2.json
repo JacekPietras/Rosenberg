@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1569",
   "label": "Uissigheim",
   "research": "The archival abstract describes extracts of a 1569 contract between Hohenlohe-Waldenburg and Zaisolf von Rosenberg about hunting on the Bartenstein district lands. The parties, year and subject match the 2 August settlement in 1569-08-02.json and the closing year of the hunting dispute in 1564_9.json. The November charter in 1569-11-18.json links the same Zaisolf and Count Eberhard von Hohenlohe-Waldenburg to another woodland dispute involving Haltenbergstetten arbitrators. The settlement in 1558-07-21_2.json names Zaisolf zu Haltenbergstetten directly in earlier hunting disputes with Hohenlohe, and 1561-08-25.json places him among the Boxberg agnates. The linkage to the Uissigheim Rosenberg branch is strong. These extracts are probably from the August settlement, although their abstract gives only the year.",
@@ -11,15 +10,20 @@
       "english": "Extracts from the agreement between Hohenlohe-Waldenburg and Zaisolph von Rosenberg concerning hunting in the Bartenstein district. Dates: (1569). Extent: 3 documents."
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "made an agreement with Hohenlohe-Waldenburg concerning hunting in the Bartenstein district."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "hohenlohe"
     },
     {
       "place": "schloss-bartenstein"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

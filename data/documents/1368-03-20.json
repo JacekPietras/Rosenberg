@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1368-03-20",
   "label": "Uissigheim",
   "transcribed": true,
@@ -22,7 +21,7 @@
         "der Jüngere"
       ],
       "type": "generic",
-      "content": "presented the chapter's payment in lieu of half-fruits owed to Cardinal Nicolaus to Abbot Heilmann of Schönau as papal subcommissary."
+      "content": "with Johannes von Rosenberg der Jüngere presented 400 gold florins on behalf of the Würzburg cathedral chapter as payment in place of the half-fruits owed to Cardinal Nicolaus."
     },
     {
       "person": "Hans von Rosenberg",
@@ -31,26 +30,10 @@
         "der Jüngere"
       ],
       "type": "generic",
-      "content": "presented the chapter's payment in lieu of half-fruits owed to Cardinal Nicolaus to Abbot Heilmann of Schönau as papal subcommissary."
-    },
-    {
-      "person": "Heilmann",
-      "personTitle": [
-        "Abt zu Schönau"
-      ],
-      "type": "generic",
-      "content": "received the payment for the apostolic chamber as subcommissary of Bishop Johannes of Worms and sealed the acquittance."
-    },
-    {
-      "person": "Nicolaus",
-      "personTitle": [
-        "Archidiakon",
-        "Kardinalbischof von Tusculum"
-      ],
-      "type": "generic",
-      "content": "was acquitted, together with the Würzburg chapter, of payment of the half-fruits of his archdeaconry and prebend in Würzburg."
+      "content": "with Eberhard von Rosenberg der Jüngere presented 400 gold florins on behalf of the Würzburg cathedral chapter as payment in place of the half-fruits owed to Cardinal Nicolaus."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "schonau"

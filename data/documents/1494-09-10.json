@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1494-09-10",
   "label": "Uissigheim",
   "entries": [
@@ -20,6 +19,7 @@
       "content": "participated in a settlement concerning Margarete von Rohrbach’s Wittum at Saulheim and Nierstein on behalf of Hermann Hund von Saulheim, Hans von Heymersheim and Gertrud."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Herman Hund"

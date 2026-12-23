@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1546-03-02",
   "label": "Uissigheim",
   "research": "The Fulda archival regest records Abbot Philipp appointing Wolfgang von Ussigheim as provost of Holzkirchen. Johannes Mötsch, Das Benediktinerinnenkloster Rohr, p. 232 n. 37, identifies the Holzkirchen provost with Wolf Dietrich von Uissigheim, also documented as provost of Rohr in 1531–1532 and later abbot of Fulda (https://dokumen.pub/das-benediktinerinnenkloster-rohr-regesten-zur-klostergeschichte-bearbeitet-und-eingeleitet-von-johannes-mtsch-1nbsped-9783412517335-9783412517311.html). Compare the Fulda Spitalherr in 1545-04-11.json and the abbot in HStAM, Urk. 75, 1579 (https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=3953639). MOHG 104 (2019), pp. 144–145 n. 58, identifies Wolfgang as Barbara von Uissigheim's uncle and reports that Christoph, her father, was either Wolfgang's brother or his Vetter, depending on the source (https://jlupub.ub.uni-giessen.de/server/api/core/bitstreams/447c52d5-fafa-47f1-87c4-b3913d238b91/content#page=149). Barbara's 1548 marriage agreement independently names Christoph as her father and connects her to the Schenck zu Schweinsberg family (1548_6.json). The 1547 Gebsattel inheritance agreement names a Christoph von Uissigheim alongside Amalia von Uissigheim, widow of Georg von Rosenberg, but gives neither Christoph's seat nor his relationship to Amalia (1587_7.json; https://www.gda.bayern.de/fileadmin/user_upload/PDFs_fuer_Publikationen/Archivinventare/12-H-Bd2-RKG-Druck.pdf#page=148). Wolfgang is absent from the listed parties. The co-heirship provides a specific line of inquiry, but a connection between Wolfgang and Amalia remains unestablished. The Holzkirchen appointment itself records Fulda church business. No family label is proposed.\n\nReassessment. The 1545 fishery deed supplies the original’s full name and shows him acting as Fulda hospital master (1545-04-11.json). In the 1557 litigation he is named as abbot alongside his councillor Christoph von Uissigheim (1557_11.json, https://www.gda.bayern.de/gvl/document/88f1951a-f0af-4d58-92c1-aa84abd24775). The councillor’s surviving papers identify him by seat at Niederkalbach (1528_3.json and 1545_16.json). The 2019 study’s family chart retains brother or cousin for Wolfgang’s relationship to Barbara’s father (https://jlupub.ub.uni-giessen.de/server/api/core/bitstreams/f9efd7ce-013e-4e63-bea0-fe0d8cf10643/content#page=33). The catalog of the 1547 inheritance instrument does not identify its Christoph by the Niederkalbach seat or spell out his kinship to Amalia. The appointment establishes ecclesiastical office, with the specific Rosenberg connection still open.\n\nFurther reassessment. The first seal on Wolfgang’s 1557 exchange charter is his announced secret seal. Its quartered shield alternates crosses with patterned Uissigheim fields, comparable to the Uissigheim arms on Arnold’s effigy. This is direct heraldic evidence for his noble Uissigheim affiliation, even though the 1546 appointment survives with only a seal fragment (https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails?archivalDescriptionId=3953639, https://uissigheim.de/wp-content/uploads/2023/10/ARNOLD-VON-UISSIGHEIM.pdf#page=9). The MOHG article’s footnote 58 gives separate sources for its conflicting accounts of Wolfgang’s relationship to Christoph, namely Jäger p. 392 for Vetter and Walther p. 105 for brother (https://jlupub.ub.uni-giessen.de/server/api/core/bitstreams/f9efd7ce-013e-4e63-bea0-fe0d8cf10643/content#page=11). The most direct test of the Rosenberg connection remains the actual 1547 inheritance instrument, BayHStA RKG 6992, Q 7/10, fol. 32v ff., whose published abstract does not identify Christoph by seat or state his degree of kinship to Amalia.",
@@ -11,6 +10,17 @@
       "english": "Philipp, Abt zu Fulda, appoints Wolfgang von Uissigheim provost of Holzkirchen.\n\nFormal description: original, remnant of seal.\n\nAdditional information: from the Fulda department"
     }
   ],
+  "facts": [
+    {
+      "person": "Wolfgang von Uissigheim",
+      "personTitle": [
+        "Propst zu Holzkirchen"
+      ],
+      "type": "generic",
+      "content": "was appointed provost of Holzkirchen by Abbot Philipp of Fulda."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "fulda-cathedral"
@@ -19,12 +29,6 @@
       "person": "Philipp",
       "personTitle": [
         "Abt zu Fulda"
-      ]
-    },
-    {
-      "person": "Wolfgang von Uissigheim",
-      "personTitle": [
-        "Propst zu Holzkirchen"
       ]
     }
   ]

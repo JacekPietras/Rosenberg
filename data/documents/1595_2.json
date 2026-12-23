@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1595",
   "label": "Uissigheim",
   "entries": [
@@ -10,9 +9,17 @@
       "english": "Suretyships of Albrecht Christoph von Rosenberg.\n\nTerm: 1595–1602, 1614–1617.\n\nExtent: 1 file."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "was the subject of suretyship records (records cover 1595–1602)."
+    },
+    {
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "was the subject of suretyship records (records cover 1614–1617)."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

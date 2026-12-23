@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1565-09-08",
   "label": "Uissigheim",
   "entries": [
@@ -10,12 +9,16 @@
       "english": "Albrecht von Rosenberg, Ritter, Hauptmann of the Odenwald canton, to HDM Wolfgang [Schutzbar gen. Milchling]: request for continued safekeeping of the Odenwald canton’s chest at Mgh, 8 September 1565\n\nPeriod: 1543–1566"
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Albrecht von Rosenberg",
       "personTitle": [
+        "Hauptmann des Kantons Odenwald",
         "Ritter"
-      ]
+      ],
+      "type": "generic",
+      "content": "asked HDM Wolfgang to continue keeping the Odenwald canton’s chest at Mergentheim."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

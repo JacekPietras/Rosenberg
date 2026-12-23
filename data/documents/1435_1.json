@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1435",
   "label": "Uissigheim",
   "entries": [
@@ -46,9 +45,10 @@
         "zu Bartenstein"
       ],
       "type": "generic",
-      "content": "joined Hans zu Würzburg, Bischof and the other named participants in reaching a decision at Kitzingen in the Hohenlohe–Wertheim dispute."
+      "content": "participated in the decision at Kitzingen in the dispute between the houses of Hohenlohe and Wertheim."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Hans",

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1604-11-09",
   "label": "Uissigheim",
   "research": "The contract identifies Georg Sigmund von Rosenberg zu Haltenbergstetten as guardian of the deceased Gottfried von Seckendorff’s sons. 1582_2.json names Georg Siegmund at that same seat with the Uissigheim kin and Waldmannshofen-associated fiefs; 1603-02-22.json identifies Gottfried as his brother-in-law. The seat and relationship identify the family.",
@@ -14,13 +13,18 @@
       "english": "Georg Siegmund von Rosenberg zu Niederstetten, Martin Conrad von Eyb zu Dörzbach, and Joachim Christoph von Seckendorf zu Uhlstatt, acting as guardians of the sons of the late Gotfried von Seckendorf, undertake to pay by Cathedra Petri 1606 [February 22] the interest bonds issued to Philipp Eitel von Seckendorf in 1596, which for unstated reasons had not been paid during the lifetime of the canon Hans Gotfried von Seckendorf zu Bamberg. Seals and signatures: (1) A 1, (2) A 2, and (3) A 3."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Georg Siegmund von Rosenberg",
       "personTitle": [
-        "zu Niederstetten"
-      ]
-    },
+        "zu Haltenbergstetten"
+      ],
+      "type": "generic",
+      "content": "acted as guardian of the sons of the late Gottfried von Seckendorff and undertook to pay by 22 February 1606 interest owed to Philipp Eitel von Seckendorff."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Gotfried von Seckendorf"
     },

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1534-02-23",
   "label": "Uissigheim",
   "entries": [
@@ -17,9 +16,10 @@
     {
       "person": "Kunz von Rosenberg",
       "type": "generic",
-      "content": "issued a feudal acknowledgment to Bischof Konrad von Würzburg concerning the Amtmann office at Reigelsberg."
+      "content": "issued a feudal acknowledgment to Bishop Konrad of Würzburg concerning the Amtmann office at Reigelsberg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Konrad",

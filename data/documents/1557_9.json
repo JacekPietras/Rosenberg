@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1557-1557",
   "label": "Uissigheim",
   "entries": [
@@ -13,10 +12,15 @@
       "english": "Report by Albrecht von Rosenberg to the Archbishop of Daniel concerning the imprisonment and transfer to Königshofen on the Tauber of a shepherd from Oberschüpf who had beaten his wife to death. (6 leaves)."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
-    },
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "reported to Archbishop Daniel that a shepherd from Oberschüpf, who had killed his wife, had been imprisoned at Königshofen an der Tauber."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "koenigshofen"
     },

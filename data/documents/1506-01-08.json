@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1506-01-08",
   "label": "Uissigheim",
   "entries": [
@@ -10,13 +9,19 @@
       "english": "Kunz von Dottenheim acknowledges that he has received from Archbishop Jacob of Mainz half of one-eighth of Schloss Schipff as a male fief and has sworn an oath regarding it. The fiefs had been inherited by the ancestors of A. through his father; one-eighth of it had passed from Knight Anßhelm von Rosenberg to Georg von Dottenheim, father of A., after which it reverted to the archbishopric. The letter of enfeoffment of the same day is inserted.\n\nSealer: A. (missing)."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Anselm von Rosenberg",
       "personTitle": [
         "Ritter"
-      ]
-    },
+      ],
+      "personDeceased": true,
+      "type": "generic",
+      "content": "Had previously held one eighth of Schüpf Castle as a fief; the share passed through Jörg von Tottenheim to Contz von Dottenheim and later returned to the archbishopric."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Erzbischof Jakob",
       "personTitle": [

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1423-04-23",
   "label": "Uissigheim",
   "entries": [
@@ -39,7 +38,7 @@
         "zu Reichelsburg"
       ],
       "type": "generic",
-      "content": "promised to continue serving as surety for Reinhard von Uissigheim toward Eberhard von Seinsheim for the purchase price of Zimmern Castle until it was paid."
+      "content": "continued as a surety for Reinhard von Uissigheim toward Eberhard von Seinsheim for the purchase price of Zimmern Castle after the payment deadline was extended by a year."
     },
     {
       "person": "Kunz von Rosenberg",
@@ -47,22 +46,14 @@
         "zu Bartenstein"
       ],
       "type": "generic",
-      "content": "promised to continue serving as surety for Reinhard von Uissigheim toward Eberhard von Seinsheim for the purchase price of Zimmern Castle until it was paid."
-    },
-    {
-      "person": "Eberhard von Seinsheim",
-      "personTitle": [
-        "Meister des Deutschen Ordens in deutschen und welschen Landen"
-      ],
-      "type": "title"
-    },
-    {
-      "person": "Eberhard von Seinsheim",
-      "type": "generic",
-      "content": "extended the payment deadline for the purchase price of Zimmern Castle by one year."
+      "content": "continued as a surety for Reinhard von Uissigheim toward Eberhard von Seinsheim for the purchase price of Zimmern Castle after the payment deadline was extended by a year."
     }
   ],
+  "need_fact_review": false,
   "mention": [
+    {
+      "person": "Eberhard von Seinsheim"
+    },
     {
       "person": "Hans von Dottenheim"
     },

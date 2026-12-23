@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1610-05-02",
   "label": "Uissigheim",
   "research": "The settlement names Georg Sigmund von Rosenberg and Martin Conrad von Eyb as guardians for the son of the deceased Gottfried von Seckendorff. 1604-11-12.json names the same two guardians and their ward’s father, identifying Georg Sigmund zu Haltenbergstetten; 1603-02-22.json calls Gottfried his brother-in-law. The distinctive guardian group and relationship support Uissigheim.",
@@ -14,12 +13,20 @@
       "english": "With the assistance of Endres von Mußlo and Wolf Christoph von Gebsattel, Philipp Eitel von Seckendorf reaches an agreement on behalf of his sons, born at Obern Zenn, with Hans Wolfgang von Seckendorf; with the son of the late Gotfried von Seckendorf, represented by his guardians Georg Siegmund von Rosenberg and Martin Conrad von Eyb; and with the son of the late Georg Friedrich von Seckendorf zu Hallerndorff, likewise represented by his guardians Georg Friedrich von Seckendorf and Martin Salzfried. Each party is to submit its position on the tithes at Westheim to the tax collector Johann Cammerer at Newenstat, in five copies, by Monday, 4 June. He is to authenticate them and distribute all but one copy to the parties, who may submit their replies to him by 2 July. A further arbitration session is then to be held at Newenstat or Ober Zenn, possibly with lawyers attending, and its outcome is to bind those involved. Seals and signatures: A 1, the tax collector, A 2, A 3, A 4, A 5, A 6, A 7, A 8."
     }
   ],
+  "facts": [
+    {
+      "person": "Georg Siegmund von Rosenberg",
+      "personTitle": [
+        "zu Haltenbergstetten"
+      ],
+      "type": "generic",
+      "content": "acted as guardian for a son of the late Gottfried von Seckendorff in an agreement to submit positions on the tithes at Westheim for a further arbitration."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Georg Friedrich von Seckendorf"
-    },
-    {
-      "person": "Georg Siegmund von Rosenberg"
     },
     {
       "person": "Gotfried von Seckendorf"

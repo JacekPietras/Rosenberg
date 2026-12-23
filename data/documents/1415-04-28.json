@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1415-04-28",
   "label": "Uissigheim",
   "transcribed": true,
@@ -93,14 +92,14 @@
     {
       "person": "Kunz von Rosenberg",
       "personTitle": [
-        "der Junge",
-        "zu Boxberg"
+        "der Jüngere",
+        "gesessen zu Boxberg"
       ],
       "type": "spouse",
       "of": "Elisabeth"
     },
     {
-      "person": "arnold_boxberg",
+      "person": "Arnold von Rosenberg",
       "personTitle": [
         "Knecht"
       ],
@@ -110,119 +109,98 @@
     {
       "person": "Kunz von Rosenberg",
       "personTitle": [
-        "der Junge",
-        "zu Boxberg"
+        "der Ältere"
       ],
-      "type": "generic",
-      "content": "sold, with his wife Elisabeth, their quarter of the castle and town of Boxberg to Arnold von Rosenberg and his wife Christine."
-    },
-    {
-      "person": "Elisabeth",
-      "type": "generic",
-      "content": "sold, with her husband Kunz von Rosenberg der Junge, their quarter of the castle and town of Boxberg to Arnold von Rosenberg and his wife Christine."
-    },
-    {
-      "person": "Kunz von Rosenberg",
-      "personTitle": [
-        "der Junge",
-        "zu Boxberg"
-      ],
-      "type": "generic",
-      "content": "sold the quarter of Boxberg with the consent of Ludwig, Pfalzgraf bei Rhein and Herzog in Bayern."
-    },
-    {
-      "person": "Kunz von Rosenberg",
-      "personTitle": [
-        "der Junge",
-        "zu Boxberg"
-      ],
-      "type": "generic",
-      "content": "held the quarter of Boxberg as a fief from the Palatinate."
-    },
-    {
-      "person": "Kunz von Rosenberg",
-      "personTitle": [
-        "der Junge",
-        "zu Boxberg"
-      ],
-      "type": "generic",
-      "content": "had inherited the quarter of Boxberg from his late father."
-    },
-    {
-      "person": "Kunz von Rosenberg",
-      "personTitle": [
-        "der Junge",
-        "zu Boxberg"
-      ],
-      "type": "generic",
-      "content": "stated that his late father had bought the quarter of Boxberg from the Johanniter."
+      "personDeceased": true,
+      "type": "parent",
+      "of": "Kunz von Rosenberg"
     },
     {
       "person": "Kunz von Rosenberg",
       "personTitle": [
         "der Ältere"
       ],
-      "type": "generic",
-      "content": "stood surety in the sale of the quarter of the castle and town of Boxberg by Kunz von Rosenberg der Junge and his wife Elisabeth to Arnold von Rosenberg and his wife Christine."
+      "type": "death",
+      "diedBefore": "1415-04-28"
     },
     {
-      "person": "Thomas von Rosenberg",
-      "type": "generic",
-      "content": "stood surety in the sale of the quarter of the castle and town of Boxberg by Kunz von Rosenberg der Junge and his wife Elisabeth to Arnold von Rosenberg and his wife Christine."
-    },
-    {
-      "person": "Friedrich Truchsess",
-      "type": "generic",
-      "content": "stood surety in the sale of the quarter of the castle and town of Boxberg by Kunz von Rosenberg der Junge and his wife Elisabeth to Arnold von Rosenberg and his wife Christine."
-    },
-    {
-      "person": "Hans von Rosenberg",
+      "person": "Kunz von Rosenberg",
       "personTitle": [
-        "der Alte"
+        "der Jüngere",
+        "gesessen zu Boxberg"
       ],
-      "type": "generic",
-      "content": "stood surety in the sale of the quarter of the castle and town of Boxberg by Kunz von Rosenberg der Junge and his wife Elisabeth to Arnold von Rosenberg and his wife Christine."
+      "type": "estate",
+      "placeIds": [
+        "boxberg"
+      ],
+      "estateType": "sold",
+      "propertyType": "castle",
+      "tenure": "fief",
+      "description": "Sold a quarter of Boxberg Castle, with his wife Else, to Arnold von Rosenberg and his wife Christine for 6,500 gulden with the consent of Count Palatine Ludwig. He had inherited it from his late father, who had bought it from the Johanniter; sureties included Kunz von Rosenberg the Elder, Thomas von Rosenberg, Hans von Rosenberg the Elder, Ulrich von Rosenberg, and Reinhard von Uissigheim."
     },
     {
-      "person": "Götz von Dottenheim",
-      "type": "generic",
-      "content": "stood surety in the sale of the quarter of the castle and town of Boxberg by Kunz von Rosenberg der Junge and his wife Elisabeth to Arnold von Rosenberg and his wife Christine."
-    },
-    {
-      "person": "Ulrich von Rosenberg",
-      "type": "generic",
-      "content": "stood surety in the sale of the quarter of the castle and town of Boxberg by Kunz von Rosenberg der Junge and his wife Elisabeth to Arnold von Rosenberg and his wife Christine."
-    },
-    {
-      "person": "Hans von Dottenheim",
-      "type": "generic",
-      "content": "stood surety in the sale of the quarter of the castle and town of Boxberg by Kunz von Rosenberg der Junge and his wife Elisabeth to Arnold von Rosenberg and his wife Christine."
-    },
-    {
-      "person": "Reinhard von Uissigheim",
-      "type": "generic",
-      "content": "stood surety in the sale of the quarter of the castle and town of Boxberg by Kunz von Rosenberg der Junge and his wife Elisabeth to Arnold von Rosenberg and his wife Christine."
-    },
-    {
-      "person": "Dietrich Geyer",
-      "type": "generic",
-      "content": "stood surety in the sale of the quarter of the castle and town of Boxberg by Kunz von Rosenberg der Junge and his wife Elisabeth to Arnold von Rosenberg and his wife Christine."
-    },
-    {
-      "person": "Eberhard von Dottenheim",
-      "type": "generic",
-      "content": "stood surety in the sale of the quarter of the castle and town of Boxberg by Kunz von Rosenberg der Junge and his wife Elisabeth to Arnold von Rosenberg and his wife Christine."
+      "person": "Kunz von Rosenberg",
+      "personTitle": [
+        "der Jüngere",
+        "gesessen zu Boxberg"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "boxberg-town"
+      ],
+      "estateType": "sold",
+      "propertyType": "settlement",
+      "tenure": "fief",
+      "description": "Sold a quarter of the town of Boxberg, with his wife Else, to Arnold von Rosenberg and his wife Christine for 6,500 gulden with the consent of Count Palatine Ludwig. He had inherited it from his late father, who had bought it from the Johanniter; sureties included Kunz von Rosenberg the Elder, Thomas von Rosenberg, Hans von Rosenberg the Elder, Ulrich von Rosenberg, and Reinhard von Uissigheim."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"
     },
     {
+      "person": "Dietrich Geyer"
+    },
+    {
+      "person": "Eberhard von Dottenheim"
+    },
+    {
+      "person": "Friedrich Truchsess"
+    },
+    {
+      "person": "Götz von Dottenheim"
+    },
+    {
+      "person": "Hans von Dottenheim"
+    },
+    {
+      "person": "Hans von Rosenberg",
+      "personTitle": [
+        "der Alte"
+      ]
+    },
+    {
       "person": "Konrad von Rosenberg"
     },
     {
+      "person": "Kunz von Rosenberg",
+      "personTitle": [
+        "der Junge",
+        "zu Boxberg"
+      ]
+    },
+    {
       "place": "lauda"
+    },
+    {
+      "person": "Reinhard von Uissigheim"
+    },
+    {
+      "person": "Thomas von Rosenberg"
+    },
+    {
+      "person": "Ulrich von Rosenberg"
     }
   ]
 }

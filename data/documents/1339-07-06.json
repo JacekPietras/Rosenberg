@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1339-07-06",
   "place": "Nieder-Olm",
   "label": "Uissigheim",
@@ -24,22 +23,15 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "witnessed the arbitration in Archbishop Heinrich’s dispute with Kraft von Hohenlohe and Ulrich von Hanau over the Rieneck fiefs."
+      "content": "was named among the witnesses to the arbitration and judgment concerning the Rieneck fiefs."
     },
     {
       "subject": "Burg Bartenstein and the village below it",
       "type": "generic",
       "content": "were among the fiefs claimed by Archbishop Heinrich in the dispute over the Rieneck inheritance."
-    },
-    {
-      "person": "Eberhard von Rosenberg",
-      "personTitle": [
-        "Ritter"
-      ],
-      "type": "generic",
-      "content": "served as a judge in the default judgment that declared the Rieneck and Bartenstein fiefs reverted to Archbishop Heinrich of Mainz."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "cronberg"

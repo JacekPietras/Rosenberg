@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1450-09-07",
   "label": "Uissigheim",
   "entries": [
@@ -15,9 +14,10 @@
       "person": "Selind von Rosenberg",
       "personDeceased": true,
       "type": "generic",
-      "content": "left her estate to her sisters Afer and Lucy Langenmentlin."
+      "content": "left her estate to her sisters Afer and Lucy Langenmentlin, nuns at the Katharinenkloster in Augsburg"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rothenburg"

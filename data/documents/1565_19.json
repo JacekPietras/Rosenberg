@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1565-1565",
   "label": "Uissigheim",
   "entries": [
@@ -13,10 +12,16 @@
       "english": "Copy of the agreement between Archbishop Daniel of Mainz and Albrecht von Rosenberg concerning centena jurisdiction, homage, military service, travel obligations, and taxation in the Schüpfergrund and the villages belonging to Oberschüpf Castle, held in fief from Electoral Mainz by the barons of Dottenheim and Rosenberg. (4 leaves)."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
-    },
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "was party to a contract with Archbishop Daniel of Mainz concerning jurisdiction, homage, military service, travel, and taxes in the Schüpfer Grund and settlements belonging to Oberschüpf Castle.",
+      "date": "1565"
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "dottenheim"
     },

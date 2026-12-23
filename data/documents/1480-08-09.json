@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1480-08-09",
   "label": "Uissigheim",
   "entries": [
@@ -30,20 +29,17 @@
     },
     {
       "person": "Michael von Rosenberg",
-      "type": "generic",
-      "content": "pledged wine from his half of the wine tithe at Schweigern to his Schwager Hans von Adelsheim."
-    },
-    {
-      "person": "Michael von Rosenberg",
-      "type": "generic",
-      "content": "promised Elector Philipp of the Palatinate to redeem the pledged wine tithe at Schweigern within six years."
-    },
-    {
-      "person": "Michael von Rosenberg",
-      "type": "generic",
-      "content": "sealed his pledge concerning the wine tithe at Schweigern."
+      "type": "estate",
+      "placeIds": [
+        "schweigern"
+      ],
+      "estateType": "sold",
+      "propertyType": "rent",
+      "tenure": "unknown",
+      "description": "Pledged three Fuder of Tauber white wine from his half share of the wine tithe at Schweigern to his Schwager Hans von Adelsheim for 300 gulden, with a promise to redeem the pledge within six years; otherwise the Count Palatine could take the share."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"

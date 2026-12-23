@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1613-01-11",
   "label": "Uissigheim",
   "entries": [
@@ -29,6 +28,12 @@
       ],
       "type": "generic",
       "content": "sealed the certificate concerning Melchior Herter’s legitimate birth."
+    },
+    {
+      "person": "Georg Siegmund von Rosenberg",
+      "type": "sibling",
+      "of": "Albrecht Christoph von Rosenberg"
     }
-  ]
+  ],
+  "need_fact_review": false
 }

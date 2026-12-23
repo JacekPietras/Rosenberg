@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1487-05-11",
   "place": "Nürnberg",
   "label": "Uissigheim",
@@ -11,10 +10,20 @@
       "english": "The King and Emperor assures his councillor Bishop Rudolf (II) of Würzburg that he will absolve the brothers and cousins Jörg, Arnold, and Friedrich von Rosenberg and their helpers from the Empire’s ban and aggravated ban, the imposed mandates and penalties only with his consent, and again confirms the bishops of Würzburg’s customary appropriation of suicides’ estates. He explains in detail that Anselm von Rosenberg’s goods, after he had taken his own life out of despair and despondency, had fallen to him as Roman King and Emperor and no one else, and that Bishop Rudolf had reached an amicable agreement with him in accordance with his command. After the brothers and cousins of Rosenberg had taken up the cause of their aunt Kunigunde, Anselm’s daughter married to Hans Besserer, and claimed a right to the estate, he emphatically commanded them under penalty to assert their claim not against Bishop Rudolf but solely against him, promising to give them a proper answer. They disregarded this and, through their own rashness, without following any law, contrary to the common written law, the Golden Bull, his own reform issued at Frankfurt, and the ten-year peace, and contrary to the offer of orderly customary law and especially the Windsheim settlement they had also sworn, attacked the Bishop, see, chapter, and subjects with deliberate feud and enmity. He therefore expressly declared them and each of their helpers subject to the threatened penalties, although their manifest act made this unnecessary. He now assures Bishop Rudolf by this instrument that he may retain his legal offer, free rights, princely liberties, and ancient custom; that in this matter he will neither obstruct his access to imperial authority by appeal nor issue a commission, appeal, or remota; and that he will uphold him in the Windsheim agreement. Until the parties have reached an amicable or other settlement, all imperial mandates issued against the Rosenbergers and their helpers, with their penalties, declarations of the ban, and invocations of the spiritual sword, are to remain in force and may not be revoked without Bishop Rudolf’s consent. As soon as Bishop Rudolf asks him, after the feud has been settled, to absolve the Rosenbergers and their helpers from the ban and aggravated ban, proceedings, penalties, and so forth, he will do so without compensation. He again declares and confirms that the freedom and ancient practice and custom already confirmed by him, allowing Bishop Rudolf himself or through his officials to take possession of suicides’ estates in the see of Würzburg, are and shall remain in force. Even if a bishop should act for good reasons against this freedom and imperial confirmation, it will remain in force and will neither be infringed nor weakened. On the eleventh day of May."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Anselm von Rosenberg"
+      "person": "Anselm von Rosenberg",
+      "type": "death",
+      "diedBefore": "1487-05-11"
     },
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "the king confirmed Bishop Rudolf’s customary right to take the estate of a person who died by suicide and required Georg, Arnold, and Friedrich von Rosenberg and their helpers to pursue claims to Anselm’s estate before the king, not against the bishop; their outlawry and penalties would remain in force until settlement"
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Arnold von Rosenberg"
     },

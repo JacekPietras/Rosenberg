@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1393-06-23",
   "place": "mergentheim",
   "label": "Uissigheim",
@@ -19,35 +18,25 @@
   ],
   "facts": [
     {
-      "person": "vogt_zu_Lauda",
-      "personDeceased": true,
-      "type": "generic",
-      "content": "had granted a Wittum to his wife Elisabeth von Erligheim."
-    },
-    {
-      "person": "vogt_zu_Lauda",
-      "personDeceased": true,
+      "person": "Eberhard von Rosenberg",
       "type": "spouse",
       "of": "Elisabeth von Erligheim"
     },
     {
-      "person": "vogt_zu_Lauda",
-      "personDeceased": true,
+      "person": "Eberhard von Rosenberg",
       "type": "generic",
-      "content": "had endowed the Wittum with properties belonging to Boxberg."
+      "content": "had granted a Wittum to his wife Else von Erligheim, endowed with properties belonging to Boxberg."
     },
     {
-      "person": "Ruprecht",
+      "person": "Elisabeth von Erligheim",
       "type": "generic",
-      "content": "confirmed the Wittum granted by [vogt_zu_Lauda] to Elisabeth von Erligheim."
+      "content": "received confirmation from Count Palatine Ruprecht of the Wittum granted by her husband Eberhard von Rosenberg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"
-    },
-    {
-      "place": "lauda"
     }
   ]
 }

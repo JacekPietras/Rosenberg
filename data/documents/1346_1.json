@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1346",
   "label": "Uissigheim",
   "entries": [
@@ -14,9 +13,10 @@
     {
       "person": "Eberhard von Rosenberg",
       "type": "generic",
-      "content": "with Johann von Randeck acknowledged payment from Count Palatine Ruprecht on behalf of the archbishop of Mainz."
+      "content": "with Johann von Randeck acknowledged receipt from Count Palatine Ruprecht of 1,876 pounds, 5 shillings, and 4 Heller paid on behalf of the archbishop of Mainz."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans von Randeck"

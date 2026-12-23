@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1381-07-26",
   "label": "Uissigheim",
   "entries": [
@@ -92,52 +91,27 @@
   ],
   "facts": [
     {
-      "person": "vitztum_zu_Heidelberg",
-      "personTitle": [
-        "Ritter"
-      ],
-      "type": "title"
-    },
-    {
-      "person": "Konrad von Rosenberg",
-      "personTitle": [
-        "Edelknecht"
-      ],
-      "type": "title"
-    },
-    {
-      "person": "arnold_brother_of_vogt_zu_Lauda",
-      "personTitle": [
-        "Edelknecht"
-      ],
-      "type": "title"
-    },
-    {
-      "person": "vogt_zu_Lauda",
+      "person": "Eberhard von Rosenberg",
       "personTitle": [
         "Ritter"
       ],
       "type": "generic",
-      "content": "bought Boxberg Castle and town with Konrad von Rosenberg, Ritter, and Konrad and Arnold von Rosenberg, Edelknechte, from the Order of St. John."
+      "content": "with Konrad von Rosenberg, Ritter, and Konrad and Arnold von Rosenberg, Edelknechte, acquired Burg and Stadt Boxberg from the Order of St. John."
     },
     {
-      "person": "vogt_zu_Lauda",
+      "person": "Eberhard von Rosenberg",
       "personTitle": [
         "Ritter"
       ],
       "type": "generic",
-      "content": "undertook, together with the other Rosenberg purchasers, to pay the rents owed by the Order of St. John to Würzburg Cathedral and Engelhard von Rosenberg from the Boxberg properties."
-    },
-    {
-      "person": "Dietrich Gyer",
-      "personTitle": [
-        "Ritter"
-      ],
-      "type": "generic",
-      "content": "served as a surety for the four Rosenberg purchasers."
+      "content": "with the other Rosenberg purchasers, undertook to pay the rents from properties at Boxberg that the Order of St. John owed to Würzburg Cathedral and Engelhard von Rosenberg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
+    {
+      "person": "Arnold von Rosenberg"
+    },
     {
       "place": "boxberg-town"
     },
@@ -146,6 +120,12 @@
     },
     {
       "place": "eubigheim"
+    },
+    {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ]
     },
     {
       "place": "lauda"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1382-01-09",
   "label": [
     "Uissigheim",
@@ -40,6 +39,17 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Kunz von Uissigheim",
+      "personTitle": [
+        "der Jüngere"
+      ],
+      "type": "generic",
+      "content": "witnessed the agreement to submit the dispute between the Teutonic Order’s master and the commander at Regensburg to the same arbitrator again."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Eberhard Schenk",
@@ -52,12 +62,6 @@
       "person": "Egen Seman",
       "personTitle": [
         "Amtmann zu Bischofsheim"
-      ]
-    },
-    {
-      "person": "Kunz von Uissigheim",
-      "personTitle": [
-        "der Jüngere"
       ]
     }
   ]

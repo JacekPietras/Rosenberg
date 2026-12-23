@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1516",
   "label": "Uissigheim",
   "entries": [
@@ -10,9 +9,12 @@
       "english": "Correspondence of Count Georg II with Joachim von Stettenberg.\n\nDate range: 1516–1523\n\nContents include: Disputes over Stettenberg’s alleged lies during the escort home of the wife of Hans Thomas von Rosenberg (1516); disputes concerning Niklashausen."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Hans Thomas von Rosenberg"
+      "person": "Hans Thomas von Rosenberg",
+      "type": "generic",
+      "content": "was involved in disputes over the escort home of his wife, whom Joachim von Stettenberg was alleged to have lied to escort home."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

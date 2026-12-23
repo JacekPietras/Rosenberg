@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1493",
   "label": "Uissigheim",
   "entries": [
@@ -17,6 +16,7 @@
       "content": "was named in a roster of soldiers and mercenaries included in a booklet of service and alliance documents."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aschaffenburg"

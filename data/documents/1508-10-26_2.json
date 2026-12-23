@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1508-10-26",
   "label": "Uissigheim",
   "entries": [
@@ -14,9 +13,10 @@
     {
       "person": "Siegfried von Rosenberg",
       "type": "generic",
-      "content": "sealed the Dienstbrief of Hans Monche von Schluchtern."
+      "content": "sealed Hans Monche von Schluchtern’s indefinite service letter"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans Mönch"

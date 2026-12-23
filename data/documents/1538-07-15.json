@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1538-07-15",
   "label": "Uissigheim",
   "entries": [
@@ -13,6 +12,74 @@
       "english": "Ritter Casimir von Seckendorf Aberdar zu Kreßberg borrows 1,000 Rhenish gulden from the brothers Wolf, Christoph, Ludwig and Zaisolph von Rosenberg zu Haldermansstetten, his brothers-in-law. He promises to repay them eight days before or after the coming feast of the Chair of Saint Peter [22 February 1539] in Würzburg or Ochsenfurt, which are also the designated places for lodging as security. Bondsmen: 1. Endres von Stein zum Altenstein, Amtmann zu Walburg; 2. Wolf von Crailsheim, Amtmann zu Kissingen and Steffansberg; 3. Friedrich von Lenterßheim zu Neuen Mur, Amtmann zu Neustadt an der Aisch; 4. Pauls von Seckendorf Hohenecker zu Drießdorf; 5. Wolf von Kindsberg zu Weiltingen; 6. Philipp von Senßheim zu Erlach. Seals: 1. borrower; 2. bondsman 1; 3. bondsman 2; 4. bondsman 3; 5. bondsman 4; 6. bondsman 5; 7. bondsman 6."
     }
   ],
+  "facts": [
+    {
+      "person": "Wolfgang von Rosenberg",
+      "personTitle": [
+        "zu Haltenbergstetten"
+      ],
+      "type": "generic",
+      "content": "with his brothers Christoph, Ludwig, and Zeisolf, lent 1,000 Rhenish gulden to Casimir von Seckendorff Aberdar, who promised repayment by 22 February 1539."
+    },
+    {
+      "person": "Wolfgang von Rosenberg",
+      "type": "sibling",
+      "of": "Christoph von Rosenberg",
+      "ofTitle": [
+        "zu Haltenbergstetten"
+      ]
+    },
+    {
+      "person": "Wolfgang von Rosenberg",
+      "type": "sibling",
+      "of": "Ludwig von Rosenberg",
+      "ofTitle": [
+        "zu Haltenbergstetten"
+      ]
+    },
+    {
+      "person": "Wolfgang von Rosenberg",
+      "type": "sibling",
+      "of": "Zaisolph von Rosenberg",
+      "ofTitle": [
+        "zu Haltenbergstetten"
+      ]
+    },
+    {
+      "person": "Christoph von Rosenberg",
+      "personTitle": [
+        "zu Haltenbergstetten"
+      ],
+      "type": "sibling",
+      "of": "Ludwig von Rosenberg",
+      "ofTitle": [
+        "zu Haltenbergstetten"
+      ]
+    },
+    {
+      "person": "Christoph von Rosenberg",
+      "personTitle": [
+        "zu Haltenbergstetten"
+      ],
+      "type": "sibling",
+      "of": "Zaisolph von Rosenberg",
+      "ofTitle": [
+        "zu Haltenbergstetten"
+      ]
+    },
+    {
+      "person": "Ludwig von Rosenberg",
+      "personTitle": [
+        "zu Haltenbergstetten"
+      ],
+      "type": "sibling",
+      "of": "Zaisolph von Rosenberg",
+      "ofTitle": [
+        "zu Haltenbergstetten"
+      ]
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Casimir von Seckendorf",
@@ -21,37 +88,13 @@
       ]
     },
     {
-      "person": "Christoph von Rosenberg",
-      "personTitle": [
-        "zu Haltenbergstetten"
-      ]
-    },
-    {
       "person": "Friedrich von Lentersheim"
-    },
-    {
-      "person": "Ludwig von Rosenberg",
-      "personTitle": [
-        "zu Haltenbergstetten"
-      ]
     },
     {
       "person": "Pauls von Seckendorf"
     },
     {
-      "person": "Wolfgang von Rosenberg",
-      "personTitle": [
-        "zu Haltenbergstetten"
-      ]
-    },
-    {
       "place": "wurzburg"
-    },
-    {
-      "person": "Zaisolph von Rosenberg",
-      "personTitle": [
-        "zu Haltenbergstetten"
-      ]
     }
   ]
 }

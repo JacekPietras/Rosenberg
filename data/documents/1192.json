@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1192",
   "label": "Uissigheim",
   "transcribed": true,
@@ -12,14 +11,11 @@
       "english": "Bishop Heinrich of Würzburg certifies that Rugger, parish priest of Reicholzheim, transferred several properties at Uissigheim to his parish in compensation for the abolished Mass penny. Lay witnesses included Friedrich, Count of Abenberg; Boppo, Count von Wertheim; Wolfrad von Crutheim; Heinrich and his brother Albrecht von Hohenlohe; Albert von Ense; Heinrich von Rabensburg; Wolfram von Zabelstein and his brother Konrad; Konrad von Buchele; Heinrich von Binsfeld; Herold von Fore; Wernhard; Adelhun; and the entire synod. This was done in the year of the Lord's incarnation 1192, indiction 10, during the reign of the most glorious Roman Emperor Heinrich, in the first year of his ordination, while Berthold von Henneberg held the prefecture of the city of Würzburg."
     }
   ],
-  "facts": [
-    {
-      "person": "Heinrich von Hohenlohe",
-      "type": "sibling",
-      "of": "Albrecht von Hohenlohe"
-    }
-  ],
+  "need_fact_review": false,
   "mention": [
+    {
+      "person": "Albrecht von Hohenlohe"
+    },
     {
       "person": "Bischof Heinrich",
       "personTitle": [

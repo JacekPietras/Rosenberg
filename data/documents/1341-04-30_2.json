@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1341-04-30",
   "label": "Uissigheim",
   "entries": [
@@ -18,6 +17,20 @@
       ],
       "type": "spouse",
       "of": "Wyclo"
+    },
+    {
+      "person": "vogt_zu_Nagelsberg",
+      "personTitle": [
+        "Vogt zu Nagelsberg"
+      ],
+      "type": "generic",
+      "content": "with his wife Wyclo, sold a grain rent at Simmringen to Konrad Vilmann, Schultheiß of Niedernhall."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "simmringen"
     }
   ]
 }

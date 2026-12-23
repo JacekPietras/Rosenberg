@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1572",
   "label": "Uissigheim",
   "entries": [
@@ -10,9 +9,12 @@
       "english": "Christoph Link's report from Vienna concerning the Turkish and imperial fleets, affairs in Hungary and Poland, illness and alleged death of Albrecht von Rosenberg"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "was reported ill and allegedly dead."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

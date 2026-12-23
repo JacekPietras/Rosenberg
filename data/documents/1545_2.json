@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1545",
   "label": "Uissigheim",
   "entries": [
@@ -19,13 +18,14 @@
   "facts": [
     {
       "person": "Zaisolph von Rosenberg",
-      "type": "generic",
-      "content": "received a quarter of the town of Aub as an hereditary fief from Pfalzgraf Friedrich together with his Vetter Lorenz von Rosenberg."
-    },
-    {
-      "person": "Lorenz von Rosenberg",
-      "type": "generic",
-      "content": "received a quarter of the town of Aub as an hereditary fief from Pfalzgraf Friedrich together with his Vetter Zaisolf von Rosenberg."
+      "type": "estate",
+      "placeIds": [
+        "aub"
+      ],
+      "estateType": "acquired",
+      "propertyType": "settlement",
+      "tenure": "fief",
+      "description": "With his cousin Lorenz, received one quarter of the city as an hereditary male fief, previously held by the deceased Ritter Konrad von Rosenberg and his ancestors."
     },
     {
       "person": "Zaisolph von Rosenberg",
@@ -34,6 +34,7 @@
       "term": "Vetter"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aub"

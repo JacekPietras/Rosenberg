@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1503",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Agreement drawn up by Markgraf Friedrich II von Brandenburg-Ansbach concerning the division of tax revenues from the village of Münster between Hohenlohe and the Lords von Rosenberg.\n\nDate range: 1503.\n\nExtent: 1 letter."
     }
   ],
+  "facts": [
+    {
+      "subject": "The von Rosenberg family",
+      "type": "generic",
+      "content": "Shared the tax revenues from Münster with Hohenlohe under an agreement established by Margrave Friedrich II of Brandenburg-Ansbach in 1503."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Friedrich",

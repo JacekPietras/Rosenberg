@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1347-06-01",
   "place": "Eltville",
   "label": "Uissigheim",
@@ -11,10 +10,15 @@
       "english": "Archbishop Heinrich, Scholaster Cuno, Nicolaus de Lapide, canon of Mainz, and Ritter Hans von Randeck, together with their fellow guardians Ebirh(ard) von Rosenberg and Hans von Bellersheim, declare that Friedrich Spede, the archbishop’s reeve and cellarer at Miltenberg, has accounted for the revenues and expenses of his cellarer’s office from 6 March 1346 through 1 June 1347, including his last departure. The account shows that Friedrich remains indebted to the archbishopric by 3 Simmer of wheat, 83 Malter and 6½ Simmer of rye, 83 Malter and 2 Simmer of oats, 2 Ohm and 17 Viertel of wine, and 2 loads of hay; while the archbishopric owes Friedrich 90 pounds of Heller and 6½ shillings.\nWitnesses: Kustos Heinrich, Conr(ad) von Rietberg, Conr(ad) von Steckelnberg, Otto von Ziegenhain, Heinrich Schetzel, Frider(ich) Specht, Conr(ad) von Kirkel, and Luter de Buches, canons of Mainz. No seal announced."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Eberhard von Rosenberg"
-    },
+      "person": "Eberhard von Rosenberg",
+      "type": "generic",
+      "content": "with his co-guardians attended the accounting of Friedrich Spede, the archbishop’s reeve and cellarer at Miltenberg."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Hans von Bellersheim"
     },

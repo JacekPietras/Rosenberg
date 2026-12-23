@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1543",
   "label": "Uissigheim",
   "entries": [
@@ -17,6 +16,7 @@
       "content": "was in a dispute with the abbot and convent of Bronnbach over dues at Kipperichhausen."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bronnbach"

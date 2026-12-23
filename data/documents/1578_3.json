@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1578",
   "place": "Boxberg",
   "label": "Uissigheim",
@@ -21,8 +20,29 @@
       "subject": "the Boxberg and Wölchingen court",
       "type": "generic",
       "content": "had twelve sworn judges, eight from Boxberg and four from Wölchingen."
+    },
+    {
+      "subject": "Boxberg and Wölchingen",
+      "type": "generic",
+      "content": "formed one jurisdiction, community, and district, with free passage between the two towns."
+    },
+    {
+      "subject": "Boxberg Castle and town with their district",
+      "type": "generic",
+      "content": "belonged solely to the Electoral Palatinate."
+    },
+    {
+      "subject": "Boxberg and Wölchingen",
+      "type": "generic",
+      "content": "recognized the Electoral Palatinate as their sole high bailiff and territorial lord, with authority to appoint and dismiss officials."
+    },
+    {
+      "subject": "the Boxberg court",
+      "type": "generic",
+      "content": "had twelve sworn judges, eight from Boxberg and four from Wölchingen."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"

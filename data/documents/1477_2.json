@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1477",
   "label": "Uissigheim",
   "entries": [
@@ -21,10 +20,17 @@
     {
       "person": "Georg von Rosenberg",
       "type": "generic",
-      "content": "had a right reserved against him by Bishop Rudolf."
+      "content": "had a legal right reserved against him by Bishop Rudolf of Würzburg"
     }
   ],
+  "need_fact_review": false,
   "mention": [
+    {
+      "person": "Bischof Rudolf",
+      "personTitle": [
+        "Bischof zu Würzburg"
+      ]
+    },
     {
       "place": "boxberg-town"
     },

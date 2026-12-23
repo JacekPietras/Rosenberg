@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1446-10-02",
   "label": "Uissigheim",
   "entries": [
@@ -24,16 +23,20 @@
   "facts": [
     {
       "person": "Ulrich von Rosenberg",
+      "type": "kin",
+      "of": "Georg von Hartheim",
+      "term": "Schwager"
+    },
+    {
+      "person": "Ulrich von Rosenberg",
       "type": "generic",
-      "content": "sold his share in Bretzingen to his brother-in-law Georg von Hardheim and his heirs, reserving the right of repurchase."
+      "content": "sold his share in Bretzingen to his brother-in-law Georg von Hardheim and his heirs for 1,000 gulden, reserving a right of repurchase."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bretzingen"
-    },
-    {
-      "person": "Georg von Hartheim"
     }
   ]
 }

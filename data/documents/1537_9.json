@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1537",
   "label": "Uissigheim",
   "entries": [
@@ -93,5 +92,6 @@
       "type": "generic",
       "content": "made a contract with Hans von Ehrenberg."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

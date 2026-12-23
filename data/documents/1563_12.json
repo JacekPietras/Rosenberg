@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1563-1566",
   "label": "Uissigheim",
   "entries": [
@@ -13,10 +12,15 @@
       "english": "Various correspondence connected with the so-called Grumbach disputes (Grumbach's mediation in a loan taken out by Silvester von Rosenau; a letter from Konrad von Grumbach concerning the administration of the Amt Böckelheim; a suretyship for the imprisoned cathedral provost Reichart von der Kere; reports from Peter Wedler zu Bleicheroda; Albrecht von Rosenberg's conduct in these disputes; letters from Ernst von Mandelsloe, Mathes von Wallenrodt, Konrad von Bemelberg, etc.)."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
-    },
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "was mentioned in correspondence concerning the Grumbach affairs."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "grumbach"
     },

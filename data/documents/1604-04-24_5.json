@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1604-04-24",
   "label": "Uissigheim",
   "entries": [
@@ -13,13 +12,18 @@
       "english": "Margrave Joachim Ernst of Brandenburg enfeoffs Albrecht Christoph von Rosenberg zu Waldtmanshoffen, as representative and guardian of the sons Georg Albrecht and Philipp Ludwig of the late Hans Georg von Seckendorf Aberdar zu Sugenheim, with properties at Etzelheim (see p. 438 ff.). Seals and signature: A."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Albrecht Christoph von Rosenberg",
       "personTitle": [
         "zu Waldmannshofen"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "acted as representative and guardian for the sons of the late Hans Georg von Seckendorff when Margrave Joachim Ernst enfeoffed them with properties at Etzelheim."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Hans Georg von Seckendorf"
     },

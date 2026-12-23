@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1609-1611",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Cases of insult and defamation involving the lords von Rosenberg and their relatives.\n\nDate range: (1551) 1552, 1591–1624\n\nContents: 2. fols. 179–384, disputes between the relatives of Anna Margaretha von Wirsberg, including Rosenberg, and Ludwig von Weiler over Weiler’s defamation of Anna Margaretha von Wirsberg (alleged fornication with Friedrich I von Württemberg, Herzog in the Armory House in Stuttgart), 1609–1611;\n\nExtent: 1 volume, fols. 1–443"
     }
   ],
+  "facts": [
+    {
+      "subject": "the Rosenberg relatives of Anna Margaretha von Wirsberg",
+      "type": "generic",
+      "content": "were involved in disputes with Ludwig von Weiler over his defamation of Anna Margaretha von Wirsberg."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Anna Margaretha von Wirsberg"

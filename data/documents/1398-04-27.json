@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1398-04-27",
   "label": "Uissigheim",
   "entries": [
@@ -17,8 +16,14 @@
         "Ritter"
       ],
       "type": "spouse",
-      "of": "Elisabeth Marschalk von Pappenheim",
-      "ofTitle": [
+      "of": "Elisabeth Marschalk von Pappenheim"
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "person": "Elisabeth Marschalk von Pappenheim",
+      "personTitle": [
         "von Rosenberg"
       ]
     }

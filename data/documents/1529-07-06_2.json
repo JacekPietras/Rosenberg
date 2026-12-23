@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1529-07-06",
   "label": "Uissigheim",
   "entries": [
@@ -20,9 +19,10 @@
         "Hauskomtur zu Mergentheim"
       ],
       "type": "generic",
-      "content": "sealed Johann Siglin’s report to Deutschmeister Walther von Cronberg."
+      "content": "sealed Dr. Johann Siglin’s report about a letter concerning Kaspar Dorlein."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "virnsberg"

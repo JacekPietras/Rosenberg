@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1588-11-17",
   "label": "Uissigheim",
   "research": "The archive abstract identifies Balthasar von Rosenberg zu Lauterburg as former Speyer Bistumsvogt and husband of Artila von Ingelheim. The distinctive office and seat match Balthasar, Vogt zu Lauterburg, in data/books/ai_2026.json’s Uissigheim Rosenberg family account. The 1588 deed concerns inheritance after Artila’s death; it explicitly documents her marriage even though later recipients are her sisters’ descendants.",
@@ -11,16 +10,35 @@
       "english": "Siegfried von Dienheim declares, for himself and his heirs, that the late Hans von Ingelheim left four daughters years ago, one of whom, Attalia von Ingelheim, was married to Balthasar von Rosenberg zu Lauterburg, formerly Bistumsvogt of Speyer, but died by him without children. The inheritance passed to the children and grandchildren of her three sisters, one of whom, Regina, née von Fleckenstein, became the issuer’s late wife in her second marriage. From the community property of the village of Gerolsheim, the issuer received his deceased wife’s share of the inheritance, assessed by her appointed administrators at an annual yield of 15 florins, which the issuer enjoyed for many years. By this deed the issuer now pledges the rents, interest, and revenues he has collected to date to his cousin and brother-in-law Philipp Knebel von Katzenelnbogen. The latter is henceforth to collect, hold, enjoy, pursue, and represent the said rents, interest, and revenues—whether wine, grain, money, capons, hens, or all other things accruing from the jurisdiction of the village of Gerolsheim—as the issuer has hitherto held, enjoyed, pursued, and represented them, as though they were his purchased property, without hindrance from the issuer as pledgor or his heirs. For obtaining this use and lordship, Philipp Knebel von Katzenelnbogen has paid the issuer 300 florins in cash on the date of this deed, receipt of which the issuer acknowledges. Philipp Knebel von Katzenelnbogen, and in his death his heirs, shall hold, use, enjoy, and exploit the rents, interest, and dues pertaining to the village of Gerolsheim until the issuer or his heirs return and pay the 300 florins in one sum and in cash to Philipp Knebel von Katzenelnbogen or his heirs. After payment of the pledge price of 300 florins, all pledged rents, interest, dues, and lordships of the village of Gerolsheim are to be handed back immediately and without hindrance to the issuer or his heirs.\n\nTerm: 17 November 1588\n\nSeal description: 1 attached seal\n\nSealer: seal announced by the issuer"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Attalia von Ingelheim"
+      "person": "Balthasar von Rosenberg",
+      "personTitle": [
+        "Bistumsvogt zu Speyer",
+        "zu Lauterbourg"
+      ],
+      "personDeceased": true,
+      "type": "spouse",
+      "of": "Attalia von Ingelheim",
+      "ofDeceased": true,
+      "date": "1588"
     },
     {
       "person": "Balthasar von Rosenberg",
       "personTitle": [
         "zu Lauterbourg"
-      ]
+      ],
+      "type": "death",
+      "diedBefore": "1588-11-17"
     },
+    {
+      "person": "Attalia von Ingelheim",
+      "type": "death",
+      "diedBefore": "1588-11-17"
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Hans von Ingelheim"
     },

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1573",
   "label": "Uissigheim",
   "entries": [
@@ -10,10 +9,15 @@
       "english": "Relations with the Rüdt family, 1573 and 1603–1615. The records concern: the 1573 dispute between Philipp Jakob von Rosenberg and Stefan Rüdt von Bödigheim over the noval tithe at Sindolsheim; One volume."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Philipp Jakob von Rosenberg"
-    },
+      "person": "Philipp Jakob von Rosenberg",
+      "type": "generic",
+      "content": "was involved in a dispute with Stefan Rüdt von Bödigheim over the new-clearing tithe at Sindolsheim."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "sindolsheim"
     },

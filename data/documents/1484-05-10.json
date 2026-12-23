@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1484-05-10",
   "label": "Uissigheim",
   "entries": [
@@ -36,6 +35,7 @@
       ]
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Konrad von Rosenberg"

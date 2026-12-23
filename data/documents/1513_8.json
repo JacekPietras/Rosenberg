@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1513",
   "label": "Uissigheim",
   "entries": [
@@ -10,12 +9,23 @@
       "english": "Sale of one third of the wine tithe at Haltenbergstetten by Georg Adelmann von Aldelmannsfelden to Zaisolph von Rosenberg.\n\nPeriod: 1513\n\nExtent: 2 items (copies)"
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "estate",
+      "estateType": "acquired",
+      "propertyType": "tithe",
+      "tenure": "unknown",
+      "description": "Bought one third of the wine tithe at Haltenbergstetten from Georg Adelmann von Adelmannsfelden.",
+      "placeIds": [
+        "niederstetten"
+      ]
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "niederstetten"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

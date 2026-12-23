@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1537-06-25",
   "label": "Uissigheim",
   "entries": [
@@ -39,24 +38,22 @@
       "person": "Arnold von Rosenberg",
       "personDeceased": true,
       "type": "parent",
-      "of": "Thomas von Rosenberg"
-    },
-    {
-      "person": "Thomas von Rosenberg",
-      "type": "generic",
-      "content": "conveyed the hereditary and jurisdictional rights at Üttingshof to Dietrich von Cleen."
+      "of": "Hans Thomas von Rosenberg"
     },
     {
       "person": "Arnold von Rosenberg",
       "personDeceased": true,
       "type": "generic",
-      "content": "had obtained the hereditary and jurisdictional rights at Üttingshof by a royal court judgment against Hartmann von Stockheim."
+      "content": "had acquired the hereditary, bailiwick, lordship, and jurisdictional rights at the Üttingshof through a judgment of the royal chamber court against Hartmann von Stockheim."
+    },
+    {
+      "person": "Hans Thomas von Rosenberg",
+      "type": "generic",
+      "content": "had sold the hereditary and jurisdictional rights at the Üttingshof to Dietrich von Cleen, who later transferred them to Nikolaus Vehe and the Mergentheim hospital."
     }
   ],
+  "need_fact_review": false,
   "mention": [
-    {
-      "person": "Hans Thomas von Rosenberg"
-    },
     {
       "person": "Hartmann von Stockheim",
       "personTitle": [
@@ -65,6 +62,12 @@
     },
     {
       "place": "neuhaus"
+    },
+    {
+      "person": "Thomas von Rosenberg"
+    },
+    {
+      "place": "uettingshof"
     },
     {
       "person": "Walter von Cronberg"

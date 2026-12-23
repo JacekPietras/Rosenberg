@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1485-05-26",
   "label": [
     "to review",
@@ -24,21 +23,28 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Hans von Rosenberg",
+      "type": "generic",
+      "content": "Was among those who decided a dispute between Ludwig of Bavaria, Lord of Scharfeneck, and Speyer cathedral chapter and nearby villages over forest use, roads, and boundary markers."
+    },
+    {
+      "person": "Friedrich von Rosenberg",
+      "personTitle": [
+        "Amtmann zu Madenburg"
+      ],
+      "type": "generic",
+      "content": "Was among those who decided a dispute between Ludwig of Bavaria, Lord of Scharfeneck, and Speyer cathedral chapter and nearby villages over forest use, roads, and boundary markers."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Engelhard von Neipperg",
       "personTitle": [
         "Ritter"
       ]
-    },
-    {
-      "person": "Friedrich von Rosenberg",
-      "personTitle": [
-        "Amtmann zu Madenburg"
-      ]
-    },
-    {
-      "person": "Hans von Rosenberg"
     },
     {
       "person": "Nicolaus von Thanne"

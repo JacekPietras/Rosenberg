@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1630",
   "label": "Uissigheim",
   "entries": [
@@ -18,20 +17,26 @@
   ],
   "facts": [
     {
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "sibling",
+      "of": "Georg Siegmund von Rosenberg"
+    },
+    {
       "subject": "Albrecht Christoph and Georg Siegmund von Rosenberg",
-      "type": "generic",
-      "content": "received one quarter of Aub as a Mannlehen from the Bishop zu Würzburg."
+      "type": "estate",
+      "placeIds": [
+        "aub"
+      ],
+      "estateType": "acquired",
+      "propertyType": "settlement",
+      "tenure": "fief",
+      "description": "One quarter of the town of Aub."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
-    },
-    {
       "place": "aub"
-    },
-    {
-      "person": "Georg Siegmund von Rosenberg"
     },
     {
       "place": "wurzburg"

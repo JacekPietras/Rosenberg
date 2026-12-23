@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1362-01-01",
   "label": "Uissigheim",
   "entries": [
@@ -27,6 +26,7 @@
       "content": "received the small and large tithe at Oberrimbach and the people belonging to the chapel at Haslach as fiefs for the chapel’s benefit."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Hohenlohe"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1555-06-14",
   "label": "Uissigheim",
   "entries": [
@@ -124,9 +123,12 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "was awarded a contract sum of 39,000 florins against the estates of the former Swabian League."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

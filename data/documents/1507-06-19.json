@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1507-06-19",
   "label": "Uissigheim",
   "entries": [
@@ -10,18 +9,25 @@
       "english": "19 June 1507 (Saturday after St Vitus). Neuenstein. Albrecht von Hohenlohe, Graf grants the brothers Sigmund and Arnold von Uissigheim as proper male fiefs: Herrenzimmern Castle and the villages and hamlets of Rüsselhausen and Herrenzimmern, the fishery in the Aschbach as far as the Tauber, and the right of patronage at Rüsselhausen.\nSealer: the issuer.\nFair copy; parchment.\n\nOne seal; remnant.\n\nTerm: 19 June 1507\n\nExtent: 1 charter"
     }
   ],
+  "facts": [
+    {
+      "person": "Siegmund von Uissigheim",
+      "type": "sibling",
+      "of": "Arnold von Uissigheim"
+    },
+    {
+      "person": "Siegmund von Uissigheim",
+      "type": "generic",
+      "content": "received with his brother Arnold from Count Albrecht von Hohenlohe the fiefs of Herrenzimmern Castle, the villages of Rüsselhausen and Herrenzimmern, the fishing water in Aschbach up to the Tauber, and the church patronage at Rüsselhausen"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Hohenlohe",
       "personTitle": [
-        "Graf"
+        "Graf von Hohenlohe"
       ]
-    },
-    {
-      "person": "Arnold von Uissigheim"
-    },
-    {
-      "person": "Siegmund von Uissigheim"
     }
   ]
 }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1378-11-25",
   "label": "Uissigheim",
   "entries": [
@@ -39,6 +38,7 @@
       "content": "lost two horses near Rockenhausen in the service of Adolf of Mainz."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "adelsheim"

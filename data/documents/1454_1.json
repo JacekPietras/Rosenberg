@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1454",
   "label": "Uissigheim",
   "entries": [
@@ -37,6 +36,7 @@
       "date": "1477-08-06"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "grunsfeld"

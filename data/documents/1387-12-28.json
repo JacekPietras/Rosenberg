@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1387-12-28",
   "place": "heidelberg",
   "label": "Uissigheim",
@@ -24,16 +23,12 @@
       "content": "was enfeoffed with half of Boxberg and other fiefs in place of her underage sons."
     },
     {
-      "person": "Ruprecht",
-      "type": "generic",
-      "content": "enfeoffed Elisabeth von Erligheim with half of Boxberg and other fiefs in place of her underage sons."
-    },
-    {
       "person": "vogt_zu_Lauda",
       "type": "death",
       "diedBefore": "1387-12-29"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"

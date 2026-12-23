@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1705",
   "label": "Uissigheim",
   "entries": [
@@ -16,6 +15,14 @@
       "english": "Franz Imperial Count von Hatzfeldt und Gleichen etc. empowers Paul Franz Mitschke, Councillor and Secretary of the Lordship of Trachenberg, to carry out the division of joint property agreed upon with his cousin Sebastian Count von Hatzfeldt und Gleichen etc. in 1704. He expects that Sebastian, as he himself has done at Rosenberg, will release the officials and subjects in Haltenbergstetten and Laudenbach from their joint obligations by written notice.-\n\nSealer: the issuer, who also signs.\n\nOriginal, paper, seal preserved. - No. 2971.\n\nRegister No. 3125"
     }
   ],
+  "facts": [
+    {
+      "subject": "officials and subjects in the former Rosenberg estates at Haltenbergstetten and Laudenbach",
+      "type": "generic",
+      "content": "were to be released from their joint obligations as part of the Hatzfeldt family’s division of shared property."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "niederstetten"

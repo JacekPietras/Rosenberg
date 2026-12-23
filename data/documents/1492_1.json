@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1492",
   "label": "Uissigheim",
   "entries": [
@@ -27,5 +26,6 @@
       "type": "generic",
       "content": "pursued claims concerning her dower with the support of her brother Zaisolph von Rosenberg."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

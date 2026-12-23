@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1338-08-19",
   "place": "Aschaffenburg",
   "label": "Uissigheim",
@@ -18,6 +17,7 @@
       "content": "served among the arbitrators in the dispute between Dietrich Zobel von Giebelstadt and the Aschaffenburg Stift over a fief."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aschaffenburg"

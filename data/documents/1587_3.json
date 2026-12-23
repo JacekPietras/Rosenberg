@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1587",
   "label": [
     "to review",
@@ -16,9 +15,20 @@
       "english": "Drafts and copies of security and indemnity bonds connected with the division of the territory between Counts Wolfgang, Philipp, and Friedrich of Hohenlohe after the death of Ludwig Casimir of Hohenlohe-Neuenstein.\n\nTerm: 1587\n\nContains: Materials concerning construction costs, the county’s debts, disputes over revenues with the lords von Rosenberg, salaries of pastors and school servants, the new-clearing tithe of Amorbach Abbey, the Schrozberg and Künzelsau redemptions, disputes with Würzburg over tithes at Münster and Queckbronn, and legacies used in the Ingelfingen and Öhringen districts.\n\nExtent: 1 volume."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "was involved in disputes over revenues with Hohenlohe after Ludwig Casimir’s death."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Friedrich of Hohenlohe"
+    },
+    {
+      "place": "hohenlohe"
     },
     {
       "person": "Ludwig Casimir of Hohenlohe"

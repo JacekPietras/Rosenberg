@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1538",
   "label": "Uissigheim",
   "entries": [
@@ -52,10 +51,10 @@
     {
       "person": "Hans Thomas von Rosenberg",
       "type": "generic",
-      "content": "was discussed in instructions concerning dealings between Herzog Ulrich and the Landgraf.",
-      "date": "1538-06"
+      "content": "was discussed in instructions concerning dealings between Duke Ulrich and the Landgrave from April through June 1538."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "wurzburg"

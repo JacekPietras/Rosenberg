@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1564-03-13",
   "label": "Uissigheim",
   "entries": [
@@ -18,25 +17,37 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Albrecht von Rosenberg",
       "personTitle": [
         "Ritter",
         "zu Schüpf"
-      ]
+      ],
+      "type": "generic",
+      "content": "with his cousin Kunz von Rosenberg, acted as a mediator dividing the properties of the brothers Hans and Gottfried von Aschhausen."
     },
+    {
+      "person": "Albrecht von Rosenberg",
+      "personTitle": [
+        "Ritter",
+        "zu Schüpf"
+      ],
+      "type": "kin",
+      "of": "Kunz von Rosenberg",
+      "ofTitle": [
+        "zu Waldmannshofen"
+      ],
+      "term": "Vetter"
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "ballenberg"
     },
     {
       "place": "erlenbach"
-    },
-    {
-      "person": "Kunz von Rosenberg",
-      "personTitle": [
-        "zu Waldmannshofen"
-      ]
     }
   ]
 }

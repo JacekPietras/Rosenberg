@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1615",
   "label": "Uissigheim",
   "entries": [
@@ -10,10 +9,15 @@
       "english": "Miscellaneous correspondence of Albrecht Christoph von Rosenberg with Amtmann von Eyb at Creglingen (relocation of an Ansbach subject to Gnötzheim) and with Vogts Peter Scheuermann and Georg Zacharias Gostenhoffer, both at Gnötzheim (Jewish protection tax at Aub and damaged bridges at Gnötzheim).\n\nDates: 1615–1623\n\nExtent: 1 file."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
-    },
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "corresponded with the officials at Creglingen and Gnötzheim about the relocation of an Ansbach subject to Gnötzheim, protection tax for Jews at Aub, and damaged bridges at Gnötzheim (records cover 1615–1623)."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "aub"
     },

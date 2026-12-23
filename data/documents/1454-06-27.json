@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1454-06-27",
   "label": "Uissigheim",
   "entries": [
@@ -30,14 +29,25 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Hans von Rosenberg"
-    },
+      "person": "Hans von Rosenberg",
+      "type": "generic",
+      "content": "acknowledged the male and castle fief described in the referenced no. 2 to Count Johann zu Wertheim"
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Hans von Wertheim",
       "personTitle": [
         "Graf von Wertheim"
+      ]
+    },
+    {
+      "person": "Hans zu Wertheim",
+      "personTitle": [
+        "Graf zu Wertheim"
       ]
     }
   ]

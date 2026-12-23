@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1349-09-28",
   "label": "Uissigheim",
   "entries": [
@@ -10,15 +9,23 @@
       "english": "Eberhard Rüdt von Bödigheim, Hans von Rosenberg, and Herman Pilgrim von Dürn, squires, certify that they were chosen as arbitrators between Herman von Lißberg on one side and Walter and Andreas von Hartheim on the other, concerning Lissberg’s claim that he should hold jurisdiction in Höpfingen on behalf of the see of Mainz, which the Hardheimers disputed. They took evidence on the matter and decide that the Hardheimers have the better evidence.\n\nDate: 28 September 1349 (Monday immediately before Michaelmas).\n\nNotes: Hardheim registry.\n\nSealers: Eberhard Rüdt von Bödigheim, Hans von Rosenberg, and Herman Pilgrim von Dürn."
     }
   ],
+  "facts": [
+    {
+      "person": "Hans von Rosenberg",
+      "personTitle": [
+        "Edelknecht"
+      ],
+      "type": "generic",
+      "content": "was chosen as an arbitrator between Hermann von Lißberg and Walter and Andreas von Hardheim over a disputed court at Höpfingen and joined the decision in favor of the Hardheim brothers."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Andreas von Hartheim"
     },
     {
       "person": "Eberhard Rüd von Bödigheim"
-    },
-    {
-      "person": "Hans von Rosenberg"
     },
     {
       "place": "hartheim"

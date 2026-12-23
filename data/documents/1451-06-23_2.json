@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1451-06-23",
   "label": "Uissigheim",
   "entries": [
@@ -34,6 +33,7 @@
       "content": "received from Palatine Count Friedrich I, acting as guardian of Count Philipp, a quarter share in Rosenberg Castle and its forecourt, previously held as a male fief by Eberhard von Rosenberg der Ältere."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Eberhard von Rosenberg",

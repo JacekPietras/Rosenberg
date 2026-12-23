@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1530",
   "label": [
     "to review",
@@ -28,6 +27,19 @@
       "english": "purchase contract for Jettenhofen between Konrad and Philipp von Rosenberg and Johann Sebastian, Rudolf, Walter and Hieronymus von Hürnheim, 1530 (Q 245)"
     }
   ],
+  "facts": [
+    {
+      "person": "Konrad von Rosenberg",
+      "type": "sibling",
+      "of": "Philipp von Rosenberg"
+    },
+    {
+      "person": "Konrad von Rosenberg",
+      "type": "generic",
+      "content": "sold Jettenhofen Castle, together with the associated estates and revenues, with his brother Philipp von Rosenberg to the von Hürnheim brothers."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "brandenburg"
@@ -46,12 +58,6 @@
     },
     {
       "place": "hürnheim"
-    },
-    {
-      "person": "Konrad von Rosenberg"
-    },
-    {
-      "person": "Philipp von Rosenberg"
     },
     {
       "person": "Rudolf von Hürnheim"

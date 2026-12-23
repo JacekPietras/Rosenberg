@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1396-06-16",
   "place": "Solme [Neckarsulm]",
   "label": [
@@ -17,10 +16,15 @@
       "english": "Archbishop Konrad of Mainz owes Arnold von Rosenberg, his official at Ballenburg, 400 gulden.\n\n[Archbishop] Konrad [of Mainz] owes Arnold von Rosenberg, his official at Ballenburg and ‘dear liegeman’, 400 gulden. Archbishop Adolf, Konrad’s predecessor, and the chapter had borrowed this sum from Arnold and [passed it on] to the noble lord Ulrich von Hohenlohe, the archbishop’s ‘cousin and dear liegeman’, to whom they owed it. This is recorded in a charter. Archbishop Konrad intends to repay Arnold during the coming Christmas season.\n\nThe archbishop announces his seal.\n\n— Dated at Solme, on the Friday after the feast days of the blessed martyrs Vitus and Modestus, 1396."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Arnold von Rosenberg"
-    },
+      "person": "Arnold von Rosenberg",
+      "type": "generic",
+      "content": "was owed 400 gulden by Archbishop Konrad of Mainz, who promised repayment at the coming Christmas."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "ballenberg"
     },

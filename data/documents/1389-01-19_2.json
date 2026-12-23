@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1389-01-19",
   "place": "Bischofsheim [Tauber]",
   "label": [
@@ -17,12 +16,23 @@
       "english": "Engelhard von Rosenberg acknowledges that Archbishop Adolf of Mainz augmented his fief, an annual rent charged on the archiepiscopal cellarer’s office at Dürn.\n\nReverse of the preceding letter.\n\nEngelhard von Rosenberg, also in the name of his heirs, acknowledges that Archbishop Adolf [of Mainz], by special grace, augmented his fief by an annual rent of four pounds in Dürn currency charged on the archiepiscopal cellarer’s office at Dürn, for which he received a charter. He must render service for the fief with ‘faithful pledges, oaths, and services,’ according to the law and custom governing a man’s fief. Mainz may redeem the fief at any time by paying 40 pounds. He will then demonstrate and surrender four pounds of allodial property, which is to lie near other Mainz holdings, in order henceforth to hold it as a Mainz man’s fief under the same conditions. Engelhard announces his seal.\n\n— Dated at Bischofsheim on the Tuesday immediately following Saint Anthony the Confessor’s Day, 1389."
     }
   ],
+  "facts": [
+    {
+      "person": "Engelhard von Rosenberg",
+      "type": "estate",
+      "estateType": "acquired",
+      "propertyType": "rent",
+      "tenure": "fief",
+      "placeIds": [
+        "wallduern"
+      ],
+      "description": "His annual rent of four pounds Dürn currency from the archiepiscopal cellar at Dürn was increased; Mainz could redeem it for 40 pounds, after which he would assign allodial property nearby as a fief."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bischofsheim"
-    },
-    {
-      "person": "Engelhard von Rosenberg"
     },
     {
       "person": "Erzbischof Adolf",

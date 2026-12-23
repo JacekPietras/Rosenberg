@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1545",
   "label": "Uissigheim",
   "entries": [
@@ -20,9 +19,10 @@
     {
       "person": "Lorenz von Rosenberg",
       "type": "generic",
-      "content": "received half of the fiefs at Baldersheim as Mannlehen from Bishop Melchior of Würzburg."
+      "content": "received half of the Baldersheim fiefs as Mannlehen from Bishop Melchior of Würzburg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "baldersheim"

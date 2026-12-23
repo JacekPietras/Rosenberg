@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1628",
   "label": "Uissigheim",
   "entries": [
@@ -14,9 +13,21 @@
     {
       "person": "Albrecht Christoph von Rosenberg",
       "type": "generic",
-      "content": "received the fruit and wine tithes at Sachsenflur from Johann Kaspar von Herda in place of the annual interest on a 3,000-Gulden loan he had made to him."
+      "content": "lent 3,000 florins to Johann Kaspar von Herda, with 150 florins in annual interest."
+    },
+    {
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "sachsenflur"
+      ],
+      "estateType": "acquired",
+      "propertyType": "tithe",
+      "tenure": "unknown",
+      "description": "The grain and wine tithes at Sachsenflur were sold to him to pay the annual interest on his 3,000-florin loan to Johann Kaspar von Herda."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

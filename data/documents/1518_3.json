@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1518",
   "label": "Uissigheim",
   "entries": [
@@ -10,9 +9,12 @@
       "english": "Military matters: Calls to arms (among others against Friesland), reclamation of cannons, procurement of gunpowder, fortress construction, campaign regulations and wagon order (1504), passage of foreign troops, endangered situation of Frankenberg, incursions by Hallenberg, horse damages, provision of soldiers by cities, harm caused to Hessian subjects by Hans von Rosenberg, camp provisions"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Hans von Rosenberg"
+      "person": "Hans von Rosenberg",
+      "type": "generic",
+      "content": "was reported to have harmed Hessian subjects."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1418-06-15",
   "label": "Uissigheim",
   "entries": [
@@ -43,6 +42,7 @@
       "term": "Oheim"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Haubt Marschalk von Pappenheim"

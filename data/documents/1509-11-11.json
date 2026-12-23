@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1509-11-11",
   "label": "Uissigheim",
   "entries": [
@@ -18,6 +17,31 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Georg von Rosenberg",
+      "personTitle": [
+        "zu Boxberg"
+      ],
+      "type": "spouse",
+      "of": "Susanna von Eicholzheim",
+      "ofDeceased": true
+    },
+    {
+      "person": "Susanna von Eicholzheim",
+      "type": "death",
+      "diedBefore": "1509-11-11"
+    },
+    {
+      "person": "Georg von Rosenberg",
+      "personTitle": [
+        "zu Boxberg"
+      ],
+      "type": "generic",
+      "content": "was party to a settlement with the Eicholzheim siblings over his late wife Susanna’s estate; his share of Schillingstadt was distributed among them"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Anselm von Eicholzheim"
@@ -29,12 +53,6 @@
       "place": "eicholzheim"
     },
     {
-      "person": "Georg von Rosenberg",
-      "personTitle": [
-        "zu Boxberg"
-      ]
-    },
-    {
       "person": "Margaretha von Eicholzheim"
     },
     {
@@ -42,9 +60,6 @@
     },
     {
       "place": "schillingstadt"
-    },
-    {
-      "person": "Susanna von Eicholzheim"
     }
   ]
 }

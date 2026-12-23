@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1500",
   "label": "Uissigheim",
   "entries": [
@@ -17,7 +16,8 @@
     {
       "person": "Erasmus von Rosenberg",
       "type": "generic",
-      "content": "had imprisoned Jörg von Eußenheim, called Heuschlein, who asked Margrave Friedrich to set a hearing day."
+      "content": "imprisoned Jörg von Eußenheim, who asked Margrave Friedrich to set a hearing day for them to present the matter"
     }
-  ]
+  ],
+  "need_fact_review": false
 }

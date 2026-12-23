@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1577-1629",
   "label": "Uissigheim",
   "entries": [
@@ -13,10 +12,20 @@
       "english": "Collected files of the Würzburg fief court concerning an agreement after the death of Albrecht von Rosenberg between his heirs to his fiefs and his heirs to his allodial property over the division of his estates; a military muster register of the lordship of Schlüpfergrund; an installation record (?) for the pastor at Unterschüpf; the Electoral Mainz attack on the Würzburg castle at Unterschüpf; and extracts and notes from various files and charters on the history of the Schüpfer-Grund."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
+      "person": "Albrecht von Rosenberg",
+      "type": "death",
+      "diedBefore": "1577"
     },
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "made an agreement after Albrecht von Rosenberg’s death to divide his fiefs and allodial property between the respective heirs."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "mainz"
     },

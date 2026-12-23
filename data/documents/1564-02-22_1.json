@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1564-02-22",
   "label": "Uissigheim",
   "entries": [
@@ -112,6 +111,7 @@
       "content": "sealed and signed the court and village ordinance of Eubigheim."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "erbach"

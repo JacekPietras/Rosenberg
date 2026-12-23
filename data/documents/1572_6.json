@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1572",
   "label": "Uissigheim",
   "entries": [
@@ -10,10 +9,15 @@
       "english": "Konrad von Rosenberg asks Count Wolfgang of Hohenlohe for permission to sell the fiefs at Unterbalbach to Stephan Zobel. Term: 1572–1600. Extent: 5 items."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Konrad von Rosenberg"
-    },
+      "person": "Konrad von Rosenberg",
+      "type": "generic",
+      "content": "asked Count Wolfgang of Hohenlohe for permission to sell his fiefs at Unterbalbach to Stephan Zobel."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Stephan Zobel"
     },

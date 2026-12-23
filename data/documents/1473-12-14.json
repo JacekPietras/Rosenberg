@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1473-12-14",
   "label": [
     "to review",
@@ -16,9 +15,17 @@
       "english": "Count Ulrich V of Württemberg-Stuttgart grants Wolfgang Zülnhart permission to assign his wife Mathilde von Rosenberg a morning gift of 2,000 florins and other property from his fief at Geradstetten (Gerhardstetten).\n\nDate: 14 December 1473 (Tuesday after Saint Lucy's Day)."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Mathilde von Rosenberg"
+      "person": "Wolfgang Zülnhart",
+      "type": "spouse",
+      "of": "Mathilde von Rosenberg"
+    },
+    {
+      "person": "Mathilde von Rosenberg",
+      "type": "generic",
+      "content": "Count Ulrich V permitted her husband Wolfgang Zülnhart to secure her 2,000-gulden Morgengabe on his fief at Geradstetten."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

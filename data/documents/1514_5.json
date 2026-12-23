@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1514",
   "label": "Uissigheim",
   "entries": [
@@ -30,18 +29,23 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Siegmund von Uissigheim",
+      "type": "generic",
+      "content": "sealed Kilian von Stetten’s sale of his share in the small castle of Bartenau to Count Albrecht of Hohenlohe"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Hohenlohe",
       "personTitle": [
-        "Graf"
+        "Graf von Hohenlohe"
       ]
     },
     {
       "person": "Kilian von Stetten"
-    },
-    {
-      "person": "Siegmund von Uissigheim"
     }
   ]
 }

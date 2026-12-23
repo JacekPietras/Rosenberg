@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1506-12-27",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,25 @@
       "english": "Hannß von Rosemberg acknowledges that he has received from Archbishop Jacob of Mainz the following fiefs and sworn an oath regarding them: as a male fief, one-sixth of the grain and wine tithe at Hochausen and one-sixth of the court at Werssheim; as a castle fief, a farmstead within the castle at Gamberg and a garden outside Gamberg Castle. The letter of enfeoffment of the same day is inserted.\n\nSealer: A. (missing)."
     }
   ],
+  "facts": [
+    {
+      "person": "Hans von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "hochhausen"
+      ],
+      "estateType": "kept",
+      "propertyType": "tithe",
+      "tenure": "fief",
+      "description": "Acknowledged one sixth of the grain and wine tithes at Hochhausen as a Mannlehen from Archbishop Jakob of Mainz."
+    },
+    {
+      "person": "Hans von Rosenberg",
+      "type": "generic",
+      "content": "also acknowledged one sixth of the court at Wersheim as a Mannlehen, a house plot in Gamburg Castle, and a garden outside the castle as Burglehen"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Erzbischof Jakob",

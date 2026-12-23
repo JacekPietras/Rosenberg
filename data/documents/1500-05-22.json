@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1500-05-22",
   "label": "Uissigheim",
   "entries": [
@@ -19,9 +18,10 @@
     {
       "person": "Friedrich von Rosenberg",
       "type": "generic",
-      "content": "had joined Blicker von Rotenberg and Ludwig Ditz in drawing up the contract that was disputed by Balthasar von Stetten and Valentin Wetzel."
+      "content": "had drawn up the contract with Blicker von Rotenberg and Ludwig Ditz that was disputed by Balthasar von Stetten and Valentin Wetzel; the parties were summoned to a hearing and agreed to accept a settlement"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Balthasar von Stetten",

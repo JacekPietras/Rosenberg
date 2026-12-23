@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1486-06-24",
   "place": "–",
   "label": "Uissigheim",
@@ -11,6 +10,14 @@
       "english": "At the request of the brothers and cousins Georg, Arnold and Friedrich von Rosenberg, King Friedrich grants Archbishop Berthold of Mainz a commission in their dispute with Kunigunde, their maternal aunt, who calls herself the daughter of that same Anselm, over the goods left by Anselm von Rosenberg, who died by suicide."
     }
   ],
+  "facts": [
+    {
+      "subject": "Georg, Arnold, and Friedrich von Rosenberg and Kunigunde Besserer",
+      "type": "generic",
+      "content": "Were parties to a dispute over the estate of the late Anselm von Rosenberg; King Friedrich commissioned Archbishop Berthold of Mainz to settle it."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Anselm von Rosenberg"

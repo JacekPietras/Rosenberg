@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1413-11-18",
   "label": "Uissigheim",
   "entries": [
@@ -18,19 +17,10 @@
         "Schultheiß zu Nürnberg"
       ],
       "type": "generic",
-      "content": "certified with the Schöpfen of Nürnberg that Heinrich Stentz had received the farm at Altemberg as a hereditary holding from Sebolt Pfintzing, steward of the nuns of St. Clare in Nürnberg, subject to tithe and services."
-    },
-    {
-      "person": "Ulrich Fütrer",
-      "type": "generic",
-      "content": "witnessed the certification by Hans von Rosenberg and the Schöpfen of Nürnberg concerning the farm at Altemberg."
-    },
-    {
-      "person": "Georg Ebner",
-      "type": "generic",
-      "content": "witnessed the certification by Hans von Rosenberg and the Schöpfen of Nürnberg concerning the farm at Altemberg."
+      "content": "certified with the Nürnberg Schöffen that Heinrich Stentz had received the farm at Altemberg as a hereditary holding from Sebolt Pfintzing, subject to specified tithe and services."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "nuremberg"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1477-08-31",
   "label": "Uissigheim",
   "entries": [
@@ -17,14 +16,12 @@
   ],
   "facts": [
     {
-      "person": "Hans von Dottenheim",
-      "personTitle": [
-        "Amtmann zu Jagstberg"
-      ],
+      "person": "Georg von Rosenberg",
       "type": "generic",
-      "content": "renounced claims after his share of Schloss Schüpf, captured and destroyed in the feud against Georg, Arnold and Michael von Rosenberg, was restored by the princes of Mainz, the Palatinate and Würzburg."
+      "content": "was involved with Arnold and Michael von Rosenberg in the feud in which Schüpf Castle was captured and destroyed; the princes later restored Hans von Dottenheim’s share and use rights"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Arnold von Rosenberg"
@@ -51,19 +48,19 @@
       ]
     },
     {
-      "person": "Georg von Rosenberg"
-    },
-    {
-      "place": "mainz"
+      "person": "Hans von Dottenheim",
+      "personTitle": [
+        "Amtmann zu Jagstberg"
+      ]
     },
     {
       "person": "Michael von Rosenberg"
     },
     {
-      "place": "oberschuepf-castle"
+      "place": "oberschuepf"
     },
     {
-      "place": "wurzburg"
+      "place": "oberschuepf-castle"
     }
   ]
 }

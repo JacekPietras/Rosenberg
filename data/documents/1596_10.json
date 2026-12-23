@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1596",
   "label": [
     "to review",
@@ -19,6 +18,14 @@
       "english": "a copy of the agreement between Archbishop Wolfgang zu Mainz and Christoph Albrecht von Rosenberg from 1596"
     }
   ],
+  "facts": [
+    {
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "made an agreement with Archbishop Wolfgang of Mainz."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Christoph Albrecht von Rosenberg"

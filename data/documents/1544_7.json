@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1544",
   "label": "Uissigheim",
   "entries": [
@@ -340,7 +339,8 @@
     {
       "person": "Michael von Rosenberg",
       "type": "generic",
-      "content": "sold part of the Gräffinger Hof to the Palatinate."
+      "content": "sold a part of the Gräffinger Hof to the Palatinate."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

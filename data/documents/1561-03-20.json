@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1561-03-20",
   "label": "Uissigheim",
   "entries": [
@@ -28,15 +27,10 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "granted his freehold farm properties at Oberschüpf to his subjects Hans Stopf, Wolf Menschel, Michel Krieger and Hans Krieger for an annual rent."
-    },
-    {
-      "person": "Michael Krieger",
-      "type": "kin",
-      "of": "Hans Krieger",
-      "term": "Vetter"
+      "content": "granted his freehold farm properties at Oberschüpf to Hans Stopf, Wolf Menschel, Michel Krieger and Hans Krieger in return for annual rent."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "dottenheim"

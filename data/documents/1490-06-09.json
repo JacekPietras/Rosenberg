@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1490-06-09",
   "label": "Uissigheim",
   "research": "The court abstract names Hans von Rosenberg zu Vissingen, together with Hans von Wallbrunn, Hans von Stettenberg, Dieter von Plieningen and masters Brechtell and Peter vom Stein. 1489-08-17.json records a Hans zu Uiffingen (Vssingen) on the same Palatine court with Hans von Stettenberg. 1486-03-08.json names a Hans zu Uissigheim with several of the same judges, but Uiffingen and Uissigheim are distinct places and the shared court colleagues do not establish that these are the same Hans or determine family membership. 1479_1.json names the Boxberg family as lords with subjects at Uiffingen, a relevant lead, but this alone does not establish Hans’s relationship to them.",
@@ -11,6 +10,17 @@
       "english": "Count Palatine Philipp certifies the judgment of his court judges and councillors in an appeal continued to the date above, in a dispute between the communities of Eschenau and Affaltrach over the right to drive livestock. The two parties had been brought before the town court of Weinsberg by the community of Affaltrach’s pledge and judicial lords, the Komtur zu Hall and Hans von Gemmingen, following accusations by Rinhans and Hans Bock, tenants of the community of Eschenau, against the people of Affaltrach.\n\nCourt judges and councillors: Count Bernhard von Eberstein; Johann von Hattstein, Johanniter Komtur zu Heimbach; Ritter Hans von Talheim; Ritter Dr. Friedrich Kämmerer von Dalberg; Ritter Hans von Wallbrunn; Dr. Dieter von Plennyg; Dr. Jakob Ramung; Hans von Stettenberg; Hans von Rosenberg zu Vissingen; Master Peter Brechtell; and Master Peter vom Stein zu Contznach, both licensed in law.\n\nDate range: 9 June 1490 (Corpus Christi octave).\n\nSeal description: one seal, missing.\n\nSealer: the court."
     }
   ],
+  "facts": [
+    {
+      "person": "Hans von Rosenberg",
+      "personTitle": [
+        "zu Uissigheim"
+      ],
+      "type": "generic",
+      "content": "sat on the Palatine court in an appeal concerning livestock rights between the communities of Eschenau and Affaltrach."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bernhard von Eberstein",
@@ -20,12 +30,6 @@
     },
     {
       "person": "Hans von Gemmingen"
-    },
-    {
-      "person": "Hans von Rosenberg",
-      "personTitle": [
-        "zu Uissigheim"
-      ]
     },
     {
       "person": "Hans von Talheim",

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1347-01-11",
   "place": "Mainz",
   "label": "Uissigheim",
@@ -18,9 +17,10 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "with the other guardians of Mainz pledged tithes at Burkhardsfelden, Hattenrod, Milbach, Willershausen and Obern-Albach to fellow guardian Johann von Bellersheim and his wife Dylien."
+      "content": "with the other guardians of Mainz pledged the church’s tithes at Burkhardsfelden, Hattenrod, Milbach, Willershausen, and Obern-Albach to fellow guardian Johann von Bellersheim and his wife Dylien for 600 florentine gulden."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans von Bellersheim"

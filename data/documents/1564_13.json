@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1564",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,32 @@
       "english": "Letters of feud.\n\nDuration: 1564, 1588, 1592, 1603\n\nContains, among other things, letters of feud issued to the lords von Rosenberg by subjects from Uiffingen, Oberschüpf, and Bofsheim, chiefly for sexual offenses.\n\nExtent: 8 documents"
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "received oaths of reconciliation from subjects at Uiffingen, Oberschüpf, and Bofsheim, especially concerning sexual offenses."
+    },
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "received oaths of reconciliation from subjects at Uiffingen, Oberschüpf, and Bofsheim, especially concerning sexual offenses.",
+      "date": "1588"
+    },
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "received oaths of reconciliation from subjects at Uiffingen, Oberschüpf, and Bofsheim, especially concerning sexual offenses.",
+      "date": "1592"
+    },
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "received oaths of reconciliation from subjects at Uiffingen, Oberschüpf, and Bofsheim, especially concerning sexual offenses.",
+      "date": "1603"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boffsheim"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1535-05-24",
   "label": "Uissigheim",
   "entries": [
@@ -33,9 +32,10 @@
     {
       "person": "Konrad von Rosenberg",
       "type": "generic",
-      "content": "sealed the agreement by Hans Kressen and Bonifacius von Heidelberg concerning construction at the Waldenberger Hof in Riedenheim."
+      "content": "sealed Hans Kressen and Bonifacius von Heidelberg’s agreement concerning construction at the Waldenberger Hof in Riedenheim."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "heidelberg"

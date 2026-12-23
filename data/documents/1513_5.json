@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1513-1547",
   "label": "Uissigheim",
   "entries": [
@@ -21,6 +20,7 @@
       "date": "1545"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "amberg"

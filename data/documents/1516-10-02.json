@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1516-10-02",
   "label": "Uissigheim",
   "entries": [
@@ -21,10 +20,21 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Georg von Rosenberg"
-    },
+      "person": "Georg von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "schweigern"
+      ],
+      "estateType": "acquired",
+      "propertyType": "rent",
+      "tenure": "unknown",
+      "description": "Received an annual rent of 140 gulden from Schweigern in place of unlimited firewood rights and forced labor."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "schweigern"
     }

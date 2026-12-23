@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1619",
   "label": [
     "to review",
@@ -19,15 +18,23 @@
       "english": "Petition by Georg Siegmund von Rosenberg for the enfeoffment of his cousin Reinhard Gotfried von Wirsberg with the family’s rotating and reversionary fiefs after the death of Wolfgang Joseph von Wirsberg; also, a request by the lord of the fief to Hans Adam von Wirsberg."
     }
   ],
+  "facts": [
+    {
+      "person": "Georg Siegmund von Rosenberg",
+      "type": "kin",
+      "of": "Reinhard Gotfried von Wirsberg",
+      "term": "Vetter"
+    },
+    {
+      "person": "Georg Siegmund von Rosenberg",
+      "type": "generic",
+      "content": "petitioned for the enfeoffment of his Vetter Reinhard Gottfried von Wirsberg with the family’s rotating and reversionary fiefs after the death of Wolf Joseph von Wirsberg."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
-      "person": "Georg Siegmund von Rosenberg"
-    },
-    {
       "person": "Hans Adam von Wirsberg"
-    },
-    {
-      "person": "Reinhard Gotfried von Wirsberg"
     },
     {
       "person": "Wolfgang Joseph von Wirsberg"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1525",
   "label": "Uissigheim",
   "entries": [
@@ -17,9 +16,10 @@
     {
       "person": "Zaisolph von Rosenberg",
       "type": "generic",
-      "content": "was reported to have suffered damages during the Peasants’ War."
+      "content": "complained to Rothenburg about damage suffered during the Peasants’ War."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rothenburg"

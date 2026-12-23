@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1458",
   "label": [
     "to review",
@@ -16,9 +15,12 @@
       "english": "Deed of Konrad von Rosenberg (later copy).\n\nTerm: 1458\n\nExtent: 1 folder"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Konrad von Rosenberg"
+      "person": "Konrad von Rosenberg",
+      "type": "generic",
+      "content": "Was the named issuer of an instrument preserved in a later copy, dated 1458; the catalog description gives no further details."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

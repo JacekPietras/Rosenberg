@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1544-03-20",
   "label": "Uissigheim",
   "entries": [
@@ -23,9 +22,9 @@
   ],
   "facts": [
     {
-      "person": "Michael von Rosenberg",
+      "subject": "the heirs of Jörg von Rosenberg",
       "type": "generic",
-      "content": "sold his inherited share in the farms Gräffingen and Hoffeld at the Ahorn near Boxberg and property and dues at Uiffingen, with the other heirs of Jörg von Rosenberg, to Elector Friedrich II of the Palatinate."
+      "content": "sold their inherited share in the Gräffingen and Hoffeld farms near Ahorn and in property and rents at Uiffingen to Elector Friedrich II of the Palatinate for 4,500 gulden."
     },
     {
       "person": "Hans Melchior von Steinkallenfels",
@@ -36,34 +35,18 @@
       "person": "Martin von Zeutern",
       "type": "spouse",
       "of": "Ursula von Rosenberg"
-    },
-    {
-      "person": "Elisabeth von Rosenberg",
-      "type": "generic",
-      "content": "sold her inherited share in the farms Gräffingen and Hoffeld at the Ahorn near Boxberg and property and dues at Uiffingen, with the other heirs of Jörg von Rosenberg, to Elector Friedrich II of the Palatinate."
-    },
-    {
-      "person": "Ursula von Rosenberg",
-      "type": "generic",
-      "content": "sold her inherited share in the farms Gräffingen and Hoffeld at the Ahorn near Boxberg and property and dues at Uiffingen, with the other heirs of Jörg von Rosenberg, to Elector Friedrich II of the Palatinate."
-    },
-    {
-      "person": "Hans Melchior von Steinkallenfels",
-      "type": "generic",
-      "content": "sold, with his wife Elisabeth and the other heirs of Jörg von Rosenberg, their inherited shares in the farms Gräffingen and Hoffeld and in property and dues at Uiffingen to Kurfürst Friedrich II of the Palatinate."
-    },
-    {
-      "person": "Martin von Zeutern",
-      "type": "generic",
-      "content": "sold, with his wife Ursula and the other heirs of Jörg von Rosenberg, their inherited shares in the farms Gräffingen and Hoffeld and in property and dues at Uiffingen to Kurfürst Friedrich II of the Palatinate."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"
     },
     {
       "person": "Georg von Rosenberg"
+    },
+    {
+      "person": "Michael von Rosenberg"
     },
     {
       "place": "uiffingen"

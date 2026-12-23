@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1558",
   "label": "Uissigheim",
   "entries": [
@@ -42,17 +41,22 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Wolfgang Albrecht von Rosenberg",
+      "personTitle": [
+        "Pfalzgraf"
+      ],
+      "type": "generic",
+      "content": "was recruiting cavalry to assert an escort right against Count Hans von Nassau."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "König Philipp",
       "personTitle": [
         "König"
-      ]
-    },
-    {
-      "person": "Wolfgang Albrecht von Rosenberg",
-      "personTitle": [
-        "Pfalzgraf"
       ]
     }
   ]

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1361",
   "label": "Uissigheim",
   "entries": [
@@ -29,15 +28,20 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Hans von Rosenberg",
+      "type": "generic",
+      "content": "sealed the record of testimony about rights in the winepress at Rohenkeim in the dispute between Kraft von Hohenlohe and Boppo von Adelsheim."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Boppe von Adelsheim"
     },
     {
       "person": "Götz von Berlichingen"
-    },
-    {
-      "person": "Hans von Rosenberg"
     },
     {
       "person": "Kraft von Hohenlohe"

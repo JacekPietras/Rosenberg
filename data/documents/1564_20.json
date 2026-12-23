@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1564",
   "label": [
     "to review",
@@ -19,10 +18,15 @@
       "english": "Various records concerning the co-inheritance in the Schüpfergrund. (29 folios total).\n\nContents: 5. commission record concerning disputes between the Electorate of Mainz and Albrecht von Rosenberg in the Schüpfergrund over the purchase of Dottenheim estates (1564)"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
-    },
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "was involved in disputes with Electoral Mainz over the purchase of Dottenheim estates in the Schüpfergrund."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "dottenheim"
     },

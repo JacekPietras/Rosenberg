@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1550",
   "label": "Uissigheim",
   "entries": [
@@ -13,22 +12,23 @@
   "facts": [
     {
       "person": "Michael von Rosenberg",
-      "type": "generic",
-      "content": "granted fields belonging to Burg Winzingen in hereditary tenure to residents of Neustadt an der Weinstraße, Haardt and Gimmeldingen for conversion to vineyards in return for annual rent."
+      "type": "estate",
+      "placeIds": [
+        "burg-winzingen"
+      ],
+      "estateType": "sold",
+      "propertyType": "land",
+      "tenure": "other",
+      "description": "Granted 13 acres of castle fields to residents of Neustadt, Haardt, and Gimmeldingen on hereditary tenure for annual payments of one old hen and one ohm of grape pomace wine per acre."
     }
   ],
+  "need_fact_review": false,
   "mention": [
-    {
-      "place": "burg-winzingen"
-    },
     {
       "place": "gimmeldingen"
     },
     {
       "place": "haardt"
-    },
-    {
-      "place": "neustadt-an-der-weinstrasse"
     }
   ]
 }

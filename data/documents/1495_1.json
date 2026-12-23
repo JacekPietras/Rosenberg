@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1495",
   "label": "Uissigheim",
   "entries": [
@@ -38,10 +37,18 @@
         "Amtmann zu Uffenheim",
         "Ritter"
       ],
-      "type": "generic",
-      "content": "received Schloss, village, court and Vogtei of Waldmannshofen and the wood in der Schön as Mannlehen from Margrave Friedrich of Brandenburg after the death of his son Kunz."
+      "type": "estate",
+      "estateType": "acquired",
+      "propertyType": "estate",
+      "tenure": "fief",
+      "description": "After the death of his son Kunz, received as a man fief from Margrave Friedrich of Brandenburg Waldmannshofen Castle, village, court, and Vogtei with appurtenances, and the wood in der Schön.",
+      "placeIds": [
+        "waldmannshofen",
+        "waldmannshofen-castle"
+      ]
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Friedrich",

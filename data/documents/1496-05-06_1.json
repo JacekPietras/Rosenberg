@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1496-05-06",
   "label": "Uissigheim",
   "entries": [
@@ -38,8 +37,34 @@
       "personTitle": [
         "Ritter"
       ],
-      "type": "generic",
-      "content": "sold his share in Widdern, including interests in the castle and town, to Elector Philipp of the Palatinate."
+      "type": "estate",
+      "placeIds": [
+        "widdern"
+      ],
+      "estateType": "sold",
+      "propertyType": "castle",
+      "tenure": "allodial",
+      "description": "Sold his share of Schloss Widdern and its appurtenances to Elector Philipp of the Palatinate."
+    },
+    {
+      "person": "Georg von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "widdern"
+      ],
+      "estateType": "sold",
+      "propertyType": "settlement",
+      "tenure": "allodial",
+      "description": "Sold his share of the town of Widdern, including its associated rights and appurtenances, to Elector Philipp of the Palatinate."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "widdern"
     }
   ]
 }

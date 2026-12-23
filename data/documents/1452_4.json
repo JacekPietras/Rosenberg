@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1452",
   "label": "Uissigheim",
   "research": "The Hohenlohe archive abstract identifies only Jörg von Rosenberg and an indemnity, with no counterparty, estate or office. A Jörg joined the Boxberg transaction in 1452-10-02_1.json, but a common name and Hohenlohe provenance do not establish that they are the same person; other Rosenberg families remain possible. The linked charter images may disclose further identifying details.",
@@ -30,9 +29,12 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Georg von Rosenberg"
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "was the subject of an indemnification document bearing an attached seal."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

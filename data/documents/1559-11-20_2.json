@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1559-11-20",
   "label": "Uissigheim",
   "entries": [
@@ -21,19 +20,10 @@
     {
       "person": "Philipp Jakob von Rosenberg",
       "type": "generic",
-      "content": "entered an agreement with the other Rosenbergs and parties concerning sheep grazing at Hohenstadt."
-    },
-    {
-      "person": "Konrad von Rosenberg",
-      "type": "generic",
-      "content": "entered an agreement with the other Rosenbergs and parties concerning sheep grazing at Hohenstadt."
-    },
-    {
-      "person": "Hans Oheim von Rosenberg",
-      "type": "generic",
-      "content": "entered an agreement with the other Rosenbergs and parties concerning sheep grazing at Hohenstadt."
+      "content": "agreed with Konrad and Hans Oheim von Rosenberg and others on sheep-grazing boundaries at Hohenstadt and neighboring holdings."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "berlichingen"
@@ -64,6 +54,9 @@
     },
     {
       "person": "Jakob von Rosenberg"
+    },
+    {
+      "person": "Konrad von Rosenberg"
     },
     {
       "place": "lauda"

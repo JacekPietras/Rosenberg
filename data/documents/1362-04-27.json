@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1362-04-27",
   "place": "Neumarkt",
   "label": "Uissigheim",
@@ -11,12 +10,20 @@
       "english": "He gives Konrad von Rosenberg, his vitztum zu Amberg, authority to obtain a “narung” “umb alles zu Walt und zu der landgrafschaft gen Wo(a)ld.” Karlsruhe copybook 463, fol. 61 (crossed out)."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "vitztum_zu_Heidelberg",
+      "person": "Konrad von Rosenberg",
       "personTitle": [
         "Vizedom zu Amberg"
-      ]
+      ],
+      "type": "generic",
+      "content": "authorized his vicedom at Amberg to obtain a livelihood from the woods and landgraviate toward Wald."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "amberg"
     }
   ]
 }

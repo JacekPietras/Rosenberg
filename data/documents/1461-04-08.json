@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1461-04-08",
   "label": "Uissigheim",
   "entries": [
@@ -17,6 +16,7 @@
       "content": "received as a male fief an undivided share of Nuwenfels Castle from Diether, elected Archbishop of Mainz."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "burg-neufels"

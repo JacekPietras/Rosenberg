@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1509",
   "label": "Uissigheim",
   "entries": [
@@ -10,9 +9,13 @@
       "english": "2089/1 dated: 16.03.1509 Service letter of the office: Cavalryman Name: Peter Rutscher von Burckebernheym Term: Indefinite Salary: Monthly \"Sehsthalb pfunt heller\" 2089/2 - Transfix dated: 16.04.1518\n\nSealers: 2089/1: Seal of Knight Martin von Heusenstamm, captain (wax, round, on parchment tag); 2089/2: Seal of Siegfried von Rosenberg (wax, round, on parchment tag)"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Siegfried von Rosenberg"
+      "person": "Siegfried von Rosenberg",
+      "type": "generic",
+      "content": "sealed the transfix attached to Peter Rutscher von Burckebernheym’s service letter",
+      "date": "1518-04-16"
     }
-  ]
+  ],
+  "need_fact_review": false
 }

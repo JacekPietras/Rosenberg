@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1536-04-20",
   "label": [
     "to review",
@@ -16,12 +15,28 @@
       "english": "Confirmation and approval of the agreement between the children of the late Hans Georg von Aschhausen and Hans von Ehrenberg on behalf of his wife Barbara von Rosenberg.\n\nArchbishop Albrecht confirms that Hans von Berlichingen and Lorenz von Rosenberg, as guardians of Hans Georg von Aschhausen’s surviving children, informed him that an agreement concerning Barbara von Rosenberg’s widow’s provision had once been negotiated and concluded between Hans Georg and his wife Barbara, who is now the wife of Hans von Ehrenberg.\n\nThe persons named include Ritter Bernhard von Berlichingen zu Schretzburg, Ritter Georg Trucheß von Baldersheim, Amtmann zu Röttingen, Ritter Zaisolph von Rosenberg zu Halberstetten, Amtmann zu Jagsberg, Ritter Konrad von Rosenberg, and Hans Georg von Aschhausen’s sons, Hans Götz and Wolff Dietherich von Aschhausen.\n\nGiven on Thursday after Easter Day, 1536."
     }
   ],
+  "facts": [
+    {
+      "person": "Lorenz von Rosenberg",
+      "type": "generic",
+      "content": "served as a guardian of the children of the late Hans Georg von Aschhausen and represented them in an agreement concerning their mother Barbara von Rosenberg’s widow’s provision."
+    },
+    {
+      "person": "Hans Georg von Aschhausen",
+      "personDeceased": true,
+      "type": "spouse",
+      "of": "Barbara von Rosenberg"
+    },
+    {
+      "person": "Hans von Ehrenberg",
+      "type": "spouse",
+      "of": "Barbara von Rosenberg"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "baldersheim"
-    },
-    {
-      "person": "Barbara von Rosenberg"
     },
     {
       "person": "Bernhard von Berlichingen",
@@ -40,9 +55,6 @@
       "personTitle": [
         "Ritter"
       ]
-    },
-    {
-      "person": "Lorenz von Rosenberg"
     },
     {
       "place": "roettingen"

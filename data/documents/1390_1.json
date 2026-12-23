@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1390",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,7 @@
       "english": "Arbitration award regarding the tithe at Sindolsheim and von Rosenberg"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

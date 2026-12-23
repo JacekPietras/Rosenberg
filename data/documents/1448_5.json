@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1448",
   "label": "Uissigheim",
   "entries": [
@@ -13,10 +12,22 @@
   "facts": [
     {
       "person": "Konrad von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "sindolsheim"
+      ],
+      "estateType": "acquired",
+      "propertyType": "tithe",
+      "tenure": "other",
+      "description": "Bought a quarter of the great tithe and half of the small tithe there from Heinrich von Seckendorf."
+    },
+    {
+      "person": "Konrad von Rosenberg",
       "type": "generic",
-      "content": "bought Heinz von Seckendorff’s quarter share of the great tithe, half of the small tithe at Sindolsheim, and half of a quarter share of the tithe at Mattelnheim."
+      "content": "bought half of a quarter share of the tithe at Mattelnheim from Heinrich von Seckendorf"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Heinrich von Seckendorf"

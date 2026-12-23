@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1537",
   "label": "Uissigheim",
   "entries": [
@@ -13,9 +12,12 @@
       "english": "What the ambassadors and delegated councillors of the eleven-year alliance negotiated with the king at Vienna and Krems concerning Hans Thomas von Rosenberg."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Hans Thomas von Rosenberg"
+      "person": "Hans Thomas von Rosenberg",
+      "type": "generic",
+      "content": "was the subject of negotiations by ambassadors and councillors of the eleven-year league at Vienna and Krems."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

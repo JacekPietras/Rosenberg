@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1414-09-03",
   "label": "Uissigheim",
   "entries": [
@@ -24,16 +23,21 @@
       ]
     }
   ],
-  "mention": [
-    {
-      "place": "nuremberg"
-    },
+  "facts": [
     {
       "person": "schultheiss_zu_nurnberg",
       "personTitle": [
         "Ritter",
         "Schultheiß zu Nürnberg"
-      ]
+      ],
+      "type": "generic",
+      "content": "certified with the Nürnberg Schöffen the sale by Kunz Imhof and his wife Anne of property at a market stall near St. Sebald’s churchyard to Konrad Eysteter."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "nuremberg"
     }
   ]
 }

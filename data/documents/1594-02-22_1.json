@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1594-02-22",
   "label": "Uissigheim",
   "entries": [
@@ -21,10 +20,17 @@
   "facts": [
     {
       "person": "Konrad von Rosenberg",
-      "type": "generic",
-      "content": "bought Christoph Rüdt’s third share of the great and small tithes at Buch am Ahorn."
+      "type": "estate",
+      "placeIds": [
+        "buch"
+      ],
+      "estateType": "acquired",
+      "propertyType": "tithe",
+      "tenure": "unknown",
+      "description": "Bought Christoph Rüdt’s one-third share of the great and small tithes at Buch am Ahorn."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boedigheim-kreuzkirche"

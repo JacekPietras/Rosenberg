@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1531-01-21",
   "label": "Uissigheim",
   "entries": [
@@ -14,9 +13,10 @@
     {
       "person": "Hans von Rosenberg",
       "type": "generic",
-      "content": "sealed the act in which Philipp Kempach and his family entered the serfdom of Deutschordens-Hochmeister Walter von Cronberg."
+      "content": "sealed the act in which Philipp Kempach and his family entered the serfdom of Teutonic Order Grand Master Walter von Cronberg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "neuhaus"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1622",
   "label": "Uissigheim",
   "research": "The receipts identify Georg Sigmund von Rosenberg zu Haltenbergstetten as recipient. Neumaier specifically identifies him at that seat as a member of the Uissigheim Rosenberg family (https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/24829/file/BLB_Neumaier_Odenwald_Reichsritterschaft.PDF#page=34); the full name and seat provide direct identifying evidence.",
@@ -11,12 +10,15 @@
       "english": "Receipts for interest payments on a capital sum of 2,000 florins and a capital sum of 700 florins to Georg Siegmund von Rosenberg zu Haltenbergstetten.\n\nDate range: 1622\n\nExtent: 2 documents."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Georg Siegmund von Rosenberg",
       "personTitle": [
         "zu Haltenbergstetten"
-      ]
+      ],
+      "type": "generic",
+      "content": "received interest payments on loans of 2,000 and 700 florins."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

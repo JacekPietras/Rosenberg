@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1530-06-23",
   "label": "Uissigheim",
   "entries": [
@@ -16,5 +15,6 @@
       "type": "generic",
       "content": "was commissioned by Balthasar von Hanau to receive the Bamberg collegiate fiefs on his behalf."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

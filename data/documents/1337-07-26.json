@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1337-07-26",
   "label": "Uissigheim",
   "research": "The archival abstract names Heinrich von Uissigheim called von Rinnec, his wife Alheit, and guarantor Erkinger. 1332-11-24.json records Heinrich and Erkinger among Uissigheim men alongside Wiprecht and Arnold von Rosenberg; 1328-03-26.json records Erkinger sealing a Rosenberg sale. These associations do not establish that the 1337 parties are the same individuals or kin of the Rosenbergs. Uissigheim alone is insufficient for a proposal.",
@@ -34,12 +33,7 @@
         "genannt von Rieneck"
       ],
       "type": "generic",
-      "content": "borrowed 15 pounds of Heller from the rent collector and church of Uissigheim, repayable on Petri Cathedra 1339, with interest of 30 shillings due on Martinmas."
-    },
-    {
-      "person": "Adelheid",
-      "type": "generic",
-      "content": "borrowed 15 pounds of Heller from the rent collector and church of Uissigheim, repayable on Petri Cathedra 1339, with interest of 30 shillings due on Martinmas."
+      "content": "with his wife Alheit, borrowed 15 pounds Heller from the rent collector and church at Uissigheim, repayable at Petri Cathedra 1339, with 30 shillings interest due at Martinmas."
     },
     {
       "person": "Heinrich von Uissigheim",
@@ -47,32 +41,15 @@
         "genannt von Rieneck"
       ],
       "type": "generic",
-      "content": "pledged two Morgen of meadow to the early Mass at Uissigheim as security for a loan of 15 pounds of Heller."
-    },
-    {
-      "person": "Adelheid",
-      "type": "generic",
-      "content": "pledged two Morgen of meadow to the early Mass at Uissigheim as security for a loan of 15 pounds of Heller."
-    },
-    {
-      "person": "Heinrich von Uissigheim",
-      "personTitle": [
-        "genannt von Rieneck"
-      ],
-      "type": "generic",
-      "content": "sealed the bond for the loan of 15 pounds of Heller as its issuer."
+      "content": "pledged two Morgen of meadow to the early Mass at Uissigheim as security for the loan."
     },
     {
       "person": "Erkinger von Uissigheim",
       "type": "generic",
-      "content": "stood surety for the loan of 15 pounds of Heller taken by Heinrich von Uissigheim, genannt von Rieneck, and his wife Adelheid from the rent collector and church of Uissigheim."
-    },
-    {
-      "person": "Erkinger von Uissigheim",
-      "type": "generic",
-      "content": "sealed the bond for the loan of 15 pounds of Heller as guarantor."
+      "content": "stood surety and sealed the bond for Heinrich and Alheit’s loan from the rent collector and church at Uissigheim."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Heinrich of Uissigheim"

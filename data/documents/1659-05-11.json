@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1659-05-11",
   "label": "Uissigheim",
   "entries": [
@@ -13,6 +12,14 @@
       "english": "Philipp Ludwig and Christoph Siegmund von Seckendorf zu Sugenheim (Bobenstein?), Unter- and Oberzenn, cousins, and Johann Philipp von Hohenstein (Vo?) auf Adelmannsfelden and Itzmeinningen, heirs of the late Albrecht Christoph von Rosenberg, lord of Haldenbergstetten, Waldmannshofen, Schüpf, and Gnödsheim, sell to Wilhelm Ernst von Bobenhausen, called Mernolft, their son, cousin, or godfather, their shares (amounting to four ninths) in the Obbach manor together with the Rupperzenn farm, all as held during his lifetime by Hans Christoph von Seckendorf zu Unter- and Oberzenn, their late cousin. The sellers had to pay a “considerable sum” towards surety and other debts he left behind, for which they received the shares in the said Obbach estate as “modest compensation.” Excluded from the sale is whatever the Hutten family of Vorderfrankenberg believe they have a claim to, which was “brought” before the Imperial Chamber Court at Speyer but has not been actively pursued for more than 30 years. A pending legal matter of the von Lichtenstein and von Stein zum Altenstein families also remains unaffected. — Purchase price for the four shares: 1,800 imperial thalers."
     }
   ],
+  "facts": [
+    {
+      "subject": "the heirs of Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "sold their four ninths of the Obbach knightly estate and Rupperzenn farm for 1,800 Reichstaler."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht Christoph von Rosenberg"

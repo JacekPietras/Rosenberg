@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1617",
   "label": [
     "to review",
@@ -16,6 +15,14 @@
       "english": "Dispute between Electoral Mainz, the Teutonic Order’s grand master, the lords von Rosenberg, and the lords von Adelsheim concerning the cent jurisdiction at Edelfingen.\n\nDate range: 1617–1630"
     }
   ],
+  "facts": [
+    {
+      "subject": "the Lords von Rosenberg",
+      "type": "generic",
+      "content": "were in dispute with Electoral Mainz, the Teutonic Order and the Lords von Adelsheim over cent jurisdiction at Edelfingen."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "adelsheim"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1532-04-22",
   "label": "Uissigheim",
   "entries": [
@@ -36,16 +35,17 @@
   "facts": [
     {
       "person": "Hans von Rosenberg",
-      "type": "generic",
-      "content": "sealed the approval of the sale of Rengershausen by Albrecht von Seldeneck."
-    },
-    {
-      "person": "Hans von Rosenberg",
       "type": "kin",
       "of": "Albrecht von Seldeneck",
       "term": "Schwager"
+    },
+    {
+      "person": "Hans von Rosenberg",
+      "type": "generic",
+      "content": "sealed Albrecht von Seldeneck’s approval of the sale of Rengershausen by his father Philipp."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Philipp von Seldeneck"

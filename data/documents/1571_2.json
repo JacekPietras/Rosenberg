@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1571",
   "label": "Uissigheim",
   "entries": [
@@ -14,7 +13,8 @@
     {
       "person": "Albrecht von Rosenberg",
       "type": "generic",
-      "content": "was the subject of a case at the imperial court."
+      "content": "was the subject of proceedings at the imperial court."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

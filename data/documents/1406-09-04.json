@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1406-09-04",
   "label": "Uissigheim",
   "entries": [
@@ -91,6 +90,7 @@
       "content": "sealed the charter."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "eiersheim"

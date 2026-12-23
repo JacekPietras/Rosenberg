@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1466",
   "label": [
     "to review",
@@ -24,9 +23,12 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Friedrich von Rosenberg"
+      "person": "Friedrich von Rosenberg",
+      "type": "generic",
+      "content": "received a letter addressed to him"
     }
-  ]
+  ],
+  "need_fact_review": false
 }

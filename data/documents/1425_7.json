@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1425",
   "label": "Uissigheim",
   "entries": [
@@ -10,9 +9,12 @@
       "english": "Arbitration award by the regional arbitrators in the dispute between Grünau Charterhouse and Eberhard von Uissigheim over rights to the watercourse by the mill at Maisenbach (Massenbach).\n\nDate: (1425).\n\nExtent: 4 leaves."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Eberhard von Uissigheim"
+      "person": "Eberhard von Uissigheim",
+      "type": "generic",
+      "content": "was involved in the arbitrators’ decision concerning watercourse rights at his Massenbach mill in the dispute with Grünau Charterhouse."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

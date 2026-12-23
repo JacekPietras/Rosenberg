@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1330-02-01",
   "label": "Uissigheim",
   "entries": [
@@ -44,6 +43,7 @@
       "content": "served as a guarantor for the agreement between Rudolf, Graf von Wertheim, and his brother Rudolf, canon of Würzburg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "dertingen"

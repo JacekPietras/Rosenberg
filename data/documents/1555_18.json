@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1555-1564",
   "label": "Uissigheim",
   "entries": [
@@ -13,13 +12,18 @@
       "english": "The three so-called Bund books contain copies and drafts (L. Fries) and originals of correspondence, instructions, negotiations, minutes and resolutions (some printed) concerning the admission of the Bishopric of Würzburg to the Swabian League and its participation in the League’s negotiations.\n\nContents/inserted records: 1555–1564: the claim of Albrecht von Rosenberg, Ritter, or of the Franconian Imperial Knighthood, against the estates of the former eleven-year alliance concerning the seizure and withholding of Boxberg Castle."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Albrecht von Rosenberg",
       "personTitle": [
         "Ritter"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "claimed compensation from the former Swabian League estates for the occupation and withholding of Boxberg Castle."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "boxberg-town"
     },

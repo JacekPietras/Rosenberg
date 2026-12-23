@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1481-03-09",
   "label": "Uissigheim",
   "entries": [
@@ -14,9 +13,10 @@
     {
       "person": "Georg von Rosenberg",
       "type": "generic",
-      "content": "was appointed Diener for life by Elector Philipp of the Palatinate."
+      "content": "was appointed a lifelong servant of Elector Philipp of the Palatinate; he was to serve on request with five mounted horses and attendants, or eight in open war, except against the Teutonic Master, and receive 200 gulden annually"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"

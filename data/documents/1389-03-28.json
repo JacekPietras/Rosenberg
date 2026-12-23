@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1389-03-28",
   "label": "Uissigheim",
   "entries": [
@@ -27,6 +26,7 @@
       "content": "could require the guarantors to undertake Einlager at Wertheim or Bischofsheim if payment was delayed."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Andreas von Riedern"

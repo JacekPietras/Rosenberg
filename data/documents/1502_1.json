@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1502",
   "label": "Uissigheim",
   "entries": [
@@ -17,6 +16,7 @@
       "content": "was in conflict with the Graf von Wertheim."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "wertheim"

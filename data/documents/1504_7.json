@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1504",
   "label": "Uissigheim",
   "entries": [
@@ -13,9 +12,12 @@
       "english": "‘Copy of Georg von Rosenberg's declaration under the ban.’ Archival note: The archival item is not present."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Georg von Rosenberg"
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "Was the subject of an imperial ban declaration, according to the archival cover title; the underlying record is unavailable."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

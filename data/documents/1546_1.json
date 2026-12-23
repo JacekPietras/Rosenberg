@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1546",
   "label": "Uissigheim",
   "entries": [
@@ -31,8 +30,26 @@
       ],
       "ofDeceased": true,
       "term": "Vetter"
+    },
+    {
+      "person": "Lorenz von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "waldmannshofen",
+        "waldmannshofen-castle"
+      ],
+      "estateType": "acquired",
+      "propertyType": "estate",
+      "tenure": "fief",
+      "description": "The castle, village, court, and Vogtei of Waldmannshofen with appurtenances, inherited from his deceased cousin Konrad von Rosenberg."
+    },
+    {
+      "person": "Lorenz von Rosenberg",
+      "type": "generic",
+      "content": "also received woodland at Schön and a meadow of about six Tagwerk at Swol as fiefs."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Georg Friedrich",

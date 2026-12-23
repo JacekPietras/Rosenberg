@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1587",
   "label": "Uissigheim",
   "entries": [
@@ -24,23 +23,16 @@
     },
     {
       "person": "Zaisolph von Rosenberg",
+      "type": "death",
+      "diedBefore": "1588"
+    },
+    {
+      "person": "Zaisolph von Rosenberg",
       "personDeceased": true,
       "type": "parent",
       "of": "Konrad von Rosenberg"
     },
     {
-      "person": "Zaisolph von Rosenberg",
-      "personDeceased": true,
-      "type": "parent",
-      "of": "Albrecht Christoph von Rosenberg"
-    },
-    {
-      "person": "Zaisolph von Rosenberg",
-      "personDeceased": true,
-      "type": "parent",
-      "of": "Georg Siegmund von Rosenberg"
-    },
-    {
       "person": "Konrad von Rosenberg",
       "type": "sibling",
       "of": "Albrecht Christoph von Rosenberg"
@@ -51,11 +43,18 @@
       "of": "Georg Siegmund von Rosenberg"
     },
     {
-      "subject": "the sons of Zaisolph von Rosenberg",
-      "type": "generic",
-      "content": "received the inherited quarter of Aub as a Mannlehen after the death of Hans Christoph von Rosenberg."
+      "subject": "the brothers von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "aub"
+      ],
+      "estateType": "acquired",
+      "propertyType": "settlement",
+      "tenure": "fief",
+      "description": "Konrad von Rosenberg received one quarter of Aub as a fief on behalf of himself and his brothers Albrecht Christoph and Georg Siegmund."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aub"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1486",
   "label": "Uissigheim",
   "entries": [
@@ -12,11 +11,12 @@
   ],
   "facts": [
     {
-      "subject": "some members of the von Rosenberg family",
+      "subject": "the von Rosenberg family",
       "type": "generic",
       "content": "declared and carried out a feud against the Bishopric of Würzburg in 1486–1487, causing damage to the Teutonic Order and its dependants."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

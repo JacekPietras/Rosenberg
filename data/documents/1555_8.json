@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1555",
   "label": "Uissigheim",
   "entries": [
@@ -10,16 +9,27 @@
       "english": "Wednesday before Michaelmas; letter from Albrecht von Biberehren zu Reinsbronn to Albrecht von Hohenlohe stating that he sold the wine tithe at Obernschüpf, inherited from his father Philipp, to Albrecht von Rosenberg, Ritter zu Boxberg, and thereby renounced the Hohenlohe fief; applied seal. Date range: 1555. Extent: 1 charter, paper."
     }
   ],
-  "mention": [
-    {
-      "person": "Albrecht von Hohenlohe"
-    },
+  "facts": [
     {
       "person": "Albrecht von Rosenberg",
       "personTitle": [
         "Ritter",
         "zu Boxberg"
-      ]
+      ],
+      "type": "estate",
+      "placeIds": [
+        "oberschuepf"
+      ],
+      "estateType": "acquired",
+      "propertyType": "tithe",
+      "tenure": "fief",
+      "description": "He bought the wine tithe at Oberschüpf from Albrecht von Biberehren, who thereby renounced the Hohenlohe fief."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "person": "Albrecht von Hohenlohe"
     },
     {
       "place": "hohenlohe"

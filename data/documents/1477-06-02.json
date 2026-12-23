@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1477-06-02",
   "label": "Uissigheim",
   "entries": [
@@ -46,7 +45,7 @@
     {
       "person": "Konrad von Rosenberg",
       "type": "generic",
-      "content": "renounced inheritance claims from the von Riedern family together with his wife Elichin von Riedern after they received her marriage portion and dowry from her father Philipp der Ältere von Riedern."
+      "content": "renounced inheritance claims from the von Riedern family together with his wife Elichin after they received her marriage portion and dowry from her father Philipp der Ältere von Riedern"
     },
     {
       "person": "Konrad von Rosenberg",
@@ -64,14 +63,15 @@
     {
       "person": "Elichin von Riedern",
       "type": "generic",
-      "content": "sealed the renunciation as one of the issuers."
+      "content": "joined her husband in renouncing inheritance claims from the von Riedern family after receiving her marriage portion and dowry"
     },
     {
       "person": "Friedrich von Rosenberg",
       "type": "generic",
-      "content": "sealed the renunciation."
+      "content": "sealed the renunciation"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Philipp von Riedern",

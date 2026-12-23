@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1418-05-09",
   "label": "Uissigheim",
   "entries": [
@@ -17,6 +16,7 @@
       "diedOn": "1418-05-09"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Margaretha von Rosenberg"

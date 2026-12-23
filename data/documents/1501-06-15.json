@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1501-06-15",
   "label": [
     "to review",
@@ -24,18 +23,20 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Agnes von Rosenberg"
-    },
+      "person": "Agnes von Rosenberg",
+      "type": "parent",
+      "of": "Margaretha von Berlichingen"
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Götz von Berlichingen"
     },
     {
       "person": "Helena von Hirschhorn"
-    },
-    {
-      "person": "Margaretha von Berlichingen"
     }
   ]
 }

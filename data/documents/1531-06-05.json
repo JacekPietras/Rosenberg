@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1531-06-05",
   "label": "Uissigheim",
   "entries": [
@@ -17,7 +16,8 @@
         "Amtmann zu Hanau"
       ],
       "type": "generic",
-      "content": "received the homage of the citizens of Ortenberg on behalf of the guardians of the children of the late Graf Philipp von Hanau-Münzenberg."
+      "content": "received the homage of the citizens of Ortenberg on behalf of the guardians of the children of the late Count Philipp von Hanau-Münzenberg."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1614",
   "label": "Uissigheim",
   "entries": [
@@ -10,10 +9,15 @@
       "english": "Intercession by Albrecht Christoph von Rosenberg with Count Georg Friedrich von Hohenlohe-Weikersheim concerning the departure tax imposed on Christoph Werner, who had moved from Weikersheim to Aub.\n\nDates: 1614\n\nExtent: 4 documents."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
-    },
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "interceded with Graf Georg Friedrich of Hohenlohe-Weikersheim for Christoph Werner, who had moved from Weikersheim to Aub and faced a departure tax."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "aub"
     },

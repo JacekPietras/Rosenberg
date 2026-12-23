@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1441-01-22",
   "place": "Bamberg",
   "label": [
@@ -17,6 +16,17 @@
       "english": "Archbishop Dietrich mediates the dispute between Ritter Konrad von Rosenberg and the servants of the Würzburg canons.\n\nArchbishop Dietrich mediated between Ritter Konrad von Rosenberg and his servants on one side, and the servants of the Würzburg canons on the other.\n\nThe men of Würzburg had overpowered and captured the Rosenbergs. At a meeting with the bishop of Würzburg, the archbishop had asked the canons to release the prisoners and guarantee safe conduct for the parties to the dispute who wished to travel to attend negotiations. The canons said they regretted the matter and had not known that the Rosenberger and his men were imprisoned by them. They would make inquiries and then reply to the archbishop.\n\nThe following day, the canons came to him and agreed to release Ritter Konrad and his men. The archbishop authorizes Ritter Eberhard von Riedern and his steward Hans von Erlenbach to release Konrad and his servants from prison and declare them free, on condition that all those involved in the field fight be questioned together. Afterwards, Ritter Konrad and his servants are to swear an Urfehde to the canons.\n\nArchbishop Dietrich announces his seal.\n\n— Given at Bamberg on St Vincent’s Day, 1441."
     }
   ],
+  "facts": [
+    {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "generic",
+      "content": "Was caught with his servants in conflict with servants of the Würzburg cathedral canons; Archbishop Dietrich attempted to mediate and secure the release of the Rosenberg captives."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Eberhard von Riedern",
@@ -26,12 +36,6 @@
     },
     {
       "person": "Hans von Erlenbach"
-    },
-    {
-      "person": "Konrad von Rosenberg",
-      "personTitle": [
-        "Ritter"
-      ]
     },
     {
       "place": "rosenberg-town"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1526-05-09",
   "label": "Uissigheim",
   "entries": [
@@ -26,8 +25,20 @@
       "person": "Georg von Rosenberg",
       "type": "generic",
       "content": "pledged his share of the bede at Schweigern to Kurfürst Ludwig V of the Palatinate as security for a debt."
+    },
+    {
+      "person": "Georg von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "schweigern"
+      ],
+      "estateType": "sold",
+      "propertyType": "right",
+      "tenure": "unknown",
+      "description": "Pledged his share of the bede at Schweigern to Kurfürst Ludwig V of the Palatinate as security for a debt of 70 florins."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "schweigern"

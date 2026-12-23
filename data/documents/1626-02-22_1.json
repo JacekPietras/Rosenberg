@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1626-02-22",
   "label": "Uissigheim",
   "entries": [
@@ -35,11 +34,12 @@
   ],
   "facts": [
     {
-      "person": "Margaretha von Dienheim",
+      "subject": "the von Rosenberg brothers",
       "type": "generic",
-      "content": "waived all claims to Unterschüpf Castle, which had been sold to the von Rosenberg brothers in 1610, jointly with Hans Philipp, Georg Friedrich Eberhard, and Kunigunde Elisabeth von Dienheim, also on behalf of their brother Albrecht."
+      "content": "had acquired Unterschüpf Castle in 1610; Margaretha and her siblings waived all claims to it on 22 February 1626."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Georg Friedrich Eberhard von Dienheim"
@@ -49,6 +49,9 @@
     },
     {
       "person": "Kunigunde Elisabeth von Dienheim"
+    },
+    {
+      "person": "Margaretha von Dienheim"
     },
     {
       "place": "rosenberg-town"

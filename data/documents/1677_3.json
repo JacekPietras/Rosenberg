@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1677",
   "label": [
     "to review",
@@ -19,6 +18,14 @@
       "english": "Various reports from and to Jörg Deuerlein, Vogt of the Laudenbach bailiwick, mostly concerning estates and vineyards administered under guardianship and intended to benefit the children of Zaisolph von Rosenberg. Also includes the homage oath register for the Laudenbach bailiwick, 1674."
     }
   ],
+  "facts": [
+    {
+      "subject": "the children of Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "were to benefit from estates and vineyards administered under guardianship."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Zaisolph von Rosenberg"

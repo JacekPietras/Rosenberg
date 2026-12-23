@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1398-04-11",
   "label": "Uissigheim",
   "entries": [
@@ -42,33 +41,20 @@
   ],
   "facts": [
     {
-      "person": "Engelhard von Rosenberg",
-      "personTitle": [
-        "Edelknecht",
-        "der Ältere"
-      ],
+      "subject": "Engelhard von Rosenberg and Kunz von Rosenberg",
       "type": "generic",
-      "content": "held royal subjects pledged to him by the Empire."
-    },
-    {
-      "person": "Engelhard von Rosenberg",
-      "personTitle": [
-        "Edelknecht",
-        "der Ältere"
-      ],
-      "type": "generic",
-      "content": "transferred the royal subjects pledged to him by the Empire to Count Palatine Ruprecht."
-    },
-    {
-      "person": "Ruprecht",
-      "personTitle": [
-        "Pfalzgraf"
-      ],
-      "type": "generic",
-      "content": "redeemed the royal subjects from Engelhard von Rosenberg der Ältere for the sum for which the Empire had pledged them."
+      "content": "Held royal subjects at Senfeld, Royken, or elsewhere as pledges from the king; Count Palatine Ruprecht redeemed them for the same sum, and Engelhard transferred the pledge documents to him."
     }
   ],
+  "need_fact_review": false,
   "mention": [
+    {
+      "person": "Engelhard von Rosenberg",
+      "personTitle": [
+        "Edelknecht",
+        "der Ältere"
+      ]
+    },
     {
       "person": "König Wenceslaus",
       "personTitle": [

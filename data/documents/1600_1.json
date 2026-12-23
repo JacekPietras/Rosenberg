@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1600",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,7 @@
       "english": "Folios 67–150: Legal proceedings, first before the court at Bütthard and on appeal before the Würzburg regional court, between Hans Hofmann zu Grünsfeld on one side and Nikolaus Henkel, Vogt zu Gnötzheim of the von Rosenberg, and his associates, acting as guardians of the children of Mangold Rumel zu Aub, on the other, concerning interest from an estate endowed for alms, 1600–1603."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aub"

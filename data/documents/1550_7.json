@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1550",
   "label": "Uissigheim",
   "entries": [
@@ -10,15 +9,20 @@
       "english": "Rosenberg\n\nDate range: 1550–c. 1610\n\nContents include: documents concerning a dispute between Joachim von Niedeck zu Eubigheim and Lorenz von Rosenberg (disputed venue: the territorial court of the Duchy of Franconia, Würzburg (1550))."
     }
   ],
+  "facts": [
+    {
+      "person": "Lorenz von Rosenberg",
+      "type": "generic",
+      "content": "was involved in a dispute with Joachim von Neideck concerning the proper court jurisdiction."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Joachim von Niedeck",
       "personTitle": [
         "zu Eubigheim"
       ]
-    },
-    {
-      "person": "Lorenz von Rosenberg"
     },
     {
       "place": "rosenberg-town"

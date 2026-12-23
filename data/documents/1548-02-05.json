@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1548-02-05",
   "label": "Uissigheim",
   "entries": [
@@ -14,9 +13,10 @@
     {
       "person": "Balthasar von Rosenberg",
       "type": "generic",
-      "content": "received from the convent at Marienkron zu Wedas an annuity charter for 200 Gulden and the tithe at Bechtolsheim in return for 110 Gulden."
+      "content": "paid 110 florins to Marienkron convent and received a 200-florin annuity charter and the tithe at Bechtolsheim."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "alzey"

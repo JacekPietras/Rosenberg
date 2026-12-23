@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1551-1599",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Collection of original documents and copies.\n\nDate range: 1461–1631\n\nContents, including:\n2. Dispute with Electoral Mainz over church affairs in the von Rosenberg locality of Kupprichhausen"
     }
   ],
+  "facts": [
+    {
+      "subject": "Kupprichhausen",
+      "type": "generic",
+      "content": "was the subject of a dispute with Kurmainz concerning church matters at a von Rosenberg village."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "kupprichhausen"

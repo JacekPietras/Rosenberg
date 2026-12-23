@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1534",
   "label": [
     "to review",
@@ -24,6 +23,14 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "sealed an agreement between Albrecht and Hans von Adelsheim and Hans von Berlichingen concerning Schrozberg."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Adelsheim"
@@ -33,9 +40,6 @@
       "personTitle": [
         "Amtmann zu Krautheim"
       ]
-    },
-    {
-      "person": "Georg von Rosenberg"
     },
     {
       "person": "Hans von Adelsheim"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1626",
   "label": [
     "to review",
@@ -16,6 +15,14 @@
       "english": "1. Notice by the Odenwald canton terminating a debt of the counts of Hohenlohe for 16,000 florins; 2. transfer by the Odenwald canton of two principal bonds of the counts of Hohenlohe for 16,000 florins; 2. transfer of two principal bonds of the counts of Hohenlohe for 11,000 florins to von Rosenberg as security for a loan to the Odenwald canton.\n\nDate range: 1626–1629.\n\nExtent: 1 bundle."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "received two Hohenlohe bonds for 11,000 florins from the Odenwald Knight Canton as security for a loan to the canton."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "hohenlohe"

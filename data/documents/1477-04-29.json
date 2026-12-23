@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1477-04-29",
   "label": "Uissigheim",
   "entries": [
@@ -17,9 +16,10 @@
         "Amtmann zu Madenburg"
       ],
       "type": "generic",
-      "content": "received goods in Wadern and the Burgfrieden of Dagstuhl as fief from Pfalzgraf Friedrich as guardian of the children of Friedrich von Fleckenstein."
+      "content": "received a fief from Count Palatine Friedrich in his capacity as guardian of the children of Friedrich von Fleckenstein; the fief comprised goods in Wadern and the Burgfrieden of Dagstuhl."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Friedrich von Fleckenstein"

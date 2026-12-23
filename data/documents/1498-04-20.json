@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1498-04-20",
   "label": "Uissigheim",
   "entries": [
@@ -29,13 +28,18 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Hans von Rosenberg",
       "personTitle": [
         "zu Rosenberg"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "acknowledged the male and castle fief described in the referenced no. 5 to Count Michel zu Wertheim"
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Michael zu Wertheim",
       "personTitle": [

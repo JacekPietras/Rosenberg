@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1437",
   "label": "Uissigheim",
   "entries": [
@@ -24,16 +23,20 @@
       "personTitle": [
         "der Jüngere"
       ],
-      "type": "generic",
-      "content": "sold his quarter share in the great and small tithes at Sindolsheim to Hans Rüdt von Bödigheim zu Eberstadt with the consent of his brother Konrad von Rosenberg, retaining the right of repurchase."
+      "type": "estate",
+      "estateType": "sold",
+      "propertyType": "tithe",
+      "tenure": "unknown",
+      "placeIds": [
+        "sindolsheim"
+      ],
+      "description": "Sold his quarter share of the great and small tithes at Sindolsheim to Hans Rüdt von Bödigheim zu Eberstadt for 400 gulden, with his brother Konrad’s consent and retaining a right of repurchase."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
-      "person": "Hans Rüd von Bödigheim",
-      "personTitle": [
-        "zu Eberstadt"
-      ]
+      "person": "Hans Rüd von Bödigheim"
     },
     {
       "place": "sindolsheim"

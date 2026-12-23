@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1584-03-11",
   "label": "Uissigheim",
   "entries": [
@@ -17,6 +16,7 @@
       "content": "settled a dispute between the fief heirs and the allodial heir of Philipp Jacob von Rosenberg concerning the separation of fiefs from allodial property."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Philipp Jakob von Rosenberg"

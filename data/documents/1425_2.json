@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1425",
   "label": "Uissigheim",
   "entries": [
@@ -36,9 +35,10 @@
     {
       "person": "Eberhard von Rosenberg",
       "type": "generic",
-      "content": "sealed the agreement concerning the property of Margarete von Stetten and her sister Breyd von Stetten."
+      "content": "sealed the agreement between Margarete von Stetten and Breyd von Stetten concerning the property of their sister."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "berlichingen"

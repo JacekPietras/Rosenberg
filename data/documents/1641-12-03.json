@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1641-12-03",
   "label": "Uissigheim",
   "entries": [
@@ -17,6 +16,7 @@
       "content": "agreed to compensate Hans Georg von Hürnheim for the Gnötzheim estate, which had passed to Arnold von Klarstein after Albrecht Christoph von Rosenberg’s death."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht Christoph von Rosenberg"

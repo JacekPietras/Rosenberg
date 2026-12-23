@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1563-04-07",
   "label": "Uissigheim",
   "entries": [
@@ -41,7 +40,7 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "decided with Philipp Jakob von Rosenberg zu Rosenberg and Eberhard von Stetten zu Kocherstetten the dispute between brothers Wilhelm and Christoph Sützel over their mills and debts."
+      "content": "with Philipp Jakob von Rosenberg and Eberhard von Stetten, decided the dispute between brothers Wilhelm and Christoph Sützel over their mills and debts."
     },
     {
       "person": "Albrecht von Rosenberg",
@@ -112,12 +111,10 @@
       "diedBefore": "1563-04-08"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
-      "person": "Eberhard von Stetten",
-      "personTitle": [
-        "zu Kocherstetten"
-      ]
+      "person": "Eberhard von Stetten"
     },
     {
       "place": "kocherstetten-marienkirche"

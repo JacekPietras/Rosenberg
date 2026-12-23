@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1532",
   "label": "Uissigheim",
   "entries": [
@@ -20,6 +19,7 @@
       "content": "was appointed a captain for the preparations for the war against the Turks."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "mainz"

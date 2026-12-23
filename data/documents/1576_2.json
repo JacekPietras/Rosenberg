@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1576",
   "label": "Uissigheim",
   "entries": [
@@ -10,12 +9,15 @@
       "english": "Legal dispute between Zaisolph von Rosenberg zu Haltenbergstetten and the Imperial City of Schwäbisch-Hall regarding the forest at Holz."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Zaisolph von Rosenberg",
       "personTitle": [
         "zu Haltenbergstetten"
-      ]
+      ],
+      "type": "generic",
+      "content": "was involved in a lawsuit with Schwäbisch Hall over the Holz forest."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1360-08-03",
   "label": "Uissigheim",
   "entries": [
@@ -17,7 +16,7 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "served as a mediator between Konrad von Bickenbach and Eberhard Schenk von Erbach."
+      "content": "served as one of the councilmen who settled the dispute between Konrad von Bickenbach and Eberhard Schenk von Erbach."
     },
     {
       "person": "Senant von Rosenberg",
@@ -25,7 +24,7 @@
         "Edelknecht"
       ],
       "type": "generic",
-      "content": "served as a mediator between Konrad von Bickenbach and Eberhard Schenk von Erbach."
+      "content": "served as one of the councilmen who settled the dispute between Konrad von Bickenbach and Eberhard Schenk von Erbach."
     },
     {
       "person": "Engelhard von Rosenberg",
@@ -44,6 +43,7 @@
       "content": "sealed the agreement."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bickenbach"

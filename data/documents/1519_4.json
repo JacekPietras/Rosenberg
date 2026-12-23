@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1519",
   "label": "Uissigheim",
   "entries": [
@@ -57,6 +56,14 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Lorenz von Rosenberg",
+      "type": "generic",
+      "content": "Was among the officials who settled a dispute between Öhringen chapter and Anton Koch of Widdern over the estate of Heinrich Hoffmann, canon of Öhringen; he sealed the charter."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "erbach"
@@ -80,13 +87,13 @@
       ]
     },
     {
-      "person": "Lorenz von Rosenberg"
-    },
-    {
       "place": "osterburken"
     },
     {
       "person": "Stephan von Adelsheim"
+    },
+    {
+      "place": "widdern"
     }
   ]
 }

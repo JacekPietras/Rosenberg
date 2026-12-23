@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1527",
   "label": [
     "to review",
@@ -141,6 +140,14 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "advised Count Georg II of Wertheim, Margrave Georg of Brandenburg-Ansbach, and other Franconian counts and lords in their dispute with the Bishop of Würzburg concerning the Franconian or Würzburg treaty during 1527–1533."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bernhard von Hutten"
@@ -159,9 +166,6 @@
     },
     {
       "person": "Georg von Bibra"
-    },
-    {
-      "person": "Georg von Rosenberg"
     },
     {
       "person": "Georg von Wertheim",

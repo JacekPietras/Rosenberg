@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1635",
   "label": [
     "to review",
@@ -16,6 +15,14 @@
       "english": "Hunting matters of the lords von Rosenberg and the counts von Hatzfeldt.\n\nTerm: 1532, 1551–1569, 1586–1597, 1619–1662.\n\nContents: in the Neubronn district; provisions for hunters; hunting disputes with the Teutoni"
     }
   ],
+  "facts": [
+    {
+      "subject": "the Lords von Rosenberg",
+      "type": "generic",
+      "content": "were involved in hunting matters, including hunter provisions, matters in the Neubronn district, and disputes with the Teutonic Order."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

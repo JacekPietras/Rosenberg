@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1538",
   "label": "Uissigheim",
   "entries": [
@@ -20,9 +19,10 @@
     {
       "person": "Lorenz von Rosenberg",
       "type": "generic",
-      "content": "received half of the fiefs at Baldersheim as Mannlehen from Bishop Konrad of Würzburg."
+      "content": "received half of the fiefs at Baldersheim as a Mannlehen from Bishop Konrad of Würzburg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "baldersheim"

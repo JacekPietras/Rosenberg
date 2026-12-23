@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1377-04-06",
   "label": "Uissigheim",
   "entries": [
@@ -26,9 +25,10 @@
         "Vizedom zu Amberg"
       ],
       "type": "generic",
-      "content": "was appointed a protector of the properties of Seligenporten Abbey."
+      "content": "was appointed among the protectors of Seligenporten Abbey and its properties."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "amberg"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1383-03-01",
   "label": "Uissigheim",
   "entries": [
@@ -28,6 +27,7 @@
       "content": "was surety for Adolf of Mainz’s debt to Kunz von Hardheim."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Adolf of Mainz"

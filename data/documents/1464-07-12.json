@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1464-07-12",
   "label": "Uissigheim",
   "research": "The Wertheim archival abstract reports testimony concerning Friedrich von Rosenberg’s feud with Jürgen Rack at Gnötzheim and Hüttenheim, and names Philipp von Tottenheim as a sealer. In 1442-08-04.json, Frederick granted Gnötzheim Castle as a hereditary imperial fief to Ritter Konrad von Rosenberg and Margarethe von Seinsheim. One year before the feud, 1463-08-14.json explicitly places a Friedrich and his brother Konrad, sons of a deceased Ritter Konrad, among Würzburg fief holders at Ebertsbronn and Neubronn. 1455_3.json separately records a Konrad von Rosenberg's pledged Fronhof at Gnötzheim. Philipp von Dottenheim also appears alongside Ulrich von Rosenberg in the 1461 Lower Franconian league (1461-08-27.json). Together these support Uissigheim. The abstract does not itself give Friedrich's kin or an estate title, and Eytel Voit's role as a sealer does not link the affair to the Sulzbach Voits.",
@@ -11,15 +10,20 @@
       "english": "Testimony by Hans Beyer concerning the feuding actions of Friedrich von Rosenberg with Jurgen Rack at Gnötzheim and Hüttenheim. Eytel Voit zu Rieneck and Philipp von Dottenheim announce their seals.\n\nDate: 1464 July 12 (Thursday after St. Kilian’s Day)"
     }
   ],
+  "facts": [
+    {
+      "person": "Friedrich von Rosenberg",
+      "type": "generic",
+      "content": "was involved in feud actions with Jurgen Rack at Gnötzheim and Hüttenheim, as described in Hans Beyer’s testimony."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Eitel Voit",
       "personTitle": [
         "zu Rieneck"
       ]
-    },
-    {
-      "person": "Friedrich von Rosenberg"
     },
     {
       "place": "gnoetzheim"

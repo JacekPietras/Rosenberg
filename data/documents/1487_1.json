@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1487",
   "label": "Uissigheim",
   "entries": [
@@ -35,15 +34,14 @@
     {
       "person": "Georg von Rosenberg",
       "type": "generic",
-      "content": "sealed the charter concerning the settlement of a dispute over construction at Schrozberg Castle."
-    },
-    {
-      "person": "Götz von Adelsheim",
-      "type": "generic",
-      "content": "settled a dispute with Konrad von Berlichingen and Eberhard von Schrozberg at a meeting in Mergentheim concerning construction at Schrozberg Castle."
+      "content": "sealed the settlement of a dispute between Konrad von Berlichingen and Eberhard von Schrozberg concerning construction at Schrozberg Castle."
     }
   ],
+  "need_fact_review": false,
   "mention": [
+    {
+      "person": "Götz von Adelsheim"
+    },
     {
       "person": "Konrad von Berlichingen"
     }

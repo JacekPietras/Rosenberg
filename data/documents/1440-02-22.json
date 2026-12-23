@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1440-02-22",
   "place": "Aschaffenburg",
   "label": [
@@ -17,6 +16,20 @@
       "english": "Hans von Hartheim receives Walldürn Castle and town as a pledge from Archbishop Dietrich.\n\nHans von Hartheim and his wife Else Erbelin von Obrigheim (Oberkeim) acknowledge that Archbishop Dietrich, their ‘gracious lord,’ has pledged to them and their heirs the see’s castle of Dürn (Waltdurn), the castle and town, with the cellarer’s office and other appurtenances, for 4,000 Rhenish gulden.\n\nThe officials and subjects are instructed to swear allegiance to the pledgees accordingly.\n\nThe archbishop reserves the right of access to Dürn Castle and town, but promises to hold the Hardheims harmless. He also reserves two ponds (Sewe), one lake in the forest and the so-called Akten See. The pledgees may use a third lake near the town.\n\nThe pledgees must protect the pledged property to the best of their ability, leave the people in possession of their customary rights, and not tax them excessively. They may not alienate the pledged property and may take only firewood and building timber from the forests. They must pay out the two castle fiefs held by Kunz von Rosenberg (4 pounds) and Ritter Konrad von Hartheim (3 pounds 8 shillings).\n\nA further provision follows concerning possible new arrivals in the town.\n\nThe pledgees are to administer Dürn Castle and town as an official estate, as Wiprecht Rüdt von Bödigheim did before them.\n\nIf Dürn is lost, the pledgees are not to suffer loss on account of the 4,000 gulden lent. Mainz will do everything possible to recover Dürn. If it does not, the 4,000 gulden will be repaid within a year, either at Wertheim or Hardheim, as the creditors choose. Alternatively, Mainz will give them an equally good pledged property. If Dürn is lost in wars waged by the pledgees, Mainz will assist in its recapture.\n\nRedemption must be announced a quarter of a year before Easter.\n\nFurther provisions follow.\n\nThe issuers announce their seals; Cathedral Dean Peter Echter and the cathedral chapter announce their great chapter seal as a sign of consent.\n\n— Given at Aschaffenburg on Saint Peter’s Day at the Chair [22 February], 1440."
     }
   ],
+  "facts": [
+    {
+      "person": "Kunz von Rosenberg",
+      "type": "estate",
+      "estateType": "kept",
+      "propertyType": "rent",
+      "tenure": "fief",
+      "placeIds": [
+        "wallduern"
+      ],
+      "description": "Held a four-pound Burglehen rent at Dürn, payable by the new pledge holders of the castle and town."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aschaffenburg"
@@ -32,9 +45,6 @@
       "personTitle": [
         "Ritter"
       ]
-    },
-    {
-      "person": "Kunz von Rosenberg"
     },
     {
       "place": "mainz"

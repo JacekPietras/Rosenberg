@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1483",
   "label": "Uissigheim",
   "entries": [
@@ -14,9 +13,10 @@
     {
       "person": "Erasmus von Rosenberg",
       "type": "generic",
-      "content": "sold a half farm at Ödheim with Stefan von Neippeg and Georg Geyling to the St. Klara convent in Heilbronn."
+      "content": "sold half of the Zittlinger farm at Ödheim with Stefan von Neippeg and Jörg Geyling to the St. Klara convent in Heilbronn"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "heilbronn"

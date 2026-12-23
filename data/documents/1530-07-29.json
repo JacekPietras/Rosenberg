@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1530-07-29",
   "label": "Uissigheim",
   "entries": [
@@ -14,7 +13,8 @@
     {
       "person": "Georg von Rosenberg",
       "type": "generic",
-      "content": "was named as the seal bearer on Jost Markel zu Rostorf’s deed, but no seal impression is present."
+      "content": "was named as sealer on Jost Markel zu Rostorf’s deed, though no seal impression is present."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

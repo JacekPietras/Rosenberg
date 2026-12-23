@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1600-1614",
   "label": "Uissigheim",
   "entries": [
@@ -10,10 +9,20 @@
       "english": "Co-guardianship of Albrecht Christoph von Rosenberg over the sons Ludwig, Philipp, and Albert of the late Albrecht von Liebenstein.\n\nDate range: 1600–1630\n\nContains: 11. Folios 475–485, miscellaneous correspondence, mainly concerning the dispute between Rosenberg and Haugwitz, 1600–1614."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "served as co-guardian for the sons of the late Albrecht von Liebenstein."
     },
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "was involved in a dispute with the Haugwitz family, recorded in the volume’s correspondence."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Albrecht von Liebenstein"
     },

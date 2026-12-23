@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1489-04-27",
   "place": "Rosenberg",
   "label": [
@@ -25,6 +24,7 @@
       "diedOn": "1489-04-27"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

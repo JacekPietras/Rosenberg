@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1615",
   "label": [
     "to review",
@@ -16,6 +15,14 @@
       "english": "Settlement between the lords von Rosenberg and the counts of Hohenlohe concerning boundary disputes in the woodland by the Wiedensee near Rinderfeld.\n\nDates: 1615\n\nExtent: 1 letter."
     }
   ],
+  "facts": [
+    {
+      "subject": "the Lords von Rosenberg",
+      "type": "generic",
+      "content": "settled boundary disputes with Hohenlohe in the woodland by the Weidensee near Rinderfeld."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "hohenlohe"

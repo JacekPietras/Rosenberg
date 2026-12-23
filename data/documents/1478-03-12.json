@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1478-03-12",
   "label": "Uissigheim",
   "entries": [
@@ -10,12 +9,20 @@
       "english": "Service contract of Jörg [II] von Rosenberg, providing five or six horses and the right of entry to the castles of Boxberg and OberSchüpf, with Master Ulrich von Lentersheim, 12 March 1478."
     }
   ],
+  "facts": [
+    {
+      "person": "Georg von Rosenberg",
+      "personTitle": [
+        "der Zweite"
+      ],
+      "type": "generic",
+      "content": "Issued a service obligation involving five or six horses and opening the castles of Boxberg and Schüpf to the Teutonic Grand Master Ulrich von Lentersheim."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"
-    },
-    {
-      "person": "Georg von Rosenberg"
     },
     {
       "place": "oberschuepf"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1606",
   "label": "Uissigheim",
   "entries": [
@@ -10,10 +9,15 @@
       "english": "Folios 165–219: Debt claim by Albrecht Christoph von Rosenberg against Georg Truchseß von Baldersheim zu Aub or his heirs, (1597) 1606–1609."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
-    },
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "pursued a debt claim against Georg Truchseß von Baldersheim zu Aub or his heirs during 1606–1609."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Georg Truchsess von Baldersheim",
       "personTitle": [

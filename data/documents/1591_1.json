@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1591",
   "label": "Uissigheim",
   "entries": [
@@ -20,9 +19,10 @@
     {
       "person": "Albrecht Christoph von Rosenberg",
       "type": "generic",
-      "content": "received the Waldmannshofen, Schön and Schwal fiefs as Mannlehen after division among the brothers."
+      "content": "received the Waldmannshofen, Schön, and Schwal fiefs as male fiefs after division among the brothers."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Georg Friedrich",

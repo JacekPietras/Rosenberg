@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1535",
   "label": "Uissigheim",
   "entries": [
@@ -14,9 +13,11 @@
     {
       "person": "Georg von Rosenberg",
       "type": "generic",
-      "content": "conveyed several properties to Ludwig, Kurfürst von der Pfalz, in return for Burg Winzingen as a redeemable Mannlehen."
+      "content": "conveyed several properties to Elector Ludwig of the Palatinate in return for Winzingen Castle as a Mannlehen redeemable for 10,250 gulden.",
+      "date": "1544"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "burg-winzingen"

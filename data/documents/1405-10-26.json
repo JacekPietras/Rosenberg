@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1405-10-26",
   "place": "Heidelberg",
   "label": "Uissigheim",
@@ -12,6 +11,17 @@
       "english": "The royal court summons the imperial knights of Franconia to protect Burgrave Friedrich's rights against the city of Rothenburg. 26 October 1405.\n\nWe, Engelhard von Weinsberg, court judge of the most illustrious prince and lord Ruprecht, by God's grace King of the Romans, ever augmenter of the Empire, send greetings and all good wishes to Burkhard von Seckendorf and all von Seckendorf; Hans von Hessberg, knight, and all von Hessberg; Friedrich Wolfskeel von Grumbach, knight, and all von Grumbach; Friedrich von Aufseß, knight, and all von Aufseß; Albrecht von Egloffstein, knight and Amtmann zu Forchheim, and all von Egloffstein; Wilhelm von Streitberg and all von Streitberg; Heinrich von Schaumberg, knight, and all von Schaumberg; Dietrich Fuchs, knight, and all Fuchs; Hans von Lichtenstein, knight, and all von Lichtenstein; Mathis von Maßbach and all von Maßbach; Brand von Seinsheim, knight, and all von Seinsheim; Heinrich Schenk von Geyern, knight, and all Schenk von Geyern; Kraft von Lentersheim, knight, and all von Lentersheim; Wirich von Treuchtlingen, knight, and all von Treuchtlingen; Haubt Marschalk von Pappenheim, knight, and all Marschalk von Pappenheim; Hans von Wenkheim and all von Wenkheim; Konrad Marschalk von der Sney, knight, and all von der Sney; Eberhard von Redwitz and all von Redwitz; Apel Vogt, knight, and all Vogt; Hans von Brenne and all von Brenne; Dietz Truchsess von Wetzhausen and all Truchsess; Hans Zollner zu Birkenfeld, knight, and all Zollner; Hertnit von Stein and all von Stein; Karl von der Kere and all von der Kere; Friedrich von Bibrach, knight, and all von Bibrach; Konrad Steinruck and all Steinruck; Wilhelm von Thüngen, knight, and all von Thüngen; Wilhelm von der Tann, knight, and all von der Tann; Ludwig von Hutten, knight, and all von Hutten; Hermann von Sneber and all von Sneber; Dietrich von Ebersberg, knight, and all von Ebersberg; Herman von Eberstein and all von Eberstein; Dietz Zobel and all Zobel; Hans Truchsess zu Walkmanshofen, knight, and all Truchsess; Wilhelm Geyer and all Geyer; Konrad von Gebsattel and all von Gebsattel; Hans von Seldeneck and all von Seldeneck; Wilhelm von Bebenburg, knight, and all von Bebenburg; Heinrich Übel von Ehenheim and all von Ehenheim; Reinbot von Wollmershausen and all von Wollmershausen; Arnold Geyling and all Geyling; Hans von Rosenberg, knight, and all von Rosenberg; and Dietrich Hündelein and all Hündelein.\n\nWe make known to you by this letter that we sat in the court of our aforesaid lord the king and of the Empire at the castle in Heidelberg on the day this letter was issued. There the high-born prince Friedrich, Burgrave of Nürnberg, duly presented before us in court sound, complete and undamaged letters bearing the hanging seals of the territorial court of the Burgraviate of Nürnberg. These show that he had pursued his complaint before that court against the mayors, councillors and citizens generally of Rothenburg ob der Tauber until they were placed and recorded under that court's ban, and that he had lawfully obtained a judgment for a stated sum against all their goods and property, movable and immovable, whether claimed or unclaimed, as the territorial court's letters set out more fully. Those letters and the rights contained in them were also confirmed for Friedrich before us and the imperial court by lawful judgment, according to the court's law, as the letters issued concerning this clearly state.\n\nTherefore, by the authority of our aforesaid lord the king and of the court, we command you by this letter faithfully and earnestly to assist Friedrich and his people against those of Rothenburg and with regard to the aforesaid goods and property, according to the letters, and firmly to uphold, protect and defend them in their rights. If you do not, proceedings will be taken against you according to the law of the court. Given at Heidelberg under the court's impressed seal in the year 1405 after Christ's birth, on the Monday before Saints Simon and Jude's Day."
     }
   ],
+  "facts": [
+    {
+      "person": "Hans von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "generic",
+      "content": "Was among the persons summoned by the royal court to protect Burgrave Friedrich in his rights against Rothenburg."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bebenburg"
@@ -55,12 +65,6 @@
     },
     {
       "person": "Hans von Lichtenstein",
-      "personTitle": [
-        "Ritter"
-      ]
-    },
-    {
-      "person": "Hans von Rosenberg",
       "personTitle": [
         "Ritter"
       ]

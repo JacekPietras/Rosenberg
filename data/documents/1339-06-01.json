@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1339-06-01",
   "place": "Nieder-Olm",
   "label": "Uissigheim",
@@ -25,13 +24,9 @@
       ],
       "type": "generic",
       "content": "served as a judge in the dispute between Archbishop Heinrich and Kraft von Hohenlohe and Ulrich von Hanau over the fiefs of the deceased Count Ludwig von Rieneck."
-    },
-    {
-      "person": "Eberhard von Rosenberg",
-      "type": "generic",
-      "content": "served as a judge in the dispute between Archbishop Heinrich and Kraft von Hohenlohe and Ulrich von Hanau over the fiefs of the deceased Count Ludwig von Rieneck."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aschaffenburg"

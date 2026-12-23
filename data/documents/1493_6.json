@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1493-1661",
   "label": "Uissigheim",
   "entries": [
@@ -15,11 +14,12 @@
   ],
   "facts": [
     {
-      "subject": "The von Rosenberg family",
+      "subject": "the von Rosenberg family",
       "type": "generic",
-      "content": "were involved in disputes with the community of Pfahlenheim and the commandery over driving and pasturing livestock on the Pfahlenheim lands."
+      "content": "was involved in disputes with the community of Pfahlenheim and the commandery over driving and pasturing livestock on Pfahlenheim lands."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "brandenburg"

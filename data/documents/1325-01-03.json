@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1325-01-03",
   "label": "Uissigheim",
   "entries": [
@@ -28,6 +27,7 @@
       "content": "witnessed Ulrich von Bickenbach’s judgment in the dispute between Mainz and Landgrave Otto."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Erzbischof Matthias",

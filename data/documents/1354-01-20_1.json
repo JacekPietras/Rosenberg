@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1354-01-20",
   "place": "Mildenberg",
   "label": "Uissigheim",
@@ -24,39 +23,14 @@
     {
       "person": "Eberhard von Rosenberg",
       "personTitle": [
-        "Ritter"
-      ],
-      "type": "generic",
-      "content": "together with Archbishop Gerlach, chose Rudolf von Wertheim, Konrad von Bickenbach der Ältere, and Konrad Schenk von Erbach to examine debt letters he claimed to possess from the Mainz Chapter."
-    },
-    {
-      "person": "Eberhard von Rosenberg",
-      "personTitle": [
         "Ritter",
         "Vogt zu Wildenberg"
       ],
       "type": "generic",
-      "content": "claimed to have debt letters from the Mainz Cathedral Chapter."
-    },
-    {
-      "person": "Eberhard von Rosenberg",
-      "personTitle": [
-        "Ritter",
-        "Vogt zu Wildenberg"
-      ],
-      "type": "generic",
-      "content": "demanded payment of the debt from Archbishop Gerlach of Mainz."
-    },
-    {
-      "person": "Eberhard von Rosenberg",
-      "personTitle": [
-        "Ritter",
-        "Vogt zu Wildenberg"
-      ],
-      "type": "generic",
-      "content": "together with Archbishop Gerlach, chose Rudolf von Wertheim, Konrad von Bickenbach der Ältere, and Konrad Schenk von Erbach to investigate the debt claims he had made against the Mainz Chapter."
+      "content": "claimed that he held debt letters from the Mainz cathedral chapter and demanded payment from Archbishop Gerlach; he and the archbishop agreed that Rudolf von Wertheim, Konrad von Bickenbach der Ältere, and Konrad Schenk von Erbach would examine the letters and related evidence."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aschaffenburg"

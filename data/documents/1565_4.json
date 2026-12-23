@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1565",
   "label": "Uissigheim",
   "entries": [
@@ -17,10 +16,11 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "made recruiting efforts.",
+      "content": "was the subject of recruiting efforts reported in correspondence.",
       "date": "1565-02"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "grumbach"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1379-11-25",
   "label": "Uissigheim",
   "entries": [
@@ -25,9 +24,10 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "was a surety for Adolf of Mainz’s debt to Abraham von Jasperg and Gotschalk of Mergentheim."
+      "content": "was a surety for Archbishop Adolf of Mainz’s debt to Abraham von Jasperg and Gotschalk of Mergentheim."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Adolf of Mainz"
@@ -40,6 +40,12 @@
     },
     {
       "person": "Egen Seman"
+    },
+    {
+      "person": "Erzbischof Adolf",
+      "personTitle": [
+        "Erzbischof zu Mainz"
+      ]
     },
     {
       "place": "mainz"

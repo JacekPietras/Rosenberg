@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1576",
   "label": "Uissigheim",
   "entries": [
@@ -13,6 +12,20 @@
       "english": "Feudal charter of the bekl. Bishops for Konrad and Albrecht Christoph von Rosenberg concerning Schloß and Markt to Haldermannstetten with Zugehörungen as well as the fünf villages 1576 (Q 26-28);"
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "estate",
+      "placeIds": [
+        "niederstetten"
+      ],
+      "estateType": "acquired",
+      "propertyType": "estate",
+      "tenure": "fief",
+      "description": "A fief charter for Konrad and Albrecht Christoph von Rosenberg concerned the castle and market of Haldermannstetten with appurtenances and five villages."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht Christoph von Rosenberg"

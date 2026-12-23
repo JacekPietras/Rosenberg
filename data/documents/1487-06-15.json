@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1487-06-15",
   "label": "Uissigheim",
   "entries": [
@@ -25,9 +24,10 @@
         "zu Essingen"
       ],
       "type": "generic",
-      "content": "sat in the Palatinate court in the inheritance dispute concerning Hugo vom Stein-Kallenfels."
+      "content": "sat on the Palatine court in the inheritance dispute concerning Hugo vom Stein-Kallenfels."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans von Talheim",

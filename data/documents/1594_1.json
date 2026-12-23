@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1594",
   "label": "Uissigheim",
   "entries": [
@@ -13,14 +12,39 @@
   "facts": [
     {
       "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "zu Gnötzheim",
+        "zu Schüpf"
+      ],
+      "type": "spouse",
+      "of": "Maria von Degenfeld"
+    },
+    {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "zu Gnötzheim",
+        "zu Schüpf"
+      ],
       "type": "death",
       "diedBefore": "1595"
     },
     {
       "person": "Konrad von Rosenberg",
-      "personDeceased": true,
-      "type": "spouse",
-      "of": "Maria von Degenfeld"
+      "personTitle": [
+        "zu Gnötzheim",
+        "zu Schüpf"
+      ],
+      "type": "sibling",
+      "of": "Georg Siegmund von Rosenberg"
+    },
+    {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "zu Gnötzheim",
+        "zu Schüpf"
+      ],
+      "type": "sibling",
+      "of": "Albrecht Christoph von Rosenberg"
     },
     {
       "person": "Georg Siegmund von Rosenberg",
@@ -30,21 +54,8 @@
     {
       "person": "Georg Siegmund von Rosenberg",
       "type": "generic",
-      "content": "disputed with Maria von Degenfeld, her second husband Christoph von Haugwitz and the von Degenfeld family over interest on her marriage portion and other claims."
-    },
-    {
-      "person": "Albrecht Christoph von Rosenberg",
-      "type": "generic",
-      "content": "disputed with Maria von Degenfeld, her second husband Christoph von Haugwitz and the von Degenfeld family over interest on her marriage portion and other claims."
+      "content": "disputed with Maria von Degenfeld, her second husband Christoph von Haugwitz, and the von Degenfeld family over interest on her marriage portion and other claims, together with his brother Albrecht Christoph."
     }
   ],
-  "mention": [
-    {
-      "person": "Konrad von Rosenberg",
-      "personTitle": [
-        "zu Gnötzheim",
-        "zu Schüpf"
-      ]
-    }
-  ]
+  "need_fact_review": false
 }

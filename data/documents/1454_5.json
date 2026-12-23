@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1454",
   "label": "Uissigheim",
   "entries": [
@@ -10,10 +9,28 @@
       "english": "First Boxberg Feud: Disputes between Georg, Michael, and Arnold von Rosenberg on the one side and Archbishop [Adolf] of Mainz, [Friedrich I], Count Palatine of the Rhine and Elector, and Bishop [Rudolf] of Würzburg on the other; the siege and capture of the castles of Boxberg and OberSchüpf and the churchyard at Schweigern, 19–29 April 1470; the capture of the castles of Dörzbach and Wachbach by Friedrich [I], Count Palatine of the Rhine, 17–18 December 1471 [excerpt from Lorenz Fries, Chronicle of the Bishops of Würzburg].\n\nTerm: 1454–1479."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Arnold von Rosenberg"
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "fought in the first Boxberg feud against the archbishop of Mainz, the Count Palatine of the Rhine and the bishop of Würzburg.",
+      "date": "1470"
     },
+    {
+      "person": "Michael von Rosenberg",
+      "type": "generic",
+      "content": "fought in the first Boxberg feud against the archbishop of Mainz, the Count Palatine of the Rhine and the bishop of Würzburg.",
+      "date": "1470"
+    },
+    {
+      "person": "Arnold von Rosenberg",
+      "type": "generic",
+      "content": "fought in the first Boxberg feud against the archbishop of Mainz, the Count Palatine of the Rhine and the bishop of Würzburg.",
+      "date": "1470"
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Bischof Rudolf",
       "personTitle": [
@@ -30,16 +47,16 @@
       ]
     },
     {
-      "person": "Georg von Rosenberg"
-    },
-    {
-      "person": "Michael von Rosenberg"
+      "place": "mainz"
     },
     {
       "place": "oberschuepf"
     },
     {
       "place": "schweigern"
+    },
+    {
+      "place": "wachbach"
     },
     {
       "place": "wurzburg"

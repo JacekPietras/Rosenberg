@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1499-10-22",
   "label": "Uissigheim",
   "entries": [
@@ -14,12 +13,8 @@
     {
       "person": "Siegfried von Rosenberg",
       "type": "generic",
-      "content": "was discharged from service after recruitment for the Reichskrieg against the Swiss Confederates."
-    },
-    {
-      "person": "Siegfried von Rosenberg",
-      "type": "generic",
-      "content": "sealed the discharge from service of the recruited Reisigen."
+      "content": "was released from service among the cavalry recruited for the Reichskrieg against the Swiss and sealed the release"
     }
-  ]
+  ],
+  "need_fact_review": false
 }

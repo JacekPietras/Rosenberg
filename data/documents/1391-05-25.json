@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1391-05-25",
   "place": "Heidelberg",
   "label": "Uissigheim",
@@ -11,18 +10,29 @@
       "english": "He receives from Konrad von Rosenberg, his Vizedom zu Heidelberg, the latter's share, namely one quarter of Boxberg, as freehold, and enfeoffs him with it. Karlsruhe copybook 466, fol. 50v."
     }
   ],
+  "facts": [
+    {
+      "person": "vitztum_zu_Heidelberg",
+      "personTitle": [
+        "Vizedom zu Heidelberg"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "boxberg"
+      ],
+      "estateType": "acquired",
+      "propertyType": "estate",
+      "tenure": "allodial",
+      "description": "Transferred his one-quarter share of Boxberg to the Count Palatine as freehold, who immediately enfeoffed him with it."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"
     },
     {
       "place": "heidelberg"
-    },
-    {
-      "person": "vitztum_zu_Heidelberg",
-      "personTitle": [
-        "Vizedom zu Heidelberg"
-      ]
     }
   ]
 }

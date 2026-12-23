@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1530",
   "label": [
     "to review",
@@ -19,6 +18,14 @@
       "english": "Enclosures to the missing plaintiff’s petition include: (A, C, D) 1530 fief charters from Markgraf Georg von Brandenburg-Ansbach und Brandenburg-Kulmbach, Herzog Wilhelm V von Bayern, and Bischof Gabriel von Eichstätt to the brothers Johann Sebastian, doctor of laws, Walter, Rudolf, Hieronymus, and Bero von Hürnheim, concerning Burggriesbach and Schmellnricht, four farms and two smallholdings at Obernricht, and Jettenhofen Castle; (F) the Rosenberg brothers’ rent book of 1530"
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg brothers",
+      "type": "generic",
+      "content": "had a rent book (Salbuch) prepared in 1530."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "brandenburg"

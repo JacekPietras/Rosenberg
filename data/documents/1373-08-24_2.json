@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1373-08-24",
   "place": "Heidelberg",
   "label": "Uissigheim",
@@ -11,21 +10,31 @@
       "english": "[The count palatine] grants Konrad von Rosenberg, his Vizedom zu Amberg, a dower for his wife Margaretha von Hirschhorn of 4,000 florins on the village and fortress of Mure. Karlsruher Kopialbuch 540, fol. 221."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "place": "heidelberg"
-    },
-    {
-      "person": "Margaretha von Hirschhorn"
-    },
-    {
-      "place": "mauer"
+      "person": "vitztum_zu_Heidelberg",
+      "personTitle": [
+        "Vizedom zu Amberg"
+      ],
+      "type": "spouse",
+      "of": "Margaretha von Hirschhorn"
     },
     {
       "person": "vitztum_zu_Heidelberg",
       "personTitle": [
         "Vizedom zu Amberg"
-      ]
+      ],
+      "type": "generic",
+      "content": "was authorized to assign a 4,000-gulden dower for his wife Margaretha on the village and castle called Mure; the place identity remains unresolved."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "heidelberg"
+    },
+    {
+      "place": "mauer"
     }
   ]
 }

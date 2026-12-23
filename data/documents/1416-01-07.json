@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1416-01-07",
   "label": "Uissigheim",
   "entries": [
@@ -44,9 +43,13 @@
       "content": "sold Heinrich Brun von Külsheim fields in the Hochhausen district for 28 gulden and 6½ Tournosen."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Heinrich Brunn"
+    },
+    {
+      "place": "hochhausen"
     }
   ]
 }

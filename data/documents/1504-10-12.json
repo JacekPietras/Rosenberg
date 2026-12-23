@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1504-10-12",
   "label": "Uissigheim",
   "entries": [
@@ -13,10 +12,15 @@
       "english": "King Maximilian I declares Georg von Rosenberg, as a supporter of the children of Duke of Bavaria, Rupprecht, to be under imperial ban (Reichsacht), and has entrusted its enforcement to Count Erasmus of Werthaym."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Georg von Rosenberg"
-    },
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "Was declared under the imperial ban by King Maximilian I for supporting the children of the late Count Palatine Ruprecht of Bavaria."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "König Maximilian",
       "personTitle": [

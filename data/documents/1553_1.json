@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1553",
   "label": "Uissigheim",
   "entries": [
@@ -36,8 +35,25 @@
       "person": "Kunz von Rosenberg",
       "type": "sibling",
       "of": "Philipp Jakob von Rosenberg"
+    },
+    {
+      "person": "Kunz von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "waldmannshofen"
+      ],
+      "estateType": "acquired",
+      "propertyType": "jurisdiction",
+      "tenure": "fief",
+      "description": "The fiefs in the court and Vogtei of Waldmannshofen that fell solely to him after division with his brother Philipp Jakob."
+    },
+    {
+      "person": "Kunz von Rosenberg",
+      "type": "generic",
+      "content": "also received fiefs at Schön and in the Swal."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Georg Friedrich",

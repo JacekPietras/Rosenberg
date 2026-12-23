@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1472-02-10",
   "label": "Uissigheim",
   "entries": [
@@ -38,8 +37,14 @@
   "facts": [
     {
       "person": "Konrad von Rosenberg",
-      "type": "generic",
-      "content": "issued a Revers to Elector Friedrich I concerning the quarter of Rosenberg Castle and its outer bailey."
+      "type": "estate",
+      "placeIds": [
+        "rosenberg-town"
+      ],
+      "estateType": "kept",
+      "propertyType": "castle",
+      "tenure": "fief",
+      "description": "Acknowledged the quarter of Rosenberg Castle and its outer bailey as a Mannlehen; Eberhard von Rosenberg der Ältere had held it previously."
     },
     {
       "person": "Eberhard von Rosenberg",
@@ -47,14 +52,15 @@
         "der Ältere"
       ],
       "type": "generic",
-      "content": "had previously held the quarter of Rosenberg Castle and its outer bailey as a Mannlehen from the Palatinate."
+      "content": "had previously held a quarter of Rosenberg Castle and its outer bailey from the Palatinate as a Mannlehen"
     },
     {
       "person": "Konrad von Rosenberg",
       "type": "generic",
-      "content": "was to receive the fiefs from Elector Friedrich’s son Philipp and the electoral heirs after Friedrich’s death."
+      "content": "was to receive the fiefs after Elector Friedrich’s death from his son Philipp and the electoral heirs"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

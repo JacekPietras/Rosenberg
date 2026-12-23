@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1551",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Agreement between Zaisolph von Rosenberg and the heirs of his guardian Ludwig von Hutten concerning subsequent payments by the Hutten heirs to Rosenberg.\n\nDate range: 1551\n\nExtent: 1 document, copy"
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "reached an agreement with the heirs of his guardian Ludwig von Hutten concerning subsequent payments owed to him."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "hutten"
@@ -19,9 +26,6 @@
     },
     {
       "place": "rosenberg-town"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

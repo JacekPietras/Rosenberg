@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1592-1595",
   "label": "Uissigheim",
   "entries": [
@@ -13,10 +12,26 @@
       "english": "Complaint by Schöntal Abbey and Albrecht Christoph von Rosenberg, the latter as patron and collator of the parish of Osterburken (Baden), against the local district judge for collecting several newly cleared-land tithes known as Willhall."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "osterburken"
+      ],
+      "estateType": "kept",
+      "propertyType": "patronage",
+      "tenure": "unknown",
+      "description": "He held the patronage and collation of the parish of Osterburken."
     },
+    {
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "joined Schöntal Abbey in complaining against the local district judge’s collection of newly cleared-land tithes known as Willhall."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "osterburken"
     },

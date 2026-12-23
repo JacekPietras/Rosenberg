@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1412-07-18",
   "label": "Uissigheim",
   "entries": [
@@ -21,15 +20,20 @@
       ]
     }
   ],
-  "mention": [
-    {
-      "place": "nuremberg"
-    },
+  "facts": [
     {
       "person": "schultheiss_zu_nurnberg",
       "personTitle": [
         "Schultheiß zu Nürnberg"
-      ]
+      ],
+      "type": "generic",
+      "content": "Issued a court record documenting a settlement between the Augustinian monastery of Nürnberg and Sebolt Poemer over an enclosure built beside the monastery choir."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "nuremberg"
     }
   ]
 }

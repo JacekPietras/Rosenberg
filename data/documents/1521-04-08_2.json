@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1521-04-08",
   "label": "Uissigheim",
   "entries": [
@@ -43,19 +42,21 @@
   ],
   "facts": [
     {
-      "person": "Hans Melchior von Rosenberg",
+      "subject": "the von Rosenberg family",
       "type": "generic",
-      "content": "pledged his half of Bobstadt and the villages of Schwabhausen and Epplingen to Kurfürst Ludwig V and Pfalzgraf Friedrich as security for a loan."
-    },
-    {
-      "person": "Hans Ulrich von Rosenberg",
-      "type": "generic",
-      "content": "pledged his half of Bobstadt and the villages of Schwabhausen and Epplingen to Kurfürst Ludwig V and Pfalzgraf Friedrich as security for a loan."
+      "content": "Hans Melchior and Hans Ulrich pledged their half of Bobstadt and the villages of Schwabhausen and Epplingen to the Palatine rulers as security for a 1,000 florin loan."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bobstadt"
+    },
+    {
+      "person": "Hans Melchior von Rosenberg"
+    },
+    {
+      "person": "Hans Ulrich von Rosenberg"
     },
     {
       "place": "rosenberg-town"

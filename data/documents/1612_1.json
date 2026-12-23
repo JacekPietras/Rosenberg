@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1612-1613",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,7 @@
       "english": "Arrest of court officials at Hohenstadt by the lower court of Osterburken"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "hohenstadt"

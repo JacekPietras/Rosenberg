@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1530-08-16",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,17 @@
       "english": "16 August 1530, Augsburg. Emperor Charles V confirms, at the request of Zaisolph von Rosenberg zu Haltenbergstetten, the following charter: on 14 September 1340 (Thursday after the Nativity of Mary), at Wimpfen, Emperor Ludwig permits his sons Ludwig and Stefan, Margraves of Brandenburg, Counts Palatine of the Rhine and Dukes zu Bayern, and the noble Ulrich von Brauneck to make their market town of Haltenbergstetten a city and surround it with a ditch and walls. He grants the ban, stocks and gallows, exemption of the citizens from foreign courts, and the rights of the imperial city of Gelnhausen. Seal: the issuer.\n\nDate range: 16 August 1530\n\nExtent: fair copy; parchment, one sheet (seal remnant)."
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "personTitle": [
+        "zu Niederstetten"
+      ],
+      "type": "generic",
+      "content": "requested and received Emperor Charles V’s confirmation of the 1340 privilege granting Niederstetten market town rights and permission to fortify the town."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "brandenburg"
@@ -19,12 +29,6 @@
     },
     {
       "place": "niederstetten"
-    },
-    {
-      "person": "Zaisolph von Rosenberg",
-      "personTitle": [
-        "zu Haltenbergstetten"
-      ]
     }
   ]
 }

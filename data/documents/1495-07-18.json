@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1495-07-18",
   "label": "Uissigheim",
   "entries": [
@@ -18,15 +17,20 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Philipp von Uissigheim",
+      "type": "generic",
+      "content": "Sealed, at the issuer’s request, the fief grant to Karl Reitwieser of a vineyard at Sanderau near Würzburg."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans von Wertheim",
       "personTitle": [
         "Graf"
       ]
-    },
-    {
-      "person": "Philipp von Uissigheim"
     },
     {
       "place": "wurzburg"

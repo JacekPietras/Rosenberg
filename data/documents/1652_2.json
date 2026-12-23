@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1652",
   "label": "Uissigheim",
   "entries": [
@@ -17,6 +16,7 @@
       "content": "renounced their claim to the imperial fief of Gnötzheim in favor of the counts of Schwarzenburg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht Christoph von Rosenberg"

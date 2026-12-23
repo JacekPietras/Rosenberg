@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1377-07-29",
   "label": "Uissigheim",
   "research": "The Mainz register abstract concerns the same Gerlach von Hohenlohe debt as 1377-07-29_2.json, with a discrepancy in the amount (3,500 versus 350 gulden). It lists Kunz von Uissigheim but no Rosenberg; 1377-07-29_1.json records a separate debt to Engelhard that day. Shared date and associates do not establish a connection to that debt or a Rosenberg house; a fuller original or kinship evidence is needed.",
@@ -19,12 +18,26 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Kunz von Uissigheim",
+      "type": "generic",
+      "content": "served as a surety for Archbishop Adolf of Mainz’s debt of 3,500 gulden to Abraham von Jagstberg and the lords von Auwe."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Andreas Zobel"
     },
     {
       "place": "aub"
+    },
+    {
+      "person": "Erzbischof Adolf",
+      "personTitle": [
+        "Erzbischof zu Mainz"
+      ]
     },
     {
       "person": "Gerlach von Hohenlohe"
@@ -46,9 +59,6 @@
     },
     {
       "place": "koenigshofen"
-    },
-    {
-      "person": "Kunz von Uissigheim"
     },
     {
       "person": "Ludwig Truchsess"

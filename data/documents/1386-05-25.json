@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1386-05-25",
   "place": "Heidelberg",
   "label": "Uissigheim",
@@ -11,18 +10,24 @@
       "english": "Ruprecht the Elder, the Younger, and the Youngest enfeoff Konrad von Rosenberg, Vitztum zu Heidelberg, with one quarter of Boxberg, which he had surrendered to them."
     }
   ],
+  "facts": [
+    {
+      "person": "vitztum_zu_Heidelberg",
+      "personTitle": [
+        "Ritter",
+        "Vizedom zu Heidelberg"
+      ],
+      "type": "generic",
+      "content": "was enfeoffed by the elder, younger, and youngest Counts Palatine Ruprecht with one quarter of Boxberg, which he had previously yielded to them."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"
     },
     {
       "place": "heidelberg"
-    },
-    {
-      "person": "vitztum_zu_Heidelberg",
-      "personTitle": [
-        "Vizedom zu Heidelberg"
-      ]
     }
   ]
 }

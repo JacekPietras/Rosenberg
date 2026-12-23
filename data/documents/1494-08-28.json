@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1494-08-28",
   "label": "Uissigheim",
   "entries": [
@@ -21,29 +20,21 @@
         "Ritter"
       ],
       "type": "parent",
-      "of": "Hieronymus von Rosenberg",
-      "ofTitle": [
-        "Ritter"
+      "of": "Hieronymus von Rosenberg"
+    },
+    {
+      "subject": "Asmus von Rosenberg and Hieronymus von Rosenberg",
+      "type": "estate",
+      "estateType": "acquired",
+      "propertyType": "land",
+      "tenure": "fief",
+      "description": "Acknowledged their fiefs of meadows at Waldmannshofen from Margraves Friedrich and Sigmund of Brandenburg.",
+      "placeIds": [
+        "waldmannshofen"
       ]
-    },
-    {
-      "person": "Erasmus von Rosenberg",
-      "personTitle": [
-        "Amtmann zu Uffenheim",
-        "Ritter"
-      ],
-      "type": "generic",
-      "content": "with his son Hieronymus acknowledged meadows at Waldmannshofen as fiefs from Margraves Friedrich and Sigmund of Brandenburg."
-    },
-    {
-      "person": "Hieronymus von Rosenberg",
-      "personTitle": [
-        "Ritter"
-      ],
-      "type": "generic",
-      "content": "with his father Asmus acknowledged meadows at Waldmannshofen as fiefs from Margraves Friedrich and Sigmund of Brandenburg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Erasmus",

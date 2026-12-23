@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1615-02-25",
   "label": "Uissigheim",
   "entries": [
@@ -27,6 +26,12 @@
       "person": "Georg Siegmund von Rosenberg",
       "type": "generic",
       "content": "sealed the certificate concerning Jakob Fuchs’s legitimate birth."
+    },
+    {
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "sibling",
+      "of": "Georg Siegmund von Rosenberg"
     }
-  ]
+  ],
+  "need_fact_review": false
 }

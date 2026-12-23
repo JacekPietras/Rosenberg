@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1383-12-31",
   "label": "Uissigheim",
   "entries": [
@@ -25,6 +24,7 @@
       "content": "suffered damage to a stallion during his service at the capture of Rockenhausen, for which Adolf of Mainz owed him compensation."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Adolf of Mainz"

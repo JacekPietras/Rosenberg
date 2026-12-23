@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1495",
   "label": "Uissigheim",
   "entries": [
@@ -12,17 +11,13 @@
   ],
   "facts": [
     {
-      "subject": "A servant of Ritter Georg von Rosenberg",
-      "type": "generic",
-      "content": "was involved in a robbery at Dorckelweil."
-    }
-  ],
-  "mention": [
-    {
       "person": "Georg von Rosenberg",
       "personTitle": [
         "Ritter"
-      ]
+      ],
+      "type": "generic",
+      "content": "had a servant who was involved in a robbery at Dorckelweil."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

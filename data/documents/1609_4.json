@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1609",
   "label": "Uissigheim",
   "entries": [
@@ -10,10 +9,15 @@
       "english": "Correspondence of Rufina von Berlichingen with the Rüdt guardians Philipp von Crailsheim, Albrecht Christoph von Rosenberg, and Titus Voit von Rieneck. Also includes a letter to Margaretha Anna von Crailsheim.\n\nDate span: 1609–1617."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
-    },
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "corresponded with Rufina von Berlichingen concerning matters handled by the Rüdt guardianship (records cover 1609–1617)."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "rieneck"
     },

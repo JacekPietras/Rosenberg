@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1593",
   "label": [
     "to review",
@@ -19,6 +18,14 @@
       "english": "Judicial records in the case of Baroness Maria Elisabetha von Sternfeld, née von Seyfried, co-heir in the Schüpfergrund alongside the Barons von Hoheneck and von Gemmingen, plaintiff before the feudal court and the Imperial Chamber Court at Wetzlar, against Prince Karl von Leiningen, his subordinate government at Miltenberg, and the Amt Schüpf, defendants, concerning the Dottenheim fief in the Schüpfergrund. (447 folios).\n\nContents: an excerpt from a letter by Archbishop Wolfgang of Mainz to Konrad von Rosenberg concerning assessment and taxation (1593)"
     }
   ],
+  "facts": [
+    {
+      "person": "Konrad von Rosenberg",
+      "type": "generic",
+      "content": "received a letter from Archbishop Wolfgang of Mainz concerning assessment and taxation."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "dottenheim"
@@ -31,9 +38,6 @@
     },
     {
       "place": "gemmingen"
-    },
-    {
-      "person": "Konrad von Rosenberg"
     },
     {
       "place": "oberschuepf"

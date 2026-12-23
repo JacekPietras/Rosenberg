@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1525",
   "label": "Uissigheim",
   "entries": [
@@ -20,6 +19,7 @@
       "content": "had a Knecht whose assignment to Jörg Truchseß was the subject of a command by Markgraf Kasimir to the Ansbach councillors."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Georg Truchsess"

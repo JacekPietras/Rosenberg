@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1613-1615",
   "label": "Uissigheim",
   "entries": [
@@ -17,6 +16,7 @@
       "content": "was in dispute with Kurmainz over court jurisdiction, hunting, livestock passage and grazing at and near Osterburken."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "mainz"

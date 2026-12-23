@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1405-12-30",
   "place": "Heidelberg",
   "label": "Uissigheim",
@@ -40,6 +39,7 @@
       "content": "was permitted to assign his wife Ketterlin a 2,000-florin wittum on half his share of Boxberg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"

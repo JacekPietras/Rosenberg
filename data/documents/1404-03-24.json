@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1404-03-24",
   "label": "Uissigheim",
   "entries": [
@@ -57,21 +56,23 @@
       "personTitle": [
         "der Ältere"
       ],
-      "type": "generic",
-      "content": "jointly acquired Eberhard Geyer and Guda von Hutten’s share of the small tithe in Schweigern with [arnold_boxberg]."
-    },
-    {
-      "person": "arnold_boxberg",
-      "personTitle": [
-        "der Jüngere"
+      "type": "estate",
+      "placeIds": [
+        "schweigern"
       ],
-      "type": "generic",
-      "content": "jointly acquired Eberhard Geyer and Guda von Hutten’s share of the small tithe in Schweigern with Arnold von Rosenberg der Ältere."
+      "estateType": "acquired",
+      "propertyType": "tithe",
+      "tenure": "unknown",
+      "description": "Acquired jointly with Arnold von Rosenberg der Jüngere the share of the small tithe in Schweigern sold by Eberhard Geyer and Guda von Hutten."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
-      "place": "boxberg-town"
+      "person": "Arnold von Rosenberg",
+      "personTitle": [
+        "der Jüngere"
+      ]
     },
     {
       "person": "Eberhard Geyer"

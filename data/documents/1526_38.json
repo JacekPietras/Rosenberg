@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1526",
   "label": "Uissigheim",
   "entries": [
@@ -13,6 +12,14 @@
       "english": "Rothenburg to the governor and councillors at Ansbach: statement concerning the interrogation of witnesses in the von Rosenberg case."
     }
   ],
+  "facts": [
+    {
+      "subject": "von Rosenberg witness examination",
+      "type": "generic",
+      "content": "was the subject of Rothenburg’s statement to the Ansbach governors and councilors."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

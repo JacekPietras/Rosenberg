@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1630-11-15",
   "label": "Uissigheim",
   "entries": [
@@ -10,10 +9,25 @@
       "english": "15 November 1630. Bischof Philipp Adolf von Würzburg enfeoffs Albrecht Christoph von Rosenberg, brother of Georg Siegmund von Rosenberg, after the latter’s death, with the same properties as in document U 39; seal: the issuer.\nNote: The writing is very faded.\n\nDate range: 15 November 1630.\n\nExtent: Original; parchment, one seal (damaged)."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "received Würzburg fiefs after the death of his brother Georg Siegmund von Rosenberg."
     },
+    {
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "sibling",
+      "of": "Georg Siegmund von Rosenberg"
+    },
+    {
+      "person": "Georg Siegmund von Rosenberg",
+      "type": "death",
+      "diedBefore": "1630-11-15"
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Bischof Philipp Adolf",
       "personTitle": [
@@ -21,7 +35,7 @@
       ]
     },
     {
-      "person": "Georg Siegmund von Rosenberg"
+      "place": "wurzburg"
     }
   ]
 }

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1555",
   "label": "Uissigheim",
   "entries": [
@@ -13,6 +12,14 @@
       "english": "Dispute between the Lords von Rosenberg and the Mergentheim Hospital over the Bobstadt rent\n\nDuration: 1555-1584\n\nExtent: 27 Qa."
     }
   ],
+  "facts": [
+    {
+      "subject": "the Lords von Rosenberg",
+      "type": "generic",
+      "content": "were in a dispute with the Mergentheim Hospital over the rent at Bobstadt."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bobstadt"

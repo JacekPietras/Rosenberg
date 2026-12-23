@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1324-06-28",
   "label": "Uissigheim",
   "entries": [
@@ -34,14 +33,15 @@
     {
       "person": "Friedrich von Uissigheim",
       "type": "generic",
-      "content": "gave Bronnbach Abbey one malter of grain annually from their farm at Uissigheim together with his wife Petrisa."
+      "content": "with his wife Petrisa, donated an annual malter of grain from their farm at Uissigheim to Bronnbach Abbey for their souls and that of his mother Irmingard."
     },
     {
       "person": "Kraft von Uissigheim",
       "type": "generic",
-      "content": "consented to Fritz von Uissigheim and Petrisa’s donation to Bronnbach Abbey."
+      "content": "consented to Fritz and Petrisa’s donation to Bronnbach Abbey."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bronnbach"

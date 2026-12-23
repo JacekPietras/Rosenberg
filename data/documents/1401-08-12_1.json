@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1401-08-12",
   "place": "ohne ort",
   "label": "Uissigheim",
@@ -64,6 +63,7 @@
       "content": "was permitted by King Ruprecht to sell timber worth 200 florins from the forests belonging to Minneburg Castle and use the proceeds for his needs; the amount was to be deducted from the pledged sum upon redemption."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "König Ruprecht",

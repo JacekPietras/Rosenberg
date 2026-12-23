@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1559",
   "label": "Uissigheim",
   "entries": [
@@ -10,6 +9,14 @@
       "english": "Disputes between Rosenberg and Castell concerning the Vestenberg family.\n\nTerm: 1559, 1603–1605.\n\nContains: 1. fols. 1–104, arrest of Konrad Christoph von Vestenberg by Count Georg von Castell following hunting disputes; Zaisolph von Rosenberg’s attack on Count Konrad von Castell near Kitzingen and his arrest; mediation by Duke Christoph von Württemberg and Margrave Georg Friedrich von Brandenburg-Ansbach, 1559;\n\nExtent: 1 volume, fols. 1–289."
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "attacked Count Konrad von Castell near Kitzingen and was arrested; Duke Christoph of Württemberg and Margrave Georg Friedrich of Brandenburg-Ansbach mediated."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Georg Friedrich",
@@ -25,9 +32,6 @@
     },
     {
       "place": "vestenberg"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

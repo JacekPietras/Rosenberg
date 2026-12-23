@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1327-04-20",
   "label": "Uissigheim",
   "transcribed": true,
@@ -41,13 +40,18 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Arnold von Rosenberg",
       "personTitle": [
         "Ritter"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "was chosen as an arbitrator in the inheritance and property dispute between Konrad von Weinsberg and Rudolf, Count of Wertheim."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Elisabeth of Wertheim"
     },

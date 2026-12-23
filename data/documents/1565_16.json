@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1565",
   "label": [
     "to review",
@@ -19,9 +18,20 @@
       "english": "Albrecht von Rosenberg to the Bishop of Würzburg concerning a matter of the knighthood (1565)"
     }
   ],
+  "facts": [
+    {
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "wrote to Bishop Friedrich of Würzburg concerning a matter of the knighthood."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
-      "person": "Albrecht von Rosenberg"
+      "person": "Bischof Friedrich",
+      "personTitle": [
+        "Bischof zu Würzburg"
+      ]
     },
     {
       "place": "wurzburg"

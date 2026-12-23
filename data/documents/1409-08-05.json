@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1409-08-05",
   "label": "Uissigheim",
   "entries": [
@@ -52,6 +51,7 @@
       "content": "sealed Werner von Hardheim’s sale of properties and rights at Bretzingen to Konrad von Hardheim."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "bretzingen"

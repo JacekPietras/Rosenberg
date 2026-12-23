@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1460-09-22",
   "label": "Uissigheim",
   "entries": [
@@ -22,10 +21,17 @@
   "facts": [
     {
       "person": "Erasmus von Rosenberg",
-      "type": "generic",
-      "content": "acknowledged the Palatinate fief of a quarter share of Rosenberg Castle and its forecourt, previously held by Eberhard von Rosenberg der Ältere."
+      "type": "estate",
+      "placeIds": [
+        "rosenberg-town"
+      ],
+      "estateType": "kept",
+      "propertyType": "castle",
+      "tenure": "fief",
+      "description": "Held a quarter of Rosenberg Castle and its forecourt as a Palatine Mannlehen, previously held by Eberhard von Rosenberg der Ältere."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Eberhard von Rosenberg",

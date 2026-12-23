@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1565",
   "label": [
     "to review",
@@ -16,6 +15,14 @@
       "english": "1. Dispute between Zaisolph von Rosenberg and the imperial city of Rothenburg over the arrest of Valentin Seytz in Rosenberg territory by the Rothenburg schultheiß of Oberstetten, 1565"
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "was in dispute with the imperial city of Rothenburg after its Schultheiß at Oberstetten arrested Valentin Seytz on Rosenberg territory."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "oberstetten"
@@ -25,9 +32,6 @@
     },
     {
       "place": "rothenburg"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

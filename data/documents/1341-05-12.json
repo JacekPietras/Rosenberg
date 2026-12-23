@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1341-05-12",
   "label": "Uissigheim",
   "entries": [
@@ -36,32 +35,67 @@
         "Edelknecht",
         "der Jüngere"
       ],
-      "type": "generic",
-      "content": "sold the goods and revenues in Kirchheim to Himmelpforten Abbey with his wife Wyclo."
+      "type": "estate",
+      "placeIds": [
+        "kirchheim"
+      ],
+      "estateType": "sold",
+      "propertyType": "estate",
+      "tenure": "other",
+      "description": "Sold a hereditary holding with its house and appurtenances, occupied by Wisin, who owed two Malter wheat, four Malter rye, four summer chickens, one Shrovetide chicken, and a goose annually."
     },
     {
-      "person": "Hans von Rosenberg",
+      "person": "vogt_zu_Nagelsberg",
+      "personTitle": [
+        "Edelknecht",
+        "der Jüngere"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "kirchheim"
+      ],
+      "estateType": "sold",
+      "propertyType": "estate",
+      "tenure": "fief",
+      "description": "Sold a fief with its house by the cemetery and appurtenances, occupied by Walter gen. Senge, who owed six Malter rye and two Shrovetide chickens annually."
+    },
+    {
+      "person": "vogt_zu_Nagelsberg",
+      "personTitle": [
+        "Edelknecht",
+        "der Jüngere"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "kirchheim"
+      ],
+      "estateType": "sold",
+      "propertyType": "estate",
+      "tenure": "fief",
+      "description": "Sold a fief with its house and appurtenances, occupied by Heinrich Hofemann, who owed three Malter rye, three Malter oats, and four summer chickens annually."
+    },
+    {
+      "person": "vogt_zu_Nagelsberg",
+      "personTitle": [
+        "Edelknecht",
+        "der Jüngere"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "kirchheim"
+      ],
+      "estateType": "sold",
+      "propertyType": "estate",
+      "tenure": "other",
+      "description": "Sold a house and curtilage with appurtenances held hereditarily by the heirs of Rink, who owed one Malter rye and four summer chickens annually."
+    },
+    {
+      "person": "hans_domherr_zu_wurzburg",
       "personTitle": [
         "Domherr zu Würzburg"
       ],
       "type": "generic",
-      "content": "was surety for Eberhard von Rosenberg der Jüngere and Wyclo in their sale of property at Kirchheim to Himmelspforten Abbey."
-    },
-    {
-      "person": "Boppe von Adelsheim",
-      "personTitle": [
-        "Ritter"
-      ],
-      "type": "generic",
-      "content": "was surety for Eberhard von Rosenberg der Jüngere and Wyclo in their sale of property at Kirchheim to Himmelspforten Abbey."
-    },
-    {
-      "person": "Hans von Heidingsfeld",
-      "personTitle": [
-        "Ritter"
-      ],
-      "type": "generic",
-      "content": "was surety for Eberhard von Rosenberg der Jüngere and Wyclo in their sale of property at Kirchheim to Himmelspforten Abbey."
+      "content": "stood surety for the sale by Eberhard von Rosenberg der Jüngere and Wyclo to Himmelspforten Abbey and co-sealed it."
     },
     {
       "person": "Konrad von Rosenberg",
@@ -69,23 +103,7 @@
         "Edelknecht"
       ],
       "type": "generic",
-      "content": "was surety for Eberhard von Rosenberg der Jüngere and Wyclo in their sale of property at Kirchheim to Himmelspforten Abbey."
-    },
-    {
-      "person": "Konrad von Seinsheim",
-      "personTitle": [
-        "Edelknecht"
-      ],
-      "type": "generic",
-      "content": "was surety for Eberhard von Rosenberg der Jüngere and Wyclo in their sale of property at Kirchheim to Himmelspforten Abbey."
-    },
-    {
-      "person": "Hans von Rimpar",
-      "personTitle": [
-        "Edelknecht"
-      ],
-      "type": "generic",
-      "content": "was surety for Eberhard von Rosenberg der Jüngere and Wyclo in their sale of property at Kirchheim to Himmelspforten Abbey."
+      "content": "stood surety for the sale by Eberhard von Rosenberg der Jüngere and Wyclo to Himmelspforten Abbey and co-sealed it."
     },
     {
       "person": "Konrad von Seinsheim",
@@ -95,36 +113,18 @@
       "type": "kin",
       "of": "Pahl",
       "term": "Schwager"
-    },
-    {
-      "person": "Hans von Rosenberg",
-      "type": "generic",
-      "content": "co-sealed the sale by Eberhard von Rosenberg der Jüngere and Wyclo of property and revenues at Kirchheim to Himmelspforten Abbey."
-    },
-    {
-      "person": "Wippo von Adolsheim",
-      "type": "generic",
-      "content": "co-sealed the sale by Eberhard von Rosenberg der Jüngere and Wyclo of property and revenues at Kirchheim to Himmelspforten Abbey."
-    },
-    {
-      "person": "Hans von Heidingsfeld",
-      "type": "generic",
-      "content": "co-sealed the sale by Eberhard von Rosenberg der Jüngere and Wyclo of property and revenues at Kirchheim to Himmelspforten Abbey."
-    },
-    {
-      "person": "Konrad von Seinsheim",
-      "type": "generic",
-      "content": "co-sealed the sale by Eberhard von Rosenberg der Jüngere and Wyclo of property and revenues at Kirchheim to Himmelspforten Abbey."
-    },
-    {
-      "person": "Hans von Rimpůr",
-      "type": "generic",
-      "content": "co-sealed the sale by Eberhard von Rosenberg der Jüngere and Wyclo of property and revenues at Kirchheim to Himmelspforten Abbey."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "adelsheim"
+    },
+    {
+      "person": "Boppe von Adelsheim",
+      "personTitle": [
+        "Ritter"
+      ]
     },
     {
       "place": "grunsfeld"

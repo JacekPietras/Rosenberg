@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1368-02-28",
   "label": "Uissigheim",
   "entries": [
@@ -50,33 +49,37 @@
   ],
   "facts": [
     {
-      "person": "Hans Pahl von Grünsfeld",
+      "person": "Hans Pahl",
       "personDeceased": true,
       "type": "spouse",
-      "of": "Anna von Rosenberg",
-      "ofTitle": [
-        "geborene von Rosenberg"
-      ]
+      "of": "Anna von Rosenberg"
     },
     {
       "person": "Anna von Rosenberg",
       "type": "generic",
-      "content": "sold tithes at Großrinderfeld to the Carthusian monastery at Grünau."
+      "content": "sold the tithe of Großrinderfeld to Grünau Charterhouse for 1,400 pounds Heller."
     },
     {
       "person": "Hans von Rosenberg",
       "type": "generic",
-      "content": "sealed Anna von Rosenberg’s sale of tithes at Großrinderfeld."
+      "content": "sealed Anna von Rosenberg’s sale of the tithe at Großrinderfeld."
     },
     {
       "person": "Eberhard von Rosenberg",
       "type": "generic",
-      "content": "sealed Anna von Rosenberg’s sale of tithes at Großrinderfeld."
+      "content": "sealed Anna von Rosenberg’s sale of the tithe at Großrinderfeld."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Friedrich von Grumbach"
+    },
+    {
+      "place": "grossrinderfeld"
+    },
+    {
+      "person": "Hans Pahl von Grünsfeld"
     },
     {
       "place": "rosenberg-town"

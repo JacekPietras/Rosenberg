@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1385",
   "label": "Uissigheim",
   "entries": [
@@ -12,19 +11,19 @@
   ],
   "facts": [
     {
-      "person": "hans_brother_of_gotz",
-      "type": "generic",
-      "content": "sold Veste Urhausen jointly with his wife Anna von Kronenberg and his brother Götz von Rosenberg."
-    },
-    {
-      "person": "hans_brother_of_gotz",
+      "person": "Hans von Rosenberg",
       "type": "spouse",
       "of": "Anna von Cronberg"
     },
     {
-      "person": "gotz_von_rosenberg",
+      "person": "Hans von Rosenberg",
       "type": "sibling",
-      "of": "hans_brother_of_gotz"
+      "of": "Götz von Rosenberg"
+    },
+    {
+      "person": "Hans von Rosenberg",
+      "type": "generic",
+      "content": "with his wife Anna von Cronberg and his brother Götz, sold Veste Urhausen for 215 gulden."
     },
     {
       "person": "vogt_zu_Lauda",
@@ -33,19 +32,18 @@
         "Vogt zu Lauda"
       ],
       "type": "generic",
-      "content": "served as surety for the sale of Veste Urhausen."
+      "content": "served as a surety for the sale of Veste Urhausen."
     },
     {
       "person": "Kunz von Rosenberg",
+      "personTitle": [
+        "zu Boxberg"
+      ],
       "type": "generic",
-      "content": "resided at Boxberg."
-    },
-    {
-      "person": "Kunz von Rosenberg",
-      "type": "generic",
-      "content": "served as surety for the sale of Veste Urhausen."
+      "content": "served as a surety for the sale of Veste Urhausen."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"

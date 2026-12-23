@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1443",
   "label": "Uissigheim",
   "research": "The Ludwigsburg regest describes the 23 June 1444 homage despite the archival date range beginning in 1443. It corresponds to the original B 289 U 58 (1444-06-23_1.json, https://www.landesarchiv-bw.de/plink/?f=2-2357009) and the parallel regest 1444-06-23_2.json. Bauer (1872, bauer_1872.json) cites the Mergentheim Dominican necrology for the death of Thomas, knight von Rosenberg, on 24 January 1458 and records a knight Thomas consenting to the sale of a Boxberg quarter in 1452. The same personal name, rank, chronology and Mergentheim link support the Uissigheim identification. In 1442-01-24_1.json and 1442-01-24_2.json Thomas also acts with a Truchsess of Baldersheim in the Aub and Röttingen area. The homage regest itself supplies no family seat.",
@@ -11,6 +10,17 @@
       "english": "Certification by Thomas von Rosenberg, Ritter, Leonhard and Georg von Seinsheim, cousins, Hartrach Truchseß, Wilhelm Lochner, Rüdiger von Mergentheim, called Sützel, and Burkhard Esel: the citizens of Mergentheim paid homage to Teutonic Master Eberhard von Stetten, 23 June 1444.\n\nTerm: 1443–1447"
     }
   ],
+  "facts": [
+    {
+      "person": "Thomas von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "generic",
+      "content": "participated in documenting the homage of Mergentheim’s citizens to Teutonic Master Eberhard von Stetten."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Eberhard von Stetten"
@@ -20,12 +30,6 @@
     },
     {
       "person": "Leonhard von Seinsheim"
-    },
-    {
-      "person": "Thomas von Rosenberg",
-      "personTitle": [
-        "Ritter"
-      ]
     }
   ]
 }

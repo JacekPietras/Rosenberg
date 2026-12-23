@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1368-03-14",
   "label": "Uissigheim",
   "entries": [
@@ -12,30 +11,17 @@
   ],
   "facts": [
     {
-      "person": "Urban V",
-      "personTitle": [
-        "Papst"
-      ],
+      "person": "Eberhard von Rosenberg",
       "type": "generic",
-      "content": "commissioned the installation of Eberhard von Rosenberg as provost of the church of St. Juliana at Mosbach."
-    },
-    {
-      "person": "Urban V",
-      "personTitle": [
-        "Papst"
-      ],
-      "type": "generic",
-      "content": "commissioned the deans of St. Peter in Wimpfen and Öhringen and Guilelmus Baro, canon at Konstanz, to install Eberhard von Rosenberg as provost of the church of St. Juliana at Mosbach."
+      "content": "was a canon of St. Juliana at Mosbach and held the parish church at Kocherthürn."
     },
     {
       "person": "Eberhard von Rosenberg",
-      "personTitle": [
-        "Domherr zu Mosbach"
-      ],
       "type": "generic",
-      "content": "held the parish church of Kocherthürn."
+      "content": "was to be installed as provost of St. Juliana at Mosbach under a commission from Pope Urban V."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "mosbach-st-juliana"

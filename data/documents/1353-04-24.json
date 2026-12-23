@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1353-04-24",
   "label": "Uissigheim",
   "transcribed": true,
@@ -14,55 +13,19 @@
   ],
   "facts": [
     {
-      "person": "Heinrich von Reinstein",
-      "personTitle": [
-        "Dekan des Domkapitels"
-      ],
-      "type": "generic",
-      "content": "issued the chapter's election of six canons as arbitrators of its rights, and was himself one of them."
-    },
-    {
-      "person": "Hans Schenk von Erbach",
-      "personTitle": [
-        "Archidiakon"
-      ],
-      "type": "generic",
-      "content": "was elected by the Würzburg cathedral chapter as one of six arbitrators on the rights, liberties and customs of the church, the removal of its courts, absence and residence of canons and the parish church of Kitzingen."
-    },
-    {
       "person": "Hans von Rosenberg",
-      "personTitle": [
-        "Domherr"
-      ],
       "type": "generic",
-      "content": "was elected by the Würzburg cathedral chapter as one of six arbitrators on the rights, liberties and customs of the church, the removal of its courts, absence and residence of canons and the parish church of Kitzingen."
-    },
-    {
-      "person": "Engelhard von Bebenburg",
-      "personTitle": [
-        "Domherr"
-      ],
-      "type": "generic",
-      "content": "was elected by the Würzburg cathedral chapter as one of six arbitrators on the rights, liberties and customs of the church, the removal of its courts, absence and residence of canons and the parish church of Kitzingen."
-    },
-    {
-      "person": "Ernst von Ristenhusen",
-      "personTitle": [
-        "Domherr"
-      ],
-      "type": "generic",
-      "content": "was elected by the Würzburg cathedral chapter as one of six arbitrators on the rights, liberties and customs of the church, the removal of its courts, absence and residence of canons and the parish church of Kitzingen."
-    },
-    {
-      "person": "Friedrich von Kastil",
-      "personTitle": [
-        "Domherr"
-      ],
-      "type": "generic",
-      "content": "was elected by the Würzburg cathedral chapter as one of six arbitrators on the rights, liberties and customs of the church, the removal of its courts, absence and residence of canons and the parish church of Kitzingen."
+      "content": "was elected by the Würzburg cathedral chapter as one of six arbitrators on church rights, liberties, and customs, including the church’s courts, canon residence, and the parish church of Kitzingen."
     }
   ],
+  "need_fact_review": false,
   "mention": [
+    {
+      "person": "Engelhard von Bebenburg"
+    },
+    {
+      "person": "Hans Schenk von Erbach"
+    },
     {
       "place": "wurzburg"
     }

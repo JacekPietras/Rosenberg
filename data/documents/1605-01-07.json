@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1605-01-07",
   "label": "Uissigheim",
   "research": "The Nuremberg archive explicitly identifies guardian and feoffee Georg Sigmund von Rosenberg zu Haltenbergstetten, alongside Martin Konrad von Eyb and Joachim Christoph von Seckendorff for Gottfried von Seckendorff’s sons. 1586-08-08.json identifies that same individual’s Haltenbergstetten fief, a Franconian seat (data/books/ai_2026.json).",
@@ -14,13 +13,18 @@
       "english": "Count Wolfgang von Hohenlohe enfeoffs Georg Siegmund von Rosenberg zu Haldenbergstetten, Martin Conrad von Eyb zu Dörzbach, and Joachim Christoph von Seckendorf zu Vhlstatt, the first acting as their representative, as feoffees and guardians of the sons Albrecht Ludwig and Hans Christoph of the late Gotfried von Seckendorf zu Nidern Zenn, with the tithes at Obern Altten Bern. Seal: A.\n\nNote: On the fold: \"Collationirt in consilio, Christopherus Rhezerus\"."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Georg Siegmund von Rosenberg",
       "personTitle": [
         "zu Haltenbergstetten"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "served as feudal representative and guardian for the sons of the late Gotfried von Seckendorf in an enfeoffment with tithes at Obern Altten Bern."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Gotfried von Seckendorf"
     },

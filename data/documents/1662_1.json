@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1662",
   "label": "Uissigheim",
   "entries": [
@@ -18,17 +17,20 @@
   ],
   "facts": [
     {
+      "person": "Georg Siegmund von Rosenberg",
+      "type": "death",
+      "diedBefore": "1663"
+    },
+    {
       "subject": "Haltenbergstetten",
       "type": "generic",
-      "content": "was assigned to Franz von Hatzfeldt by his father; Georg Siegmund von Rosenberg had previously held the lordship."
+      "content": "was assigned to Franz von Hatzfeldt by his father; it had previously been held by the last male-line Georg Siegmund von Rosenberg."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "brandenburg"
-    },
-    {
-      "person": "Georg Siegmund von Rosenberg"
     },
     {
       "place": "katzenelnbogen"

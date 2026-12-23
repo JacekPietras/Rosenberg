@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1415-07-02",
   "label": "Uissigheim",
   "entries": [
@@ -18,18 +17,26 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Arnold von Rosenberg",
       "personTitle": [
         "zu Boxberg"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "sold properties at Hochhausen and various revenues at Niklashausen, held as fiefs, to the Grünau Carthusian monastery."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Hans von Wertheim",
       "personTitle": [
         "Graf von Wertheim"
       ]
+    },
+    {
+      "place": "hochhausen"
     }
   ]
 }

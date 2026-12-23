@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1364-02-12",
   "label": "Uissigheim",
   "entries": [
@@ -24,12 +23,18 @@
       "person": "Eberhard von Rosenberg",
       "personDeceased": true,
       "type": "spouse",
-      "of": "margaretha_von_thungen"
+      "of": "Margaretha von Thüngen"
     },
     {
-      "person": "margaretha_von_thungen",
-      "type": "generic",
-      "content": "purchased Hans and Elisabeth von Klepsau’s share of the tithe at Schweigern."
+      "person": "Margaretha von Thüngen",
+      "type": "estate",
+      "placeIds": [
+        "schweigern"
+      ],
+      "estateType": "acquired",
+      "propertyType": "tithe",
+      "tenure": "unknown",
+      "description": "Bought Hans and Elisabeth von Klepsau’s share of the tithe at Schweigern for 463 pounds Heller."
     },
     {
       "person": "Eberhard von Rosenberg",
@@ -37,6 +42,7 @@
       "diedBefore": "1364-02-13"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "schweigern"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1567",
   "label": [
     "to review",
@@ -16,10 +15,15 @@
       "english": "Rosenberg\n\nDate range: 1550–c. 1610\n\nContents include: Hans Karius von Rosenberg acknowledges receipt of his burgh levy (1567)"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Hans Karius von Rosenberg"
-    },
+      "person": "Hans Karius von Rosenberg",
+      "type": "generic",
+      "content": "acknowledged receipt of his burgh levy."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "rosenberg-town"
     }

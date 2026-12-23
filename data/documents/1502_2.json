@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1502",
   "label": "Uissigheim",
   "entries": [
@@ -18,6 +17,14 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Georg von Rosenberg",
+      "type": "generic",
+      "content": "owed money under the repartitions and distributions recorded at Lauda, together with Anselm von Eicholzheim"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Anselm von Eicholzheim",
@@ -26,7 +33,7 @@
       ]
     },
     {
-      "person": "Georg von Rosenberg"
+      "place": "lauda"
     }
   ]
 }

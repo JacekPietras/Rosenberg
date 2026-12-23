@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1499-09-14",
   "label": "Uissigheim",
   "entries": [
@@ -54,9 +53,10 @@
         "Hofmeister zu Freising"
       ],
       "type": "generic",
-      "content": "was one of the four regents and councilors who settled the dispute between the town of Lack and the rural subjects of the lordship of Lack."
+      "content": "was one of four regents and councillors who settled a dispute between the town and rural subjects of the lordship of Lack."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "fraunberg"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1514-01-16",
   "label": "Uissigheim",
   "entries": [
@@ -10,13 +9,18 @@
       "english": "Philipp Bischerim, acting administrator at Neubrunn in place of Amtmann Johann Küchenmeister, at the request of Wertheim’s Vogt or Amtmann Philipp von Uissigheim, settles a dispute between Fritz Sigler and Linhard Müller on one side and Kilian Minig (?) of Neubrunn on the other. Witnesses: Konrad Oswalt, Kilian Meynig, and Michel Kraft. Written by Konrad Walter, parish priest at Neubrunn.\n\nPeriod: 1514 January 16 (on the day of Marcellus)"
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Philipp von Uissigheim",
       "personTitle": [
         "Amtmann"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "as Wertheim’s Vogt or Amtmann, requested that Philipp Bischerim settle a dispute between Fritz Sigler and Linhard Müller on one side and Kilian Minig of Neubrunn on the other"
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "wertheim"
     }

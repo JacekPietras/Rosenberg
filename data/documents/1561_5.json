@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1561",
   "label": "Uissigheim",
   "entries": [
@@ -10,10 +9,15 @@
       "english": "Feudal charters and acknowledgments concerning the residential tower at Sachsenflur; in 1561 Albrecht von Rosenberg was the feoffee."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
-    },
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "held the fief of the Kemnate at Sachsenflur in 1561."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "sachsenflur"
     }

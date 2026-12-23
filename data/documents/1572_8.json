@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1572",
   "label": "Uissigheim",
   "entries": [
@@ -10,10 +9,20 @@
       "english": "Rosenberg fief records: after the death of Albrecht von Rosenberg, the Rosenberg agnates claimed enfeoffment with the village of Buch am Ahorn, whereas the county of Wertheim regarded the fief as reverted and demanded homage; this led to attempts at an amicable settlement. Term: 1572–1578."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
+      "person": "Albrecht von Rosenberg",
+      "type": "death",
+      "diedBefore": "1573"
     },
+    {
+      "subject": "the von Rosenberg agnates",
+      "type": "generic",
+      "content": "claimed enfeoffment with the village of Buch am Ahorn after Albrecht von Rosenberg’s death, while the County of Wertheim claimed the fief had reverted."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "buch"
     },

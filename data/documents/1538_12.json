@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1538",
   "label": "Uissigheim",
   "entries": [
@@ -21,6 +20,7 @@
       ]
     }
   ],
+  "need_fact_review": true,
   "mention": [
     {
       "person": "Georg von Rosenberg"

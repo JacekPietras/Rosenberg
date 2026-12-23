@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1459-05-28",
   "label": [
     "to review",
@@ -80,6 +79,7 @@
       "content": "sealed Mathilde von Rosenberg's renunciation of her claims to Schlierbach at her request."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1336-06-27",
   "label": "Uissigheim",
   "entries": [
@@ -19,6 +18,44 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Friedrich von Uissigheim",
+      "type": "spouse",
+      "of": "Agnes von Aschhausen"
+    },
+    {
+      "person": "Friedrich von Uissigheim",
+      "type": "estate",
+      "placeIds": [
+        "erlenbach"
+      ],
+      "estateType": "sold",
+      "propertyType": "estate",
+      "tenure": "unknown",
+      "description": "Sold six named holdings in the hamlet of Erlenbach jointly with his wife Agnes von Aschhausen to Schöntal Abbey."
+    },
+    {
+      "person": "Friedrich von Uissigheim",
+      "type": "estate",
+      "placeIds": [
+        "erlenbach"
+      ],
+      "estateType": "sold",
+      "propertyType": "jurisdiction",
+      "tenure": "unknown",
+      "description": "Sold half of the court at Erlenbach jointly with his wife Agnes von Aschhausen to Schöntal Abbey."
+    },
+    {
+      "person": "Arnold von Uissigheim",
+      "personTitle": [
+        "von Talheim"
+      ],
+      "type": "generic",
+      "content": "stood surety and sealed for Friedrich von Uissigheim and Agnes von Aschhausen’s sale to Schöntal Abbey."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Arnold von Uissigheim",
@@ -28,9 +65,6 @@
     },
     {
       "place": "erlenbach"
-    },
-    {
-      "person": "Friedrich von Uissigheim"
     },
     {
       "person": "Reinhard von Hartheim"

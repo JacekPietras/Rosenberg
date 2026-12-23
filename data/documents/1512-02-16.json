@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1512-02-16",
   "label": "Uissigheim",
   "entries": [
@@ -13,6 +12,23 @@
       "english": "Counter-security by Zaisolph von Rosenberg, knight, for Lorenz zu Würzburg, Bischof concerning the office of Jagstberg."
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "jagstberg"
+      ],
+      "estateType": "kept",
+      "propertyType": "jurisdiction",
+      "tenure": "fief",
+      "description": "Acknowledged the fief of Amt Jagstberg from Bishop Lorenz of Würzburg."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Lorenz",
@@ -22,12 +38,6 @@
     },
     {
       "place": "jagstberg"
-    },
-    {
-      "person": "Zaisolph von Rosenberg",
-      "personTitle": [
-        "Ritter"
-      ]
     }
   ]
 }

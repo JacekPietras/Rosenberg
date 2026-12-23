@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1345-02-26",
   "place": "Aschaffenburg",
   "label": [
@@ -17,6 +16,17 @@
       "english": "Archbishop Heinrich pledges to Ritter Engelh(ard) von Rosenberg, with the consent of the cathedral chapter, Steinach Castle and the village of Epfenbach for 400 small gulden, which Engelh(ard) paid on the archbishop’s behalf to Ritters Bernger and Boppe von Adelsheim, and for a debt at Scheuerberg which the chapter had incurred “for” the archbishop’s “income.” For as long as the Ritter holds the castle, the archbishop is not to provide him with castle guard. Co-sealers: Dean Johann and the cathedral chapter."
     }
   ],
+  "facts": [
+    {
+      "person": "Engelhard von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "generic",
+      "content": "received Burg Steinach and the village of Epfenbach as a pledge from Archbishop Heinrich for 400 small gulden paid on his behalf and for a debt at Scheuerberg."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aschaffenburg"
@@ -29,12 +39,6 @@
     },
     {
       "person": "Boppe von Adelsheim"
-    },
-    {
-      "person": "Engelhard von Rosenberg",
-      "personTitle": [
-        "Ritter"
-      ]
     },
     {
       "place": "steinach"

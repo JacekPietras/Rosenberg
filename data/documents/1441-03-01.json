@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1441-03-01",
   "label": "Uissigheim",
   "research": "The Wertheim truce names Ulrich alongside the representative of Riedenheim and Sonderhofen, Frau von Sickingen and the Baldersheim Truchsessen. In 1442-03-21.json, Ulrich is styled zu Röttingen and his holdings specifically include Riedenheim. 1446-05-02.json further links Ulrich to the Röttingen quarters formerly held by the Sickingen widow and Konrad von Rosenberg, in the same pledge history as Hans Truchsess. 1423-01-27.json names the corresponding Sickingen, Baldersheim and Bartenstein parties together. This convergence supports the Uissigheim Rosenberg house. The truce is sealed by Count Johann and does not by itself establish which branch or identify Ulrich’s father.",
@@ -19,6 +18,14 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Ulrich von Rosenberg",
+      "type": "generic",
+      "content": "Was a party to the truce mediated by Count Johann II of Wertheim between representatives of Sonderhofen and Riedenheim, the Sickingen widow, the Truchsess of Baldersheim at Aub, and Hans Kiffhaber."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aub"
@@ -37,9 +44,6 @@
     },
     {
       "place": "sickingen"
-    },
-    {
-      "person": "Ulrich von Rosenberg"
     }
   ]
 }

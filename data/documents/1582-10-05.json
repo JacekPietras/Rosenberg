@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1582-10-05",
   "label": "Uissigheim",
   "entries": [
@@ -13,16 +12,32 @@
       "english": "Feudal acknowledgment by Konrad von Rosenberg and his brothers concerning Waldmannshofen castle and village. Sealing parties: Konrad, Albrecht Christoph, and Georg Siegmund von Rosenberg.\n\nSealing/authentication: 3 seals in wooden cases; seal 2 without a lid."
     }
   ],
+  "facts": [
+    {
+      "person": "Konrad von Rosenberg",
+      "type": "sibling",
+      "of": "Albrecht Christoph von Rosenberg"
+    },
+    {
+      "person": "Konrad von Rosenberg",
+      "type": "sibling",
+      "of": "Georg Siegmund von Rosenberg"
+    },
+    {
+      "subject": "the von Rosenberg family",
+      "type": "estate",
+      "placeIds": [
+        "waldmannshofen",
+        "waldmannshofen-castle"
+      ],
+      "estateType": "kept",
+      "propertyType": "estate",
+      "tenure": "fief",
+      "description": "Konrad von Rosenberg and his brothers held the castle and village of Waldmannshofen as a fief."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
-    {
-      "person": "Albrecht Christoph von Rosenberg"
-    },
-    {
-      "person": "Georg Siegmund von Rosenberg"
-    },
-    {
-      "person": "Konrad von Rosenberg"
-    },
     {
       "place": "waldmannshofen"
     }

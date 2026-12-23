@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1500-01-13",
   "label": "Uissigheim",
   "entries": [
@@ -14,10 +13,11 @@
     {
       "person": "Elsen von Rosenberg",
       "type": "generic",
-      "content": "was a creditor in a debt contracted in 1457.",
+      "content": "was a creditor in a 2,500-florin debt contracted by Swicker von Schauenburg and his brother Philipp.",
       "date": "1457"
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rosenberg-town"

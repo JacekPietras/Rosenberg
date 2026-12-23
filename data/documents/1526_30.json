@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1526",
   "label": "Uissigheim",
   "entries": [
@@ -13,12 +12,17 @@
       "english": "“Rothenburg. Petition and articles of instruction concerning the damage suffered by them and the hospital, against Zaisolph von Rosenberg.”"
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "was the subject of Rothenburg’s complaint concerning damages."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "rothenburg"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

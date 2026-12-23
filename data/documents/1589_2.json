@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1589",
   "label": "Uissigheim",
   "research": "The file concerns the conversion of Hohenlohe fiefs at Ober- and Unterbalbach to allodial property for the lords von Rosenberg. 1577-11-26.json names the kin Konrad the Elder, Philipp Jakob, Konrad the Younger and Hans Christoph von Rosenberg with Oberbalbach and a mandate relating to enfeoffment; 1596_12.json documents Albrecht Christoph and Georg Sigmund’s later dispute about Oberbalbach. These specific property and family links support Uissigheim, though the 1589–1600 inventory itself does not name the applicants.",
@@ -11,6 +10,21 @@
       "english": "Consent to the allodification of Hohenlohe fiefs at Oberbalbach and Unterbalbach in favor of the lords von Rosenberg.\n\nTerm: 1589–1600\n\nExtent: 1 volume."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "estate",
+      "placeIds": [
+        "oberbalbach",
+        "unterbalbach"
+      ],
+      "estateType": "acquired",
+      "propertyType": "unknown",
+      "tenure": "allodial",
+      "description": "Received consent to convert Hohenlohe fief holdings in Oberbalbach and Unterbalbach to allodial property."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "hohenlohe"

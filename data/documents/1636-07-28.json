@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1636-07-28",
   "label": "Uissigheim",
   "entries": [
@@ -10,10 +9,20 @@
       "english": "1636 July 28. Bishop Franz of Bamberg and Würzburg, with the consent of the provost of the cathedral, Hieronymus of Würzburg, the dean and senior canon Veit Gottfried von Wernau, and the Würzburg cathedral chapter, grants as knightly fiefs to Counts Melchior, Hermann and Wolf Heinrich von Hatzfeldt the fiefs that reverted upon the death of Albrecht Christoph von Rosenberg: the villages of Neubronn and Oberndorf; the tithe at Mörlebach; a share in the court at Buch; Haltenbergstetten Castle and market town with its patronage; half of Münster; Ermershausen; half of Dreischwinger Farm; Retzbach Farm; Haldenhof or Eulenhof; a quarter of the tithe at Wildentierbach; the villages of Rinderfeld, Wermutshausen and Streichental; the tithe at Ebertsbronn; half of the tithe at Vorbachzimmern together with a water manor there; the village of Bofsheim and its patronage; half of the fief of the chaplaincy at Waldmannshofen Castle; two farms at Gülchsheim; a rent at Niedersteinach (Steinach unter Brauneck); rents from a farm at Geiselheim; the tithe at Gülchsheim; two thirds of Rosenberg Castle and town; half of the tithe at Sindolsheim; a farm at Hohenstadt; a third of the tithe at Neckarzimmern; a quarter of the tithe at Elintz and Dittigheim; the small tithe at Bronnacker; the village of Brehmen; the village of Hohenstadt; and properties and rents at Baldersheim. Seals: 1. the issuer, 2. Würzburg cathedral chapter.\n\nDate span: 1636 July 28.\n\nExtent: Original, parchment booklet, two seals."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "death",
+      "diedBefore": "1636-07-29"
     },
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "fiefs that had reverted after Albrecht Christoph von Rosenberg’s death were granted to the Counts von Hatzfeld."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "baldersheim"
     },
@@ -49,6 +58,9 @@
     },
     {
       "place": "steinach"
+    },
+    {
+      "place": "vorbachzimmern"
     },
     {
       "place": "waldmannshofen"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1454",
   "label": "Uissigheim",
   "entries": [
@@ -34,9 +33,10 @@
       ],
       "personDeceased": true,
       "type": "generic",
-      "content": "had his goods and Amt Brassoldshaim seized by Gotfried von Limpurg after his death; the Amt had been pledged to him by the bishopric."
+      "content": "had his goods and Amt Brassoldshaim seized by Bishop Gottfried von Limpurg after his death; the bishopric had pledged the Amt to him."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Gotfried Schenk von Limpurg",
@@ -45,7 +45,10 @@
       ]
     },
     {
-      "person": "Gotfried von Limpurg"
+      "person": "Gotfried von Limpurg",
+      "personTitle": [
+        "Bischof"
+      ]
     },
     {
       "place": "prosselsheim"

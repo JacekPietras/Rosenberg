@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1560-06-07",
   "label": "Uissigheim",
   "entries": [
@@ -10,14 +9,19 @@
       "english": "Purchase or hereditary lease charter for the Käsers or Kellershof at Rosenberg, issued for Lorenz Keller and his heirs by Knight Albrecht von Rosenberg zu Boxberg on 7 June 1560 (certified copy)."
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Albrecht von Rosenberg",
       "personTitle": [
         "Ritter",
         "zu Boxberg"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "issued a purchase or hereditary lease charter for the Käsers- or Kellershof at Rosenberg to Lorenz Keller and his heirs."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "rosenberg-town"
     }

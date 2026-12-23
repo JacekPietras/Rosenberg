@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1347-05-29",
   "place": "Mainz",
   "label": "Uissigheim",
@@ -21,6 +20,7 @@
       "content": "with the other guardians of Mainz pledged Burg Gamburg and castle and town Külsheim to Heinrich von Salza and his wife Gute."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aschaffenburg"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1544",
   "label": "Uissigheim",
   "entries": [
@@ -13,12 +12,17 @@
       "english": "Disputes between Hanns Karges and Lorenz von Rosenberg concerning the right to appoint to the parish and early Mass at Rosenberg, and concerning the miller there, allegedly a fiefholder of the parish."
     }
   ],
+  "facts": [
+    {
+      "person": "Lorenz von Rosenberg",
+      "type": "generic",
+      "content": "was involved in disputes with Hans Karges over the right to appoint the parish priest and early Mass priest at Rosenberg and the alleged feudal status of the local miller."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Hans Karius von Rosenberg"
-    },
-    {
-      "person": "Lorenz von Rosenberg"
     },
     {
       "place": "rosenberg-town"

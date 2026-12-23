@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1381-06-14",
   "label": "Uissigheim",
   "entries": [
@@ -25,17 +24,18 @@
   ],
   "facts": [
     {
-      "person": "Konrad von Brunsberg",
-      "personTitle": [
-        "Johanniter-Ordensmeister in deutschen Landen"
-      ],
+      "subject": "Boxberg Castle and town",
       "type": "generic",
-      "content": "consented to the sale of Boxberg after a long refusal."
+      "content": "were sold by the Order of St John after Konrad von Brunsberg, Master of the Order in the German lands, consented to the sale."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"
+    },
+    {
+      "person": "Konrad von Brunsberg"
     },
     {
       "person": "Wiprecht von Riedern"

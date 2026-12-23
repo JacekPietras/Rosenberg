@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1562",
   "label": "Uissigheim",
   "research": "The Neuenstein inventory names Zaisolf von Rosenberg in Count Eberhard of Hohenlohe-Waldenburg’s insult suit and lists a separate Pfitzingen woodland dispute with Hans Haylig. The award in 1569-11-18.json identifies Eberhard and Zaisolf as the parties who referred the Haylig dispute and names two arbiters from Haltenbergstetten. The historical district account places Pfitzingen within the Niederstetten cent (https://de.wikisource.org/wiki/Beschreibung_des_Oberamts_Gerabronn/Kapitel_B_20). Separate acts document Zaisolf zu Haltenbergstetten settling rights with Count Ludwig Kasimir (1558-07-21_2.json), then a Zaisolf seeking renewal of his fiefs from Eberhard following Ludwig Kasimir’s death (1569_8.json) and settling nearby hunting and forest disputes with Eberhard (1569-08-02.json). The local jurisdiction and continuing relationships strongly support Uissigheim. The precise connection between the insult proceedings and the woodland dispute is unspecified.",
@@ -11,6 +10,25 @@
       "english": "Disputes between Rosenberg and Hohenlohe-Waldenburg, 1562–1570. The volume contains: fols. 1–79, the death of Melchior Fuchs of Niederstetten after he was mistreated by Schultheiß Hans Kittler and residents of Pfitzingen (1562–1570); fols. 80–152, litigation before the Imperial Chamber Court between Graf Eberhard von Hohenlohe-Waldenburg, plaintiff, and Zaisolph von Rosenberg over an insult (1563–1566); fols. 153–182, preparations in 1569 for a conference between Hohenlohe-Waldenburg and Rosenberg at Riedbach to settle disputes; and fols. 183–212, disputes between Hans Haylig of Pfitzingen and Rosenberg over woodland, including Rosenberg’s arrest of Haylig (1563–1569). The volume comprises folios 1–212."
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "type": "generic",
+      "content": "was sued by Count Eberhard von Hohenlohe-Waldenburg before the Imperial Chamber Court over an insult (records cover 1563–1566)."
+    },
+    {
+      "subject": "the Lords von Rosenberg",
+      "type": "generic",
+      "content": "were involved in a dispute with Hans Haylig of Pfitzingen over woodland; Haylig was arrested by a Rosenberg (records cover 1563–1569)."
+    },
+    {
+      "subject": "the Lords von Rosenberg",
+      "type": "generic",
+      "content": "prepared for a conference with Hohenlohe-Waldenburg at Riedbach to settle disputes.",
+      "date": "1569"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Eberhard von Hohenlohe",
@@ -26,9 +44,6 @@
     },
     {
       "place": "rosenberg-town"
-    },
-    {
-      "person": "Zaisolph von Rosenberg"
     }
   ]
 }

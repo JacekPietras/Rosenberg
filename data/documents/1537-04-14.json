@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1537-04-14",
   "label": "Uissigheim",
   "entries": [
@@ -20,6 +19,7 @@
       "content": "served as guardian of the children of Alexander von Helmstatt and Margarete in a legal dispute over Bischofsheim fiefs."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Philipp",

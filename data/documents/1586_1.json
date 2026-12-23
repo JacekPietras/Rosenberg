@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1586",
   "label": "Uissigheim",
   "entries": [
@@ -19,11 +18,6 @@
   "facts": [
     {
       "person": "Albrecht Christoph von Rosenberg",
-      "type": "generic",
-      "content": "received his share of Würzburg fiefs, including the Waldmannshofen castle chapel, farms and tithes, after division with his brothers Konrad and Georg Siegmund."
-    },
-    {
-      "person": "Albrecht Christoph von Rosenberg",
       "type": "sibling",
       "of": "Konrad von Rosenberg"
     },
@@ -31,8 +25,59 @@
       "person": "Albrecht Christoph von Rosenberg",
       "type": "sibling",
       "of": "Georg Siegmund von Rosenberg"
+    },
+    {
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "waldmannshofen",
+        "waldmannshofen-castle"
+      ],
+      "estateType": "acquired",
+      "propertyType": "other",
+      "tenure": "fief",
+      "description": "One half of the fief of the chaplaincy at Waldmannshofen Castle."
+    },
+    {
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "guelchsheim"
+      ],
+      "estateType": "acquired",
+      "propertyType": "estate",
+      "tenure": "fief",
+      "description": "Two farms at Gülchsheim."
+    },
+    {
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "steinach"
+      ],
+      "estateType": "acquired",
+      "propertyType": "rent",
+      "tenure": "fief",
+      "description": "An annual rent of one florin and one Shrovetide chicken from a holding at Steinach below Brauneck."
+    },
+    {
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "guelchsheim"
+      ],
+      "estateType": "acquired",
+      "propertyType": "tithe",
+      "tenure": "fief",
+      "description": "The whole tithe at Gülchsheim with appurtenances."
+    },
+    {
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "received annual grain, oats, and Shrovetide chickens from a farm at Geiselheim."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Bischof Julius",

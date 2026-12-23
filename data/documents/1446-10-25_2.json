@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1446-10-25",
   "label": "Uissigheim",
   "entries": [
@@ -20,6 +19,7 @@
       "content": "served as a lay judge of the secret tribunal that authenticated a royal charter presented by Jost von Venningen, commander at Mergentheim."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Wilhelm von Dottenheim"

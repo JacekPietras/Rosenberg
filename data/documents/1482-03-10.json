@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1482-03-10",
   "label": "Uissigheim",
   "entries": [
@@ -21,15 +20,23 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Martin von Uissigheim",
+      "type": "generic",
+      "content": "Bought from Ludwig von Wiesenbronn a quarter of Wachbach Castle with its rights and revenues; an arbitration upheld the sale while granting Simon von Adelsheim and his heirs a right of first refusal on any future sale."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "dottenheim"
     },
     {
-      "person": "Martin von Uissigheim"
+      "person": "Seman von Adelsheim"
     },
     {
-      "person": "Seman von Adelsheim"
+      "place": "wachbach"
     },
     {
       "person": "Wilhelm von Dottenheim"

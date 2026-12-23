@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1438-09-23",
   "label": [
     "to review",
@@ -35,15 +34,42 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Ulrich von Rosenberg",
+      "type": "generic",
+      "content": "was co-invested with Bernhard von Ochsenfurt in one third of the village of Neunstetten, with all associated holdings and rights, by Count Johann."
+    },
+    {
+      "person": "Ulrich von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "schweigern"
+      ],
+      "estateType": "acquired",
+      "propertyType": "tithe",
+      "tenure": "fief",
+      "description": "Was co-invested with Bernhard von Ochsenfurt by Count Johann in their share of the tithe at Schweigern."
+    },
+    {
+      "person": "Ulrich von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "assamstadt"
+      ],
+      "estateType": "acquired",
+      "propertyType": "tithe",
+      "tenure": "fief",
+      "description": "Was co-invested with Bernhard von Ochsenfurt by Count Johann in their share of the tithe at Assamstadt."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "assamstadt"
     },
     {
       "place": "schweigern"
-    },
-    {
-      "person": "Ulrich von Rosenberg"
     }
   ]
 }

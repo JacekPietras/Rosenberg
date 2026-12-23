@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1492-01-31",
   "label": "Uissigheim",
   "entries": [
@@ -20,6 +19,7 @@
       "content": "held property and income in Schwabwiller and a garden in Lauterbourg as fiefs from Jakob von Fleckenstein."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Jakob von Fleckenstein"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1423-09-25",
   "label": "Uissigheim",
   "research": "The original charter names Thomas and Hans von Rosenberg as Anna's brothers in the sealing clause. They confirm that they sealed at their sister's request (vnß lieben swester). See the charter scan linked in 1423-09-25_1.json (https://www.landesarchiv-bw.de/plink/?f=7-199574) and the Hardheim register abstract in 1423-09-25_2.json (https://www.landesarchiv-bw.de/plink/?f=7-710134), which names the three sealers. The date, lost arbitration for Eubigheim, deceased husband Hermann Seman and opposing parties identify the two records as accounts of the same act. The Salzburg feud notice in 1420-04-22.json explicitly names the brothers Thomas and Hans von Rosenberg (https://www.monasterium.net/mom/AT-HHStA/SbgE/AUR_1420_IV_22/charter). Bauer (1872, pp. 195–196, data/books/bauer_1872.json, https://archive.org/details/bub_gb_TJUEAAAAQAAJ/page/195/mode/2up) identifies this rare sibling pair from the 1415 Würzburg fiefs at Rosenberg, Bofsheim, Burkheim and Sindolsheim and records their sealing of a 1425 Rosenberg Castle sale with Kunz zu Bartenstein. The castle was then a seat of the Uissigheim family (https://www.ebidat.de/cgi-bin/ebidat.pl?id=5773). The 1423-06-06.json surety list also connects Hans der Junge with Konrad zu Bartenstein and the same Erkinger von Seinsheim, Hamann Echter and Diether Rüdt who occur in Anna's act. Together the sibling relationship and family-specific fiefs strongly support Uissigheim for the three Rosenbergs. Their father is unstated in this act. The 1357-02-03.json Hermann Seman in an Uffingen transaction with Eberhard von Rosenberg is a much earlier namesake lead. The regional overlap with Mönch, the damaged seals and the possible later sale by the same Anna to Werner von Hardheim in 1430_5.json merit caution about identities beyond the siblings.",
@@ -11,10 +10,15 @@
       "english": "Anna von Rosenberg, widow of Hermann Seman, records that the arbitration charter drawn up by the late Heinrich von Sickingen, Erkinger von Seinsheim, and Haman Echter between Konrad, Reinhard, and Wernher von Hartheim and Dieter Rüdt on one side, and the late Hermann Seman on the other, which she is to surrender to the men of Hardheim and Dieter Rüdt, has been lost. If it is found, it may not be used against the men of Hardheim, Dieter Rüdt of Eubigheim, or Peter Rüdt; it is to be invalid.\n\nDate: 25 September 1423 (“given on the Saturday immediately before St Michael's Day in the year 1423”)\n\nEndorsement: Hardheim registry\n\nSeal holders: Anna von Rosenberg, Thomas von Rosenberg, and Hans von Rosenberg"
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Anna von Rosenberg"
-    },
+      "person": "Anna von Rosenberg",
+      "type": "generic",
+      "content": "declared that the arbitration charter between the late Hermann Seman and the von Hardheim parties and Dieter Rüdt had been lost and must not be used if found; she sealed the declaration with Thomas and Hans von Rosenberg."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Diether Rüd"
     },

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1486-11-27",
   "place": "Andernach",
   "label": "Uissigheim",
@@ -11,6 +10,14 @@
       "english": "King Friedrich places Georg, Arnold and Friedrich von Rosenberg and their named helpers under the imperial ban for their unlawful feud against Bishop Rudolf II and the Würzburg see."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "Georg, Arnold, and Friedrich von Rosenberg and their named helpers were outlawed for their feud against Bishop Rudolf and the Würzburg foundation"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Arnold von Rosenberg"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1555-03-23",
   "label": "Uissigheim",
   "entries": [
@@ -21,13 +20,18 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Albrecht von Rosenberg",
       "personTitle": [
         "Ritter"
-      ]
-    },
+      ],
+      "type": "generic",
+      "content": "was the subject of negotiations at Augsburg authorized by Nuremberg to resolve disputes over the occupation of Boxberg by the former Swabian League members."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "boxberg-town"
     },

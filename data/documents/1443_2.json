@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1443",
   "label": "Uissigheim",
   "entries": [
@@ -22,8 +21,14 @@
       "personTitle": [
         "Ritter"
       ],
-      "type": "generic",
-      "content": "was to use the toll at Haltenbergstetten without interference from Eysenheintz, who delivered the documents concerning it to him."
+      "type": "estate",
+      "estateType": "acquired",
+      "propertyType": "right",
+      "tenure": "unknown",
+      "placeIds": [
+        "niederstetten-schloss"
+      ],
+      "description": "Acquired the unrestricted use of the toll at Haltenbergstetten from Eysenheintz and received its related documents."
     },
     {
       "person": "Konrad von Rosenberg",
@@ -31,9 +36,10 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "promised Eysenheintz an annual life rent in return."
+      "content": "promised Eysenheintz a 10-gulden annual life rent, payable in two installments, in return for the toll settlement."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht",
@@ -41,9 +47,6 @@
         "Burggraf zu Nürnberg",
         "Marggraf zu Brandenburg"
       ]
-    },
-    {
-      "place": "niederstetten"
     },
     {
       "place": "nuremberg"

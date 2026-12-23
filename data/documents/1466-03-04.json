@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1466-03-04",
   "label": [
     "to review",
@@ -24,12 +23,22 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Georg Hund von Wenkheim",
+      "type": "spouse",
+      "of": "Margaretha von Rosenberg"
+    },
+    {
+      "person": "Margaretha von Rosenberg",
+      "type": "generic",
+      "content": "sold with her husband Georg Hund von Wenkheim a one-sixth share of the half great and small tithe at Oberwittstadt, which they had inherited from their father and father-in-law, to Hans König and Endris Bitzing for 200 Rhenish florins."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "adelsheim"
-    },
-    {
-      "person": "Georg Hund von Wenkheim"
     },
     {
       "person": "Hans Hund von Wenkheim"
@@ -39,9 +48,6 @@
       "personTitle": [
         "König"
       ]
-    },
-    {
-      "person": "Margaretha von Rosenberg"
     },
     {
       "place": "osterburken"

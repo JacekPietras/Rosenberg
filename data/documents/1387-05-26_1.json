@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1387-05-26",
   "label": [
     "important",
@@ -101,15 +100,7 @@
   ],
   "facts": [
     {
-      "person": "arnold_brother_of_vogt_zu_Lauda",
-      "personTitle": [
-        "Edelknecht"
-      ],
-      "type": "generic",
-      "content": "sold his share of Boxberg to his brother [vogt_zu_Lauda]."
-    },
-    {
-      "person": "arnold_brother_of_vogt_zu_Lauda",
+      "person": "Arnold von Rosenberg",
       "personTitle": [
         "Edelknecht"
       ],
@@ -117,81 +108,41 @@
       "of": "Elisabeth"
     },
     {
-      "person": "Elisabeth",
-      "type": "generic",
-      "content": "joined her husband [arnold_brother_of_vogt_zu_Lauda] in selling their share of Boxberg to his brother [vogt_zu_Lauda]."
-    },
-    {
-      "person": "vogt_zu_Lauda",
+      "person": "Arnold von Rosenberg",
+      "personTitle": [
+        "Edelknecht"
+      ],
       "type": "sibling",
-      "of": "arnold_brother_of_vogt_zu_Lauda",
-      "ofTitle": [
-        "Edelknecht"
-      ]
+      "of": "Eberhard von Rosenberg"
     },
     {
-      "person": "vogt_zu_Lauda",
-      "type": "generic",
-      "content": "purchased his brother [arnold_brother_of_vogt_zu_Lauda]’s share of Boxberg."
-    },
-    {
-      "person": "vitztum_zu_Heidelberg",
-      "personTitle": [
-        "Vizedom zu Heidelberg"
-      ],
-      "type": "generic",
-      "content": "served as a co-sealer for the sale of Boxberg."
-    },
-    {
-      "person": "Hans von Rosenberg",
-      "type": "generic",
-      "content": "served as a co-sealer for the sale of Boxberg."
-    },
-    {
-      "person": "Nicolaus von Rosenberg",
-      "type": "generic",
-      "content": "served as a co-sealer for the sale of Boxberg."
-    },
-    {
-      "person": "Ruprecht",
-      "personTitle": [
-        "Pfalzgraf",
-        "der Ältere"
-      ],
-      "type": "generic",
-      "content": "approved the sale of Boxberg as its feudal lord."
-    },
-    {
-      "person": "Elisabeth",
-      "type": "generic",
-      "content": "joined her husband [arnold_brother_of_vogt_zu_Lauda] in selling their share of Boxberg to [vogt_zu_Lauda]."
-    },
-    {
-      "person": "vogt_zu_Lauda",
-      "type": "kin",
-      "of": "Elisabeth",
-      "term": "Schwager"
-    },
-    {
-      "person": "Kunz von Rosenberg",
-      "type": "generic",
-      "content": "served as a co-sealer for the sale of Boxberg."
-    },
-    {
-      "person": "arnold_brother_of_vogt_zu_Lauda",
+      "person": "Arnold von Rosenberg",
       "personTitle": [
         "Edelknecht"
       ],
       "type": "generic",
-      "content": "sold, with his wife Elisabeth, their share of Boxberg to his brother and brother-in-law [vogt_zu_Lauda]."
+      "content": "sold his share of Boxberg, with his wife Else, to his brother Eberhard von Rosenberg for 6,000 gulden with the approval of Count Palatine Ruprecht the Elder."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "boxberg-town"
     },
     {
-      "place": "lauda"
+      "person": "Hans von Rosenberg"
+    },
+    {
+      "person": "Kunz von Rosenberg"
+    },
+    {
+      "person": "Nicolaus von Rosenberg"
+    },
+    {
+      "person": "vitztum_zu_Heidelberg",
+      "personTitle": [
+        "Vizedom zu Heidelberg"
+      ]
     }
   ]
 }

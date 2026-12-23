@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1451-02-21",
   "label": "Uissigheim",
   "entries": [
@@ -61,5 +60,6 @@
       "type": "generic",
       "content": "and his wife Margarethe von Seinsheim acknowledged receipt from Hans von Helmstatt and Anna Landschad of 2,000 florins in marriage payment for their daughter Margarethe and Konrad’s son Erasmus."
     }
-  ]
+  ],
+  "need_fact_review": false
 }

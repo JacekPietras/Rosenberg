@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1493-07-08",
   "label": "Uissigheim",
   "entries": [
@@ -49,6 +48,7 @@
       "content": "stood surety and sealed Elector Philipp of the Palatinate’s bond to Kilian von Berlichingen."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Anselm von Eicholzheim",

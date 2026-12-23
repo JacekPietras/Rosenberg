@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1585",
   "label": "Uissigheim",
   "entries": [
@@ -12,11 +11,15 @@
   ],
   "facts": [
     {
-      "subject": "Konrad, Albrecht Christoph and Georg Siegmund von Rosenberg",
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "der Ältere"
+      ],
       "type": "generic",
-      "content": "were in litigation with the allodial heirs of Konrad von Rosenberg the Elder over Bofsheim."
+      "content": "was involved, with Albrecht Christoph and Georg Siegmund von Rosenberg, in litigation with the allodial heirs of Konrad von Rosenberg the Elder over Bofsheim."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht Christoph von Rosenberg"
@@ -26,12 +29,6 @@
     },
     {
       "person": "Georg Siegmund von Rosenberg"
-    },
-    {
-      "person": "Konrad von Rosenberg",
-      "personTitle": [
-        "der Ältere"
-      ]
     }
   ]
 }

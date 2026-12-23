@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1498-02-19",
   "label": "Uissigheim",
   "entries": [
@@ -30,6 +29,26 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Georg von Rosenberg",
+      "type": "kin",
+      "of": "Georg Truchsess von Baldersheim",
+      "ofTitle": [
+        "Ritter"
+      ],
+      "term": "Schwager"
+    },
+    {
+      "person": "Georg von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "generic",
+      "content": "sealed Jörg Truchsess von Baldersheim’s sale of rents to the Teutonic Order house at Mergentheim"
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "baldersheim"
@@ -39,18 +58,6 @@
     },
     {
       "person": "Georg Truchsess"
-    },
-    {
-      "person": "Georg Truchsess von Baldersheim",
-      "personTitle": [
-        "Ritter"
-      ]
-    },
-    {
-      "person": "Georg von Rosenberg",
-      "personTitle": [
-        "Ritter"
-      ]
     },
     {
       "person": "Margaretha Truchsess von Baldersheim"

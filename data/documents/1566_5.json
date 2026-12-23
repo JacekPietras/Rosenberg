@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1566",
   "label": "Uissigheim",
   "entries": [
@@ -42,10 +41,25 @@
       ]
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht von Rosenberg"
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "was imprisoned at the Imperial Diet in Augsburg; the estates discussed his detention and later development of the case."
     },
+    {
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "was willing to pay homage and make an apology to the Elector of Saxony."
+    },
+    {
+      "person": "Albrecht von Rosenberg",
+      "type": "generic",
+      "content": "was the subject of Landgrave Philipp’s wishes and a special petition by Philipp’s councillor to the Elector Palatine."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "place": "grumbach"
     },

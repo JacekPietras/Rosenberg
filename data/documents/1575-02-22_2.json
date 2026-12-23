@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1575-02-22",
   "label": "Uissigheim",
   "entries": [
@@ -13,15 +12,20 @@
       "english": "Sebastian von Crailsheim zu Morstein (town of Gerabronn, Schwäbisch Hall district), councillor to the Prince-Bishop of Würzburg, borrows 3,000 florins from Philipp Jakob von und zu Rossenberg, Konrad Geyer von Giebelstadt, and Valentin von Berlichingen (debt instrument).\n\nNotes: Registry note: No. V, No. 64, 20, Lit. V."
     }
   ],
-  "mention": [
-    {
-      "person": "Konrad Geyer von Giebelstadt"
-    },
+  "facts": [
     {
       "person": "Philipp Jakob von Rosenberg",
       "personTitle": [
         "zu Rosenberg"
-      ]
+      ],
+      "type": "generic",
+      "content": "lent 3,000 florins to Sebastian von Crailsheim, Konrad Geyer von Giebelstadt, and Valentin von Berlichingen."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "person": "Konrad Geyer von Giebelstadt"
     },
     {
       "person": "Valentin von Berlichingen"

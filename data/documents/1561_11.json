@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1561-1562",
   "label": "Uissigheim",
   "entries": [
@@ -13,17 +12,22 @@
       "english": "Disputes between Count Ludwig Casimir von Hohenlohe and Zaisolph von Rosenberg zu Haltenbergstetten over the small tithe at Münster and the arrest and torture of the schultheiß and shepherd at Ebertsbronn."
     }
   ],
+  "facts": [
+    {
+      "person": "Zaisolph von Rosenberg",
+      "personTitle": [
+        "zu Haltenbergstetten"
+      ],
+      "type": "generic",
+      "content": "was in dispute with Count Ludwig Casimir von Hohenlohe over the small tithe at Münster and the arrest and torture of the Schultheiß and shepherd at Ebertsbronn."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Ludwig Casimir von Hohenlohe",
       "personTitle": [
         "Graf von Hohenlohe"
-      ]
-    },
-    {
-      "person": "Zaisolph von Rosenberg",
-      "personTitle": [
-        "zu Haltenbergstetten"
       ]
     }
   ]

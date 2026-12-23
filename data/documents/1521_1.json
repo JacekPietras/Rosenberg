@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1521-1568",
   "label": "Uissigheim",
   "entries": [
@@ -17,9 +16,10 @@
     {
       "person": "Zaisolph von Rosenberg",
       "type": "generic",
-      "content": "was a defendant in Ludwig von Hutten’s lawsuit concerning Schloss Frankenberg."
+      "content": "was named as a defendant in Ludwig von Hutten’s lawsuit concerning Frankenberg Castle."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Ludwig von Hutten"

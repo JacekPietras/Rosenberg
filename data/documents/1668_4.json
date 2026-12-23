@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1668-1695",
   "label": "Uissigheim",
   "entries": [
@@ -13,6 +12,32 @@
       "english": "Knights' fiefs: grants of fiefs received by the Truchsess von Baldersheim, later by the von Rosenberg family, comprising (1) Waldmannshofen Castle and village and (2) the great and small tithes of the town and entire district of Aub (vol. III)."
     }
   ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "estate",
+      "placeIds": [
+        "waldmannshofen",
+        "waldmannshofen-castle"
+      ],
+      "estateType": "acquired",
+      "propertyType": "estate",
+      "tenure": "fief",
+      "description": "The family received fiefs for Waldmannshofen Castle and village, succeeding the Truchsess von Baldersheim."
+    },
+    {
+      "subject": "the von Rosenberg family",
+      "type": "estate",
+      "placeIds": [
+        "aub"
+      ],
+      "estateType": "acquired",
+      "propertyType": "tithe",
+      "tenure": "fief",
+      "description": "The family received the great and small tithes of Aub and its entire district, succeeding the Truchsess von Baldersheim."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "aub"

@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1517",
   "label": "Uissigheim",
   "entries": [
@@ -10,15 +9,20 @@
       "english": "Philipp von Uissigheim asks Albrecht von Hohenlohe, Graf to transfer his fief (one quarter of Herrenzimmern Castle) to his sister-in-law, the wife of his brother Siegmund von Uissigheim.\n\nDate range: 1517\n\nExtent: 1 document"
     }
   ],
+  "facts": [
+    {
+      "person": "Philipp von Uissigheim",
+      "type": "generic",
+      "content": "asked Graf Albrecht von Hohenlohe to transfer his fief share in Herrenzimmern Castle to his sister-in-law, the wife of his brother Sigmund von Uissigheim."
+    }
+  ],
+  "need_fact_review": false,
   "mention": [
     {
       "person": "Albrecht von Hohenlohe",
       "personTitle": [
-        "Graf"
+        "Graf von Hohenlohe"
       ]
-    },
-    {
-      "person": "Philipp von Uissigheim"
     },
     {
       "person": "Siegmund von Uissigheim"

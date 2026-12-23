@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1597",
   "label": "Uissigheim",
   "entries": [
@@ -10,15 +9,23 @@
       "english": "Claim by Hieronymus von Abenberg, as heir of Konrad Geyer von Giebelstadt, against Albrecht Christoph von Rosenberg and others for payment of the 1,700 florins that Konrad had lent to Georg Truchseß zu Baldersheim.\n\nTerm: (1597) 1604–1605\n\nExtent: items 1–37."
     }
   ],
-  "mention": [
+  "facts": [
     {
-      "person": "Albrecht Christoph von Rosenberg"
-    },
+      "person": "Albrecht Christoph von Rosenberg",
+      "type": "generic",
+      "content": "was a defendant in a claim by Hieronymus von Abenberg, heir of Konrad Geyer von Giebelstadt, for payment of the 1,700 florins Konrad had lent to Georg Truchseß von Baldersheim."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
     {
       "person": "Georg Truchsess",
       "personTitle": [
         "zu Baldersheim"
       ]
+    },
+    {
+      "person": "Georg Truchsess von Baldersheim"
     },
     {
       "person": "Konrad Geyer von Giebelstadt"

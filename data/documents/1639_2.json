@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1639",
   "label": "Uissigheim",
   "entries": [
@@ -17,6 +16,7 @@
       "content": "ended in 1631, after which the Hohenlohe-Langenburg line received the Oberbalbach parish patronage and fief."
     }
   ],
+  "need_fact_review": false,
   "mention": [
     {
       "place": "hohenlohe"

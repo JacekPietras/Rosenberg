@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1616-03-05",
   "label": "Uissigheim",
   "entries": [
@@ -20,12 +19,26 @@
       "person": "Albrecht Christoph von Rosenberg",
       "type": "generic",
       "content": "served as co-guardian of the minor Albrecht von Liebenstein."
+    },
+    {
+      "person": "Albrecht von Liebenstein",
+      "personDeceased": true,
+      "type": "parent",
+      "of": "Anna Margaretha von Helmstatt"
+    },
+    {
+      "person": "Margaretha von Rosenberg",
+      "type": "parent",
+      "of": "Anna Margaretha von Helmstatt"
+    },
+    {
+      "person": "Anna Margaretha von Helmstatt",
+      "type": "spouse",
+      "of": "Pleikart von Helmstatt"
     }
   ],
+  "need_fact_review": false,
   "mention": [
-    {
-      "person": "Albrecht von Liebenstein"
-    },
     {
       "place": "haardt"
     },
@@ -40,9 +53,6 @@
     },
     {
       "person": "Ludwig von Liebenstein"
-    },
-    {
-      "person": "Margaretha von Rosenberg"
     },
     {
       "person": "Philipp von Liebenstein"

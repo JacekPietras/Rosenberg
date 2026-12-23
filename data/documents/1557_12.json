@@ -1,5 +1,4 @@
 {
-  "need_fact_review": true,
   "date": "1557",
   "label": "Uissigheim",
   "entries": [
@@ -10,12 +9,20 @@
       "english": "Ordinances and regulations. Date range: 1554–1557, 1601, 1621–1670, 1720–1723. Contains, among other items: 2. police ordinance of Albrecht von Rosenberg zu Boxberg, 1557"
     }
   ],
-  "mention": [
+  "facts": [
     {
       "person": "Albrecht von Rosenberg",
       "personTitle": [
         "zu Boxberg"
-      ]
+      ],
+      "type": "generic",
+      "content": "issued a police ordinance for Boxberg."
+    }
+  ],
+  "need_fact_review": false,
+  "mention": [
+    {
+      "place": "boxberg-town"
     }
   ]
 }
