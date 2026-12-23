@@ -40,7 +40,7 @@ Egilolf, Egelolf, Egli, Eglof, Eglolf, Eglolff, Egollff
 Eitel, Eydel, Eytal, Eytel, Ital, Itel, Ydel, Ytel
 Engel
 Engelhard, Engelhardus, Engelhart, Engelhert, Engilhard
-Erasmus, Asinus, Asmus, Eraßmus
+Erasmus, Asinius, Asinus, Asmus, Eraßmus
 Erhard
 Erkinger
 Ernst, Arnest, Arnestus, Ehrenfried, Erinze, Erwin
@@ -131,7 +131,7 @@ Senant, Seinand, Senand, Sigenand, Signand, Sinand, Synant
 Siboto
 Siegfried, Seifried, Seivfridt, Seyfried, Sifrid, Sifridt, Sifrit, Syfrit
 Siegmund, Siegemund, Sigismund, Sigmund, Sigmundt
-Sinold, Senold, Senolt, Sienolt, Sinolt, Synnolt, Synold, Synolt
+Sinold, Senold, Senolt, Sienolt, Sinolt, Symolt, Synnolt, Synold, Synolt
 Stephan, Stefan
 Steyn, Stein
 Swicker, Schweiker, Schwicker, Suiger, Swiger, Swigerus, Swigger, Swiggerus
