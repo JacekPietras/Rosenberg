@@ -66,6 +66,23 @@ def tokens(record):
     return set(WORDS.findall(text))
 
 
+def person_names(record, registry):
+    names = set()
+    for array, fields in (('facts', ('person', 'of')), ('guesses', ('person', 'of')), ('mention', ('person',))):
+        items = record.get(array)
+        if not isinstance(items, list):
+            continue
+        for item in items:
+            if not isinstance(item, dict):
+                continue
+            for field in fields:
+                value = item.get(field)
+                if isinstance(value, str) and value.strip():
+                    name = registry.get(value, value)
+                    names.add(unicodedata.normalize('NFC', ' '.join(name.split())).lower())
+    return names
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--directory', type=Path, default=ROOT / 'data/documents')
@@ -78,6 +95,11 @@ def main():
         parser.error('offset must be nonnegative and limit positive')
     if not args.directory.is_dir():
         parser.error(f'Not a directory: {args.directory}')
+    try:
+        people = json.loads((ROOT / 'data/people.json').read_text(encoding='utf-8'))
+        registry = {person['id']: person['name'] for person in people}
+    except (OSError, ValueError, KeyError, TypeError) as exc:
+        parser.exit(1, f'Could not load person registry: {exc}\n')
     records, inverted, skipped = {}, collections.defaultdict(list), []
     unreadable = {}
     for path in sorted(args.directory.glob('*.json')):
@@ -95,7 +117,7 @@ def main():
                 skipped.append(path.name)
                 continue
             words = tokens(record)
-            records[path.name] = (record['date'], dates, words)
+            records[path.name] = (record['date'], dates, person_names(record, registry))
             for word in words:
                 inverted[word].append(path.name)
         except (OSError, ValueError) as exc:
@@ -130,6 +152,8 @@ def main():
             a, b = records[left][1], records[right][1]
             lo, hi = max(a[0], b[0]), min(a[1], b[1])
             if lo > hi or (args.year and (hi < requested[0] or lo > requested[1])):
+                continue
+            if records[left][2].isdisjoint(records[right][2]):
                 continue
             key = left, right
             scores[key] += weight
