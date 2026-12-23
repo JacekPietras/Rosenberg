@@ -1,7 +1,7 @@
 {
   "date": "1601-07-05",
   "label": "Rosenbach",
-  "research": "The German archive abstract names brothers Adam Hektor, Johann Konrad and Johann Dietrich von Rosenbach as holders of the Berstadt and Langsdorf fiefs; the English text mistakenly says Rosenberg. The 1634 renewal 1634-02-27_2.json repeats the same three brothers and fiefs, states that their father Dietz obtained them, and names their predecessor Philipp von Carspach. A secondary biography identifies Johann Dietrich as son of Dietz and Walburga von Karsbach and father of Würzburg bishop Johann Hartmann (https://de.wikipedia.org/wiki/Johann_Dietrich_von_Rosenbach); data/books/ai_2026.json places the bishop in the Breuberg house. This distinctive parentage, predecessor and recurring fief support the identification, with allowance for the secondary genealogy. 1601-07-05_2.json and 1601-07-05_3.json describe the same charter.",
+  "research": "The German archive abstract names brothers Adam Hektor, Johann Konrad and Johann Dietrich von Rosenbach as holders of the Berstadt and Langsdorf fiefs; the English text mistakenly says Rosenberg. The 1634 renewal 1634-02-27_2.json repeats the same three brothers and fiefs, states that their father Dietz obtained them, and names their predecessor Philipp von Carspach. A secondary biography identifies Johann Dietrich as son of Dietz and Walburga von Karsbach and father of Würzburg bishop Johann Hartmann (https://de.wikipedia.org/wiki/Johann_Dietrich_von_Rosenbach); data/books/ai_2026.json places the bishop in the Breuberg house. This distinctive parentage, predecessor and recurring fief support the identification, with allowance for the secondary genealogy. The Arcinsys and Monasterium abstracts describe the same charter.",
   "entries": [
     {
       "source": "HStAM, Urk. 76, 3331",
@@ -14,6 +14,20 @@
         },
         {
           "src": "https://digitalisate-he.arcinsys.de/hstam/urk._76/3331/00002.jpg"
+        }
+      ]
+    },
+    {
+      "source": "Hessisches Staatsarchiv Marburg (HStAM) Urkunde in der Datenbank des Archivs, 3331",
+      "url": "https://www.monasterium.net/mom/DE-HStAMa/urk76/3331/charter",
+      "german": "Adam Hektor, Johann Konrad und Johann (Hans) Dietrich von Rosenbach bestätigen die Belehnung mit einem Steinhaus, zwei Höfen und drei Huben Land in Berstadt (Berstatt) [Ortsteil der Gem. Wölfersheim, Wetteraukrs.] sowie ihrem Teil an der Gült in Langsdorf (?) (Lankzendorff) [Stadtteil der Gem. Lich, Lkr. Gießen] durch Maximilian [III. Erzherzog von Vorderösterreich], kaiserlicher Kommissar des Klosters Fulda. Lehenbrief inseriert. Siegelankündigung.\n\nSiegler: Johann (Hans) Dietrich von Rosenbach\n\nSiegel: anhängendes Siegel in Holzkapsel Johann (Hans) Dietrich von Rosenbach",
+      "english": "Adam Hektor, Johann Konrad, and Hans Dietrich von Rosenbach confirm their enfeoffment by Maximilian [III, Archduke of Further Austria], imperial commissioner of Fulda Abbey, with a stone house, two farms, and three hides of land in Berstadt (Berstatt) [part of the municipality of Wölfersheim, Wetterau district], as well as their share of the revenue at Langsdorf (?) (Lankzendorff) [part of the municipality of Lich, Gießen district]. The fief charter is transcribed within. Seal announcement.\n\nSealer: Hans Dietrich von Rosenbach\n\nSeal: Pendant seal in wooden case, Hans Dietrich von Rosenbach",
+      "img": [
+        {
+          "src": "https://images.monasterium.net/img/DE-HStAMa/Urk76/Urk.%2076%20Nr.%203331%20Vorderseite%20%281601%20Juli%2005%29.jpg"
+        },
+        {
+          "src": "https://images.monasterium.net/img/DE-HStAMa/Urk76/Urk.%2076%20Nr.%203331%20Rueckseite%20%281601%20Juli%2005%29.jpg"
         }
       ]
     }

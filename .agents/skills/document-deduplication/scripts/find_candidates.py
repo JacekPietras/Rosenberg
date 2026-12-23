@@ -14,6 +14,14 @@ import unicodedata
 ROOT = Path(__file__).resolve().parents[4]
 WORDS = re.compile(r'[^\W\d_]{4,}', re.UNICODE)
 FIELDS = ('german', 'latin', 'english', 'summary', 'abstract')
+REQUIRED_LABEL = 'Uissigheim'
+
+
+def has_required_label(record):
+    labels = record.get('label')
+    if isinstance(labels, str):
+        labels = [labels]
+    return isinstance(labels, list) and REQUIRED_LABEL in labels
 
 
 def endpoint(value, end=False):
@@ -77,7 +85,7 @@ def main():
             record = json.loads(path.read_text(encoding='utf-8'))
             if not isinstance(record, dict):
                 raise ValueError('expected a JSON object')
-            if record.get('deleted') is True:
+            if record.get('deleted') is True or not has_required_label(record):
                 continue
             entries = record.get('entries', [])
             if not isinstance(entries, list) or any(not isinstance(entry, dict) for entry in entries):
@@ -97,7 +105,7 @@ def main():
         for name, error in unreadable.items():
             print(f'  {name}: {error}')
     if args.file and args.file not in records:
-        raise SystemExit(f'File is missing, inactive, or could not be indexed: {args.file}')
+        raise SystemExit(f'File is missing, inactive, not labeled {REQUIRED_LABEL}, or could not be indexed: {args.file}')
     if args.year:
         try:
             requested = (dt.date(args.year, 1, 1).toordinal(), dt.date(args.year, 12, 31).toordinal())
