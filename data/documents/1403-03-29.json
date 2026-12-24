@@ -1,19 +1,14 @@
 {
   "date": "1403-03-29",
   "place": "Miltenberg",
-  "label": [
-    "to review",
-    "Proposed: Uissigheim"
-  ],
-  "confidence": 0.9,
+  "label": "Uissigheim",
   "research": "The Mainz head regest records Archbishop Johan taking Eberhard von Rosenberg den jungen into paid service at Miltenberg and gives no parent, spouse or seat (https://www.ingrossaturbuecher.de/id/source/6227). Regests in 1393-06-29.json and 1395-04-22.json likewise call an Eberhard von Rosenberg the younger a trusted surety and paid servant of Archbishop Konrad, respectively. Konrad’s household list (1391_5.json, no. 79) records an Eberhard son of Eberhard, and 1395-01-27.json names the sons Eberhard and Arnold securing dower for Else von Erligheim on a quarter of Boxberg. That sequence favors the Bauland house. The Mainz person index groups several namesakes (https://www.ingrossaturbuecher.de/id/person/1269), so continuity of the individual appointment across archbishops remains inferred. Mainz service and Miltenberg alone would leave other regional houses possible.",
-  "researchCount": 1,
   "entries": [
     {
       "source": "StA Wü, MIB 14 fol. 031 [02]",
       "url": "https://www.ingrossaturbuecher.de/id/source/6227",
-      "german": "Erzbischof Johan von Mainz nimmt Eberhard von Rosenberg den jungen zu seinem bezahlten Diener und Helfer an.\n\n[Ein Vollregest sowie eine Ablichtung der Quelle werden zu einem späteren Zeitpunkt an dieser Stelle aufgenommen. Die vorkommenden Personen, Orte und Sachen sind aber bereits vollständig indiziert]",
-      "english": "Archbishop Johan of Mainz takes Eberhard von Rosenberg der Jüngere into his service as a paid servant and assistant.\n\n[A full regest and an image of the source will be added here at a later date. The people, places, and things mentioned have already been fully indexed.]"
+      "german": "Erzbischof Johan von Mainz nimmt Eberhard von Rosenberg den jungen zu seinem bezahlten Diener und Helfer an.",
+      "english": "Archbishop Johan of Mainz takes Eberhard von Rosenberg der Jüngere into his service as a paid servant and assistant."
     }
   ],
   "facts": [
