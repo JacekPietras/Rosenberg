@@ -15,7 +15,16 @@
       "english": "Ursula von Alatzhein asks Albrecht von Gebsattel, Komtur zu Mergentheim, to hand over her movable goods, which are kept in the Tressel at Mergentheim, to Ulrich and Georg von Rosenberg and Götz von Alatzheim.\n\nSeal: applied seal, detached.",
       "img": [
         {
-          "src": "https://images.monasterium.net/pics/AT-DOZA/Urkunden/DOZA-Urkunden_14570118_r.jpg"
+          "src": "https://images.monasterium.net/pics/AT-DOZA/Urkunden/DOZA-Urkunden_14570118_r.jpg",
+          "regions": [
+            {
+              "x": 0.1305,
+              "y": 0.3118,
+              "width": 0.5856,
+              "height": 0.368,
+              "name": "text"
+            }
+          ]
         },
         {
           "src": "https://images.monasterium.net/pics/AT-DOZA/Urkunden/DOZA-Urkunden_14570118_v.jpg"
@@ -33,6 +42,14 @@
       "person": "Georg von Rosenberg",
       "type": "generic",
       "content": "Was among the persons Ursula von Alatzheim asked the Mergentheim commander to receive and deliver her movable property stored there."
+    }
+  ],
+  "mention": [
+    {
+      "person": "Götz von Adelsheim"
+    },
+    {
+      "person": "Ursula von Adelsheim"
     }
   ]
 }
