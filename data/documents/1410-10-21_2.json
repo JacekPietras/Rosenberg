@@ -1,19 +1,14 @@
 {
   "date": "1410-10-21",
   "place": "Miltenberg",
-  "label": [
-    "to review",
-    "Proposed: Uissigheim"
-  ],
-  "confidence": 0.98,
+  "label": "Uissigheim",
   "research": "The Mainz abridged regest names Ritter Thomas von Rosenberg der Ältere and places his hereditary fiefs at Schüpf and Uiffingen and between Schweigern and Unterschüpf. The same distinctive estate cluster occurs in the Mainz grant to Arnold von Rosenberg in 1398-12-19.json. The Wertheim regest in 1428-08-23.json independently places Thomas von Rosenberg's fiefs at Schweigern and between Ober- and Unterschüpf (https://www.landesarchiv-bw.de/plink/?f=7-198212), and 1435-03-21.json names Thomas alongside the Schüpf co-heirs. LEO-BW ties Uiffingen to the Rosenberg lordships of Boxberg and Schüpf (https://www.leo-bw.de/en-GB/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/3692/Uiffingen%2BStadt%2BBoxberg%2BTBB). This specific property pattern identifies the Bauland house independently of whether the later Thomas attestations are the same man. The Mainz catalogue also indexes Thomas under the Herren von Rosenberg of Baden and dates the regest to 21–27 October 1410 (https://www.ingrossaturbuecher.de/id/source/9453). The abridged regest gives no indication of Mönch or Schenk involvement.\n\nSecond review. The live Mainz entry supplies only the fragment of the dating clause placing the act at Miltenberg before the feast of Simon and Jude and gives 21–27 October as the catalogue range. It has no manuscript image or complete regest (https://www.ingrossaturbuecher.de/id/source/9453). The 21st is the catalogue's lower bound, and the published evidence cannot establish a single day.",
-  "researchCount": 2,
   "entries": [
     {
       "source": "StA Wü, MIB 14 fol. 289 [02]",
       "url": "https://www.ingrossaturbuecher.de/id/source/9453",
-      "german": "Erzbischof Johann leiht dem Ritter Thomas von Rosenberg dem älteren zum Dank für geleistete Dienste Mannlehen zur Erbleihe, darunter das halbe Schloss und Dorf Schüpf, das halbe Dorf Uiffingen (Offingen) sowie Land zwischen Schweigern (Swygern) und Nieder-Schüpf.\n\n- Datum Miltenberg [...] ante sociorum Simonis et Jude apostolorum ...1410.\n\n[Ein Vollregest sowie eine Ablichtung der Quelle werden zu einem späteren Zeitpunkt an dieser Stelle aufgenommen. Die vorkommenden Personen, Orte und Sachen sind aber bereits vollständig indiziert]",
-      "english": "Archbishop Johann grants Ritter Thomas von Rosenberg the Elder, in gratitude for services rendered, man’s fiefs in hereditary tenure, including half the castle and village of Schüpf, half the village of Uiffingen (Offingen), and land between Schweigern (Swygern) and Nieder-Schüpf.\n\n— Dated at Miltenberg [...] before the feast of the apostles Simon and Jude ... 1410.\n\n[A full regest and an image of the source will be added here later. The persons, places, and things mentioned have already been fully indexed.]"
+      "german": "Erzbischof Johann leiht dem Ritter Thomas von Rosenberg dem älteren zum Dank für geleistete Dienste Mannlehen zur Erbleihe, darunter das halbe Schloss und Dorf Schüpf, das halbe Dorf Uiffingen (Offingen) sowie Land zwischen Schweigern (Swygern) und Nieder-Schüpf.\n\nDatum Miltenberg [...] ante sociorum Simonis et Jude apostolorum ...1410.",
+      "english": "Archbishop Johann grants Ritter Thomas von Rosenberg the Elder, in gratitude for services rendered, man’s fiefs in hereditary tenure, including half the castle and village of Schüpf, half the village of Uiffingen, and land between Schweigern and Nieder-Schüpf.\n\nDated at Miltenberg [...] before the feast of the apostles Simon and Jude ... 1410."
     }
   ],
   "facts": [
