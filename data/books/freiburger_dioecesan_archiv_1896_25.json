@@ -1872,6 +1872,9 @@
           "place": "bretzingen"
         },
         {
+          "place": "moeckmuehl"
+        },
+        {
           "place": "rosenberg-town"
         }
       ],
@@ -2810,6 +2813,11 @@
     {
       "german": "1458, 2. Jan., genehmigt Pfalzgraf Friedrich II. einen Tauſch zwiſchen dem Stift Meckmühl und Ulrich v. R., Amtmann daſelbſt.",
       "english": "On January 2, 1458, Count Palatine Friedrich II approved an exchange between Meckmühl Abbey and Ulrich von Rosenberg, its official.",
+      "mention": [
+        {
+          "place": "moeckmuehl"
+        }
+      ],
       "facts": [
         {
           "person": "Ulrich von Rosenberg",

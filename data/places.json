@@ -27,6 +27,7 @@
     "variations": [
       "Adelsheim",
       "Adelotsheim",
+      "Alatzhein",
       "Alatzheim",
       "Alctzh",
       "Adeltzheym",
@@ -1940,6 +1941,24 @@
     "lat": 49.396848,
     "lon": 9.064662,
     "description": "Castle above the Neckar near Guttenbach. The Palatinate pledged it to the von Rosenbergs in 1392."
+  },
+  {
+    "id": "moeckmuehl",
+    "variations": [
+      "Möckmühl",
+      "Meckmuln",
+      "Meckmühl",
+      "Meckmül",
+      "Meckmüle",
+      "Meckmulen",
+      "Meckmull",
+      "Mekmül",
+      "Mockmuhl"
+    ],
+    "category": "city",
+    "lat": 49.3228,
+    "lon": 9.3589,
+    "description": "Town on the Jagst, granted town rights around 1250 by Konrad von Dürn; its collegiate chapter was founded in 1379. Source: https://de.wikipedia.org/wiki/Möckmühl"
   },
   {
     "id": "mommenheim",
