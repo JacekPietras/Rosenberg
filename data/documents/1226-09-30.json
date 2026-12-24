@@ -1,9 +1,7 @@
 {
   "date": "1226-09-30",
   "label": "Uissigheim",
-  "confidence": 0.99,
   "research": "The archival regest names Arnolt von Uissigheim (Ussenkeim) and his son Eberhart among the Gamburg castlemen witnessing Archbishop Siegfried II’s settlement with Bronnbach over woodland at Külsheim. The parallel regest in 1226_1.json has the same dispute, father and son, and witness sequence (https://www.regesta-imperii.de/id/cbbb8c0b-4920-44de-8fa8-6fa32f2e2357). The German regest includes the castlemen that the English translation omits. A study published by the Uissigheim local history site also identifies the pair as Uissigheim castlemen of Gamburg (https://uissigheim.de/wp-content/uploads/2023/10/ARNOLD-VON-UISSIGHEIM.pdf#page=1). The explicit family name and relationship support Uissigheim. The record establishes neither a Schenk or Mönch connection nor the identification of this Eberhart with the later Eberhard Rufus.",
-  "researchCount": 1,
   "entries": [
     {
       "source": "BW, RggEbMz 32 Nr. 519",
@@ -34,13 +32,22 @@
       "place": "bronnbach"
     },
     {
+      "person": "Burkhard",
+      "personTitle": [
+        "Pfarrer von Grünsfeld"
+      ]
+    },
+    {
       "person": "Friedrich von Rannenberg"
     },
     {
-      "place": "grunsfeld"
+      "place": "mainz"
     },
     {
-      "place": "mainz"
+      "place": "rannenberg"
+    },
+    {
+      "person": "Wernher Marschalk"
     }
   ]
 }
