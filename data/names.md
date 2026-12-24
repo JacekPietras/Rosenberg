@@ -134,7 +134,7 @@ Siegmund, Siegemund, Sigismund, Sigmund, Sigmundt
 Sinold, Senold, Senolt, Sienolt, Sinolt, Symolt, Synnolt, Synold, Synolt
 Stephan, Stefan
 Steyn, Stein
-Swicker, Schweiker, Schwicker, Suiger, Swiger, Swigerus, Swigger, Swiggerus
+Swicker, Schweiker, Schwicker, Suiger, Swiger, Swigerus, Swigger, Swiggerus, Swyker
 Thame
 Thomas, Thoma, Thoman
 Tristram

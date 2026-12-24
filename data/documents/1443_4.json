@@ -1,33 +1,32 @@
 {
-  "date": "1443",
-  "label": [
-    "to review",
-    "Proposed: Uissigheim"
-  ],
-  "confidence": 0.98,
-  "research": "The GA 5 U 2192 regest names Konrad von Rosenberg and Peter Veilsförfer, Amtmann zu Erlach, in connection with redemption of seven villages. The Bavarian inventory records the matching correspondence under the variant Vilzdorfer (https://www.gda.bayern.de/fileadmin/user_upload/PDFs_fuer_Publikationen/Archivinventare/11-H-Bd1-RKG-Druck.pdf#page=556). The five villages in the 1443 purchase (1443_8.json) and redemption correspondence of Konrad, his wife Margaretha von Seinsheim and Peter Vilzdorfer (1443_9.json) all occur in Weinsberg's earlier seven-village redemption charter (https://www.leo-bw.de/fr/detail/-/Detail/details/DOKUMENT/labw_findmittel_04/labw-3-192855/Conrad%20von%20Weinsberg%20bekennt%20da%C3%9F%20Ulrich%20und%20Albrecht%20von%20Hohenlohe%20die%20sieben%20D%C3%B6rfer%20Rinderfeld%20Oberndorf%20Streichental%20W). The two additional villages in that charter are Tauberrettersheim and Gaukönigshofen. The letter's seven-village wording therefore fits the wider transaction, although the regest does not list the villages. Konrad and Margaretha hold Sindolsheim tithes in 1448-03-25.json and appear with their son Erasmus in 1451-02-21.json, anchoring the correspondent to Uissigheim.\n\nSecond review. On the recto of GA 5 U 2192 the sender calls Peter his surety against Konrad, lord of Weinsberg, for a purchase of several villages. The subscription identifies the sender as Konrad von Rosenberg, knight. The verso bears a later docket that appears to read Num. 10. The surety, named seller and purchase independently match the imperial court inventory's correspondence at nos. 10–14 (1443_9.json), which names the buyer's wife Margaretha von Seinsheim. The 1442 royal enfeoffment identifies that couple with Gnötzheim (1442-08-04.json). This supports identifying the writer as the Uissigheim knight of Gnötzheim. The passage refers to several villages without enumerating them, so the five-village purchase and the wider seven-village redemption should remain distinct. https://www.landesarchiv-bw.de/plink/?f=3-192878 https://www.gda.bayern.de/gvl/document/9735bdaf-b3c1-4696-9cb5-8b673e8f1c01 https://www.regesta-imperii.de/id/1442-08-04_1_0_13_26_0_25_25\n\nReassessment. The 1458 Würzburg fief reversal follows the five-village purchase within the litigation inventory (1458_4.json, Q 26–28). The inventory distinguishes that group, which descended with the Rosenberg holdings, from Gaukönigshofen and Tauberrettersheim, which passed to Würzburg through Königstein. A separate 1454 parish charter at Wermutshausen names Konrad von Rosenberg as a sealer (1454-12-20.json), placing him in one of the purchased villages before the reversal. The 1443 letter of Kunigunde von Menzingen, widow of Konz Münch von Rosenberg (1443_5.json), shows that Weinsberg also did business with the Mönch family. Her letter concerns Hans von Hirschhorn and an annuity. The decisive link in GA 5 U 2192 is Peter Vilzdorfer as surety for the specific village purchase documented for Konrad and Margaretha of Gnötzheim. https://www.gda.bayern.de/fileadmin/user_upload/PDFs_fuer_Publikationen/Archivinventare/11-H-Bd1-RKG-Druck.pdf#page=552 https://www.gda.bayern.de/gvl/document/6e42910b-9ede-45ce-8f68-9068ba1d1875 https://www.landesarchiv-bw.de/plink/?f=3-115237",
-  "researchCount": 3,
+  "date": "1443-1444",
+  "label": "Uissigheim",
   "entries": [
     {
-      "source": "Hohenlohe-Zentralarchiv Neuenstein GA 5 U 2192",
-      "url": "https://www.landesarchiv-bw.de/plink/?f=3-192878",
-      "german": "Schreiben des Conrad von Rosenberg an Peter Veilsförfer, Amtmann zu Erlach wegen Lösung der sieben Dörfer.\n\nLaufzeit: 1443\n\nUmfang: 1 Urkunde, Papier",
-      "english": "Letter from Konrad von Rosenberg to Peter Veilsförfer, Amtmann zu Erlach, concerning the redemption of the seven villages.\n\nTerm: 1443\n\nExtent: 1 document, paper",
-      "img": [
-        {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000192878%2F03_0000192878_0001_3-192878-1.jpg"
-        },
-        {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000192878%2F03_0000192878_0002_3-192878-2.jpg"
-        }
-      ]
+      "source": "BayHStA, Reichskammergericht 799/I-II",
+      "url": [
+        "https://www.gda.bayern.de/gvl/document/9735bdaf-b3c1-4696-9cb5-8b673e8f1c01",
+        "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++E2F58792-7DBF-4E20-9314-8FC1171B7752&parent_id="
+      ],
+      "german": "Korrespondenz des Konrad von Rosenberg und seiner Ehefrau Margaretha von Seinsheim mit Peter Vilzdorfer als Währbürgen und Konrad von Weinsberg als Verkäufer über die versuchte Wiederlösung der fünf Dörfer 1443-1444 (Nr. 10-14; auch: Q 34);",
+      "english": "Korrespondenz of the Konrad von Rosenberg and seiner Ehefrau Margaretha von Seinsheim with Peter Vilzdorfer as Währbürgen and Konrad von Weinsberg as Verkäufer concerning the versuchte redemption the fünf villages 1443-1444 (Nr. 10-14; also: Q 34);"
     }
   ],
   "facts": [
     {
       "person": "Konrad von Rosenberg",
+      "type": "spouse",
+      "of": "Margaretha von Seinsheim"
+    },
+    {
+      "person": "Konrad von Rosenberg",
       "type": "generic",
-      "content": "Wrote to Peter Veilsförfer, Amtmann zu Erlach, concerning the redemption of the seven villages."
+      "content": "corresponded with his wife Margaretha, Peter Vilzdorfer, and Konrad von Weinsberg about an attempted repurchase of five villages in 1443–1444."
+    }
+  ],
+  "mention": [
+    {
+      "person": "Konrad von Weinsberg"
     }
   ]
 }

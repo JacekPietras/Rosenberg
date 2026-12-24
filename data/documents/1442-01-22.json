@@ -1,9 +1,7 @@
 {
   "date": "1442-01-22",
   "label": "Uissigheim",
-  "confidence": 0.99,
   "research": "The Mainz regest explicitly expands Partenstein as Bartenstein and names Konrad von Rosenberg of that seat with Katherin Schetzlerin as prior pledgees of the Ochsenfurt toll. In 1422-10-25.json, Konrad is explicitly seated at Bartenstein and a charter over the castle chapel is sealed by him and Reinhard von Ussigheim (https://www.landesarchiv-bw.de/plink/?f=3-189430). Lorenz Fries likewise identifies Konrad of Bartenstein and his cousin Anselm in a separate pledge from Bishop Johann of Würzburg (1437_1.json, https://www.historisches-unterfranken.uni-wuerzburg.de/fries/fries-results.php?eintrag=1140). The named seat and family connections identify the Uissigheim house over the Gnötzheim namesake and competing Rosenberg houses. The regest calls Katherin the widow of Hans Suppan and names her as co-pledgee, without specifying a kinship with Konrad. The Mainz catalogue gives 22 January 1442 in its date field and retains the feast of St Peter's Chair in the regest (https://www.ingrossaturbuecher.de/id/source/18484).",
-  "researchCount": 1,
   "entries": [
     {
       "source": "StA Wü, MIB 24 fol. 227v [01]",
@@ -34,9 +32,6 @@
       "personTitle": [
         "Ritter"
       ]
-    },
-    {
-      "place": "partenstein"
     },
     {
       "place": "schweinfurt"
