@@ -859,6 +859,34 @@ test('shared person parser returns the same coordinated names for English and Ge
   }
 });
 
+test('links the widowed sisters Katharina and Brigitta to their von Rosenberg birth family', () => {
+  const source = 'for the widowed sisters Katharina and Brigitta von Seckendorf, née von Rosenberg, with properties and rights';
+  const scenarioPlaces = [...places, { variations: ['Seckendorf', 'Seckendorff'] }];
+  const settings = [projectTitles, connectors, particles, projectNames, byNames, scenarioPlaces];
+  const scoped = buildDocumentPersonPatterns([source], ...settings);
+  const full = buildSourcePersonPattern(projectNames, particles, scenarioPlaces, projectTitles, connectors, byNames);
+  for (const [sourcePattern, coordinated] of [[scoped.source, scoped.coordinated], [full, null]]) {
+    const result = findPersonNameMentions(source, ...settings, sourcePattern, [], coordinated);
+    assert.deepEqual(result.singles, []);
+    assert.deepEqual(result.coordinated.map(({ text, members }) => ({ text, members })), [{
+      text: 'Katharina and Brigitta von Seckendorf, née von Rosenberg',
+      members: [
+        { route: 'Katharina von Rosenberg', titles: ['von Seckendorf'] },
+        { route: 'Brigitta von Rosenberg', titles: ['von Seckendorf'] },
+      ],
+    }]);
+  }
+});
+
+test('a trailing birth name attaches to the last member of a list without a shared kinship term', () => {
+  const source = 'Katharina and Brigitta von Seckendorf, née von Rosenberg';
+  const scenarioPlaces = [...places, { name: 'Seckendorf' }];
+  const settings = [projectTitles, connectors, particles, projectNames, byNames, scenarioPlaces];
+  const { source: sourcePattern, coordinated } = buildDocumentPersonPatterns([source], ...settings);
+  const result = findPersonNameMentions(source, ...settings, sourcePattern, [], coordinated);
+  assert.deepEqual(result.coordinated[0]?.routes, ['Katharina von Seckendorf', 'Brigitta von Rosenberg']);
+});
+
 test('does not attach Rudolf von Rosenberg to the preceding unrelated names', () => {
   const source = 'Benedikt Francke the Elder, the Council of Bautzen, Andreas Hentzsche, and Rudolf von Rosenberg.';
   assert.deepEqual(coordinatedByNameRouteNames(source, projectTitles, connectors, particles,

@@ -68,6 +68,20 @@ test('coordinated links keep uncertain given-name annotations in their labels', 
   assert.match(rendered, /person=Georg%20Christoph%20von%20Rosenberg">Georg \(Johan\?\) Christoph von Rosenberg<\/a>/u);
 });
 
+test('links Brigitta to her birth name in the widowed sisters passage', () => {
+  const { inlineMarkup } = createMarkupRenderer({ state: {
+    personNamesText: '# Women\nKatharina\nBrigitta',
+    nobiliaryParticlesText: 'von',
+    nameConnectorsText: '// birth-name markers\nnée',
+    byNamesText: 'Schenk',
+    places: [{ name: 'Seckendorf' }, { name: 'Rosenberg' }],
+  } });
+  const source = 'for the widowed sisters Katharina and Brigitta von Seckendorf, née von Rosenberg, with properties and rights';
+  const rendered = inlineMarkup(source);
+  assert.match(rendered, /href="\?person=Brigitta%20von%20Rosenberg">Brigitta von Seckendorf<\/a>/u);
+  assert.equal(rendered.replace(/<[^>]+>/gu, ''), source);
+});
+
 test('does not repeat a coordinated by-name before its trailing residence title', async () => {
   const files = ['names.md', 'nobiliary_particles.md', 'places.json', 'by-names.md', 'name-connectors.md', 'titles-age.md', 'titles-office.md'];
   const [names, particles, placesJson, byNames, connectors, ageTitles, officeTitles] = await Promise.all(files

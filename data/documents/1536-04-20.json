@@ -1,12 +1,7 @@
 {
   "date": "1536-04-20",
-  "label": [
-    "to review",
-    "Proposed: Uissigheim"
-  ],
-  "confidence": 0.99,
+  "label": "Uissigheim",
   "research": "The Mainz register regest names Barbara von Rosenberg, now wife of Hans von Ehrenberg, her Aschhausen children's guardian Lorentz von Rosenberg, and Zeisolf von Rosenberg zu Halberstetten, Amtmann zu Jagsberg. The 1533 settlement names the same widow, sons and guardians and gives Zeisolf and Konrad roles in the arbitration (1533-01-30.json, https://www.landesarchiv-bw.de/plink/?f=2-528563). The Würzburg register records Zaisolf taking the inherited Haltenbergstetten castle and market back as fiefs in 1520 (1520-01-30.json, https://www.historisches-unterfranken.uni-wuerzburg.de/fries/fries-results.php?eintrag=3266). The 1549 Ahorn charter also names the Haltenbergstetten Zaisolf as Lorenz zu Rosenberg's Vetter (1549_4.json, https://www.gda.bayern.de/gvl/document/ac0c385d-9a3d-4ec2-ae3e-47a38dea0b9e). The distinctive seat and repeated household and kin ties support the Bauland house and distinguish it from Mönch and Schenk.",
-  "researchCount": 1,
   "entries": [
     {
       "source": "StA Wü, MIB 54 fol. 162v",
@@ -35,11 +30,18 @@
   ],
   "mention": [
     {
-      "place": "baldersheim"
+      "place": "aschhausen"
     },
     {
       "person": "Bernhard von Berlichingen",
       "personTitle": [
+        "Ritter"
+      ]
+    },
+    {
+      "person": "Georg Truchsess von Baldersheim",
+      "personTitle": [
+        "Amtmann zu Röttingen",
         "Ritter"
       ]
     },
@@ -54,9 +56,6 @@
       "personTitle": [
         "Ritter"
       ]
-    },
-    {
-      "place": "roettingen"
     },
     {
       "person": "Zaisolph von Rosenberg",

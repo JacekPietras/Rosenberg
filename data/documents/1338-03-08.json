@@ -52,10 +52,28 @@
   ],
   "mention": [
     {
+      "place": "aschhausen"
+    },
+    {
       "place": "bronnbach"
     },
     {
+      "person": "Heinrich von Aschhausen"
+    },
+    {
       "place": "hochhausen"
+    },
+    {
+      "person": "Konrad von Aschhausen",
+      "personTitle": [
+        "der Ältere"
+      ]
+    },
+    {
+      "person": "Konrad von Aschhausen",
+      "personTitle": [
+        "der Jüngere"
+      ]
     }
   ]
 }

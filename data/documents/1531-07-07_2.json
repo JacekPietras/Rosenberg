@@ -1,13 +1,8 @@
 {
   "date": "1531-07-07",
   "place": "Aschaffenburg - Stadt [2]",
-  "label": [
-    "to review",
-    "Proposed: Uissigheim"
-  ],
-  "confidence": 0.99,
+  "label": "Uissigheim",
   "research": "The German register regest names Lorenz von Rosenberg, Hans von Berlichingen and Stefan Rüdt as guardians for the children of Hans Georg von Aschhausen. The surviving original's catalog entry confirms the guardians and identifies the same appointment (1531-07-07_1.json, https://www.landesarchiv-bw.de/plink/?f=2-528562). It reads Wolf Dietrich as one child, where the register abstract lists Wolff and Diethrich separately. The follow-up Aschhausen restitution (1531-07-13.json) styles the guardian Lorentz von Rosenberg zu Rosenberg and names the widow Barbara née von Rosenberg. The 1533 settlement (1533-01-30.json, https://www.landesarchiv-bw.de/plink/?f=2-528563) confirms Barbara's birth name and repeats Lorenz's guardianship alongside the involvement of Zeisolf and Konrad von Rosenberg. Lorenz's seat and the continuing guardianship establish the Bauland connection and distinguish the family from Mönch and Schenk.",
-  "researchCount": 1,
   "entries": [
     {
       "source": "StA Wü, MIB 60 fol. 189 [01]",
@@ -32,6 +27,9 @@
       "personTitle": [
         "Erzbischof zu Mainz"
       ]
+    },
+    {
+      "person": "Hans Georg von Aschhausen"
     },
     {
       "person": "Hans von Berlichingen"

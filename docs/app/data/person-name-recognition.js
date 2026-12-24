@@ -218,6 +218,12 @@ function givenNameSequence(given) {
   return `${given}(?:\\s+${given}|\\s*${UNCERTAIN_NAME_NOTE})*`;
 }
 
+function birthSurnameSource(alt, given, particle, place) {
+  return alt.birth
+    ? `[\\s,;]+\\(?\\s*(?:${alt.birth})[\\s,;]+(?:(?:${given}|${alt.byName || never})\\s+)?${particle}\\s+${place}(?:\\s*\\))?`
+    : never;
+}
+
 function composeSourceSource(d, byNameVariant = '') {
   const { alt } = d;
   const N = LETTER_AFTER;
@@ -251,9 +257,7 @@ function composeSourceSource(d, byNameVariant = '') {
   const placeClause = `${place}(?:[\\s,;]+(?:zu|zum|an|resident\\s+at)\\s+${place})*`;
   const designation = alt.connector
     ? `(?:[\\s,;]+(?:${alt.connector})[\\s,;]+${particle}\\s+${placeClause})?` : '';
-  const birth = alt.birth
-    ? `[\\s,;]+\\(?\\s*(?:${alt.birth})[\\s,;]+(?:(?:${given}|${alt.byName || never})\\s+)?${particle}\\s+${place}\\s*\\)?`
-    : never;
+  const birth = birthSurnameSource(alt, given, particle, place);
   const withOptionalBrackets = (part) => `(?:\\[(?=[^\\]\\n]*\\])\\s*${part}\\s*\\]|${part})`;
   const byNameFamily = `(?:von\\s+(?:und|u\\.|and)\\s+zu|${particle})\\s+${place}`;
   const byNameSurname = alt.byName
@@ -290,7 +294,8 @@ function composeCoordinatedSource(d, byNameVariant = '') {
   ].filter(Boolean).join('|');
   const byName = byNameVariant ? `(?:${alt.byName})${N}${byNameVariant}` : alt.byName;
   const surname = `(?<byName>${byName})(?:\\s+(?<byNameParticle>${alt.particle})\\s+(?<byNamePlace>${alt.place}))?|(?<particle>${alt.particle})\\s+(?<place>${alt.place})`;
-  return `${LETTER_BEFORE}(?<givenList>${givenItem}(?:\\s*,\\s*${givenItem})*(?:\\s*,?\\s+(?:and|und)\\s+${givenItem}))(?:,?\\s+brothers)?\\s+(?<surname>${surname})(?:[,\\s]+(?<sharedTitle>${sharedTitle}))?${N}`;
+  const birth = birthSurnameSource(alt, given, `(?:${alt.particle})`, place);
+  return `${LETTER_BEFORE}(?<givenList>${givenItem}(?:\\s*,\\s*${givenItem})*(?:\\s*,?\\s+(?:and|und)\\s+${givenItem}))(?:,?\\s+brothers)?\\s+(?<surname>${surname})(?:[,\\s]+(?<sharedTitle>${sharedTitle}))?${N}(?<birth>${birth})?${N}`;
 }
 
 export function buildSourcePersonPattern(namesText, particlesText, places, titleText = '', connectorText = '', byNamesText = '') {
@@ -820,7 +825,7 @@ export function coordinatedByNameMatches(text, titleText = '', connectorText = '
   const splitGiven = (list) => list.split(/\s*,\s*(?:(?:and|und)\s+)?|\s+(?:and|und)\s+/iu).map((name) => name.trim());
   const matches = [];
   for (const match of value.matchAll(pattern)) {
-    const { givenList, sharedTitle = '' } = match.groups;
+    const { givenList, sharedTitle = '', birth = '' } = match.groups;
     let surnameText = match.groups.surname;
     const byName = match.groups.byName && canonicalByName(match.groups.byName);
     if (match.groups.byName && !byName) continue;
@@ -832,14 +837,16 @@ export function coordinatedByNameMatches(text, titleText = '', connectorText = '
     }
     const givenNames = splitGiven(givenList);
     const shared = sharedTitle ? `, ${sharedTitle}` : '';
+    // An explicit list of sisters can share the trailing birth surname.
+    const sharedBirth = birth && /\b(?:sisters|Schwestern)\s+$/iu.test(value.slice(0, match.index)) ? birth : '';
     const lead = titlesBefore(value, match.index, d);
-    const last = analyze(`${givenNames.at(-1)} ${surnameText}${shared}`, d);
+    const last = analyze(`${givenNames.at(-1)} ${surnameText}${shared}${birth}`, d);
     // A realm or office title before the first name keeps that person apart from the shared surname.
     if (lead && !last.attached && d.alt.routeTitle && new RegExp(`(?:${d.alt.routeTitle})${LETTER_AFTER}`, 'iu').test(lead)) continue;
     const members = givenNames.map((given, index) => {
       const leading = index === 0 ? lead : '';
       if (index === givenNames.length - 1 && !leading) return { route: last.route, titles: last.titles };
-      const own = last.attached ? given : `${given} ${surnameText}${shared}`;
+      const own = last.attached ? given : `${given} ${surnameText}${shared}${sharedBirth}`;
       const { route, titles } = analyze(`${leading}${own}`, d);
       return { route, titles };
     });

@@ -1,12 +1,7 @@
 {
   "date": "1532-01-04",
-  "label": [
-    "to review",
-    "Proposed: Uissigheim"
-  ],
-  "confidence": 0.99,
+  "label": "Uissigheim",
   "research": "The Mainz register regest names Barbara von Aschhausen, née von Rosenberg, and her children's guardian Lorentz von Rosenberg zu Rosenberg. The approval fulfills the undertaking in 1531-07-13.json, which names the same widow, the same two guardians and the same Aschhausen restitution. The 1533 settlement independently identifies Barbara and records the continuing guardianship (1533-01-30.json, https://www.landesarchiv-bw.de/plink/?f=2-528563). The Landesarchiv JL 425 index identifies Lorenz zu Rosenberg with the Waldmannshofen branch (https://www.landesarchiv-bw.de/stal/findbuecher/JL425_Personenindex.pdf#page=151), distinguishing this Bauland family from Mönch and Schenk.",
-  "researchCount": 1,
   "entries": [
     {
       "source": "StA Wü, MIB 60 fol. 363",
@@ -27,16 +22,28 @@
   ],
   "mention": [
     {
+      "place": "aschhausen"
+    },
+    {
+      "person": "Barbara von Aschhausen"
+    },
+    {
+      "person": "Barbara von Rosenberg",
+      "personTitle": [
+        "von Aschhausen"
+      ]
+    },
+    {
       "person": "Erzbischof Albrecht",
       "personTitle": [
         "Erzbischof zu Mainz"
       ]
     },
     {
-      "person": "Hans von Berlichingen"
+      "person": "Hans Georg von Aschhausen"
     },
     {
-      "place": "rosenberg-town"
+      "person": "Hans von Berlichingen"
     }
   ]
 }
