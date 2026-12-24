@@ -19,7 +19,7 @@ Winther, Winter
 Seman
 Langmantel, Langmantlin, Langmantelin, Langenmantel, Langmentlin
 Pilgrim, Pilgerim, Bilgeryn, Bilgerin, Pilgerin
-Marschalk, Marschalken, Marschalkin, Marſchalk, Marschalch, Marschall, Marschalkein, Marschalkinn
+Marschalk, Marschalken, Marschalkin, Marſchalk, Marschalch, Marschall, Marschalkein, Marschalkinn, Marshalk
 Rüd, Rude, Rüdt, Rüde, Ruedt, Rudde
 Truchsess, truchsessen, Truchseß, Truchſeß, Truchsesen, Truchſeſſen, Truchssess, Truchsezz, Truchsezzen, Truchsessein
 Landschad, Landschade, Landschaden, Lantschad, Lantschade, Landschadt, Landtschad, Landtschadt, Landschadin, Landſchadin
