@@ -1475,6 +1475,13 @@
     "showOnMap": false
   },
   {
+    "id": "horneck",
+    "variations": [
+      "Horneck"
+    ],
+    "showOnMap": false
+  },
+  {
     "id": "hutten",
     "variations": [
       "Hutten",
@@ -2325,13 +2332,6 @@
       "Polheim",
       "Pollheim",
       "Pohlheim"
-    ],
-    "showOnMap": false
-  },
-  {
-    "id": "horneck",
-    "variations": [
-      "Horneck"
     ],
     "showOnMap": false
   },
