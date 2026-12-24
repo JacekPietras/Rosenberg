@@ -17,7 +17,7 @@ Pahl, Pfahl, Pfal, Phal
 Hund, Hundt
 Winther, Winter
 Seman
-Langmantel, Langmantlin, Langmantelin
+Langmantel, Langmantlin, Langmantelin, Langenmantel, Langmentlin
 Pilgrim, Pilgerim, Bilgeryn, Bilgerin, Pilgerin
 Marschalk, Marschalken, Marschalkin, Marſchalk, Marschalch, Marschall, Marschalkein, Marschalkinn
 Rüd, Rude, Rüdt, Rüde, Ruedt, Rudde

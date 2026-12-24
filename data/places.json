@@ -1740,6 +1740,15 @@
     "showOnMap": false
   },
   {
+    "id": "augsburg",
+    "variations": [
+      "Augsburg",
+      "Augßburg",
+      "Augspurg"
+    ],
+    "showOnMap": false
+  },
+  {
     "id": "leuchtenberg",
     "variations": [
       "Leuchtenberg"
