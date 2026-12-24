@@ -33,16 +33,21 @@ export function createMarkupRenderer({ state }) {
     for (const group of coordinated) {
       let givenIndex = 0;
       const sharedResidenceTitle = group.residenceSurface;
+      let suffix = text.slice(group.givenListEnd, group.end);
+      const linkEntireSuffix = !group.brothersAfterList && Boolean(group.birthSurface);
+      const surnameLabel = linkEntireSuffix ? suffix
+        : ` ${group.surnameText}${sharedResidenceTitle ? ` ${sharedResidenceTitle}` : ''}`;
       const givenListPattern = new RegExp(`(?:${group.givenNames.map((name) => name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})`, 'giu');
       const linkedGivenList = group.givenList.replace(givenListPattern, (givenName) => {
         const routeIndex = givenIndex++;
         const route = group.routes[routeIndex];
         const label = routeIndex === group.routes.length - 1 && !group.brothersAfterList
-          ? `${givenName} ${group.surnameText}${sharedResidenceTitle ? ` ${sharedResidenceTitle}` : ''}` : givenName;
+          ? `${givenName}${surnameLabel}` : givenName;
         return `<a class="person-link ${personMentionClass(route, state.nameConnectorsText, state.nobiliaryParticlesText)}" href="?person=${encodeURIComponent(route)}">${escapeHtml(label)}</a>`;
       });
-      let suffix = text.slice(group.givenListEnd, group.end);
-      if (!group.brothersAfterList) {
+      if (linkEntireSuffix) {
+        suffix = '';
+      } else if (!group.brothersAfterList) {
         suffix = suffix.replace(group.surnameSurface, '').replace(/^\s+/u, '');
         if (sharedResidenceTitle) suffix = suffix.replace(sharedResidenceTitle, '').replace(/^\s+/u, '');
       }

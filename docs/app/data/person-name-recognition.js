@@ -862,6 +862,7 @@ export function coordinatedByNameMatches(text, titleText = '', connectorText = '
       givenNames,
       surnameText,
       surnameSurface: match.groups.surname,
+      birthSurface: birth,
       titles: sharedTitle ? analyze(`Hans von Xx${shared}`, d).titles : [],
       residenceSurface: /^(?:zu|zum)\s/iu.test(sharedTitle) ? sharedTitle : '',
       routes: members.map((member) => member.route),

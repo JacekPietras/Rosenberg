@@ -4,7 +4,7 @@ import test from 'node:test';
 import { moduleUrl } from './browser-module.mjs';
 
 const { parsePlaces, findPlaceByName, buildPlacePattern, buildPersonPattern, buildSourcePersonPattern } = await import(await moduleUrl(new URL('../docs/app/data/entities.js', import.meta.url)));
-const { personMentionClass } = await import(await moduleUrl(new URL('../docs/app/data/person-name-recognition.js', import.meta.url)));
+const { buildDocumentPersonPatterns, findPersonNameMentions, personMentionClass } = await import(await moduleUrl(new URL('../docs/app/data/person-name-recognition.js', import.meta.url)));
 const { createMarkupRenderer } = await import(await moduleUrl(new URL('../docs/app/rendering/markup.js', import.meta.url)));
 
 test('place matching accepts historical s forms and resolves the stored name', () => {
@@ -68,18 +68,27 @@ test('coordinated links keep uncertain given-name annotations in their labels', 
   assert.match(rendered, /person=Georg%20Christoph%20von%20Rosenberg">Georg \(Johan\?\) Christoph von Rosenberg<\/a>/u);
 });
 
-test('links Brigitta to her birth name in the widowed sisters passage', () => {
-  const { inlineMarkup } = createMarkupRenderer({ state: {
+test('includes Brigitta’s birth surname in the clickable text of the widowed sisters passage', () => {
+  const places = [{ name: 'Seckendorf' }, { name: 'Rosenberg' }];
+  const state = {
     personNamesText: '# Women\nKatharina\nBrigitta',
     nobiliaryParticlesText: 'von',
     nameConnectorsText: '// birth-name markers\nnée',
     byNamesText: 'Schenk',
-    places: [{ name: 'Seckendorf' }, { name: 'Rosenberg' }],
-  } });
+    places,
+    placePattern: buildPlacePattern(places),
+  };
+  const { inlineMarkup } = createMarkupRenderer({ state });
   const source = 'for the widowed sisters Katharina and Brigitta von Seckendorf, née von Rosenberg, with properties and rights';
   const rendered = inlineMarkup(source);
-  assert.match(rendered, /href="\?person=Brigitta%20von%20Rosenberg">Brigitta von Seckendorf<\/a>/u);
+  assert.match(rendered, /href="\?person=Brigitta%20von%20Rosenberg">Brigitta von Seckendorf, née von Rosenberg<\/a>, with properties and rights$/u);
   assert.equal(rendered.replace(/<[^>]+>/gu, ''), source);
+
+  const settings = ['', state.nameConnectorsText, state.nobiliaryParticlesText, state.personNamesText, state.byNamesText, places];
+  const patterns = buildDocumentPersonPatterns([source], ...settings);
+  const mentions = findPersonNameMentions(source, ...settings, patterns.source, [], patterns.coordinated);
+  state.documentPersonNameLookup = () => mentions;
+  assert.equal(inlineMarkup(source), rendered);
 });
 
 test('does not repeat a coordinated by-name before its trailing residence title', async () => {

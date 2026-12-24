@@ -1,12 +1,7 @@
 {
   "date": "1483",
-  "label": [
-    "to review",
-    "Proposed: Uissigheim"
-  ],
-  "confidence": 0.9,
+  "label": "Uissigheim",
   "research": "The abstract concerns an appeal involving Martin von Ussigheim, Karl Mertin and Simon von Adelsheim; no Rosenberg is named. The historic relationship between Uissigheim and the Rosenbergs of the Uissigheim house does not establish Martin’s kinship or the reason this individual dispute is included; the full letter may clarify.\n\nReassessment: The tentative Herrenzimmern reading fits the Martin von Uissigheim who litigated grazing rights there in 1463-06-16.json. 1482-03-10.json independently names the same pair, Martin von Uissigheim and Simon von Adelsheim, as opposing parties over a Wachbach purchase. The 1483 letter therefore concerns the lay Uissigheim landholder, who appears as a co-obligor with Ulrich von Rosenberg in 1460-02-08_1.json and as co-sealer with Arnold von Rosenberg in 1468-06-07.json. The relationship between the Uissigheim and Boxberg Rosenberg houses is independently attested in 1406-09-04.json, which names Reinhard von Uissigheim as Arnold of Boxberg’s Vetter. These records support the Uissigheim family context. The precise degree of Martin’s kinship and the subject of the 1483 summons remain open. The later canon of the same name is attested from 1505. https://www.landesarchiv-bw.de/plink/?f=3-141792 https://www.monasterium.net/mom/DE-StALB/DOKommendeMergentheimI/B_249_U_208/charter https://personendatenbank.germania-sacra.de/index/gsn/021-01203-001\n\nReassessment. The proposed Uissigheim label concerns Martin of the noble Uissigheim house. The 1474 notarial instrument (1474-05-11_3.json) gives Martin the same Ussickeim spelling and ties his dispute to the rights reserved when Reinhart von Uissigheim bought Herrenzimmern in 1423. This adds a concrete family-property connection to the independent 1482 Wachbach award naming Martin and the same Simon von Adelsheim. Martin’s 1468 co-sealing with Arnold von Rosenberg also describes them both as Junker. The Bavarian catalogue lists Miscellanea 5984 as an analog holding at Staatsarchiv Kitzingen and retains the question mark on Herrenzimmern. The underlying matter of the 1483 summons and Martin’s precise relationship to the Boxberg Rosenbergs remain open. https://www.monasterium.net/mom/DE-StALB/DOKommendeMergentheimI/B_249_U_254/charter https://www.monasterium.net/mom/DE-StALB/DOKommendeMergentheimI/B_249_U_208/charter https://www.monasterium.net/mom/DE-StALB/DOKommendeMergentheimII/B_250_U_87/charter https://www.gda.bayern.de/gvl/document/f96ce28e-eea4-4d46-bb09-d82fc268d1e7",
-  "researchCount": 3,
   "entries": [
     {
       "source": "StAWü, Miscellanea 5984",
@@ -15,12 +10,12 @@
         "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++4D2A6950-5451-4193-A28C-1B03C363A4D5&parent_id="
       ],
       "german": "Schreiben des Kurfürsten Philipp von der Pfalz an den Landrichter Georg von Giech wegen Ladung seines durch Marten von Ussickeim zu Herrenzymmern? und Karl Mertin zu Nördlingen verklagten Vasallen Symon von Adoltzheimvor das Landgericht zu Wirzburg",
-      "english": "Letter from Elector Philipp of the Palatinate to the provincial judge Georg von Giech concerning the summons before the provincial court at Würzburg of his vassal Symon von Adoltzheim, sued by Marten von Ussickeim zu Herrenzymmern? and Karl Mertin of Nördlingen."
+      "english": "Letter from Elector Philipp of the Palatinate to the provincial judge Georg von Giech concerning the summons before the provincial court at Würzburg of his vassal Symon von Adoltzheim, sued by Martin von Uissigheim zu Herrenzymmern? and Karl Mertin of Nördlingen."
     }
   ],
   "facts": [
     {
-      "person": "Marten von Uissigheim",
+      "person": "Martin von Uissigheim",
       "type": "generic",
       "content": "Was among those who brought a complaint against Simon von Adelsheim before the Würzburg regional court."
     }
@@ -28,9 +23,6 @@
   "mention": [
     {
       "person": "Seman von Adelsheim"
-    },
-    {
-      "place": "uissigheim"
     },
     {
       "place": "wurzburg"
