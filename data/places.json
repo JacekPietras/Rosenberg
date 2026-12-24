@@ -2985,6 +2985,17 @@
     "showOnMap": false
   },
   {
+    "id": "tauberrettersheim",
+    "variations": [
+      "Tauberrettersheim",
+      "Tuberrettersheim"
+    ],
+    "category": "village",
+    "lat": 49.49374,
+    "lon": 9.93798,
+    "description": "Village and municipality in the Würzburg district, Bavaria. Sources: OpenStreetMap https://www.openstreetmap.org/node/240086473 ; Wikipedia https://de.wikipedia.org/wiki/Tauberrettersheim"
+  },
+  {
     "id": "thanne",
     "variations": [
       "Thanne",
