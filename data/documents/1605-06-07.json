@@ -30,7 +30,10 @@
       "place": "bibra"
     },
     {
-      "person": "Brigitta von Seckendorf"
+      "person": "Brigitta von Rosenberg",
+      "personTitle": [
+        "von Seckendorf"
+      ]
     },
     {
       "person": "Christoph von Brunn"
@@ -45,10 +48,10 @@
       "person": "Hans Dietrich Geyer"
     },
     {
-      "person": "Katharina von Seckendorf"
-    },
-    {
-      "place": "rosenberg-town"
+      "person": "Katharina von Rosenberg",
+      "personTitle": [
+        "von Seckendorf"
+      ]
     }
   ]
 }
