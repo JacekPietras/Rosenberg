@@ -135,6 +135,15 @@
     "showOnMap": false
   },
   {
+    "id": "augsburg",
+    "variations": [
+      "Augsburg",
+      "Augßburg",
+      "Augspurg"
+    ],
+    "showOnMap": false
+  },
+  {
     "id": "baldersheim",
     "variations": [
       "Baldersheim",
@@ -1736,15 +1745,6 @@
       "Lentersheym",
       "Lantheresheim",
       "Lantherseheim"
-    ],
-    "showOnMap": false
-  },
-  {
-    "id": "augsburg",
-    "variations": [
-      "Augsburg",
-      "Augßburg",
-      "Augspurg"
     ],
     "showOnMap": false
   },
