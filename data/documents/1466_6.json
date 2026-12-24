@@ -7,15 +7,26 @@
   "confidence": 0.97,
   "research": "The regest identifies the addressee as Hermann Morhardt. The recto expressly refers to business at Münster and bears the same Friedrich signature form as the Münster letter to Hohenlohe in 1466_3.json. The Neubronn letter 1466_4.json also addresses Hermann and refers to Friedrich's own Schultheiß. Together these letters connect Morhardt with the Friedrich whose Neubronn fief is documented in 1463-08-14.json. The link rests on the locality and shared correspondent, with no explicit pedigree in this letter. A Neuenstein charter also attests Morhardt in Kraft and Albrecht's Hohenlohe circle. https://www.landesarchiv-bw.de/plink/?f=3-189202\n\nFurther research. The original address gives Hermann Morhart a more specific identification than the regest: it styles him the current Amtmann at Orengau (Öhringen). The recto refers to a previous letter and asks him to come or send someone to deal with the Münster matter. The official address and the near-identical Friedrich subscriptions in 1466_3.json, 1466_4.json and this letter support reading them as correspondence from the same Friedrich about nearby holdings. The 1463 Neubronn charter identifies the likely sender as Ritter Konrad’s son, and the 1503 Münster agreement independently fixes the Haltenbergstetten house’s interest in that village. The 1466 letter gives no patronymic. https://www.landesarchiv-bw.de/plink/?f=3-190119 https://www.landesarchiv-bw.de/plink/?f=3-74939 https://www.landesarchiv-bw.de/plink/?f=3-151993 https://de.wikisource.org/wiki/Beschreibung_des_Oberamts_Oehringen/Kapitel_B_1\n\nReassessment. The recto specifies dues at Münster and is dated Wednesday after St Kilian, corresponding to 9 July 1466. The separately addressed letter to Münster's Dorfmeister and community (1466_8.json) bears the same two-line subscription and explicitly frames Hohenlohe's tax demand in terms of Friedrich's own share in the village. This shows why Morhardt was dealing with Friedrich in the first place. The dispute over shared rights fits the later tax settlement with Zeisolf of Haltenbergstetten (1503_3.json, 1503_5.json), while the same sender's Neubronn correspondence and the 1463 investiture make Friedrich son of Ritter Konrad the strongest identification. The July letter does not name his father. https://www.landesarchiv-bw.de/plink/?f=3-190122 https://www.landesarchiv-bw.de/plink/?f=3-631244 https://www.landesarchiv-bw.de/plink/?f=3-74939",
   "researchCount": 3,
+  "transcribed": true,
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein GA 5 U 1231",
       "url": "https://www.landesarchiv-bw.de/plink/?f=3-190119",
-      "german": "Schreiben Friedrich von Rosenberg an Hermann Morhardt.\n\nUmfang: 1 Schr.",
-      "english": "Letter from Friedrich von Rosenberg to Hermann Morhardt.\n\nExtent: 1 document",
+      "summary": "Schreiben Friedrich von Rosenberg an Hermann Morhardt.\n\nUmfang: 1 Schr.",
+      "german": "Mein fruntliche dinste zuuor lieben frunde Ir habt mir nichste geschriben beruren ernerung\nder gulte vnd zinse zu Munster bin ich deszmals nit anheimisch gewest vnd lan uch\nwissen das ich hie zwischen vnd heut vber acht tage do bey nit gesin mage\nnach darzu geschicken wer es aber uch eben vnd gemeynte So wist ich heut\nvber acht tage darzu kummen ader schicken vnd mit uch do in handeln waß in den\ndingen nutz vnd notturfftig wer vnd des uwer verschriben antwort datum uff\nmittwochen nach sand kylians tag Anno etc lxx°[?]\nfriderich von\nrosemberg",
+      "english": "My friendly service first, dear friends. You recently wrote to me concerning the renewal of the dues (Gült) and rents at Münster. I was not at home at that time, and I let you know that between now and a week from today I can neither be present for it\nnor send anyone to it. If, however, it suits you and is your wish, I could come or send someone to it a week from today, and there deal with you on whatever may be useful and necessary in these matters. And [I await] your written answer to this. Given on Wednesday after Saint Kilian's day, in the year etc. [14]70 [?].\nFriedrich von Rosenberg",
       "img": [
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000190119%2F03_0000190119_0001_3-190119-1.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000190119%2F03_0000190119_0001_3-190119-1.jpg",
+          "regions": [
+            {
+              "x": 0.1437,
+              "y": 0.0957,
+              "width": 0.5584,
+              "height": 0.3389,
+              "name": "text"
+            }
+          ]
         },
         {
           "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000190119%2F03_0000190119_0002_3-190119-2.jpg"
@@ -27,7 +38,14 @@
     {
       "person": "Friedrich von Rosenberg",
       "type": "generic",
-      "content": "Wrote to Hermann Morhardt."
+      "content": "wrote to Hermann Morhardt in reply to a letter concerning the renewal of the dues (Gült) and rents at Münster.",
+      "date": "1470-07-11"
+    },
+    {
+      "person": "Friedrich von Rosenberg",
+      "type": "generic",
+      "content": "offered to come or send someone a week later to deal with Hermann Morhardt on the Münster dues and rents, being unable to attend or send anyone sooner.",
+      "date": "1470-07-11"
     }
   ]
 }

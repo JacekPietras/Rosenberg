@@ -7,15 +7,26 @@
   "confidence": 0.98,
   "research": "The regest gives only the addressee, but the verso names Friedrich von Rosenberg and the recto appears to refer to his Schultheiß at Neubronn. 1466_4.json likewise concerns Friedrich's own Schultheiß there, and 1463-08-14.json names Friedrich and Konrad, sons of Ritter Konrad von Rosenberg, as joint holders of Neubronn. The apparent reading and the reciprocal correspondence support Uissigheim. The sender and the details of the dispute remain less clear than the identification in the 1463 charter.\n\nReassessment. The verso addresses Friedrich von Rosenberg, and the recto refers to his Schultheiß at Neubronn and to his letter. This closely matches 1466_4.json, in which Friedrich addresses Hermann, says the bearer is his own Schultheiß at Neubronn, and asks for relief from the tax demand. The reply’s short signature appears to read Hermann. The matching subject and address point to Hermann Morhardt, independently named in 1466_6.json, although the reply alone does not give a clear surname. LEO-BW independently identifies Neubronn near Weikersheim as part of the Haltenbergstetten holdings the Rosenbergs took as a Würzburg fief in 1458. The 1463 deed names the addressee’s best-supported identity, Friedrich son of Ritter Konrad, who held Neubronn jointly with his brother Konrad. https://www.landesarchiv-bw.de/plink/?f=3-190117 https://www.landesarchiv-bw.de/plink/?f=3-190119 https://www.landesarchiv-bw.de/plink/?f=3-74939 https://www.leo-bw.de/de/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/3883/Neubronn%2B%2BWeikersheim%2BTBB\n\nFurther research. The recto specifically acknowledges Friedrich’s letter and reports the Schultheiß at Neubronn’s claim that he owed no tax because he held no land from the Hohenlohe side. The reply then discusses his holdings at Weikersheim. This exchange fits the original in 1466_4.json, in which Friedrich introduces the bearer to Hermann as his own Schultheiß at Neubronn and asks for relief. The Bavarian state archive inventory records the 1443 purchase and 1458 fief acknowledgment for the same Neubronn by Konrad von Rosenberg. The 1463 enfeoffment of Konrad’s sons is the decisive identity evidence. The reply’s short signature supports Hermann as sender, and the surname still depends on the associated correspondence. https://www.landesarchiv-bw.de/plink/?f=3-190118 https://www.gda.bayern.de/fileadmin/user_upload/PDFs_fuer_Publikationen/Archivinventare/11-H-Bd1-RKG-Druck.pdf#page=552",
   "researchCount": 3,
+  "transcribed": true,
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein GA 5 U 1230",
       "url": "https://www.landesarchiv-bw.de/plink/?f=3-190118",
-      "german": "Schreiben an Friedrich von Rosenberg",
-      "english": "Letter to Friedrich von Rosenberg",
+      "summary": "Schreiben an Friedrich von Rosenberg",
+      "german": "Myne willige dinste zuuor lieber Jonncker Fritz uff hute ist mir erste uwer schrieffte\nzukomen dorynn Ir meldet wie uff uweren schultheißen zu Newenprunn der nit meiner gnedigen\nherrn sy noch kein gut von In habe steure gesatzt sey vnd bittet die abzustellen\nInnhalt uwer schrieffte etc Lieber Jonncker uwer schultheiß hat gut Im Ampt\nzu Weickersheim die mit vogteyen gerichten aller gewaltsame zwingen vnd benne\ndahin gehoren Daruff ist also uff ander gut dergleichen an demselben ende\ngelegt ouch gesetzt ist worden zweifelt mir nit hett uch uwer\nschultheiß die warheit nit verhalten Jr hett solich schrieffte vnd gebott nit\ngeton deshalp ich uch wol getruwen\nals noch gutlichen davon zu steen[?] vnd mynen herren in Iren vogteyen gerichten\nzwingen vnd bennen gedeyhen zu lassen des Ir gnug fug vnd gelympff haben\nsin sie geneigt an der billikeit gein uch zuuerschulden vnd ich mit willen zu\nverdienen Datum […] frytag vor sand Jorgen tag Anno etc lxx°\nHerman\nDem vesten Jonckher Fritz von Rosenberg\nmeinem lieben Jonncker",
+      "english": "My willing service first, dear Junker Fritz. Only today did your letter reach me, in which you report that a tax has been assessed on your Schultheiß at Neubronn, who neither belongs to my gracious lords nor holds any property from them, and you ask for it to be lifted, according to the content of your letter, etc.\n\nDear Junker, your Schultheiß has property in the Amt of Weikersheim which belongs there with Vogtei rights, courts, all authority, Zwing and Bann. The tax has therefore been laid and also assessed on it, as on other property of the same kind in that same place. I do not doubt that, had your Schultheiß not withheld the truth from you, you would not have sent such a letter and demand. I therefore trust that you will now amicably desist [?] from it and let my lords enjoy undisturbed their Vogtei rights, courts, Zwing and Bann, as you have good reason, right and propriety to do. They are inclined to repay you for this as is fair, and I shall willingly earn it. Given […] on Friday before St. George's day in the year etc. [14]70.\n\nHerman\n\nAddress: To the worthy Junker Friedrich von Rosenberg, my dear Junker.",
       "img": [
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000190118%2F03_0000190118_0001_3-190118-1.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000190118%2F03_0000190118_0001_3-190118-1.jpg",
+          "regions": [
+            {
+              "x": 0.0929,
+              "y": 0.4023,
+              "width": 0.8017,
+              "height": 0.3693,
+              "name": "text"
+            }
+          ]
         },
         {
           "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000190118%2F03_0000190118_0002_3-190118-2.jpg"
@@ -26,8 +37,30 @@
   "facts": [
     {
       "person": "Friedrich von Rosenberg",
+      "personTitle": [
+        "Junker"
+      ],
       "type": "generic",
-      "content": "received a letter addressed to him"
+      "content": "had written to Hermann asking for the lifting of a tax assessed on his Schultheiß at Neubronn, who he said neither belonged to Hermann's lords nor held property from them.",
+      "date": "1470-04-20"
+    },
+    {
+      "person": "Friedrich von Rosenberg",
+      "personTitle": [
+        "Junker"
+      ],
+      "type": "generic",
+      "content": "was told by Hermann that his Schultheiß at Neubronn had property in the Amt of Weikersheim under the Vogtei and jurisdiction of Hermann's lords, and that the tax had been assessed on it as on other such property there.",
+      "date": "1470-04-20"
+    },
+    {
+      "person": "Friedrich von Rosenberg",
+      "personTitle": [
+        "Junker"
+      ],
+      "type": "generic",
+      "content": "was asked by Hermann to desist amicably and to leave Hermann's lords undisturbed in their Vogtei rights, courts, Zwing and Bann.",
+      "date": "1470-04-20"
     }
   ]
 }
