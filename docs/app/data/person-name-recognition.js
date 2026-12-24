@@ -826,6 +826,12 @@ export function coordinatedByNameMatches(text, titleText = '', connectorText = '
   const matches = [];
   for (const match of value.matchAll(pattern)) {
     const { givenList, sharedTitle = '', birth = '' } = match.groups;
+    const givenNames = splitGiven(givenList);
+    // A listed office seat can also appear in the given-name dictionary.
+    if (d.alt.plainTitle && d.place.has(placeMatchKey(givenNames[0]))) {
+      d.officePlacePrefix ??= new RegExp(`${LETTER_BEFORE}(?:${d.alt.plainTitle})\\s+(?:zu|zum|an|of)\\s+$`, 'iu');
+      if (d.officePlacePrefix.test(value.slice(0, match.index))) continue;
+    }
     let surnameText = match.groups.surname;
     const byName = match.groups.byName && canonicalByName(match.groups.byName);
     if (match.groups.byName && !byName) continue;
@@ -835,7 +841,6 @@ export function coordinatedByNameMatches(text, titleText = '', connectorText = '
         surnameText += ` ${prior.groups.particle} ${prior.groups.place}`;
       }
     }
-    const givenNames = splitGiven(givenList);
     const shared = sharedTitle ? `, ${sharedTitle}` : '';
     // An explicit list of sisters can share the trailing birth surname.
     const sharedBirth = birth && /\b(?:sisters|Schwestern)\s+$/iu.test(value.slice(0, match.index)) ? birth : '';

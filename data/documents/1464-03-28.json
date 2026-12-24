@@ -1,0 +1,73 @@
+{
+  "date": "1464-03-28",
+  "label": [
+    "to review",
+    "Proposed: Uissigheim"
+  ],
+  "confidence": 0.99,
+  "research": "The Palatine copybook image identifies Ulrich von Rosenberg as Amtmann at Möckmühl and records his receipt of a share of Maienfels as a hereditary fief from Count Palatine Friedrich. A marginal note records Michel von Rosenberg’s receipt of the same fief. 1465-01-12.json independently states that Ulrich bought a share of Maienfels, and 1458-01-02.json confirms his Möckmühl office. Bauer (1872, p. 187) connects the Amtmann with the Ulrich who acquired a Boxberg share, documented with his brother Jörg in 1436-10-05.json. The copybook entry concerns an earlier transaction within the register catalogued under 1471.\n\nReassessment. The register dates Ulrich's enfeoffment to Wednesday after Palm Sunday in 1464, corresponding to 28 March. It says he bought the share from the Maienfels co-holders. The January 1465 oath concerning his purchase is a separate instrument. A note directs the reader to the Rosenberg arms earlier in the volume. The arms on fol. 128r with the Boxberg Jörg entry (1471_1.json) show the red-and-silver divided shield and swan-neck crest catalogued by Clemmensen, entry 126. The adjacent painted arms on the Maienfels leaf accompany other vassals. The manuscript's heraldic reference and Michel's succession in both registers, explicitly as Ulrich's son in 1471_2.json, support identifying the Amtmann with Ulrich son of Arnold and Christine. The Möckmühl title is also independently attested in December 1453 (1453-12-01.json). https://www.landesarchiv-bw.de/plink/?f=4-3981546 https://www.landesarchiv-bw.de/plink/?f=4-3976723 https://www.armorial.dk/german/PfalzLehen.pdf#page=38 https://www.landesarchiv-bw.de/plink/?f=1-2378468\n\nReassessment. The scanned leaf marked 287a confirms the Wednesday after Palm Sunday formula and calls Ulrich the serving Amtmann at Möckmühl. The 1464 date is 28 March in the Julian calendar. The Oberamtsbeschreibung gives 15 May 1464 for the distinct act by which four co-holders offered the castle and town to Friedrich as a fief. The sequence of those two recorded instruments warrants checking against the fuller charters. The Maienfels archive also identifies the agreement inserted in Ulrich’s January 1465 oath, U 1251, as the rebuilding co-holders’ undertaking, with comparable oaths from other purchasers. Michel is named in both the Maienfels and the Boxberg succession notes, and the Boxberg note explicitly gives his relationship to Ulrich. These corroborations support the same Uissigheim Rosenberg across the two fiefs. https://de.wikisource.org/wiki/Beschreibung_des_Oberamts_Weinsberg/Kapitel_B_18 https://www.landesarchiv-bw.de/plink/?f=2-1930335 https://www.landesarchiv-bw.de/plink/?f=2-1930336",
+  "researchCount": 3,
+  "transcribed": true,
+  "entries": [
+    {
+      "source": "Generallandesarchiv Karlsruhe 67 Nr. 1057, 577",
+      "url": "https://www.landesarchiv-bw.de/plink/?f=4-3981546",
+      "summary": "Ulrich von Rosenberg",
+      "german": "Vlrich von Rosemberg Zu dieser zijte Amptman zu Meckmuln hat\noff Mitwoche nach dem heiligen Palmtag Anno domini M iiijc sexagesimoquarto\nsölichen teil mit aller gerechtigkeit vnd zugehorunge an Meyenfels jn Sloß\nvnd Stat wie er den von den gemeynern vnd ganerben kaufft hat zu rechte\nerblehen von hertzog friderich dem pfaltz\ngrauen etc. empfangen daruber glopt vnd\ngesworn Doch mit beheltnisze etc. vt\nsupra brieff geben vnd genomen\nNota Michel von Rosemberg hat sölche\nlehen auch von myne gnedigen herrn\nempfangen\nNota so stet der von Rosemberg wappen vor",
+      "english": "Ulrich von Rosenberg, Amtmann zu Möckmühl, has\non Wednesday after the holy Palm Sunday in the year of the Lord 1464 received as a rightful hereditary fief from Duke Friedrich, the Count Palatine etc., such share in Maienfels, in the castle and town, with all rights and appurtenances, as he bought it from the Gemeiner and Ganerben. He has pledged and sworn concerning it, but with the reservation etc. as above. Letters were given and taken.\nNote: Michael von Rosenberg has also received such fief from my gracious lord.",
+      "img": [
+        {
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=1309&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_4%2Folf%2Fbestand_0000001309%2Ftitlaufn_0003981546%2F04_0003981546_0001_4-3981546-1.jpg",
+          "regions": [
+            {
+              "x": 0.1957,
+              "y": 0.3532,
+              "width": 0.7493,
+              "height": 0.2102,
+              "name": "text"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "person": "Ulrich von Rosenberg",
+      "personTitle": [
+        "Amtmann zu Möckmühl"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "maienfels-castle"
+      ],
+      "estateType": "acquired",
+      "propertyType": "estate",
+      "tenure": "fief",
+      "description": "Received as a hereditary fief from Count Palatine Friedrich the share of Maienfels castle and town that he had bought from the Gemeiner and Ganerben."
+    },
+    {
+      "person": "Michael von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "maienfels-castle"
+      ],
+      "estateType": "acquired",
+      "propertyType": "estate",
+      "tenure": "fief",
+      "description": "Also received the Maienfels fief from the scribe's gracious lord, according to an added note.",
+      "date": "1471"
+    }
+  ],
+  "mention": [
+    {
+      "place": "maienfels-castle"
+    },
+    {
+      "place": "moeckmuehl"
+    },
+    {
+      "place": "rosenberg-town"
+    }
+  ]
+}

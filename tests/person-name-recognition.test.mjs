@@ -70,6 +70,37 @@ test('recognizes Commander Wolfgang von Rosenberg before a conjunction', () => {
     projectNames, byNames, places, scenarioPattern).singles, []);
 });
 
+for (const { context, source, mention, routes } of [
+  {
+    context: 'the Brettach settlement',
+    source: 'reaches a settlement with the community of Brettach through the mediation of Wolfgang von Rosenberg, Komtur zu Horneck, and Wilhelm von Wittstadt genannt Hagennbuch,',
+    mention: 'Wolfgang von Rosenberg, Komtur zu Horneck',
+    routes: ['Wolfgang von Rosenberg', 'Wilhelm von Wittstadt'],
+  },
+  {
+    context: 'the letter to the dean',
+    source: 'Letter from Wolfgang von Rosenberg, Teutonic Komtur zu Horneck to the dean',
+    mention: 'Wolfgang von Rosenberg, Teutonic Komtur zu Horneck',
+    routes: ['Wolfgang von Rosenberg'],
+  },
+]) {
+  test(`recognizes Wolfgang von Rosenberg and his office in ${context}`, () => {
+    const scenarioPlaces = [...places, { name: 'Horneck', variations: ['Horneck'] },
+      { name: 'Wittstadt', variations: ['Wittstadt'] }];
+    const settings = [projectTitles, connectors, particles, projectNames, byNames, scenarioPlaces];
+    const { source: sourcePattern, coordinated } = buildDocumentPersonPatterns([source], ...settings);
+    const result = findPersonNameMentions(source, ...settings, sourcePattern, [], coordinated);
+    const mentions = result.singles.map(({ text, route, titles }) => ({ text, route, titles }));
+    assert.deepEqual(mentions.find(({ route }) => route === 'Wolfgang von Rosenberg'), {
+      text: mention,
+      route: 'Wolfgang von Rosenberg',
+      titles: ['Komtur zu Horneck'],
+    }, JSON.stringify(mentions));
+    assert.deepEqual(result.coordinated, []);
+    assert.deepEqual(mentions.map(({ route }) => route), routes);
+  });
+}
+
 test('recognizes the documented canonical and reordered name forms', () => {
   for (const form of [
     'Konrad von Rosenberg', 'Konrad von Rosenberg der Ältere', 'Arnold von Uissigheim, Ritter',

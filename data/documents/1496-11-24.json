@@ -8,11 +8,14 @@
   "confidence": 0.99,
   "research": "The Wertheim abstract calls this the male fief in item No. 2. The recto of C 13 names Lorenz von Rosenberg, Count Johann of Wertheim, the share at Hirschlanden in village and field, and inheritance from Lorenz’s late father. C 2 (1408-06-21.json) identifies the same Hirschlanden fief in Hans von Rosenberg der Ältere’s acknowledgment. C 10 (1476-10-08.json) records Kunz’s acknowledgment, C 12 (1491-05-18.json) has Asmus accepting the same fief for his late brother’s son Lorenz, and C 15 (1498-07-04.json) has Lorenz renewing it to Count Michel. Independently, 1490-10-28.json identifies Lorenz, the minor son of the late Konrad, as holder of a quarter of Burg Rosenberg, and 1511-02-24_1.json places Lorenz in the kin group of Friedrich von Rosenberg zu Boxberg. The original and the fief succession strongly support Uissigheim. No equivalent Hirschlanden succession appears for Mönch, Schenk or Rosenbach. https://www.landesarchiv-bw.de/plink/?f=7-198251 https://www.landesarchiv-bw.de/plink/?f=7-198239 https://www.landesarchiv-bw.de/plink/?f=7-198250 https://www.landesarchiv-bw.de/plink/?f=7-198253",
   "researchCount": 1,
+  "transcribed": true,
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 2a Rosenberg C 13",
       "url": "https://www.landesarchiv-bw.de/plink/?f=7-198251",
       "summary": "Lehenrevers Lorentzens von Rosenberg an H. Graf Johann ausgestellet über das Num. 2 benannte Mannlehen.\n\nLaufzeit: 1496 November 24 (an Sanct Catharien abend)",
+      "german": "Ich Lorentze von Rosenberg Thun kunt vnd bekenne gein allermeyngklich\nmidt diesem brieffe, Das ich diß nachgeschriben van dem wolge-\nbornnen hernn Johannsen Grauen zu wertheim empfangen han\nzu rechtem manlehen, welches mir van mynem vatter seligen\naufferstorben nach lawt seyner gnaden briffs von worte zu worte\nhernach geschrieben, Wir Johanns Graue zu wertheim Bekennen\noffenliche midt disem brieffe, Das der veste lorentze von Rosenburg\nvnnser lieber getruwer, von vnns zu manlehen empfangen hot Das\nteyle zu Herßlannden, Im dorffe vnd Im felde midt allen synen\nRechten zu vnd eingehorungen, welches Ime von Cuntzen von Rosen-\nburg synem vatter seligen anerstorben, Das alles von vns vnd\nvnnser Graffschafft zu manlehen geht vnd rurt, Vnd wir haben\nIme das alles gelihen was wir Ime von rechts wegen, dor ane ley-\nhen sullen, Ye doch midt beheltnuße vnnser, vnnser erben, den\nmannen vnd meyngklichen an vnnsern vnd Iren rechten ongeuerde\nDor uber er vnns midt trewen gelobt, vnd zu den heyligen geschworen\nhot, vnnser vnnser erben vnd graffschafft zu wertheim schaden zu\nwarnen bestes zu werben, vnd er vnd sein lehens erben, das Obge-\nnandt manlehen getruweliche zuuerdinen, zu enpfhaen vnd zu\ntragen, Offte vnd dicke des not geschicht, vnd als manlehens ge-\nwonheit vnd recht ist angeuerde, zu vrkunde versigelt midt vnn-\nserm anhangendem Innsigel, Der geben ist an Sandt katherinen\nabent der heyligen Jungkfrawen, des Jars als man von der geburt\nCristi vnnsers hern Thausent vierhundert Newnczigk vnd sechs Iare\nzelet, Vnd dicz obgeschriben zu warem vrkunde han ich gebetten\nden vesten wendel von Ryddern mynen liben vettern sein sigille fur\nmich zu gezugknisse hirane zu hencken, das ich wenndel von Ryddern\nbekenne von fruntlicher bethe wegen myns vettern obgenant\ndoch mir vnd mynen erben onschaden Bescheen Im dem Iare\nvnd vff den tag als obgeschriben stett",
+      "english": "I, Lorenz von Rosenberg, make known and acknowledge to everyone with this letter that I have received what is written below from the well-born lord Johann, Count zu Wertheim, as a rightful male fief, which has descended to me from my late father, according to the wording of His Grace's letter, written hereafter word for word: We, Johann, Count zu Wertheim, publicly acknowledge with this letter that the honourable (veste) Lorenz von Rosenberg, our dear faithful one, has received from us as a male fief the share at Hirschlanden, in the village and in the field, with all its rights and appurtenances, which has descended to him from Kunz von Rosenberg, his late father, all of which is held from and belongs to us and our County as a male fief. And we have granted him all that we are by right to grant him therein, saving however the rights of ourselves, our heirs, the vassals and everyone, without fraud. For this he has pledged to us in good faith, and sworn by the saints, to warn us, our heirs and the County of Wertheim of harm and to work for our benefit, and that he and his fief heirs shall faithfully do service for the aforesaid male fief, receive it and hold it, as often as the need arises and as is the custom and law of male fiefs, without fraud. In witness whereof, sealed with our appended seal. Given on the eve of Saint Catherine the holy virgin, in the year counted from the birth of Christ our Lord one thousand four hundred and ninety-six. And in true witness of what is written above, I have asked the honourable (vest) Wendel von Riedern, my dear Vetter, to hang his seal hereon for me in testimony; which I, Wendel von Riedern, acknowledge having done at the friendly request of my aforesaid Vetter, yet without harm to me and my heirs. Done in the year and on the day written above.",
       "img": [
         {
           "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=637&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000000637%2Ftitlaufn_0000198251%2F07_0000198251_0001_7-198251-1.jpg",
@@ -35,17 +38,49 @@
   ],
   "facts": [
     {
+      "person": "Kunz von Rosenberg",
+      "personDeceased": true,
+      "type": "parent",
+      "of": "Lorenz von Rosenberg"
+    },
+    {
+      "person": "Wendel von Riedern",
+      "type": "kin",
+      "of": "Lorenz von Rosenberg",
+      "term": "Vetter"
+    },
+    {
+      "person": "Lorenz von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "hirschlanden"
+      ],
+      "estateType": "acquired",
+      "propertyType": "settlement",
+      "tenure": "fief",
+      "description": "Received from Johann, Count zu Wertheim, as a male fief the share at Hirschlanden in village and field with all its rights and appurtenances, inherited from his late father Kunz von Rosenberg."
+    },
+    {
       "person": "Lorenz von Rosenberg",
       "type": "generic",
-      "content": "issued a fief reversal to Count Johann of Wertheim concerning the Mannlehen identified in the preceding record."
+      "content": "issued a fief reversal to Johann, Count zu Wertheim, for the Hirschlanden male fief and asked his Vetter Wendel von Riedern to seal it on his behalf."
     }
   ],
   "mention": [
     {
-      "person": "Hans von Wertheim",
+      "person": "Hans zu Wertheim",
       "personTitle": [
-        "Graf von Wertheim"
+        "Graf zu Wertheim"
       ]
+    },
+    {
+      "place": "hirschlanden"
+    },
+    {
+      "place": "riedern"
+    },
+    {
+      "place": "wertheim"
     }
   ]
 }
