@@ -2,25 +2,103 @@
   "date": "1471",
   "label": "Uissigheim",
   "research": "The Karlsruhe catalogue extract gives only Erasmus von Rosenberg and a date. Although a Franconian Erasmus held Uffenheim office in this period, this abstract provides neither that office nor any estate or kinship confirming identity; see 1471-02-25.json as a lead. The archival image would need closer examination.",
+  "transcribed": true,
   "entries": [
     {
       "source": "Generallandesarchiv Karlsruhe 67 Nr. 1057, 175",
       "url": "https://www.landesarchiv-bw.de/plink/?f=4-3976725",
-      "german": "Erasmus von Rosenberg",
-      "english": "Erasmus von Rosenberg",
+      "summary": "Erasmus von Rosenberg",
+      "german": "Erasmus von Rosemberg hat vff Montag nach sant Matheus tag\napostoli Anno domini MCCCC sexagesimo von hertzog friderich Pfaltzgraue\nvnd kurfursten einen virteil an Rosemberg der vesten vnd dem furhofe do\nselbst mit sinen zugehorungen als das Eberhart von Rosemberg der Elter\nvormals von der Pfaltz zu Mannlehen gehabt vnd getragn zu rechtem Mann\nlehen mit vßnemunge etc empfangen daruber glopt vnd gesworn brieff ge\nben vnd genomen vt in communi forma\nNota Conrat von Rosemberg hat soliche lehen von mynem gnedigen herrn auch empfangen\nNota Vlrich von Rosemberg hat von hertzog ludwig dem alten sine teil an der\nburge zu Rosemberg vnd sine teil an dem furhofe daran zu Mannlehen empfan\ngen des datum stet quinta feria post dominicam Misericordia domini Anno domini Mcccc° xi°",
+      "english": "Erasmus von Rosenberg, on Monday after the day of Saint Matthew the Apostle, in the year of the Lord 1460, received from Duke Friedrich, Count Palatine and Elector, as a true Mannlehen, with the reservation etc., a quarter of Rosenberg, the fortress and the Furhof there, with its appurtenances, as Eberhard von Rosenberg der Ältere formerly had and held it from the Palatinate as a Mannlehen. He made his vow and oath concerning it, and letters were given and taken, as in the common form.\n\nNote: Konrad von Rosenberg has also received this fief from my gracious lord.\n\nNote: Ulrich von Rosenberg has received from Duke Ludwig der Alte, as a Mannlehen, his share of the castle at Rosenberg and his share of the Furhof belonging to it. Its date is the Thursday after Misericordia Domini Sunday, in the year of the Lord 1411.",
       "img": [
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=1309&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_4%2Folf%2Fbestand_0000001309%2Ftitlaufn_0003976725%2F04_0003976725_0001_4-3976725-1.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=1309&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_4%2Folf%2Fbestand_0000001309%2Ftitlaufn_0003976725%2F04_0003976725_0001_4-3976725-1.jpg",
+          "regions": [
+            {
+              "x": 0.0846,
+              "y": 0.5867,
+              "width": 0.6829,
+              "height": 0.0951,
+              "name": "text"
+            }
+          ]
         },
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=1309&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_4%2Folf%2Fbestand_0000001309%2Ftitlaufn_0003976725%2F04_0003976725_0002_4-3976725-2.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=1309&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_4%2Folf%2Fbestand_0000001309%2Ftitlaufn_0003976725%2F04_0003976725_0002_4-3976725-2.jpg",
+          "regions": [
+            {
+              "x": 0.2568,
+              "y": 0.0724,
+              "width": 0.6948,
+              "height": 0.1158,
+              "name": "text"
+            }
+          ]
         }
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Erasmus von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "rosenberg"
+      ],
+      "estateType": "acquired",
+      "propertyType": "castle",
+      "tenure": "fief",
+      "description": "Received a quarter of Rosenberg Castle and its forecourt as a Mannlehen from Count Palatine Friedrich, and made his vow and oath concerning it.",
+      "date": "1460-09-22"
+    },
+    {
+      "person": "Eberhard von Rosenberg",
+      "personTitle": [
+        "der Ältere"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "rosenberg"
+      ],
+      "estateType": "kept",
+      "propertyType": "castle",
+      "tenure": "fief",
+      "description": "Had formerly held the quarter of Rosenberg Castle and its forecourt, later received by Erasmus von Rosenberg, as a Palatine Mannlehen.",
+      "date": "1460-09-22"
+    },
+    {
+      "person": "Ulrich von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "rosenberg"
+      ],
+      "estateType": "acquired",
+      "propertyType": "castle",
+      "tenure": "fief",
+      "description": "Received his share of Rosenberg Castle and its forecourt as a Mannlehen from Count Palatine Ludwig der Alte.",
+      "date": "1411-04-30"
+    }
+  ],
+  "guesses": [
+    {
+      "person": "Konrad von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "rosenberg"
+      ],
+      "estateType": "acquired",
+      "propertyType": "castle",
+      "tenure": "fief",
+      "description": "Also received the Mannlehen of a quarter of Rosenberg Castle and its forecourt from the Count Palatine. The date follows Konrad's own Revers of 10 February 1472 for this fief (1472-02-10.json).",
+      "date": "1472-02-10"
+    }
+  ],
   "mention": [
     {
-      "person": "Erasmus von Rosenberg"
+      "person": "Konrad von Rosenberg"
+    },
+    {
+      "place": "rosenberg-town"
     }
   ]
 }
