@@ -195,7 +195,7 @@ Johanna
 Juliana, Juliane, Julianen
 Jutta, Guda, Gude, Guota, Guote, Gut, Guta, Gute, Gutta, Jeute, Jude, Judith, Juta
 Katharina, Catharina, Catherine, Katerina, Katherina, Katherine, Kathrein, Keterlin, Ketherlin, Ketlin, Ketterlin, Kettlin
-Kunigunde, Conegundis, Cunegunda, Cunigunda, Konigunt, Kunegunde, Kunegunt, Kunegunth, Kunigunda, Kunigundis, Kunnegunt, Kunnigund
+Kunigunde, Conegundis, Cunegunda, Cunigunda, Konigunt, Kunegunda, Kunegunde, Kunegunt, Kunegunth, Kunigunda, Kunigundis, Kunnegunt, Kunnigund
 Kunne, Kun
 Lambert, Lambertus, Lambrecht, Lampert, Lamprecht, Landebert
 Liutgard, Lucgart, Lukarde
