@@ -182,17 +182,6 @@
     "showOnMap": false
   },
   {
-    "id": "züllenhard",
-    "variations": [
-      "Züllenhard",
-      "Zellenhard",
-      "Zillenhardt",
-      "Zillenhard",
-      "Züllenhardt"
-    ],
-    "showOnMap": false
-  },
-  {
     "id": "barby",
     "variations": [
       "Barby"
@@ -3759,6 +3748,21 @@
     "id": "zwingenstein",
     "variations": [
       "Zwingenstein"
+    ],
+    "showOnMap": false
+  },
+  {
+    "id": "züllenhard",
+    "variations": [
+      "Züllenhard",
+      "Zülnhart",
+      "Zyllnhardt",
+      "Zülnhardt",
+      "Zülnhard",
+      "Zellenhard",
+      "Zillenhardt",
+      "Zillenhard",
+      "Züllenhardt"
     ],
     "showOnMap": false
   }
