@@ -203,7 +203,7 @@ Liutgard, Lucgart, Lukarde
 Magdalena, Magdalen, Magdalene, Magdalenen
 Margaretha, Greta, Grete, Grethe, Margareta, Margarete, Margarethe, Margarethå, Margarita, Margeth, Margett, Margret, Margreth, Margretha
 Maria
-Mathilde, Mathildis, Matilda, Mecela, Mechthild, Mechtild, Mechtilde, Mecze, Meczela, Mette, Metz, Metze
+Mathilde, Mathildis, Matilda, Mecela, Mechthild, Mechtild, Mechtilde, Mecze, Meczela, Mette, Metz, Metze, Metza
 Osanna, Joanna
 Ottilia, Otilia, Ottilie
 Patrissa
