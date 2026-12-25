@@ -1,12 +1,7 @@
 {
   "date": "1534",
-  "label": [
-    "to review",
-    "Proposed: Uissigheim"
-  ],
-  "confidence": 0.79,
+  "label": "Uissigheim",
   "research": "The digitized charter opens with Jörg von Rosenberg, Bernhard von Hartheim, Amtmann zu Krautheim, and Wolf von Berlichingen acting to settle the Schrozberg dispute. The original names Jörg without a seat, and the photographs do not yield a secure seal attribution. The Hartheim connection favors Georg of Schweigern: in 1527-03-22.json Bernhard and his family chose a Georg von Rosenberg to arbitrate with an earlier Krautheim Amtmann, while in 1529-12-31.json a Bernhard von Hartheim is paired with the Uissigheim knight Zeisolf as an Odenwald canton delegate. Two accounts of a different 1534 arbitration explicitly name Georg of Schweigern as arbiter (1534-01-18.json and 1534-06-18.json). The convergence supports Uissigheim at moderate confidence. The Hartheim arbitrator is himself incompletely identified, and the contemporary Georg Schenk von Roßberg is a viable namesake, explicitly styled Schenk in 1534-02-26.json.",
-  "researchCount": 1,
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein GA 5 U 1104",
@@ -15,10 +10,22 @@
       "english": "Agreement between Albrecht and Hans von Adelsheim and Hans von Berlichingen concerning Schrozberg; seals: Georg von Rosenberg, Bernhard von Hartheim, Amtmann zu Krautheim, Wolfgang von Berlichingen, Albrecht von Adelsheim, and Hans von Berlichingen.\n\nTerm: 1534.\n\nExtent: 1 parchment charter.",
       "img": [
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000189489%2F03_0000189489_0001_3-189489-1.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000189489%2F03_0000189489_0001_3-189489-1.jpg",
+          "seals": [
+            {
+              "person": "Georg von Rosenberg",
+              "position": "0.4153,0.8233",
+              "size": 0.05799999999999998,
+              "width": 0,
+              "wideningRotation": 0,
+              "rotation": 0,
+              "type": "full"
+            }
+          ]
         },
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000189489%2F03_0000189489_0002_3-189489-2.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000189489%2F03_0000189489_0002_3-189489-2.jpg",
+          "deleted": true
         }
       ]
     }

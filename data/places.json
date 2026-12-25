@@ -26,10 +26,16 @@
     "id": "adelsheim",
     "variations": [
       "Adelsheim",
+      "Adilczheim",
       "Adelotsheim",
       "Alatzhein",
       "Alatzheim",
       "Alctzh",
+      "Adeltzhaim",
+      "Adoltzsheim",
+      "Adlatzhein",
+      "Adeltsheim",
+      "Aletzheym",
       "Adeltzheym",
       "Adeltzheim",
       "Alletzheim",
@@ -412,6 +418,18 @@
     "lat": 49.5793284,
     "lon": 9.4865017,
     "description": "Members of the von Rosenberg family held property and shares in Bretzingen from at least the late 14th century."
+  },
+  {
+    "id": "bronnacker",
+    "variations": [
+      "Bronnacker",
+      "Brunacker",
+      "Brunnacker",
+      "Brunnaker",
+      "Brünacker"
+    ],
+    "showOnMap": false,
+    "description": "LEO-BW records Brunnaker in 1335/45 and Brünacker in 1479. Source: https://www.leo-bw.de/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/6158/ort"
   },
   {
     "id": "bronnbach",
@@ -2293,6 +2311,7 @@
       "Osterburken",
       "Burgkenn",
       "Burckheym",
+      "Burkheim",
       "Bergheim",
       "Burgheim"
     ],
@@ -3699,6 +3718,14 @@
     "category": "city",
     "lat": 44.1194,
     "lon": 15.2314
+  },
+  {
+    "id": "zaiskam",
+    "variations": [
+      "Zaiskam",
+      "Zeißkeim"
+    ],
+    "showOnMap": false
   },
   {
     "id": "zimmern",

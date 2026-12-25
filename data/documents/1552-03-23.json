@@ -1,12 +1,7 @@
 {
   "date": "1552-03-23",
-  "label": [
-    "to review",
-    "Proposed: Uissigheim"
-  ],
-  "confidence": 0.8,
+  "label": "Uissigheim",
   "research": "The archival regest concerns Würzburg–Fulda territorial, judicial and church disputes and names neither a Rosenberg nor a family right. Its title and extensive territorial content do not establish or exclude an indirect Rosenberg connection. A fuller record is needed before proposing deletion.\n\nReassessment. The full Würzburg catalogue's person index names both Wolfgang Dietrich von Eusigheim as Abbot of Fulda and Christoph von Ussigheim (https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++A5A53F9A-20A4-4BBD-9F94-286686EC0064). The project records Christoph carrying out security duties at Hammelburg in 1547 (1547_2.json) and serving as Wolfgang's councillor in 1557 (1557_11.json). The 1557 exchange charter and seal tie Wolfgang to the armigerous Uissigheim house (1545-04-11.json, https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=3953639). The scanned title, opening and concluding leaves confirm the institutional scope of the judgment. The full text was not transcribed in this review, and the index alone gives no account of Christoph's specific role or of any separate Rosenberg right. The specific family connection through the 1547 Gebsattel settlement also remains unresolved (1587_7.json).\n\nFurther reassessment. The Hammelburg chronicle excerpt describes Christoph von Ussigheim accompanying Landgrave Philipp on Fulda's behalf in the March 1541 safe-conduct confrontation, facing the competing Würzburg escort on the former Bonnland route (https://www.hammelburger-geschichte.de/index.php/allgemeines?showall=1). The judgment's complete archive index includes Christoph and Bonnland as well as ruling Abbot Wolfgang Dietrich. Its safe-conduct section therefore bears directly on a dispute in which Christoph had an identified role, although his exact words and role in the final libell remain unverified. Biedermann, Rhön-Werra table CCCCXXIII, identifies Christoph by his Fulda offices and Wolfgang by his abbacy, and places both in the Uissigheim pedigree intermarried with Georg von Rosenberg (https://www.digitale-sammlungen.de/en/view/bsb10328046?page=457). The 1547 co-heirship abstract connects Christoph to Georg's widow in a specific inheritance and also helps corroborate the pedigree's Gebsattel and Rüdt connections (1587_7.json). The printed table and archival catalogue differ on given names, and the exact degree of kinship remains open. This supports Franken through identifiable kin participating in the Fulda dispute.",
-  "researchCount": 3,
   "entries": [
     {
       "source": "StAWü, Hochstift Fulda Urkunden 280",
@@ -14,8 +9,8 @@
         "https://www.gda.bayern.de/gvl/document/e1c581c7-4b1d-45d9-a034-536768f9cb35",
         "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++A5A53F9A-20A4-4BBD-9F94-286686EC0064&parent_id="
       ],
-      "german": "Urteilspruch des Reichskammergerichts über die zwischen dem Hochstift Würzburg und der Abtei Fulda strittigen Fragen unter Einfügung der von den Parteien gegeneinander vorgebrachten Klagen. Strittig waren das Geleit zwischen Hammelburg und Karlstadt, und zwar von Hammelburg bis Obereschenbach, die Abgrenzung der beiderseitigen Territorien und Nutzungsrechte im Salzforst und auf dem Dammersfeld (Tabersfelld), die Rechtsprechung des Landgerichts zu Würzburg in der Stadt Hammelburg und im Territorium der Abtei Fulda, die Fischereirechte in der Ulster, die geistliche Obrigkeit über das Kloster Zella unter Fischberg, die Zuständigkeit und Rechte der Zent Hilders in den Orten Batten, Thaiden (Daiten), Findlos und Seiferts sowie die Abgrenzung der beiderseitigen Territorien und Nutzungsrechte in der Rhön, vor allem im Bereich des Amtes Auersberg.\n\nBesiegelung/Beglaubigung: Siegler bzw. Siegel:  Aussteller, unbesch.",
-      "english": "Judgment of the Imperial Chamber Court concerning the disputed matters between the Bishopric of Würzburg and Fulda Abbey, incorporating the claims brought by the parties against one another. The disputes concerned safe conduct between Hammelburg and Karlstadt, specifically from Hammelburg to Obereschenbach; the demarcation of the respective territories and rights of use in the Salzforst and on the Dammersfeld (Tabersfelld); the jurisdiction of the regional court of Würzburg in the town of Hammelburg and in the territory of Fulda Abbey; fishing rights in the Ulster; ecclesiastical authority over Zella Monastery below Fischberg; the jurisdiction and rights of the Zent of Hilders in Batten, Thaiden (Daiten), Findlos, and Seiferts; and the demarcation of the respective territories and rights of use in the Rhön, especially in the district of Auersberg.\n\nSealing/authentication: Issuer, seal intact.",
+      "german": "Urteilspruch des Reichskammergerichts über die zwischen dem Hochstift Würzburg und der Abtei Fulda strittigen Fragen unter Einfügung der von den Parteien gegeneinander vorgebrachten Klagen. Strittig waren das Geleit zwischen Hammelburg und Karlstadt, und zwar von Hammelburg bis Obereschenbach, die Abgrenzung der beiderseitigen Territorien und Nutzungsrechte im Salzforst und auf dem Dammersfeld (Tabersfelld), die Rechtsprechung des Landgerichts zu Würzburg in der Stadt Hammelburg und im Territorium der Abtei Fulda, die Fischereirechte in der Ulster, die geistliche Obrigkeit über das Kloster Zella unter Fischberg, die Zuständigkeit und Rechte der Zent Hilders in den Orten Batten, Thaiden (Daiten), Findlos und Seiferts sowie die Abgrenzung der beiderseitigen Territorien und Nutzungsrechte in der Rhön, vor allem im Bereich des Amtes Auersberg.\n\nBesiegelung/Beglaubigung: Siegler bzw. Siegel:  Aussteller, unbesch.\n\nMentions: Christoph von Ussigheim",
+      "english": "Judgment of the Imperial Chamber Court concerning the disputed matters between the Bishopric of Würzburg and Fulda Abbey, incorporating the claims brought by the parties against one another. The disputes concerned safe conduct between Hammelburg and Karlstadt, specifically from Hammelburg to Obereschenbach; the demarcation of the respective territories and rights of use in the Salzforst and on the Dammersfeld (Tabersfelld); the jurisdiction of the regional court of Würzburg in the town of Hammelburg and in the territory of Fulda Abbey; fishing rights in the Ulster; ecclesiastical authority over Zella Monastery below Fischberg; the jurisdiction and rights of the Zent of Hilders in Batten, Thaiden (Daiten), Findlos, and Seiferts; and the demarcation of the respective territories and rights of use in the Rhön, especially in the district of Auersberg.\n\nSealing/authentication: Issuer, seal intact.\n\nMentions: Christoph von Uissigheim",
       "img": [
         {
           "src": "https://www.gda.bayern.de/digitalisat/iiif/e1c581c7-4b1d-45d9-a034-536768f9cb35/1/full/max/0/default.jpg"
@@ -138,12 +133,16 @@
           "src": "https://www.gda.bayern.de/digitalisat/iiif/e1c581c7-4b1d-45d9-a034-536768f9cb35/40/full/max/0/default.jpg"
         },
         {
-          "src": "https://www.gda.bayern.de/digitalisat/iiif/e1c581c7-4b1d-45d9-a034-536768f9cb35/41/full/max/0/default.jpg"
+          "src": "https://www.gda.bayern.de/digitalisat/iiif/e1c581c7-4b1d-45d9-a034-536768f9cb35/41/full/max/0/default.jpg",
+          "deleted": true
         }
       ]
     }
   ],
   "mention": [
+    {
+      "person": "Christoph von Uissigheim"
+    },
     {
       "place": "fulda-cathedral"
     },

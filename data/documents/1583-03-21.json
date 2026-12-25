@@ -1,18 +1,13 @@
 {
   "date": "1583-03-21",
-  "label": [
-    "to review",
-    "Proposed: Uissigheim"
-  ],
-  "confidence": 0.74,
+  "label": "Rosenbach",
   "research": "The detailed archive abstract names Archbishop Wolfgang, Wolf von Oberstein and his brothers and their Mainz fiefs. It does not identify a Rosenberg party, estate or kinship; a connection cannot be disproved merely because it is absent from the abstract. The original and Oberstein family relationships would need checking before proposing deletion.\n\nReassessment. The 1551 marriage contract in 1551-07-10.json names Hans Siegfried von Oberstein and Balthasar von Rosenberg among the same party’s mediators. The charter under review names Hans Siegfried as the grantees’ father. Fleck, following Möller, traces the Johann Sifrid who died in 1556 to Barbara Winter von Alzey via his father Jeremias (https://s9b002c54c62e274f.jimcontent.com/download/version/0/module/14725483022/name/FLECK%20-%20Niederadelsfamilie%20Erlenbach.pdf#page=73). The 1413-03-14.json and 1424-04-23.json records document Werner Winter’s marriage to Katharina von Rosenberg. Compiled pedigrees disagree on Barbara’s mother (https://www.genealogieonline.nl/en/arbre-jfm/I501103.php and https://www.geneal-forum.com/phpbb/phpBB3/viewtopic.php?t=27886), and Katharina’s own family branch is uncertain (1402-10-11.json). The mediation establishes an association and the pedigree supplies a concrete kinship lead. Barbara’s maternity and the identification of Hans Siegfried with Fleck’s Johann Sifrid need independent confirmation before using that kinship to classify the grant.\n\nFurther reassessment. Humbracht’s Oberstein table 60 explicitly names Barbara Winter von Alzey as daughter of Werner and Katharina von Rosenberg, and charts the line through Jeremias and Johann Siegfried to Wolfgang, Rudolf and Jörg von Oberstein (https://www.digitale-sammlungen.de/de/view/bsb10328166?page=158,159). Those three brothers and their deceased father match the grant’s Wolf, Rudolf, Georg and Hans Siegfried. Gerlich’s register of the Vollrads archive independently names Sifrid and his wife Barbel in 1444 and Hans Sifrid in the 1550s. It records the brothers’ Gundheim branch and the later reversion of its Waldböckelheim and Edigheim fiefs in 1663 (https://www.regionalgeschichte.net/fileadmin/Rheinhessenportal/Teilnehmer/rh-heimatforscher/Mitteilungsblatt_Alte_Folge/1953H3a.pdf#page=4). The 1413 and 1424 records independently establish Werner and Katharina’s marriage. The 1551 marriage contract places Hans Siegfried and the Franconian Balthasar von Rosenberg on the same side of the negotiations, and the project’s family survey places Katharina with the Franconian house. The matching father and three brothers and Humbracht’s explicit pedigree support a Franconian kin classification. Confidence is moderate because Barbara’s maternity relies on the later pedigree and the precise link from Katharina to the Boxberg branch remains uncertain.",
-  "researchCount": 3,
   "entries": [
     {
       "source": "HHStAW, 128/1, 1063",
       "url": "https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=6866383",
       "german": "Erzbischof Wolfgang von Mainz belehnt Wolf von Oberstein mit genannten Gütern und Einkünften zu Waldböckelheim, Schweinschied, an der Nahe bei Hausen sowie zu Edigheim.\n\nErzbischof Wolfgang von Mainz belehnt Wolf von Oberstein, Sohn des verstorbenen Hans Siegfried von Oberstein, für sich und seine Brüder Rudolf und Georg mit folgenden Mainzer Burg- und Mannlehen: Als Burglehen zu Waldböckelheim (Waldtbeckhelheim) das Haus auf der Burg nächst bei dem Turm neben der Kapelle, das Kelterhaus bei der kleinen Brücke und 4 ½ (fünffthalb) Malter Frucht, halb Korn, halb Hafer, die zu Schweinschied (Schwinszheit) fällig sind, anderthalb Morgen an der Nahe bei Hausen sowie einen Garten beim Garten des Kaplans (bey deß Capellans Garten). Als Mannlehen sind dies das halbe Gericht zu Edigheim (Odenkeim) und „solch Guett“, das er im Dorf Edigheim hat, ausgenommen das „Manheimer guett“.\n\nFormalbeschreibung: Ausfertigung Pergament, die letzten Zeilen teilweise von Plica verdeckt, Siegel hängt in Holzkapsel ohne Deckel an, Unterschrift rechts auf der Plica\n\nSiegler: Aussteller\n\n(Vor-) Provenienzen: Archiv Schloss Vollrads Abt. 1, Nr. 1063\n\nZusatzinformationen: Der Text unter der Plica lautet: „vnser Insiegell an diesen Prieff thun hencken Der geben ist zu Aschaffenburg Donnerstag den Ain vnd Zwantzigisten Tag Martii Anno Domini Millesimo Quingentesimo Octuagesimo Tertio“.",
-      "english": "Archbishop Wolfgang of Mainz enfeoffs Wolf von Oberstein with specified properties and revenues at Waldböckelheim, Schweinschied, on the Nahe near Hausen, and at Edigheim.\n\nArchbishop Wolfgang enfeoffs Wolf von Oberstein, son of the late Hans Siegfried von Oberstein, for himself and his brothers Rudolf and Georg with the following Mainz castle and male fiefs: as castle fiefs at Waldböckelheim, the house on the castle beside the tower and chapel, the press house by the small bridge, and 4½ Malter of grain, half wheat and half oats, due at Schweinschied; one and a half Morgen on the Nahe near Hausen; and a garden beside the chaplain's garden. As male fiefs: half the court at Edigheim and such property as he has in the village of Edigheim, except the Manheim property.\n\nFormal description: Original on parchment; the last lines partly concealed by the fold; seal suspended in a wooden case without lid; signature on the right of the fold.\n\nSealing party: issuer.\n\nEarlier provenance: Vollrads Castle Archive, section 1, no. 1063.\n\nAdditional information: The text beneath the fold reads: \"Our seal is to be attached to this charter. Given at Aschaffenburg on Thursday, the twenty-first day of March in the year of Our Lord 1583.\"",
+      "english": "Philipp Wolfgang von Rosenbach, Archbishop of Mainz enfeoffs Wolf von Oberstein with specified properties and revenues at Waldböckelheim, Schweinschied, on the Nahe near Hausen, and at Edigheim.\n\nArchbishop Wolfgang enfeoffs Wolf von Oberstein, son of the late Hans Siegfried von Oberstein, for himself and his brothers Rudolf and Georg with the following Mainz castle and male fiefs: as castle fiefs at Waldböckelheim, the house on the castle beside the tower and chapel, the press house by the small bridge, and 4½ Malter of grain, half wheat and half oats, due at Schweinschied; one and a half Morgen on the Nahe near Hausen; and a garden beside the chaplain's garden. As male fiefs: half the court at Edigheim and such property as he has in the village of Edigheim, except the Manheim property.\n\nFormal description: Original on parchment; the last lines partly concealed by the fold; seal suspended in a wooden case without lid; signature on the right of the fold.\n\nSealing party: issuer.\n\nEarlier provenance: Vollrads Castle Archive, section 1, no. 1063.\n\nAdditional information: The text beneath the fold reads: \"Our seal is to be attached to this charter. Given at Aschaffenburg on Thursday, the twenty-first day of March in the year of Our Lord 1583.\"",
       "img": [
         {
           "src": "https://digitalisate-he.arcinsys.de/hhstaw/128--1/1063/hhstaw_128--1_nr_1063_0001.jpg"
@@ -28,13 +23,13 @@
       "place": "aschaffenburg"
     },
     {
-      "person": "Erzbischof Wolfgang",
+      "place": "mainz"
+    },
+    {
+      "person": "Philipp Wolfgang von Rosenberg",
       "personTitle": [
         "Erzbischof zu Mainz"
       ]
-    },
-    {
-      "place": "mainz"
     }
   ]
 }
