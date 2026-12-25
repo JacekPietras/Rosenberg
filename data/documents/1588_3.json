@@ -1,9 +1,6 @@
 {
   "date": "1588-1626",
-  "label": [
-    "to review",
-    "Proposed: Uissigheim"
-  ],
+  "label": "Uissigheim",
   "confidence": 0.98,
   "research": "The archive abstract identifies only C. von Rosenberg zu Unterschüpf in a dispute about Kupprichhausen over 1588–1626. This is a strong lead to Franconian holders of Schüpf, but the initial does not distinguish an individual, and the abstract does not connect the listed rights to a particular documented holder. Check the original file for a full name or estate history before classification.\n\nReassessment. The 1591 and 1592 Würzburg/Bronnbach cases (1591_7.json and 1592_6.json) name Conrad von Rosenberg zu Schüpf or Unterschüpf and concern competing rights at Kupprichhausen. The 1589 deed styles him zu Gnötzheim und Schüpf (1589-03-19.json), and 1582_10.json identifies Konrad zu Gnötzheim as one of Albrecht von Rosenberg’s heirs in litigation over Schüpf holdings. Helmut Neumaier independently discusses Konrad’s role in the Kupprichhausen dispute and the Franconian house’s Schüpf administration (https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/21097/file/BLB_Neumaier_Kirchenherrschaft_Rosenberg.pdf#page=6). These linked parties, seat and contested locality establish the family and strongly support reading C. as Conrad. The later papers in this file may involve his successors.",
   "researchCount": 2,
@@ -15,7 +12,7 @@
         "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++3A3FC394-291C-4738-BBB4-56AA9B0AC21D&parent_id="
       ],
       "german": "Differenzen zwischen dem Hochstift Würzburg und dem Kloster Bronnbach/Baden einerseits und C. von Rosenberg zu Unterschüpf betr. die Jagensgerechtigkeit, Gerichtsbarkeit etc. zu Kupprichhausen",
-      "english": "Disputes between the Bishopric of Würzburg and Bronnbach Abbey/Baden on the one hand and Conrad von Rosenberg zu Unterschüpf on the other concerning hunting rights, jurisdiction, etc. at Kupprichhausen."
+      "english": "Disputes between the Bishopric of Würzburg and Bronnbach Abbey/Baden on the one hand and Konrad von Rosenberg zu Unterschüpf on the other concerning hunting rights, jurisdiction, etc. at Kupprichhausen."
     }
   ],
   "mention": [
@@ -23,13 +20,13 @@
       "place": "bronnbach"
     },
     {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "zu Unterschüpf"
+      ]
+    },
+    {
       "place": "kupprichhausen"
-    },
-    {
-      "place": "rosenberg-town"
-    },
-    {
-      "place": "unterschuepf"
     },
     {
       "place": "wurzburg"
