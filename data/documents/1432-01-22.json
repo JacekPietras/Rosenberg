@@ -15,7 +15,16 @@
       "english": "Ulrich von Rosenberg acknowledges receipt of 150 gulden for his possessions lost in Bohemia and 50 gulden in service pay.\n\nDate: January 22, 1432",
       "img": [
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=1238&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_1%2Folf%2Fbestand_0000001238%2Ftitlaufn_0000027456%2F01_0000027456_0001_1-27456-1.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=1238&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_1%2Folf%2Fbestand_0000001238%2Ftitlaufn_0000027456%2F01_0000027456_0001_1-27456-1.jpg",
+          "regions": [
+            {
+              "x": 0.0752,
+              "y": 0.3383,
+              "width": 0.9067,
+              "height": 0.3862,
+              "name": "text"
+            }
+          ]
         },
         {
           "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=1238&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_1%2Folf%2Fbestand_0000001238%2Ftitlaufn_0000027456%2F01_0000027456_0002_1-27456-2.jpg"
