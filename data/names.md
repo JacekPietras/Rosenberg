@@ -18,6 +18,7 @@ Benesch, Benessius, Beneš, Benisch, Benysch, Benyschzs
 Bernger, Berngern
 Bernhard, Bernhald, Bernhart
 Berthold, Bertholt, Bertold, Bertolt, Betzmann
+Blicker
 Bolko
 Boppe, Bopp, Boppo, Poppo
 Brysing, Beysing, Breising, Breysinger, Brising, Brisingk, Brissig, Brysinge, Brysingk, Preising, Preysing
@@ -32,7 +33,7 @@ Derick, Darck
 Diether, Dieter, Dytheri
 Dietrich, Dicz, Diecz, Diederich, Diedrich, Dieterich, Diethrich, Dietz, Dietze, Diez, Ditrich, Dittrich, Ditz, Dyetz, Dytz, Theoderici, Theodericus, Theodoricus, Theodricus
 Dietzel
-Eberhard, Eberh, Eberhardi, Eberhards, Eberhardt, Eberhardts, Eberhardum, Eberhardus, Eberhart, Erhart, Eberharten, Ebert, Ebhart, Ebhrhard, Ebirbard, Ebirh, Ebirhard, Ebirhardo, Ebirhardus, Ebirhardz, Ebirhart, Ebirharten, Ebyrhard, eebhrt, erberhart, Erhart, Everard, Everhard, Everhart, Ewerhard, rebhart
+Eberhard, Eberh, Eberhardi, Eberhards, Eberhardt, Eberhardts, Eberhardum, Eberhardus, Eberhart, Eberharten, Ebert, Ebhart, Ebhrhard, Ebirbard, Ebirh, Ebirhard, Ebirhardo, Ebirhardus, Ebirhardz, Ebirhart, Ebirharten, Ebyrhard, eebhrt, erberhart, Erhart, Everard, Everhard, Everhart, Ewerhard, rebhart
 Eckhard, Eckehardus, Eckhart, Ege, Eghart, Ekhart, Ekkard, Ekkehard, Ekkehart
 Eduard
 Egen
