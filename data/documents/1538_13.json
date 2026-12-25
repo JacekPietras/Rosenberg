@@ -1,12 +1,14 @@
 {
   "date": "1538",
   "label": "Uissigheim",
+  "transcribed": true,
   "entries": [
     {
       "source": "Generallandesarchiv Karlsruhe 67 Nr. 1058, 309",
       "url": "https://www.landesarchiv-bw.de/plink/?f=4-3988487",
-      "german": "Lorenz von Rosenberg",
-      "english": "Lorenz von Rosenberg",
+      "summary": "Lorenz von Rosenberg",
+      "german": "Jch Lorentz von Rosenberg Conrads se=\nligen sone. Bekhenne offentlich mit diesem brieffe. Das der Durchleüchtigst\nHochgeborn fürst vnnd herre herr Lüdwig Pfaltzgraue bey Rhein hertzog Jnn Baiern\ndes heiligen Römischen reichs Ertzdrüchsses vnnd Chürfürst etc. mein gnedigster herre\nmir zü rechtem manlehen verlaühen hadt einen Viertheill an der Vesten rosenberg,\nvnd dem fürhoffe daselbst, mit Jren zügehörüngen Als das Eberhart von Rosen=\nberg der elter vormals von der pfaltz zü Manlehen gehabt vnd getragen hat, Vnd\naüch von seinen gnaden vnd dero Chürfürstenthümb, der Pfaltzgraueschafft bey\nRhein, das zü rechtem manlehen rürt vnnd geet. Vnnd ich genanter Lorentz\nvnd mein manlehens erben sollen fürbas allzeit vnd so dickh des nott geschicht, das\nvorgeschrieben Manlehen von seinen gnaden von seinen gnaden seiner gnaden lepta=\ngen gantz aüß, vnd nach dero dott, von der selben erben, die Pfaltzgrauen bey Rhein\nvnnd Chürfürsten sein, empfahen haben vnnd tragen, vnd Jren gnaden davon mit\ngütten treüwen, glübden vnd eyden dienen, gewarten, gehorsam vnd verbünden sein\nJren gnaden allzeit getrew vnd holt zü sein. Sie vor irem schaden warnen Jrenn\nfrommen vnd bestes getrewlich werben, vnd thün alles das Manne Jren herren von\nrecht vnd gewonheit schüldig seint zuthün Vnd billich thün sollen on alle geüerde\nAls aüch ich obgenanter Lorentz, yzt den obbemelten vierdtheill an der Vesten vnd\ndem fürhoffe zü Rosenberg, mit Jrer zügehorung von seinen gnaden Mit aüßnemung\nseiner gnaden seiner Manne, vnd eins Jglichen rechten daran, zü rechtem manlehen\nentpfangen, vnnd darüber gemelter massen gelobt vnd lyplich zü gott vnd den hei=\nligen gesworn hab. Des zü Vrkhündt han ich mein eigen Jngesigell gehenckt an\ndiesen brieffe Der geben ist vff Mittwoch nach Conuersionis Paüli Anno etc.\nfünffzehenhündert vnd Neün.\nObgemelter Lorentz von Rosenberg hat obbeschrieben manlehen gleichermassen\nvon Pfaltzgraue Philipssen Chürfürsten entpfangen Samstags nach Valentinj\nAnno etc. xvc\nDergleychen hat es sein vatter Conradt von Rosenberg aüch entpfangen von pfaltz=\ngraue Philipssen dorstags nach Assumptionis Marie Anno xiiijc lxxvij°",
+      "english": "I, Lorenz von Rosenberg, son of the late Konrad von Rosenberg, acknowledge publicly with this letter that the most serene, high-born prince and lord, Lord Ludwig, Count Palatine by Rhine, Duke in Bavaria, Arch-Steward of the Holy Roman Empire and Elector etc., my most gracious lord, has granted me as a rightful Mannlehen a fourth part of the castle of Rosenberg and of the outer bailey there, with their appurtenances, as Eberhard von Rosenberg der Ältere formerly had and held it from the Palatinate as a Mannlehen, and also from his grace and his electorate, the Palatinate by Rhine, to which it pertains and from which it derives as a rightful Mannlehen. And I, the said Lorenz, and my heirs to the Mannlehen shall henceforth always, and as often as it becomes necessary, receive, have and hold the above-written Mannlehen from his grace for the whole of his grace's lifetime, and after his death from his heirs who are Counts Palatine by Rhine and Electors; and we shall serve their graces for it by good faith, vows and oaths, attend them, be obedient and bound, and always be loyal and devoted to their graces; warn them against their harm, faithfully promote their profit and best interest, and do everything that vassals are bound by law and custom to do for their lords and ought rightly to do, without any deceit. Accordingly I, the above-named Lorenz, have now received from his grace the above-mentioned fourth part of the castle and of the outer bailey at Rosenberg, with its appurtenances, as a rightful Mannlehen, excepting his grace, his grace's vassals, and each person's rights in it, and have made the vow for it in the said manner and sworn a corporal oath to God and the saints. In witness whereof I have hung my own seal on this letter, which is given on the Wednesday after the Conversion of Paul, in the year etc. 1509.\nThe above-mentioned Lorenz von Rosenberg received the Mannlehen described above in the same manner from Count Palatine Philipp, Elector, on the Saturday after Valentine's day, in the year etc. 1500.\nLikewise his father, Konrad von Rosenberg, also received it from Count Palatine Philipp on the Thursday after the Assumption of Mary, in the year 1477.",
       "img": [
         {
           "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=1309&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_4%2Folf%2Fbestand_0000001309%2Ftitlaufn_0003988487%2F04_0003988487_0001_4-3988487-1.jpg",
@@ -35,9 +37,63 @@
       ]
     }
   ],
+  "facts": [
+    {
+      "person": "Konrad von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "rosenberg"
+      ],
+      "estateType": "acquired",
+      "propertyType": "castle",
+      "tenure": "fief",
+      "description": "Received the quarter of Rosenberg Castle and its outer bailey as a Mannlehen from Elector Palatine Philipp.",
+      "date": "1477-08-21"
+    },
+    {
+      "person": "Lorenz von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "rosenberg"
+      ],
+      "estateType": "acquired",
+      "propertyType": "castle",
+      "tenure": "fief",
+      "description": "Received the quarter of Rosenberg Castle and its outer bailey as a Mannlehen from Elector Palatine Philipp.",
+      "date": "1500-02-15"
+    },
+    {
+      "person": "Konrad von Rosenberg",
+      "personDeceased": true,
+      "type": "parent",
+      "of": "Lorenz von Rosenberg",
+      "date": "1509-01-31"
+    },
+    {
+      "person": "Lorenz von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "rosenberg"
+      ],
+      "estateType": "acquired",
+      "propertyType": "castle",
+      "tenure": "fief",
+      "description": "Received a quarter of Rosenberg Castle and its outer bailey, with their appurtenances, as a Mannlehen from Elector Palatine Ludwig V.",
+      "date": "1509-01-31"
+    },
+    {
+      "person": "Eberhard von Rosenberg",
+      "personTitle": [
+        "der Ältere"
+      ],
+      "type": "generic",
+      "content": "had formerly held a quarter of Rosenberg Castle and its outer bailey from the Palatinate as a Mannlehen.",
+      "date": "1509-01-31"
+    }
+  ],
   "mention": [
     {
-      "person": "Lorenz von Rosenberg"
+      "place": "rosenberg-town"
     }
   ]
 }

@@ -1958,6 +1958,17 @@
     "description": "Castle above the Neckar near Guttenbach. The Palatinate pledged it to the von Rosenbergs in 1392."
   },
   {
+    "id": "mittel-kinzig",
+    "variations": [
+      "Mittel-Kinzig",
+      "Mitteldorf zu Kintze"
+    ],
+    "lat": 49.758975,
+    "lon": 8.95091,
+    "category": "village",
+    "description": "Recorded as a villa in the 9th century and as Mitteldorf zu Kintze in 1398-1400, when it was a Fulda fief held from the Count Palatine. Source and coordinates: https://lagis.hessen.de/de/orte/historisches-ortslexikon/alle-eintraege/13962_mittel-kinzig"
+  },
+  {
     "id": "moeckmuehl",
     "variations": [
       "Möckmühl",
@@ -2287,6 +2298,17 @@
     "lon": 9.4273773,
     "category": "city",
     "description": "Osterburken received city rights in 1356. Source: https://www.leo-bw.de/de/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/6149/Osterburken"
+  },
+  {
+    "id": "otzberg",
+    "variations": [
+      "Otzberg",
+      "Veste Otzberg"
+    ],
+    "lat": 49.819765,
+    "lon": 8.911106,
+    "category": "castle",
+    "description": "Castle of Fulda abbey, sold to the Count Palatine in 1390. Source and coordinates: https://lagis.hessen.de/de/orte/historisches-ortslexikon/alle-eintraege/13541_burg-otzberg"
   },
   {
     "id": "pappenheim",
