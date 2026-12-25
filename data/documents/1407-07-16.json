@@ -1,13 +1,8 @@
 {
   "date": "1407-07-16",
   "place": "Heidelberg",
-  "label": [
-    "to review",
-    "Proposed: Uissigheim"
-  ],
-  "confidence": 0.81,
+  "label": "Uissigheim",
   "research": "The Regesta Imperii abstract addresses Albrecht von Rosenberg and all von Rosenberg among numerous Franconian nobles concerning enforcement against Rothenburg. 1405-10-26.json is a related mandate naming Hans von Rosenberg, and 1407_1.json names Hans in the same conflict, but neither identifies Albrecht or proves the family of every addressee. Searches of Albrecht and the conflict found no decisive identification; a place or royal court association alone is insufficient. The abbreviated regest could omit identifying details; no proposal.\n\nReassessment. The 1405 mandate (1405-10-26.json, Monumenta Zollerana 6, https://www.digitale-sammlungen.de/en/view/bsb10000942) uses the same grouping of a named leader and all von Rosenberg for the same judge, burgrave, and Rothenburg dispute, and groups the Seckendorff and Fuchs in the same manner. The list in 1407 names Albrecht where the earlier mandate named the knight Hans. Rothenburg's complaint independently identifies Hans operating with Ehrenfried von Seckendorff from Burgrave Friedrich's castle at Truhendingen (1407_1.json), and 1408_3.json identifies a knight Hans as Vogt there. Lorenz Fries also attests an earlier knight Albrecht von Rosenberg holding Würzburg fiefs at Oberrimbach, Kirchrimbach and Haslach (1362-01-01.json, https://www.historisches-unterfranken.uni-wuerzburg.de/fries/fries-results.php?eintrag=5653), which is supporting family-name context only. The repeated group summons and documented participation in the dispute support Franken without establishing Albrecht's exact identity, seat or relationship to Hans.\n\nReassessment. The 1393 Würzburg landcourt order (1393-05-05.json, https://www.landesarchiv-bw.de/plink/?f=2-1920428) illustrates the same practice of grouping a named man and his namesakes for enforcement, including a named Eberhard von Rosenberg. That is a parallel in the calling formula only. The relevant comparison is the same royal judge’s 1405 mandate over the same Rothenburg dispute (1405-10-26.json, https://www.digitale-sammlungen.de/en/view/bsb10000942) together with the city’s independent report of Hans actually operating for the burgrave (1407_1.json). The 1407 addressee Albrecht has no title or seat. The older Albrecht appears in a Würzburg investiture 45 years earlier (1362-01-01.json, https://www.historisches-unterfranken.uni-wuerzburg.de/fries/fries-results.php?eintrag=5653), and there is no intervening identification. Retain Uissigheim at 0.81 for the family group. The mandate alone does not establish Albrecht’s identity or an action he took in the dispute.",
-  "researchCount": 3,
   "entries": [
     {
       "source": "RIplus URH 17 n. 89",

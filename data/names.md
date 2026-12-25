@@ -47,7 +47,7 @@ Ernst, Arnest, Arnestus, Ehrenfried, Erinze, Erwin
 Frank // check if that is franz or friederich
 Franz, Franciscus, Franziskus
 Friedmann, Fredeman, Frideman, Fridman, Friedemann
-Friedrich, Frederick, Fridereich, Friderich, Friderici, Friderico, Fridericus, Fridrich, Friedericus, Fritz, Fritze, Friz, Frize
+Friedrich, Frederick, Fridereich, Friderich, Friderici, Friderico, Fridericus, Fridreich, Fridrich, Friedericus, Fritz, Fritze, Friz, Frize
 Frizo
 Fürderer, Forderer, Furderer, Förderer
 Gabriel
@@ -130,7 +130,7 @@ Seman, Siman, Simon, Syman, Symon
 Senant, Seinand, Senand, Sigenand, Signand, Sinand, Synant
 Siboto
 Siegfried, Seifried, Seivfridt, Seyfried, Sifrid, Sifridt, Sifrit, Syfrit
-Siegmund, Siegemund, Sigismund, Sigmund, Sigmundt
+Siegmund, Siegemund, Sigismund, Sigmund, Sigmundt, Sigmünd, Sygmund
 Sinold, Senold, Senolt, Sienolt, Sinolt, Symolt, Synnolt, Synold, Synolt
 Stephan, Stefan
 Steyn, Stein
