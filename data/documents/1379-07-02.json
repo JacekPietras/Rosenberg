@@ -1,11 +1,14 @@
 {
   "date": "1379-07-02",
   "label": "Uissigheim",
+  "transcribed": true,
   "entries": [
     {
       "source": "Staatsarchiv Wertheim F-US 9 Nr. 81",
       "url": "https://www.landesarchiv-bw.de/plink/?f=7-129182",
       "summary": "Revers des Edelknechts Hans Phal von Grünsfeld für die Carthause, daß ihr der Zehnte zu Großrinderfeld, welcher von der Grafschaft Wertheim zu Lehen rühre, von seiner Frau Mutter Anna von Rosenberg verkauft worden und er deshalb diesen Zehnten dem Lehnsherrn aufgesagt habe.\n\nLaufzeit: 1379 Juli 2 (Processi und Martiniani)",
+      "german": "Ich Hans Pfal von Grünsfelt edel kneht, bekenne offenlichen mit disem briefe für mich vnd alle min\nerben vnd tun kunt allen den die in sehent ader horent lesen, vmb solchen kauff den die Erbern\ngeistlichen herren der prior vnd der Conuent von Grunach zu der Nuwenczelle genant Carthuser\nordens in Wirczburger Bisschtumme gelegen, mit namen den großen zehende zu Rynderfelt vmb\nmin muter frauwen Annan von Rosenberg geborn vor cziten haben getan, nach lute vnd\nbeheltnisse des kaufbriefes den sie in daruber gegeben hat, vnd ich des mals dannoch zu minen\ntagen niht kumen waz, vnd wann ich nu zu mynen tagen kumen bin, vnd mich von gots\ngnaden, vmb gut vnd vmb vbel versten, des han ich minen guten willen, worte vnd verheng-\nnisse, zu dem selben kauffe getan, vnd tun auch den darczu mit vrkunde disses briefes in aller\nder wyse, als der kauffbrieff heltet vnd saget, den in die vorgenante frauwe Anne min muter\ndaruber gegeben hat, vnd wann der selbe zehende zu Rynderfelt von der Graueschaft von\nWertheim zu lehen get, darumb han ich in dem edeln wolgeborn mime gnedigen herren\nGrauen Johans Grauen zu Wertheim vff gegeben, vnd gib in auch vff mit disem briefe,\nvnd han in gebeten vnd bit in auch vlißlichen, daz er in den vorgenanten herren, dem prior vnd\ndem Conuent zu der Nuwenczelle Carthuser ordens lihe, vnd sie darin seczze, mit der aller\nbesten wise, als daz kraft vnd maht hat ader gehaben mag, vßgescheiden alle argeliste vnd\ngeuerde. Auch ensal ich nach dhein min erben, nach dem vorgenanten zehende zu Rynderfelt\ndheinerlei ansprache nach vorderunge nymmermere gehaben nach getun, on alle geuerde. Vnd\ndes zu vrkunde vnd guter sicherheit aller vorgeschriben dinge han ich den vorgenanten herren dem prior\nvnd dem Conuent von Grünach zu der Nuwenczelle genant Carthuß ordens, gegeben disen brieff\nmit myme anhangende Ingesigel wißentlich versigelt. Nach vnss herren Crists geburte\ndrüczehenhundert Jare vnd darnach in dem Nün vnd Sibenczigsten Jare an der zweier merterer\ntag Processi vnd Martiniani",
+      "english": "I, Hans Pahl von Grünsfeld, Edelknecht, publicly acknowledge with this letter, for myself and all my heirs, and make known to all who see it or hear it read, concerning the purchase which the honorable religious lords, the prior and convent of Grünau at the Nuwenzelle, of the Carthusian order, situated in the diocese of Würzburg, made some time ago from my mother, Frau Anna von Rosenberg by birth, namely of the great tithe at Großrinderfeld (“Groß-” comes from the archive summary), according to the wording and content of the deed of sale which she gave them for it: at that time I had not yet come of age. Now that I have come of age and by God's grace understand good and evil, I have given my good will, word, and consent to that same purchase, and I also do so by the witness of this letter, in every manner as the deed of sale which the aforesaid Frau Anna, my mother, gave them for it contains and states.\n\nAnd since the same tithe at Großrinderfeld is held as a fief of the County of Wertheim, I have therefore surrendered it to the noble, well-born, my gracious lord Count Johann, Graf zu Wertheim, and I also surrender it to him with this letter. I have asked him, and also earnestly ask him, to grant it as a fief to the aforesaid lords, the prior and convent of the Nuwenzelle of the Carthusian order, and to put them in possession of it, in the very best way that has or may have force and power, excluding all deceit and fraud. Neither I nor any of my heirs shall ever again have or make any claim or demand to the aforesaid tithe at Großrinderfeld, without any fraud.\n\nIn witness and as good security for all the matters written above, I have given this letter to the aforesaid lords, the prior and convent of Grünau at the Nuwenzelle, of the Carthusian order, knowingly sealed with my appended seal. Given in the year 1379 after the birth of our Lord Christ, on the day of the two martyrs Processus and Martinian (2 July).",
       "img": [
         {
           "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=3627&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000003627%2Ftitlaufn_0000129182%2F07_0000129182_0001_7-129182-1.jpg",
@@ -32,23 +35,54 @@
       "type": "parent",
       "of": "Hans Pahl von Grünsfeld",
       "ofTitle": [
-        "Edelknecht",
-        "der Ältere"
+        "Edelknecht"
       ]
+    },
+    {
+      "person": "Anna von Rosenberg",
+      "type": "generic",
+      "content": "had previously sold the great tithe at Großrinderfeld to the prior and convent of the Carthusians of Grünau and given them a deed of sale."
     },
     {
       "person": "Hans Pahl von Grünsfeld",
       "personTitle": [
-        "Edelknecht",
-        "der Ältere"
+        "Edelknecht"
       ],
       "type": "generic",
-      "content": "resigned the tithe at Großrinderfeld to its feudal lord because his mother Anna von Rosenberg had sold it to the Charterhouse."
+      "content": "had not yet come of age when his mother sold the great tithe at Großrinderfeld, and consented to the sale after coming of age."
+    },
+    {
+      "person": "Hans Pahl von Grünsfeld",
+      "personTitle": [
+        "Edelknecht"
+      ],
+      "type": "generic",
+      "content": "surrendered the great tithe at Großrinderfeld, a fief of the County of Wertheim, to Count Johann, Graf zu Wertheim, and asked him to enfeoff the Carthusians of Grünau with it."
+    },
+    {
+      "person": "Hans Pahl von Grünsfeld",
+      "personTitle": [
+        "Edelknecht"
+      ],
+      "type": "generic",
+      "content": "renounced for himself and his heirs all claims to the great tithe at Großrinderfeld."
     }
   ],
   "mention": [
     {
       "place": "grossrinderfeld"
+    },
+    {
+      "person": "Hans zu Wertheim",
+      "personTitle": [
+        "Graf zu Wertheim"
+      ]
+    },
+    {
+      "place": "wertheim"
+    },
+    {
+      "place": "wurzburg"
     }
   ]
 }

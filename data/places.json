@@ -1906,6 +1906,16 @@
     "showOnMap": false
   },
   {
+    "id": "markt-berolzheim",
+    "variations": [
+      "Markt Berolzheim"
+    ],
+    "category": "village",
+    "lat": 49.01,
+    "lon": 10.846667,
+    "description": "Markt Berolzheim in Bavaria; distinct from Berolzheim in Ahorn."
+  },
+  {
     "id": "marktbreit",
     "variations": [
       "Marktbreit"
