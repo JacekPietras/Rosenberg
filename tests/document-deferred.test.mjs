@@ -33,6 +33,29 @@ test('document details are rendered only when a card is hydrated', () => {
   assert.equal(factQueries, 2);
 });
 
+test('only documents with a Distinct family label and without Uissigheim are dimmed', () => {
+  const renderer = createDocumentRenderer({
+    state: { active: 'documents' }, documentTitle: () => 'Title', documentYear: () => null,
+    escapeHtml: String, inlineMarkup: String, getPeople: () => [], distinctFamilies: new Set(['schenk', 'mönch']),
+  });
+  const path = 'data/documents/example.json';
+  const cases = [
+    ['Schenk', true],
+    [['Important', 'Mönch'], true],
+    [['Schenk', ' UISSIGHEIM '], false],
+    [['Schenk', 'Proposed: Uissigheim'], true],
+    ['Uissigheim', false],
+    ['Important', false],
+    [undefined, false],
+  ];
+  for (const [label, expected] of cases) {
+    const doc = { label };
+    for (const render of [renderer.renderDocument, renderer.renderDocumentWithPersonLinks]) {
+      assert.equal(/^<article class="document[^"]* dimmed"/.test(render(doc, path, 0)), expected, JSON.stringify(label));
+    }
+  }
+});
+
 test('research follows the facts visibility setting', () => {
   const state = { active: 'documents', showFacts: true, places: [] };
   const renderer = createDocumentRenderer({

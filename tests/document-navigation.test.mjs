@@ -134,12 +134,15 @@ test('the loader fetches only the sources requested by Documents and Seals', asy
   assert.deepEqual(batches, [[record]]);
   assert.deepEqual(renders, [[record]]);
   assert.equal(state.focusedSourcesOnly, true);
+  assert.deepEqual(state.hiddenRecordLabels, []);
 
   state.navigationRecord = null;
+  state.hiddenRecordLabels = ['distinct'];
   await loader.loadAll();
   assert.deepEqual(batches, [[record], paths]);
   assert.deepEqual(renders, [[record], paths]);
   assert.equal(state.focusedSourcesOnly, false);
+  assert.deepEqual(state.hiddenRecordLabels, ['distinct']);
 
   state.active = 'seals';
   await loader.loadAll();

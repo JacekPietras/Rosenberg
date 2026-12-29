@@ -187,7 +187,7 @@ export function createDataLoader({
         ? ['missing source', 'missing url']
         : label === 'missing source' && !hasMissingSource || label === 'missing url' && !hasMissingUrl ? [] : [label]);
     }
-    if (!Array.isArray(state.hiddenRecordLabels)) state.hiddenRecordLabels = ['distinct'];
+    if (!Array.isArray(state.hiddenRecordLabels)) state.hiddenRecordLabels = [];
     state.sealNames = [...new Set(state.sealNames.map((label) => label.includes('?') ? 'unknown' : label.toLocaleLowerCase()).filter(Boolean))];
     state.imageRegions = [...new Set((state.imageRegions || []).map((name) => {
       const value = String(name).trim().toLocaleLowerCase();

@@ -20,7 +20,7 @@ data/
 ├── names.md      # Historical given-name variants under # Men / # Women
 ├── by-names.md   # Historical by-names, never used as given names
 ├── name-connectors.md # Variants of alternate-surname connectors and birth-name markers
-├── distinctFamilies.md # Family labels excluded by default in document filters
+├── distinctFamilies.md # Family labels grouped under the Distinct document filter
 ├── titles-age.md     # Younger/older title classes and their forms
 ├── titles-office.md  # Offices, ranks and epithets with equivalent variants
 ├── kinship.md    # Tree positions meant by source kinship terms

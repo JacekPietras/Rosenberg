@@ -311,7 +311,8 @@ export function createDocumentRenderer({
     const content = entries.map((entry) => renderEntry(entry, { path, index: allEntries.indexOf(entry), deferredDetails, documentDate: path.startsWith('data/documents/') ? doc.date || '' : '' })).join('');
     const documentFacts = path.startsWith('data/documents/') ? renderEntry({ facts: doc.facts, guesses: doc.guesses, mention: doc.mention }, { path, deferredDetails, documentDate: doc.date || '' }) : '';
     const important = labelKeys.includes('important') ? ' important' : '';
-    const dimmed = labelKeys.some((label) => distinctFamilies.has(label)) ? ' dimmed' : '';
+    const dimmed = !labelKeys.includes('uissigheim') && labelKeys.some((label) => distinctFamilies.has(label))
+      ? ' dimmed' : '';
     const deferredPersonLinks = deferredDetails
       ? ` data-person-links-path="${escapeHtml(path)}" data-person-links-index="${index}"`
       : '';
