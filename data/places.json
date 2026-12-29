@@ -248,6 +248,16 @@
     "showOnMap": false
   },
   {
+    "id": "berolzheim",
+    "variations": [
+      "Berolzheim",
+      "Beroltsehein"
+    ],
+    "category": "village",
+    "lat": 49.474167,
+    "lon": 9.539444
+  },
+  {
     "id": "biberbach",
     "variations": [
       "Biberbach"
