@@ -1,57 +1,23 @@
 {
   "date": "1403",
-  "label": "Uissigheim",
+  "label": "Mönch",
   "entries": [
     {
-      "source": "Hohenlohe-Zentralarchiv Neuenstein GA 5 U 2776",
-      "url": [
-        "https://www.landesarchiv-bw.de/plink/?f=3-194341",
-        "https://www.deutsche-digitale-bibliothek.de/item/BNRX6YYC4FGH32DK3CCP4QMLQR3TOPC2"
+      "source": [
+        "Hildebrandt, Ludwig H.: Regesten der Burg Steinsberg bei Sinsheim, ST71"
       ],
-      "german": "Eberhard von Rosenberg, zu Jagstberg gesessen: Schuldsumme.",
-      "english": "Eberhard von Rosenberg zu Jagstberg: sum owed.",
-      "img": [
-        {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000194341%2F03_0000194341_0001_3-194341-1.jpg",
-          "seals": [
-            {
-              "person": "Eberhard von Rosenberg",
-              "position": "0.3760,0.4541",
-              "size": 0.11699999999999997,
-              "type": "full",
-              "rotation": 9.7
-            }
-          ],
-          "regions": [
-            {
-              "x": 0.117,
-              "y": 0.1184,
-              "width": 0.558,
-              "height": 0.326,
-              "name": "text"
-            }
-          ]
-        },
-        {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000194341%2F03_0000194341_0002_3-194341-2.jpg",
-          "deleted": true
-        }
-      ]
+      "url": "https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/17078/file/BLB_Hildebrandt_Regesten_Burg_Steinsberg.pdf",
+      "german": "Contz Mönch v. Rosenberg ist Vogt auf dem Steinsberg. GEHRIG 1970:86; 1979:30; SCHÄFER 1967:90",
+      "english": "Kunz Mönch von Rosenberg is Vogt on the Steinsberg."
     }
   ],
   "facts": [
     {
-      "person": "Eberhard von Rosenberg",
+      "person": "Kunz Mönch von Rosenberg",
       "personTitle": [
-        "zu Jagstberg"
+        "Vogt auf dem Steinsberg"
       ],
-      "type": "generic",
-      "content": "was resident at Jagstberg."
-    }
-  ],
-  "mention": [
-    {
-      "place": "jagstberg"
+      "type": "title"
     }
   ]
 }

@@ -379,7 +379,8 @@
       "Poxberg",
       "Poxburg",
       "Bockesberc",
-      "Bockisberg"
+      "Bockisberg",
+      "Bogsperg"
     ],
     "category": "city",
     "lat": 49.4811419,
@@ -871,9 +872,19 @@
       "Erlebach"
     ],
     "category": "village",
+    "lat": 49.3851701,
+    "lon": 9.5511414,
+    "description": "Erlenbach in Ravenstein. A 1408 exchange deed calls it the village below Ballenberg; Arnold von Rosenberg the Younger exchanged property there with Schöntal Monastery. Coordinates: OpenStreetMap relation 9403750."
+  },
+  {
+    "id": "erlenbach-neckarsulm",
+    "variations": [
+      "Erlenbach bei Neckarsulm"
+    ],
+    "category": "village",
     "lat": 49.173117,
     "lon": 9.2646937,
-    "description": "In 1408 Arnold von Rosenberg the Younger exchanged his property in Erlenbach with Schöntal Monastery."
+    "description": "Village near Neckarsulm, sold in 1335 together with Scheuerberg Castle and the town of Neckarsulm."
   },
   {
     "id": "erligheim",
@@ -2000,6 +2011,16 @@
       "Mengerkusen"
     ],
     "showOnMap": false
+  },
+  {
+    "id": "merchingen",
+    "variations": [
+      "Merchingen"
+    ],
+    "category": "village",
+    "lat": 49.4010818,
+    "lon": 9.5077722,
+    "description": "A 1408 charter names the village among those where rents belonging to half of Boxberg fortress fell due; identified with Merchingen in Ravenstein. Coordinates: OpenStreetMap relation 18184713."
   },
   {
     "id": "michelfeld",
@@ -3264,7 +3285,8 @@
       "Üszigkeim",
       "Üssigkein",
       "Ussukeim",
-      "Ussykeim"
+      "Ussykeim",
+      "Vßykem"
     ],
     "category": "village",
     "lat": 49.6793443,

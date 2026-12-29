@@ -2,6 +2,7 @@
   "date": "1410-10-21",
   "place": "Würzburg",
   "label": "Uissigheim",
+  "transcribed": true,
   "entries": [
     {
       "source": [
@@ -11,8 +12,9 @@
         "https://www.gda.bayern.de/gvl/document/3b65485e-4665-4704-a4dc-5de7cdf395b7",
         "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++39B54356-F625-4145-93C7-630628C2CCBE&parent_id="
       ],
-      "german": "Fürstbischof Johann zu Würzpurg gibt lehenherrliche Zustimmung dazu, dass Hans Adel von Tottenheim zu Schupffe seiner Ehefrau Margeth von Rosenberg 400 fl auf den halben Teil des Zehnten zu Aletzheym, für den der Vorbesitzer Hans Munich von Heynstat, Wiederkaufsrecht hat, verschrieben hat. - Siegler: Aussteller.",
-      "english": "Bishop Johann of Würzburg gave his lordly consent for Hans Adel von Dottenheim of Schüpf to assign 400 florins to his wife, Margaretha von Rosenberg, secured on half of the tithe at Aletzheim, which had a right of redemption held by its previous possessor, Hans Munich von Hainstatt.",
+      "summary": "Fürstbischof Johann zu Würzpurg gibt lehenherrliche Zustimmung dazu, dass Hans Adel von Tottenheim zu Schupffe seiner Ehefrau Margeth von Rosenberg 400 fl auf den halben Teil des Zehnten zu Aletzheym, für den der Vorbesitzer Hans Munich von Heynstat, Wiederkaufsrecht hat, verschrieben hat. - Siegler: Aussteller.",
+      "german": "Wir Johanns von gots gnaden bischoff tzu Wirtzpurg bekennen mit disem\nbriffe gein allermeniclichen für uns unsere nachkomen und stifte als unser\nlieber getruwer Hans Adel von Tottenheim zu Schupffe unser lieben besundern\nMargrethen von Rosenberg seiner elichen husfrauwen virhundert Rinischer\ngulden uff dem halbenteil des zehenden grosze und cleyne zu Aletzheym\nmit seynen zugehorungen, der von uns und unserm Styffte zu lehen geet, und\nden er kaufft hat umb unsern lieben getrewen Hannsen Munichen von heynstat\nuff eynen widerkauffe, verweyset hat, das soliche verweysunge und vermecht-\nnisze mit unserm willen und wiszen zugangen und geschehen ist, Also bekennen\nwir der obgenanten frawen Margrethen und allen yren erben die obgenanten virhundert\ngulden uff dem egenanten halbenteile des zehenden als vorgeschriben stet,\ndoch unschedlichen uns unsern nachkomen und unsers stifftes rechten\nund gewonheiten die wir daran haben ongeverde Zu urkunde ist unser\nInsigel an disen briff gehangen der geben zu Wirtzpurg am dinstag\nnach sant Gallen tag Anno domini millesimo quadringentesimo decimo",
+      "english": "We, Johann, Bishop of Würzburg by the grace of God, acknowledge by this charter before everyone, for Us, Our successors and Our bishopric: whereas Our dear loyal Hans Adel von Dottenheim zu Schüpf has assigned to Our dear and special Margaretha von Rosenberg, his lawful wife, four hundred Rhenish gulden on the half share of the great and small tithe at Aletzheim with its appurtenances, which is held in fief from Us and Our bishopric, and which he bought from Our dear loyal Hans Münch von Heynstat subject to repurchase; and whereas this assignment and settlement has been made with Our consent and knowledge, We accordingly acknowledge to the aforesaid lady Margaretha and all her heirs the aforesaid four hundred gulden on the aforesaid half share of the tithe, as written above, without prejudice, however, to the rights and customs that We, Our successors and Our bishopric have in it, without fraud. In witness whereof Our seal has been hung on this charter, given at Würzburg on the Tuesday after St. Gall's day in the year of the Lord 1410.",
       "img": [
         {
           "src": "https://www.gda.bayern.de/digitalisat/iiif/3b65485e-4665-4704-a4dc-5de7cdf395b7/1/full/max/0/default.jpg",
@@ -43,12 +45,15 @@
       "of": "Margaretha von Rosenberg"
     },
     {
-      "person": "Hans Adel von Dottenheim",
-      "personTitle": [
-        "zu Schüpf"
+      "person": "Margaretha von Rosenberg",
+      "type": "estate",
+      "placeIds": [
+        "adelsheim"
       ],
-      "type": "generic",
-      "content": "assigned money to his wife Margaretha von Rosenberg secured on half the tithe at Aletzheim, with Bishop Johann of Würzburg’s consent."
+      "estateType": "acquired",
+      "propertyType": "right",
+      "tenure": "fief",
+      "description": "Was assigned 400 Rhenish gulden by her husband Hans Adel von Dottenheim on half of the great and small tithe at Aletzheim, a fief of the bishopric of Würzburg that he had bought from Hans Münch von Heynstat subject to repurchase; Bishop Johann of Würzburg consented."
     }
   ],
   "mention": [
@@ -60,9 +65,6 @@
     },
     {
       "person": "Hans Mönch"
-    },
-    {
-      "place": "oberschuepf"
     },
     {
       "place": "wurzburg"

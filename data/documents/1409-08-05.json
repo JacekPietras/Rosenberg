@@ -1,6 +1,7 @@
 {
   "date": "1409-08-05",
   "label": "Uissigheim",
+  "transcribed": true,
   "entries": [
     {
       "source": "Generallandesarchiv Karlsruhe 43 Nr. 1329",
@@ -8,8 +9,9 @@
         "https://www.deutsche-digitale-bibliothek.de/item/UPQDOSGNCR2EPSV4FDRHYYK5CWNFOIXJ",
         "https://www.landesarchiv-bw.de/plink/?f=4-1725489"
       ],
-      "german": "Werner von Hardheim verkauft seinem Vetter Konrad von Hardheim, Ritter, alle Güter zu Bretzingen, die einst Berthold Sützel von Mergentheim gehörten, samt Zugehörungen und Rechten für 255 Gulden. Arnold von Rosenberg der Ältere ist einer der drei Siegler. Datiert 5. August 1409.",
-      "english": "Wernher von Hartheim sells to his cousin Konrad von Hartheim, Ritter, all the properties at Bretzingen that once belonged to Berthold Sützel of Mergentheim, together with their appurtenances and rights, for 255 gulden. Arnold von Rosenberg der Ältere is one of the three sealers. Dated 5 August 1409.",
+      "summary": "Werner von Hardheim verkauft seinem Vetter Konrad von Hardheim, Ritter, alle Güter zu Bretzingen, die einst Berthold Sützel von Mergentheim gehörten, samt Zugehörungen und Rechten für 255 Gulden. Arnold von Rosenberg der Ältere ist einer der drei Siegler. Datiert 5. August 1409.",
+      "german": "Ich wernher von hartheim bekenne offentlichen an diesem offen brieff vnd dun kunt\nallen den die yn sehen oder horen lesen daz ich recht vnd redlichen zuͦ kauft han\ngeben hern Cunrad von Hartheim mynem vettern alle die gut halbe die da gelegen sin zu\nBrezikein die da warn Bertholds Sůzels von mergytheim mit gericht mit vogtye\nmit waszer mit weyde vnd mit allen irn rechten nichtz ußgenomen on allez geverde\nvmb driethalbhundert guldin vnd fùnff guldin vnd der selben driethalbhundert\nguldin vnd fùnff guldin bin ich genzlich vnd gar bezalt von ym dez zuͦ urkùnde\nvnd merer sicherheit vest vnd sted zuͦ halten han ich myn eygen ingesz gehangen\nan diesen brieff. vnd dar zuͦ han ich gebeden die vesten knecht mynen sweher\nEberhart gabeln von oberkein vnd arnolden von Rosenberg mynen ohem den eltern\ndaz ir iglicher besunder sin eygen ingesz hat gehangen zu mynem mich zu besagen\naller vor geschriben rede datum nach crist geburt da man zalt vierzehen\nhundert jar vnd dar nach in dem neunden an sant oswaldz tag",
+      "english": "I, Wernher von Hartheim, publicly acknowledge in this open letter and make known to all who see it or hear it read that I have rightfully and honestly sold to Herr Konrad von Hartheim, my Vetter, all the goods, by half [?], that are situated at Brezikein [Bretzingen] and that were Berthold Sůzel's of Mergentheim, with court, with Vogtei, with water, with pasture and with all their rights, nothing excepted, without any deceit, for two hundred and fifty gulden and five gulden; and I have been wholly and fully paid by him the same two hundred and fifty gulden and five gulden. In witness of this and for greater security, to keep it firm and constant, I have hung my own seal on this letter. And in addition I have asked the worthy Knechte, my Sweher Eberhard Gabel von Oberkein and my Ohem Arnold von Rosenberg der Ältere, each of whom has separately hung his own seal beside mine, to bind me to all that is written above. Given in the year after Christ's birth fourteen hundred and thereafter in the ninth, on St. Oswald's day.",
       "img": [
         {
           "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=3198&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_4%2Folf%2Fbestand_0000003198%2Ftitlaufn_0001725489%2F04_0001725489_0001_4-1725489-1.jpg",
@@ -45,24 +47,44 @@
     {
       "person": "Arnold von Rosenberg",
       "personTitle": [
+        "Knecht",
         "der Ältere"
       ],
       "type": "generic",
-      "content": "sealed Werner von Hardheim’s sale of properties and rights at Bretzingen to Konrad von Hardheim."
-    }
-  ],
-  "mention": [
+      "content": "sealed, at Wernher von Hartheim’s request, Wernher’s sale of goods and rights at Bretzingen to Konrad von Hartheim."
+    },
     {
-      "place": "bretzingen"
+      "person": "Arnold von Rosenberg",
+      "personTitle": [
+        "Knecht",
+        "der Ältere"
+      ],
+      "type": "kin",
+      "of": "Wernher von Hartheim",
+      "term": "Ohem"
     },
     {
       "person": "Konrad von Hartheim",
       "personTitle": [
         "Ritter"
-      ]
+      ],
+      "type": "kin",
+      "of": "Wernher von Hartheim",
+      "term": "Vetter"
     },
     {
-      "person": "Wernher von Hartheim"
+      "person": "Eberhard Gabel von Oberkein",
+      "personTitle": [
+        "Knecht"
+      ],
+      "type": "kin",
+      "of": "Wernher von Hartheim",
+      "term": "Sweher"
+    }
+  ],
+  "mention": [
+    {
+      "place": "bretzingen"
     }
   ]
 }

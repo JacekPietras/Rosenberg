@@ -1,0 +1,124 @@
+{
+  "date": "1403-05-31",
+  "label": "Uissigheim",
+  "transcribed": true,
+  "entries": [
+    {
+      "source": "Hohenlohe-Zentralarchiv Neuenstein GA 5 U 2776",
+      "url": [
+        "https://www.landesarchiv-bw.de/plink/?f=3-194341",
+        "https://www.deutsche-digitale-bibliothek.de/item/BNRX6YYC4FGH32DK3CCP4QMLQR3TOPC2"
+      ],
+      "summary": "Eberhard von Rosenberg, zu Jagstberg gesessen: Schuldsumme.",
+      "german": "Dem Edeln herren hern vlrich von Hohenloch enbiete ich Eberhard von Rosenberg der\nJunge zu Jagsberg geseszen mynen willigen dinst lieber herre als myn sweher selige\nher Hans Hoffwart dumherre zu Wurtzburg uch vor czyten gelühen hat zwey hundert rinscher\ngulden bit ich uch dinstlich daz ir Heinriche von Heckekem bringer vnd zeuger dis brieffes\ngeben wollent hundert gulden daz ist myn gut wille vnd wan ir yme die hundert\ngulden geben habent so sage ich uch vnd uwer erben der vorgeschrieben summe hundert\ngulden fur mich vnd Margrete Hoffwarten myn eliche hussfrauwe vnd vnser erben\nqwit ledig vnd lois mit dissem offenne briefe des zu vrkunde so han ich myn eigen\nIngesiegil gedrucket zu ende dirre schriffte an dissen brieff geben vff dunrestag vor dem\nPhingstage anno domini m cccc tercio",
+      "english": "To the noble lord, Sir Ulrich von Hohenlohe, I, Eberhard von Rosenberg der Junge, residing at Jagstberg, offer my willing service. Dear lord, as my late father-in-law (sweher), Sir Hans Hofwart, Domherr zu Würzburg, in former times lent you two hundred Rhenish gulden, I ask you in service to give one hundred gulden to Heinrich von Heckekem, the bearer and presenter of this letter. That is my good will. And when you have given him the hundred gulden, I declare you and your heirs, for myself and Margrete Hofwart, my wedded wife, and our heirs, quit, free and released of one hundred gulden of the aforesaid sum with this open letter. In witness of this I have impressed my own seal at the end of this writing on this letter. Given on the Thursday before Pentecost in the year of the Lord 1403.",
+      "img": [
+        {
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000194341%2F03_0000194341_0001_3-194341-1.jpg",
+          "seals": [
+            {
+              "person": "Eberhard von Rosenberg",
+              "position": "0.3760,0.4541",
+              "size": 0.11699999999999997,
+              "type": "full",
+              "rotation": 9.7
+            }
+          ],
+          "regions": [
+            {
+              "x": 0.117,
+              "y": 0.1184,
+              "width": 0.558,
+              "height": 0.326,
+              "name": "text"
+            }
+          ]
+        },
+        {
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000194341%2F03_0000194341_0002_3-194341-2.jpg",
+          "deleted": true
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "person": "eberhard_jagstberg",
+      "personTitle": [
+        "der Junge",
+        "zu Jagstberg"
+      ],
+      "type": "generic",
+      "content": "was resident at Jagstberg."
+    },
+    {
+      "person": "eberhard_jagstberg",
+      "personTitle": [
+        "der Junge",
+        "zu Jagstberg"
+      ],
+      "type": "spouse",
+      "of": "Margaretha Hofwart"
+    },
+    {
+      "person": "Hans Hofwart",
+      "personTitle": [
+        "Domherr zu Würzburg"
+      ],
+      "personDeceased": true,
+      "type": "kin",
+      "of": "eberhard_jagstberg",
+      "ofTitle": [
+        "der Junge",
+        "zu Jagstberg"
+      ],
+      "term": "sweher"
+    },
+    {
+      "person": "Hans Hofwart",
+      "personTitle": [
+        "Domherr zu Würzburg"
+      ],
+      "type": "death",
+      "diedBefore": "1403-06-01"
+    },
+    {
+      "person": "Hans Hofwart",
+      "personTitle": [
+        "Domherr zu Würzburg"
+      ],
+      "personDeceased": true,
+      "type": "generic",
+      "content": "had lent Ulrich von Hohenlohe two hundred Rhenish gulden."
+    },
+    {
+      "person": "eberhard_jagstberg",
+      "personTitle": [
+        "der Junge",
+        "zu Jagstberg"
+      ],
+      "type": "generic",
+      "content": "asked Ulrich von Hohenlohe to pay Heinrich von Heckekem one hundred of the two hundred Rhenish gulden that Hans Hofwart had lent Ulrich."
+    },
+    {
+      "person": "eberhard_jagstberg",
+      "personTitle": [
+        "der Junge",
+        "zu Jagstberg"
+      ],
+      "type": "generic",
+      "content": "declared Ulrich von Hohenlohe and his heirs quit of one hundred gulden of that debt, once paid to Heinrich von Heckekem, for himself, his wife Margaretha Hofwart, and their heirs."
+    }
+  ],
+  "mention": [
+    {
+      "place": "jagstberg"
+    },
+    {
+      "person": "Ulrich von Hohenlohe"
+    },
+    {
+      "place": "wurzburg"
+    }
+  ]
+}

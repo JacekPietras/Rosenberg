@@ -1,0 +1,81 @@
+{
+  "date": "1409-05-21",
+  "label": "Uissigheim",
+  "research": "Family: the Uissigheim attribution is well supported. The issuer uses his own seal, annotated with the swan arms that also appear on the quittance given to Albrecht von Hohenlohe in 1410 (1410-04-18.json), and the family had incurred Leistung for the Hohenlohe before: in 1396 Arnold settled such costs for himself and the children of his late brother Eberhard (1396-06-29_2.json).\n\nClaim: the charter reads 'leisung', without t. A later endorsement on the verso reads 'Conz von Rosenberg für j½c gl verleist anno 1409', matching the 150 gulden paid. This and the wording 'leistunge' in 1410 support taking it as Leistung (costs of a surety's lodging obligation), although the 1409 charter mentions no surety and does not say when or how the debt arose.\n\nWhich Konrad: unresolved. 'Der elter' points to a younger namesake then living; Konrad der Jüngere is recorded at Heidelberg in February 1409 (1409-02-15_1.json). One candidate is the late father of Kunz der Junge, who on 18 April 1410 settled with Albrecht von Hohenlohe the Leistung costs and damages his father had incurred for Kraft, Ulrich and Gotfried von Hohenlohe (1410-04-18.json). Creditor, payer and kind of claim fit, and the identification would place the death between 21 May 1409 and 18 April 1410; but the 1410 quittance mentions neither the 300 gulden nor this payment, and does not say when the father died. A competing candidate is Konrad der Ältere, living in 1414-1425 (1414-04-23.json, 1416-03-12.json, 1425-05-01.json), who also had later dealings in which Albrecht was asked to stand surety (1421-02-06.json). If he issued this charter, the father in 1410 was another Konrad. Kunz der Ältere zu Minneburg (1415-08-01.json) may belong to the same comparison, but this charter gives no seat. Issue at Heidelberg does not by itself identify him with the Konrad who was Vizedom there in 1391 (1391-05-25.json).\n\nNo seal legend has been read, so the seals do not yet distinguish these men. A comparison with a legible, securely attributed seal of each candidate could. https://www.landesarchiv-bw.de/plink/?f=3-194342 https://www.landesarchiv-bw.de/plink/?f=3-194343",
+  "transcribed": true,
+  "entries": [
+    {
+      "source": "Hohenlohe-Zentralarchiv Neuenstein GA 5 U 2777",
+      "url": "https://www.landesarchiv-bw.de/plink/?f=3-194342",
+      "summary": "Conrad von Rosenberg: Leistung.\n\nLaufzeit: 1409\n\nUmfang: 1 Schr.",
+      "german": "Ich Cunrad von Rosenberg der elter Bekennen mych offenlich an diesem Brieff\nvor mich vnd alle myn erben von dryer hundert gulden wegen die myr myn\nherre von hohenloch schuldig ist als von leisung wegen vnd der selben druwer\nhundert gulden hat myr myn herre von hohenloch grauff alberecht bezalt vnd\ngewert anderhalb hundert gulden der selben j½c gulden sag ich In quid ledig vnd\nlos myt diesem offenbrieff vnd des zu vrkund so han ich Cuntz von Rossenberg\nder elter myn eygen Ingesigel getrugt off diesen offenbrieff geben\nzu heidelberg off dinstag nach vnßers herren Offertag da man zalt\ndusent cccc vnd In dem nunden Jare",
+      "english": "I, Konrad von Rosenberg der Ältere, publicly acknowledge in this letter, for myself and all my heirs, concerning the three hundred gulden that my lord of Hohenlohe owes me on account of a leisung [Leistung?]: of these same three hundred gulden, my lord of Hohenlohe, Graf Albrecht, has paid and delivered to me one hundred and fifty gulden. For these same 150 gulden I declare him quit, free and discharged by this open letter. In witness of this, I, Kunz von Rosenberg der Ältere, have impressed my own seal on this open letter. Given at Heidelberg on the Tuesday after our Lord's Ascension Day, in the year one thousand four hundred and nine.",
+      "img": [
+        {
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000194342%2F03_0000194342_0001_3-194342-1.jpg",
+          "seals": [
+            {
+              "person": "Konrad von Rosenberg",
+              "position": "0.4625,0.5427",
+              "size": 0.12400000000000004,
+              "width": 0,
+              "wideningRotation": 0,
+              "rotation": 4.7,
+              "type": "swans"
+            }
+          ],
+          "regions": [
+            {
+              "x": 0.1491,
+              "y": 0.2063,
+              "width": 0.4819,
+              "height": 0.304,
+              "name": "text"
+            }
+          ]
+        },
+        {
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000194342%2F03_0000194342_0002_3-194342-2.jpg"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "der Ältere"
+      ],
+      "type": "generic",
+      "content": "was owed 300 gulden by the lord of Hohenlohe on account of a leisung (probably Leistung)."
+    },
+    {
+      "person": "Konrad von Rosenberg",
+      "personTitle": [
+        "der Ältere"
+      ],
+      "type": "generic",
+      "content": "acknowledged at Heidelberg that Graf Albrecht von Hohenlohe had paid him 150 of the 300 gulden owed, and released him from that amount."
+    }
+  ],
+  "mention": [
+    {
+      "person": "Albrecht von Hohenlohe",
+      "personTitle": [
+        "Graf von Hohenlohe"
+      ]
+    },
+    {
+      "place": "heidelberg"
+    },
+    {
+      "place": "hohenlohe"
+    },
+    {
+      "person": "Kunz von Rosenberg",
+      "personTitle": [
+        "der Ältere"
+      ]
+    }
+  ]
+}

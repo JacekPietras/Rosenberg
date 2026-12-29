@@ -2,6 +2,7 @@
   "date": "1401-08-12",
   "place": "ohne ort",
   "label": "Uissigheim",
+  "transcribed": true,
   "entries": [
     {
       "source": [
@@ -12,8 +13,9 @@
         "https://www.landesarchiv-bw.de/plink/?f=4-1767871",
         "https://www.digitale-sammlungen.de/de/view/bsb00009261"
       ],
-      "german": "1401 August 12, ohne Ort. Hanns von Rosenberg bekennt, dass König Ruprecht ihm erlaubt hat, aus den Waldungen, die zu dem Schloss Mynnenberg gehören, Holz im Werte von 200 fl. zu verkaufen und an seine Notdurft zu wenden. Diese 200 fl. sollen von der verschriebenen Pfandsumme abgezogen werden, wenn der König oder seine Erben das Schloss Mynnenberg von den von Rosenberg lösen. Or. K. 43/147.",
-      "english": "Hans von Rosenberg acknowledges that King Ruprecht permitted him to sell timber worth 200 florins from the forests belonging to Minneburg Castle and use it for his needs. These 200 florins are to be deducted from the pledged sum if the king or his heirs redeem Minneburg Castle from the von Rosenbergs. Original: K. 43/147.",
+      "summary": "1401 August 12, ohne Ort. Hanns von Rosenberg bekennt, dass König Ruprecht ihm erlaubt hat, aus den Waldungen, die zu dem Schloss Mynnenberg gehören, Holz im Werte von 200 fl. zu verkaufen und an seine Notdurft zu wenden. Diese 200 fl. sollen von der verschriebenen Pfandsumme abgezogen werden, wenn der König oder seine Erben das Schloss Mynnenberg von den von Rosenberg lösen. Or. K. 43/147.",
+      "german": "Ich Hans von Rosenberg Ritter Bekennen vnd dun kunt offinbare mit diesem brieffe daz der allerdurchluchtigiste\nhochgeborn furste vnd herre her Ruprecht Romischer konig zuͦ allen zijten merer des Riches myn allergenedigister\nlieber herre mir genade getan vnd gegunnet hat[?] zwei hundert gulden wert holczes vß den welden dye zuͦ\nMynnenberg dem Sloße gehorent zu dieser zijt zu verkeuffen vnd daz gelt an myn notdurfft zu wenden vnd also\nso derselbe myn allergenedigister herre oder sin Erben pfalczgrauen bij Rin dasselbe Sloße Mynnenberg von mir oder\nmynen Erben losen werdent als mir daz von sinen genaden phant sted So sollen vnd wollen ich vnd myn Erben\nym vnd sinen Erben vorgenanten die obgenanten zweihundert guter geber Rinscher gulden genzlich an der Summe\nderselben verseczunge abeslagen vnd so vil mynner beczalt nemen ane alle wieder rede hinderniß vnd geuerde\nvnd des zuͦ orkunde vnd ganczer stetikeid han ich hans obgenant vor mich vnd myn erben myn eigen Ingesiegel\nan diesen brieff gehangen der geben ist off den fritag nach sant laurencien tag nach cristi geburte dusent\nvierhundert vnd ein Jare etcetera",
+      "english": "I, Hans von Rosenberg, Ritter, acknowledge and publicly make known with this letter that the most serene, high-born prince and lord, lord Ruprecht, King of the Romans, at all times Augmenter of the Realm, my most gracious dear lord, has shown me the favour and granted me to sell at this time two hundred gulden worth of timber from the forests that belong to Mynnenberg Castle, and to use the money for my needs. And accordingly, when the same my most gracious lord or his heirs, the Counts Palatine by the Rhine, redeem the same Mynnenberg Castle, as it is pledged to me by his grace, from me or my heirs, then I and my heirs shall and will deduct for him and his aforesaid heirs the aforesaid two hundred good current Rhenish gulden entirely from the sum of the same pledge, and accept that much less in payment, without any objection, hindrance or fraud. In witness and full constancy whereof I, the aforesaid Hans, have hung my own seal on this letter for myself and my heirs, which was given on the Friday after St. Lawrence's day, in the year one thousand four hundred and one after the birth of Christ, etc.",
       "img": [
         {
           "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=3198&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_4%2Folf%2Fbestand_0000003198%2Ftitlaufn_0001767871%2F04_0001767871_0001_4-1767871-1.jpg",
@@ -68,8 +70,25 @@
   "facts": [
     {
       "person": "Hans von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
       "type": "generic",
-      "content": "was permitted by King Ruprecht to sell timber worth 200 florins from the forests belonging to Minneburg Castle and use the proceeds for his needs; the amount was to be deducted from the pledged sum upon redemption."
+      "content": "was permitted by King Ruprecht to sell timber worth 200 gulden from the forests belonging to Minneburg Castle and use the proceeds for his needs; the amount was to be deducted from the pledged sum upon redemption."
+    },
+    {
+      "person": "Hans von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "estate",
+      "estateType": "kept",
+      "propertyType": "castle",
+      "tenure": "other",
+      "placeIds": [
+        "minneburg"
+      ],
+      "description": "Held Minneburg Castle in pledge from King Ruprecht; the king or his heirs, the Counts Palatine by the Rhine, could redeem it from Hans or his heirs."
     }
   ],
   "mention": [

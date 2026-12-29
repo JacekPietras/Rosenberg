@@ -1,0 +1,87 @@
+{
+  "date": "1410-04-18",
+  "label": "Uissigheim",
+  "research": "The Hohenlohe archive describes only an account and seal of Conz von Rosenberg, without identifying his office, family, or transaction. The label-range script and searches for Conz/Kunz and Hohenlohe locate several contemporary Uissigheim bearers, but do not identify this one; other houses remain possible. The images at https://www.landesarchiv-bw.de/plink/?f=3-194343 may supply further identifying details. No proposal pending examination of the account and seal.",
+  "transcribed": true,
+  "entries": [
+    {
+      "source": "Hohenlohe-Zentralarchiv Neuenstein GA 5 U 2778",
+      "url": "https://www.landesarchiv-bw.de/plink/?f=3-194343",
+      "summary": "Conz von Rosenberg: Abrechnung; angehängtes Siegel: Conz von Rosenberg.\n\nLaufzeit: 1410\n\nUmfang: 1 Urkunde, Pergament",
+      "german": "Ich Cuntz von Rosemberg der Junge Cuntzen von Rosembergs seligen Sune Bekenne vnd thun kunt\noffennlichen mit disem brief fur mich vnd alle mein erben vor allermenuglichen von sulcher leistunge\nvnd scheden wegen als der yetzuntgenant mein vater selig empfangen vnd genomen hat von meinen\nherren hern krafftes hern vlrichs vnd hern Gotfrides von Hohennloch vnd Irer herschaffte wegen Das\nsich der Wolgeborne mein gnediger liber herre her Albrecht von Hohennloch von sulcher leistunge\nscheden vnd vorderunge wegen vnd aller sache gentzlichen vnd gutlichen mit mir geeynet geseczet\nvnd mich der gerichtet vnd beczalt hat Vnd darumbe so sage ich denselben meinen herren hern Albrehte\nvon Hohennloch sein erben Nachkomen vnd herschaffte fur mich vnd mein erben gentzlichen quit\nledig vnd lose Mit vrkunde diczs briefs versigelt mit meinem anhangendem Insigel Geben am\nfreitage vor dem Suntage als man singet Cantate Nach Cristi vnsers herren geburte vierczehenhundert\nJare vnd darnach In dem zehendem Jare",
+      "english": "I, Kunz von Rosenberg der Junge, son of the late Kunz von Rosenberg, acknowledge and make known publicly with this letter, for myself and all my heirs, before everyone: concerning the Leistung (costs of a surety's obligation) and damages that my aforesaid late father incurred and took upon himself on account of my lords, Lord Kraft, Lord Ulrich, and Lord Gotfried von Hohenlohe, and their lordship, the well-born Lord Albrecht von Hohenlohe, my gracious dear lord, has come to a complete and amicable agreement and settlement with me concerning this Leistung, damages, claim, and all matters, and has satisfied and paid me for them. Therefore, for myself and my heirs, I declare my said lord, Lord Albrecht von Hohenlohe, his heirs, successors, and lordship, wholly quit, free, and released. In witness of this letter, sealed with my appended seal. Given on the Friday before the Sunday on which Cantate is sung, in the year 1410 after the birth of Christ our Lord.",
+      "img": [
+        {
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000194343%2F03_0000194343_0001_3-194343-1.jpg",
+          "seals": [
+            {
+              "person": "Kunz von Rosenberg",
+              "position": "0.4211,0.7833",
+              "size": 0.12950000000000003,
+              "width": 0.35,
+              "wideningRotation": 42,
+              "rotation": 22,
+              "type": "swans"
+            }
+          ],
+          "regions": [
+            {
+              "x": 0.1389,
+              "y": 0.1804,
+              "width": 0.5516,
+              "height": 0.3609,
+              "name": "text"
+            }
+          ]
+        },
+        {
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000194343%2F03_0000194343_0002_3-194343-2.jpg"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "person": "Kunz von Rosenberg",
+      "personDeceased": true,
+      "type": "parent",
+      "of": "Kunz von Rosenberg",
+      "ofTitle": [
+        "der Junge"
+      ]
+    },
+    {
+      "person": "Kunz von Rosenberg",
+      "personDeceased": true,
+      "type": "generic",
+      "content": "had incurred Leistung costs and damages on account of Kraft, Ulrich, and Gotfried von Hohenlohe and their lordship."
+    },
+    {
+      "person": "Kunz von Rosenberg",
+      "type": "death",
+      "diedBefore": "1410-04-19"
+    },
+    {
+      "person": "Kunz von Rosenberg",
+      "personTitle": [
+        "der Junge"
+      ],
+      "type": "generic",
+      "content": "released Albrecht von Hohenlohe, his heirs, successors, and lordship from all claims over the Leistung costs and damages incurred by his late father, after Albrecht had reached a settlement with him and paid him."
+    }
+  ],
+  "mention": [
+    {
+      "person": "Albrecht von Hohenlohe"
+    },
+    {
+      "person": "Gotfried von Hohenlohe"
+    },
+    {
+      "person": "Kraft von Hohenlohe"
+    },
+    {
+      "person": "Ulrich von Hohenlohe"
+    }
+  ]
+}

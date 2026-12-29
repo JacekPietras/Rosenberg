@@ -1,12 +1,14 @@
 {
   "date": "1406-12-14",
   "label": "Uissigheim",
+  "transcribed": true,
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 3 Nr. 13",
       "url": "https://www.landesarchiv-bw.de/plink/?f=7-163127",
-      "german": "Heinz Pfisters Erbbestandsbrief für den Junker Arnold von Rosenberg über die Wiesen zu Massenbach, wovon er und seine Erben jährlich dem gen. Junker zu entrichten haben auf Petri Cathedra 10 Gulden.\n\nLaufzeit: 1406 Dezember 14 (Dienstag nach S. Lucientag)",
-      "english": "Heinz Pfister’s hereditary lease charter for Junker Arnold von Rosenberg concerning the meadows at Massenbach, for which he and his heirs are to pay the said Junker annually 10 florins on the feast of St Peter’s Chair.\n\nTerm: 14 December 1406 (Tuesday after St Lucy’s Day).",
+      "summary": "Heinz Pfisters Erbbestandsbrief für den Junker Arnold von Rosenberg über die Wiesen zu Massenbach, wovon er und seine Erben jährlich dem gen. Junker zu entrichten haben auf Petri Cathedra 10 Gulden.\n\nLaufzeit: 1406 Dezember 14 (Dienstag nach S. Lucientag)",
+      "german": "Ich Cuntz Pfister vnd alle myn erben ich Cuntz Fusz vnd alle myn erben bede gsessen czu Jerschem bekennen offenlichen\nmit disem brieff fur vns vnd alle vnsere erben daz wir bestanden han czu eym rechten erbe lehen vmb den vesten\nedel knecht Arnolten von Rosenberg den jungen die wisen czu Massenbach die do heist der Woden[?] myt allen rech\nten vnd nutzen alz wir eyn versigelten brieff dar vber haben daz wir vnd alle vnsere erben jerlichen da von\ndem obgenanten Arnolten vnd allen sin erben reychen vnd geben sollen vff Sant Peters tag kathedra genant\nczu latin czehen gud rinisch gulden die man an vns vnd an vnsere erben an eyschen sol wer ez daz wir\ndie obgeschriben bestener die czehen gulden nit geben vff daz obgeschriben czil an geverde waz dan fürbaz schaden\ndar vff ging den selben schaden sollen wir vnd vnsere erben tragen biz wir die obgeschriben gult bezaln\ngantz vnd gar vnd an alz geverde dez czu vrkund han wir gebeten die vesten knecht Cuntzen von\nVssenkem vnd Eberharten von Grumbach daz sye ir insigel czu getzugnisz gehangen han an disen brieff\nich Cuntz von Vssenkem ich Eberhart von Grumbach bekenne daz wir durch bed willen der obgeschriben\nbestener vnser iglicher sin eygen insigel czu getzugnisz gehangen hat an disen brieff vns vnd vnsern an\nschaden der geben ist do man czalt noch cristus geburt virtzehenhundert jar vnd dar nach in dem sech\nsten jar am dinstag noch Sant Lutien tag",
+      "english": "I, Kunz Pfister, and all my heirs, and I, Kunz Fusz, and all my heirs, both resident at Eiersheim, publicly acknowledge with this letter, for ourselves and all our heirs, that we have taken as a rightful hereditary fief (Erblehen), from the worthy Arnold von Rosenberg der Junge, Edelknecht, the meadows at Massenbach called the Woden[?], with all rights and uses, as we have a sealed letter concerning it: that we and all our heirs shall every year render and give from them to the aforesaid Arnold and all his heirs, on St. Peter's day called Cathedra in Latin, ten good Rhenish gulden, which are to be demanded from us and our heirs. If we, the aforesaid lessees, should not pay the ten gulden by the aforesaid term, without fraud, then whatever further damage arose from this, we and our heirs shall bear that damage until we pay the aforesaid rent in full and without any fraud. In witness of this we have asked the worthy Knechte Kunz von Uissigheim and Eberhard von Grumbach to hang their seals to this letter in testimony. I, Kunz von Uissigheim, and I, Eberhard von Grumbach, acknowledge that, at the request of the aforesaid lessees, each of us has hung his own seal to this letter in testimony, without harm to us and ours. Given in the year counted after the birth of Christ one thousand four hundred and in the sixth year, on the Tuesday after St. Lucy's day.",
       "img": [
         {
           "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=641&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000000641%2Ftitlaufn_0000163127%2F07_0000163127_0001_7-163127-1.jpg"
@@ -28,12 +30,29 @@
   ],
   "facts": [
     {
-      "person": "Arnold von Rosenberg",
+      "person": "arnold_boxberg",
       "personTitle": [
-        "Junker"
+        "Edelknecht",
+        "der Junge"
       ],
       "type": "generic",
-      "content": "Was due an annual rent of ten gulden on St Peter’s Chair Day from the meadows at Massenbach held by Heinz Pfister and his heirs."
+      "content": "had the meadows at Massenbach, with all rights and uses, held as a hereditary fief (Erblehen) by Kunz Pfister and Kunz Fusz of Eiersheim for ten good Rhenish gulden a year, payable to him and his heirs on St. Peter's Chair Day."
+    },
+    {
+      "person": "Kunz von Uissigheim",
+      "personTitle": [
+        "Knecht"
+      ],
+      "type": "generic",
+      "content": "sealed, at the lessees' request, the deed by which Kunz Pfister and Kunz Fusz accepted the meadows at Massenbach from Arnold von Rosenberg as a hereditary fief."
+    }
+  ],
+  "mention": [
+    {
+      "person": "Eberhard von Grumbach"
+    },
+    {
+      "place": "eiersheim"
     }
   ]
 }
