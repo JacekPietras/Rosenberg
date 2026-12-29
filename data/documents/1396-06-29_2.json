@@ -1,0 +1,95 @@
+{
+  "date": "1396-06-29",
+  "label": "Uissigheim",
+  "research": "The charter, dated 29 June 1396, is Arnold von Rosenberg's quittance to the brothers Ulrich and Friedrich von Hohenlohe, also for the children of his late brother Eberhard. It is linked to the older brothers: Eberhard, Ritter, and Arnold, Edelknecht, attested together in 1381-05-25_3.json, 1381-09-15.json and 1387-05-26_1.json. Eberhard, Vogt zu Lauda, was dead by 1395-01-27.json and left the sons Arnold and Eberhard. The younger Arnold of Boxberg does not fit, because his brother Eberhard is still attested alive in 1397-04-29_1.json. The identification is an inference from the family relationships; the charter itself gives no office or seat. The archive summary dates it 1395.",
+  "transcribed": true,
+  "entries": [
+    {
+      "source": "Hohenlohe-Zentralarchiv Neuenstein GA 5 U 2775",
+      "url": "https://www.landesarchiv-bw.de/plink/?f=3-193884",
+      "summary": "Arnold von Rosenberg, Edelknecht: Schadloshaltung; angehängtes Siegel.\n\nLaufzeit: 1395\n\nUmfang: 1 Urkunde, Pergament",
+      "german": "Ich Arnolt von Rosenberg . Edel knehte . Tun kunt und vergihe offenlich mit diesem briefe\nAllen den die In lesent . oder horent lesen . Von soliches schaden . und leistunge wegen . als Ich\ngetan und genomen han . biz uff diesen hütygen tag . von der Edeln wolgebornen herren\nwegen . herren Ulriches und herren Friedrichs . von Hohenloch . gebrüder . Und auch . von\nsolicher leistunge und schaden wegen . als min bruder selige . her Eberhart von\nRosenberg . auch von iren wegen . getan und genomen hat . Dar umb bin ich . mit In\ngütliche uber komen . Und sie haben mich . und mines vorgenanten bruder seligen kynde .\ngentzlich und gar . dar umb gerihte und bezalt . Und dar umb vertzyhe Ich mich\nfür mich . und mines bruder seligen kynde . alles schaden den wir genomen haben . von\nder vorgenanten herren wegen . biz uff diesen hütygen tage Und sage sie und ire Erben\ndar umb quyt ledig und loß . Mit urkünde diess briefes besiegelt mit minem\neygenem Insiegel . Geben nach unsers lieben herren Criestes geburte Druzehenhundert\nSehs und Nünzig Jare an Sant Peters und Sant Pauls tag der heiligen zwelffboten .",
+      "english": "I, Arnold von Rosenberg, Edelknecht, make known and publicly acknowledge with this letter to all who read it or hear it read: concerning such damages and lodging obligations (leistunge) as I have undertaken and incurred up to this present day on account of the noble, well-born lords, Herr Ulrich and Herr Friedrich von Hohenlohe, brothers, and also concerning such lodging obligations and damages as my late brother, Herr Eberhard von Rosenberg, likewise undertook and incurred on their account: I have come to an amicable agreement with them, and they have satisfied and paid me and the children of my aforesaid late brother for it, completely and entirely. I therefore renounce, for myself and for my late brother's children, all damages that we have incurred on account of the aforesaid lords up to this present day, and I declare them and their heirs quit, free, and released of it. In witness whereof this letter is sealed with my own seal. Given in the year 1396 after the birth of our dear Lord Christ, on the day of Saint Peter and Saint Paul, the holy apostles.",
+      "img": [
+        {
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000193884%2F03_0000193884_0001_3-193884-1.jpg",
+          "seals": [
+            {
+              "person": "Arnold von Rosenberg",
+              "position": "0.3548,0.7221",
+              "size": 0.13550000000000004,
+              "width": 0.094,
+              "wideningRotation": 0.5,
+              "rotation": 12.2,
+              "type": "full"
+            }
+          ],
+          "regions": [
+            {
+              "x": 0.0961,
+              "y": 0.0951,
+              "width": 0.5541,
+              "height": 0.4554,
+              "name": "text"
+            }
+          ]
+        },
+        {
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000193884%2F03_0000193884_0002_3-193884-2.jpg"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "person": "arnold_brother_of_vogt_zu_Lauda",
+      "personTitle": [
+        "Edelknecht"
+      ],
+      "type": "sibling",
+      "of": "vogt_zu_Lauda",
+      "ofDeceased": true
+    },
+    {
+      "person": "vogt_zu_Lauda",
+      "type": "death",
+      "diedBefore": "1396-06-30"
+    },
+    {
+      "person": "vogt_zu_Lauda",
+      "personDeceased": true,
+      "type": "generic",
+      "content": "had performed lodging obligations and incurred damages on account of the brothers Ulrich and Friedrich von Hohenlohe."
+    },
+    {
+      "person": "vogt_zu_Lauda",
+      "personDeceased": true,
+      "type": "generic",
+      "content": "left children."
+    },
+    {
+      "person": "arnold_brother_of_vogt_zu_Lauda",
+      "personTitle": [
+        "Edelknecht"
+      ],
+      "type": "generic",
+      "content": "reached an amicable settlement with the brothers Ulrich and Friedrich von Hohenlohe, who fully paid him and the children of his late brother for the damages and lodging obligations incurred on their account."
+    },
+    {
+      "person": "arnold_brother_of_vogt_zu_Lauda",
+      "personTitle": [
+        "Edelknecht"
+      ],
+      "type": "generic",
+      "content": "renounced, for himself and the children of his late brother, all damages incurred on account of Ulrich and Friedrich von Hohenlohe up to that day, and declared them and their heirs quit."
+    }
+  ],
+  "mention": [
+    {
+      "person": "Friedrich von Hohenlohe"
+    },
+    {
+      "person": "Ulrich von Hohenlohe"
+    }
+  ]
+}

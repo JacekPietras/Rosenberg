@@ -1,12 +1,14 @@
 {
   "date": "1397-04-01",
   "label": "Uissigheim",
+  "transcribed": true,
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 2a Stettenberg 7",
       "url": "https://www.landesarchiv-bw.de/plink/?f=7-198362",
-      "german": "Lehenrevers Albrechts von Stettenberg an H. Graf Johann ausgestellet über folgende Lehen, das Zweiteil des Zehnten von 10 Morgen Weingartten gelegen im Ruwethal zu Niklashausen (Niclaushaußen) und in Zinsen item 4 Pfund Heller Zinsen auf einem Acker zu Niklashausen (Niclaushaußen) hinter der Kirchen gelegen, als man außen hin von Werbach geht und uf einer Wiesen zu Erinsbach [Frinsbach], daran Wyprecht Stettenberger hat stoßen, item 1 Acker, welcher gültet 30 Schilling Zinsen an Hacke Prülleß. Item den kleinen Zehnten das 6. Teil zu Gamburg, der H. Eberhardts von Roßenberg sel. war, item den 9. Teil an dem großen Weinzehnten, der Peters von Rydern war.\n\nLaufzeit: 1397 April 1 (dominica Laetare)",
-      "english": "Albrecht von Stettenberg’s fief acknowledgment issued to the Lord Count Johann concerning the following fiefs: one half of the tithe from 10 Morgen of vineyard in the Ruwethal at Niklashausen, and rents: namely, 4 pounds Heller in rents from a field at Niklashausen behind the church, on the way out toward Werbach, and from a meadow at Erinsbach [Frinsbach], adjoining land held by Wyprecht Stettenberger; also one field yielding 30 shillings in rent to Hacke Prülleß; also one sixth of the small tithe at Gamburg, which had belonged to the late Lord Eberhard von Rosenberg; and one ninth of the great wine tithe, which had belonged to Peter von Riedern.\nTerm: 1 April 1397 (Sunday Laetare).",
+      "summary": "Lehenrevers Albrechts von Stettenberg an H. Graf Johann ausgestellet über folgende Lehen, das Zweiteil des Zehnten von 10 Morgen Weingartten gelegen im Ruwethal zu Niklashausen (Niclaushaußen) und in Zinsen item 4 Pfund Heller Zinsen auf einem Acker zu Niklashausen (Niclaushaußen) hinter der Kirchen gelegen, als man außen hin von Werbach geht und uf einer Wiesen zu Erinsbach [Frinsbach], daran Wyprecht Stettenberger hat stoßen, item 1 Acker, welcher gültet 30 Schilling Zinsen an Hacke Prülleß. Item den kleinen Zehnten das 6. Teil zu Gamburg, der H. Eberhardts von Roßenberg sel. war, item den 9. Teil an dem großen Weinzehnten, der Peters von Rydern war.\n\nLaufzeit: 1397 April 1 (dominica Laetare)",
+      "german": "Ich albrecht stetenberg bekennen offinlich mit diesem briefe daz ich mir vnd mynen lehens\nerben zu rechtem manlehen enphangen han von dem edeln mynem gnedigen heren graue\njohansen grauen zu wertheim die gute die hernach geschriben sten vnd ich vnd myn lehens erben\nsollen yme vnd sinen erben vnd der herschafft zu wertheim darumb virbunden vnd ge\nhorsam syn als manlehens recht ist angeuerde auch hat er vzgenomen syn vnd\nsiner manne recht angeuerde so sint dies die gute mit namen daz zweiteil des zehenden\nvon zehen morgen wingarten gelegen ym Ruwetal zu nyclashusen vnd zinsen\nmit funffzig phund vnsliczs Item vier phund heller zins vff eime acker zu niclas\nhusen hinder der kirchen gelegen als man vzhin get geyn werpach vnd vff einer\nwiesen zu frinspach daran wyprecht stetenberg hat stossen Item einen acker gilt\nmir vnd mynen erben drissig schilling zinß den hacke brellis Item den cleinen\nzehenden daz sesteteil zu gamburg der hern ebirharts von Rosenberg selgen waß\nItem daz nundeteil an dem grossen winzehenden der peters von Riedern waz\nZu erkunde han ich albrecht vorgenant myn Ingesigel fur mich vnd myn erben an diesen\nbriff gedruckt Datum anno domini M° ccc° Nonagesimo septimo dominica letare vlm[?]",
+      "english": "I, Albrecht Stetenberg, publicly acknowledge with this letter that I have received for myself and my heirs to the fief, as a rightful Mannlehen, from the noble Johann, Graf zu Wertheim, my gracious lord, the properties written below; and I and my heirs to the fief shall on that account be bound and obedient to him, his heirs, and the lordship of Wertheim, as is the law of a Mannlehen, without fraud. He has also reserved his own rights and those of his men, without fraud.\nThese are the properties, namely: two thirds of the tithe from ten Morgen of vineyard lying in the Ruwetal at Niklashausen; and rents of fifty pounds of tallow.\nItem, four pounds Heller in rent from a field at Niklashausen lying behind the church, as one goes out toward Werbach, and from a meadow at Frinspach, which Wyprecht Stetenberg adjoins.\nItem, a field yields to me and my heirs thirty shillings in rent, [?] Hacke Brellis.\nItem, the sixth part of the small tithe at Gamburg, which belonged to the late Herr Eberhard von Rosenberg.\nItem, the ninth part of the great wine tithe, which belonged to Peter von Riedern.\nIn witness whereof I, the aforesaid Albrecht, have impressed my seal on this letter for myself and my heirs. Given in the year of the Lord 1397, on Sunday Laetare [?].",
       "img": [
         {
           "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=637&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000000637%2Ftitlaufn_0000198362%2F07_0000198362_0001_7-198362-1.jpg"
@@ -30,13 +32,31 @@
     {
       "person": "Eberhard von Rosenberg",
       "personDeceased": true,
-      "type": "generic",
-      "content": "Had held one sixth of the small tithe at Gamburg before his death; Albrecht von Stettenberg later held the fief."
+      "type": "estate",
+      "estateType": "kept",
+      "propertyType": "tithe",
+      "tenure": "unknown",
+      "placeIds": [
+        "gamburg"
+      ],
+      "description": "Had held one sixth of the small tithe at Gamburg, which Albrecht Stetenberg acknowledged among his Mannlehen from Johann, Graf zu Wertheim."
     }
   ],
   "mention": [
     {
+      "place": "gamburg"
+    },
+    {
+      "person": "Hans zu Wertheim",
+      "personTitle": [
+        "Graf zu Wertheim"
+      ]
+    },
+    {
       "person": "Peter von Riedern"
+    },
+    {
+      "place": "wertheim"
     }
   ]
 }

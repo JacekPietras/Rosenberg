@@ -1,0 +1,78 @@
+{
+  "date": "1391-07-25",
+  "label": "Uissigheim",
+  "transcribed": true,
+  "entries": [
+    {
+      "source": "Staatsarchiv Wertheim G-Rep. 2a Rosenberg B 1",
+      "url": [
+        "https://www-p.archivportal-d.de/item/6KLLB3UTQHPGENQ66C3IYEWWENYC5BSJ",
+        "https://www.landesarchiv-bw.de/plink/?f=7-198228"
+      ],
+      "summary": "Lehenrevers Eberhardts von Rosenberg an H. Graf Johann ausgestellt über das Mannlehen den halbtheil des Zehnten zu Hohenstadt (Hohenstatt) klein und groß, den bisher Marquard von Hohenstadt (Hohenstatt) von der Herrschaft zu Wertheim zu Lehen getragen.",
+      "german": "Ich Ebirhart von Rosenberg der Elter bekenne vnd tun kunt offenlich mit diszem brief\nfur mich vnd myne erbin. daz ich zu rechtem manlehin enphangin han von deme edeln\nwolgebarn myme gnedigin herren Graue Johansen graue zu wertheim den halbinteil dez\nzehindin zu hoenstad clein vnd grosz. den bisher marqwart von hoenstad von der Graschaft\nzu wertheim zu lehin getragin hat vnd redin fur mich vnd myne erbin mit dysem brief. daz\nvorgenant lehin gein deme vorgenanten myme Gnedigin herren von wertheim gein sine erbin vnd gein\nder graschaft zu wertheim zu verdienen vnd zu vermannen alz manlehins recht ist an geuerde\nDez zu vrkunde han ich myn Ingesigel an diesz brief gehangin. datum anno domini millesimo\nccc° Nonagesimoprimo ipso die beati Jacobi apostoli",
+      "english": "I, Eberhard von Rosenberg der Ältere, acknowledge and make publicly known with this letter, for myself and my heirs, that I have received as a true Mannlehen from the noble, well-born, my gracious lord Johann, Graf zu Wertheim, the half share of the tithes at Hohenstadt, small and great, which Markward von Hohenstadt until now held in fief from the county of Wertheim. And I promise for myself and my heirs with this letter to do service and vassal's duty for the aforesaid fief to my aforesaid gracious lord of Wertheim, to his heirs and to the county of Wertheim, as is the law of a Mannlehen, without fraud. In witness of this I have hung my seal on this letter. Given in the year of the Lord 1391, on the day of St. James the Apostle.",
+      "img": [
+        {
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=637&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000000637%2Ftitlaufn_0000198228%2F07_0000198228_0001_7-198228-1.jpg"
+        },
+        {
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=637&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000000637%2Ftitlaufn_0000198228%2F07_0000198228_0002_7-198228-2.jpg",
+          "seals": [
+            {
+              "person": "Eberhard von Rosenberg",
+              "position": "0.5121,0.4675",
+              "size": 0.05499999999999998,
+              "type": "helm",
+              "rotation": 24,
+              "width": 0.01,
+              "wideningRotation": 46
+            }
+          ],
+          "regions": [
+            {
+              "x": 0.3363,
+              "y": 0.1229,
+              "width": 0.3249,
+              "height": 0.1902,
+              "name": "text"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "person": "Eberhard von Rosenberg",
+      "personTitle": [
+        "der Ältere"
+      ],
+      "type": "estate",
+      "estateType": "acquired",
+      "propertyType": "tithe",
+      "tenure": "fief",
+      "placeIds": [
+        "hohenstadt"
+      ],
+      "description": "Held half of the small and great tithes at Hohenstadt as a Mannlehen from Johann, Graf zu Wertheim; Markward von Hohenstadt had previously held them from the county of Wertheim. Eberhard promised for himself and his heirs to render service and vassal's duty for the fief."
+    }
+  ],
+  "mention": [
+    {
+      "person": "Hans zu Wertheim",
+      "personTitle": [
+        "Graf zu Wertheim"
+      ]
+    },
+    {
+      "place": "hohenstadt"
+    },
+    {
+      "person": "Markward von Hohenstadt"
+    },
+    {
+      "place": "wertheim"
+    }
+  ]
+}

@@ -1,6 +1,7 @@
 {
   "date": "1390-06-05",
   "label": "Uissigheim",
+  "transcribed": true,
   "entries": [
     {
       "source": "Generallandesarchiv Karlsruhe 43 Nr. 1191",
@@ -8,8 +9,9 @@
         "https://www.deutsche-digitale-bibliothek.de/item/MY5NVIKKQVRY2SHIIA2NTRP5SIAGGHWG",
         "https://www.landesarchiv-bw.de/plink/?f=4-1725531"
       ],
-      "german": "Engelhard von Rosenberg und sein Sohn Eberhard verzichten auf ihre Ansprüche gegenüber den Johanniter wegen des Kaufs zu Boxberg und eines Burgguts auf dem Hof zu Gräfingen.\n\nLaufzeit: 1390 Juni 5\n\nSiegelbeschreibung: Die Siegel der beiden Aussteller",
-      "english": "Engelhard von Rosenberg and his son Eberhard renounce their claims against the Knights of St. John because of the purchase of Boxberg and a castle estate on the farm in Gräfingen.",
+      "summary": "Engelhard von Rosenberg und sein Sohn Eberhard verzichten auf ihre Ansprüche gegenüber den Johanniter wegen des Kaufs zu Boxberg und eines Burgguts auf dem Hof zu Gräfingen.\n\nLaufzeit: 1390 Juni 5\n\nSiegelbeschreibung: Die Siegel der beiden Aussteller",
+      "german": "Ich Engelhart von Rosenberg vnd Ich Ebirhard von Rosenberg des obgenanten Engelhartes sun bekennen offenlich an diesem\nbriefe fur vns vnd alle vnsere Erben vmb sulche bruche czweyunge vnd czuspruche als wir gehabt haben mit den phle\ngern vnd brudern Sant Johans ordins von des kauffes wegen czu Boxperg vnd auch von der czwentzig phunde heller\nwegen dye wir haben vff dem hofe czu Grefewinden von eyns burggutes wegen nach lute vnd sage des briefes den\nwir von den vorgenanten phlegern vnd brudern vnd irem ordin dar vbir haben daz wir gutlich gruntlich vnd gar mit in be\nricht sin von des vorgenanten kauffes vnd czwentzig phunde heller wegen. vnd vns vnd allen vnseren Erben gnug gesche\nhen ist daz vns dar ane wole benuget Also daz wir vnd alle vnsere Erben dye obgenanten phlegere vnd brudere vnd den\ngemeinen sant Johans ordin der obgenanten czuspruche vnd der obgenanten czwentzig phunde heller von des vorgeschriben kauffes\nvnd burggutes wegen sagen quid ledig vnd los ewiclichen Also daz Ich obgenanter Engilhart von Rosenberg vnd Ich E\nbirhart von rosenberg nach keyn vnser Erbe nach nyemand andirs von vnseren wegen furbaz nymmer mer keynerley forde\nrunge nach czuspruche haben sollen czu den obgenanten phlegeren vnd bruderen nach czu sant Johans ordin nach czu iren luten\nnach guten von der vorgeschrieben gulte vnd burggutes vnd kauffes wegen an allerslachte geuerde Auch so sal der brieff\nden wir von dem obgenanten Sant Johans ordin vnd phlegeren vnd bruderen von der vorgeschriben gult vnd burggutes wegen\nhaben Jn nach irem gantzen ordin furbaz keynen schaden fugen nach brengen an alle geuerde Des czu eynem waren vr\nkund vnd gantzer sicherheyt haben wir obgenanten Engelhart von Rosenberg vnser yeclicher sin eygen Insigel fur vns vnd alle\nvnsere Erben an diesen brieff gehangen Der gegeben ist nach cristi geburt druczehenhundirt Jar da nach in dem nuntzigis\nten Jare an dem tage sant Bonifacii des heyligen byschoffs vnd martirers vnd siner geselschafft",
+      "english": "I, Engelhard von Rosenberg, and I, Eberhard von Rosenberg, son of the aforesaid Engelhard, publicly acknowledge in this charter, for ourselves and all our heirs, concerning such disputes, disagreements and claims as we have had with the Pfleger and brethren of the Order of St John on account of the purchase at Boxberg, and also on account of the twenty pounds of Heller that we have on the Hof at Grefewinden on account of a Burggut, according to the wording and tenor of the charter that we hold concerning it from the aforesaid Pfleger and brethren and their Order: that we have been amicably, thoroughly and completely reconciled with them concerning the aforesaid purchase and twenty pounds of Heller, and that enough has been done for us and all our heirs, so that we are well satisfied with it. We and all our heirs therefore declare the aforesaid Pfleger and brethren and the whole Order of St John quit, free and released forever from the aforesaid claims and the aforesaid twenty pounds of Heller on account of the aforementioned purchase and Burggut. Accordingly, neither I, the aforesaid Engelhard von Rosenberg, nor I, Eberhard von Rosenberg, nor any of our heirs, nor anyone else on our behalf, shall ever again have any kind of demand or claim against the aforesaid Pfleger and brethren, or the Order of St John, or their people or property, on account of the aforementioned rent, Burggut and purchase, without any deceit whatsoever. Also, the charter that we have from the aforesaid Order of St John, Pfleger and brethren concerning the aforementioned rent and Burggut shall henceforth cause or bring no harm to them or their whole Order, without any deceit. As true evidence and full assurance of this, we, the aforesaid Engelhard von Rosenberg, have each hung his own seal on this charter, for ourselves and all our heirs. Given in the year thirteen hundred and ninety after the birth of Christ, on the day of St Boniface, the holy bishop and martyr, and his companions.",
       "img": [
         {
           "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=3198&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_4%2Folf%2Fbestand_0000003198%2Ftitlaufn_0001725531%2F04_0001725531_0001_4-1725531-1.jpg",
@@ -57,17 +59,44 @@
     {
       "person": "Engelhard von Rosenberg",
       "type": "generic",
-      "content": "renounced, with his son Eberhard, claims against the Johanniter Order concerning the Boxberg purchase and a Burggut at the Hof zu Gräfingen."
+      "content": "with his son Eberhard, released the Order of St John from all claims concerning the Boxberg purchase and the 20 Pfund Heller on account of a Burggut at the Hof zu Grefewinden."
     },
     {
       "person": "Engelhard von Rosenberg",
       "type": "parent",
       "of": "Eberhard von Rosenberg"
+    },
+    {
+      "person": "Engelhard von Rosenberg",
+      "type": "estate",
+      "estateType": "kept",
+      "propertyType": "rent",
+      "tenure": "fief",
+      "placeIds": [
+        "graeffingen",
+        "boxberg-town"
+      ],
+      "description": "Twenty Pfund Heller on the Hof at Grefewinden on account of a Burggut."
+    },
+    {
+      "person": "Eberhard von Rosenberg",
+      "type": "estate",
+      "estateType": "kept",
+      "propertyType": "rent",
+      "tenure": "fief",
+      "placeIds": [
+        "graeffingen",
+        "boxberg-town"
+      ],
+      "description": "Twenty Pfund Heller on the Hof at Grefewinden on account of a Burggut."
     }
   ],
   "mention": [
     {
       "place": "boxberg-town"
+    },
+    {
+      "place": "graeffingen"
     }
   ]
 }

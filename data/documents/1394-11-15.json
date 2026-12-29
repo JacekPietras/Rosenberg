@@ -1,12 +1,14 @@
 {
   "date": "1394-11-15",
   "label": "Uissigheim",
+  "transcribed": true,
   "entries": [
     {
       "source": "Generallandesarchiv Karlsruhe 43 Nr. 1078",
       "url": "https://www.landesarchiv-bw.de/plink/?f=4-1720646",
-      "german": "Arnold von Rosenberg, Amtmann zu Ballenberg, reversiert gegenüber dem Erzbischof Konrad von Mainz.\n\nLaufzeit: 1394 November 15\n\nSiegelbeschreibung: Fragment des Siegels des Arnold von Rosenberg",
-      "english": "Arnold von Rosenberg, Amtmann zu Ballenberg, reverses before Archbishop Konrad of Mainz.\n\nDate range: 1394 November 15",
+      "summary": "Arnold von Rosenberg, Amtmann zu Ballenberg, reversiert gegenüber dem Erzbischof Konrad von Mainz.\n\nLaufzeit: 1394 November 15\n\nSiegelbeschreibung: Fragment des Siegels des Arnold von Rosenberg",
+      "german": "Ich Arnolt von Rosenberg Bekennen vnd tun kunt offenlich mit dießem brieue daz der erwirdige in got vater vnd\nherre her Conrad des heiligen stuls zu Mencze ertzbischoff min lieber gnediger herre mich zu sinem vnd sines\nstiffts Amptman zu Ballenburg gesatzt vnd gemacht hat Darumb han ich demselben myme herren globt vnd\nzu den heiligen gesworn getruwe vnd gehorsam zu sin vnd yme mit demselben Ampte zugewarten sine lebetage\nVnd werez daz der vorgenant min herre her Conrad von todes wegen abeginge da got lange fur sij oder den stifft\nuffgebe so sal ich den erbern herren dechande vnd capitele des dumes zu Mentze gewarten vnd gehorsam sin mit\ndemselben Ampte vnd nymand anders Werez aber daz derselbe min herre gefangen wurde da got fur sij so sald ich\naber deme egenanten capitel zu Mentze gewarten vnd gehorsam sin als lange biz er wider ledig worde vnd\nwan er wider ledig worden were so solde ich yme gewarten vnd gehorsam sin als vor Auch sal ich alle\ndumherren phaffen vnd geistliche lute vnd ire gute in myme vorgenant Ampte schuren schirmen vnd\nvertedingen glich mynen eigen guten nach mynem vermogeden ane geuerde Werez auch daz mich der\nvorgenant min herre her Conrad von deme vorgenant Ampte oder noch synem tode oder uffgebunge\ndes stiffts daz capitel zu Mentze abesetzen wolden so solde ich ane alle widerrede von deme obgenanten\nAmpte abegeen vnd abetreden vnd solde des nit laßen durch schulde oder durch dheinerley ander\nsache willen die ich mit deme obgenanten myme gnedigen herren oder noch synem tode oder uffgebunge des\nstiffts mit deme capitel zu Mentze oder ymand anders zutune oder zuschicken hette ane alle\ngeuerde Des zu vrkunde han ich min eigen Ingesigel an dieß brieff gehangen Datum Anno\ndomini Millesimo Trecentesimo Nonagesimo quarto Dominica post diem beati Martini episcopi",
+      "english": "I, Arnold von Rosenberg, acknowledge and make known publicly with this letter that the reverend father in God and lord, Lord Konrad, Archbishop of the Holy See of Mainz, my dear gracious lord, has appointed and made me his and his Stift's Amtmann at Ballenberg.\nI have therefore promised my said lord and sworn by the saints to be loyal and obedient and to be at his service with this office for all the days of his life.\nAnd if my aforesaid lord, Lord Konrad, should depart by death, which God long forbid, or give up the Stift, then I shall be at the service of and obedient to the honorable lords, the dean and chapter of the cathedral of Mainz, with this office, and to no one else.\nBut if my said lord should be taken captive, which God forbid, then I shall be at the service of and obedient to the aforesaid chapter of Mainz until he is free again, and once he is free again, I shall be at his service and obedient to him as before.\nI shall also protect, shield and defend all canons, priests and clergy and their property in my aforesaid office like my own property, to the best of my ability, without fraud.\nAnd if my aforesaid lord, Lord Konrad, or, after his death or his giving up of the Stift, the chapter of Mainz wish to remove me from the aforesaid office, then I shall leave and give up that office without any objection, and shall not refrain from doing so on account of any debt or any other matter that I might have to settle or arrange with my aforesaid gracious lord, or, after his death or his giving up of the Stift, with the chapter of Mainz or anyone else, without fraud.\nIn witness whereof I have hung my own seal on this letter.\nGiven in the year of the Lord 1394, on the Sunday after the day of St. Martin the bishop.",
       "img": [
         {
           "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=3198&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_4%2Folf%2Fbestand_0000003198%2Ftitlaufn_0001720646%2F04_0001720646_0001_4-1720646-1.jpg",
@@ -49,15 +51,45 @@
         "Amtmann zu Ballenberg"
       ],
       "type": "generic",
-      "content": "issued a feudal acknowledgment to Archbishop Konrad of Mainz."
+      "content": "was appointed Amtmann zu Ballenberg by Konrad, Archbishop of Mainz, and swore loyalty and obedience to him in that office for the archbishop's lifetime."
+    },
+    {
+      "person": "Arnold von Rosenberg",
+      "personTitle": [
+        "Amtmann zu Ballenberg"
+      ],
+      "type": "generic",
+      "content": "pledged to hold his office for the dean and cathedral chapter of Mainz if Archbishop Konrad died, gave up the see or was taken captive, in the last case until the archbishop's release."
+    },
+    {
+      "person": "Arnold von Rosenberg",
+      "personTitle": [
+        "Amtmann zu Ballenberg"
+      ],
+      "type": "generic",
+      "content": "pledged to protect the canons and clergy and their property within his office."
+    },
+    {
+      "person": "Arnold von Rosenberg",
+      "personTitle": [
+        "Amtmann zu Ballenberg"
+      ],
+      "type": "generic",
+      "content": "pledged to give up his office without objection if removed by Archbishop Konrad or, after the archbishop's death or resignation, by the Mainz cathedral chapter."
     }
   ],
   "mention": [
+    {
+      "place": "ballenberg"
+    },
     {
       "person": "Erzbischof Konrad",
       "personTitle": [
         "Erzbischof zu Mainz"
       ]
+    },
+    {
+      "place": "mainz"
     }
   ]
 }

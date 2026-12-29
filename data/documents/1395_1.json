@@ -1,51 +1,21 @@
 {
   "date": "1395",
-  "label": "Uissigheim",
-  "research": "The Hohenlohe archive abstract identifies only Arnold von Rosenberg, Edelknecht, and an indemnity, without beneficiary, estate or relationship. Arnold the younger of Boxberg is attested in 1394-01-30.json and with his brother Eberhard in 1395-01-27.json and 1395-08-23.json, making Uissigheim plausible, but the brief abstract does not identify this Arnold as that man. Name and archive searches did not resolve the transaction; the archive supplies original images for further reading. No proposal without a distinguishing link.",
+  "place": "Zwettl",
+  "label": "Czechia",
   "entries": [
     {
-      "source": "Hohenlohe-Zentralarchiv Neuenstein GA 5 U 2775",
-      "url": "https://www.landesarchiv-bw.de/plink/?f=3-193884",
-      "german": "Arnold von Rosenberg, Edelknecht: Schadloshaltung; angehängtes Siegel.\n\nLaufzeit: 1395\n\nUmfang: 1 Urkunde, Pergament",
-      "english": "Arnold von Rosenberg, Edelknecht: indemnification; attached seal.\nTerm: 1395.\nExtent: one parchment charter.",
-      "img": [
-        {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000193884%2F03_0000193884_0001_3-193884-1.jpg",
-          "seals": [
-            {
-              "person": "Arnold von Rosenberg",
-              "position": "0.3548,0.7221",
-              "size": 0.13550000000000004,
-              "width": 0.094,
-              "wideningRotation": 0.5,
-              "rotation": 12.2,
-              "type": "full"
-            }
-          ],
-          "regions": [
-            {
-              "x": 0.0961,
-              "y": 0.0951,
-              "width": 0.5541,
-              "height": 0.4554,
-              "name": "text"
-            }
-          ]
-        },
-        {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000193884%2F03_0000193884_0002_3-193884-2.jpg"
-        }
-      ]
+      "source": "[RIplus] Regg. Wenzel, Reichssachen n. 1354",
+      "url": "https://www.regesta-imperii.de/id/aa98b41e-7cf6-4f66-bb44-c1dd6c1d866a",
+      "german": "Markgraf Jost von Mähren und Heinrich von Rosenberg verpflichten sich, dafür zu sorgen, dass die Gewalt von Wenzel auf Herzog Albrecht von Österreich übergehe.",
+      "english": "Margrave Jost of Moravia and Heinrich von Rosenberg undertake to ensure that Wenzel’s power passes to Duke Albrecht of Austria."
     }
   ],
-  "facts": [
+  "mention": [
     {
-      "person": "Arnold von Rosenberg",
-      "personTitle": [
-        "Edelknecht"
-      ],
-      "type": "generic",
-      "content": "undertook to hold another party harmless (Schadloshaltung) in a charter bearing his seal."
+      "person": "Heinrich von Rosenberg"
+    },
+    {
+      "place": "zwettl"
     }
   ]
 }

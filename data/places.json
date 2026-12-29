@@ -213,7 +213,8 @@
   {
     "id": "beckstein",
     "variations": [
-      "Beckstein"
+      "Beckstein",
+      "Begstein"
     ],
     "category": "village",
     "lat": 49.5461588,
@@ -953,7 +954,8 @@
       "Eubigheim",
       "Úbikein",
       "Ubenkein",
-      "Übigheim"
+      "Übigheim",
+      "Vbikeim"
     ],
     "lat": 49.5017605,
     "lon": 9.5404604
@@ -1091,6 +1093,17 @@
     "showOnMap": false
   },
   {
+    "id": "gamburg",
+    "variations": [
+      "Gamburg",
+      "Gamburc"
+    ],
+    "category": "village",
+    "lat": 49.693333,
+    "lon": 9.598056,
+    "description": "Village below the castle of Gamburg, attested in 1223 as villa que castro Gamburc subiacet; no town rights are recorded. Sources: https://gamburg.de/natur-kultur/gamburger-geschichte/ ; https://de.wikipedia.org/wiki/Gamburg"
+  },
+  {
     "id": "gauangelloch",
     "category": "village",
     "variations": [
@@ -1223,6 +1236,23 @@
     "lat": 49.3686059,
     "lon": 9.6123514,
     "description": "The KMZ notes property associated with the Vogt of Lauda but does not identify the holder as a von Rosenberg."
+  },
+  {
+    "id": "graeffingen",
+    "variations": [
+      "Gräffingen",
+      "Grefewinden",
+      "Grefwinden",
+      "Greffingen",
+      "Greuenwinde",
+      "Grevenwinde",
+      "Greuinwinden",
+      "Grefingen"
+    ],
+    "category": "village",
+    "lat": 49.52,
+    "lon": 9.586667,
+    "description": "Former farm, now a Wohnplatz of Uiffingen near Boxberg. First recorded in 1245 as Greuinwinden; in 1390 it was a single Hofgut (LEO-BW, https://www.leo-bw.de/detail-gis/-/Detail/details/ORT/labw_ortslexikon/3677/Gr%C3%A4ffingen++Uiffingen+Boxberg+TBB). Coordinates from https://de.wikipedia.org/wiki/Gr%C3%A4ffingen_(Hof)."
   },
   {
     "id": "grossrinderfeld",
@@ -1469,7 +1499,8 @@
     "variations": [
       "Hohenstadt",
       "Hohenstatt",
-      "hoenstatt"
+      "hoenstatt",
+      "Hoenstad"
     ],
     "showOnMap": false
   },
@@ -1730,7 +1761,8 @@
       "Kupprichshausen",
       "Kuprechtshausen",
       "Kupprichausen",
-      "Cupergehusen"
+      "Cupergehusen",
+      "Kuperghusen"
     ],
     "category": "village",
     "lat": 49.5267268,
@@ -3230,7 +3262,9 @@
       "Ustheim",
       "Ussigkheym",
       "Üszigkeim",
-      "Üssigkein"
+      "Üssigkein",
+      "Ussukeim",
+      "Ussykeim"
     ],
     "category": "village",
     "lat": 49.6793443,

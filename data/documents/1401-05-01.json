@@ -2,12 +2,14 @@
   "date": "1401-05-01",
   "label": "Uissigheim",
   "research": "The archival abstract names Kunz von Uissigheim, his wife Catharina von Gabelstein and sister Gudel. The same spouses appear with son Eberhard in 1406-12-06.json; 1394-05-01.json documents two contemporary Kunzes of Uissigheim. The Rosenberg and Uissigheim houses had a historical connection, but this alone does not establish how this particular Kunz or Gudel was related to a Rosenberg family. Searches of associated records, names and the date-range script did not establish that kinship; leave unresolved.",
+  "transcribed": true,
   "entries": [
     {
       "source": "Staatsarchiv Wertheim F-US 9 Nr. 113",
       "url": "https://www.landesarchiv-bw.de/plink/?f=7-129208",
-      "german": "Ablösungsurkunde des Cunz von Uissigheim, seiner Ehefrau Catharina von Gabelstein und seiner Schwester Gudel von Uissigheim, über ein Martinshuhn von einer der Carthause Grünau gehörigen Wiese zu Hochhausen.\n\nLaufzeit: 1401 Mai 1",
-      "english": "Redemption deed of Kunz von Uissigheim, his wife Katharina von Gabelstein, and his sister Gudel von Uissigheim, concerning a Martinmas chicken from a meadow at Hochhausen belonging to Grünau Charterhouse.\n\nTerm: 1 May 1401.",
+      "summary": "Ablösungsurkunde des Cunz von Uissigheim, seiner Ehefrau Catharina von Gabelstein und seiner Schwester Gudel von Uissigheim, über ein Martinshuhn von einer der Carthause Grünau gehörigen Wiese zu Hochhausen.\n\nLaufzeit: 1401 Mai 1",
+      "german": "Ich Cuͦnz von Ussukeim edel knecht · Katherina von gabelstein sin eliche hussfrauw · und gudel von ussykeim sin swester bekennen\noffinlichen mit dysem brieff fur uns und alle unser erben · allen den die in sehen lesen · oder hoͤren lesen daz wir recht und\nredelichen verkauffen und zu kauff haben gegeben den erbern geystlichen herren prior und Covent gemeinclichen zu der Nuwen\ncelle by gruna gelegen karthuß ordens ein mertins huͦn uff einer wysen gelegen zu hochhusen in der marck die sie kauften\numb endres von Ryeder · und dar an hat stossen gryn von byschoffsheim uff ein syten und buͤrwasser[?] von vmpfykeim uff\ndie ander syten · umb sechs guldin der wir von in bezalt sin und in genummen · und daz vorgenant huͦn haben wir in uff gegeben\nrecht und redelichen und sagen in daz ledig und lose uff der vorgenanten wysen ongeuerde und do wyder nummer zu tun offinlichen\nnoch heymelichen mit gericht oder on gericht on als geuerde · des zu einer gantzen sicherheid stet und veste zu halden\ndie vorgeschriben artikel · haben wir vorgenanten Cuͦnz · Katherina · gudel · unß ygliches sin eygen Jnsigel an dysen offen\nbrieff gehangen · der gegeben ist nach Cristes gebuͦrt viertzehenhundert und ein iar · an sende walpurg tag der\nheyligen jungfrauwen",
+      "english": "I, Kunz von Uissigheim, Edelknecht, Katharina von Gabelstein, his lawful wife, and Gudel von Uissigheim, his sister, publicly declare with this letter, for ourselves and all our heirs, to all who see it, read it or hear it read, that we have rightly and honestly sold, and given by way of purchase, to the honourable spiritual lords, the prior and whole convent of Neuenzell near Grünau, of the Carthusian order, a Martinmas hen on a meadow situated at Hochhausen in the Mark, which they bought from Endres von Ryeder; and Gryn von Bischofsheim borders on it on one side and Bürwasser[?] von Impfingen on the other side; for six gulden, which we have been paid by them and have received. And we have rightly and honestly surrendered the aforesaid hen to them, and declare it to them free and released on the aforesaid meadow, without deceit, and never to act against this, openly or secretly, in court or out of court, without any deceit. As complete security for this, to keep the articles written above firm and fast, we the aforesaid Kunz, Katharina and Gudel have each hung our own seal on this open letter, which was given fourteen hundred and one years after the birth of Christ, on the day of St. Walpurgis the holy virgin.",
       "img": [
         {
           "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=3627&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000003627%2Ftitlaufn_0000129208%2F07_0000129208_0001_7-129208-1.jpg",
@@ -40,11 +42,23 @@
     },
     {
       "person": "Kunz von Uissigheim",
-      "type": "generic",
-      "content": "With his wife Catharina and sister Gudel, redeemed from the Carthusian monastery at Grünau a Martinmas hen due from a meadow at Hochhausen."
+      "personTitle": [
+        "Edelknecht"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "hochhausen"
+      ],
+      "estateType": "sold",
+      "propertyType": "rent",
+      "tenure": "unknown",
+      "description": "With his wife Katharina von Gabelstein and sister Gudel von Uissigheim, sold a Martinmas hen due from a meadow to the Carthusian house of Neuenzell near Grünau for six gulden."
     }
   ],
   "mention": [
+    {
+      "place": "bischofsheim"
+    },
     {
       "place": "hochhausen"
     },

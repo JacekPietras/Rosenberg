@@ -180,7 +180,7 @@ Clara, Clare, Klara
 Dorothea
 Ela
 Elichin, Elcha, Elchana, Elche, Elchina, Elchine, Elke // might be Adelheid or Elisabeth
-Elisabeth, Eilse, Elisabet, Elizabet, Elizabeth, Els, Elsa, Elsbet, Elsbeth, Else, Elspet, Elspeth, Elsse, Elyzabeth
+Elisabeth, Eilse, Elisabet, Elizabet, Elizabeth, Els, Elsa, Elsbet, Elsbeth, Else, Elspet, Elspeth, Elsse, Elyzabeth, Elzbeten, Elzbethen, Elzen
 Eva
 Felizitas, Felicitas
 Fenge
