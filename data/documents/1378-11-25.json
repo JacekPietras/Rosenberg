@@ -52,10 +52,16 @@
       "place": "buchen"
     },
     {
-      "person": "Eberhard Rüd"
+      "person": "Eberhard Rüd",
+      "personTitle": [
+        "Amtmann zu Dürn"
+      ]
     },
     {
-      "person": "Eberhard von Grumbach"
+      "person": "Eberhard von Grumbach",
+      "personTitle": [
+        "Amtmann zu Külsheim"
+      ]
     },
     {
       "person": "Gerlach von Hohenlohe"
@@ -70,10 +76,10 @@
       "place": "speyer"
     },
     {
-      "place": "wallduern"
-    },
-    {
-      "person": "Wiprecht Rüd"
+      "person": "Wiprecht Rüd",
+      "personTitle": [
+        "Amtmann zu Buchen"
+      ]
     }
   ]
 }
