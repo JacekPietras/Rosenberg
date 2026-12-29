@@ -1,11 +1,14 @@
 {
   "date": "1361-03-19",
   "label": "Uissigheim",
+  "transcribed": true,
   "entries": [
     {
       "source": "Staatsarchiv Ludwigsburg B 289 U 6",
       "url": "https://www.landesarchiv-bw.de/plink/?f=2-2356716",
       "summary": "Verschreibung des Hans von Rosenberg gegen Empfang von 100 Gulden, wogegen er sich zu Burglehenmann gemacht, auch sein Recht und Eigenschaft an dem Hof zu Gerolzheim aufgegeben hat\n\nLaufzeit: 1361 März 19 (nächsten Freitag vor dem Palmtag)\n\nSiegelbeschreibung: 1 Sg.",
+      "german": "Ich Hans von Rosenberg Rytter, bekenne, offenlich für mich vnd min erben, Vnd tun kunt\nallen lüten, die disen brieff lesent oder hörent lesen, Daz mir der Erwirdige herre her\nPfylips von Byckenbach Meyster Tütsches ordens in Tütschen landen, hat gegeben hundert\ngüldin, swere vnd gut, die ich mit gantzer zal, von Ime gar vnd gentzelich ent\npfange han, Vnd miner vnd miner erben, frumen vnd nütze, da mit geschafft han Vnd\ndar vmb versprechen ich, vnd verbinden mich, mit guten trüwen, ane geuerde, mit disem\nbrieffe, Daz ich vnd min erben, getrüwe Burglüte sin süllen, Dez Tütschen Hus zu Mer\ngenthaim, Vnd wenne ich, oder min erben, dez von eyme Comendur zu Mergenthaim, oder\nwer an siner stat ist, ermant werden, so süllen wir vnser Burglehen getrüwelich verdie\nnen one geuerde, als ein burgman, billich vnd durch recht tun sol, Ez ist auch zu\nwissen, Daz ich der vorgenante Hans, von Rosenberg, recht vnd redelich, vff geben mit\ndisem brieff, allez daz recht, vnd eygenschafft, daz ich han, an dem hoffe zu Berolz\nheim, den ich kauffte vmb die Closen frowen zu Nüwenkirchen, waz dar in vnd dar\nzu gehöret, besucht vnd vmbesucht, wie daz genant ist, Vnd han mir den, vnd\nminen erben, für acht güldin geltes zu eyme rechten erbe Burglehen wider enpfangen\nvon dem obgeschriben herren, hern Pfylips von Byckenbach, Vnd sol auch ich, Vnd mine\nerben, daz verdienen in allen den dingen, als vor geschriben ist, ane geuerde, Dez\nzu vrkunde, geben ich vorgenante Hans, von Rosenberg, disen brieff versigelt mit\nminem eygen Insigel, daz zu eyme waren gezügnisse dar an gehencket ist, Der\ngegeben wart, Nach gotes geburt, Drutzehen hundert Jar, Vnd in dem Ein\nvnd sechtzigosten Jar, An dem nechsten fritag vor dem Palme tag in der fasten",
+      "english": "I, Hans von Rosenberg, Ritter, publicly acknowledge for myself and my heirs, and make known to all people who read this letter or hear it read, that the honourable lord, Herr Philipp von Bickenbach, Master of the Teutonic Order in German lands, has given one hundred gulden, heavy and good, which I have received from him in full count, wholly and completely, and have applied to my own and my heirs' benefit and use. Therefore I promise and bind myself, in good faith and without deceit, by this letter, that I and my heirs shall be loyal Burgleute of the Teutonic House at Mergentheim. And when I or my heirs are called upon to do so by a Komtur at Mergentheim, or whoever is in his place, we shall faithfully perform the service of our Burglehen without deceit, as a Burgmann should by equity and right.\n\nBe it also known that I, the aforementioned Hans von Rosenberg, rightfully and properly resign by this letter all the right and Eigenschaft (ownership) that I have in the farm at Berolzheim, which I bought from the Klausnerinnen at Neunkirchen, with everything that belongs in and to it, used and unused, however it is named; and I have received it back for myself and my heirs, for eight gulden of annual revenue, as a true hereditary Burglehen from the above-written lord, Herr Philipp von Bickenbach. And I and my heirs shall also serve for it in all the things written above, without deceit.\n\nIn witness whereof I, the aforementioned Hans von Rosenberg, give this letter sealed with my own seal, which is hung on it as a true testimony. Given in the year thirteen hundred and sixty-one after the birth of God, on the Friday next before Palm Sunday in Lent.",
       "img": [
         {
           "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=5439&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_2%2Folf%2Fbestand_0000005439%2Ftitlaufn_0002356716%2F02_0002356716_0001_2-2356716-1.jpg",
@@ -50,10 +53,41 @@
         "Ritter"
       ],
       "type": "generic",
-      "content": "received 100 florins, became a Burglehenmann, and relinquished his rights and ownership in a farm; the two archival records disagree whether it was at Gerolzheim or Berolzheim."
+      "content": "received 100 gulden from Philipp von Bickenbach, Master of the Teutonic Order in German lands, and bound himself and his heirs to serve as Burgleute of the Teutonic House at Mergentheim."
+    },
+    {
+      "person": "Hans von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "berolzheim"
+      ],
+      "estateType": "sold",
+      "propertyType": "estate",
+      "tenure": "allodial",
+      "description": "Resigned all his right and ownership (Eigenschaft) in the farm, which he had bought from the Klausnerinnen of Neunkirchen, and received it back as a fief."
+    },
+    {
+      "person": "Hans von Rosenberg",
+      "personTitle": [
+        "Ritter"
+      ],
+      "type": "estate",
+      "placeIds": [
+        "berolzheim"
+      ],
+      "estateType": "acquired",
+      "propertyType": "estate",
+      "tenure": "fief",
+      "description": "Received the farm back from Philipp von Bickenbach, Master of the Teutonic Order, as a hereditary Burglehen for himself and his heirs, for eight gulden of annual revenue."
     }
   ],
   "mention": [
+    {
+      "place": "berolzheim"
+    },
     {
       "person": "Philipp von Bickenbach"
     }

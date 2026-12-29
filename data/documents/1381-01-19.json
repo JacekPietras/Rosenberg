@@ -1,11 +1,14 @@
 {
   "date": "1381-01-19",
   "label": "Uissigheim",
+  "transcribed": true,
   "entries": [
     {
       "source": "Generallandesarchiv Karlsruhe 43 Nr. 1212",
       "url": "https://www.landesarchiv-bw.de/plink/?f=4-1725533",
       "summary": "Walter von Heinriet, Landrichter zu Rothenburg, und sein Bruder Heinrich verkaufen einen Leibeigenen zu Boxberg an die Johanniter-Kommende daselbst. Die Siegel der beiden Aussteller, dasjenige des Heinrich von Heinriet ist beschädigt",
+      "german": "Ich Walther von Hehenriet Lantrihter zu Rotenburg Vnd ich Heinrich von Hehenriet sin bruder Bekennen\noffenlich mit disem brief allen den die in sehen oder hören lesen Daz wir vnverscheidenlich reht\nVnd redlich für vns vnd alle vnser erben haben vffgeben vnd verkaufft zu vrtet ewiclich Den\nersamen geistlichen herren Bruder Wiprecht von Redern Commenteur vnd dem Couent gemeinlichen\ndez huses zu Boxberg Sant Johans ordens vnd allen iren nachkomen vnsern eygen man Eberhart\nBippen[?] gesezzen in der Stat zu Boxberg in dem hus ober Contzen Fuhs hus an dem Reyn Vnd\nalle die reht die wir zu dem selben Eberhart haben biz vff disen tag alz diß brief geben ist\nAlso daz sie vnd alle ir nachkomen den vorgenanten Eberhart Bippen[?] sollen Innhaben mit allem nutz\nvnd reht fürbas ewiclich zu rehtem kauff vmb drew vnd drizig phunt heller der wir gar\nvnd gentzlich sin gewert in vnsern nutz vnd frumen wir vnd vnser erben sollen in vnd iren\nnachkomen den vorgenanten Eberhart Bippen[?] weren vnd vertigen vor aller ansprach vnd irresal on hinder\nnisse aller Lüte vnd gericht sie sin geistlich oder weltlich alz eygener Lüte reht ist nach dez Landes\ngewonheit zu franken on iren schaden vngeuerlich Würde in aber dor an dehein bruch daz sollen\nvnd geloben wir für vns vnd vnser erben in vnuerzogenlich zu vertigen vnd vff zu rihtigen mit dem\nrehten alz reht ist vnd wanne wir dez von in ermant werden on allen verzog vngeuerliche Vnd haben\ndez zu eime woren vrkünd vnser eygen Insigel gehenkt an disen brief Geben am nehsten Samstag\nnach Sant Anthonien tag Nach cristi geburt driuzehenhundert iar vnd in eim vnd ahtzigsten Jare",
+      "english": "I, Walter von Heinriet, Landrichter zu Rothenburg, and I, Heinrich von Heinriet, his brother, declare\npublicly with this letter to all who see it or hear it read that we, jointly, rightly\nand honestly, for ourselves and all our heirs, have surrendered and sold, outright and forever, to the\nhonourable spiritual lords, Brother Wiprecht von Riedern, Komtur, and the whole convent\nof the house of the Order of St John at Boxberg, and all their successors, our Eigenmann Eberhard\nBippen[?], settled in the town of Boxberg in the house above Contz Fuchs's house on the Rain, and\nall the rights that we have had in the same Eberhard up to this day on which this letter is given,\nso that they and all their successors shall hold the aforesaid Eberhard Bippen[?] with all benefit\nand right henceforth forever by lawful purchase, for thirty-three pounds heller, which have been fully\nand entirely paid to us for our benefit and advantage. We and our heirs shall, for them and their\nsuccessors, warrant and secure the aforesaid Eberhard Bippen[?] against all claim and disturbance, without hindrance\nfrom any people or courts, whether spiritual or secular, as is the law for Eigenleute according to the\ncustom of the land in Franconia, without loss to them, in good faith. But should any defect arise for them in this, we shall\nand do promise, for ourselves and our heirs, to secure and set it right for them without delay by\nlegal process, as is right, whenever they call on us to do so, without any delay, in good faith. And in\ntrue witness of this we have hung our own seals on this letter. Given on the Saturday next\nafter St. Anthony's day, in the year thirteen hundred and eighty-one after the birth of Christ.",
       "img": [
         {
           "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=3198&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_4%2Folf%2Fbestand_0000003198%2Ftitlaufn_0001725533%2F04_0001725533_0001_4-1725533-1.jpg",
@@ -27,6 +30,27 @@
           "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=3198&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_4%2Folf%2Fbestand_0000003198%2Ftitlaufn_0001725533%2F04_0001725533_0003_4-1725533-3.jpg",
           "deleted": true
         }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "subject": "the Order of St John's house at Boxberg",
+      "type": "generic",
+      "content": "bought the Eigenmann Eberhard Bippen, settled in the town of Boxberg, from Walter von Heinriet, Landrichter zu Rothenburg, and his brother Heinrich von Heinriet for 33 pounds heller."
+    }
+  ],
+  "mention": [
+    {
+      "place": "boxberg-town"
+    },
+    {
+      "place": "rothenburg"
+    },
+    {
+      "person": "Wiprecht von Riedern",
+      "personTitle": [
+        "Komtur"
       ]
     }
   ]
