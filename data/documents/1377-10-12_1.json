@@ -13,14 +13,24 @@
       "english": "A: Konrad von Rosenberg, Vizedom zu Amberg E: Herr Ulrich der Perkhauser, Master of the Infirmary of Ensdorf Court letter confirming that the monastery is entitled to the interest from the Rosenhof in Theuern.",
       "img": [
         {
-          "src": "https://www.gda.bayern.de/digitalisat/iiif/ee6958ea-bf9f-4245-aa27-9213067a9f73/1/full/4670,/0/default.jpg"
+          "src": "https://www.gda.bayern.de/digitalisat/iiif/ee6958ea-bf9f-4245-aa27-9213067a9f73/1/full/4670,/0/default.jpg",
+          "regions": [
+            {
+              "x": 0.116,
+              "y": 0.1495,
+              "width": 0.5743,
+              "height": 0.3677,
+              "name": "text"
+            }
+          ]
         },
         {
           "src": "https://www.gda.bayern.de/digitalisat/iiif/ee6958ea-bf9f-4245-aa27-9213067a9f73/2/full/4670,/0/default.jpg",
           "deleted": true
         },
         {
-          "src": "https://www.gda.bayern.de/digitalisat/iiif/ee6958ea-bf9f-4245-aa27-9213067a9f73/1/full/max/0/default.jpg"
+          "src": "https://www.gda.bayern.de/digitalisat/iiif/ee6958ea-bf9f-4245-aa27-9213067a9f73/1/full/max/0/default.jpg",
+          "deleted": true
         },
         {
           "src": "https://www.gda.bayern.de/digitalisat/iiif/ee6958ea-bf9f-4245-aa27-9213067a9f73/2/full/max/0/default.jpg"

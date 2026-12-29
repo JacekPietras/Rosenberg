@@ -12,7 +12,16 @@
           "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=641&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000000641%2Ftitlaufn_0000163127%2F07_0000163127_0001_7-163127-1.jpg"
         },
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=641&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000000641%2Ftitlaufn_0000163127%2F07_0000163127_0002_7-163127-2.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=641&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000000641%2Ftitlaufn_0000163127%2F07_0000163127_0002_7-163127-2.jpg",
+          "regions": [
+            {
+              "x": 0.2696,
+              "y": 0.1048,
+              "width": 0.4074,
+              "height": 0.2083,
+              "name": "text"
+            }
+          ]
         }
       ]
     }

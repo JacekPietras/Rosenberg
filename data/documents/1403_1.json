@@ -21,6 +21,15 @@
               "type": "full",
               "rotation": 9.7
             }
+          ],
+          "regions": [
+            {
+              "x": 0.117,
+              "y": 0.1184,
+              "width": 0.558,
+              "height": 0.326,
+              "name": "text"
+            }
           ]
         },
         {

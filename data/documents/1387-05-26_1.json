@@ -37,6 +37,15 @@
               "width": 0.04,
               "wideningRotation": -38
             }
+          ],
+          "regions": [
+            {
+              "x": 0.0991,
+              "y": 0.0963,
+              "width": 0.8293,
+              "height": 0.546,
+              "name": "text"
+            }
           ]
         },
         {
@@ -84,6 +93,15 @@
               "rotation": -27,
               "width": 0,
               "wideningRotation": -101
+            }
+          ],
+          "regions": [
+            {
+              "x": 0.1089,
+              "y": 0.0975,
+              "width": 0.7982,
+              "height": 0.5305,
+              "name": "text"
             }
           ]
         },
