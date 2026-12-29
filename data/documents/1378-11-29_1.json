@@ -13,7 +13,16 @@
       "english": "A: Konrad von Rosenberg, Vizedom zu Amberg E: Abbot of Ensdorf Monastery Court letter granting permission to seize the Rosenhof in Theuern for the annual interest due to the monastery.",
       "img": [
         {
-          "src": "https://www.gda.bayern.de/digitalisat/iiif/7faff8cb-8db3-4bbe-9d18-23e4603bb09e/1/full/max/0/default.jpg"
+          "src": "https://www.gda.bayern.de/digitalisat/iiif/7faff8cb-8db3-4bbe-9d18-23e4603bb09e/1/full/max/0/default.jpg",
+          "regions": [
+            {
+              "x": 0.0959,
+              "y": 0.1332,
+              "width": 0.5467,
+              "height": 0.271,
+              "name": "text"
+            }
+          ]
         },
         {
           "src": "https://www.gda.bayern.de/digitalisat/iiif/7faff8cb-8db3-4bbe-9d18-23e4603bb09e/2/full/max/0/default.jpg"
