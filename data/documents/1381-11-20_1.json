@@ -1,6 +1,7 @@
 {
   "date": "1381-11-20",
   "label": "Uissigheim",
+  "transcribed": true,
   "entries": [
     {
       "source": "StAAm, Fürstentum Obere Pfalz, Kloster Ensdorf Urkunden 195",
@@ -8,8 +9,9 @@
         "https://www.gda.bayern.de/gvl/document/2971666b-33a4-4f84-9f2e-b388565ba1bf",
         "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++7CC2B894-0BAC-4AD0-B591-C320595BECDB&parent_id="
       ],
-      "german": "A1: Ulrich Wolntzhofer, Bürger zu Amberg\nA2: Philipp Reich, Bürger zu Amberg   \nE: Hans der Kastner d. Ä., Bürger zu Amberg\nVerkauf des Fischwassers zu Theuern an der Vils als freies Eigen.\n\nBesiegelung/Beglaubigung: S1: A1, S2: A2, S3: Konrad von Rosenberg, Viztum zu Amberg",
-      "english": "A1: Ulrich Wolntzhofer, citizen of Amberg\nA2: Philipp Reich, citizen of Amberg\nE: Hans the Kastner Sr., citizen of Amberg\nSale of the fishing rights at Theuern on the Vils as free property (freies Eigen).\n\nSealing/Certification: S1: A1, S2: A2, S3: Konrad von Rosenberg, Viztum zu Amberg",
+      "summary": "A1: Ulrich Wolntzhofer, Bürger zu Amberg\nA2: Philipp Reich, Bürger zu Amberg   \nE: Hans der Kastner d. Ä., Bürger zu Amberg\nVerkauf des Fischwassers zu Theuern an der Vils als freies Eigen.\n\nBesiegelung/Beglaubigung: S1: A1, S2: A2, S3: Konrad von Rosenberg, Viztum zu Amberg",
+      "german": "[I]Ch vlreich wolntzhofer vnd ich phylipp Reich paid purger zu amberg vnser paider hausfrawen vnd\nall vnser erben vergehen offenleich mit dem brif daz wir vnuerschaidenleichen keuffleich verkaufft haben\ndem ersamen manne Hansen den kastner dem eltern purger zu amberg seiner hausfrawen vnd allen iren erben\nvnser vischwazzer zu Tewren an der vils mit allem dem vnd dar zu gehört holtz velt wisen akker stök\nstain vnd wazzer mit allen rehten eren nutzen vnd dinsten als wir daz piz her inne gehabt vnd\npraht haben nihtz ausgenumen besucht vnd vnbesucht für freyes aigen vmb sogenant gelt dez\nsi vns bericht vnd gewert habent gar vnd gentzleich mit der beschaiden daz wir noch niemant von vnsern\nwegen nach dem vorgenanten vischwazzer noch nach allem dem daz dar zu gehört dhain ansprach noch\nvodervng nymmer mer haben noch gewinnen süllen in dhainer wez weder mit dem rehten noch on\nreht weder grozz noch klain an allez geverde Wir süllen in auch daz vorgenante vischwazzer vnd waz\ndar zu gehort vertreten vnd versprechen mit dem rehten als aigens vnd des landes reht ist dar\ninne daz gelegen ist von wem in daz an gesprochen oder geirret wurd mit dem rehten Teten\nwir dez niht waz sie dez schaden nement den süllen wir in abtun gar vnd gentzleich on alln\niren schaden Vnd dez zu vrchund geben wir obgenanten ich vlreich wolntzhofer vnd ich phylipp Reich\nin den brif für vns für vnser hausfrawen vnd für all vnser erben mit vnsern Insigeln besigelt\nvnd zu ainer merer sicherhait haben wir den erbern vesten Ritter hern Conrad von Rosenberg viztum\nzu amberg vnsern liben herren gepeten daz er sein Insigel auch an den brif gehangen hat zu ainer\ngezewknüzz im vnd seinen erben on entgelt Der brif ist geben dez mitwochen vor sand katherein\ntag Nach christi gepurt dreutzehen hundert iar vnd dar nach in dem ain vnd achtzigistem iar",
+      "english": "I, Ulrich Wolntzhofer, and I, Philipp Reich, both citizens of Amberg, we, both our wives and all our heirs, publicly acknowledge with this charter that we have jointly sold to the honourable man Hans der Kastner der Ältere, citizen of Amberg, to his wife and to all their heirs, our fishing water at Theuern on the Vils, with everything that is in it and belongs to it: woodland, field, meadows, arable land, stumps, stone and water, with all rights, honours, profits and services, as we have held and possessed it until now, nothing excepted, whether made use of or not, as free allodial property, for a certain sum of money, which they have paid to us in full, on the condition that neither we nor anyone on our behalf shall ever again have or acquire any claim or demand to the aforesaid fishing water or to anything belonging to it, in any way, either by law or outside the law, great or small, without any deceit. We shall also warrant and defend for them the aforesaid fishing water and what belongs to it, according to the law of allodial property and of the land in which it lies, against anyone who should claim it from them or disturb them in it at law. If we fail to do so, whatever damage they suffer thereby we shall make good to them fully and completely, without any loss to them. In witness whereof we, the aforesaid, I, Ulrich Wolntzhofer, and I, Philipp Reich, give them this charter, sealed with our seals on behalf of ourselves, our wives and all our heirs. And for greater security we have asked our dear lord, the honourable and steadfast Herr Konrad von Rosenberg, Ritter, Viztum zu Amberg, to hang his seal to this charter as well, as a testimony, without prejudice to him and his heirs. This charter was given on the Wednesday before Saint Catherine's Day, in the year thirteen hundred and eighty-one after the birth of Christ.",
       "img": [
         {
           "src": "https://www.gda.bayern.de/digitalisat/iiif/2971666b-33a4-4f84-9f2e-b388565ba1bf/1/full/max/0/default.jpg",
@@ -51,6 +53,7 @@
     {
       "person": "vitztum_zu_Heidelberg",
       "personTitle": [
+        "Ritter",
         "Vizedom zu Amberg"
       ],
       "type": "generic",
