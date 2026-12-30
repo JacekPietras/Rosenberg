@@ -1,0 +1,44 @@
+{
+  "date": "1495",
+  "label": [
+    "to review",
+    "Proposed: Uissigheim"
+  ],
+  "confidence": 0.95,
+  "research": "Initial review. The archival abstract lists a 1495 rent deed for Barbara von Rosenberg and her husband Alexius von Freyberg, Amtmann zu Karlburg (Q 10). Their marriage and the Wertheim transaction distinguish the couple, but the abstract does not identify her parentage or family. Searches for the couple yielded the same Bavarian archival inventory, not an independent genealogical identification (https://www.gda.bayern.de/mam/typo3/user_upload/PDFs_fuer_Publikationen/Archivinventare/13-i-j-rkg-druck.pdf#page=49). Franconian context alone does not establish Uissigheim; leave unresolved.\n\nReassessment. Biedermann’s Ottenwald genealogy, Tabula CCCCX (bidermann_1751.json, https://www.digitale-sammlungen.de/en/details/bsb10328048), places Barbara under Konrad von und zu Rosenberg. Its account of the 1472 Heidenfeld memorial charter calls her Barbara von Freyberg, née von Rosenberg, and Ottilia’s full sister. The same table lists her husband as Alexius von Frenzberg, Würzburg Amtmann zu Carlstadt. The 1495 inventory gives Freyberg and Karlburg. The combined match of Barbara’s birth and married names, the unusual given name Alexius and the Würzburg office support identifying this Barbara with the Franconian Rosenberg line despite the surname and seat discrepancies. The 1472 and 1495 originals were not examined.\n\nCollection-level context. The 1495 deed is filed as enclosure Q 10 in an appeal heard by the Imperial Chamber Court in 1753–1754. The later parties disputed who owed the rent after the villages passed to Würzburg.",
+  "researchCount": 2,
+  "entries": [
+    {
+      "source": "BayHStA, Reichskammergericht 2542",
+      "url": [
+        "https://www.gda.bayern.de/gvl/document/e38f60a2-4059-44f6-be25-02233abdb6a3",
+        "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++69590B76-36B1-4A06-B511-FBC4BFEE4483&parent_id="
+      ],
+      "german": "Gültverschreibung Graf Johanns III. von Wertheim für die Eheleute Alexius von Freyberg, Amtmann zu Karlburg, und Barbara von Rosenberg sowie - nach deren Ableben - die Eheleute Peter Echter von Mespelbrunn und Margaretha von Thüngen über eine Ewiggült von 95 Goldgulden von 1.900 Goldgulden Kapital 1495 (Q 10)",
+      "english": "Rent-charge deed issued by Count Johann III of Wertheim for the spouses Alexius von Freyberg, Amtmann zu Karlburg, and Barbara von Rosenberg, and—after their deaths—for the spouses Peter Echter von Mespelbrunn and Margaretha von Thüngen, granting a perpetual rent of 95 gold guilders on principal of 1,900 gold guilders, 1495 (Q 10)."
+    }
+  ],
+  "facts": [
+    {
+      "person": "Barbara von Rosenberg",
+      "type": "spouse",
+      "of": "Alexius von Freyberg"
+    },
+    {
+      "person": "Barbara von Rosenberg",
+      "type": "generic",
+      "content": "was named with her husband Alexius von Freyberg as recipient of a perpetual annual rent of 95 gold florins secured by 1,900 gold florins."
+    }
+  ],
+  "mention": [
+    {
+      "person": "Hans von Wertheim",
+      "personTitle": [
+        "Graf von Wertheim"
+      ]
+    },
+    {
+      "person": "Margaretha von Thüngen"
+    }
+  ]
+}

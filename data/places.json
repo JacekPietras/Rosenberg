@@ -234,6 +234,18 @@
     "showOnMap": false
   },
   {
+    "id": "belzheim",
+    "variations": [
+      "Belzheim",
+      "Belsee",
+      "Belsse"
+    ],
+    "lat": 48.9622,
+    "lon": 10.5289,
+    "category": "village",
+    "description": "Part of Ehingen am Ries; first recorded in 1053 as villa Bellesheim (https://de.wikipedia.org/wiki/Belzheim). The arbitration of 31 October 1460 (StAN, Ritterorden, Urkunden 1217) writes Belsee."
+  },
+  {
     "id": "berlichingen",
     "variations": [
       "Berlichingen"
@@ -833,6 +845,17 @@
     "lat": 49.658375,
     "lon": 9.586552,
     "description": "Anna von Rosenberg included her rents and interests in Eiersheim in a sale in 1429."
+  },
+  {
+    "id": "ellwangen",
+    "variations": [
+      "Ellwangen",
+      "Elwangen"
+    ],
+    "category": "city",
+    "lat": 48.961111,
+    "lon": 10.130556,
+    "description": "Town that grew up beside Ellwangen Abbey in the 12th and 13th centuries; a 1464 charter calls it a Stat with its own town law. Source: https://de.wikipedia.org/wiki/Ellwangen_(Jagst)"
   },
   {
     "id": "eltmann",

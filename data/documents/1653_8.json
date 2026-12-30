@@ -1,0 +1,39 @@
+{
+  "date": "1653",
+  "label": [
+    "to review",
+    "Proposed: Uissigheim"
+  ],
+  "confidence": 0.94,
+  "research": "The composite archive file includes a 1653 explanation by Wolffskeel and Lochinger men of their inheritance settlement with unnamed von Rosenberg. 1634_2.json identifies a Veronica Susanna von Rosenberg née Wolfskeel and her Münster share, a possible lead; 1611_6.json records Albrecht Christoph von Rosenberg acting with Wolffskeel. Neither establishes that the 1653 inheritance concerns either person or their family; consult the actual settlement and genealogical evidence.\n\nReassessment: Hohenlohe-Zentralarchiv Ni 10 Bd 195 (1621_2.json, https://www.landesarchiv-bw.de/plink/?f=3-98086) describes a settlement by Johann Erhardt and Julius Albrecht von Wolfskeel with the Rosenberg heirs over their sister Veronica Susanna’s claim on Haltenbergstetten and includes papers dated 1653. The 1653 explanation in this file names Hans Erhard and Julius Albrecht, with Albrecht Christoph von Lochinger, and concerns the amount accepted in a settlement with the Rosenbergs. The date, pair of brothers and nature of the settlement identify the Uissigheim affair with high confidence. The Hohenlohe abstract leaves Lochinger’s role unspecified.\n\nThe year 1653 dates the explanation. The abstract does not separately date the settlement.",
+  "researchCount": 2,
+  "entries": [
+    {
+      "source": "StAWü, Archiv der Grafen Wolffskeel zu Reichenberg Akten 2",
+      "url": [
+        "https://www.gda.bayern.de/gvl/document/ef9d2edd-39e2-404f-a5b3-4614e1c19444",
+        "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++84eedbb8-f86b-460e-9a48-d42ef13414b7&parent_id="
+      ],
+      "german": "Hans Erhard, Julius Albrecht von Wolffskeel, Albrecht Christoph v. Lochinger erklären die Ursachen, weshalb sie bei einem Erbvergleich mit den v. Rosenberg sich mit einer ziemlich geringen Summe zufrieden gegeben haben 1653",
+      "english": "Hans Erhard, Julius Albrecht von Wolffskeel, and Albrecht Christoph von Lochinger state why, in an inheritance settlement with the von Rosenberg, they accepted a rather small sum, 1653"
+    }
+  ],
+  "facts": [
+    {
+      "subject": "the von Rosenberg family",
+      "type": "generic",
+      "content": "was party to an inheritance settlement in which Hans Erhard and Julius Albrecht von Wolffskeel and Albrecht Christoph von Lochinger accepted a relatively small sum, as they explained in 1653."
+    }
+  ],
+  "mention": [
+    {
+      "person": "Hans Erhard von Wolffskeel"
+    },
+    {
+      "person": "Julius Albrecht von Wolffskeel"
+    },
+    {
+      "place": "rosenberg-town"
+    }
+  ]
+}
