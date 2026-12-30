@@ -137,7 +137,7 @@ Stephan, Stefan
 Steyn, Stein
 Swicker, Schweiker, Schwicker, Suiger, Swiger, Swigerus, Swigger, Swiggerus, Swyker
 Thame
-Thomas, Thoma, Thoman
+Thomas, Thoma, Thoman, Thomann
 Tristram
 Tönies
 Ulrich, Ullrich, Ulreich, Ulricus, Virich, Vlreich, Vlricus

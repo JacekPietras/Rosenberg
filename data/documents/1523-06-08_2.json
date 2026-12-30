@@ -12,10 +12,31 @@
       "english": "Hans von Rosenberg, Amtmann zu Röttingen, and his wife Richezza certify that they have sold to Dietrich von Cleen, Master of the Teutonic Order in German and Italian lands, and to the Office of Neuhaus (Newenhaus), revenues from properties in Rengershausen, Dörzbach (Dörzbach (Dortzbach) and Laibach ? (Leupach) for 84 1/2 Rhine guilders and 21 pfennigs. In the description of the properties, the places Althausen, Assamstadt (Aszmanstat) and Klepsau (Clepszheim) are mentioned.\n\nDate: June 8, 1523 (on Monday after Our Lord's Feast of Corpus Christi)\n\nSealers: Hans von Rosenberg, Amtmann zu Röttingen; Georg von Rosenberg, Amtmann zu Reichelsburg Baldersheim, brother and brother-in-law of Hans von Rosenberg",
       "img": [
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=5255&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_2%2Folf%2Fbestand_0000005255%2Ftitlaufn_0001453639%2F02_0001453639_0003_2-1453639-3.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=5255&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_2%2Folf%2Fbestand_0000005255%2Ftitlaufn_0001453639%2F02_0001453639_0003_2-1453639-3.jpg",
+          "seals": [
+            {
+              "person": "Hans von Rosenberg",
+              "position": "0.3309,0.7936",
+              "size": 0.036999999999999963,
+              "width": 0.028,
+              "wideningRotation": 78.3,
+              "rotation": -6.1,
+              "type": "full"
+            },
+            {
+              "person": "Georg von Rosenberg",
+              "position": "0.4639,0.7924",
+              "size": 0.03549999999999996,
+              "width": 0,
+              "wideningRotation": 0,
+              "rotation": 18.4,
+              "type": "full"
+            }
+          ]
         },
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=5255&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_2%2Folf%2Fbestand_0000005255%2Ftitlaufn_0001453639%2F02_0001453639_0004_2-1453639-4.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=5255&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_2%2Folf%2Fbestand_0000005255%2Ftitlaufn_0001453639%2F02_0001453639_0004_2-1453639-4.jpg",
+          "deleted": true
         }
       ]
     }

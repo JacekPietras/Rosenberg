@@ -9,13 +9,35 @@
       "english": "Hans Volk and his wife Elisabeth, of Babstat, owe the Deutschmeister Johann Adelmann von Adelmansfelden and the bailiffs at Neuhaus one penny Mergentheim currency annually as rent for the so-called Pfalholz, which was previously granted to them in hereditary lease.\n\nTerm: April 4, 1511\n\nSeal description: Seal of Friedrich von Rosenberg and Georg von Rosenberg",
       "img": [
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=3198&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_4%2Folf%2Fbestand_0000003198%2Ftitlaufn_0001716284%2F04_0001716284_0001_4-1716284-1.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=3198&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_4%2Folf%2Fbestand_0000003198%2Ftitlaufn_0001716284%2F04_0001716284_0001_4-1716284-1.jpg",
+          "seals": [
+            {
+              "person": "Friedrich von Rosenberg",
+              "position": "0.4143,0.8811",
+              "size": 0.04749999999999997,
+              "width": 0.031,
+              "wideningRotation": 269.8,
+              "rotation": 0,
+              "type": "full"
+            },
+            {
+              "person": "Georg von Rosenberg",
+              "position": "0.5891,0.8538",
+              "size": 0.05299999999999998,
+              "width": 0.097,
+              "wideningRotation": 85.3,
+              "rotation": 6.5,
+              "type": "full"
+            }
+          ]
         },
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=3198&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_4%2Folf%2Fbestand_0000003198%2Ftitlaufn_0001716284%2F04_0001716284_0002_4-1716284-2.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=3198&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_4%2Folf%2Fbestand_0000003198%2Ftitlaufn_0001716284%2F04_0001716284_0002_4-1716284-2.jpg",
+          "deleted": true
         },
         {
-          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=3198&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_4%2Folf%2Fbestand_0000003198%2Ftitlaufn_0001716284%2F04_0001716284_0003_4-1716284-3.jpg"
+          "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=3198&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_4%2Folf%2Fbestand_0000003198%2Ftitlaufn_0001716284%2F04_0001716284_0003_4-1716284-3.jpg",
+          "deleted": true
         }
       ]
     }
