@@ -12,13 +12,26 @@
       "english": "The representatives of the community of Geyselheim promised, on its behalf, to pay the Teutonic House at Mergentheim an annual levy of four Malter of oats to its bailiff at Geylingsheim, and to deliver four Malter each to the Komtur and bailiff for arrears. The representatives were Peter, Paul, and Fritz Kiseling, Leonhard Pfeyffer, and Peter Zehender. Jost von Venningen was Komtur. Anselm von Rosenberg, Ritter, and Rudiger von Mergentheim called Suetzel sealed the record.",
       "img": [
         {
-          "src": "https://www.gda.bayern.de/digitalisat/iiif/82d68107-dfb7-4e7a-aec3-68d282bd0e12/1/full/max/0/default.jpg"
+          "src": "https://www.gda.bayern.de/digitalisat/iiif/82d68107-dfb7-4e7a-aec3-68d282bd0e12/1/full/max/0/default.jpg",
+          "seals": [
+            {
+              "person": "Anselm von Rosenberg",
+              "position": "0.3531,0.6620",
+              "size": 0.08,
+              "width": 0.147,
+              "wideningRotation": 30.4,
+              "rotation": -7.8,
+              "type": "contrepalle"
+            }
+          ]
         },
         {
-          "src": "https://www.gda.bayern.de/digitalisat/iiif/82d68107-dfb7-4e7a-aec3-68d282bd0e12/2/full/max/0/default.jpg"
+          "src": "https://www.gda.bayern.de/digitalisat/iiif/82d68107-dfb7-4e7a-aec3-68d282bd0e12/2/full/max/0/default.jpg",
+          "deleted": true
         },
         {
-          "src": "https://www.gda.bayern.de/digitalisat/iiif/82d68107-dfb7-4e7a-aec3-68d282bd0e12/3/full/max/0/default.jpg"
+          "src": "https://www.gda.bayern.de/digitalisat/iiif/82d68107-dfb7-4e7a-aec3-68d282bd0e12/3/full/max/0/default.jpg",
+          "deleted": true
         }
       ]
     }
