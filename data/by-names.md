@@ -25,3 +25,4 @@ Truchsess, truchsessen, Truchseß, Truchſeß, Truchsesen, Truchſeſſen, Truch
 Landschad, Landschade, Landschaden, Lantschad, Lantschade, Landschadt, Landtschad, Landtschadt, Landschadin, Landſchadin
 Wolper, Wolber, Wollber, Wolleber
 Doles, Dolos
+Albus, Albi
