@@ -34,13 +34,14 @@
   ],
   "mention": [
     {
-      "person": "Hans von Rosenberg",
-      "personTitle": [
-        "Ritter"
-      ]
+      "place": "nuremberg"
     },
     {
-      "place": "nuremberg"
+      "person": "schultheiss_zu_nurnberg",
+      "personTitle": [
+        "Ritter",
+        "Schultheiß zu Nürnberg"
+      ]
     }
   ]
 }

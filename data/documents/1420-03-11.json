@@ -1,0 +1,43 @@
+{
+  "date": "1420-03-11",
+  "label": "Uissigheim",
+  "transcribed": true,
+  "entries": [
+    {
+      "source": "AUR 1420 IV 22",
+      "url": "https://www.monasterium.net/mom/AT-HHStA/SbgE/AUR_1420_IV_22/charter",
+      "summary": "Die Brüder Thomas und Hans von Rosenberg sagen dem Eb von Salzburg auf.",
+      "german": "Hochwirdiger furst vnd herre herre ewerhart ertzbischoff zu saltzburg alz Ir an Linhart\ndem Tumberger vnrecht beginnet vnd tut dar vmb er ewer veint worden ist solt\nIr wisen daz wir dez selben Linhartz Tumbergerz wisentlicher helffer sein wollen\nvnd ziechen vns dez in seinen frid vnd vnfrid vnd wollen dez vnser ere gein euch\nvnd allen ewren lande vnd lewten bewart haben mit disem ofenbrief geben\nvnder meinem Thomans von Rosenbergz vfgetrukten insigel dar vnder ich mich\nHans von Rosenberg sein bruder zu disem mal mit Jm gebruch am nesten\nmantag vor sand Gregorij tag Anno etc. xxmo",
+      "english": "Most worthy prince and lord, Lord Eberhard, archbishop of Salzburg: as you are beginning and doing wrong to Leonhard Tumberger, on account of which he has become your enemy, you should know that we will knowingly be helpers of the same Leonhard Tumberger, and we enter on that account into his peace and unpeace, and wish thereby to have preserved our honor against you and all your lands and people with this open letter, given under the impressed seal of me, Thomas von Rosenberg, under which I, Hans von Rosenberg, his brother, make use of it with him on this occasion. On the Monday before St. Gregory's day, in the year etc. [14]20.",
+      "img": [
+        {
+          "src": "https://images.monasterium.net/pics/AT-OeStA-HHStA/AUR-Salzburg-Erzstift/HHSTA_Salzburg_1420_04_22v.jpg"
+        },
+        {
+          "src": "https://images.monasterium.net/pics/AT-OeStA-HHStA/AUR-Salzburg-Erzstift/HHSTA_Salzburg_1420_04_22.jpg",
+          "regions": [
+            {
+              "x": 0.1993,
+              "y": 0.5084,
+              "width": 0.6067,
+              "height": 0.2335,
+              "name": "text"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "person": "Thomas von Rosenberg",
+      "type": "sibling",
+      "of": "Hans von Rosenberg"
+    },
+    {
+      "person": "Thomas von Rosenberg",
+      "type": "generic",
+      "content": "declared a feud against Archbishop Eberhard of Salzburg, his lands and his people, as a helper of Leonhard Tumberger, jointly with his brother Hans von Rosenberg."
+    }
+  ]
+}

@@ -53,7 +53,7 @@
       "source": "Staatsarchiv Ludwigsburg JL 425 Bd 5 Qu. 13",
       "url": "https://www.landesarchiv-bw.de/plink/?f=2-754023",
       "german": "Schiedsspruch des Jörg [II.] von Rosenberg, Ritter, Stefan von Adelsheim, Amtmann zu Miltenberg, Peter von Finsterlohr, Amtmann zu Bütthard, und Wilhelm von Crailsheim zu Morstein zwischen Graf Georg [II.] von Henneberg[-Aschach], Kt Mgh, und Melchior Sützel von Mgh, Ritter, wegen des Patronatsrechts der Pfarrkirche Neunkirchen und der Frühmesse Althausen, sowie wegen der Fischerei im Wachbach und des Schaftriebs der Schäfereien Mgh und Neuhaus auf Neunkircher Gemarkung, 1501 Jan. 8.\n\nLaufzeit: 1499-1510",
-      "english": "Arbitration award by Jörg von Rosenberg, Ritter, Stephan von Adelsheim, Amtmann zu Miltenberg, Peter von Finsterlohr, official at Bütthard, and Wilhelm von Crailsheim zu Morstein, between Graf Georg [II] von Henneberg[-Aschach], Komtur of Mergentheim, and Melchior Sützel of Mergentheim, Ritter, concerning the right of patronage of the parish church at Neunkirchen and the early mass at Althausen, as well as fishing in the Wachbach and the sheep-driving rights of the Mergentheim and Neuhaus sheep farms within Neunkirchen’s territory, 8 January 1501."
+      "english": "Arbitration award by Georg von Rosenberg, Ritter, Stephan von Adelsheim, Amtmann zu Miltenberg, Peter von Finsterlohr, official at Bütthard, and Wilhelm von Crailsheim zu Morstein, between Graf Georg [II] von Henneberg[-Aschach], Komtur of Mergentheim, and Melchior Sützel of Mergentheim, Ritter, concerning the right of patronage of the parish church at Neunkirchen and the early mass at Althausen, as well as fishing in the Wachbach and the sheep-driving rights of the Mergentheim and Neuhaus sheep farms within Neunkirchen’s territory, 8 January 1501."
     }
   ],
   "facts": [
@@ -75,6 +75,12 @@
     },
     {
       "place": "neuhaus"
+    },
+    {
+      "person": "Stephan von Adelsheim",
+      "personTitle": [
+        "Amtmann zu Miltenberg"
+      ]
     },
     {
       "person": "Stephan von Adelsheim",

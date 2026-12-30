@@ -1,12 +1,14 @@
 {
   "date": "1408-06-21",
   "label": "Uissigheim",
+  "transcribed": true,
   "entries": [
     {
       "source": "Staatsarchiv Wertheim G-Rep. 2a Rosenberg C 2",
       "url": "https://www.landesarchiv-bw.de/plink/?f=7-198239",
-      "german": "Lehenrevers Hansens von Rosenberg des Ältern an H. Graf Johann zu Wertheim über seinen Teil an Hirschlanden mit allen Zugehörungen im Feld und im Dorfe ausgestellet.\n\nLaufzeit: 1408 Juni 21 (am donnerstag vor Johanns Baptiste)",
-      "english": "Hans von Rosenberg der Ältere issued a fief acknowledgment to Johann zu Wertheim, Graf for his share in Hirschlanden, with all appurtenances in the fields and village.\n\nDate: 21 June 1408 (on the Thursday before the feast of the Nativity of John the Baptist).",
+      "summary": "Lehenrevers Hansens von Rosenberg des Ältern an H. Graf Johann zu Wertheim über seinen Teil an Hirschlanden mit allen Zugehörungen im Feld und im Dorfe ausgestellet.\n\nLaufzeit: 1408 Juni 21 (am donnerstag vor Johanns Baptiste)",
+      "german": "Ich Hanns von Rosenberg der elter bekenne offinlichen mit disem brife fur mich vnd meine Erben das ich von dem Edeln wolgebornen\nmeinem gnedigen herren Johansen Grauen zcu wertheim zcu rechtem manlehen enpfangen hon meinen teil des dorffs hirslanden\ngenant mit allen seinen zcu vnd Ingehorungen in velde vnd in dorffe nichts außgenomen vnd sechs pfunt zcu Burcgut zcu wertheim\ndorvmb ßo hon ich dem obgenanten meinem gnedigen herren globt vnd zcu den heiligen gesworn verbunden vnd gehorsam zcu sein\nym seinen Erben vnd herschafft schaden zcu warnen vnd fromen zcu werben vnd die lehen z[cu] vordinen als sulcher lehen recht\nist Sunderlichen ßo hot der obgenante mein gnediger herre Annen von Cronberg meiner elichen hussfrawen die gunst vnd gnode\ngethon vnd hat Ir sechs hundert gulden bekant vff meinem obgenanten teil des dorffes hirslanden genant mit allen seinen\nzcu gehorungen in velde vnd in dorffe nichts außgenomen die selben lehen vnd bekentnisse hon ich meiner obgenanten elichen haussfrauwen\nzcu getruwer hant enpfangen vnd sal Ir die tragen vnd vordinen als manlehens recht is[t] noch laute dez brifs der daruber\ngeben ist vnd wann ich von todes abginge So sal die egnante mein eliche hussfrawe dem obgenanten meinem gnedigen herren\noder seinen Erben vnd herschafft in der nesten Jars frist dornoch schirst kompt einen andern lehentreger setzen der wopens genoß\nsey als dicke des not geschit der das vorgenante lehen also enpfahe von meinem egenanten herren oder seinen erben vnd die verdine vnd\ntrage als manlehens recht ist ongeuerde vnd also lange bis das meine lehens erben die vor[genanten] lehen wider von meiner elichen\nhaussfrauwen obgenant losen mit sechs hundert gulden als vorgeschriben stet vnd wann die also wider gelost werden ßo sollen die selben\nmeine erben die obgenanten lehen furbaßer enpfahen von dem egenanten meinem gnedigen herren oder seinen erben vnd die verdinen als manlehens\nrecht ist Auch hot der obgenant mein gnediger herre außgenomen sein seiner erben vnd manne recht die sie zcu den obgeschriben lehen\nhaben ongeuerde Czu vrkunde ist mein Insigel fur mich Annen mein eliche haussfrauwen vnd fur meine erben an disen brif gehangen\nder geben ist noch cristi geburt virtzenhundert darnach ym achten Jare am donstage vor Johannis baptiste etc.",
+      "english": "I, Hans von Rosenberg der Ältere, publicly acknowledge with this letter, for myself and my heirs, that I have received as a true Mannlehen from the noble and well-born Johann zu Wertheim, Graf, my gracious lord, my share of the village called Hirschlanden with all its appurtenances in field and village, nothing excepted, and six Pfund as a Burggut at Wertheim.\n\nI have therefore vowed to my said gracious lord, and sworn by the saints, to be bound and obedient to him, to warn him, his heirs and lordship of harm, to further their benefit, and to render service for the fiefs, as the law of such fiefs requires.\n\nIn particular, my said gracious lord has shown favour and grace to Anna von Cronberg, my wedded wife, and has acknowledged to her six hundred gulden on my said share of the village called Hirschlanden with all its appurtenances in field and village, nothing excepted. These same fiefs and acknowledgment I have received into faithful hand for my said wedded wife, and I am to hold them and render service for them for her, as the law of a Mannlehen is, according to the letter given about this.\n\nAnd if I should die, my said wedded wife is, within the following year, to appoint for my said gracious lord, or his heirs and lordship, another Lehenträger who is her equal in arms, as often as this is necessary. He is likewise to receive the aforesaid fief from my said lord or his heirs, and to render service for it and hold it, as the law of a Mannlehen is, without deceit, until my fief heirs redeem the aforesaid fiefs from my said wedded wife with six hundred gulden, as written above. When they have thus been redeemed, my heirs are henceforth to receive the said fiefs from my said gracious lord or his heirs, and to render service for them, as the law of a Mannlehen is.\n\nMy said gracious lord has also reserved his own rights and those of his heirs and Mannen which they have to the above-written fiefs, without deceit.\n\nIn witness whereof my seal is hung on this letter for myself, Anna, my wedded wife, and my heirs. Given in the year 1408 after the birth of Christ, on the Thursday before the feast of John the Baptist, etc.",
       "img": [
         {
           "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=637&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_7%2Folf%2Fbestand_0000000637%2Ftitlaufn_0000198239%2F07_0000198239_0001_7-198239-1.jpg",
@@ -44,17 +46,66 @@
       "personTitle": [
         "der Ältere"
       ],
+      "type": "spouse",
+      "of": "Anna von Cronberg"
+    },
+    {
+      "person": "Hans von Rosenberg",
+      "personTitle": [
+        "der Ältere"
+      ],
+      "type": "estate",
+      "estateType": "acquired",
+      "propertyType": "settlement",
+      "tenure": "fief",
+      "placeIds": [
+        "hirschlanden"
+      ],
+      "description": "Received his share of the village of Hirschlanden with all its appurtenances as a Mannlehen from Johann zu Wertheim, Graf, and swore loyalty and obedience to him."
+    },
+    {
+      "person": "Hans von Rosenberg",
+      "personTitle": [
+        "der Ältere"
+      ],
+      "type": "estate",
+      "estateType": "acquired",
+      "propertyType": "rent",
+      "tenure": "fief",
+      "placeIds": [
+        "wertheim"
+      ],
+      "description": "Received six Pfund as a Burggut at Wertheim from Johann zu Wertheim, Graf."
+    },
+    {
+      "person": "Anna von Cronberg",
+      "type": "estate",
+      "estateType": "acquired",
+      "propertyType": "right",
+      "tenure": "fief",
+      "placeIds": [
+        "hirschlanden"
+      ],
+      "description": "Was acknowledged 600 gulden on her husband's share of Hirschlanden by Johann zu Wertheim, Graf; her husband received it in trust for her and was to hold it on her behalf."
+    },
+    {
+      "person": "Hans von Rosenberg",
+      "personTitle": [
+        "der Ältere"
+      ],
       "type": "generic",
-      "content": "confirmed his fief share in Hirschlanden with all its appurtenances in the fields and village to Count Johann von Wertheim."
+      "content": "provided that after his death his wife Anna von Cronberg was to appoint a Lehenträger within a year, to hold the fief until his fief heirs redeemed it from her for 600 gulden."
+    },
+    {
+      "person": "Hans von Rosenberg",
+      "personTitle": [
+        "der Ältere"
+      ],
+      "type": "generic",
+      "content": "sealed the charter for himself, his wife Anna von Cronberg, and his heirs."
     }
   ],
   "mention": [
-    {
-      "person": "Hans von Wertheim",
-      "personTitle": [
-        "Graf von Wertheim"
-      ]
-    },
     {
       "person": "Hans zu Wertheim",
       "personTitle": [
@@ -63,6 +114,9 @@
     },
     {
       "place": "hirschlanden"
+    },
+    {
+      "place": "wertheim"
     }
   ]
 }
