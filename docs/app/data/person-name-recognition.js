@@ -909,6 +909,12 @@ export function findPersonNameMentions(text, titleText = '', connectorText = '',
   const bracketedFamily = new RegExp(`^\\[\\s*(?:${d.alt.particle || never})\\s+(?:${d.alt.place || never})\\s*\\]$`, 'iu');
   const explicitIds = [...value.matchAll(/\[[\p{L}\p{N}_-]+\]/gu)]
     .filter((match) => !/^\[\s*[IVXLCDM]+\.?\s*\]$/u.test(match[0]) && !bracketedFamily.test(match[0]))
+    .filter((match) => {
+      // A bracketed prefix can be part of a listed place, such as [Tauber-]Bischofsheim.
+      d.re.place.lastIndex = match.index;
+      const place = d.re.place.exec(value);
+      return !place || place[0].length <= match[0].length;
+    })
     .map((match) => [match.index, match.index + match[0].length]);
   const patterns = [
     ...(sourcePattern ? [{ kind: 'source', pattern: sourcePattern }] : []),

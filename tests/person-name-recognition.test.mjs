@@ -339,6 +339,22 @@ test('assigns an intervening office title to Konrad without attaching it to Eber
   }
 });
 
+test('recognizes Eberhard Rüdt von Bödigheim as Vogt zu Bischofsheim', () => {
+  const scenarioPlaces = [
+    { variations: ['Bödigheim'] },
+    { variations: ['Bischofsheim', '[Tauber-]Bischofsheim'] },
+  ];
+  const sourcePattern = buildSourcePersonPattern(projectNames, particles, scenarioPlaces, projectTitles, connectors, byNames);
+  const mention = 'Eberhard Rüdt von Bödigheim, Vogt zu [Tauber-]Bischofsheim';
+  const { singles } = findPersonNameMentions(`${mention}, with the consent`, projectTitles, connectors, particles,
+    projectNames, byNames, scenarioPlaces, sourcePattern);
+  assert.deepEqual(singles.map(({ text, route, titles }) => ({ text, route, titles })), [{
+    text: mention,
+    route: 'Eberhard Rüd von Bödigheim',
+    titles: ['Vogt zu Bischofsheim'],
+  }]);
+});
+
 test('recognizes an office title preceded by a possessive after a name variant', () => {
   const scenarioPlaces = [...places, { name: 'Wildenberg', variations: ['Wildenberg'] }];
   const scenarioTitles = `${titles}\n${projectTitles}`;

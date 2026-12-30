@@ -9,7 +9,16 @@
       "english": "Bickenbach: Decision between Konrad von Bickenbach and Eberhard von Erbach by Konrad Ru ...., Burgrave zu Miltenberg, and Engelhard von Rosenberg, concerning the return of one-fourth of the Mann und Mannschaft at Bickenbach.",
       "img": [
         {
-          "src": "https://digitalisate-he.arcinsys.de/hstad/a_1/21--4/hstad_a_1_nr_21--4_0001.jpg"
+          "src": "https://digitalisate-he.arcinsys.de/hstad/a_1/21--4/hstad_a_1_nr_21--4_0001.jpg",
+          "regions": [
+            {
+              "x": 0.13,
+              "y": 0.1585,
+              "width": 0.5647,
+              "height": 0.414,
+              "name": "text"
+            }
+          ]
         },
         {
           "src": "https://digitalisate-he.arcinsys.de/hstad/a_1/21--4/hstad_a_1_nr_21--4_0002.jpg",
