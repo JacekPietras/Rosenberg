@@ -12,7 +12,16 @@
           "src": "https://images.monasterium.net/pics/AT-OeStA-HHStA/AUR-Salzburg-Erzstift/HHSTA_Salzburg_1420_04_22v.jpg"
         },
         {
-          "src": "https://images.monasterium.net/pics/AT-OeStA-HHStA/AUR-Salzburg-Erzstift/HHSTA_Salzburg_1420_04_22.jpg"
+          "src": "https://images.monasterium.net/pics/AT-OeStA-HHStA/AUR-Salzburg-Erzstift/HHSTA_Salzburg_1420_04_22.jpg",
+          "regions": [
+            {
+              "x": 0.1993,
+              "y": 0.5084,
+              "width": 0.6067,
+              "height": 0.2335,
+              "name": "text"
+            }
+          ]
         }
       ]
     }

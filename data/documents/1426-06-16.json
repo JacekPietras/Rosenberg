@@ -15,10 +15,22 @@
       "english": "Wilhelm von Rechberg, Kunz von Rosenberg and Thomas von Rosenberg, Walter von Cronberg, Hanns vom Hirschhorn the Younger, Karl and Siegmund von Thüngen pledged to uphold the truce mediated by Archbishop Konrad III of Mainz and Johann II zu Würzburg, Bischof at Neustadt an der Aisch between them and the city of Nuremberg. Kunz von Rosenberg, Hans von Hirschhorn, and Siegmund von Thüngen sealed the record.",
       "img": [
         {
-          "src": "https://www.gda.bayern.de/digitalisat/iiif/d868b15a-380e-4d95-8cfd-f60b85c30be0/1/full/max/0/default.jpg"
+          "src": "https://www.gda.bayern.de/digitalisat/iiif/d868b15a-380e-4d95-8cfd-f60b85c30be0/1/full/max/0/default.jpg",
+          "seals": [
+            {
+              "person": "Kunz von Rosenberg",
+              "position": "0.3177,0.5238",
+              "size": 0.0715,
+              "width": 0,
+              "wideningRotation": 0,
+              "rotation": -10.7,
+              "type": "full"
+            }
+          ]
         },
         {
-          "src": "https://www.gda.bayern.de/digitalisat/iiif/d868b15a-380e-4d95-8cfd-f60b85c30be0/2/full/max/0/default.jpg"
+          "src": "https://www.gda.bayern.de/digitalisat/iiif/d868b15a-380e-4d95-8cfd-f60b85c30be0/2/full/max/0/default.jpg",
+          "deleted": true
         }
       ]
     }
