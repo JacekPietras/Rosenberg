@@ -9,7 +9,7 @@ Obervogt
 Reichsvogt, Reichs Vogt, Reichs-Vogt
 Vizedom, Vicedom, Vitzthum, Vizthum, Vitztum, Viztum, Vizdom, vicedominus, Vicar, Viztums
 Keller, Kelner, cellerarius
-Domherr, canonicus, Kanoniker, Kanonikus
+Domherr, canonicus, Kanoniker, Kanonikus, canon
 Schultheiß, Schultheiss, scultetus
 Presbyter
 Baron

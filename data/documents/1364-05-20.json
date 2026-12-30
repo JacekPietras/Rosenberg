@@ -21,6 +21,15 @@
               "type": "helm",
               "rotation": -12
             }
+          ],
+          "regions": [
+            {
+              "x": 0.1225,
+              "y": 0.0918,
+              "width": 0.5102,
+              "height": 0.5052,
+              "name": "text"
+            }
           ]
         },
         {
