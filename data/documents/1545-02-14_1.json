@@ -15,10 +15,12 @@
           "src": "https://www.gda.bayern.de/digitalisat/iiif/4c49a9cd-19fb-46ab-a1b6-e38359f827b5/1/full/max/0/default.jpg"
         },
         {
-          "src": "https://www.gda.bayern.de/digitalisat/iiif/4c49a9cd-19fb-46ab-a1b6-e38359f827b5/2/full/max/0/default.jpg"
+          "src": "https://www.gda.bayern.de/digitalisat/iiif/4c49a9cd-19fb-46ab-a1b6-e38359f827b5/2/full/max/0/default.jpg",
+          "deleted": true
         },
         {
-          "src": "https://www.gda.bayern.de/digitalisat/iiif/4c49a9cd-19fb-46ab-a1b6-e38359f827b5/3/full/max/0/default.jpg"
+          "src": "https://www.gda.bayern.de/digitalisat/iiif/4c49a9cd-19fb-46ab-a1b6-e38359f827b5/3/full/max/0/default.jpg",
+          "deleted": true
         }
       ]
     }
