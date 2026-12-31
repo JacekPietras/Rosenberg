@@ -71,7 +71,10 @@
       "person": "Fürderer von Waldeck"
     },
     {
-      "person": "Fürderer von Weinsberg"
+      "person": "Fürderer von Weinsberg",
+      "personTitle": [
+        "Domherr zu Mainz"
+      ]
     },
     {
       "place": "gutenberg"
@@ -80,7 +83,10 @@
       "person": "Hans Mönch von Hainstadt"
     },
     {
-      "person": "Konrad von Weinsberg"
+      "person": "Konrad von Weinsberg",
+      "personTitle": [
+        "Domherr zu Mainz"
+      ]
     },
     {
       "place": "mainz"

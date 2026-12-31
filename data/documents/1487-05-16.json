@@ -22,11 +22,17 @@
   "facts": [
     {
       "person": "Hans Mönch von Rosenberg",
+      "personTitle": [
+        "Domherr zu Mainz"
+      ],
       "type": "death",
       "diedOn": "1487-05-16"
     },
     {
       "person": "Hans Mönch von Rosenberg",
+      "personTitle": [
+        "Domherr zu Mainz"
+      ],
       "type": "generic",
       "content": "was canon of the churches of Mainz and Worms and jubilarius."
     },
@@ -37,6 +43,9 @@
     },
     {
       "person": "Hans Mönch von Rosenberg",
+      "personTitle": [
+        "Domherr zu Mainz"
+      ],
       "type": "generic",
       "content": "was canon of Mainz and Worms."
     }

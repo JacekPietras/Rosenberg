@@ -23,16 +23,25 @@
   "facts": [
     {
       "person": "Peter von Rosenberg",
+      "personTitle": [
+        "Domherr"
+      ],
       "type": "sibling",
       "of": "Jost von Rosenberg"
     },
     {
       "person": "Peter von Rosenberg",
+      "personTitle": [
+        "Domherr"
+      ],
       "type": "sibling",
       "of": "Ulrich von Rosenberg"
     },
     {
       "person": "Peter von Rosenberg",
+      "personTitle": [
+        "Domherr"
+      ],
       "type": "sibling",
       "of": "Hans von Rosenberg"
     },
@@ -54,7 +63,10 @@
     {
       "person": "Katharina von Rosenberg",
       "type": "parent",
-      "of": "Peter von Rosenberg"
+      "of": "Peter von Rosenberg",
+      "ofTitle": [
+        "Domherr"
+      ]
     },
     {
       "person": "Katharina von Rosenberg",
@@ -73,6 +85,9 @@
     },
     {
       "person": "Peter von Rosenberg",
+      "personTitle": [
+        "Domherr"
+      ],
       "type": "generic",
       "content": "was a canon of the Prague church."
     },
@@ -83,6 +98,9 @@
     },
     {
       "person": "Peter von Rosenberg",
+      "personTitle": [
+        "Domherr"
+      ],
       "type": "generic",
       "content": "acquired, together with his mother and brothers, a crystal rose-shaped relic panel containing relics."
     },
@@ -111,6 +129,9 @@
     },
     {
       "person": "Peter von Rosenberg",
+      "personTitle": [
+        "Domherr"
+      ],
       "type": "generic",
       "content": "attested and sealed that the relics were donated by the named rulers and prelates."
     },

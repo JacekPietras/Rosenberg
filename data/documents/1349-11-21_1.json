@@ -47,7 +47,10 @@
       "place": "eichel"
     },
     {
-      "person": "Engelhard von Bebenburg"
+      "person": "Engelhard von Bebenburg",
+      "personTitle": [
+        "Domherr zu Würzburg"
+      ]
     },
     {
       "place": "kollenberg"
@@ -56,7 +59,10 @@
       "person": "Konrad von Hartheim"
     },
     {
-      "person": "Leopold von Bebenburg"
+      "person": "Leopold von Bebenburg",
+      "personTitle": [
+        "Domherr"
+      ]
     },
     {
       "place": "rothenburg"

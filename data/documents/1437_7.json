@@ -51,7 +51,10 @@
       "person": "Georg von Grumbach"
     },
     {
-      "person": "Hans von Grumbach"
+      "person": "Hans von Grumbach",
+      "personTitle": [
+        "Domherr zu Würzburg"
+      ]
     },
     {
       "person": "Ludwig von Seinsheim"
@@ -64,9 +67,6 @@
     },
     {
       "person": "Wilhelm von Grumbach"
-    },
-    {
-      "place": "wurzburg"
     }
   ]
 }
