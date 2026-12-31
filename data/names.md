@@ -205,7 +205,7 @@ Margaretha, Greta, Grete, Grethe, Margareta, Margarete, Margarethe, Margarethå,
 Maria
 Mathilde, Mathildis, Matilda, Mecela, Mechthild, Mechtild, Mechtilde, Mecze, Meczela, Mette, Metz, Metza, Metze
 Osanna, Joanna
-Ottilia, Otilia, Ottilie
+Ottilie, Dilgin, Odilia, Odilie, Otilia, Ottilchen, Ottilg, Ottilgen, Ottilia
 Patrissa
 Petrisa, Petersch, Petrissa
 Regina

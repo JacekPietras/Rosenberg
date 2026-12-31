@@ -352,7 +352,8 @@
       "Bofsheim",
       "Bofftzen",
       "Boffsheim",
-      "Boffesheim"
+      "Boffesheim",
+      "Boffeßheim"
     ],
     "category": "village",
     "lat": 49.471811,
@@ -700,6 +701,17 @@
     "description": "A settlement recorded as a hamlet in 1255. Source: https://www.leo-bw.de/en-GB/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/3991/Lauda-K%C3%B6nigshofen-Deubach"
   },
   {
+    "id": "diedesheim",
+    "variations": [
+      "Diedesheim",
+      "Dütteßheim"
+    ],
+    "lat": 49.35,
+    "lon": 9.103056,
+    "category": "village",
+    "description": "Village on the Neckar, now part of Mosbach; first recorded in 1306 as Duthensheim. Source: https://de.wikipedia.org/wiki/Diedesheim"
+  },
+  {
     "id": "dienheim",
     "category": "village",
     "variations": [
@@ -750,7 +762,9 @@
       "Dottenheim",
       "Tottenheim",
       "Tottenheimb",
-      "Tuttenheim"
+      "Tuttenheim",
+      "Duttenhen",
+      "Diuttenhen"
     ],
     "lat": 49.54885,
     "lon": 10.51564
@@ -1031,6 +1045,13 @@
     "description": "Historical mill and present Wohnplatz on the Gamburg territory; LEO-BW records it as molendinum Ulscirben in 1245 and says it passed from Bronnbach to the Rosenberg in 1320. Coordinates identify the historical mill site (Wikimedia Commons geolocation). Sources: https://www.leo-bw.de/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/3894/Eulschirben%2BGamburg%2BWerbach%2BTBB ; https://commons.wikimedia.org/wiki/File:Landappbw_322623_1818_M%C3%BChle_Eulschirbenm%C3%BChle_Gamburg_-_Eulschirben.jpg"
   },
   {
+    "id": "eyb",
+    "variations": [
+      "Eyb"
+    ],
+    "showOnMap": false
+  },
+  {
     "id": "falkenstein",
     "variations": [
       "Falkenstein",
@@ -1108,6 +1129,14 @@
     "lon": 11.745,
     "category": "city",
     "description": "The city seal is attested in 1330 and the town council in 1334."
+  },
+  {
+    "id": "freyberg",
+    "variations": [
+      "Freyberg",
+      "Freiberg"
+    ],
+    "showOnMap": false
   },
   {
     "id": "fulda-cathedral",
@@ -1534,9 +1563,13 @@
       "Hohenstadt",
       "Hohenstatt",
       "hoenstatt",
-      "Hoenstad"
+      "Hoenstad",
+      "Hohenstat"
     ],
-    "showOnMap": false
+    "category": "village",
+    "lat": 49.491667,
+    "lon": 9.516111,
+    "description": "Village near Rosenberg, now part of Ahorn (Main-Tauber-Kreis). The Adelmann family's Hohenstadt near Aalen is a different place. Source: https://de.wikipedia.org/wiki/Hohenstadt_(Ahorn)"
   },
   {
     "id": "holtzhusen",
@@ -2161,6 +2194,16 @@
     "category": "city",
     "lat": 49.407,
     "lon": 8.843
+  },
+  {
+    "id": "neckarzimmern",
+    "variations": [
+      "Neckarzimmern"
+    ],
+    "lat": 49.316667,
+    "lon": 9.133333,
+    "category": "village",
+    "description": "Village on the Neckar, recorded as Cimbren in the Lorsch Codex in 773. Source: https://de.wikipedia.org/wiki/Neckarzimmern"
   },
   {
     "id": "neipperg",
@@ -3043,7 +3086,8 @@
       "Sindoltzhusen",
       "Sindoltzheym",
       "Sindeltzhein",
-      "Sindolzheim"
+      "Sindolzheim",
+      "Sindoltzheim"
     ],
     "category": "village",
     "lat": 49.4882132,

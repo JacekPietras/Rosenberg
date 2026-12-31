@@ -1,6 +1,7 @@
 {
   "date": "1364-05-20",
   "label": "Uissigheim",
+  "transcribed": true,
   "entries": [
     {
       "source": "Hohenlohe-Zentralarchiv Neuenstein GA 5 U 1321",
@@ -8,8 +9,9 @@
         "https://www.landesarchiv-bw.de/plink/?f=3-190271",
         "https://www.deutsche-digitale-bibliothek.de/item/FNEPNRIQHR7ERFOGMG2URSUSUIFUP3KQ"
       ],
-      "german": "Bertold von Zwingenberg verpflichtet sich, wieder im Schloß Lichteneck bei Ingelfingen sich zu stellen;\n\nSiegel: Bertold von Zwingenberg und Eberhard von Rosenberg.",
-      "english": "Bertold von Zwingenberg undertakes to present himself again at Lichteneck Castle near Ingelfingen;\n\nseal: Bertold von Zwingenberg and Eberhard von Rosenberg.",
+      "summary": "Bertold von Zwingenberg verpflichtet sich, wieder im Schloß Lichteneck bei Ingelfingen sich zu stellen;\n\nSiegel: Bertold von Zwingenberg und Eberhard von Rosenberg.",
+      "german": "Ich Berhtolt von Zwingenberg . ein edel kneht . tun kunt und vergihe . offenlich an\ndisem briefe . allen den die in sehent oder horent lesen . daz ich gefangen bin dez\nedeln herren .. herren Kraftes von Hohenloch dez eltern . und aller siner erben .. und\nder selben gefenknisse . hot er mir fur sich . und sin erben .. zil und tag geben\nhie zwischen und dem nehsten wissen suntage der schirst kumt und den tag\nallen . also . daz ich mich ungemant wider stellen . und antwurten sol . gein .\nLyehtenek in die burg . und dor uz niht sol kumen . biz daz ich behalten bin\nworden in die sloz . und in die bant do ich vor inne gewessen bin . und hon dez selben\nein gestabten gelerten eyt mit uf gehepten fingern zu den heiligen gesworn .\nwor und stete ze haben . und ze halten . ungeverlichen . wer aber daz min der edel\nherre . herre Kraft von Hohenloch der elter . oder sin erben .. e . bedorften . so haben\nsie gewalt mich ze manen . mit boten . mit briefen . in Eberharts hus von .\nRosenberg . mins swagers . dez swester ich hon . nach der selben manunge sol ich\nmich . denne dernach unverzogenlichen . in den nehsten vierzehen tagen stellen und\nantwurten . wo sie mich hin ermanen in irre sloz . und dor uz niht kumen sol\nbiz daz ich behalten bin worden . als vorgeschriben stet ungeverlichen . und zu guter\nurkunde . und zu bezzer sicherheit aller vorgeschriben rede . gibe ich vorgenanter\nBerhtolt von Zwingenberg . dem obgenanten herren .. von Hohenloch . dem eltern\nund sin erben .. disen brief versigelt mit minem eigin insigel . und auch mit\nEberharts von Rosenberg mines swagers insigel . der ez durch miner pliziger\nbete willen . zu gezugnisse . zu dem minem . an disem brief het gehangen . der\nbrief wart geben do man zalte nach Cristus geburte dreutzehenhundert\njor und dornach in dem vier und sehczigstem jor . an dem nehsten mentage\nvor sante Urbans tage .",
+      "english": "I, Berthold von Zwingenberg, an Edelknecht, make known and publicly declare in\nthis letter to all who see it or hear it read that I am the prisoner of the\nnoble lord, Lord Kraft von Hohenlohe der Ältere, and of all his heirs. And\nconcerning this captivity he has, for himself and his heirs, set me a term and day,\nbetween now and the next coming White Sunday, and the whole of that day,\nso that I shall, without being summoned, present and surrender myself again at\nLichteneck, in the castle, and shall not leave it until I have been held\nin the locks and bonds in which I was before. And to this\nI have sworn on the saints, with raised fingers, a formally recited oath,\nto keep and observe this truly and firmly, without deceit. But if the noble\nlord, Lord Kraft von Hohenlohe der Ältere, or his heirs should need me before then,\nthey have the power to summon me, by messengers or by letters, at the house of Eberhard von Rosenberg, my Schwager, whose sister I have. After such a summons I shall\nthen, without delay, within the next fourteen days, present and\nsurrender myself in whichever of their castles they summon me to, and shall not leave it\nuntil I have been held, as written above, without deceit. And as good\nevidence and for greater security of all that is written above, I, the aforesaid\nBerthold von Zwingenberg, give the above-named lord von Hohenlohe der Ältere\nand his heirs this letter, sealed with my own seal and also with\nthe seal of Eberhard von Rosenberg, my Schwager, who at my earnest\nrequest has hung it on this letter, beside mine, as testimony. This\nletter was given when one counted from Christ’s birth thirteen hundred\nyears and thereafter in the sixty-fourth year, on the next Monday\nbefore St. Urban’s day.",
       "img": [
         {
           "src": "https://www2.landesarchiv-bw.de/ofs21/bild_zoom/bild.php?drehen=&zoom=100&gamma=1&jpegQualitaetZoombild=60&scopeid_besta=338&originalBilddatei=%2Fdata%2Fbildcms%2Finternetbilder%2Farchiv_3%2Folf%2Fbestand_0000000338%2Ftitlaufn_0000190271%2F03_0000190271_0001_3-190271-1.jpg",
@@ -49,18 +51,48 @@
     {
       "person": "Eberhard von Rosenberg",
       "type": "generic",
-      "content": "sealed Bertold von Zwingenberg’s undertaking to return to Lichteneck Castle."
+      "content": "sealed Berthold von Zwingenberg’s undertaking to return to Lichteneck Castle."
+    },
+    {
+      "person": "Eberhard von Rosenberg",
+      "type": "generic",
+      "content": "had his house named as the place where Kraft von Hohenlohe der Ältere or his heirs could summon Berthold von Zwingenberg."
     },
     {
       "person": "Berthold von Zwingenberg",
+      "personTitle": [
+        "Edelknecht"
+      ],
       "type": "kin",
       "of": "Eberhard von Rosenberg",
       "term": "Schwager"
+    },
+    {
+      "person": "Berthold von Zwingenberg",
+      "personTitle": [
+        "Edelknecht"
+      ],
+      "type": "generic",
+      "content": "was a prisoner of Kraft von Hohenlohe der Ältere and swore to return without summons to captivity at Lichteneck Castle by the next White Sunday, or within fourteen days if summoned earlier."
+    },
+    {
+      "subject": "the unnamed sister of Eberhard von Rosenberg",
+      "type": "generic",
+      "content": "was married to Berthold von Zwingenberg."
     }
   ],
   "mention": [
     {
+      "place": "hohenlohe"
+    },
+    {
       "person": "Kraft of Hohenlohe",
+      "personTitle": [
+        "der Ältere"
+      ]
+    },
+    {
+      "person": "Kraft von Hohenlohe",
       "personTitle": [
         "der Ältere"
       ]

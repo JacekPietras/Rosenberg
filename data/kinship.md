@@ -27,6 +27,6 @@ nepos, nepotes: SC CC | S P Sp | narrow
 // Latin brother's son or cousin: collateral male kin whose exact position needs context.
 fratruelis, fratrueles, fratruales: SC PSC | S P C Sp | narrow
 // Kin through marriage: brother-/sister-in-law or a related marriage connection; usage can be wider.
-Schwager, swager, Schwägerin: SpS SSp SpSSp | blood | narrow
+Schwager, swager, swoger, Schwägerin: SpS SSp SpSSp | blood | narrow
 // Latin blood relative: shared ancestry is asserted, without specifying the degree.
 consanguineus, consanguineos, consanguinei: blood | Sp in-law | broad
