@@ -5,6 +5,7 @@ Adel
 Adolf
 Alban, Albanus
 Albrecht, Abbrecht, Abrecht, Adalberaht, Adalberht, Adalbert, Adalbertus, Adalbrecht, Adelbert, Adelbertus, Adelbrecht, Albert, Albertus, Edelbert
+Alexius
 Almerus
 Andreas, Endres
 Anselm, Anshelm, Anßhelm

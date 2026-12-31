@@ -20,9 +20,12 @@
   ],
   "facts": [
     {
-      "person": "Barbara von Rosenberg",
+      "person": "Alexius von Freyberg",
+      "personTitle": [
+        "Amtmann zu Karlburg"
+      ],
       "type": "spouse",
-      "of": "Alexius von Freyberg"
+      "of": "Barbara von Rosenberg"
     },
     {
       "person": "Barbara von Rosenberg",
@@ -31,9 +34,6 @@
     }
   ],
   "mention": [
-    {
-      "place": "freyberg"
-    },
     {
       "person": "Hans von Wertheim",
       "personTitle": [
