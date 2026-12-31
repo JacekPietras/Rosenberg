@@ -40,7 +40,7 @@ const placePatterns = [...placeForms].map(([form, keys]) => ({
 }));
 
 
-// Same-route items are one mention only when their titles are compatible.
+// Deduplicate repeated and less specific attestations of the same route name.
 const mergePeople = (items) => titleForms.mergePeople(items);
 const consolidateTitles = (titles) => titleForms.consolidateTitles(titles);
 

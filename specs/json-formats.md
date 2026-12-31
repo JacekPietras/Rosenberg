@@ -171,10 +171,13 @@ generic facts, and the `circumstances` of death facts; guesses are not
 included, so the facts view never depends on them. Document mentions also
 include the document's `place`. Facts never carry `mention`.
 
-Mentions of the same `person` merge into one with the union of their titles,
-unless both carry titles from different groups of `data/titles-age.md`. A
-person already stated by one of the corresponding facts (`person`+`personTitle` or
-`of`+`ofTitle` equal) is not listed.
+For the same recognized name, the linter keeps each distinct title set
+attested in the text. A fuller title set can cover a shorter one, such as
+`Bischof zu Würzburg` covering `Bischof`. An untitled occurrence is listed only
+if the name has no titled occurrence among the remaining mentions. Separate
+occurrences never contribute titles to a new combined set. An occurrence
+already covered by a corresponding fact's person and titles (`person` and
+`personTitle`, or `of` and `ofTitle`) is omitted before deduplication.
 
 ```json
 "mention": [{"person": "Michael von Rosenberg", "personTitle": ["Ritter"]}, {"place": "boxberg"}]

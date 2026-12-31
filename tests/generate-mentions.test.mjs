@@ -133,6 +133,35 @@ test('a bishop and an abbot of the same name are not merged', () => {
   assert.equal(found.every((item) => item.personTitle.length === 1), true);
 });
 
+test('keeps the count and canon of Wertheim separate across document text and facts', () => {
+  const document = { entries: [
+    { english: 'Rudolf von Wertheim, Graf and Rudolf von Wertheim, Canon zu Würzburg, brothers, renounce their rights.' },
+    { english: 'Graf Rudolf von Wertheim confirmed the renunciation.' },
+  ], facts: [{ type: 'generic', subject: 'the properties', content: 'were released by Rudolf von Wertheim.' }] };
+  regenerate(document, '/project/data/documents/example.json', { mentions: 0 });
+  assert.deepEqual(document.mention.filter((item) => item.person === 'Rudolf von Wertheim'), [
+    { person: 'Rudolf von Wertheim', personTitle: ['Domherr zu Würzburg'] },
+    { person: 'Rudolf von Wertheim', personTitle: ['Graf von Wertheim'] },
+  ]);
+});
+
+test('a fuller Arnold von Rosenberg mention covers shorter forms and keeps Domherr separate', () => {
+  const attestations = [
+    'Arnold von Rosenberg',
+    'Arnold von Rosenberg, Ritter',
+    'Arnold von Rosenberg, Vogt zu Lauda',
+    'Arnold von Rosenberg, Ritter, Vogt zu Lauda',
+    'Arnold von Rosenberg, Domherr',
+  ];
+  const text = `${attestations.join('. ')}.`;
+  const person = 'Arnold von Rosenberg';
+
+  assert.deepEqual(recognizeMentions(text), [
+    { person, personTitle: ['Domherr'] },
+    { person, personTitle: ['Ritter', 'Vogt zu Lauda'] },
+  ]);
+});
+
 test('removes fact-backed occurrences before merging same-name titles', () => {
   const stated = new Map([['Eberhard von Rosenberg', [['Vogt zu Dürn'], ['genannt von Zimmern'], ['der Jüngere']]]]);
   assert.deepEqual(recognizeMentions(

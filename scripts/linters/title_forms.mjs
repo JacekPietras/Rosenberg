@@ -122,7 +122,11 @@ export function createTitleForms({ ageText = '', officeText = '', places = [] })
         pick(b, 'located', (item) => `${item.base}|${item.place}`));
   }
 
-  // Same-route items are one person when their titles are compatible.
+  const signature = (titles, join = false) => reduceTitles(titles, join)
+    .map((title) => keyOf(parseTitle(title))).sort().join('\n');
+
+  // Keep the title sets actually attested for a name. A fuller occurrence can
+  // cover a shorter one, but separate occurrences cannot create a new set.
   function mergePeople(items) {
     const groups = new Map();
     const others = [];
@@ -133,17 +137,16 @@ export function createTitleForms({ ageText = '', officeText = '', places = [] })
     }
     const merged = [];
     for (const [person, list] of groups) {
-      const clusters = [];
+      const observed = new Map();
       for (const item of list) {
-        const titles = item.personTitle || [];
-        if (!titles.length) continue;
-        const fits = clusters.filter((cluster) => !cluster.closed && compatible(cluster.titles, titles));
-        if (fits.length === 1) fits[0].titles.push(...titles);
-        else clusters.push({ titles: [...titles], closed: fits.length > 1 });
+        const titles = consolidateTitles(item.personTitle ?? []).sort();
+        const key = signature(titles);
+        if (!observed.has(key)) observed.set(key, titles);
       }
-      if (!clusters.length) merged.push({ person });
-      for (const cluster of clusters) {
-        merged.push({ person, personTitle: consolidateTitles(cluster.titles).sort() });
+      for (const [key, titles] of observed) {
+        const covered = [...observed].some(([otherKey, otherTitles]) => otherKey !== key
+          && signature([...otherTitles, ...titles]) === otherKey);
+        if (!covered) merged.push(titles.length ? { person, personTitle: titles } : { person });
       }
     }
     return [...merged, ...others];
@@ -153,9 +156,8 @@ export function createTitleForms({ ageText = '', officeText = '', places = [] })
   // compatible, and adding `own` changes nothing after consolidation.
   function covers(have, own) {
     if (!compatible(have, own)) return false;
-    const signature = (titles) => reduceTitles(titles, true).map((title) => keyOf(parseTitle(title))).sort().join('\n');
-    const base = signature(have);
-    return canonicalTitles(own).every((title) => signature([...have, title]) === base);
+    const base = signature(have, true);
+    return canonicalTitles(own).every((title) => signature([...have, title], true) === base);
   }
 
   return {

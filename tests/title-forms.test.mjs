@@ -69,7 +69,7 @@ test('same-route items with conflicting titles stay separate people', () => {
   ]).map((item) => item.personTitle), [['Bischof zu Würzburg'], ['Abt zu Fulda']]);
 });
 
-test('same-route items with compatible titles merge', () => {
+test('a fuller title set covers a shorter attestation of the same name', () => {
   assert.deepEqual(forms.mergePeople([
     { person: 'Hans', personTitle: ['Bischof'] }, { person: 'Hans', personTitle: ['Bischof zu Würzburg', 'Ritter'] },
     { person: 'Hans' }, { place: 'fulda' },
@@ -77,12 +77,21 @@ test('same-route items with compatible titles merge', () => {
   assert.deepEqual(forms.mergePeople([{ person: 'Hans' }, { person: 'Hans' }]), [{ person: 'Hans' }]);
 });
 
+test('overlapping attestations do not create a new title set', () => {
+  const first = { person: 'Hans', personTitle: ['Graf', 'Ritter'] };
+  const second = { person: 'Hans', personTitle: ['Bischof zu Würzburg', 'Ritter'] };
+  const shorter = { person: 'Hans', personTitle: ['Ritter'] };
+  assert.deepEqual(forms.mergePeople([shorter, first, second]), [first, second]);
+  assert.deepEqual(forms.mergePeople([second, first, shorter]), [second, first]);
+});
+
 test('a title compatible with several people is not merged into one of them', () => {
   const merged = forms.mergePeople([
     { person: 'Hans', personTitle: ['Bischof zu Würzburg'] }, { person: 'Hans', personTitle: ['Abt zu Fulda'] },
     { person: 'Hans', personTitle: ['Ritter'] }, { person: 'Hans', personTitle: ['Bischof zu Würzburg', 'Junker'] },
   ]);
-  assert.deepEqual(merged.map((item) => item.personTitle), [['Bischof zu Würzburg', 'Junker'], ['Abt zu Fulda'], ['Ritter']]);
+  assert.deepEqual(new Set(merged.map((item) => item.personTitle)),
+    new Set([['Bischof zu Würzburg', 'Junker'], ['Abt zu Fulda'], ['Ritter']]));
 });
 
 test('different age titles stay separate', () => {
