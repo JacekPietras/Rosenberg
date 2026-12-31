@@ -828,6 +828,15 @@
     "description": "Village now part of Martinsheim, recorded as Ehenheim in 1230. Source: https://www.martinsheim.de/kultur-freizeit/geschichte/chronik-enheim.html"
   },
   {
+    "id": "ehrenberg",
+    "variations": [
+      "Ehrenberg",
+      "Erenberg",
+      "Eremberg"
+    ],
+    "showOnMap": false
+  },
+  {
     "id": "eichel",
     "variations": [
       "Eichel",
@@ -2026,9 +2035,16 @@
     "lon": 10.1471
   },
   {
-    "id": "massbach-st-bartholomaeus",
+    "id": "massbach",
     "variations": [
       "Maßbach",
+      "Moßpach"
+    ],
+    "showOnMap": false
+  },
+  {
+    "id": "massbach-st-bartholomaeus",
+    "variations": [
       "St. Bartholomäus Maßbach"
     ],
     "category": "church",
